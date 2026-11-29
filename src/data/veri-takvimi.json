@@ -1,5 +1,5 @@
 {
-  "alinma": "2026-11-29T19:44:45.517Z",
+  "alinma": "2026-11-29T21:43:17.624Z",
   "kaynaklar": [
     {
       "ad": "TÜİK ulusal veri yayımlama takvimi (Resmi İstatistik Portalı)",
@@ -15,70 +15,6 @@
     }
   ],
   "olaylar": [
-    {
-      "tarih": "2026-10-30",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Araştırma-Geliştirme Faaliyetleri Araştırması",
-      "donem": "2025",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Araştırma-Geliştirme-Faaliyetleri-Araştırması-2025-58011&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-10-30",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Ekonomik Güven Endeksi",
-      "donem": "Ekim 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ekonomik-Güven-Endeksi-Ekim-2026-58125&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-10-30",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Turizm İstatistikleri",
-      "donem": "III. Çeyrek: Temmuz-Eylül 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Turizm-İstatistikleri-III.-Çeyrek:-Temmuz-Eylül-2026-58144&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-10-30",
-      "saat": "14:30",
-      "kurum": "TCMB",
-      "baslik": "Aylık Para ve Banka İstatistikleri",
-      "donem": "Eylül 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Aylik+Para+ve+Banka+Istatistikleri/",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-10-30",
-      "saat": "14:30",
-      "kurum": "TCMB",
-      "baslik": "Banka Dışı Finansal Kuruluşlar İstatistikleri",
-      "donem": "2. Çeyrek 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+Disi+Finansal+Kuruluslar+Istatistikleri/",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-10-30",
-      "saat": "14:30",
-      "kurum": "TCMB",
-      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
-      "donem": "43. Hafta 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
-      "kaynak": "tcmb-api",
-      "haftalik": true
-    },
-    {
-      "tarih": "2026-10-30",
-      "saat": null,
-      "kurum": "TCMB",
-      "baslik": "PPK toplantı özeti",
-      "donem": null,
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim",
-      "kaynak": "tcmb-takvim"
-    },
     {
       "tarih": "2026-11-02",
       "saat": "14:30",
