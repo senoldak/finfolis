@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-30T11:54:17.290Z",
+  "guncelleme": "2026-11-30T13:59:44.902Z",
   "gostergeler": {
     "tge": {
       "id": "tge",
@@ -54,7 +54,7 @@
           "diff": -7.11,
           "pct": -7.73,
           "sameRet": 2,
-          "nextRet": 0.5,
+          "nextRet": -0.2,
           "ret3m": null,
           "ret6m": null
         },
@@ -133,10 +133,10 @@
       ],
       "istatistik": {
         "ayniAyPozitifOrani": 70,
-        "sonrakiAyPozitifOrani": 70,
+        "sonrakiAyPozitifOrani": 60,
         "sonraki3AyPozitifOrani": 67,
         "ortalamaAyniAyGetiri": 2,
-        "ortalamaSonrakiAyGetiri": 1.1,
+        "ortalamaSonrakiAyGetiri": 1,
         "ortalama3AyGetiri": 5.3
       }
     },
