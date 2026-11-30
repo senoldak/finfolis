@@ -1,0 +1,65 @@
+{
+ "tittel": "On iki yılın yalnız birinde cari fazla verildi",
+ "under": "Takvim yılı toplamı, dolar; eksi değer açık, milyar dolar",
+ "enhet": "milyar dolar",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Cari denge",
+   "punkter": [
+    {
+     "x": "2014",
+     "y": -32.112
+    },
+    {
+     "x": "2015",
+     "y": -21.352
+    },
+    {
+     "x": "2016",
+     "y": -22.165
+    },
+    {
+     "x": "2017",
+     "y": -35.141
+    },
+    {
+     "x": "2018",
+     "y": -14.608
+    },
+    {
+     "x": "2019",
+     "y": 15.013
+    },
+    {
+     "x": "2020",
+     "y": -31.024
+    },
+    {
+     "x": "2021",
+     "y": -7.068
+    },
+    {
+     "x": "2022",
+     "y": -46.668
+    },
+    {
+     "x": "2023",
+     "y": -41.821
+    },
+    {
+     "x": "2024",
+     "y": -13.587
+    },
+    {
+     "x": "2025",
+     "y": -30.288
+    }
+   ]
+  }
+ ]
+}
