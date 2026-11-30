@@ -27,7 +27,7 @@ coverAlt: "Suçlu Bulunan Sayı 10"
 coverSitede: false
 ---
 
-Amerika Birleşik Devletleri'nde bir federal jüri, Çin merkezli teknoloji şirketi Huawei'yi para aklama, ticari sır hırsızlığı komplosu ve İran ile Kuzey Kore'deki ticari faaliyetleri konusunda bankaları dolandırma dahil olmak üzere 10 suçlamadan suçlu buldu. New York'un Brooklyn ilçesinde görülen davanın jürisi, yaklaşık dört gün süren değerlendirmenin ardından 11 haftalık davanın sonunda kararını 24 Kasım 2026 Salı günü verdi. Şirket, aralarında suç örgütü kurma ve adaleti engellemenin de bulunduğu iki komplos suçlamasından ise beraat etti.
+Amerika Birleşik Devletleri'nde bir federal jüri, Çin merkezli teknoloji şirketi Huawei'yi para aklama, ticari sır hırsızlığı komplosu ve İran ile Kuzey Kore'deki ticari faaliyetleri konusunda bankaları dolandırma dahil olmak üzere 10 suçlamadan suçlu buldu. New York'un Brooklyn ilçesinde görülen davanın jürisi, yaklaşık dört gün süren değerlendirmenin ardından 11 haftalık davanın sonunda kararını 24 Kasım 2026 Salı günü verdi. Şirket, aralarında suç örgütü kurma ve adaleti engellemenin de bulunduğu iki komplo suçlamasından ise beraat etti.
 
 Brooklyn Amerika Birleşik Devletleri Savcısı Joseph Nocella, şirketin faaliyetlerinin ABD ulusal güvenliğini tehlikeye attığını ve yasaların uygulanmasını engellediğini belirtti. Huawei'nin baş avukatı Brian Heberlig ise şirketin RICO olarak bilinen suç örgütü suçlamasından aklanmasına dikkat çekerek kararla ilgili karışık duygular içinde olduklarını ifade etti. Şirket tarafından yapılan ayrı bir açıklamada ise kalan suçlamaların dayanağı olmadığı belirtilerek yasal seçeneklerin gözden geçirileceği kaydedildi.
 

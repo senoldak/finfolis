@@ -25,7 +25,7 @@ coverAlt: "Piyasa bülteninin öne çıkan başlıkları"
 ## Avrupa
 
 - **İspanya Konut Piyasası:** İspanya'da konut fiyatları rekor seviyelere ulaşırken, yabancı alıcılar konut satışlarında yüzde 16 ile rekor pay aldı.
-- **Experian Boost Güncellemesi:** Experian, kira ödemeleri ve şimdi al sonra öde harcamaları gibi olumlu finansal davranışların tüketicilere daha fazla görünürlük sağlaması amacıyla güncellenmiş bir sürüm duyurdu. Bu hizmet, borçverenlerin başvuru sahiplerini değerlendirirken dikkate aldığı bilgileri kapsıyor. ([Ayrıntı](https://finfolis.com/haber/experian-boost-guncellemesi-kiralayanlara-ve-simdi-al-sonra-ode-kullananlara-fay/))
+- **Experian Boost Güncellemesi:** Experian, kira ödemeleri ve şimdi al sonra öde harcamaları gibi olumlu finansal davranışların tüketicilere daha fazla görünürlük sağlaması amacıyla güncellenmiş bir sürüm duyurdu. Bu hizmet, borç verenlerin başvuru sahiplerini değerlendirirken dikkate aldığı bilgileri kapsıyor. ([Ayrıntı](https://finfolis.com/haber/experian-boost-guncellemesi-kiralayanlara-ve-simdi-al-sonra-ode-kullananlara-fay/))
 
 ## Asya
 

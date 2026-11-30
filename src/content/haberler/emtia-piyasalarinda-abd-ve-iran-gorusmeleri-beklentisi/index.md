@@ -26,7 +26,7 @@ coverAlt: "Küresel · Emtia piyasalarında ABD ve İran görüşmeleri beklenti
 coverSitede: false
 ---
 
-Enerji piyasalarında sert bir geri çekilme yaşandı. ICE Brent yüzde 7,6 oranında düşüşle varil başına 105 doların altında kapanış yaptı. Bu hareket, ABD ve İran arasında olasi görüşmelere dair artan umutların ardından geldi. ABD ve İran tarafindan olumlu sinyallerin geldiği görülürken, ABD Başkanı Trump ara seçimlerin ardından İran'ı vurup vurmayacağı yönündeki bir soruya hayır yanıtını verdi. İran Cumhurbaşkanı ise hükümete ABD ile müzakere etmesi için ülkenin dini liderinden daha fazla yetki verildiğini belirtti.
+Enerji piyasalarında sert bir geri çekilme yaşandı. ICE Brent yüzde 7,6 oranında düşüşle varil başına 105 doların altında kapanış yaptı. Bu hareket, ABD ve İran arasında olası görüşmelere dair artan umutların ardından geldi. ABD ve İran tarafından olumlu sinyallerin geldiği görülürken, ABD Başkanı Trump ara seçimlerin ardından İran'ı vurup vurmayacağı yönündeki bir soruya hayır yanıtını verdi. İran Cumhurbaşkanı ise hükümete ABD ile müzakere etmesi için ülkenin dini liderinden daha fazla yetki verildiğini belirtti.
 
 Buna rağmen gerilim risklerinin geçtiğini düşünmek için henüz erken olduğu ifade ediliyor; çünkü pazartesi günü ABD, bir ABD uçağına ateş açılmasına karşılık olarak İran'ın Kesim Adası'na saldırılar düzenledi. Barış görüşmelerinde ilerleme sinyallerinin güçlenmesinin fiyatlarda daha fazla düşüşe işaret edeceği belirtilirken, piyasada özellikle Basra Körfezi'nden gelen güçlü petrol akışları nedeniyle büyük bir risk priminin bulunmaya devam ettiği aktarıldı.
 

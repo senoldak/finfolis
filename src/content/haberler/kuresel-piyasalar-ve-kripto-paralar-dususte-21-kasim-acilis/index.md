@@ -30,7 +30,7 @@ Disney, canlı oyun yayınlarına yaptığı yatırımlarla spor segmentindeki g
 
 ## Kripto
 
-Kripto para piyasalarında yaşanan genel düşüş eğilimi XRP varlıklarını da olumsuz etkiledi. Cumartesi günkü satış dalgasında token, Kasım ayındaki önceki düşük seviyelerini kırdı. Uzun pozisyonlar tasfiyelerin çoğunluğunu oluştururken, teknik göstergeler piyasada zayıflamanın sürebileceğine işaret ediyor. Yatırımcılar risk iştahını azaltırken piyasadeki tedirginlikler de artış gösteriyor.
+Kripto para piyasalarında yaşanan genel düşüş eğilimi XRP varlıklarını da olumsuz etkiledi. Cumartesi günkü satış dalgasında token, Kasım ayındaki önceki düşük seviyelerini kırdı. Uzun pozisyonlar tasfiyelerin çoğunluğunu oluştururken, teknik göstergeler piyasada zayıflamanın sürebileceğine işaret ediyor. Yatırımcılar risk iştahını azaltırken piyasadaki tedirginlikler de artış gösteriyor.
 
 Altın ve gümüş fiyatları Ocak ayındaki rekor seviyelerinden gerilerken gümüş daha sert bir düzeltme yaşadı. MCX gümüş fiyatlarında düşüş görülürken altın fiyatları da geriledi. Gümüş Kasım ayındaki düşüşle birlikte kazançlarının önemli bir kısmını kaybederken, altın yatırımcılar açısından daha dirençli bir performans sergiledi. Pranati Deva tarafından paylaşılan verilere göre değerli metallerdeki hareketlilik yatırımcıların kayıplarını artırdı.
 
@@ -38,4 +38,4 @@ Altın ve gümüş fiyatları Ocak ayındaki rekor seviyelerinden gerilerken gü
 
 Nifty 500 endeksinde yer alan bazı şirket hisseleri geçtiğimiz hafta önemli oranlarda artış kaydetti. Max Healthcare ve Deepak Fertilisers gibi hisseler en çok yükselenler arasında yer aldı. Küresel ve yerel piyasalardaki dalgalanmalara rağmen bu şirketler endeksin üzerinde bir performans sergiledi. Kumar Gaurav'ın aktardığı verilere göre sağlık ve kimya sektörlerindeki bazı hisseler haftayı kazançla kapattı.
 
-Choice Broking yönetici direktörü Sumeet Bagadia, Hindistan borsa endekslerindeki keskin yükselişin ardından piyasa eğiliminin iyileştiğini ifade etti. Nifty 50 endeksi haftayı artışla tamamlarken piyasalarda direnç seviyeleri de aşıldı. Sumeet Bagadia, endeks için belirli destek ve direnç seviyelerine dikkat çekerken, yatırımcıların bu bölgeleri yakından takip etmesi gerektiğini belirtti. Artan volatilite ile birlikte piyasadeki hareketlilik devam ediyor.
+Choice Broking yönetici direktörü Sumeet Bagadia, Hindistan borsa endekslerindeki keskin yükselişin ardından piyasa eğiliminin iyileştiğini ifade etti. Nifty 50 endeksi haftayı artışla tamamlarken piyasalarda direnç seviyeleri de aşıldı. Sumeet Bagadia, endeks için belirli destek ve direnç seviyelerine dikkat çekerken, yatırımcıların bu bölgeleri yakından takip etmesi gerektiğini belirtti. Artan volatilite ile birlikte piyasadaki hareketlilik devam ediyor.

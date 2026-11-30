@@ -32,7 +32,7 @@ coverSitede: false
 
 ### Kapasite artışı için büyük yatırım
 
-Amsterdam merkezli yapay zekâ bulut altyapı sağlayıcısı Nebius, 2027 yılına yönelik sermaye harcaması planlarını kamuoyuyla paylaştı. Şirket, 12 Kasım 2026 tarihinde yayımlanan 2026 yılı üçüncü çeyrek hissedar mektubunda, 2027 yılı için 40 milyar dolar ile 45 milyar dolar arasında sermaye harcaması öngördüğünü duyurdu. Nasdaq borsasında NBIS koduyla işlem gören şirket, bu yatırımın temel amacının kapasiteyi 1 gigawattın üzerinde artırmak olduğunu belirtti. Söz konusu bütçe, henüz kârlılık aşamasına ulaşmamış bir şirket için oldukça yüksek bir seviyeyi temsil ediyor.
+Amsterdam merkezli yapay zekâ bulut altyapı sağlayıcısı Nebius, 2027 yılına yönelik sermaye harcaması planlarını kamuoyuyla paylaştı. Şirket, 12 Kasım 2026 tarihinde yayımlanan 2026 yılı üçüncü çeyrek hissedar mektubunda, 2027 yılı için 40 milyar dolar ile 45 milyar dolar arasında sermaye harcaması öngördüğünü duyurdu. Nasdaq borsasında NBIS koduyla işlem gören şirket, bu yatırımın temel amacının kapasiteyi 1 gigavatın üzerinde artırmak olduğunu belirtti. Söz konusu bütçe, henüz kârlılık aşamasına ulaşmamış bir şirket için oldukça yüksek bir seviyeyi temsil ediyor.
 
 ### Yatırım tahminlerinde güncelleme
 

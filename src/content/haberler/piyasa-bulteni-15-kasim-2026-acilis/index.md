@@ -33,7 +33,7 @@ coverAlt: "Piyasa bülteninin öne çıkan başlıkları"
 - **Kömür Fiyatlarında Yükseliş:** Orta Doğu'daki jeopolitik gerginliklerin etkisiyle enerji piyasalarının güçlenmesi sonucunda kömür fiyatları ton başına yaklaşık 145 dolara yükseldi.
 - **ABD Hükümetinin Kripto Varlıkları:** ABD hükümeti, zincir üstü analitik platformlarının verilerine göre yaklaşık 20,28 milyar dolar değerinde 306.790 BTC ve 17.430 ETH tutuyor.
 - **Bitcoin Düşüşü ve Fon Çıkışları:** Bitcoin'in 67.000 dolara gerilemesi 57 milyar dolarlık maliyet tabanı kümesini test ederken, ABD spot Bitcoin ETF'leri beş oturumda 1,06 milyar dolar kaybetti.
-- **Tokenlaştırılmış Hisse Hacmi:** Base platformunda Coinbase tarafından çıkarılan tokenlaştırılmış hisse senetleri, haftalık yaklaşık 850 milyon dolarlık merkeziyetsiz bors işlem hacmine ulaştı.
+- **Tokenlaştırılmış Hisse Hacmi:** Base platformunda Coinbase tarafından çıkarılan tokenlaştırılmış hisse senetleri, haftalık yaklaşık 850 milyon dolarlık merkeziyetsiz borsa işlem hacmine ulaştı.
 
 ## Göstergeler
 

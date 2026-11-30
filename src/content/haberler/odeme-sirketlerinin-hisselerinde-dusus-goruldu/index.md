@@ -20,7 +20,7 @@ why_matters: "UPI ödemelerinde yapılması planlanan ücret düzenlemesinin ert
 key_points:
   - "Pine Labs, Paytm ve One MobiKwik hisseleri yüzde 9'a varan oranlarda düştü."
   - "Önerilen MDR ücreti 2.000 rupi üzerindeki UPI ödemeleri için planlanmıştı."
-  - "Jefferies, düzenlemenin 5.000 ila 10.000 kroor gelir havuzu açabileceğini tahmin etmişti."
+  - "Jefferies, düzenlemenin 5.000 ila 10.000 crore gelir havuzu açabileceğini tahmin etmişti."
 cover: kapak.png
 coverAlt: "Hisselerdeki düşüş %9"
 coverSitede: false
@@ -32,4 +32,4 @@ Geçtiğimiz ay hükümet, 15 Ekim tarihinde yürürlüğe girmesi planlanan ve 
 
 Uygulamadaki olası bir gecikme, ödeme firmalarına sistemlerini güncellemek, perakendecilerin tatil sezonundaki operasyonel zorluklarıyla başa çıkmak ve müşterilere ek maliyetler yansıtmamaktan kaçınmak için daha fazla zaman tanıyacak. Öte yandan Jefferies, Bernstein ve Citi gibi küresel aracı kurumlar, söz konusu düzenlemenin sektör için milyarlarca rupilik gelir havuzu oluşturabileceğini tahmin ediyor.
 
-Küresel aracı kurum Jefferies, daha önce MDR hamlesinin Paytm ve Pine Labs dahil büyük ödeme platformları için 5.000 ila 10.000 kroor arasında bir gelir havuzu açabileceğini tahmin etmişti. Bernstein ise tüm ödemeler ekosistemi için 22.000 kroora varan bir gelir havuzu yaratılabileceğini öngörmüştü. Citi ise tüm katılımcılar için yıllık 16.000 ila 17.000 kroor civarında bir gelir fırsatı öngörmüştü.
+Küresel aracı kurum Jefferies, daha önce MDR hamlesinin Paytm ve Pine Labs dahil büyük ödeme platformları için 5.000 ila 10.000 crore arasında bir gelir havuzu açabileceğini tahmin etmişti. Bernstein ise tüm ödemeler ekosistemi için 22.000 crore'a varan bir gelir havuzu yaratılabileceğini öngörmüştü. Citi ise tüm katılımcılar için yıllık 16.000 ila 17.000 crore civarında bir gelir fırsatı öngörmüştü.

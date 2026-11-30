@@ -1,6 +1,6 @@
 ---
-title: "Marston's 100'den fazla pubı yenileyecek"
-description: "İngiltere merkezli pub grubu Marston's, artan kâr açıklamasının ardından 100'den fazla pubını spor odaklı mekânlara dönüştürmek için yatırım yapacağını duyurdu. Şirketin vergi öncesi kârı yüzde 18,4 artarak 85,4 milyon sterline yükseldi."
+title: "Marston's 100'den fazla pub'ı yenileyecek"
+description: "İngiltere merkezli pub grubu Marston's, artan kâr açıklamasının ardından 100'den fazla pub'ını spor odaklı mekânlara dönüştürmek için yatırım yapacağını duyurdu. Şirketin vergi öncesi kârı yüzde 18,4 artarak 85,4 milyon sterline yükseldi."
 date: 2026-11-24T12:27:36.000Z
 category: "ekonomi"
 tur: "haber"
@@ -20,13 +20,13 @@ why_matters: "Şirketin kârındaki artışa rağmen gelirlerinin düşmesi ve s
 key_points:
   - "Vergi öncesi kâr yüzde 18,4 artarak 85,4 milyon sterline ulaştı."
   - "Gelirler yüzde 1,6 düşüşle 883,4 milyon sterline geriledi."
-  - "Şirket, 100'den fazla pubı spor odaklı mekâna dönüştürmeyi planlıyor."
+  - "Şirket, 100'den fazla pub'ı spor odaklı mekâna dönüştürmeyi planlıyor."
 cover: kapak.png
 coverAlt: "Vergi öncesi kâr artışı %18,4"
 coverSitede: false
 ---
 
-İngiltere genelinde 1.300'den fazla pub işleten Marston's, kârlarındaki artışın ardından yeni bir yatırım planı açıkladı. Şirket, 100'den fazla pubını spor odaklı mekânlara dönüştürmek için çalışmalara devam edeceğini bildirdi. Bu gelişme, grubun yıl genelinde satışlarında hafif bir düşüş yaşamasıyla aynı döneme denk geldi.
+İngiltere genelinde 1.300'den fazla pub işleten Marston's, kârlarındaki artışın ardından yeni bir yatırım planı açıkladı. Şirket, 100'den fazla pub'ını spor odaklı mekânlara dönüştürmek için çalışmalara devam edeceğini bildirdi. Bu gelişme, grubun yıl genelinde satışlarında hafif bir düşüş yaşamasıyla aynı döneme denk geldi.
 
 Şirketin açıklamasına göre, 26 Eylül ile sona eren yılda gelirler yüzde 1,6 azalarak 883,4 milyon sterline geriledi. Wolverhampton merkezli şirket, gelirlerdeki bu düşüşün, özellikle yılın ilk yarısında dönüşüm projeleri nedeniyle geçici olarak kapatılan tesislerden ve küçük sayıdaki pub elden çıkarmalarından kaynaklandığını belirtti. Buna karşın, vergi öncesi kâr aynı dönemde yüzde 18,4 artışla 85,4 milyon sterline ulaştı. Şirketin üst yöneticisi Justin Platt, başarılı bir sonuç dönemi geride bıraktıklarını ifade ederek kârın üçüncü yıl üst üste yükseldiğini, nakit akışının güçlü olduğunu ve marjların iyileştiğini belirtti.
 

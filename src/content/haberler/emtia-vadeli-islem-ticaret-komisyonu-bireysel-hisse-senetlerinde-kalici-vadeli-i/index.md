@@ -23,7 +23,7 @@ coverAlt: "Küresel · Emtia Vadeli İşlem Ticaret Komisyonu bireysel hisse sen
 coverSitede: false
 ---
 
-Amerika Birleşik Devletleri türev piyasalar düzenleyicisi, bireysel hisse senetleri üzerinde kalıcı vadeli işlem sözleşmelerinin önünü açarak kripto dünyasının en popüler işlem araçlarından birini geleneksel hisse senedi piyasalarına taşıdı. Emtia Vadeli İşlem Ticaret Komisyonu Salı günü yaptığı açıklamada, "equity perpetual futures" yani bireysel hiszelere bağlı kalıcı sözleşmelerin Emtia Vadeli İşlem Ticaret Komisyonu kayıtlı borsalarda işlem görmeye başlayabileceğini duyurdu.
+Amerika Birleşik Devletleri türev piyasalar düzenleyicisi, bireysel hisse senetleri üzerinde kalıcı vadeli işlem sözleşmelerinin önünü açarak kripto dünyasının en popüler işlem araçlarından birini geleneksel hisse senedi piyasalarına taşıdı. Emtia Vadeli İşlem Ticaret Komisyonu Salı günü yaptığı açıklamada, "equity perpetual futures" yani bireysel hisselere bağlı kalıcı sözleşmelerin Emtia Vadeli İşlem Ticaret Komisyonu kayıtlı borsalarda işlem görmeye başlayabileceğini duyurdu.
 
 Kripto piyasalarında uzun süredir kullanılan kalıcı vadeli işlemler, bir varlığın fiyatını takip eden ancak vade sonu bulunmayan türev araçlar olarak biliniyor. Bu sözleşmeler, yatırımcılara teminat ve fonlama gerekliliklerini karşıladıkları sürece kaldıraçlı pozisyonları süresiz olarak tutma imkanı tanıyor. Şimdiye kadar ABD'li yatırımcılar için büyük ölçüde erişilemeyen bu ürünler, yeni düzenlemeyle birlikte yasal bir çerçeve kazandı.
 

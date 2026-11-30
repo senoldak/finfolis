@@ -26,7 +26,7 @@ cover: kapak.png
 coverAlt: "Microsoft hissesi son altı ay günlük kapanış grafiği: altı ayda +%24,2, son kapanış $523,88"
 ---
 
-Microsoft 365 hizmetleri, 12 Kasım 2026 tarihinde başlayan ve iki gün süren geniş çaplı bir kesintiyle karşı karşıya kaldı. Outlook, Teams ve Copilot gibi iş dünyasının temel iletişim ve verimlilik araçlarına erişim, 70'ten fazla ülkede kesintiye uğradı. Kesintinin etkisi, devlet kurumlarından havayollarına, bankalardan sağlık hizmeti sağlayıcılarına kadar geniş bir yelpazeye yayıldı. Birleşik Krallık'taki Ulusal Sağlık Servisi (NHS) gibi kuruluşlar da bu durumdan etkilendi.
+Microsoft 365 hizmetleri, 12 Kasım 2026 tarihinde başlayan ve iki gün süren geniş çaplı bir kesintiyle karşı karşıya kaldı. Outlook, Teams ve Copilot gibi iş dünyasının temel iletişim ve verimlilik araçlarına erişim, 70'ten fazla ülkede kesintiye uğradı. Kesintinin etkisi, devlet kurumlarından hava yollarına, bankalardan sağlık hizmeti sağlayıcılarına kadar geniş bir yelpazeye yayıldı. Birleşik Krallık'taki Ulusal Sağlık Servisi (NHS) gibi kuruluşlar da bu durumdan etkilendi.
 
 Microsoft, yaşanan sorunun kaynağını bir ağ kapasitesi yükseltme çalışması sırasında meydana gelen teknik bir hata olarak açıkladı. Şirket, daha sonra yapılan ağ değişikliklerinin mevcut sorunu daha da derinleştirdiğini belirtti. Microsoft, kesintinin bir siber saldırı olmadığını veya yapay zekâ ajanlarıyla bağlantılı bir durumdan kaynaklanmadığını ifade etti. Hizmetlerin yeniden işler hale getirilmesi sürecinde şirket, kademeli bir yaklaşım benimseyerek her aşamada sistem istikrarını kontrol etti.
 

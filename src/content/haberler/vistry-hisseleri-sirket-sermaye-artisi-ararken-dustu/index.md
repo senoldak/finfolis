@@ -1,6 +1,6 @@
 ---
 title: "Vistry hisseleri şirket sermaye artışı ararken düştü"
-description: "Vistry Group, finansini güçlendirmek için hissedarlarından 500 milyon sterlin sermaye artışı arayacağını açıklamasının ardından hisseleri sert düştü. Şirket, kötüleşen konut piyasası nedeniyle daha büyük bir yıllık zarar ve artan borç bekliyor."
+description: "Vistry Group, finansmanını güçlendirmek için hissedarlarından 500 milyon sterlin sermaye artışı arayacağını açıklamasının ardından hisseleri sert düştü. Şirket, kötüleşen konut piyasası nedeniyle daha büyük bir yıllık zarar ve artan borç bekliyor."
 date: 2026-11-30T10:28:31.000Z
 category: "ekonomi"
 tur: "haber"

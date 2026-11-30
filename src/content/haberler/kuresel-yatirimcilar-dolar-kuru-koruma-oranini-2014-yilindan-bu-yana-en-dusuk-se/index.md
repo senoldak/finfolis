@@ -26,7 +26,7 @@ cover: kapak.png
 coverAlt: "Dolar/TL son altı ay günlük kapanış grafiği: altı ayda +%10,6, son kapanış 49,9658 TL"
 ---
 
-Küresel yatırımcılar, Amerika Birleşik Devletleri hisse senetleri ve tahvillerinde dolar düşüşüne karşı koruma önlemlerini 2014 yılından bu yana görülen en düşük seviyeye çekti. State Street Corporation verilerine göre, Federal Reserve'ün beklenen para politikası sıkılaşması bu koruma maliyetini artırıyor. Fed bu hafta faiz oranlarını değiştirmezken, yatırımcılar merkez bankasının aralık ayında veya 2027 yılında faiz artırabileceğini öngörüyor. Bu beklentiler, Başkan Kevin Warsh'ın güçlü ekonomiye dikkat çekip kalıcı enflasyon konusunda uyarıda bulunduğu bu hafteki basın toplantısıyla destek buldu.
+Küresel yatırımcılar, Amerika Birleşik Devletleri hisse senetleri ve tahvillerinde dolar düşüşüne karşı koruma önlemlerini 2014 yılından bu yana görülen en düşük seviyeye çekti. State Street Corporation verilerine göre, Federal Reserve'ün beklenen para politikası sıkılaşması bu koruma maliyetini artırıyor. Fed bu hafta faiz oranlarını değiştirmezken, yatırımcılar merkez bankasının aralık ayında veya 2027 yılında faiz artırabileceğini öngörüyor. Bu beklentiler, Başkan Kevin Warsh'ın güçlü ekonomiye dikkat çekip kalıcı enflasyon konusunda uyarıda bulunduğu bu haftaki basın toplantısıyla destek buldu.
 
 Artan Amerika Birleşik Devletleri faiz oranları beklentisi doları desteklerken, para birimi üst üste ikinci ay kazanç yolunda ilerliyor ve bu durum yeşil bilikteki kayıplara karşı koruma iştahını da azaltıyor. Banka verilerine göre, yılın başlarında İran savaşının patlak vermesinin ardından yüzde 60'ın üzerinde olan koruma oranı, ekim ayında yüzde 44,5 seviyesine kadar düştü.
 

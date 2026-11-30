@@ -1,6 +1,6 @@
 ---
-title: "Spirit of Tasmania yakit ek ucreti aciklamalari yaniltici bulundu"
-description: "Tasmanianın denetçi geneline göre feribot işletmecisi TT-Lineın uyguladığı yakıt ek ücreti açıklamaları yanıltıcıydı. Şirket, 2025-26 mali yılında deniz yakıtı ve yağı için 59,7 milyon dolar harcama yaptı."
+title: "Spirit of Tasmania yakıt ek ücreti açıklamaları yanıltıcı bulundu"
+description: "Tasmania'nın denetçi geneline göre feribot işletmecisi TT-Line'ın uyguladığı yakıt ek ücreti açıklamaları yanıltıcıydı. Şirket, 2025-26 mali yılında deniz yakıtı ve yağı için 59,7 milyon dolar harcama yaptı."
 date: 2026-11-26T02:49:20.000Z
 category: "ekonomi"
 tur: "haber"
@@ -16,17 +16,17 @@ rakamlar:
     deger: "74,9 milyon dolar"
   - etiket: "Düşüş Oranı"
     deger: "yüzde 20"
-why_matters: "Feribot isletmecisinin yakit ek ucreti gerekceleri ile denetci genelinin mali rapor bulgulari arasindaki uyumsuzluk sirket raporlamalarinda seffaflik tartismalarina yol aciyor."
+why_matters: "Feribot işletmecisinin yakıt ek ücreti gerekçeleri ile denetçi genelinin mali rapor bulguları arasındaki uyumsuzluk şirket raporlamalarında şeffaflık tartışmalarına yol açıyor."
 key_points:
-  - "TT-Line biletlere yüzde 15 yakit ek ucreti uyguladi"
-  - "Deniz yakiti harcamasi 59,7 milyon dolara geriledi"
-  - "Sirket yakit maliyetlerinin yüzde 80 arttigini belirtti"
+  - "TT-Line biletlere yüzde 15 yakıt ek ücreti uyguladı"
+  - "Deniz yakıtı harcaması 59,7 milyon dolara geriledi"
+  - "Şirket yakıt maliyetlerinin yüzde 80 arttığını belirtti"
 cover: kapak.png
 coverAlt: "Ek Ücret %15"
 coverSitede: false
 ---
 
-Spirit of Tasmania feribotlarinin isletmecisi TT-Line, mart ayinin sonundan agustos ayinin sonuna kadar bilet fiyatlarina yüzde 15 oraninda yakit ek ucreti uyguladi. Sirket bu adimi Orta Dogu'daki catismalar nedeniyle yüzde 80 oraninda artan yakit maliyetlerini karsilamak amaciyla attigini belirtmisti. Ancak Tasmania denetci geneli Martin Thompson, parlamento komitesinde yaptığı aciklamada, sirketin yakıt icin aslinda daha az harcama yaptigini ve bu nedenle yapilan aciklamalarin okuyanlari yanıltmaya muhtemel oldugunu ifade etti.
+Spirit of Tasmania feribotlarının işletmecisi TT-Line, mart ayının sonundan ağustos ayının sonuna kadar bilet fiyatlarına yüzde 15 oranında yakıt ek ücreti uyguladı. Şirket bu adımı Orta Doğu'daki çatışmalar nedeniyle yüzde 80 oranında artan yakıt maliyetlerini karşılamak amacıyla attığını belirtmişti. Ancak Tasmania denetçi geneli Martin Thompson, parlamento komitesinde yaptığı açıklamada, şirketin yakıt için aslında daha az harcama yaptığını ve bu nedenle yapılan açıklamaların okuyanları yanıltmaya muhtemel olduğunu ifade etti.
 
 Denetçi geneli raporuna göre, şirket yakıt riskini yakıt koruma anlaşmaları sayesinde büyük ölçüde ortadan kaldırdı. 2025-26 mali yılında deniz yakıtı ve yağı için yapılan 59,7 milyon dolarlık harcama, İran-ABD çatışmasının başlamasından önceki 2024-25 mali yılında benzer hacimde yakıt için harcanan 74,9 milyon dolara göre yüzde 20 daha düşük gerçekleşti. Martin Thompson, şirketin yakıt fiyatlarındaki artışlardan acil ve önemli bir etkiyle karşı karşıya olduğu durumunun hiçbir zaman söz konusu olmadığını vurguladı.
 
