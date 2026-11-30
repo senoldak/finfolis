@@ -3170,22 +3170,18 @@
     "alinma": "2026-11-02T13:59:50.416Z"
   },
   "rezerv": {
-    "tarih": "2026-11-26",
-    "netDovizPozisyonu": 10.58,
-    "degisimGunluk": 1.06,
+    "tarih": "2026-11-27",
+    "netDovizPozisyonu": 14.26,
+    "degisimGunluk": 3.68,
     "kalemler": {
-      "disVarliklarUSD": 140.09,
-      "dovizYukumlulukleriUSD": 122.2,
-      "netUluslararasiRezervUSD": 17.89,
+      "disVarliklarUSD": 139.19,
+      "dovizYukumlulukleriUSD": 117.53,
+      "netUluslararasiRezervUSD": 21.67,
       "swapStokuUSD": 0,
-      "hazineDoviziUSD": 7.32,
-      "netPozisyonUSD": 10.58
+      "hazineDoviziUSD": 7.41,
+      "netPozisyonUSD": 14.26
     },
     "gecmis": [
-      {
-        "tarih": "2026-07-23",
-        "deger": 43.55
-      },
       {
         "tarih": "2026-07-24",
         "deger": 40.99
@@ -3541,13 +3537,17 @@
       {
         "tarih": "2026-11-26",
         "deger": 10.58
+      },
+      {
+        "tarih": "2026-11-27",
+        "deger": 14.26
       }
     ],
     "kaynak": {
       "ad": "TCMB Analitik Bilanço (EVDS)",
       "url": "https://evds3.tcmb.gov.tr/"
     },
-    "alinma": "2026-11-27T11:59:15.470Z"
+    "alinma": "2026-11-30T11:53:46.448Z"
   },
   "piyasaFaizleri": {
     "kaynak": {
@@ -47905,16 +47905,28 @@
         "yil": 2026,
         "ay": 9,
         "toplam": 27601842700,
-        "haneMevduat": 6814852080,
+        "haneMevduat": 6814852249,
         "haneKalkinma": 27140099,
         "haneKatilim": 208769556,
-        "sirketMevduat": 15061511491,
+        "sirketMevduat": 15061511322,
         "sirketKalkinma": 1725642748,
         "sirketKatilim": 1878260776,
         "toplamYillik": 35.5922338
+      },
+      {
+        "yil": 2026,
+        "ay": 10,
+        "toplam": 27875052809,
+        "haneMevduat": 6848691003,
+        "haneKalkinma": 28088116,
+        "haneKatilim": 208349161,
+        "sirketMevduat": 15221629410,
+        "sirketKalkinma": 1733617860,
+        "sirketKatilim": 1882211048,
+        "toplamYillik": 34.70212966
       }
     ],
-    "alinma": "2026-10-30T11:59:07.192Z"
+    "alinma": "2026-11-30T11:53:46.448Z"
   },
   "buyume": {
     "kaynak": {
@@ -102603,40 +102615,40 @@
       },
       {
         "tarih": "2026-11-27",
-        "aktif": 11595050009,
-        "disVarlik": 7082191724,
-        "icVarlik": 5152590134,
-        "hazine": 561866757,
-        "bankaKredi": 1308240291,
-        "degerleme": -639731850,
-        "dovizYuk": 6177728080,
-        "mbParasi": 5417321929,
-        "rezervPara": 4943123222,
-        "emisyon": 982823430,
+        "aktif": 11474757304,
+        "disVarlik": 7041323061,
+        "icVarlik": 5144986207,
+        "hazine": 562920382,
+        "bankaKredi": 1300688674,
+        "degerleme": -711551964,
+        "dovizYuk": 5945349776,
+        "mbParasi": 5529407528,
+        "rezervPara": 5044185347,
+        "emisyon": 996398278,
         "zorunlu": 1024494722,
-        "serbest": 2927160739,
-        "api": -137870470,
-        "kamuMevduat": 612069176
+        "serbest": 3014663750,
+        "api": -142869760,
+        "kamuMevduat": 628091941
       }
     ],
     "son": {
-      "tarih": "2026-11-26",
-      "aktif": 11595050009,
-      "disVarlik": 7082191724,
-      "icVarlik": 5152590134,
-      "hazine": 561866757,
-      "bankaKredi": 1308240291,
-      "degerleme": -639731850,
-      "dovizYuk": 6177728080,
-      "mbParasi": 5417321929,
-      "rezervPara": 4943123222,
-      "emisyon": 982823430,
+      "tarih": "2026-11-27",
+      "aktif": 11474757304,
+      "disVarlik": 7041323061,
+      "icVarlik": 5144986207,
+      "hazine": 562920382,
+      "bankaKredi": 1300688674,
+      "degerleme": -711551964,
+      "dovizYuk": 5945349776,
+      "mbParasi": 5529407528,
+      "rezervPara": 5044185347,
+      "emisyon": 996398278,
       "zorunlu": 1024494722,
-      "serbest": 2927160739,
-      "api": -137870470,
-      "kamuMevduat": 612069176
+      "serbest": 3014663750,
+      "api": -142869760,
+      "kamuMevduat": 628091941
     },
-    "alinma": "2026-11-27T11:59:15.470Z"
+    "alinma": "2026-11-30T11:53:46.448Z"
   },
   "faizAyrinti": {
     "kaynak": {
