@@ -142007,125 +142007,135 @@
         "eftTutar": 49475536069879.96,
         "buyukAdet": 301637,
         "buyukTutar": 133307641408271.4
+      },
+      {
+        "yil": 2026,
+        "ay": 11,
+        "fastAdet": 483495036,
+        "fastTutar": 6968778994291.21,
+        "eftAdet": 37863672,
+        "eftTutar": 50594725447014.63,
+        "buyukAdet": 306731,
+        "buyukTutar": 129764615394049.81
       }
     ],
     "fastAmac": {
       "yil": 2026,
-      "ay": 10,
+      "ay": 11,
       "amaclar": [
         {
           "ad": "Konut kirası",
-          "adet": 2116083,
-          "tutar": 48175415584.89
+          "adet": 1994940,
+          "tutar": 46570659602.09
         },
         {
           "ad": "İş yeri kirası",
-          "adet": 636562,
-          "tutar": 19928679187.87
+          "adet": 593538,
+          "tutar": 19547345735.54
         },
         {
           "ad": "Diğer kira",
-          "adet": 1582695,
-          "tutar": 11174661157.83
+          "adet": 1648964,
+          "tutar": 10333918088.8
         },
         {
           "ad": "E-ticaret",
-          "adet": 302265,
-          "tutar": 5519733408.22
+          "adet": 280889,
+          "tutar": 5024872512.45
         },
         {
           "ad": "Çalışan ödemesi (maaş vb.)",
-          "adet": 1821139,
-          "tutar": 43548820266.85
+          "adet": 1653968,
+          "tutar": 39286212642.54
         },
         {
           "ad": "Ticari ödeme",
-          "adet": 20286330,
-          "tutar": 861578358374.52
+          "adet": 18370634,
+          "tutar": 787206817815.72
         },
         {
           "ad": "Bireysel ödeme",
-          "adet": 490454968,
-          "tutar": 5327199049128.9
+          "adet": 452133720,
+          "tutar": 4889255946926.15
         },
         {
           "ad": "Yatırım",
-          "adet": 547077,
-          "tutar": 11181880541.71
+          "adet": 494373,
+          "tutar": 10047875454.33
         },
         {
           "ad": "Finansal işlemler",
-          "adet": 987841,
-          "tutar": 39027294902.87
+          "adet": 883855,
+          "tutar": 36809035430.47
         },
         {
           "ad": "Eğitim",
-          "adet": 714936,
-          "tutar": 7243013861.07
+          "adet": 653747,
+          "tutar": 6463776914
         },
         {
           "ad": "Aidat",
-          "adet": 2445780,
-          "tutar": 11844526218.66
+          "adet": 2298455,
+          "tutar": 11219855018.99
         },
         {
           "ad": "Gayrimenkul alımı",
-          "adet": 23761,
-          "tutar": 1150458088.11
+          "adet": 22264,
+          "tutar": 1082398365.19
         },
         {
           "ad": "Motorlu taşıt alımı",
-          "adet": 126664,
-          "tutar": 35650967129.57
+          "adet": 114230,
+          "tutar": 31479331083.42
         },
         {
           "ad": "Borç verme / borç ödeme",
-          "adet": 826333,
-          "tutar": 18462835984.22
+          "adet": 779784,
+          "tutar": 17394322183.37
         },
         {
           "ad": "Hediye, bağış, yardım",
-          "adet": 238909,
-          "tutar": 1833510927.34
+          "adet": 234769,
+          "tutar": 1741779508.3
         },
         {
           "ad": "Vergi, resim, harç",
-          "adet": 40388,
-          "tutar": 896687556.88
+          "adet": 48545,
+          "tutar": 1084330615.54
         },
         {
           "ad": "Tazminat, sigorta",
-          "adet": 14005,
-          "tutar": 367360554.12
+          "adet": 12772,
+          "tutar": 350200017.57
         },
         {
           "ad": "Avukatlık, danışmanlık, müşavirlik",
-          "adet": 41126,
-          "tutar": 856529222.13
+          "adet": 38838,
+          "tutar": 814484741.43
         },
         {
           "ad": "Sağlık",
-          "adet": 36545,
-          "tutar": 581443273.28
+          "adet": 34731,
+          "tutar": 508922868.46
         },
         {
           "ad": "Kripto, dijital varlık",
-          "adet": 407590,
-          "tutar": 7471258607.15
+          "adet": 352094,
+          "tutar": 6707682886.1
         },
         {
           "ad": "Şans oyunları, bahis",
-          "adet": 708750,
-          "tutar": 1813957165.51
+          "adet": 665486,
+          "tutar": 1406051204.58
         },
         {
           "ad": "Eğlence, sosyal medya",
-          "adet": 62209,
-          "tutar": 406195611.53
+          "adet": 58923,
+          "tutar": 368401329.59
         }
       ]
     },
-    "alinma": "2026-11-02T17:59:19.226Z"
+    "alinma": "2026-11-30T17:53:41.195Z"
   },
   "turizm": {
     "kaynak": {
