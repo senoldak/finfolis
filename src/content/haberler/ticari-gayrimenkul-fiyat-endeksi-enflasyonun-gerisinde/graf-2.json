@@ -1,0 +1,42 @@
+{
+ "tittel": "Ankara ve İstanbul'da fiyatlar enflasyondan hızlı arttı, İzmir'de geride kaldı",
+ "under": "Yıllık nominal değişim, yüzde; TÜFE çeyrek ortalamasının yıllık değişimiyle",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Yıllık değişim",
+   "punkter": [
+    {
+     "x": "Ankara",
+     "y": 35.3
+    },
+    {
+     "x": "İstanbul",
+     "y": 32
+    },
+    {
+     "x": "İzmir",
+     "y": 29.2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Ankara"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 31,
+   "tekst": "TÜFE: %31,0"
+  }
+ ]
+}

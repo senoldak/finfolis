@@ -1,0 +1,38 @@
+{
+ "tittel": "Enflasyondan arındırınca uzun dönemdeki artış çok daha küçük kalıyor",
+ "under": "Ticari Gayrimenkul Fiyat Endeksi; reel değer TÜFE çeyrek ortalamasıyla başlangıç fiyatlarına çevrildi",
+ "enhet": "Ticari Gayrimenkul Fiyat Endeksi; reel değer TÜFE çeyrek ortalamasıyla başlangıç fiyatlarına çevrildi",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "helning",
+ "serier": [
+  {
+   "navn": "Nominal",
+   "punkter": [
+    {
+     "x": "2. çey. 2015",
+     "y": 10.1
+    },
+    {
+     "x": "3. çey. 2026",
+     "y": 267.64
+    }
+   ]
+  },
+  {
+   "navn": "Reel",
+   "punkter": [
+    {
+     "x": "2. çey. 2015",
+     "y": 10.1
+    },
+    {
+     "x": "3. çey. 2026",
+     "y": 16.2161
+    }
+   ]
+  }
+ ]
+}
