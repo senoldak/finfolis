@@ -1,0 +1,97 @@
+{
+ "tittel": "Azami akdi faiz referans oranın üstünde kalarak onunla birlikte yükseldi",
+ "under": "Aylık, yüzde; dilimli dönemde dönem borcu en alt dilimdeki kartlar",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Referans oran",
+   "punkter": [
+    {
+     "x": "Kas 2020",
+     "y": 0.91
+    },
+    {
+     "x": "Kas 2021",
+     "y": 1.43
+    },
+    {
+     "x": "Kas 2022",
+     "y": 0.95
+    },
+    {
+     "x": "Kas 2023",
+     "y": 3.11
+    },
+    {
+     "x": "Nis 2024",
+     "y": 3.11
+    },
+    {
+     "x": "Kas 2024",
+     "y": 3.11
+    },
+    {
+     "x": "Kas 2025",
+     "y": 3.11
+    },
+    {
+     "x": "Oca 2026",
+     "y": 3.11
+    },
+    {
+     "x": "Ara 2026",
+     "y": 2.94
+    }
+   ]
+  },
+  {
+   "navn": "Azami akdi faiz",
+   "punkter": [
+    {
+     "x": "Kas 2020",
+     "y": 1.46
+    },
+    {
+     "x": "Kas 2021",
+     "y": 1.98
+    },
+    {
+     "x": "Kas 2022",
+     "y": 1.5
+    },
+    {
+     "x": "Kas 2023",
+     "y": 3.66
+    },
+    {
+     "x": "Nis 2024",
+     "y": 4.25
+    },
+    {
+     "x": "Kas 2024",
+     "y": 3.5
+    },
+    {
+     "x": "Kas 2025",
+     "y": 3.5
+    },
+    {
+     "x": "Oca 2026",
+     "y": 3.25
+    },
+    {
+     "x": "Ara 2026",
+     "y": 3.08
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "trapp": true
+ }
+}

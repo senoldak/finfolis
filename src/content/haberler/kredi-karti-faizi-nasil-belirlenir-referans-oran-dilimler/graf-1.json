@@ -1,0 +1,35 @@
+{
+ "tittel": "En alt dilimde gecikme faizi tavanı referans oranın iki basamak üstünde",
+ "under": "Aylık, yüzde; dönem borcu en alt dilimdeki kartlar, Aralık tablosu",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Aralık tablosu",
+   "punkter": [
+    {
+     "x": "Referans oran",
+     "y": 2.94
+    },
+    {
+     "x": "Azami akdi faiz",
+     "y": 3.08
+    },
+    {
+     "x": "Azami gecikme faizi",
+     "y": 3.38
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Azami gecikme faizi"
+  ]
+ }
+}
