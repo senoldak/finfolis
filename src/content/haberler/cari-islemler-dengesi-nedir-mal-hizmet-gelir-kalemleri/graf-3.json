@@ -1,0 +1,31 @@
+{
+ "tittel": "Son on iki aydaki cari açık bir önceki on iki aydan büyük",
+ "under": "On iki aylık cari işlemler dengesi toplamı, ABD doları, milyar dolar",
+ "enhet": "milyar dolar",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "On iki aylık toplam",
+   "punkter": [
+    {
+     "x": "Önceki on iki ay",
+     "y": -25.847
+    },
+    {
+     "x": "Son on iki ay",
+     "y": -39.15
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Son on iki ay"
+  ]
+ }
+}
