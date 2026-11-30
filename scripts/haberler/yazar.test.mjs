@@ -68,3 +68,19 @@ test('yazarIstemi başlık kuralı: aranan kelimeyle başlar, iki noktalı ve so
   assert.match(istem, /İki noktalı başlangıç kullanma/);
   assert.match(istem, /soru cümlesi yazma/);
 });
+
+test('yazarIstemi spot ve gövde farklı iş görür: spot başlığı, gövdenin ilk paragrafı spotu tekrarlamaz', async () => {
+  const { yazarIstemi } = await import('./yazar.mjs');
+  const istem = yazarIstemi({ baslik: 'x', kaynakMetni: 'y', kaynaklar: [] });
+  const spot = istem.split('\n').find((s) => s.startsWith('- spot:'));
+  const govde = istem.split('\n').find((s) => s.startsWith('- govde:'));
+  assert.match(spot, /başlığın söylediğini tekrar etme/);
+  assert.match(govde, /spotta (?:geçen|yazan|söylenen)[^.]*(?:tekrar|yineleme)/i);
+  // Eski çakışma kalktı: spot "ne oldu" demez, gövdenin ilk paragrafı spotun işini üstlenmez.
+  assert.doesNotMatch(spot, /ne oldu/);
+  assert.doesNotMatch(govde, /\(1\) ne oldu;/);
+  // Gövde yapısı sürer: üç adım, uzunluk, ara başlık yok, kaynak sınırı.
+  assert.match(govde, /250-400 kelime, 3-5 kısa paragraf/);
+  assert.match(govde, /Ara başlık koyma/);
+  assert.match(govde, /Yalnızca KAYNAK'taki bilgileri kullan/);
+});

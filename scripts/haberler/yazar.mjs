@@ -76,8 +76,8 @@ ${KURALLAR}`;
 export function yazarIstemi(aday) {
   return `Aşağıdaki kaynaktan Türkçe bir haber yaz.
 - baslik: olanı doğru ve abartısız anlatan kısa başlık. Aranan kelimeyle başlar (kişi, kurum, gösterge ya da olay adı ilk kelime olur). İki noktalı başlangıç kullanma ("Kurum: …" değil); soru cümlesi yazma; "Yeni gelişme", "Dikkat çeken adım" gibi belirsiz başlık yazma. Yalnızca ilk kelime ve özel adlar büyük harfle başlar ("Amerikalıların borç ödemelerinde büyük artış"; "Amerikalıların Borç Ödemelerinde Büyük Artış" değil). Sonda nokta yok.
-- spot: en fazla 2 cümle; ne oldu ve ana rakam.
-- govde: Markdown, 250-400 kelime, 3-5 kısa paragraf. Sırayla: (1) ne oldu; (2) okur ve piyasalar için anlamı, kaynağın verdiği bağlam ve arka planla; (3) ana rakam, ait olduğu tarih ve açıklayan kurum ya da kişi. Yalnızca KAYNAK'taki bilgileri kullan: kaynak bu uzunluğa yetmiyorsa uydurma, tekrar ya da dolgu cümlesi yazma. Ara başlık koyma. Kaynak bağlantısı ekleme, otomatik eklenir.
+- spot: en fazla 2 cümle; başlığın söylediğini tekrar etme, onun üstüne ana rakamı ve ait olduğu dönemi ekle.
+- govde: Markdown, 250-400 kelime, 3-5 kısa paragraf. Sırayla: (1) olayın ayrıntısı: kim, ne zaman, hangi gösterge ya da kararda; spotta geçen cümleyi ya da yakın bir yeniden yazımını tekrar etme, spotun söylemediğinden başla; (2) okur ve piyasalar için anlamı, kaynağın verdiği bağlam ve arka planla; (3) ana rakamın ait olduğu tarih, karşılaştırma bilgisi (önceki dönem, beklenti) ve açıklayan kurum ya da kişi. Yalnızca KAYNAK'taki bilgileri kullan: kaynak bu uzunluğa yetmiyorsa uydurma, tekrar ya da dolgu cümlesi yazma. Ara başlık koyma. Kaynak bağlantısı ekleme, otomatik eklenir.
 - rakamlar: en fazla 4 öğe ({etiket, deger}); yalnızca kaynakta aynen geçen rakamlar, Türkçe biçimde. Emin değilsen boş bırak.
 - sirada: {tarih, olay}; yalnızca kaynakta bir sonraki gelişmenin tarihi açıkça varsa ("12 Kasım 2026" biçiminde). Yoksa alanı hiç ekleme.
 - tablo: {baslik, sutunlar, satirlar}; yalnızca kaynak birden çok öğeyi (ülke, şirket, gösterge, dönem) sayısal olarak karşılaştırıyorsa, en fazla 8 satır. Hücre sayıları kaynakta aynen geçmeli. Emin değilsen alanı ekleme.
