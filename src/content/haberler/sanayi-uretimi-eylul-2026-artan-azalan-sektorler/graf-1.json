@@ -1,0 +1,126 @@
+{
+ "tittel": "Elektronik ve diğer ulaşım araçlarında üretim en çok arttı, giyimde en çok azaldı",
+ "under": "İmalat alt sektörleri, takvim etkisinden arındırılmış, bir yıl önceki aynı aya göre yüzde değişim",
+ "enhet": "prosent",
+ "desimaler": 3,
+ "kilde": {
+  "navn": "TÜİK (TCMB EVDS)"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Yıllık değişim",
+   "punkter": [
+    {
+     "x": "Gıda ürünleri",
+     "y": 3.98771414
+    },
+    {
+     "x": "İçecekler",
+     "y": 1.4815694
+    },
+    {
+     "x": "Tütün ürünleri",
+     "y": 0.42597406
+    },
+    {
+     "x": "Tekstil ürünleri",
+     "y": 0.03117001
+    },
+    {
+     "x": "Giyim eşyası",
+     "y": -11.57691844
+    },
+    {
+     "x": "Deri ürünleri",
+     "y": 5.2805741
+    },
+    {
+     "x": "Ağaç ve mantar ürünleri",
+     "y": -9.25206362
+    },
+    {
+     "x": "Kâğıt ürünleri",
+     "y": 7.0339282
+    },
+    {
+     "x": "Basım ve kayıtlı medya",
+     "y": -1.28055155
+    },
+    {
+     "x": "Kok ve rafine petrol",
+     "y": 2.89538515
+    },
+    {
+     "x": "Kimyasallar",
+     "y": 3.35700723
+    },
+    {
+     "x": "Eczacılık ürünleri",
+     "y": 4.544895
+    },
+    {
+     "x": "Kauçuk ve plastik",
+     "y": 0.77722535
+    },
+    {
+     "x": "Metalik olmayan mineraller",
+     "y": -0.44428544
+    },
+    {
+     "x": "Ana metal sanayii",
+     "y": -0.71536493
+    },
+    {
+     "x": "Fabrikasyon metal",
+     "y": -8.36156728
+    },
+    {
+     "x": "Elektronik ve optik",
+     "y": 40.68325574
+    },
+    {
+     "x": "Elektrikli teçhizat",
+     "y": 4.80163641
+    },
+    {
+     "x": "Makine ve ekipman",
+     "y": -3.73719534
+    },
+    {
+     "x": "Motorlu kara taşıtları",
+     "y": 9.83966763
+    },
+    {
+     "x": "Diğer ulaşım araçları",
+     "y": 34.63601551
+    },
+    {
+     "x": "Mobilya",
+     "y": 1.78701704
+    },
+    {
+     "x": "Diğer imalatlar",
+     "y": 4.09888608
+    },
+    {
+     "x": "Kurulum ve onarım",
+     "y": -2.21086
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Elektronik ve optik"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 2.5896687,
+   "tekst": "İmalat geneli: %2,590"
+  }
+ ]
+}

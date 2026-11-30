@@ -1,0 +1,69 @@
+{
+ "tittel": "Toplam sanayi üretimi eylülde yeniden bir yıl öncesinin üstüne çıktı",
+ "under": "Takvim etkisinden arındırılmış toplam sanayi, bir yıl önceki aynı aya göre yüzde değişim",
+ "enhet": "prosent",
+ "desimaler": 3,
+ "kilde": {
+  "navn": "TÜİK (TCMB EVDS)"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Toplam sanayi",
+   "punkter": [
+    {
+     "x": "Eyl 2025",
+     "y": 3.04140884
+    },
+    {
+     "x": "Eki 2025",
+     "y": 2.0860506
+    },
+    {
+     "x": "Kas 2025",
+     "y": 2.21459967
+    },
+    {
+     "x": "Ara 2025",
+     "y": -2.05724279
+    },
+    {
+     "x": "Oca 2026",
+     "y": -1.91256031
+    },
+    {
+     "x": "Şub 2026",
+     "y": 2.23604978
+    },
+    {
+     "x": "Mar 2026",
+     "y": -1.16884715
+    },
+    {
+     "x": "Nis 2026",
+     "y": 6.13399516
+    },
+    {
+     "x": "May 2026",
+     "y": -0.08096855
+    },
+    {
+     "x": "Haz 2026",
+     "y": -1.27463152
+    },
+    {
+     "x": "Tem 2026",
+     "y": -0.23263025
+    },
+    {
+     "x": "Ağu 2026",
+     "y": -1.86175526
+    },
+    {
+     "x": "Eyl 2026",
+     "y": 2.60844577
+    }
+   ]
+  }
+ ]
+}

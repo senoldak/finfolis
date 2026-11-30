@@ -1,0 +1,47 @@
+{
+ "tittel": "Tekstil üretimi seçili sektörler içinde taban yıl düzeyinin en altında",
+ "under": "Takvim etkisinden arındırılmış sanayi üretim endeksi, eylül ayı düzeyi, her boncuk 20",
+ "enhet": "",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TÜİK (TCMB EVDS)"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Endeks düzeyi",
+   "punkter": [
+    {
+     "x": "Elektronik ve optik",
+     "y": 238.13409003
+    },
+    {
+     "x": "Motorlu kara taşıtları",
+     "y": 141.31511705
+    },
+    {
+     "x": "Fabrikasyon metal",
+     "y": 119.69350813
+    },
+    {
+     "x": "Ana metal sanayii",
+     "y": 98.67855128
+    },
+    {
+     "x": "Giyim eşyası",
+     "y": 86.82114127
+    },
+    {
+     "x": "Tekstil ürünleri",
+     "y": 77.255301
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Tekstil ürünleri"
+  ]
+ }
+}
