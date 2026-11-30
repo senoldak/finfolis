@@ -1,0 +1,39 @@
+{
+ "tittel": "Son on iki ayda artı yazan tek kalem hizmetler oldu",
+ "under": "Cari dengenin kalemleri, son on iki ayın toplamı, ABD doları, milyar dolar",
+ "enhet": "milyar dolar",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Cari denge kalemleri",
+   "punkter": [
+    {
+     "x": "Dış ticaret",
+     "y": -76.82
+    },
+    {
+     "x": "Hizmetler",
+     "y": 66.056
+    },
+    {
+     "x": "Birincil gelir",
+     "y": -26.254
+    },
+    {
+     "x": "İkincil gelir",
+     "y": -2.132
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Hizmetler"
+  ]
+ }
+}

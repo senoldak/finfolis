@@ -1,0 +1,30 @@
+{
+ "tittel": "On iki aylık cari açık bir yıl önceye göre büyüdü",
+ "under": "Son on iki ayın cari dengesi, ABD doları, milyar dolar",
+ "enhet": "milyar dolar",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "On iki aylık cari denge",
+   "punkter": [
+    {
+     "x": "Eyl 2025",
+     "y": -25.847
+    },
+    {
+     "x": "Eyl 2026",
+     "y": -39.15
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Eyl 2026"
+  ]
+ }
+}
