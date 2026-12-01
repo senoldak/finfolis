@@ -3556,14 +3556,6 @@
     },
     "satirlar": [
       {
-        "tarih": "2025-11-28",
-        "ihtiyac": 62.63,
-        "tasit": 32.69,
-        "konut": 37.7,
-        "mevduat": 47.84,
-        "politika": 39.5
-      },
-      {
         "tarih": "2025-12-05",
         "ihtiyac": 64.57,
         "tasit": 34.12,
@@ -3972,7 +3964,7 @@
         "politika": 36
       }
     ],
-    "alinma": "2026-11-26T14:01:44.884Z"
+    "alinma": "2026-12-01T03:59:47.676Z"
   },
   "mevduat": {
     "kaynak": {
@@ -4405,12 +4397,6 @@
       "url": "https://evds3.tcmb.gov.tr/"
     },
     "satirlar": [
-      {
-        "yil": 2016,
-        "ay": 11,
-        "ay12": 7.87,
-        "ay24": 7.27
-      },
       {
         "yil": 2016,
         "ay": 12,
@@ -5132,7 +5118,7 @@
         "ay24": 18.02
       }
     ],
-    "alinma": "2026-11-13T07:59:32.839Z"
+    "alinma": "2026-12-01T03:59:47.676Z"
   },
   "kira": {
     "kaynak": {
@@ -130643,15 +130629,6 @@
     ],
     "gunluk": [
       {
-        "tarih": "2025-10-26",
-        "tuketim": 781266.26,
-        "uretim": 786771.28,
-        "ithalat": 4694.21,
-        "ihracat": 10199.27,
-        "yenilenebilir": null,
-        "yenilenemez": null
-      },
-      {
         "tarih": "2025-10-27",
         "tuketim": 869565.92,
         "uretim": 872601.47,
@@ -134243,7 +134220,7 @@
         "yenilenemez": 301383.94
       }
     ],
-    "alinma": "2026-11-30T09:58:24.030Z"
+    "alinma": "2026-12-01T03:59:47.676Z"
   },
   "cek": {
     "kaynak": {
