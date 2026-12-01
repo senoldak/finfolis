@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-01T13:41:01.890Z",
+  "guncelleme": "2026-12-01T15:41:03.147Z",
   "gostergeler": [
     {
       "id": "dolar",
       "ad": "Dolar / TL",
-      "deger": 50.812,
+      "deger": 50.833,
       "ondalik": 2,
       "simge": "lira",
       "onceki": 42.457,
@@ -13,7 +13,7 @@
         "ad": "Avrupa Merkez Bankası referans kuru",
         "url": "https://www.frankfurter.dev/"
       },
-      "zaman": "2026-11-30T00:00:00+03:00",
+      "zaman": "2026-12-01T00:00:00+03:00",
       "gecerlilik": "kur",
       "degisim": 0,
       "gecmis": [
@@ -272,6 +272,10 @@
         {
           "tarih": "2026-11-30",
           "deger": 50.812
+        },
+        {
+          "tarih": "2026-12-01",
+          "deger": 50.833
         }
       ],
       "renk": "blue",
@@ -282,7 +286,7 @@
     {
       "id": "euro",
       "ad": "Euro / TL",
-      "deger": 55.3554,
+      "deger": 55.4438,
       "ondalik": 2,
       "simge": "lira",
       "onceki": 49.4446,
@@ -291,9 +295,9 @@
         "ad": "Avrupa Merkez Bankası referans kuru",
         "url": "https://www.frankfurter.dev/"
       },
-      "zaman": "2026-11-30T00:00:00+03:00",
+      "zaman": "2026-12-01T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": -0.5,
+      "degisim": 0.2,
       "gecmis": [
         {
           "tarih": "2026-09-02",
@@ -550,6 +554,10 @@
         {
           "tarih": "2026-11-30",
           "deger": 55.3554
+        },
+        {
+          "tarih": "2026-12-01",
+          "deger": 55.4438
         }
       ],
       "renk": "ochre",
@@ -560,7 +568,7 @@
     {
       "id": "yen",
       "ad": "100 Japon yeni / TL",
-      "deger": 31.83,
+      "deger": 31.797,
       "ondalik": 2,
       "simge": "lira",
       "onceki": 27.427,
@@ -569,9 +577,9 @@
         "ad": "Avrupa Merkez Bankası referans kuru",
         "url": "https://www.frankfurter.dev/"
       },
-      "zaman": "2026-11-30T00:00:00+03:00",
+      "zaman": "2026-12-01T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 0,
+      "degisim": -0.1,
       "gecmis": [
         {
           "tarih": "2026-09-02",
@@ -828,6 +836,10 @@
         {
           "tarih": "2026-11-30",
           "deger": 31.83
+        },
+        {
+          "tarih": "2026-12-01",
+          "deger": 31.797
         }
       ]
     },
@@ -870,7 +882,7 @@
     {
       "id": "bist100",
       "ad": "BIST 100",
-      "deger": 11116.9805,
+      "deger": 11140.6299,
       "ondalik": 2,
       "simge": "fabrika",
       "kaynak": {
@@ -879,7 +891,7 @@
       },
       "zaman": "2026-12-01T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 1.6,
+      "degisim": 1.8,
       "gecmis": [
         {
           "tarih": "2026-09-02",
@@ -1135,14 +1147,14 @@
         },
         {
           "tarih": "2026-12-01",
-          "deger": 11116.9805
+          "deger": 11140.6299
         }
       ]
     },
     {
       "id": "altin",
       "ad": "Ons altın (USD)",
-      "deger": 3677.8999,
+      "deger": 3640.6001,
       "ondalik": 2,
       "simge": "altigen",
       "kaynak": {
@@ -1151,7 +1163,7 @@
       },
       "zaman": "2026-12-01T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 0.3,
+      "degisim": -0.7,
       "gecmis": [
         {
           "tarih": "2026-09-02",
@@ -1403,7 +1415,7 @@
         },
         {
           "tarih": "2026-12-01",
-          "deger": 3677.8999
+          "deger": 3640.6001
         }
       ],
       "onEk": "$"
