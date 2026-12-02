@@ -1,0 +1,34 @@
+{
+ "tittel": "Bir yılda hanehalkının beklentisi en çok düştü",
+ "under": "Kasım ayından kasım ayına beklentideki değişim, puan",
+ "enhet": "Kasım ayından kasım ayına beklentideki değişim, puan",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Değişim",
+   "punkter": [
+    {
+     "x": "Piyasa katılımcıları",
+     "y": 0.55
+    },
+    {
+     "x": "İmalat sanayi",
+     "y": -4
+    },
+    {
+     "x": "Hanehalkı",
+     "y": -9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Hanehalkı"
+  ]
+ }
+}

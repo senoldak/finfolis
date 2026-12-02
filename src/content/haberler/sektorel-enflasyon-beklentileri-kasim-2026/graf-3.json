@@ -1,0 +1,168 @@
+{
+ "tittel": "İki açıklık da zirvesinden sonra geriledi",
+ "under": "Piyasa katılımcılarının beklentisinden fark, yıllık ortalama, puan",
+ "enhet": "Piyasa katılımcılarının beklentisinden fark, yıllık ortalama, puan",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "2015",
+   "punkter": [
+    {
+     "x": "Hanehalkı farkı",
+     "y": 17.31
+    },
+    {
+     "x": "İmalat sanayi farkı",
+     "y": 1.575
+    }
+   ]
+  },
+  {
+   "navn": "2016",
+   "punkter": [
+    {
+     "x": "Hanehalkı farkı",
+     "y": 13.59
+    },
+    {
+     "x": "İmalat sanayi farkı",
+     "y": 1
+    }
+   ]
+  },
+  {
+   "navn": "2017",
+   "punkter": [
+    {
+     "x": "Hanehalkı farkı",
+     "y": 14.56
+    },
+    {
+     "x": "İmalat sanayi farkı",
+     "y": 1.68
+    }
+   ]
+  },
+  {
+   "navn": "2018",
+   "punkter": [
+    {
+     "x": "Hanehalkı farkı",
+     "y": 18.575
+    },
+    {
+     "x": "İmalat sanayi farkı",
+     "y": 2.66
+    }
+   ]
+  },
+  {
+   "navn": "2019",
+   "punkter": [
+    {
+     "x": "Hanehalkı farkı",
+     "y": 28.42
+    },
+    {
+     "x": "İmalat sanayi farkı",
+     "y": 3.98
+    }
+   ]
+  },
+  {
+   "navn": "2020",
+   "punkter": [
+    {
+     "x": "Hanehalkı farkı",
+     "y": 30.28
+    },
+    {
+     "x": "İmalat sanayi farkı",
+     "y": 3.49
+    }
+   ]
+  },
+  {
+   "navn": "2021",
+   "punkter": [
+    {
+     "x": "Hanehalkı farkı",
+     "y": 33.48
+    },
+    {
+     "x": "İmalat sanayi farkı",
+     "y": 4.4
+    }
+   ]
+  },
+  {
+   "navn": "2022",
+   "punkter": [
+    {
+     "x": "Hanehalkı farkı",
+     "y": 43.24
+    },
+    {
+     "x": "İmalat sanayi farkı",
+     "y": 22.35
+    }
+   ]
+  },
+  {
+   "navn": "2023",
+   "punkter": [
+    {
+     "x": "Hanehalkı farkı",
+     "y": 41.1
+    },
+    {
+     "x": "İmalat sanayi farkı",
+     "y": 20.155
+    }
+   ]
+  },
+  {
+   "navn": "2024",
+   "punkter": [
+    {
+     "x": "Hanehalkı farkı",
+     "y": 40.67
+    },
+    {
+     "x": "İmalat sanayi farkı",
+     "y": 21.53
+    }
+   ]
+  },
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "Hanehalkı farkı",
+     "y": 31.63
+    },
+    {
+     "x": "İmalat sanayi farkı",
+     "y": 15.05
+    }
+   ]
+  },
+  {
+   "navn": "2026",
+   "punkter": [
+    {
+     "x": "Hanehalkı farkı",
+     "y": 23.73
+    },
+    {
+     "x": "İmalat sanayi farkı",
+     "y": 9.29
+    }
+   ]
+  }
+ ]
+}
