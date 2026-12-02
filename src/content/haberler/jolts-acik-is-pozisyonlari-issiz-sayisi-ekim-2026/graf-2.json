@@ -1,0 +1,54 @@
+{
+ "tittel": "Son ekimlerde oran bir yıl dışında birin altında kaldı",
+ "under": "Ekim ayları, işsiz sayısının açık iş pozisyonu sayısına oranı",
+ "enhet": "Ekim ayları, işsiz sayısının açık iş pozisyonu sayısına oranı",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "U.S. Bureau of Labor Statistics (via FRED, Federal Reserve Bank of St. Louis)"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Açık iş başına işsiz",
+   "punkter": [
+    {
+     "x": "2018",
+     "y": 0.85
+    },
+    {
+     "x": "2019",
+     "y": 0.81
+    },
+    {
+     "x": "2020",
+     "y": 1.63
+    },
+    {
+     "x": "2021",
+     "y": 0.65
+    },
+    {
+     "x": "2022",
+     "y": 0.57
+    },
+    {
+     "x": "2023",
+     "y": 0.75
+    },
+    {
+     "x": "2024",
+     "y": 0.94
+    },
+    {
+     "x": "2026",
+     "y": 0.91
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2026"
+  ]
+ }
+}
