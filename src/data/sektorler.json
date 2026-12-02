@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-02T05:55:17.771Z",
+  "guncelleme": "2026-12-02T07:49:21.324Z",
   "donemEtiketi": "BIST Sektör Performans Karnesi",
   "kaynak": {
     "ad": "Borsa İstanbul & Piyasa Verisi",
@@ -20,10 +20,10 @@
         "ISFIN"
       ],
       "dinamik": "Kredi hacimleri, faiz marjları ve ticari tahsilat risklerine en duyarlı mali alt sektördür.",
-      "deger": 7104.77,
-      "gunluk": 4.5,
-      "oncekiKapanis": 6796.56,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 7174.45,
+      "gunluk": 1,
+      "oncekiKapanis": 7104.77,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XHARZ",
@@ -39,10 +39,10 @@
         "AGROT"
       ],
       "dinamik": "Küçük ve bireysel yatırımcı ilgisinin, piyasadaki genel likidite ve risk iştahının temel barometresidir.",
-      "deger": 143313.52,
-      "gunluk": 2.5,
-      "oncekiKapanis": 139795.6,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 144019.8,
+      "gunluk": 0.5,
+      "oncekiKapanis": 143313.52,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XBANA",
@@ -58,10 +58,10 @@
         "PARSN"
       ],
       "dinamik": "BIST 100 dışı likidite hareketlerinden ve yerli yatırımcı spekülasyonlarından doğrudan etkilenir.",
-      "deger": 24027.81,
-      "gunluk": 2.6,
-      "oncekiKapanis": 23422.4,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 24087.5,
+      "gunluk": 0.2,
+      "oncekiKapanis": 24027.81,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XAKUR",
@@ -77,10 +77,10 @@
         "TERA"
       ],
       "dinamik": "Borsanın günlük toplam işlem hacmi, komisyon gelirleri ve faiz ortamı doğrudan kârlılığı belirler.",
-      "deger": 45916.35,
-      "gunluk": 2.3,
-      "oncekiKapanis": 44886.17,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 45946.6,
+      "gunluk": 0.1,
+      "oncekiKapanis": 45916.35,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XELOT",
@@ -96,10 +96,10 @@
         "AEFES"
       ],
       "dinamik": "Genişleme dönemlerinde büyük endeks hisselerine kıyasla daha yüksek büyüme ve getiri potansiyeli sunar.",
-      "deger": 5711.53,
-      "gunluk": 2.9,
-      "oncekiKapanis": 5549.4,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 5702.07,
+      "gunluk": -0.2,
+      "oncekiKapanis": 5711.53,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XYUZO",
@@ -115,10 +115,10 @@
         "VESBE"
       ],
       "dinamik": "Ana endeks rallilerinin genele yayılıp yayılmadığını anlamak için en çok takip edilen endekstir.",
-      "deger": 13107.31,
-      "gunluk": 2.5,
-      "oncekiKapanis": 12786.1,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 13099.97,
+      "gunluk": -0.1,
+      "oncekiKapanis": 13107.31,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XTUMY",
@@ -134,10 +134,10 @@
         "EUKYO"
       ],
       "dinamik": "Yerli küçük yatırımcı iştahını ve yan tahta hareketliliğini gösterir; likiditesi düşüktür.",
-      "deger": 37246.41,
-      "gunluk": 2.4,
-      "oncekiKapanis": 36378.67,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 37322.23,
+      "gunluk": 0.2,
+      "oncekiKapanis": 37246.41,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XINSA",
@@ -153,10 +153,10 @@
         "GESAN"
       ],
       "dinamik": "Kamu yatırımları, yurt dışı müteahhitlik ihaleleri ve faiz oranlarındaki dalgalanmalar yön verir.",
-      "deger": 14149.86,
-      "gunluk": 3.5,
-      "oncekiKapanis": 13667.44,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 14128.33,
+      "gunluk": -0.2,
+      "oncekiKapanis": 14149.86,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XGMYO",
@@ -172,10 +172,10 @@
         "SNGYO"
       ],
       "dinamik": "Konut kredisi faizleri, gayrimenkul fiyat endeksi ve enflasyon beklentileri ana tetikleyicidir.",
-      "deger": 4354.64,
-      "gunluk": 1.1,
-      "oncekiKapanis": 4308.66,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 4348.98,
+      "gunluk": -0.1,
+      "oncekiKapanis": 4354.64,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XK100",
@@ -191,10 +191,10 @@
         "TUPRS"
       ],
       "dinamik": "Bireysel ve kurumsal katılım fonlarının zorunlu portföy tercihi nedeniyle güçlü düzenli fon akışı alır.",
-      "deger": 12540.5,
-      "gunluk": 1.5,
-      "oncekiKapanis": 12356.29,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 12594.83,
+      "gunluk": 0.4,
+      "oncekiKapanis": 12540.5,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XUMAL",
@@ -210,10 +210,10 @@
         "ISCTR"
       ],
       "dinamik": "Türkiye ekonomisinin finansal nabzıdır; TCMB politika faizi ve makroekonomik istikrara en bağımlı sektördür.",
-      "deger": 12565.38,
-      "gunluk": 1.6,
-      "oncekiKapanis": 12363.09,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 12570.35,
+      "gunluk": 0,
+      "oncekiKapanis": 12565.38,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XUTEK",
@@ -229,10 +229,10 @@
         "ARDYZ"
       ],
       "dinamik": "Ar-Ge teşvikleri, dijitalleşme projeleri ve ihracat potansiyeliyle yüksek çarpanlarla değerlenir.",
-      "deger": 34960.26,
-      "gunluk": 2.3,
-      "oncekiKapanis": 34181.27,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 35330.27,
+      "gunluk": 1.1,
+      "oncekiKapanis": 34960.26,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XHOLD",
@@ -248,10 +248,10 @@
         "DOHOL"
       ],
       "dinamik": "Çeşitlendirilmiş gelir modeli sayesinde tekil sektör krizlerine karşı defansif bir yapı sergiler.",
-      "deger": 8977.48,
-      "gunluk": 2.6,
-      "oncekiKapanis": 8746.02,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 8983.37,
+      "gunluk": 0.1,
+      "oncekiKapanis": 8977.48,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XGIDA",
@@ -267,10 +267,10 @@
         "PNSUT"
       ],
       "dinamik": "Talep esnekliği düşük olduğu için kriz ve enflasyon dönemlerinde defansif (güvenli liman) nitelik taşır.",
-      "deger": 10834.84,
-      "gunluk": 3,
-      "oncekiKapanis": 10521.3,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 10870.06,
+      "gunluk": 0.3,
+      "oncekiKapanis": 10834.84,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XUSIN",
@@ -286,10 +286,10 @@
         "ARCLK"
       ],
       "dinamik": "Sanayi üretimi kapasite kullanım oranı, ihracat pazarları (özellikle AB) ve emtia fiyatlarına duyarlıdır.",
-      "deger": 13493.52,
-      "gunluk": 2.4,
-      "oncekiKapanis": 13172.3,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 13538.7,
+      "gunluk": 0.3,
+      "oncekiKapanis": 13493.52,
+      "zaman": "2026-12-02T07:34:21.000Z"
     },
     {
       "kod": "XULAS",
@@ -305,10 +305,10 @@
         "RYSAS"
       ],
       "dinamik": "Turizm sezonu, yolcu doluluk oranları, jet yakıtı maliyetleri ve küresel hava sahası jeopolitiği yönlendirir.",
-      "deger": 35596.84,
-      "gunluk": 1.1,
-      "oncekiKapanis": 35193.11,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 35535.64,
+      "gunluk": -0.2,
+      "oncekiKapanis": 35596.84,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XUHIZ",
@@ -324,10 +324,10 @@
         "PGSUS"
       ],
       "dinamik": "İç tüketim canlılığı ve hanehalkı harcamalarının doğrudan yansıdığı lokomotif çatı endekstir.",
-      "deger": 9988.17,
-      "gunluk": 1.4,
-      "oncekiKapanis": 9845.65,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 9992.67,
+      "gunluk": 0,
+      "oncekiKapanis": 9988.17,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XU100",
@@ -343,10 +343,10 @@
         "ASELS"
       ],
       "dinamik": "Yabancı sermaye giriş-çıkışları, küresel risk iştahı ve makro ekonomik göstergelerin birincil özetidir.",
-      "deger": 11140.63,
-      "gunluk": 1.8,
-      "oncekiKapanis": 10944.9,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 11169.46,
+      "gunluk": 0.3,
+      "oncekiKapanis": 11140.63,
+      "zaman": "2026-12-02T07:34:21.000Z"
     },
     {
       "kod": "XU050",
@@ -362,10 +362,10 @@
         "FROTO"
       ],
       "dinamik": "VİOP vadeli işlem kontratlarına ve varantlara dayanak oluşturan temel çekirdek şirketler grubudur.",
-      "deger": 10499.16,
-      "gunluk": 1.7,
-      "oncekiKapanis": 10320.42,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 10530.23,
+      "gunluk": 0.3,
+      "oncekiKapanis": 10499.16,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XTMTU",
@@ -381,10 +381,10 @@
         "ISMEN"
       ],
       "dinamik": "Uzun vadeli değer ve gelir yatırımcılarının ana sığınağıdır; temettü sezonunda (Mart-Mayıs) talep artar.",
-      "deger": 13504.17,
-      "gunluk": 1.7,
-      "oncekiKapanis": 13272.3,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 13566.91,
+      "gunluk": 0.5,
+      "oncekiKapanis": 13504.17,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "XUGRA",
@@ -400,10 +400,10 @@
         "SISE"
       ],
       "dinamik": "Şirket yönetiminin hissesine güvendiğini ve fiyat tabanı oluşturma iradesini simgeler.",
-      "deger": 11573.45,
-      "gunluk": 1.8,
-      "oncekiKapanis": 11373.58,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 11550.12,
+      "gunluk": -0.2,
+      "oncekiKapanis": 11573.45,
+      "zaman": "2026-12-02T07:34:20.000Z"
     },
     {
       "kod": "X10XB",
@@ -419,10 +419,10 @@
         "ASELS"
       ],
       "dinamik": "Bankacılık regülasyonlarından ve faiz baskısından bağımsız reel sektör rüzgarını gösterir.",
-      "deger": 17302.41,
-      "gunluk": 1.5,
-      "oncekiKapanis": 17049.77,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 17415.64,
+      "gunluk": 0.7,
+      "oncekiKapanis": 17302.41,
+      "zaman": "2026-12-02T07:34:22.000Z"
     },
     {
       "kod": "XU030",
@@ -438,10 +438,10 @@
         "KCHOL"
       ],
       "dinamik": "Türkiye borsa toplam piyasa değerinin yaklaşık %75’ini temsil eder; en derin ve en likit pazardır.",
-      "deger": 13983.85,
-      "gunluk": 1.6,
-      "oncekiKapanis": 13763.8,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 14030.13,
+      "gunluk": 0.3,
+      "oncekiKapanis": 13983.85,
+      "zaman": "2026-12-02T07:34:22.000Z"
     },
     {
       "kod": "XBANK",
@@ -457,10 +457,10 @@
         "VAKBN"
       ],
       "dinamik": "TCMB faiz kararları, net faiz marjı, kredi büyümesi ve ülke risk primi (CDS) ile doğrudan koreledir.",
-      "deger": 14723.35,
-      "gunluk": 0.5,
-      "oncekiKapanis": 14644.1,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 14742.06,
+      "gunluk": 0.1,
+      "oncekiKapanis": 14723.35,
+      "zaman": "2026-12-02T07:34:21.000Z"
     },
     {
       "kod": "XLBNK",
@@ -475,10 +475,10 @@
         "YKBNK"
       ],
       "dinamik": "Yabancı kurumsal yatırımcıların bankacılık sektörüne giriş-çıkışlarında ilk kullandığı enstrümandır.",
-      "deger": 13397.96,
-      "gunluk": 0.5,
-      "oncekiKapanis": 13325.9,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 13412.96,
+      "gunluk": 0.1,
+      "oncekiKapanis": 13397.96,
+      "zaman": "2026-12-02T07:34:22.000Z"
     },
     {
       "kod": "XPTIC",
@@ -493,10 +493,10 @@
         "BIZIM"
       ],
       "dinamik": "Hızlı nakit akışı ve enflasyonu fiyatlara hızlı yansıtma kabiliyeti sayesinde enflasyonist dönemlerin lideridir.",
-      "deger": 30041.97,
-      "gunluk": 0.9,
-      "oncekiKapanis": 29773.87,
-      "zaman": "2026-12-01T15:10:11.000Z"
+      "deger": 30248.33,
+      "gunluk": 0.7,
+      "oncekiKapanis": 30041.97,
+      "zaman": "2026-12-02T07:34:20.000Z"
     }
   ]
 }
