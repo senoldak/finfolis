@@ -1,0 +1,32 @@
+{
+ "tittel": "Tecil faizi iki tebliğle art arda indirildi",
+ "under": "Yıllık tecil faizi oranı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Hazine ve Maliye Bakanlığı (Gelir İdaresi Başkanlığı)"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Tecil faizi",
+   "punkter": [
+    {
+     "x": "Önceki oran",
+     "y": 48
+    },
+    {
+     "x": "Kas 2025",
+     "y": 39
+    },
+    {
+     "x": "Kas 2026",
+     "y": 29
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "trapp": true
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "tittel": "Üç ay gecikmede zam yeni oranla borcun daha küçük bir payına denk geliyor",
+ "under": "Üç tam ay geç ödenen borçta gecikme zammı, borcun yüzdesi, her boncuk 1 puan",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Cumhurbaşkanlığı (Resmî Gazete)"
+ },
+ "tall": {
+  "verdi": "1,5 puan",
+  "etikett": "fark, düşüş"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Gecikme zammı",
+   "punkter": [
+    {
+     "x": "Önceki oranla",
+     "y": 11.1
+    },
+    {
+     "x": "Yeni oranla",
+     "y": 9.6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Yeni oranla"
+  ]
+ }
+}

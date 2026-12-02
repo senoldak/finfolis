@@ -1,0 +1,34 @@
+{
+ "tittel": "Gecikme zammının yıllık toplamı da tecil faizi de yeni oranlarla düştü",
+ "under": "Gecikme zammının on iki aylık basit toplamı ve yıllık tecil faizi, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Cumhurbaşkanlığı (Resmî Gazete), Hazine ve Maliye Bakanlığı (Gelir İdaresi Başkanlığı)"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Önceki oranlar",
+   "Yeni oranlar"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Gecikme zammının yıllık toplamı da tecil faizi de yeni oranlarla düştü",
+   "punkter": [
+    {
+     "x": "Gecikme zammı, on iki ay",
+     "y": 44.4,
+     "y2": 38.4
+    },
+    {
+     "x": "Tecil faizi, yıllık",
+     "y": 39,
+     "y2": 29
+    }
+   ]
+  }
+ ]
+}
