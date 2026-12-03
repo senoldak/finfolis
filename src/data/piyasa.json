@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-02T21:42:35.759Z",
+  "guncelleme": "2026-12-03T03:41:07.875Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -7,7 +7,7 @@
       "deger": 50.862,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 42.414,
+      "onceki": 42.445,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -17,10 +17,6 @@
       "gecerlilik": "kur",
       "degisim": 0.1,
       "gecmis": [
-        {
-          "tarih": "2026-09-03",
-          "deger": 48.315
-        },
         {
           "tarih": "2026-09-04",
           "deger": 48.443
@@ -289,7 +285,7 @@
       "deger": 55.2163,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 49.2601,
+      "onceki": 49.5248,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -299,10 +295,6 @@
       "gecerlilik": "kur",
       "degisim": -0.4,
       "gecmis": [
-        {
-          "tarih": "2026-09-03",
-          "deger": 56.1177
-        },
         {
           "tarih": "2026-09-04",
           "deger": 56.2995
@@ -563,7 +555,7 @@
       "renk": "ochre",
       "simgeDegeri": 2,
       "simgeEtiket": "2 TL",
-      "anlam": "Euronun fiyatı bir yılda yüzde 12 arttı."
+      "anlam": "Euronun fiyatı bir yılda yüzde 11 arttı."
     },
     {
       "id": "yen",
@@ -571,7 +563,7 @@
       "deger": 31.521,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 27.176,
+      "onceki": 27.32,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -581,10 +573,6 @@
       "gecerlilik": "kur",
       "degisim": -0.9,
       "gecmis": [
-        {
-          "tarih": "2026-09-03",
-          "deger": 30.968
-        },
         {
           "tarih": "2026-09-04",
           "deger": 31.004
@@ -882,21 +870,17 @@
     {
       "id": "bist100",
       "ad": "BIST 100",
-      "deger": 11140.5996,
+      "deger": 11107.5996,
       "ondalik": 2,
       "simge": "fabrika",
       "kaynak": {
         "ad": "Piyasa kapanış verisi",
         "url": "https://finfolis.com/yayin-ilkeleri/#piyasa-verisi"
       },
-      "zaman": "2026-12-01T00:00:00+03:00",
+      "zaman": "2026-12-02T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 1.8,
+      "degisim": -0.3,
       "gecmis": [
-        {
-          "tarih": "2026-09-03",
-          "deger": 13932.5
-        },
         {
           "tarih": "2026-09-04",
           "deger": 14012.4004
@@ -1144,13 +1128,17 @@
         {
           "tarih": "2026-12-01",
           "deger": 11140.5996
+        },
+        {
+          "tarih": "2026-12-02",
+          "deger": 11107.5996
         }
       ]
     },
     {
       "id": "altin",
       "ad": "Ons altın (USD)",
-      "deger": 3686.3999,
+      "deger": 3690.8999,
       "ondalik": 2,
       "simge": "altigen",
       "kaynak": {
@@ -1159,12 +1147,8 @@
       },
       "zaman": "2026-12-02T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 1.6,
+      "degisim": 0.3,
       "gecmis": [
-        {
-          "tarih": "2026-09-03",
-          "deger": 4539.8999
-        },
         {
           "tarih": "2026-09-04",
           "deger": 4476.6001
@@ -1411,7 +1395,11 @@
         },
         {
           "tarih": "2026-12-02",
-          "deger": 3686.3999
+          "deger": 3679.5
+        },
+        {
+          "tarih": "2026-12-02",
+          "deger": 3690.8999
         }
       ],
       "onEk": "$"
