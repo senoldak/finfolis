@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-30T14:00:53.846Z",
+  "guncelleme": "2026-12-03T07:59:52.285Z",
   "kapiP": 0.1,
   "modeller": {
     "tufe": {
@@ -663,25 +663,25 @@
           "gecti": true,
           "karne": {
             "tum": {
-              "n": 70,
+              "n": 71,
               "ilk": "2021-01",
-              "son": "2026-10",
-              "model": 6.3399,
+              "son": "2026-11",
+              "model": 6.3067,
               "bazlar": {
-                "mevsim": 7.9312,
-                "oncekiAy": 10.9412
+                "mevsim": 7.8945,
+                "oncekiAy": 10.8947
               },
-              "kapsama80": 0.7714,
-              "kapsama95": 0.9
+              "kapsama80": 0.7746,
+              "kapsama95": 0.9014
             },
             "son": {
               "n": 24,
-              "ilk": "2024-11",
-              "son": "2026-10",
-              "model": 4.8863,
+              "ilk": "2024-12",
+              "son": "2026-11",
+              "model": 4.8358,
               "bazlar": {
-                "mevsim": 6.5164,
-                "oncekiAy": 9.7534
+                "mevsim": 6.2798,
+                "oncekiAy": 9.8316
               },
               "kapsama80": 0.9167,
               "kapsama95": 1
@@ -689,36 +689,19 @@
             "enIyiBaz": "mevsim",
             "dm": {
               "mevsim": {
-                "n": 70,
-                "istatistik": 1.8424,
-                "p": 0.0327
+                "n": 71,
+                "istatistik": 1.8555,
+                "p": 0.0318
               },
               "oncekiAy": {
-                "n": 70,
-                "istatistik": 4.1389,
+                "n": 71,
+                "istatistik": 4.1649,
                 "p": 0
               }
             },
             "gecti": true
           },
           "seri": [
-            {
-              "ay": "2024-11",
-              "tahmin": 15.0133,
-              "a80": [
-                5.207,
-                28.2734
-              ],
-              "a95": [
-                -2.5414,
-                35.122
-              ],
-              "gercek": 10.3039,
-              "bazlar": {
-                "mevsim": 0.5927,
-                "oncekiAy": 13.5968
-              }
-            },
             {
               "ay": "2024-12",
               "tahmin": 2.8834,
@@ -1109,46 +1092,51 @@
                 "mevsim": 8.3614,
                 "oncekiAy": -9.652
               }
+            },
+            {
+              "ay": "2026-11",
+              "tahmin": 2.4041,
+              "a80": [
+                -3.9565,
+                14.0704
+              ],
+              "a95": [
+                -13.226,
+                17.0935
+              ],
+              "gercek": 5.6286,
+              "bazlar": {
+                "mevsim": 0.9745,
+                "oncekiAy": 12.5264
+              }
             }
           ],
-          "simdi": {
-            "ay": "2026-11",
-            "tahmin": 2.4041,
-            "a80": [
-              -3.9565,
-              14.0704
-            ],
-            "a95": [
-              -13.226,
-              17.0935
-            ],
-            "hal": 1.6312
-          }
+          "simdi": null
         },
         "sebze": {
           "surum": "hal-sebze-v1",
           "gecti": true,
           "karne": {
             "tum": {
-              "n": 70,
+              "n": 71,
               "ilk": "2021-01",
-              "son": "2026-10",
-              "model": 7.3438,
+              "son": "2026-11",
+              "model": 7.2934,
               "bazlar": {
-                "mevsim": 9.4999,
-                "oncekiAy": 13.732
+                "mevsim": 9.4623,
+                "oncekiAy": 13.6794
               },
-              "kapsama80": 0.7571,
-              "kapsama95": 0.9429
+              "kapsama80": 0.7606,
+              "kapsama95": 0.9437
             },
             "son": {
               "n": 24,
-              "ilk": "2024-11",
-              "son": "2026-10",
-              "model": 5.2264,
+              "ilk": "2024-12",
+              "son": "2026-11",
+              "model": 5.0996,
               "bazlar": {
-                "mevsim": 8.0603,
-                "oncekiAy": 12.5037
+                "mevsim": 7.832,
+                "oncekiAy": 12.6452
               },
               "kapsama80": 0.9167,
               "kapsama95": 1
@@ -1156,36 +1144,19 @@
             "enIyiBaz": "mevsim",
             "dm": {
               "mevsim": {
-                "n": 70,
-                "istatistik": 2.0321,
-                "p": 0.0211
+                "n": 71,
+                "istatistik": 2.0628,
+                "p": 0.0196
               },
               "oncekiAy": {
-                "n": 70,
-                "istatistik": 4.8131,
+                "n": 71,
+                "istatistik": 4.8553,
                 "p": 0
               }
             },
             "gecti": true
           },
           "seri": [
-            {
-              "ay": "2024-11",
-              "tahmin": 18.5379,
-              "a80": [
-                8.5941,
-                37.1875
-              ],
-              "a95": [
-                1.3065,
-                43.9742
-              ],
-              "gercek": 12.8006,
-              "bazlar": {
-                "mevsim": 1.5392,
-                "oncekiAy": 13.6996
-              }
-            },
             {
               "ay": "2024-12",
               "tahmin": 4.0897,
@@ -1576,36 +1547,41 @@
                 "mevsim": 13.2943,
                 "oncekiAy": -8.0772
               }
+            },
+            {
+              "ay": "2026-11",
+              "tahmin": 6.8294,
+              "a80": [
+                -1.4079,
+                21.0782
+              ],
+              "a95": [
+                -6.941,
+                23.9149
+              ],
+              "gercek": 8.0496,
+              "bazlar": {
+                "mevsim": 1.7472,
+                "oncekiAy": 17.3339
+              }
             }
           ],
-          "simdi": {
-            "ay": "2026-11",
-            "tahmin": 6.8294,
-            "a80": [
-              -1.4079,
-              21.0782
-            ],
-            "a95": [
-              -6.941,
-              23.9149
-            ],
-            "hal": 9.0457
-          }
+          "simdi": null
         }
       },
       "bilgi": {
-        "ay": "2026-11",
-        "bultenGunu": 15,
-        "ilkGun": "2026-11-02",
-        "sonGun": "2026-11-20",
+        "ay": "2026-12",
+        "bultenGunu": 3,
+        "ilkGun": "2026-12-01",
+        "sonGun": "2026-12-03",
         "urun": {
-          "toplam": 79,
-          "meyve": 24,
-          "sebze": 55
+          "toplam": 77,
+          "meyve": 23,
+          "sebze": 54
         },
         "gunSiniri": 20,
         "pencere": 36,
-        "sonTuik": "2026-10",
+        "sonTuik": "2026-11",
         "kaynak": {
           "hal": {
             "ad": "İzmir Büyükşehir Belediyesi, hal fiyatları (sebze ve meyve)",
@@ -1622,13 +1598,9 @@
   },
   "yol": {
     "surum": "yol-v1",
-    "sonAy": "2026-10",
-    "sonYillik": 29.77,
+    "sonAy": "2026-11",
+    "sonYillik": 30.08,
     "aylikGecmis": [
-      {
-        "ay": "2025-11",
-        "aylik": 0.87
-      },
       {
         "ay": "2025-12",
         "aylik": 0.89
@@ -1672,6 +1644,10 @@
       {
         "ay": "2026-10",
         "aylik": 2.58
+      },
+      {
+        "ay": "2026-11",
+        "aylik": 1.11
       }
     ],
     "pka": {
@@ -1682,24 +1658,24 @@
       "ay12": 24.04
     },
     "pkaKarne": {
-      "hataSayisi": 154,
-      "ortalamaHata": 10.7518,
-      "rmse": 20.3152,
-      "kapsama80": 0.4202,
-      "kapsama95": 0.6639,
-      "olcuSayisi": 119,
+      "hataSayisi": 155,
+      "ortalamaHata": 10.725,
+      "rmse": 20.2565,
+      "kapsama80": 0.425,
+      "kapsama95": 0.6667,
+      "olcuSayisi": 120,
       "ilk": "2015-12"
     },
     "pkaAralik": {
       "ay": "2026-11",
       "beklenti": 24.04,
       "a80": [
-        10.15,
-        37.93
+        10.61,
+        37.47
       ],
       "a95": [
-        -29.444,
-        77.524
+        -29.042,
+        77.122
       ]
     },
     "seri": [
@@ -2476,7 +2452,7 @@
       {
         "ay": "2026-11",
         "beklenti": 23.49,
-        "gercek": null
+        "gercek": 30.08
       },
       {
         "ay": "2026-12",
@@ -3161,85 +3137,91 @@
         "alt": 34.335,
         "ust": 57.54,
         "faiz": 36
+      },
+      {
+        "ay": "2026-11",
+        "alt": 34.56,
+        "ust": 58.16,
+        "faiz": 36
       }
     ],
     "son": {
-      "ay": "2026-10",
-      "alt": 34.335,
-      "ust": 57.54,
+      "ay": "2026-11",
+      "alt": 34.56,
+      "ust": 58.16,
       "faiz": 36,
       "varyantlar": [
         {
           "kaynak": "tufe",
           "r": 1,
           "a": 0.5,
-          "faiz": 43.155
+          "faiz": 43.62
         },
         {
           "kaynak": "tufe",
           "r": 1,
           "a": 1,
-          "faiz": 55.54
+          "faiz": 56.16
         },
         {
           "kaynak": "tufe",
           "r": 2,
           "a": 0.5,
-          "faiz": 44.155
+          "faiz": 44.62
         },
         {
           "kaynak": "tufe",
           "r": 2,
           "a": 1,
-          "faiz": 56.54
+          "faiz": 57.16
         },
         {
           "kaynak": "tufe",
           "r": 3,
           "a": 0.5,
-          "faiz": 45.155
+          "faiz": 45.62
         },
         {
           "kaynak": "tufe",
           "r": 3,
           "a": 1,
-          "faiz": 57.54
+          "faiz": 58.16
         },
         {
           "kaynak": "beklenti",
           "r": 1,
           "a": 0.5,
-          "faiz": 34.335
+          "faiz": 34.56
         },
         {
           "kaynak": "beklenti",
           "r": 1,
           "a": 1,
-          "faiz": 43.78
+          "faiz": 44.08
         },
         {
           "kaynak": "beklenti",
           "r": 2,
           "a": 0.5,
-          "faiz": 35.335
+          "faiz": 35.56
         },
         {
           "kaynak": "beklenti",
           "r": 2,
           "a": 1,
-          "faiz": 44.78
+          "faiz": 45.08
         },
         {
           "kaynak": "beklenti",
           "r": 3,
           "a": 0.5,
-          "faiz": 36.335
+          "faiz": 36.56
         },
         {
           "kaynak": "beklenti",
           "r": 3,
           "a": 1,
-          "faiz": 45.78
+          "faiz": 46.08
         }
       ]
     }

@@ -1,12 +1,12 @@
 {
-  "guncelleme": "2026-12-03T06:01:04.866Z",
+  "guncelleme": "2026-12-03T07:58:48.662Z",
   "kaynak": {
     "ad": "TÜİK verisi, TCMB EVDS: Tüketici Fiyat Endeksi (2025=100) ve ana grup ağırlıkları",
     "url": "https://evds3.tcmb.gov.tr/"
   },
   "sonAy": {
     "yil": 2026,
-    "ay": 10
+    "ay": 11
   },
   "agirlikYili": 2026,
   "gruplar": [
@@ -15,96 +15,96 @@
       "ad": "Gıda ve alkolsüz içecekler",
       "agirlik": 24.44,
       "oncekiAgirlik": 24.97,
-      "yillik": 27.73,
-      "aylik": 3.5
+      "yillik": 31.5,
+      "aylik": 2.24
     },
     {
       "kod": "02",
       "ad": "Alkollü içecekler ve tütün",
       "agirlik": 2.75,
       "oncekiAgirlik": 3.52,
-      "yillik": 28.73,
-      "aylik": 0.18
+      "yillik": 25.72,
+      "aylik": 0.03
     },
     {
       "kod": "03",
       "ad": "Giyim ve ayakkabı",
       "agirlik": 7.9,
       "oncekiAgirlik": 7.16,
-      "yillik": 13.38,
-      "aylik": 12.58
+      "yillik": 13.55,
+      "aylik": 0.83
     },
     {
       "kod": "04",
       "ad": "Konut, su, elektrik, gaz ve diğer yakıtlar",
       "agirlik": 11.4,
       "oncekiAgirlik": 15.26,
-      "yillik": 40.24,
-      "aylik": 2.84
+      "yillik": 39.82,
+      "aylik": 1.39
     },
     {
       "kod": "05",
       "ad": "Mobilya, ev eşyası ve ev bakımı",
       "agirlik": 7.92,
       "oncekiAgirlik": 7.62,
-      "yillik": 23,
-      "aylik": 0.82
+      "yillik": 22.36,
+      "aylik": 0.34
     },
     {
       "kod": "06",
       "ad": "Sağlık",
       "agirlik": 2.79,
       "oncekiAgirlik": 4.09,
-      "yillik": 43.29,
-      "aylik": 0.5
+      "yillik": 42.46,
+      "aylik": 0.08
     },
     {
       "kod": "07",
       "ad": "Ulaştırma",
       "agirlik": 16.62,
       "oncekiAgirlik": 15.53,
-      "yillik": 36.39,
-      "aylik": 2.02
+      "yillik": 35.03,
+      "aylik": 0.75
     },
     {
       "kod": "08",
       "ad": "Bilgi ve iletişim",
       "agirlik": 3.1,
       "oncekiAgirlik": 4.81,
-      "yillik": 27.33,
-      "aylik": 1.15
+      "yillik": 25.84,
+      "aylik": -0.02
     },
     {
       "kod": "09",
       "ad": "Eğlence, spor ve kültür",
       "agirlik": 4.34,
       "oncekiAgirlik": 2.13,
-      "yillik": 23.21,
-      "aylik": 0.33
+      "yillik": 22.08,
+      "aylik": 1.27
     },
     {
       "kod": "10",
       "ad": "Eğitim hizmetleri",
       "agirlik": 2.02,
       "oncekiAgirlik": 2.31,
-      "yillik": 48.86,
-      "aylik": 0.24
+      "yillik": 48.43,
+      "aylik": 0.01
     },
     {
       "kod": "11",
       "ad": "Lokantalar ve konaklama",
       "agirlik": 11.13,
       "oncekiAgirlik": 8.32,
-      "yillik": 28.42,
-      "aylik": 0.47
+      "yillik": 27.83,
+      "aylik": 0.43
     },
     {
       "kod": "12",
       "ad": "Sigorta ve finansal hizmetler",
       "agirlik": 1.07,
       "oncekiAgirlik": 0.26,
-      "yillik": 31.41,
-      "aylik": 0.59
+      "yillik": 31.44,
+      "aylik": 0.66
     },
     {
       "kod": "13",
@@ -112,82 +112,10 @@
       "agirlik": 4.49,
       "oncekiAgirlik": 4.03,
       "yillik": 20.86,
-      "aylik": 0.32
+      "aylik": 1.86
     }
   ],
   "satirlar": [
-    {
-      "yil": 2024,
-      "ay": 11,
-      "manset": {
-        "yillik": 47.09,
-        "aylik": 2.24
-      },
-      "yillikKatki": [
-        11.99,
-        1.522,
-        2.297,
-        10.386,
-        3.203,
-        1.938,
-        4.804,
-        1.51,
-        0.986,
-        1.705,
-        4.885,
-        0.143,
-        1.723
-      ],
-      "aylikKatki": [
-        1.23,
-        -0.002,
-        -0.017,
-        0.397,
-        0.213,
-        0.102,
-        0.045,
-        0.081,
-        0.052,
-        0,
-        0.071,
-        0.007,
-        0.063
-      ],
-      "yillikToplam": 47.092,
-      "aylikToplam": 2.244,
-      "yillikFark": 0,
-      "aylikFark": 0,
-      "grupYillik": [
-        48.57,
-        39.32,
-        31.45,
-        74.4,
-        39.82,
-        52.84,
-        26.57,
-        34.14,
-        48.81,
-        92.49,
-        59.38,
-        66.78,
-        42.89
-      ],
-      "grupAylik": [
-        5.1,
-        -0.04,
-        -0.25,
-        2.4,
-        2.81,
-        2.69,
-        0.29,
-        1.98,
-        2.58,
-        0.01,
-        0.79,
-        3.12,
-        1.6
-      ]
-    },
     {
       "yil": 2024,
       "ay": 12,
@@ -1843,29 +1771,81 @@
         0.59,
         0.32
       ]
+    },
+    {
+      "yil": 2026,
+      "ay": 11,
+      "manset": {
+        "yillik": 30.08,
+        "aylik": 1.11
+      },
+      "yillikKatki": [
+        7.618,
+        0.714,
+        1.177,
+        4.602,
+        1.75,
+        1.198,
+        5.95,
+        0.82,
+        0.943,
+        0.987,
+        3.041,
+        0.361,
+        0.926
+      ],
+      "aylikKatki": [
+        0.542,
+        0.001,
+        0.06,
+        0.17,
+        0.025,
+        0.002,
+        0.132,
+        0,
+        0.052,
+        0,
+        0.047,
+        0.007,
+        0.077
+      ],
+      "yillikToplam": 30.086,
+      "aylikToplam": 1.114,
+      "yillikFark": 0.004,
+      "aylikFark": 0.006,
+      "grupYillik": [
+        31.5,
+        25.72,
+        13.55,
+        39.82,
+        22.36,
+        42.46,
+        35.03,
+        25.84,
+        22.08,
+        48.43,
+        27.83,
+        31.44,
+        20.86
+      ],
+      "grupAylik": [
+        2.24,
+        0.03,
+        0.83,
+        1.39,
+        0.34,
+        0.08,
+        0.75,
+        -0.02,
+        1.27,
+        0.01,
+        0.43,
+        0.66,
+        1.86
+      ]
     }
   ],
   "endeksler": [
-    {
-      "yil": 2024,
-      "ay": 10,
-      "genel": 81.643823,
-      "g": [
-        80.5307,
-        85.622,
-        103.0479,
-        73.9127,
-        81.9351,
-        77.847,
-        84.5016,
-        88.0829,
-        81.2191,
-        71.3887,
-        80.4767,
-        78.9772,
-        81.5584
-      ]
-    },
     {
       "yil": 2024,
       "ay": 11,
@@ -2344,6 +2324,26 @@
         138.26,
         135.77,
         128.2
+      ]
+    },
+    {
+      "yil": 2026,
+      "ay": 11,
+      "genel": 142.33,
+      "g": [
+        141.84,
+        140.63,
+        127.21,
+        158.6,
+        130.31,
+        147.43,
+        148.06,
+        132.75,
+        131.57,
+        176.1,
+        138.85,
+        136.66,
+        130.58
       ]
     }
   ]

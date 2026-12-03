@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-03T05:41:08.881Z",
+  "guncelleme": "2026-12-03T07:41:07.720Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -834,23 +834,23 @@
     {
       "id": "enflasyon",
       "ad": "Yıllık enflasyon",
-      "deger": 29.77,
-      "aylik": 2.58,
+      "deger": 30.08,
+      "aylik": 1.11,
       "ondalik": 1,
       "onEk": "%",
       "simge": "sepet",
       "renk": "red",
       "simgeDegeri": 3,
       "simgeEtiket": "3 puan",
-      "onceki": 32.87,
+      "onceki": 31.07,
       "oncekiEtiket": "Bir yıl önce",
-      "anlam": "Fiyatlar bir yılda yüzde 29,77 arttı. Bir yıl önce yıllık artış yüzde 32,87 idi.",
+      "anlam": "Fiyatlar bir yılda yüzde 30,08 arttı. Bir yıl önce yıllık artış yüzde 31,07 idi.",
       "kaynak": {
         "ad": "TÜİK, TCMB aracılığıyla",
         "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri/Tuketici+Fiyatlari"
       },
-      "zamanEtiket": "Ekim 2026 verisi",
-      "zaman": "2026-10-01T00:00:00+03:00",
+      "zamanEtiket": "Kasım 2026 verisi",
+      "zaman": "2026-11-01T00:00:00+03:00",
       "gecerlilik": "aciklama"
     },
     {
@@ -870,16 +870,16 @@
     {
       "id": "bist100",
       "ad": "BIST 100",
-      "deger": 11107.5996,
+      "deger": 11111.2002,
       "ondalik": 2,
       "simge": "fabrika",
       "kaynak": {
         "ad": "Piyasa kapanış verisi",
         "url": "https://finfolis.com/yayin-ilkeleri/#piyasa-verisi"
       },
-      "zaman": "2026-12-02T00:00:00+03:00",
+      "zaman": "2026-12-03T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": -0.3,
+      "degisim": 0,
       "gecmis": [
         {
           "tarih": "2026-09-04",
@@ -1132,13 +1132,17 @@
         {
           "tarih": "2026-12-02",
           "deger": 11107.5996
+        },
+        {
+          "tarih": "2026-12-03",
+          "deger": 11111.2002
         }
       ]
     },
     {
       "id": "altin",
       "ad": "Ons altın (USD)",
-      "deger": 3676.6001,
+      "deger": 3690.3999,
       "ondalik": 2,
       "simge": "altigen",
       "kaynak": {
@@ -1147,7 +1151,7 @@
       },
       "zaman": "2026-12-03T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": -0.1,
+      "degisim": 0.3,
       "gecmis": [
         {
           "tarih": "2026-09-04",
@@ -1399,7 +1403,7 @@
         },
         {
           "tarih": "2026-12-03",
-          "deger": 3676.6001
+          "deger": 3690.3999
         }
       ],
       "onEk": "$"
