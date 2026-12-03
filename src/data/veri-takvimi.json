@@ -1,5 +1,5 @@
 {
-  "alinma": "2026-12-03T20:00:09.213Z",
+  "alinma": "2026-12-03T22:00:08.802Z",
   "kaynaklar": [
     {
       "ad": "TÜİK ulusal veri yayımlama takvimi (Resmi İstatistik Portalı)",
@@ -15,24 +15,6 @@
     }
   ],
   "olaylar": [
-    {
-      "tarih": "2026-11-03",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Tüketici Fiyat Endeksi (TÜFE)",
-      "donem": "Ekim 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tüketici-Fiyat-Endeksi-Ekim-2026-58291&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-11-03",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Yurt İçi Üretici Fiyat Endeksi",
-      "donem": "Ekim 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yurt-İçi-Üretici-Fiyat-Endeksi-Ekim-2026-58035&dil=1",
-      "kaynak": "tuik"
-    },
     {
       "tarih": "2026-11-04",
       "saat": "14:30",
