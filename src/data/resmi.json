@@ -3176,22 +3176,18 @@
     "alinma": "2026-11-02T13:59:50.416Z"
   },
   "rezerv": {
-    "tarih": "2026-12-01",
-    "netDovizPozisyonu": 16.51,
-    "degisimGunluk": 1.99,
+    "tarih": "2026-12-02",
+    "netDovizPozisyonu": 19.1,
+    "degisimGunluk": 2.59,
     "kalemler": {
-      "disVarliklarUSD": 139.8,
-      "dovizYukumlulukleriUSD": 115.86,
-      "netUluslararasiRezervUSD": 23.93,
+      "disVarliklarUSD": 141.34,
+      "dovizYukumlulukleriUSD": 114.82,
+      "netUluslararasiRezervUSD": 26.52,
       "swapStokuUSD": 0,
-      "hazineDoviziUSD": 7.43,
-      "netPozisyonUSD": 16.51
+      "hazineDoviziUSD": 7.42,
+      "netPozisyonUSD": 19.1
     },
     "gecmis": [
-      {
-        "tarih": "2026-07-28",
-        "deger": 44.02
-      },
       {
         "tarih": "2026-07-29",
         "deger": 46.34
@@ -3547,13 +3543,17 @@
       {
         "tarih": "2026-12-01",
         "deger": 16.51
+      },
+      {
+        "tarih": "2026-12-02",
+        "deger": 19.1
       }
     ],
     "kaynak": {
       "ad": "TCMB Analitik Bilanço (EVDS)",
       "url": "https://evds3.tcmb.gov.tr/"
     },
-    "alinma": "2026-12-02T11:55:20.801Z"
+    "alinma": "2026-12-03T12:02:00.069Z"
   },
   "piyasaFaizleri": {
     "kaynak": {
@@ -3979,14 +3979,6 @@
     },
     "satirlar": [
       {
-        "tarih": "2025-11-28",
-        "toplam": 250247.02,
-        "yurtIci": 213108.7,
-        "bireysel": 135327.83,
-        "tuzel": 77780.87,
-        "altin": 76103.11
-      },
-      {
         "tarih": "2025-12-05",
         "toplam": 249420.73,
         "yurtIci": 212073.43,
@@ -4393,9 +4385,17 @@
         "bireysel": 131759.55,
         "tuzel": 90363.33,
         "altin": 79148.48
+      },
+      {
+        "tarih": "2026-11-27",
+        "toplam": 260716.13,
+        "yurtIci": 223882.17,
+        "bireysel": 133436.5,
+        "tuzel": 90445.67,
+        "altin": 81028.8
       }
     ],
-    "alinma": "2026-11-26T12:01:11.461Z"
+    "alinma": "2026-12-03T12:02:00.069Z"
   },
   "beklenti": {
     "kaynak": {
@@ -15345,9 +15345,58 @@
             "yillik": 41.12265104
           }
         }
+      },
+      {
+        "tarih": "2026-11-27",
+        "sektorler": {
+          "KT1": {
+            "tutar": 748782008,
+            "yillik": 30.48678813
+          },
+          "KT16": {
+            "tutar": 142715342,
+            "yillik": 35.97507779
+          },
+          "KT5": {
+            "tutar": 44847256,
+            "yillik": 23.33847206
+          },
+          "KT24": {
+            "tutar": 39916357,
+            "yillik": 33.08478238
+          },
+          "KT4": {
+            "tutar": 46929481,
+            "yillik": 71.04962393
+          },
+          "KT9": {
+            "tutar": 44932605,
+            "yillik": 20.72502553
+          },
+          "KT8": {
+            "tutar": 27601296,
+            "yillik": 4.04151785
+          },
+          "KT19": {
+            "tutar": 26488538,
+            "yillik": 38.66514994
+          },
+          "KT12": {
+            "tutar": 8323820,
+            "yillik": 32.70368399
+          },
+          "KT10": {
+            "tutar": 6053095,
+            "yillik": -6.80784705
+          },
+          "KT50": {
+            "tutar": 291096366,
+            "yillik": 47.14495517
+          }
+        }
       }
     ],
-    "alinma": "2026-12-02T03:59:13.087Z"
+    "alinma": "2026-12-03T12:02:00.069Z"
   },
   "guven": {
     "kaynak": {
@@ -20413,9 +20462,15 @@
         "toplam": 141972.1569873,
         "altin": 91596.0273807,
         "doviz": 50376.1296066
+      },
+      {
+        "tarih": "2026-11-27",
+        "toplam": 136657.105953,
+        "altin": 86331.6695923,
+        "doviz": 50325.4363606
       }
     ],
-    "alinma": "2026-11-27T03:55:15.099Z"
+    "alinma": "2026-12-03T12:02:00.069Z"
   },
   "kapasite": {
     "kaynak": {
@@ -32341,14 +32396,23 @@
       {
         "tarih": "2026-11-20",
         "hisse": -48.37,
-        "dibs": -463.07,
+        "dibs": -463.73,
         "ost": -130.05,
-        "toplam": -916.95,
+        "toplam": -917.61,
         "hisseStok": 31735.27,
-        "dibsStok": 15279.11
+        "dibsStok": 15278.45
+      },
+      {
+        "tarih": "2026-11-27",
+        "hisse": -331.35,
+        "dibs": -1184.62,
+        "ost": -101.37,
+        "toplam": -756.2,
+        "hisseStok": 30574.84,
+        "dibsStok": 13988.57
       }
     ],
-    "alinma": "2026-11-26T12:01:11.461Z"
+    "alinma": "2026-12-03T12:02:00.069Z"
   },
   "portfoyAylik": {
     "kaynak": {
@@ -50422,49 +50486,71 @@
       {
         "yil": 2026,
         "ceyrek": 1,
-        "yillik": 2.6023143,
-        "ceyreklik": 0.30818872,
-        "endeks": 242.46835142,
-        "hanehalki": 5.09876555,
-        "devlet": 0.75840307,
-        "yatirim": 3.13268042,
-        "ihracat": -12.69243063,
-        "ithalat": -2.02817356,
-        "tarim": 4.78637205,
-        "sanayi": -0.54985052,
-        "insaat": 3.2370822,
-        "hizmetler": 3.50698526,
-        "bilgi": 9.03737596,
+        "yillik": 2.59566337,
+        "ceyreklik": 0.24506973,
+        "endeks": 242.31577806,
+        "hanehalki": 5.24351614,
+        "devlet": 0.75840308,
+        "yatirim": 3.13698128,
+        "ihracat": -12.73225518,
+        "ithalat": -1.92198472,
+        "tarim": 5.61906142,
+        "sanayi": -0.46609496,
+        "insaat": 3.28882062,
+        "hizmetler": 3.37775517,
+        "bilgi": 9.23991095,
         "finans": 3.75030663,
-        "gayrimenkul": 2.98068188,
-        "mesleki": 1.90855241,
-        "kamu": 3.13118262,
-        "diger": 4.09056469
+        "gayrimenkul": 2.98731201,
+        "mesleki": 1.85698166,
+        "kamu": 3.09730649,
+        "diger": 4.11893029
       },
       {
         "yil": 2026,
         "ceyrek": 2,
-        "yillik": 2.32206055,
-        "ceyreklik": 1.11902479,
-        "endeks": 245.18163237,
-        "hanehalki": 3.47561067,
-        "devlet": -1.79152415,
-        "yatirim": 0.61535907,
-        "ihracat": -3.44630778,
-        "ithalat": -6.40607657,
-        "tarim": 13.2993895,
-        "sanayi": 2.39488233,
-        "insaat": -1.88706137,
-        "hizmetler": 0.46070652,
-        "bilgi": 8.6319776,
-        "finans": 2.12516634,
-        "gayrimenkul": 2.12336307,
-        "mesleki": 1.97531098,
-        "kamu": 3.95137638,
-        "diger": 3.21702114
+        "yillik": 2.23676791,
+        "ceyreklik": 1.05008975,
+        "endeks": 244.86031122,
+        "hanehalki": 3.25825464,
+        "devlet": 0.42498813,
+        "yatirim": 0.67528643,
+        "ihracat": -3.53531187,
+        "ithalat": -6.20149905,
+        "tarim": 14.25136133,
+        "sanayi": 2.39813175,
+        "insaat": -1.77383429,
+        "hizmetler": 0.46634984,
+        "bilgi": 8.7921685,
+        "finans": 1.76813848,
+        "gayrimenkul": 2.13220744,
+        "mesleki": 2.01526461,
+        "kamu": 2.85454999,
+        "diger": 2.95484198
+      },
+      {
+        "yil": 2026,
+        "ceyrek": 3,
+        "yillik": 2.95098091,
+        "ceyreklik": 0.60833523,
+        "endeks": 246.34988276,
+        "hanehalki": 2.87174605,
+        "devlet": 0.21599504,
+        "yatirim": -0.96131288,
+        "ihracat": -0.6378725,
+        "ithalat": -4.93420479,
+        "tarim": 19.01340695,
+        "sanayi": 1.83960212,
+        "insaat": -2.01859026,
+        "hizmetler": 1.35005327,
+        "bilgi": 7.7120445,
+        "finans": -2.33789991,
+        "gayrimenkul": 2.68817026,
+        "mesleki": 1.00156172,
+        "kamu": 2.2902137,
+        "diger": 4.3815092
       }
     ],
-    "alinma": "2026-10-29T09:24:53.889Z"
+    "alinma": "2026-12-03T12:02:00.069Z"
   },
   "konutSatis": {
     "kaynak": {
@@ -89691,9 +89777,26 @@
         "repo": 1336238629.02307,
         "ppf": 1729982129.70921,
         "menkul": 122671849.2436
+      },
+      {
+        "tarih": "2026-11-27",
+        "m1": 11155245412.36533,
+        "m2": 29879144962.62054,
+        "m3": 32992719740.977688,
+        "m1Yillik": 21.28183182,
+        "m2Yillik": 26.92779935,
+        "m3Yillik": 26.96080165,
+        "dolasim": 941139063.9,
+        "vadesizTl": 2861498001.82414,
+        "vadesizYp": 7352608346.641191,
+        "vadeliTl": 15020075189,
+        "vadeliYp": 3703824361.2552085,
+        "repo": 1316831686.68388,
+        "ppf": 1670453754.80417,
+        "menkul": 126289336.8691
       }
     ],
-    "alinma": "2026-11-26T12:01:11.461Z"
+    "alinma": "2026-12-03T12:02:00.069Z"
   },
   "kkm": {
     "kaynak": {
@@ -102579,23 +102682,23 @@
       }
     ],
     "son": {
-      "tarih": "2026-12-01",
-      "aktif": 11614724281,
-      "disVarlik": 7090447093,
-      "icVarlik": 5233953864,
-      "hazine": 564419861,
-      "bankaKredi": 1307536815,
-      "degerleme": -709676676,
-      "dovizYuk": 5876587256,
-      "mbParasi": 5738137025,
-      "rezervPara": 4995401776,
-      "emisyon": 980562928,
+      "tarih": "2026-12-02",
+      "aktif": 11710910875,
+      "disVarlik": 7172445094,
+      "icVarlik": 5231168608,
+      "hazine": 563556090,
+      "bankaKredi": 1309166655,
+      "degerleme": -692702828,
+      "dovizYuk": 5826750850,
+      "mbParasi": 5884160025,
+      "rezervPara": 5025490095,
+      "emisyon": 980020456,
       "zorunlu": 1024494722,
-      "serbest": 2981718257,
-      "api": -287127679,
-      "kamuMevduat": 1029862928
+      "serbest": 3012462986,
+      "api": -270925536,
+      "kamuMevduat": 1129595466
     },
-    "alinma": "2026-12-02T11:55:20.801Z"
+    "alinma": "2026-12-03T12:02:00.069Z"
   },
   "faizAyrinti": {
     "kaynak": {
