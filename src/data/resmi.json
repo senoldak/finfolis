@@ -3176,22 +3176,18 @@
     "alinma": "2026-11-02T13:59:50.416Z"
   },
   "rezerv": {
-    "tarih": "2026-12-02",
-    "netDovizPozisyonu": 19.1,
-    "degisimGunluk": 2.59,
+    "tarih": "2026-12-03",
+    "netDovizPozisyonu": 20.41,
+    "degisimGunluk": 1.31,
     "kalemler": {
-      "disVarliklarUSD": 141.34,
-      "dovizYukumlulukleriUSD": 114.82,
-      "netUluslararasiRezervUSD": 26.52,
+      "disVarliklarUSD": 143.15,
+      "dovizYukumlulukleriUSD": 115.27,
+      "netUluslararasiRezervUSD": 27.88,
       "swapStokuUSD": 0,
-      "hazineDoviziUSD": 7.42,
-      "netPozisyonUSD": 19.1
+      "hazineDoviziUSD": 7.47,
+      "netPozisyonUSD": 20.41
     },
     "gecmis": [
-      {
-        "tarih": "2026-07-29",
-        "deger": 46.34
-      },
       {
         "tarih": "2026-07-30",
         "deger": 45.68
@@ -3547,13 +3543,17 @@
       {
         "tarih": "2026-12-02",
         "deger": 19.1
+      },
+      {
+        "tarih": "2026-12-03",
+        "deger": 20.41
       }
     ],
     "kaynak": {
       "ad": "TCMB Analitik Bilanço (EVDS)",
       "url": "https://evds3.tcmb.gov.tr/"
     },
-    "alinma": "2026-12-03T12:02:00.069Z"
+    "alinma": "2026-12-04T11:58:07.221Z"
   },
   "piyasaFaizleri": {
     "kaynak": {
@@ -16911,7 +16911,7 @@
         "ay": 4,
         "genel": 130.78,
         "gelismekte": 145.47,
-        "gelismis": 125.25
+        "gelismis": 125.26
       },
       {
         "yil": 2003,
@@ -16972,14 +16972,14 @@
       {
         "yil": 2004,
         "ay": 1,
-        "genel": 147.38,
+        "genel": 147.39,
         "gelismekte": 170.38,
         "gelismis": 138.64
       },
       {
         "yil": 2004,
         "ay": 2,
-        "genel": 149.59,
+        "genel": 149.6,
         "gelismekte": 173.16,
         "gelismis": 140.64
       },
@@ -17002,7 +17002,7 @@
         "ay": 5,
         "genel": 138.05,
         "gelismekte": 155.07,
-        "gelismis": 131.61
+        "gelismis": 131.62
       },
       {
         "yil": 2004,
@@ -17042,7 +17042,7 @@
       {
         "yil": 2004,
         "ay": 11,
-        "genel": 140.68,
+        "genel": 140.69,
         "gelismekte": 159.97,
         "gelismis": 133.37
       },
@@ -17086,7 +17086,7 @@
         "ay": 5,
         "genel": 151.32,
         "gelismekte": 166.35,
-        "gelismis": 145.73
+        "gelismis": 145.74
       },
       {
         "yil": 2005,
@@ -17140,7 +17140,7 @@
       {
         "yil": 2006,
         "ay": 1,
-        "genel": 166.66,
+        "genel": 166.67,
         "gelismekte": 175.99,
         "gelismis": 163.48
       },
@@ -17156,21 +17156,21 @@
         "ay": 3,
         "genel": 166.93,
         "gelismekte": 174.31,
-        "gelismis": 164.9
+        "gelismis": 164.91
       },
       {
         "yil": 2006,
         "ay": 4,
         "genel": 166.02,
         "gelismekte": 174.01,
-        "gelismis": 163.61
+        "gelismis": 163.62
       },
       {
         "yil": 2006,
         "ay": 5,
         "genel": 154.03,
         "gelismekte": 163.44,
-        "gelismis": 150.61
+        "gelismis": 150.62
       },
       {
         "yil": 2006,
@@ -17226,12 +17226,12 @@
         "ay": 1,
         "genel": 156.25,
         "gelismekte": 161.86,
-        "gelismis": 155.14
+        "gelismis": 155.15
       },
       {
         "yil": 2007,
         "ay": 2,
-        "genel": 159.17,
+        "genel": 159.18,
         "gelismekte": 164.58,
         "gelismis": 158.24
       },
@@ -17253,7 +17253,7 @@
         "yil": 2007,
         "ay": 5,
         "genel": 164.62,
-        "gelismekte": 170.03,
+        "gelismekte": 170.04,
         "gelismis": 163.76
       },
       {
@@ -17324,7 +17324,7 @@
         "ay": 3,
         "genel": 163.86,
         "gelismekte": 167.11,
-        "gelismis": 164.33
+        "gelismis": 164.34
       },
       {
         "yil": 2008,
@@ -17427,9 +17427,9 @@
       {
         "yil": 2009,
         "ay": 6,
-        "genel": 154.14,
+        "genel": 154.15,
         "gelismekte": 152.79,
-        "gelismis": 156.73
+        "gelismis": 156.74
       },
       {
         "yil": 2009,
@@ -17448,7 +17448,7 @@
       {
         "yil": 2009,
         "ay": 9,
-        "genel": 155.79,
+        "genel": 155.8,
         "gelismekte": 155.73,
         "gelismis": 157.3
       },
@@ -17506,7 +17506,7 @@
         "ay": 5,
         "genel": 171.04,
         "gelismekte": 161.75,
-        "gelismis": 180.86
+        "gelismis": 180.87
       },
       {
         "yil": 2010,
@@ -17525,9 +17525,9 @@
       {
         "yil": 2010,
         "ay": 8,
-        "genel": 169.59,
+        "genel": 169.6,
         "gelismekte": 161.23,
-        "gelismis": 178.56
+        "gelismis": 178.57
       },
       {
         "yil": 2010,
@@ -17540,13 +17540,13 @@
         "yil": 2010,
         "ay": 10,
         "genel": 176.05,
-        "gelismekte": 170.13,
+        "gelismekte": 170.14,
         "gelismis": 182.84
       },
       {
         "yil": 2010,
         "ay": 11,
-        "genel": 174.82,
+        "genel": 174.83,
         "gelismekte": 167.7,
         "gelismis": 182.69
       },
@@ -17562,7 +17562,7 @@
         "ay": 1,
         "genel": 161.22,
         "gelismekte": 152.9,
-        "gelismis": 170.08
+        "gelismis": 170.09
       },
       {
         "yil": 2011,
@@ -17575,7 +17575,7 @@
         "yil": 2011,
         "ay": 3,
         "genel": 155.38,
-        "gelismekte": 148.59,
+        "gelismekte": 148.6,
         "gelismis": 162.78
       },
       {
@@ -17590,7 +17590,7 @@
         "ay": 5,
         "genel": 157.15,
         "gelismekte": 150.51,
-        "gelismis": 164.43
+        "gelismis": 164.44
       },
       {
         "yil": 2011,
@@ -17653,7 +17653,7 @@
         "ay": 2,
         "genel": 154.33,
         "gelismekte": 145.09,
-        "gelismis": 164
+        "gelismis": 164.01
       },
       {
         "yil": 2012,
@@ -17679,7 +17679,7 @@
       {
         "yil": 2012,
         "ay": 6,
-        "genel": 154.62,
+        "genel": 154.63,
         "gelismekte": 143.34,
         "gelismis": 166.31
       },
@@ -17821,7 +17821,7 @@
         "ay": 2,
         "genel": 135.34,
         "gelismekte": 127.93,
-        "gelismis": 143.15
+        "gelismis": 143.16
       },
       {
         "yil": 2014,
@@ -17855,7 +17855,7 @@
         "yil": 2014,
         "ay": 7,
         "genel": 146.5,
-        "gelismekte": 138.88,
+        "gelismekte": 138.89,
         "gelismis": 154.57
       },
       {
@@ -17870,7 +17870,7 @@
         "ay": 9,
         "genel": 144.95,
         "gelismekte": 134.98,
-        "gelismis": 155.3
+        "gelismis": 155.31
       },
       {
         "yil": 2014,
@@ -17917,7 +17917,7 @@
       {
         "yil": 2015,
         "ay": 4,
-        "genel": 144.46,
+        "genel": 144.47,
         "gelismekte": 129.85,
         "gelismis": 159.71
       },
@@ -17933,7 +17933,7 @@
         "ay": 6,
         "genel": 138.69,
         "gelismekte": 126.36,
-        "gelismis": 151.49
+        "gelismis": 151.5
       },
       {
         "yil": 2015,
@@ -17968,7 +17968,7 @@
         "ay": 11,
         "genel": 140.1,
         "gelismekte": 127.39,
-        "gelismis": 153.3
+        "gelismis": 153.31
       },
       {
         "yil": 2015,
@@ -17996,7 +17996,7 @@
         "ay": 3,
         "genel": 143.46,
         "gelismekte": 134.88,
-        "gelismis": 152.35
+        "gelismis": 152.36
       },
       {
         "yil": 2016,
@@ -18017,7 +18017,7 @@
         "ay": 6,
         "genel": 142.43,
         "gelismekte": 133.95,
-        "gelismis": 151.22
+        "gelismis": 151.23
       },
       {
         "yil": 2016,
@@ -18108,7 +18108,7 @@
         "ay": 7,
         "genel": 126.89,
         "gelismekte": 120.49,
-        "gelismis": 133.58
+        "gelismis": 133.59
       },
       {
         "yil": 2017,
@@ -18185,14 +18185,14 @@
         "ay": 6,
         "genel": 110.57,
         "gelismekte": 106.72,
-        "gelismis": 114.65
+        "gelismis": 114.66
       },
       {
         "yil": 2018,
         "ay": 7,
         "genel": 109.33,
         "gelismekte": 106.34,
-        "gelismis": 112.5
+        "gelismis": 112.51
       },
       {
         "yil": 2018,
@@ -18269,7 +18269,7 @@
         "ay": 6,
         "genel": 103.61,
         "gelismekte": 99.69,
-        "gelismis": 107.74
+        "gelismis": 107.75
       },
       {
         "yil": 2019,
@@ -18283,7 +18283,7 @@
         "ay": 8,
         "genel": 109.9,
         "gelismekte": 105.01,
-        "gelismis": 115.07
+        "gelismis": 115.08
       },
       {
         "yil": 2019,
@@ -18296,13 +18296,13 @@
         "yil": 2019,
         "ay": 10,
         "genel": 110.02,
-        "gelismekte": 104.84,
+        "gelismekte": 104.85,
         "gelismis": 115.51
       },
       {
         "yil": 2019,
         "ay": 11,
-        "genel": 110.85,
+        "genel": 110.86,
         "gelismekte": 105.59,
         "gelismis": 116.43
       },
@@ -18311,7 +18311,7 @@
         "ay": 12,
         "genel": 109.15,
         "gelismekte": 104.15,
-        "gelismis": 114.44
+        "gelismis": 114.45
       },
       {
         "yil": 2020,
@@ -18428,9 +18428,9 @@
       {
         "yil": 2021,
         "ay": 5,
-        "genel": 87.24,
+        "genel": 87.25,
         "gelismekte": 85.71,
-        "gelismis": 88.97
+        "gelismis": 88.98
       },
       {
         "yil": 2021,
@@ -18478,7 +18478,7 @@
         "yil": 2021,
         "ay": 12,
         "genel": 69.99,
-        "gelismekte": 68.17,
+        "gelismekte": 68.16,
         "gelismis": 72.06
       },
       {
@@ -18527,7 +18527,7 @@
         "yil": 2022,
         "ay": 7,
         "genel": 79.6,
-        "gelismekte": 75.2,
+        "gelismekte": 75.19,
         "gelismis": 84.78
       },
       {
@@ -18577,7 +18577,7 @@
         "ay": 2,
         "genel": 87.62,
         "gelismekte": 85.61,
-        "gelismis": 89.9
+        "gelismis": 89.91
       },
       {
         "yil": 2023,
@@ -18596,7 +18596,7 @@
       {
         "yil": 2023,
         "ay": 5,
-        "genel": 86.67,
+        "genel": 86.68,
         "gelismekte": 84.92,
         "gelismis": 88.66
       },
@@ -18604,7 +18604,7 @@
         "yil": 2023,
         "ay": 6,
         "genel": 77.02,
-        "gelismekte": 75.45,
+        "gelismekte": 75.44,
         "gelismis": 78.8
       },
       {
@@ -18617,23 +18617,23 @@
       {
         "yil": 2023,
         "ay": 8,
-        "genel": 78.32,
-        "gelismekte": 77.17,
+        "genel": 78.31,
+        "gelismekte": 77.16,
         "gelismis": 79.6
       },
       {
         "yil": 2023,
         "ay": 9,
-        "genel": 82.97,
-        "gelismekte": 81.35,
+        "genel": 82.98,
+        "gelismekte": 81.36,
         "gelismis": 84.79
       },
       {
         "yil": 2023,
         "ay": 10,
         "genel": 83.79,
-        "gelismekte": 81.76,
-        "gelismis": 86.1
+        "gelismekte": 81.75,
+        "gelismis": 86.09
       },
       {
         "yil": 2023,
@@ -18645,7 +18645,7 @@
       {
         "yil": 2023,
         "ay": 12,
-        "genel": 82.82,
+        "genel": 82.81,
         "gelismekte": 81.24,
         "gelismis": 84.59
       },
@@ -18653,7 +18653,7 @@
         "yil": 2024,
         "ay": 1,
         "genel": 85.54,
-        "gelismekte": 84.14,
+        "gelismekte": 84.13,
         "gelismis": 87.12
       },
       {
@@ -18668,27 +18668,27 @@
         "ay": 3,
         "genel": 87.23,
         "gelismekte": 86.23,
-        "gelismis": 88.33
+        "gelismis": 88.34
       },
       {
         "yil": 2024,
         "ay": 4,
-        "genel": 89.96,
-        "gelismekte": 88.73,
-        "gelismis": 91.34
+        "genel": 89.97,
+        "gelismekte": 88.74,
+        "gelismis": 91.35
       },
       {
         "yil": 2024,
         "ay": 5,
         "genel": 92.37,
         "gelismekte": 91.06,
-        "gelismis": 93.83
+        "gelismis": 93.84
       },
       {
         "yil": 2024,
         "ay": 6,
         "genel": 93.01,
-        "gelismekte": 91.64,
+        "gelismekte": 91.65,
         "gelismis": 94.54
       },
       {
@@ -18701,36 +18701,36 @@
       {
         "yil": 2024,
         "ay": 8,
-        "genel": 93.36,
-        "gelismekte": 92.25,
-        "gelismis": 94.6
+        "genel": 93.35,
+        "gelismekte": 92.23,
+        "gelismis": 94.59
       },
       {
         "yil": 2024,
         "ay": 9,
-        "genel": 94.1,
-        "gelismekte": 93.09,
-        "gelismis": 95.21
+        "genel": 94.11,
+        "gelismekte": 93.11,
+        "gelismis": 95.22
       },
       {
         "yil": 2024,
         "ay": 10,
         "genel": 97.1,
-        "gelismekte": 95.75,
-        "gelismis": 98.62
+        "gelismekte": 95.74,
+        "gelismis": 98.61
       },
       {
         "yil": 2024,
         "ay": 11,
-        "genel": 100.39,
-        "gelismekte": 98.58,
+        "genel": 100.38,
+        "gelismekte": 98.57,
         "gelismis": 102.42
       },
       {
         "yil": 2024,
         "ay": 12,
-        "genel": 100.73,
-        "gelismekte": 98.89,
+        "genel": 100.72,
+        "gelismekte": 98.88,
         "gelismis": 102.8
       },
       {
@@ -18738,7 +18738,7 @@
         "ay": 1,
         "genel": 104.74,
         "gelismekte": 102.59,
-        "gelismis": 107.17
+        "gelismis": 107.18
       },
       {
         "yil": 2025,
@@ -18751,14 +18751,14 @@
         "yil": 2025,
         "ay": 3,
         "genel": 102.56,
-        "gelismekte": 101.48,
-        "gelismis": 103.75
+        "gelismekte": 101.47,
+        "gelismis": 103.76
       },
       {
         "yil": 2025,
         "ay": 4,
-        "genel": 100.55,
-        "gelismekte": 100.68,
+        "genel": 100.56,
+        "gelismekte": 100.7,
         "gelismis": 100.39
       },
       {
@@ -18766,13 +18766,13 @@
         "ay": 5,
         "genel": 99.16,
         "gelismekte": 99.12,
-        "gelismis": 99.19
+        "gelismis": 99.2
       },
       {
         "yil": 2025,
         "ay": 6,
         "genel": 97.43,
-        "gelismekte": 97.9,
+        "gelismekte": 97.91,
         "gelismis": 96.89
       },
       {
@@ -18785,110 +18785,117 @@
       {
         "yil": 2025,
         "ay": 8,
-        "genel": 97.3,
-        "gelismekte": 98.07,
-        "gelismis": 96.43
+        "genel": 97.28,
+        "gelismekte": 98.06,
+        "gelismis": 96.41
       },
       {
         "yil": 2025,
         "ay": 9,
-        "genel": 98.54,
-        "gelismekte": 99.61,
+        "genel": 98.57,
+        "gelismekte": 99.65,
         "gelismis": 97.36
       },
       {
         "yil": 2025,
         "ay": 10,
-        "genel": 99.97,
-        "gelismekte": 100.77,
-        "gelismis": 99.08
+        "genel": 99.96,
+        "gelismekte": 100.76,
+        "gelismis": 99.07
       },
       {
         "yil": 2025,
         "ay": 11,
-        "genel": 99.83,
-        "gelismekte": 100.16,
+        "genel": 99.82,
+        "gelismekte": 100.15,
         "gelismis": 99.45
       },
       {
         "yil": 2025,
         "ay": 12,
-        "genel": 98.91,
-        "gelismekte": 99.63,
-        "gelismis": 98.1
+        "genel": 98.9,
+        "gelismekte": 99.62,
+        "gelismis": 98.09
       },
       {
         "yil": 2026,
         "ay": 1,
         "genel": 102.03,
-        "gelismekte": 102.82,
-        "gelismis": 101.15
+        "gelismekte": 102.81,
+        "gelismis": 101.16
       },
       {
         "yil": 2026,
         "ay": 2,
-        "genel": 102.74,
+        "genel": 102.75,
         "gelismekte": 103.6,
-        "gelismis": 101.78
+        "gelismis": 101.79
       },
       {
         "yil": 2026,
         "ay": 3,
         "genel": 104.39,
-        "gelismekte": 104.58,
-        "gelismis": 104.16
+        "gelismekte": 104.57,
+        "gelismis": 104.17
       },
       {
         "yil": 2026,
         "ay": 4,
-        "genel": 106.07,
-        "gelismekte": 106.25,
-        "gelismis": 105.85
+        "genel": 106.03,
+        "gelismekte": 106.17,
+        "gelismis": 105.86
       },
       {
         "yil": 2026,
         "ay": 5,
-        "genel": 105.87,
-        "gelismekte": 106.22,
-        "gelismis": 105.47
+        "genel": 105.82,
+        "gelismekte": 106.1,
+        "gelismis": 105.49
       },
       {
         "yil": 2026,
         "ay": 6,
-        "genel": 105.48,
-        "gelismekte": 104.91,
-        "gelismis": 106.1
+        "genel": 105.41,
+        "gelismekte": 104.77,
+        "gelismis": 106.11
       },
       {
         "yil": 2026,
         "ay": 7,
-        "genel": 106.14,
-        "gelismekte": 105.58,
+        "genel": 106.07,
+        "gelismekte": 105.44,
         "gelismis": 106.75
       },
       {
         "yil": 2026,
         "ay": 8,
-        "genel": 105.01,
-        "gelismekte": 105.08,
+        "genel": 104.9,
+        "gelismekte": 104.88,
         "gelismis": 104.91
       },
       {
         "yil": 2026,
         "ay": 9,
-        "genel": 105.1,
-        "gelismekte": 105.24,
-        "gelismis": 104.94
+        "genel": 105.25,
+        "gelismekte": 105.48,
+        "gelismis": 104.97
       },
       {
         "yil": 2026,
         "ay": 10,
-        "genel": 107.76,
-        "gelismekte": 107.5,
-        "gelismis": 108.04
+        "genel": 107.67,
+        "gelismekte": 107.46,
+        "gelismis": 107.88
+      },
+      {
+        "yil": 2026,
+        "ay": 11,
+        "genel": 107.34,
+        "gelismekte": 106.64,
+        "gelismis": 108.09
       }
     ],
-    "alinma": "2026-11-04T12:00:16.494Z"
+    "alinma": "2026-12-04T11:58:07.221Z"
   },
   "brutRezerv": {
     "kaynak": {
@@ -45297,13 +45304,13 @@
         "yil": 2026,
         "ay": 10,
         "gelir": 1291692787,
-        "harcama": 1449301587,
-        "faiz": 99715644,
-        "faizDisi": 104932018,
-        "denge": -2904697
+        "harcama": 1750250464,
+        "faiz": 300948877,
+        "faizDisi": -157608801,
+        "denge": -458557678
       }
     ],
-    "alinma": "2026-11-24T07:57:07.718Z"
+    "alinma": "2026-12-04T11:58:07.221Z"
   },
   "kredi": {
     "kaynak": {
@@ -102707,40 +102714,40 @@
       },
       {
         "tarih": "2026-12-04",
-        "aktif": 11710910875,
-        "disVarlik": 7172445094,
-        "icVarlik": 5231168608,
-        "hazine": 563556090,
-        "bankaKredi": 1309166655,
-        "degerleme": -692702828,
-        "dovizYuk": 5826750850,
-        "mbParasi": 5884160025,
-        "rezervPara": 5025490095,
-        "emisyon": 980020456,
+        "aktif": 11738265777,
+        "disVarlik": 7267279472,
+        "icVarlik": 5232131198,
+        "hazine": 563355309,
+        "bankaKredi": 1309982884,
+        "degerleme": -761144893,
+        "dovizYuk": 5852021270,
+        "mbParasi": 5886244507,
+        "rezervPara": 4969292387,
+        "emisyon": 978079491,
         "zorunlu": 1024494722,
-        "serbest": 3012462986,
-        "api": -270925536,
-        "kamuMevduat": 1129595466
+        "serbest": 2958562770,
+        "api": -226680038,
+        "kamuMevduat": 1143632158
       }
     ],
     "son": {
-      "tarih": "2026-12-02",
-      "aktif": 11710910875,
-      "disVarlik": 7172445094,
-      "icVarlik": 5231168608,
-      "hazine": 563556090,
-      "bankaKredi": 1309166655,
-      "degerleme": -692702828,
-      "dovizYuk": 5826750850,
-      "mbParasi": 5884160025,
-      "rezervPara": 5025490095,
-      "emisyon": 980020456,
+      "tarih": "2026-12-03",
+      "aktif": 11738265777,
+      "disVarlik": 7267279472,
+      "icVarlik": 5232131198,
+      "hazine": 563355309,
+      "bankaKredi": 1309982884,
+      "degerleme": -761144893,
+      "dovizYuk": 5852021270,
+      "mbParasi": 5886244507,
+      "rezervPara": 4969292387,
+      "emisyon": 978079491,
       "zorunlu": 1024494722,
-      "serbest": 3012462986,
-      "api": -270925536,
-      "kamuMevduat": 1129595466
+      "serbest": 2958562770,
+      "api": -226680038,
+      "kamuMevduat": 1143632158
     },
-    "alinma": "2026-12-04T03:52:02.300Z"
+    "alinma": "2026-12-04T11:58:07.221Z"
   },
   "faizAyrinti": {
     "kaynak": {

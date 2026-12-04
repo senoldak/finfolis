@@ -1,6 +1,32 @@
 {
   "revizyonlar": [
     {
+      "bolum": "butce",
+      "alan": "denge",
+      "donem": "2026-10",
+      "eski": -2904697,
+      "yeni": -458557678,
+      "fark": -455652981,
+      "tespit": "2026-12-04T11:58:15.512Z",
+      "kaynak": {
+        "ad": "Hazine ve Maliye Bakanlığı verisi, genel bütçe (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "butce",
+      "alan": "harcama",
+      "donem": "2026-10",
+      "eski": 1449301587,
+      "yeni": 1750250464,
+      "fark": 300948877,
+      "tespit": "2026-12-04T11:58:15.512Z",
+      "kaynak": {
+        "ad": "Hazine ve Maliye Bakanlığı verisi, genel bütçe (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
       "bolum": "tufeArindirilmis",
       "alan": "aylik",
       "donem": "2026-01",
