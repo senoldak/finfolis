@@ -1,5 +1,5 @@
 {
-  "alinma": "2026-12-04T06:01:24.312Z",
+  "alinma": "2026-12-04T08:00:34.038Z",
   "kaynaklar": [
     {
       "ad": "TÜİK ulusal veri yayımlama takvimi (Resmi İstatistik Portalı)",
@@ -1152,6 +1152,15 @@
       "baslik": "Sağlık Harcamaları İstatistikleri",
       "donem": "2025",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Sağlık-Harcamaları-İstatistikleri-2025-58148&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2026-12-08",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Türkiye Spor Kültürü Araştırması",
+      "donem": "2025",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Türkiye-Spor-Kültürü-Araştırması-2025-62068&dil=1",
       "kaynak": "tuik"
     },
     {
