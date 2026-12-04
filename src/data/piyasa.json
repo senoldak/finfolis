@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-03T21:41:09.952Z",
+  "guncelleme": "2026-12-04T03:41:01.657Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -7,7 +7,7 @@
       "deger": 50.883,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 42.445,
+      "onceki": 42.447,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -289,7 +289,7 @@
       "deger": 55.0911,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 49.5248,
+      "onceki": 49.5193,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -571,7 +571,7 @@
       "deger": 31.733,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 27.32,
+      "onceki": 27.427,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -882,21 +882,17 @@
     {
       "id": "bist100",
       "ad": "BIST 100",
-      "deger": 11107.5996,
+      "deger": 10888.2002,
       "ondalik": 2,
       "simge": "fabrika",
       "kaynak": {
         "ad": "Piyasa kapanış verisi",
         "url": "https://finfolis.com/yayin-ilkeleri/#piyasa-verisi"
       },
-      "zaman": "2026-12-02T00:00:00+03:00",
+      "zaman": "2026-12-03T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": -0.3,
+      "degisim": -2,
       "gecmis": [
-        {
-          "tarih": "2026-09-04",
-          "deger": 14012.4004
-        },
         {
           "tarih": "2026-09-07",
           "deger": 14151.5996
@@ -1144,13 +1140,17 @@
         {
           "tarih": "2026-12-02",
           "deger": 11107.5996
+        },
+        {
+          "tarih": "2026-12-03",
+          "deger": 10888.2002
         }
       ]
     },
     {
       "id": "altin",
       "ad": "Ons altın (USD)",
-      "deger": 3763,
+      "deger": 3719.8999,
       "ondalik": 2,
       "simge": "altigen",
       "kaynak": {
@@ -1159,12 +1159,8 @@
       },
       "zaman": "2026-12-03T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 2.3,
+      "degisim": -1.4,
       "gecmis": [
-        {
-          "tarih": "2026-09-04",
-          "deger": 4476.6001
-        },
         {
           "tarih": "2026-09-08",
           "deger": 4439
@@ -1411,7 +1407,11 @@
         },
         {
           "tarih": "2026-12-03",
-          "deger": 3763
+          "deger": 3770.8999
+        },
+        {
+          "tarih": "2026-12-03",
+          "deger": 3719.8999
         }
       ],
       "onEk": "$"
