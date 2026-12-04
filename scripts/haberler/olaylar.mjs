@@ -39,7 +39,7 @@ Yalnızca aynı gelişmeyi anlatan adayları grupla. Benzer konu aynı olay değ
 Her adaya finfolis'in (Türk okura dünya piyasalarını anlatan finans sitesi) okuru için 1–100 arası haber değeri puanı ver (onem).
 Ölçüt piyasa ve ekonomi etkisidir: piyasalarla, şirket finansıyla, makro ekonomiyle ya da yatırımcıyla ilgisi zayıf haberler (tüketici ürünü tanıtımı, otomobil modeli, kültür, banknot tasarımı, tatbikat, genel siyaset) en fazla 20 alır.
 90–100 = piyasayı oynatan büyük gelişme (faiz kararı, enflasyon/istihdam verisi, büyük kriz);
-70–89 = önemli gelişme (büyük şirket bilançosu, milyar dolarlık birleşme/satın alma, büyük halka arz, önemli makro veri ya da düzenleme);
+70–89 = önemli gelişme (büyük şirket bilançosu, milyar dolarlık birleşme/satın alma, büyük halka arz, önemli makro veri ya da düzenleme; bireysel yatırımcıyı ve hanehalkını doğrudan etkileyen mevduat, kredi, vergi veya SPK kararı; dikkat çeken emtia, enerji, kur veya tüketici/iş gücü hareketi);
 50–69 = kendi başına kısa haber olmaya değer, rakamlı somut gelişme (şirket haberi, sektör verisi, emtia/kur hareketi, merkez bankası açıklaması);
 30–49 = rutin ya da küçük gelişme (bültende bir satır yeter);
 1–29 = haber değeri yok (yorum, tanıtım, liste, etkinlik).
