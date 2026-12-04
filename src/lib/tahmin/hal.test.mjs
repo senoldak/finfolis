@@ -72,7 +72,9 @@ test('Eylül 2026 tahmini Python başvurusuyla aynı', () => {
   assert.deepEqual([bir(t.tahmin), ...t.a80.map(bir), ...t.a95.map(bir), t.egitimAy], [-3.7, -8.7, 7.3, -18.4, 10.1, 91]);
   const s = halSinama('sebze', tuik, hal, '2026-09').simdi;
   assert.deepEqual([bir(s.tahmin), ...s.a80.map(bir), ...s.a95.map(bir)], [-6.1, -13.3, 6.2, -18.2, 9.0]);
-  const k = karne(halSinama('toplam', tuikTum, hal).sonuclar, ['mevsim', 'oncekiAy']);
+  // Veri dosyasına bot her ay yeni TÜİK ayı ekler; karne Ekim 2026'ya kadar kesilir ki sayım sabit kalsın.
+  const tuikEkim = Object.fromEntries(Object.entries(tuikTum).filter(([a]) => a <= '2026-10'));
+  const k = karne(halSinama('toplam', tuikEkim, hal).sonuclar, ['mevsim', 'oncekiAy']);
   assert.equal(k.tum.n, 70);
   assert.ok(k.tum.model < k.tum.bazlar.mevsim);
 });
