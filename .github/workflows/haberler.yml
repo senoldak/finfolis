@@ -129,6 +129,9 @@ jobs:
           # Yalnız metin tonu (ppk-ton, tcmb-ton, fomc-ton, ecb-ton): yeni metin yoksa Gemini çağrısı yapılmaz.
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_KULLANIM_DOSYASI: ${{ runner.temp }}/gemini-kullanim.json
+          # Emsal ülkeler: OECD GitHub sunucularına 500 döndüğü için istekler saat Worker'ının aktarıcısından geçer.
+          MOTOR_URL: ${{ vars.MOTOR_URL }}
+          MOTOR_ANAHTARI: ${{ secrets.MOTOR_ANAHTARI }}
         # Her betik `calistir` ile çalışır: hata veren betik işi düşürmez ama adı ve son hata satırı kaydedilir; sonraki
         # adım (Veri durumunu saate bildir) Redaksjon alarm grubuna alarm açar, düzelince "Düzeldi" gider.
         run: |

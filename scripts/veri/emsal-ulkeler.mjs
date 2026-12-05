@@ -13,7 +13,7 @@
 // Kaynak düşerse ya da çekirdek göstergelerden biri hiçbir ülke için gelmezse eski JSON ezilmez, çıkış kodu 1 olur.
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { hentMetin, sleep } from '../haberler/lib.mjs';
+import { USER_AGENT, sleep } from '../haberler/lib.mjs';
 import { ULKELER, faizSatiri, tcmbIleUzat, reelFaiz } from '../../src/lib/dunya-faizleri.mjs';
 import { csvAyristir, emsalSatiri, baslikDonemleri } from '../../src/lib/emsal-ulkeler.mjs';
 import { bisFaizSerileri } from './dunya-faizleri.mjs';
@@ -41,13 +41,40 @@ export const GOSTERGELER = [
   { anahtar: 'reel', ad: 'Reel faiz (puan)', kaynak: 'Hesaplama', uc: 'politika faizi (BIS) − TÜFE (OECD)', olcu: 'aynı satırdaki iki değerin farkı' },
 ];
 
+// OECD, GitHub sunucularından gelen isteklere 500 dönüyor (25 Kasım 2026'dan beri fiyat, 30 Kasım'dan beri KEI akışı
+// hiç alınamadı; aynı sorgular başka ağdan 200). MOTOR_URL ve MOTOR_ANAHTARI varsa istek saat Worker'ının aktarıcısından
+// (GET /motor/finfolis/oecd) geçer. Aktarıcı OECD'nin durumunu taşır; yanıtında x-aktaran başlığı yoksa ya da saate
+// ulaşılamazsa doğrudan OECD denenir. Hata mesajı biçimi hentMetin ile aynı ("<durum> <metin>: <adres>").
+export async function oecdIndir(yol, { env = process.env, fetchFn = fetch } = {}) {
+  const adres = `${OECD}/${yol}`;
+  const oku = async (r) => {
+    const metin = await r.text();
+    if (!r.ok) throw new Error(`${r.status} ${r.statusText}: ${adres}`);
+    return metin;
+  };
+  if (env.MOTOR_URL && env.MOTOR_ANAHTARI) {
+    let r = null;
+    try {
+      r = await fetchFn(`${env.MOTOR_URL.replace(/\/+$/, '')}/motor/finfolis/oecd?yol=${encodeURIComponent(yol)}`, {
+        headers: { Authorization: `Bearer ${env.MOTOR_ANAHTARI}`, 'User-Agent': USER_AGENT },
+        signal: AbortSignal.timeout(120000),
+      });
+    } catch (e) {
+      console.warn(`OECD aktarıcısına ulaşılamadı, doğrudan deneniyor: ${e?.name ?? e}`);
+    }
+    if (r?.headers.get('x-aktaran') === 'mecmua-saat') return oku(r);
+    if (r) console.warn(`OECD aktarıcısı yanıt vermedi (${r.status}), doğrudan deneniyor`);
+  }
+  return oku(await fetchFn(adres, { headers: { 'User-Agent': USER_AGENT, ...KABUL }, signal: AbortSignal.timeout(120000) }));
+}
+
 // OECD, eşleşme bulamayınca 404 döner; bu hata değil, boş sonuçtur. Aralıklı 5xx / 429 yanıtları için 3 kez denenir;
 // OECD'nin istek sınırı çok dar: 429'da 60 sn, diğer hatalarda 15/30 sn beklenir; sorgular arası 20 sn.
 async function oecdCek(yol) {
   let son;
   for (let deneme = 1; deneme <= 3; deneme++) {
     try {
-      return csvAyristir(await hentMetin(`${OECD}/${yol}`, { timeout: 120000, headers: KABUL }));
+      return csvAyristir(await oecdIndir(yol));
     } catch (e) {
       if (String(e?.message).startsWith('404')) return [];
       son = e;
