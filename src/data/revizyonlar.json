@@ -1,6 +1,110 @@
 {
   "revizyonlar": [
     {
+      "bolum": "tufeArindirilmis",
+      "alan": "aylik",
+      "donem": "2026-01",
+      "eski": 2.9341,
+      "yeni": 2.9052,
+      "fark": -0.0289,
+      "tespit": "2026-12-05T07:57:05.630Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, mevsim etkisinden arındırılmış TÜFE (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "tufeArindirilmis",
+      "alan": "aylik",
+      "donem": "2026-04",
+      "eski": 3.3935,
+      "yeni": 3.404,
+      "fark": 0.0105,
+      "tespit": "2026-12-05T07:57:05.630Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, mevsim etkisinden arındırılmış TÜFE (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "tufeArindirilmis",
+      "alan": "aylik",
+      "donem": "2026-05",
+      "eski": 1.8761,
+      "yeni": 1.8956,
+      "fark": 0.0196,
+      "tespit": "2026-12-05T07:57:05.630Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, mevsim etkisinden arındırılmış TÜFE (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "tufeArindirilmis",
+      "alan": "aylik",
+      "donem": "2026-06",
+      "eski": 1.7295,
+      "yeni": 1.7478,
+      "fark": 0.0183,
+      "tespit": "2026-12-05T07:57:05.630Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, mevsim etkisinden arındırılmış TÜFE (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "tufeArindirilmis",
+      "alan": "aylik",
+      "donem": "2026-07",
+      "eski": 2.2053,
+      "yeni": 2.2258,
+      "fark": 0.0205,
+      "tespit": "2026-12-05T07:57:05.630Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, mevsim etkisinden arındırılmış TÜFE (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "tufeArindirilmis",
+      "alan": "aylik",
+      "donem": "2026-08",
+      "eski": 2.2056,
+      "yeni": 2.2241,
+      "fark": 0.0184,
+      "tespit": "2026-12-05T07:57:05.630Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, mevsim etkisinden arındırılmış TÜFE (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "tufeArindirilmis",
+      "alan": "aylik",
+      "donem": "2026-09",
+      "eski": 1.6214,
+      "yeni": 1.6363,
+      "fark": 0.0149,
+      "tespit": "2026-12-05T07:57:05.630Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, mevsim etkisinden arındırılmış TÜFE (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "tufeArindirilmis",
+      "alan": "aylik",
+      "donem": "2026-10",
+      "eski": 2.1394,
+      "yeni": 2.1701,
+      "fark": 0.0307,
+      "tespit": "2026-12-05T07:57:05.630Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, mevsim etkisinden arındırılmış TÜFE (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
       "bolum": "butce",
       "alan": "denge",
       "donem": "2026-10",
