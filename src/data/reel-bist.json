@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-04T13:55:04.005Z",
+  "guncelleme": "2026-12-05T03:59:51.114Z",
   "endeks": "BİST 30 (XU030)",
   "bazTarih": "2014-09",
   "kaynaklar": [
@@ -69,11 +69,11 @@
       "tarih": "2026-11",
       "yil": 2026,
       "ay": 11,
-      "bistKapanis": 13665.2,
+      "bistKapanis": 13719.6,
       "tufeCarpani": 18.58,
       "tufeYillik": 30.08,
       "tufeAylik": 1.11,
-      "reelEndeks": 74.3
+      "reelEndeks": 74.6
     },
     "zirve": {
       "tarih": "2023-06",
@@ -85,10 +85,10 @@
       "reelEndeks": 58.7,
       "bistKapanis": 1067.91
     },
-    "reelDegisimToplam": -25.7,
-    "reelDegisim1Yil": -14.1,
-    "reelDegisim5Yil": -9.9,
-    "nominalDegisimToplam": 1280.9
+    "reelDegisimToplam": -25.4,
+    "reelDegisim1Yil": -13.8,
+    "reelDegisim5Yil": -9.6,
+    "nominalDegisimToplam": 1286.4
   },
   "noktalar": [
     {
@@ -1555,11 +1555,11 @@
       "tarih": "2026-11",
       "yil": 2026,
       "ay": 11,
-      "bistKapanis": 13665.2,
+      "bistKapanis": 13719.6,
       "tufeCarpani": 18.58,
       "tufeYillik": 30.08,
       "tufeAylik": 1.11,
-      "reelEndeks": 74.3
+      "reelEndeks": 74.6
     }
   ]
 }
