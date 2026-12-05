@@ -32,7 +32,7 @@ import { sayiciSar, sayiYaz } from './gunluk-sayi.mjs';
 import { BUTCE_MS, MAKS_HABER, temiz, varsayilanKaynaklar, uyarlayiciKur, yerelTur } from './uyarlayici.mjs';
 import { turSec } from './motor-modu.mjs';
 
-export { ONCELIKLI_ONEM, MAKS_HABER, KAYNAK_BUTCE_MS, BUTCE_MS, BULTEN_PAYI_MS, TERFI_ESIGI, RSS_TERFI_ESIGI, terfiMi, terfiOzeti, varsayilanKapak } from './uyarlayici.mjs';
+export { ONCELIKLI_ONEM, MAKS_HABER, KAYNAK_BUTCE_MS, BUTCE_MS, BULTEN_PAYI_MS, TERFI_ESIGI, RSS_TERFI_ESIGI, TERFI_ESIGI_KARAR, terfiMi, terfiOzeti, varsayilanKapak } from './uyarlayici.mjs';
 
 const HER = path.dirname(fileURLToPath(import.meta.url));
 const ROT = path.resolve(HER, '../..');

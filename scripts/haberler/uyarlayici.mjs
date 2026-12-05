@@ -99,8 +99,13 @@ export function varsayilanKapak(yazi, o) {
 // bültende satır olur. Ücretli tek kaynak terfi etmez.
 export const TERFI_ESIGI = 60;
 export const RSS_TERFI_ESIGI = 60;
-export const terfiMi = (o) =>
-  o.onem >= ((o.adaylar ?? []).some(olaylarModulu.resmiMi) ? TERFI_ESIGI : RSS_TERFI_ESIGI) && o.icerikli && !o.ucretliTek;
+// 5 Aralık 2026 sahibinin kararı: onem'i Gemini Decisions puanından gelen olay 55'le terfi eder (Decisions puanları
+// ölçümde ~8 puan düşük geldi; ölçüm notu mecmua deposunda docs/olcum-decisions-puan-2026-12-05.md). Flash yedek yolu ve
+// GEMINI_KARAR=0 bugünkü 60 kuralına döner.
+export const TERFI_ESIGI_KARAR = 55;
+const terfiEsigi = (o) =>
+  o.onemKaynak === 'karar' ? TERFI_ESIGI_KARAR : (o.adaylar ?? []).some(olaylarModulu.resmiMi) ? TERFI_ESIGI : RSS_TERFI_ESIGI;
+export const terfiMi = (o) => o.onem >= terfiEsigi(o) && o.icerikli && !o.ucretliTek;
 const ARALIKLAR = [[90, 100, '90+'], [70, 89, '70-89'], [50, 69, '50-69'], [30, 49, '30-49'], [0, 29, '0-29']];
 // Log satırı: gruplamadan çıkan yeni olayların önem dağılımı ve terfi etmeme nedenleri (darboğaz görünsün diye).
 export function terfiOzeti(olaylar) {
@@ -396,7 +401,7 @@ export function uyarlayiciKur({ durum, simdi, ayar = {}, bag = {} }) {
     // Şablon yazılan adaylar (eşik olayları) Gemini'siz yazılır: gruplama çağrısına girmez, her biri kendi olayıdır.
     // Mükerrer denetimi yine çalışır: tekrarlariAyikla (72 saat) ve olayYaz içindeki mukerrerBul, ikisi de Gemini'siz.
     const sablonAdaylari = gelen.filter((a) => a.sablonYazi);
-    const { yeni: grupYeni, bilinen, grupHatasi } = await B.olaylar.olaylariGrupla(gelen.filter((a) => !a.sablonYazi), durum.olaylar, { gemini: B.gemini, onbellek: durum.olayOnbellek, surumEki: `esik${TERFI_ESIGI}/${RSS_TERFI_ESIGI}`, simdi, gomme: B.gommeAyari({ onbellekDosyasi: GOMME_ONBELLEGI }) });
+    const { yeni: grupYeni, bilinen, grupHatasi } = await B.olaylar.olaylariGrupla(gelen.filter((a) => !a.sablonYazi), durum.olaylar, { gemini: B.gemini, onbellek: durum.olayOnbellek, surumEki: `esik${TERFI_ESIGI}/${RSS_TERFI_ESIGI}/${TERFI_ESIGI_KARAR}/karar1`, simdi, gomme: B.gommeAyari({ onbellekDosyasi: GOMME_ONBELLEGI }) });
     if (grupHatasi) {
       // Gruplama yoksa mükerrer yayın riski: terfi ve bülten atlanır, adaylar görülmedi kalır.
       hatalar.push('olay gruplama başarısız; terfi ve bülten sonraki çalıştırmaya kaldı');

@@ -17,3 +17,15 @@ test('terfiOzeti: önem dağılımını ve terfi etmeme nedenlerini sayar', () =
   const ol = [olay('rss:a', 80), olay('rss:b', 60), olay('rss:c', 72), { ...olay('rss:d', 80), icerikli: false }, { ...olay('rss:e', 95), ucretliTek: true }, olay('rss:f', 20)];
   assert.equal(terfiOzeti(ol), 'olaylar: 6 yeni (önem 90+:1 70-89:3 50-69:1 30-49:0 0-29:1); terfi 3, eşik altı 1, içeriksiz 1, ücretli 1');
 });
+
+// 5 Aralık 2026: Decisions puanları ~8 puan düşük geldiği için onem'i Decisions'tan gelen olay 55'le terfi eder.
+test('terfiMi: Decisions kaynaklı onem 55 ister; Flash ve taban onem bugünkü 60 kuralında', async () => {
+  const { TERFI_ESIGI_KARAR } = await import('./hent-haberler.mjs');
+  assert.equal(TERFI_ESIGI_KARAR, 55);
+  assert.equal(terfiMi({ ...olay('rss:x', 57), onemKaynak: 'karar' }), true);
+  assert.equal(terfiMi({ ...olay('fed:x', 55), onemKaynak: 'karar' }), true);
+  assert.equal(terfiMi({ ...olay('rss:x', 54), onemKaynak: 'karar' }), false);
+  assert.equal(terfiMi({ ...olay('rss:x', 57), onemKaynak: 'flash' }), false);
+  assert.equal(terfiMi(olay('rss:x', 57)), false); // taban/ipucu onem
+  assert.equal(terfiMi({ ...olay('rss:x', 70), onemKaynak: 'karar', ucretliTek: true }), false);
+});

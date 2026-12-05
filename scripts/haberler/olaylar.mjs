@@ -1,8 +1,11 @@
 // Olay gruplama: aynı olayı anlatan adayları tek olaya birleştirir, 7 günlük olay hafızasıyla eşler.
-// Aynı çağrıda her adaya haber değeri puanı (1–100) verilir; olayın önemi kaynağın önemiyle puanın büyüğüdür.
+// Her adaya haber değeri puanı (1–100) verilir; olayın önemi kaynağın önemiyle puanın büyüğüdür.
 // Böylece genel RSS adayları (kaynak önemi 40/100) da büyük bir gelişmeyse kısa habere terfi edebilir.
+// Aralık 2026: puan Gemini Decisions API'den (karar.mjs) gelir; gruplama ve hafıza eşleştirmesi Flash-Lite'ta kalır.
+// Decisions kapalıysa ya da bir parçası başarısızsa gruplama çağrısı bugünkü gibi puan da ister (yedek yol).
 import { createHash } from 'node:crypto';
 import { gemini as varsayilanGemini } from './lib.mjs';
+import { puanla, kararAcik, soruMetni } from './karar.mjs';
 import { benzerlik, bilesenler, olcumSatiri } from './gomme.mjs';
 import { RESMI_BESLEMELER } from './kaynaklar/resmi-beslemeler.mjs';
 
@@ -32,10 +35,15 @@ const SEMA = {
   },
   required: ['gruplar'],
 };
+// Decisions puanı alınınca gruplama şeması puansız (daha kısa çıkış).
+const { puanlar: _puanlar, ...GRUPLAMA_ALANLARI } = SEMA.properties;
+const SEMA_GRUPLAMA = { ...SEMA, properties: GRUPLAMA_ALANLARI };
 
-const SISTEM = `Sen bir haber editörüsün. Aynı olayı anlatan haber adaylarını gruplar, ayrıca daha önce işlenmiş olaylarla eşleştirirsin.
+// SISTEM = gruplama kuralları + puan paragrafı (yedek yol, bugünkü istemle birebir); SISTEM_GRUPLAMA puan paragrafsız.
+const SISTEM_GRUPLAMA = `Sen bir haber editörüsün. Aynı olayı anlatan haber adaylarını gruplar, ayrıca daha önce işlenmiş olaylarla eşleştirirsin.
 Kural: aynı kurumun yeni bir belgesi ya da yeni bir rakamı (karar -> tutanak, veri -> revizyon) YENİ olaydır; aynı konuyla ilgili olsa bile eski olayla eşleştirme ve aynı gruba koyma.
-Yalnızca aynı gelişmeyi anlatan adayları grupla. Benzer konu aynı olay değildir: farklı ülkede, farklı şirkette ya da farklı kurumda yaşanan gelişmeler (ör. ABD'de tatil harcamaları ile İngiltere'de enerji faturaları) ayrı olaylardır.
+Yalnızca aynı gelişmeyi anlatan adayları grupla. Benzer konu aynı olay değildir: farklı ülkede, farklı şirkette ya da farklı kurumda yaşanan gelişmeler (ör. ABD'de tatil harcamaları ile İngiltere'de enerji faturaları) ayrı olaylardır.`;
+const SISTEM = `${SISTEM_GRUPLAMA}
 Her adaya finfolis'in (Türk okura dünya piyasalarını anlatan finans sitesi) okuru için 1–100 arası haber değeri puanı ver (onem).
 Ölçüt piyasa ve ekonomi etkisidir: piyasalarla, şirket finansıyla, makro ekonomiyle ya da yatırımcıyla ilgisi zayıf haberler (tüketici ürünü tanıtımı, otomobil modeli, kültür, banknot tasarımı, tatbikat, genel siyaset) en fazla 20 alır.
 90–100 = piyasayı oynatan büyük gelişme (faiz kararı, enflasyon/istihdam verisi, büyük kriz);
@@ -44,6 +52,31 @@ Her adaya finfolis'in (Türk okura dünya piyasalarını anlatan finans sitesi) 
 30–49 = rutin ya da küçük gelişme (bültende bir satır yeter);
 1–29 = haber değeri yok (yorum, tanıtım, liste, etkinlik).
 Aralığın içinde ince ayar yap. 70 ve üstü ayrı haber olarak yayımlanır, altı yalnız bültende satır olur: emin değilsen 70 verme.`;
+
+// Decisions API ile puanlama (Gemini 'score' sorusu): model sayı üretmez, düzeylere olasılık verir; puan = round(Σ p × temsil).
+// Etiketler SISTEM'deki bant tanımlarının kısa hâli. 50–69 bandı terfi eşiğinde (TERFI_ESIGI = 60) ikiye bölündü.
+export const BANTLAR = [
+  { etiket: 'Haber değeri yok', temsil: 15 },
+  { etiket: 'Rutin ya da küçük gelişme', temsil: 40 },
+  { etiket: 'Kısa haber için sınırda somut gelişme', temsil: 55 },
+  { etiket: 'Kısa haber olmaya değer somut gelişme', temsil: 65 },
+  { etiket: 'Önemli gelişme', temsil: 80 },
+  { etiket: 'Piyasayı oynatan büyük gelişme', temsil: 95 },
+];
+
+// SISTEM'in puan paragrafından yalnız sayı biçimi cümleleri atıldı (1–100 puan, ince ayar, "70 ve üstü ayrı haber… emin
+// değilsen 70 verme"); ölçüt, "ilgisi zayıf olan en fazla en düşük düzey" kuralı ve bant tanımları aynı.
+export const PUAN_YONERGESI = `Sen bir haber editörüsün. Sana tek bir haber adayı sorulacak; finfolis'in (Türk okura dünya piyasalarını anlatan finans sitesi) okuru için haber değerini aşağıdaki düzeylerle değerlendir.
+Ölçüt piyasa ve ekonomi etkisidir: piyasalarla, şirket finansıyla, makro ekonomiyle ya da yatırımcıyla ilgisi zayıf haberler (tüketici ürünü tanıtımı, otomobil modeli, kültür, banknot tasarımı, tatbikat, genel siyaset) en fazla en düşük düzeyi alır.
+Düzeyler:
+Piyasayı oynatan büyük gelişme = faiz kararı, enflasyon/istihdam verisi, büyük kriz.
+Önemli gelişme = büyük şirket bilançosu, milyar dolarlık birleşme/satın alma, büyük halka arz, önemli makro veri ya da düzenleme; bireysel yatırımcıyı ve hanehalkını doğrudan etkileyen mevduat, kredi, vergi veya SPK kararı; dikkat çeken emtia, enerji, kur veya tüketici/iş gücü hareketi.
+Kısa haber olmaya değer somut gelişme = kendi başına kısa haber olmaya değer, rakamlı somut gelişme (şirket haberi, sektör verisi, emtia/kur hareketi, merkez bankası açıklaması).
+Kısa haber için sınırda somut gelişme = rakamlı somut gelişme, ama kendi başına kısa haber olmak için sınırda.
+Rutin ya da küçük gelişme = rutin ya da küçük gelişme (bültende bir satır yeter).
+Haber değeri yok = yorum, tanıtım, liste, etkinlik.
+Emin değilsen daha düşük düzeyi seç.`;
+export const PUAN_SORUSU = (metin) => `Haber: ${soruMetni(metin)}\nBu haberin finfolis okuru için haber değeri hangi düzeyde?`;
 
 // Katman 2 (Gemini kota planı): gruplama istemi eskiden bütün 7 günlük hafızayı taşıyordu (~1.000 kayıt, ~50 bin
 // token). Artık yalnız adaylarla en az iki ayırt edici kelime paylaşan kayıtlar gider; 7 günlük koruma sürer.
@@ -99,6 +132,9 @@ export function olayYap(adaylar) {
     for (const k of a.gizliKaynaklar ?? []) if (!gizliKaynaklar.some((x) => x.url === k.url)) gizliKaynaklar.push(k);
   }
   const enOnemli = adaylar.reduce((m, a) => ((a.onem ?? 0) > (m.onem ?? 0) ? a : m), ilk);
+  // onemKaynak: olayın onem'ini veren üyenin puan kaynağı ('karar' | 'flash'); taban/ipucu onem'inde alan yok.
+  // Terfi eşiği buna göre seçilir (uyarlayici.mjs terfiMi).
+  const kaynakli = enOnemli.onemKaynak ? { onemKaynak: enOnemli.onemKaynak } : {};
   return {
     id: ilk.id,
     baslik: ilk.baslik,
@@ -112,6 +148,7 @@ export function olayYap(adaylar) {
     gizliKaynaklar,
     ucretliTek: adaylar.every((a) => a.ucretli),
     icerikli: adaylar.some((a) => resmiMi(a) || acikTamMetinMi(a)),
+    ...kaynakli,
   };
 }
 
@@ -124,6 +161,8 @@ export const ONBELLEK_GUN = 3;
 export const gruplamaSurumu = (ek = '') =>
   createHash('sha1').update(`${SISTEM}
 ${JSON.stringify(SEMA)}
+${PUAN_YONERGESI}
+${JSON.stringify(BANTLAR)}
 ${ek}`).digest('hex').slice(0, 10);
 
 function onbellekHazirla(onbellek, surum, simdi) {
@@ -137,19 +176,20 @@ function onbellekHazirla(onbellek, surum, simdi) {
 }
 
 // Gruplama çağrısı (istem + bir kez yeniden deneme). Döner: Gemini yanıtı ya da null.
-async function gruplamaSor(adaylar, ilgili, gemini) {
+// puanIste: false ise (puanlar Decisions'tan) istem ve şemada puan yok.
+async function gruplamaSor(adaylar, ilgili, gemini, { puanIste = true } = {}) {
   const istem = `ADAYLAR:
 ${adaylar.map((a, i) => `${i}. ${a.baslik} — ${String(a.ozet ?? a.kaynakMetni ?? '').slice(0, ADAY_OZET)}`).join('\n')}
 
 HAFIZA (son 7 günde işlenen, adaylara benzeyen olaylar):
 ${ilgili.length ? ilgili.map((h) => `[${h.id}] ${String(h.ozet ?? '').slice(0, HAFIZA_OZET)}`).join('\n') : '(yok)'}
 
-Çıktı: gruplar = aynı olayı anlatan aday numaraları (her aday en çok bir grupta); eslesen = hafızadaki bir olayla aynı olan adaylar ({aday, hafiza: hafıza id'si}); puanlar = her aday için {aday, onem}.`;
+Çıktı: gruplar = aynı olayı anlatan aday numaraları (her aday en çok bir grupta); eslesen = hafızadaki bir olayla aynı olan adaylar ({aday, hafiza: hafıza id'si})${puanIste ? '; puanlar = her aday için {aday, onem}' : ''}.`;
   // Gruplama başarısızsa bütün tur boşa gider; bir kez daha denenir.
   let r = null;
   for (let deneme = 1; deneme <= 2 && !r; deneme++) {
     try {
-      r = await gemini({ sistem: SISTEM, istem, sema: SEMA, dusunme: 'minimal' });
+      r = await gemini({ sistem: puanIste ? SISTEM : SISTEM_GRUPLAMA, istem, sema: puanIste ? SEMA : SEMA_GRUPLAMA, dusunme: 'minimal' });
       if (!r) console.warn(`[olaylar] gruplama: Gemini boş yanıt verdi (${deneme}. deneme)`);
     } catch (e) {
       console.warn(`[olaylar] gruplama: Gemini hatası (${deneme}. deneme): ${e.message}`);
@@ -206,10 +246,10 @@ export function paketle(bilesen, azami = PAKET_AZAMI) {
 }
 
 // Her paket ayrı çağrı; yanıtlar genel aday numaralarına çevrilip birleşir. Bir paket düşerse null (gruplama hatası).
-async function paketliSor(adaylar, hafiza, v, alt, gemini) {
+async function paketliSor(adaylar, hafiza, v, alt, gemini, secenek = {}) {
   const r = { gruplar: [], eslesen: [], puanlar: [] };
   for (const paket of paketle(bilesenler(v.a, alt))) {
-    const p = await gruplamaSor(paket.map((i) => adaylar[i]), hafizaBirlesimi(paket, adaylar, hafiza, v, alt), gemini);
+    const p = await gruplamaSor(paket.map((i) => adaylar[i]), hafizaBirlesimi(paket, adaylar, hafiza, v, alt), gemini, secenek);
     if (!p) return null;
     const genel = (j) => (Number.isInteger(j) ? paket[j] : undefined);
     for (const g of Array.isArray(p.gruplar) ? p.gruplar : []) if (Array.isArray(g)) r.gruplar.push(g.map(genel).filter((i) => i !== undefined));
@@ -273,8 +313,20 @@ export function tutarsizlariAyir(gruplar, vektorler, esik = GRUP_BENZERLIK_ALT) 
   return { gruplar: yeni, cikan };
 }
 
+// Model puanını 1–100'e sıkıştırır (Decisions 0–100 verir; finfolis puanları 1–100). Sayı değilse null.
+const puanSinirla = (p) => (Number.isFinite(p) ? Math.min(100, Math.max(1, Math.round(p))) : null);
+
+// Puan yalnızca önemi yükseltir. Model puanı adayın onem'ine eşit ya da büyükse onem'i o belirler: onemKaynak = puanın
+// kaynağı ('karar' | 'flash'; kaynağı bilinmeyen puanda alan eklenmez).
+function puanUygula(a, m) {
+  const { onemKaynak: _eski, ...aday } = a;
+  if (!m?.puan || m.puan < (a.onem ?? 0)) return aday;
+  return { ...aday, onem: m.puan, ...(m.kaynak ? { onemKaynak: m.kaynak } : {}) };
+}
+
 // gomme: { kip, alt, vektorle, onbellek, log } (Gemini Faz 2); yoksa bugünkü yol.
-export async function olaylariGrupla(adaylar, hafiza = [], { gemini = varsayilanGemini, onbellek, surumEki = '', simdi = new Date(), gomme = null } = {}) {
+// karar: Decisions puanlayıcısı (karar.mjs puanla); env: GEMINI_API_KEY / GEMINI_KARAR (kararAcik).
+export async function olaylariGrupla(adaylar, hafiza = [], { gemini = varsayilanGemini, onbellek, surumEki = '', simdi = new Date(), gomme = null, karar = puanla, env = process.env } = {}) {
   if (!adaylar.length) return { yeni: [], bilinen: [] };
   // Ön eleme açıkken eşik değişince önbellek boşalsın.
   const surum = gomme?.kip === 'acik' ? `${surumEki}/gomme${gomme.alt}` : surumEki;
@@ -288,10 +340,23 @@ export async function olaylariGrupla(adaylar, hafiza = [], { gemini = varsayilan
         gruplar.set(k.grup, []);
         anahtarlar.push(k.grup);
       }
-      gruplar.get(k.grup).push({ ...a, onem: Math.max(a.onem ?? 0, Number.isInteger(k.puan) ? k.puan : 0) });
+      gruplar.get(k.grup).push(puanUygula(a, Number.isInteger(k.puan) ? { puan: k.puan, kaynak: k.kaynak } : null));
     });
     return { yeni: anahtarlar.map((g) => olayYap(gruplar.get(g))), bilinen: [], onbellekten: true };
   }
+  // Decisions puanı gruplamadan önce alınır. undefined = parça başarısız (o adaylar için gruplama puan da ister),
+  // null = cevapsız (puansız kalır, Flash'a da sorulmaz).
+  const kp = kararAcik(env)
+    ? await karar({
+        yonerge: PUAN_YONERGESI,
+        metinler: adaylar.map((a) => `${a.baslik} — ${String(a.ozet ?? a.kaynakMetni ?? '').slice(0, ADAY_OZET)}`),
+        bantlar: BANTLAR,
+        soru: PUAN_SORUSU,
+        amac: 'olaylar/puan',
+        env,
+      })
+    : null;
+  const puanIste = !kp || kp.some((p) => p === undefined);
   // Gemini Faz 2: gömme ölçümü (golge) ya da ön eleme (acik). Gömme yoksa bugünkü tek çağrı.
   // Ölçümde yalnız istemdeki hafıza kayıtları vektörlenir (günlük gömme kotası; eşleşmeler zaten bunlardan).
   const gHafiza = gomme?.kip === 'golge' ? ilgiliHafiza(adaylar, hafiza) : hafiza;
@@ -299,10 +364,10 @@ export async function olaylariGrupla(adaylar, hafiza = [], { gemini = varsayilan
   let r;
   // Vektörü olmayan aday hangi bileşene ait bilinmez: paketlenirse eşinden ayrılabilir, o zaman tek çağrı.
   if (v && gomme.kip === 'acik' && adaylar.length > PAKET_AZAMI && v.a.every(Boolean)) {
-    r = await paketliSor(adaylar, hafiza, v, gomme.alt, gemini);
+    r = await paketliSor(adaylar, hafiza, v, gomme.alt, gemini, { puanIste });
   } else {
     const ilgili = v && gomme.kip === 'acik' ? hafizaBirlesimi(adaylar.map((_, i) => i), adaylar, hafiza, v, gomme.alt) : ilgiliHafiza(adaylar, hafiza);
-    r = await gruplamaSor(adaylar, ilgili, gemini);
+    r = await gruplamaSor(adaylar, ilgili, gemini, { puanIste });
   }
   if (v && gomme.kip === 'golge' && r) olcumYaz(r, adaylar, gHafiza, v, gomme.log ?? console.log);
   if (v && r) {
@@ -316,13 +381,20 @@ export async function olaylariGrupla(adaylar, hafiza = [], { gemini = varsayilan
     if (Number.isInteger(e?.aday) && adaylar[e.aday] && hafizaIdleri.has(e.hafiza)) bilinenIdx.add(e.aday);
   }
 
-  // Puan yalnızca önemi yükseltir; 1–100 dışındaki puanlar yok sayılır.
-  const puanli = adaylar.map((a) => ({ ...a }));
-  for (const p of Array.isArray(r?.puanlar) ? r.puanlar : []) {
-    if (Number.isInteger(p?.aday) && puanli[p.aday] && Number.isInteger(p.onem) && p.onem >= 1 && p.onem <= 100) {
-      puanli[p.aday].onem = Math.max(puanli[p.aday].onem ?? 0, p.onem);
-    }
+  // Adayın model puanı: Decisions sayısı; Decisions parçası başarısızsa (ya da kapalıysa) Flash puanı; cevapsızsa yok.
+  // Flash puanı yalnız istendiyse kullanılır; 1–100 dışındaki puanlar yok sayılır.
+  const flash = new Map();
+  for (const p of puanIste && Array.isArray(r?.puanlar) ? r.puanlar : []) {
+    if (Number.isInteger(p?.aday) && Number.isInteger(p.onem) && p.onem >= 1 && p.onem <= 100) flash.set(p.aday, p.onem);
   }
+  const modelPuani = adaylar.map((_, i) => {
+    const k = kp?.[i];
+    if (k === null) return null;
+    if (k !== undefined) return { puan: puanSinirla(k), kaynak: 'karar' };
+    return flash.has(i) ? { puan: flash.get(i), kaynak: 'flash' } : null;
+  });
+
+  const puanli = adaylar.map((a, i) => puanUygula(a, modelPuani[i]));
 
   const kullanildi = new Set();
   const gruplar = [];
@@ -344,13 +416,13 @@ export async function olaylariGrupla(adaylar, hafiza = [], { gemini = varsayilan
   });
   gruplar.sort((x, y) => x[0] - y[0]);
 
+  // Önbellek kaydı: son model puanı ve geldiği yol (kaynak: 'karar' | 'flash'); puansız aday null.
   if (kayitlar && r) {
-    const puanlar = new Map();
-    for (const p of Array.isArray(r.puanlar) ? r.puanlar : []) {
-      if (Number.isInteger(p?.aday) && Number.isInteger(p.onem) && p.onem >= 1 && p.onem <= 100) puanlar.set(p.aday, p.onem);
-    }
     for (const g of gruplar) {
-      for (const i of g) kayitlar[adaylar[i].id] = { puan: puanlar.get(i) ?? null, grup: adaylar[g[0]].id, zaman: simdi.toISOString() };
+      for (const i of g) {
+        const m = modelPuani[i];
+        kayitlar[adaylar[i].id] = { puan: m?.puan ?? null, ...(m ? { kaynak: m.kaynak } : {}), grup: adaylar[g[0]].id, zaman: simdi.toISOString() };
+      }
     }
   }
   const sonuc = {
