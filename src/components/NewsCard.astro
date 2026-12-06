@@ -11,9 +11,12 @@ interface Props {
   haber: Haber;
   showCategory?: boolean;
   showSpot?: boolean;
+  // Başlık seviyesi: liste doğrudan sayfanın H1'inin altındaysa 2, bir H2 bölümünün içindeyse 3 (varsayılan).
+  baslikSeviyesi?: 2 | 3;
 }
 
-const { haber, showCategory = true, showSpot = true } = Astro.props;
+const { haber, showCategory = true, showSpot = true, baslikSeviyesi = 3 } = Astro.props;
+const Baslik = baslikSeviyesi === 2 ? 'h2' : 'h3';
 const { title, description, date, category } = haber.data;
 // Başlığı tekrar eden metin kapağı (coverSitede: false) listede gösterilmez.
 // Küçük resim yalnızca yeni yazılarda (dosya bütçesi: src/lib/gorsel.mjs); eski yazı görselsiz satırdır.
@@ -26,7 +29,7 @@ const okumaDk = okumaSuresi(haber.body);
 
 <article class:list={['satir', { 'satir-resimli': cover }]}>
   <div class="satir-metin">
-    <h3><a href={newsUrl(haber)}>{title}</a></h3>
+    <Baslik><a href={newsUrl(haber)}>{title}</a></Baslik>
     {showSpot && <p>{description}</p>}
     <p class="kunye">
       {

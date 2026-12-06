@@ -62,7 +62,7 @@ const jsonLd = {
     {
       haberler.length > 0 ? (
         <div class="liste liste-iki">
-          {haberler.map((h) => <NewsCard haber={h} />)}
+          {haberler.map((h) => <NewsCard haber={h} baslikSeviyesi={2} />)}
         </div>
       ) : (
         <p class="bos">Henüz analiz yok.</p>

@@ -755,7 +755,7 @@ main {
   grid-template-columns: minmax(0, 1fr) 132px;
 }
 
-.satir h3 {
+.satir :is(h2, h3) {
   margin: 0 0 6px;
   font-weight: 600;
   font-size: 1.18rem;

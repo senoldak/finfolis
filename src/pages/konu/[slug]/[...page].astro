@@ -87,7 +87,7 @@ const jsonLd = {
     </header>
     {ilkSayfa && <p class="sayfa-giris">{konu.giris}</p>}
     <div class="liste liste-iki">
-      {items.map((h) => <NewsCard haber={h} />)}
+      {items.map((h) => <NewsCard haber={h} baslikSeviyesi={2} />)}
     </div>
     {
       page.lastPage > 1 && (
