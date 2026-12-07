@@ -1,5 +1,5 @@
 {
-  "guncellenme": "2026-12-07T11:57:15.573Z",
+  "guncellenme": "2026-12-07T14:01:15.066Z",
   "baz_tarih": "2025-03-20",
   "baz_fiyat_usd": 3043.8,
   "rezerv_ons": 20750000,
@@ -3033,10 +3033,10 @@
     },
     {
       "tarih": "2026-12-07",
-      "ons_fiyat_usd": 3792.4,
+      "ons_fiyat_usd": 3782.8,
       "baz_fiyat_usd": 3043.8,
-      "ons_fark_usd": 748.6,
-      "kazanc_milyar_usd": 15.53
+      "ons_fark_usd": 739,
+      "kazanc_milyar_usd": 15.33
     }
   ]
 }

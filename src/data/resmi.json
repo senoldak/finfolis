@@ -1,7 +1,7 @@
 {
   "kur": {
-    "tarih": "2026-12-04",
-    "bultenNo": "2026/229",
+    "tarih": "2026-12-07",
+    "bultenNo": "2026/230",
     "kaynak": {
       "ad": "TCMB gösterge niteliğindeki döviz kurları",
       "url": "https://www.tcmb.gov.tr/kurlar/today.xml"
@@ -11,116 +11,116 @@
         "kod": "USD",
         "ad": "ABD DOLARI",
         "birim": 1,
-        "dovizAlis": 50.8084,
-        "dovizSatis": 50.8999,
-        "efektifAlis": 50.7728,
-        "efektifSatis": 50.9763
+        "dovizAlis": 50.9287,
+        "dovizSatis": 51.0205,
+        "efektifAlis": 50.8931,
+        "efektifSatis": 51.097
       },
       {
         "kod": "AUD",
         "ad": "AVUSTRALYA DOLARI",
         "birim": 1,
-        "dovizAlis": 33.3077,
-        "dovizSatis": 33.5249,
-        "efektifAlis": 33.1545,
-        "efektifSatis": 33.726
+        "dovizAlis": 33.5182,
+        "dovizSatis": 33.7368,
+        "efektifAlis": 33.364,
+        "efektifSatis": 33.9392
       },
       {
         "kod": "DKK",
         "ad": "DANİMARKA KRONU",
         "birim": 1,
-        "dovizAlis": 7.3328,
-        "dovizSatis": 7.3689,
-        "efektifAlis": 7.3277,
-        "efektifSatis": 7.3858
+        "dovizAlis": 7.3817,
+        "dovizSatis": 7.418,
+        "efektifAlis": 7.3765,
+        "efektifSatis": 7.435
       },
       {
         "kod": "EUR",
         "ad": "EURO",
         "birim": 1,
-        "dovizAlis": 54.8849,
-        "dovizSatis": 54.9838,
-        "efektifAlis": 54.8465,
-        "efektifSatis": 55.0663
+        "dovizAlis": 55.2517,
+        "dovizSatis": 55.3512,
+        "efektifAlis": 55.213,
+        "efektifSatis": 55.4343
       },
       {
         "kod": "GBP",
         "ad": "İNGİLİZ STERLİNİ",
         "birim": 1,
-        "dovizAlis": 65.6076,
-        "dovizSatis": 65.9496,
-        "efektifAlis": 65.5617,
-        "efektifSatis": 66.0486
+        "dovizAlis": 66.0875,
+        "dovizSatis": 66.432,
+        "efektifAlis": 66.0412,
+        "efektifSatis": 66.5317
       },
       {
         "kod": "CHF",
         "ad": "İSVİÇRE FRANGI",
         "birim": 1,
-        "dovizAlis": 59.4017,
-        "dovizSatis": 59.7831,
-        "efektifAlis": 59.3126,
-        "efektifSatis": 59.8728
+        "dovizAlis": 59.6303,
+        "dovizSatis": 60.0131,
+        "efektifAlis": 59.5408,
+        "efektifSatis": 60.1032
       },
       {
         "kod": "SEK",
         "ad": "İSVEÇ KRONU",
         "birim": 1,
-        "dovizAlis": 4.8611,
-        "dovizSatis": 4.9114,
-        "efektifAlis": 4.8577,
-        "efektifSatis": 4.9227
+        "dovizAlis": 4.9041,
+        "dovizSatis": 4.9548,
+        "efektifAlis": 4.9006,
+        "efektifSatis": 4.9662
       },
       {
         "kod": "CAD",
         "ad": "KANADA DOLARI",
         "birim": 1,
-        "dovizAlis": 35.5329,
-        "dovizSatis": 35.6931,
-        "efektifAlis": 35.4014,
-        "efektifSatis": 35.8288
+        "dovizAlis": 35.7713,
+        "dovizSatis": 35.9326,
+        "efektifAlis": 35.6389,
+        "efektifSatis": 36.0691
       },
       {
         "kod": "KWD",
         "ad": "KUVEYT DİNARI",
         "birim": 1,
-        "dovizAlis": 163.2427,
-        "dovizSatis": 165.3788,
-        "efektifAlis": 160.7941,
-        "efektifSatis": 167.8594
+        "dovizAlis": 163.6292,
+        "dovizSatis": 165.7703,
+        "efektifAlis": 161.1748,
+        "efektifSatis": 168.2569
       },
       {
         "kod": "NOK",
         "ad": "NORVEÇ KRONU",
         "birim": 1,
-        "dovizAlis": 5.1068,
-        "dovizSatis": 5.1411,
-        "efektifAlis": 5.1032,
-        "efektifSatis": 5.153
+        "dovizAlis": 5.1383,
+        "dovizSatis": 5.1728,
+        "efektifAlis": 5.1347,
+        "efektifSatis": 5.1847
       },
       {
         "kod": "SAR",
         "ad": "SUUDİ ARABİSTAN RİYALİ",
         "birim": 1,
-        "dovizAlis": 13.5365,
-        "dovizSatis": 13.5609,
-        "efektifAlis": 13.435,
-        "efektifSatis": 13.6626
+        "dovizAlis": 13.5674,
+        "dovizSatis": 13.5919,
+        "efektifAlis": 13.4657,
+        "efektifSatis": 13.6938
       },
       {
         "kod": "JPY",
         "ad": "JAPON YENİ",
         "birim": 100,
-        "dovizAlis": 31.4794,
-        "dovizSatis": 31.6879,
-        "efektifAlis": 31.363,
-        "efektifSatis": 31.8083
+        "dovizAlis": 31.6531,
+        "dovizSatis": 31.8627,
+        "efektifAlis": 31.536,
+        "efektifSatis": 31.9838
       },
       {
         "kod": "RON",
         "ad": "RUMEN LEYİ",
         "birim": 1,
-        "dovizAlis": 10.2051,
-        "dovizSatis": 10.3386,
+        "dovizAlis": 10.2716,
+        "dovizSatis": 10.406,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -128,8 +128,8 @@
         "kod": "RUB",
         "ad": "RUS RUBLESİ",
         "birim": 1,
-        "dovizAlis": 0.6081,
-        "dovizSatis": 0.61606,
+        "dovizAlis": 0.60974,
+        "dovizSatis": 0.61772,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -137,8 +137,8 @@
         "kod": "CNY",
         "ad": "ÇİN YUANI",
         "birim": 1,
-        "dovizAlis": 7.5746,
-        "dovizSatis": 7.6737,
+        "dovizAlis": 7.5975,
+        "dovizSatis": 7.6969,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -146,8 +146,8 @@
         "kod": "PKR",
         "ad": "PAKİSTAN RUPİSİ",
         "birim": 1,
-        "dovizAlis": 0.18287,
-        "dovizSatis": 0.18527,
+        "dovizAlis": 0.18334,
+        "dovizSatis": 0.18573,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -155,8 +155,8 @@
         "kod": "QAR",
         "ad": "KATAR RİYALİ",
         "birim": 1,
-        "dovizAlis": 13.8573,
-        "dovizSatis": 14.0386,
+        "dovizAlis": 13.8915,
+        "dovizSatis": 14.0733,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -164,8 +164,8 @@
         "kod": "KRW",
         "ad": "GÜNEY KORE WONU",
         "birim": 1,
-        "dovizAlis": 0.03818,
-        "dovizSatis": 0.03868,
+        "dovizAlis": 0.03858,
+        "dovizSatis": 0.03909,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -173,8 +173,8 @@
         "kod": "AZN",
         "ad": "AZERBAYCAN YENİ MANATI",
         "birim": 1,
-        "dovizAlis": 29.7198,
-        "dovizSatis": 30.1087,
+        "dovizAlis": 29.7901,
+        "dovizSatis": 30.18,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -182,8 +182,8 @@
         "kod": "AED",
         "ad": "BİRLEŞİK ARAP EMİRLİKLERİ DİRHEMİ",
         "birim": 1,
-        "dovizAlis": 13.756,
-        "dovizSatis": 13.936,
+        "dovizAlis": 13.7887,
+        "dovizSatis": 13.9691,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -191,13 +191,28 @@
         "kod": "KZT",
         "ad": "KAZAKİSTAN TENGESİ",
         "birim": 1,
-        "dovizAlis": 0.11016,
-        "dovizSatis": 0.1116,
+        "dovizAlis": 0.11041,
+        "dovizSatis": 0.11186,
         "efektifAlis": null,
         "efektifSatis": null
       }
     ],
     "gecmis": [
+      {
+        "tarih": "2026-12-07",
+        "USD": {
+          "alis": 50.9287,
+          "satis": 51.0205
+        },
+        "EUR": {
+          "alis": 55.2517,
+          "satis": 55.3512
+        },
+        "GBP": {
+          "alis": 66.0875,
+          "satis": 66.432
+        }
+      },
       {
         "tarih": "2026-12-04",
         "USD": {
@@ -632,24 +647,9 @@
           "alis": 66.1874,
           "satis": 66.5325
         }
-      },
-      {
-        "tarih": "2026-10-22",
-        "USD": {
-          "alis": 49.5389,
-          "satis": 49.6281
-        },
-        "EUR": {
-          "alis": 55.6041,
-          "satis": 55.7043
-        },
-        "GBP": {
-          "alis": 66.2399,
-          "satis": 66.5852
-        }
       }
     ],
-    "alinma": "2026-12-04T13:54:54.778Z"
+    "alinma": "2026-12-07T14:01:04.848Z"
   },
   "faiz": {
     "oran": 36,
@@ -161838,140 +161838,146 @@
         {
           "ad": "İmalat",
           "tur": "bolum",
-          "son12": 64301448.133999996,
+          "son12": 267398752.69300002,
           "once12": 254836558.05200002
         },
         {
           "ad": "Gıda Ürünlerinin İmalatı",
           "tur": "imalat",
-          "son12": 4534581.883,
+          "son12": 22909276.738,
           "once12": 22360733.175
         },
         {
           "ad": "İçeceklerin İmalatı",
           "tur": "imalat",
-          "son12": 738353.752,
+          "son12": 527194.199,
           "once12": 521137.28500000003
         },
         {
           "ad": "Tütün Ürünleri İmalatı",
           "tur": "imalat",
-          "son12": 10761120.367,
+          "son12": 791886.63,
           "once12": 786056.1020000001
         },
         {
           "ad": "Tekstil Ürünlerinin İmalatı",
           "tur": "imalat",
-          "son12": 15778588.865,
+          "son12": 12775094.659,
           "once12": 12927762.460999997
         },
         {
           "ad": "Giyim Eşyalarının İmalatı",
           "tur": "imalat",
-          "son12": 3851648.7450000006,
+          "son12": 16271315.385,
           "once12": 16898050.667000003
         },
         {
           "ad": "Deri ve İlgili Ürünlerin İmalatı",
           "tur": "imalat",
-          "son12": 1699349.1030000001,
+          "son12": 1446369.1,
           "once12": 1596468.445
         },
         {
           "ad": "Ağaç Ağaç Ürünleri ve Mantar Ürünleri İmalatı (Mobilya Hariç) Saz Saman ve Benzeri Malzemelerden Örülerek Eşya İma.",
           "tur": "imalat",
-          "son12": 3391542.144,
+          "son12": 1785048.0610000002,
           "once12": 1844694.689
         },
         {
           "ad": "Kağıt ve Kağıt Ürünlerinin İmalatı",
           "tur": "imalat",
-          "son12": 621944.9250000002,
+          "son12": 3676130.878,
           "once12": 3603868.8069999996
         },
         {
           "ad": "Kayıtlı Medyanın Basılması ve Çoğaltılması",
           "tur": "imalat",
-          "son12": 11330946.919000002,
+          "son12": 23659.084,
           "once12": 26659.332999999995
         },
         {
           "ad": "Kok Kömürü ve Rafine Edilmiş Petrol Ürünleri İmalatı",
           "tur": "imalat",
-          "son12": 19637072.446999997,
+          "son12": 13282580.339,
           "once12": 13854292.139000002
         },
         {
           "ad": "Kimyasalların ve Kimyasal Ürünlerin İmalatı",
           "tur": "imalat",
-          "son12": 5087459.934,
+          "son12": 20664068.958,
           "once12": 18414938.534999996
         },
         {
           "ad": "Temel Eczacılık Ürünlerinin ve Eczacılığa Ait Malzemelerin İmalatı",
           "tur": "imalat",
-          "son12": 10534522.504,
+          "son12": 2527890.0719999997,
           "once12": 2498626.481
         },
         {
           "ad": "Kauçuk ve Plastik Ürünlerin İmalatı",
           "tur": "imalat",
-          "son12": 7481386.028,
+          "son12": 12001013.042000001,
           "once12": 11595470.117
         },
         {
           "ad": "Diğer Metalik Olmayan Mineral Ürünlerin İmalatı",
           "tur": "imalat",
-          "son12": 24693906.92,
+          "son12": 6687307.013,
           "once12": 6598919.635
         },
         {
           "ad": "Ana Metal Sanayii",
           "tur": "imalat",
-          "son12": 18100357.893,
+          "son12": 27415791.876,
           "once12": 23208241.365000002
         },
         {
           "ad": "Makine ve Teçhizat Hariç Fabrikasyon Metal Ürünleri İmalatı",
           "tur": "imalat",
-          "son12": 7012297.058,
+          "son12": 17807006.7,
           "once12": 16149360.843999999
         },
         {
           "ad": "Bilgisayarların Elektronik ve Optik Ürünlerin İmalatı",
           "tur": "imalat",
-          "son12": 17747872.349,
+          "son12": 4208972.908,
           "once12": 3310403.284
         },
         {
           "ad": "Elektrikli Teçhizat İmalatı",
           "tur": "imalat",
-          "son12": 19037670.953999996,
+          "son12": 20423034.922000002,
           "once12": 18860600.151
         },
         {
           "ad": "Başka Yerde Sınıflandırılmamış Makine ve Teçhizat İmalatı",
           "tur": "imalat",
-          "son12": 36419556.235,
+          "son12": 19049700.273999996,
           "once12": 18247385.907
         },
         {
           "ad": "Motorlu Kara Taşıtı Treyler (Römork) ve Yarı Treyler (Yarı Römork) İmalatı",
           "tur": "imalat",
-          "son12": 14089809.437000003,
+          "son12": 40124177.037,
           "once12": 38068077.354
         },
         {
           "ad": "Diğer Ulaşım Araçlarının İmalatı",
           "tur": "imalat",
-          "son12": 5431936.750999999,
+          "son12": 9266132.009000001,
           "once12": 7441306.082999999
         },
         {
           "ad": "Mobilya İmalatı",
           "tur": "imalat",
-          "son12": 8685929.59,
+          "son12": 3885846.311,
           "once12": 4133107.135
+        },
+        {
+          "ad": "Diğer İmalatlar",
+          "tur": "imalat",
+          "son12": 9849256.498,
+          "once12": 11890400.058000002
         },
         {
           "ad": "Elektrik Gaz Buhar ve Havalandırma Sistemi Üretim ve Dağıtımı",
@@ -161982,24 +161988,36 @@
         {
           "ad": "Su Temini Kanalizasyon Atık Yönetimi ve İyileştirme Faaliyetleri",
           "tur": "bolum",
-          "son12": 267182.932,
+          "son12": 1630587.2820000001,
           "once12": 1045497.9839999999
+        },
+        {
+          "ad": "Ulaştırma ve Depolama",
+          "tur": "bolum",
+          "son12": 5.757,
+          "once12": 38.528
         },
         {
           "ad": "Bilgi ve İletişim",
           "tur": "bolum",
-          "son12": 212998.725,
+          "son12": 221201.006,
           "once12": 209068.23500000002
+        },
+        {
+          "ad": "Mesleki Bilimsel ve Teknik Faaliyetler",
+          "tur": "bolum",
+          "son12": 127.946,
+          "once12": 217.95600000000002
         },
         {
           "ad": "Kültür Sanat Eğlence Dinlence ve Spor",
           "tur": "bolum",
-          "son12": 10372.365,
+          "son12": 10399.207,
           "once12": 14406.381999999998
         }
       ]
     },
-    "alinma": "2026-11-30T13:59:25.010Z"
+    "alinma": "2026-12-07T14:01:04.848Z"
   },
   "borcCevirme": {
     "kaynak": {
