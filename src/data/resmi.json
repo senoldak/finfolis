@@ -75628,17 +75628,17 @@
       }
     ],
     "son": {
-      "tarih": "2026-12-04",
+      "tarih": "2026-12-07",
       "borcVerme": 39,
       "borcAlma": 34.5,
       "repo": 36,
       "bankalararasi": 34.5,
       "aofm": 39,
-      "fonlama": 856851,
-      "sterilizasyon": 596290.59,
-      "net": 260560.41
+      "fonlama": 959043,
+      "sterilizasyon": 634029.92,
+      "net": 325013.08
     },
-    "alinma": "2026-12-04T15:59:21.577Z"
+    "alinma": "2026-12-07T15:56:44.273Z"
   },
   "paraArzi": {
     "kaynak": {
@@ -126737,15 +126737,15 @@
       }
     ],
     "son": {
-      "tarih": "2026-11-27",
-      "spot": 18183.61,
-      "swap": 12833.31,
-      "vadeli": 3755.92,
-      "yurtDisiSwap": 2958.27,
-      "musteriSpot": 5405.34,
-      "efektif": 27.77
+      "tarih": "2026-11-30",
+      "spot": 16817.58,
+      "swap": 7126.83,
+      "vadeli": 2683.16,
+      "yurtDisiSwap": 2059.7,
+      "musteriSpot": 6458.94,
+      "efektif": 39.46
     },
-    "alinma": "2026-12-04T15:59:21.577Z"
+    "alinma": "2026-12-07T15:56:44.273Z"
   },
   "elektrik": {
     "kaynak": {
