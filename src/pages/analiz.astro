@@ -4,11 +4,11 @@ import Base from '../layouts/Base.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import NewsCard from '../components/NewsCard.astro';
 import { jsonLdMetni } from '../lib/json-ld.mjs';
-import { analizMi } from '../lib/yazi-turu.mjs';
+import { analizMi, diziZinciriMi } from '../lib/yazi-turu.mjs';
 import { getNews, newsUrl } from '../lib/news';
 import { SITE_URL, WEBSITE_ID } from '../lib/seo';
 
-const haberler = (await getNews({ indeksli: true })).filter((h) => analizMi(h.data));
+const haberler = (await getNews({ indeksli: true })).filter((h) => analizMi(h.data) && !diziZinciriMi(h.data));
 const pageUrl = `${SITE_URL}/analiz/`;
 const description = 'Resmî verilere dayanan finans ve ekonomi analizleri. Analizler yatırım tavsiyesi değildir.';
 

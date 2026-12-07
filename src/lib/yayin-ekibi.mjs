@@ -2,7 +2,8 @@
 // Adlar otomatik adımların adıdır, insan değildir (Şenol Dak hariç); görünüşler yayın odası sahnesiyle aynı
 // (src/scripts/yayin-odasi.mjs). tur: 'yz' yapay zekâ adımı, 'program' kurala göre çalışan kod, 'insan'.
 // Adımlar botun gerçek akışını anlatır (scripts/haberler/uyarlayici.mjs, dogrula.mjs, yayin-kurulu.mjs, standart-kapi.mjs).
-import { sahipYazisiMi, zincirYazisiMi } from './yapay-zeka-notu.mjs';
+import { DIZI_NOTU, sahipYazisiMi, zincirYazisiMi } from './yapay-zeka-notu.mjs';
+import { diziZinciriMi } from './yazi-turu.mjs';
 
 export const AJANLAR = {
   senol: { ad: 'Şenol Dak', rol: 'Gazeteci', tur: 'insan', u: { sac: 'kisa', sacRenk: '#2b211b', ten: '#e6bc96', ust: '#f4f3ee', ceket: '#1b1b1b' } },
@@ -28,6 +29,7 @@ const adim = (id, metin) => ({ id, metin });
 
 /** Yazının türü: 'sahip' (Şenol Dak'ın yazısı), 'zincir' (yazı işleri), 'bot' (haber botu); bülten ve elle yazı null. */
 export function uretimTuru(veri) {
+  if (diziZinciriMi(veri)) return 'zincir';
   if (sahipYazisiMi(veri)) return 'sahip';
   if (zincirYazisiMi(veri)) return 'zincir';
   if (veri?.tur === 'bulten' || veri?.uretim === 'editor') return null;
@@ -52,6 +54,23 @@ export function adimlar(veri, { medya = 0 } = {}) {
     return [
       adim('senol', 'Yazıyı yazdı. Konuyu, veriyi ve bakış açısını seçti, hesapları yaptı.'),
       adim('sevgi', 'İmlayı ve dili düzeltti, içeriği değiştirmedi.'),
+    ];
+  }
+  if (diziZinciriMi(veri)) {
+    // Dizi hattının gerçek sırası: araştırma, yazım, doğrulama, grafik, redaksiyon, dil, son okuma, kör değerlendirme, son doğrulama, hukuk, müdür.
+    // Konu ajanı yok: bölüm sorusu Şenol Dak'ın onayladığı dizi planından gelir.
+    return [
+      adim('burak', 'Raporun sayfalarından rakamları topladı; her rakam için sayfayı ve ilgili cümleyi ya da tablo satırını gösterdi.'),
+      adim('ece', 'Dizi planındaki bölüm sorusunu, topladığı kanıta dayanarak taslakta yanıtladı. Plana Şenol Dak onay vermişti.'),
+      adim('fikret', 'Taslaktaki her rakamı ve alıntıyı raporun sayfalarına karşı denetledi.'),
+      adim('gul', 'Grafik tanımlarını kanıttaki rakamlardan hazırladı.'),
+      adim('hakan', 'Metni, başlığı ve özeti yayına hazır hâle getirdi; olgulara dokunmadı.'),
+      adim('sevgi', 'Metni dil yönünden okudu; bulguları düzeltilmek üzere bildirdi.'),
+      adim('elif', 'Metni baştan sona akıcı hâle getirdi; rakamlara, adlara ve alıntılara dokunmadı.'),
+      adim('tarik', 'Metni ilk kez okuyan bir okur gibi, yazarı ve kaynağı bilmeden puanladı.'),
+      adim('fikret', 'Son hâlindeki rakamları ve alıntıları raporun sayfalarına karşı bir kez daha denetledi.'),
+      adim('cem', 'Metni ve grafikleri hukuki ve itibari risk için okudu.'),
+      adim('ayse', 'Bütün paketi gördü ve yazının Şenol Dak’a gidip gitmeyeceğine karar verdi. Şenol Dak yazıyı okuyup yayına onayladı.'),
     ];
   }
   if (tur === 'zincir') {
@@ -81,7 +100,7 @@ export function adimlar(veri, { medya = 0 } = {}) {
   return [];
 }
 
-const SAYI = { 2: 'İki', 3: 'Üç', 4: 'Dört', 5: 'Beş', 6: 'Altı', 7: 'Yedi', 8: 'Sekiz', 9: 'Dokuz' };
+const SAYI = { 2: 'İki', 3: 'Üç', 4: 'Dört', 5: 'Beş', 6: 'Altı', 7: 'Yedi', 8: 'Sekiz', 9: 'Dokuz', 10: 'On', 11: 'On bir' };
 const sayiYaz = (n) => SAYI[n] ?? String(n);
 const kucuk = (s) => s.toLocaleLowerCase('tr');
 
@@ -102,7 +121,7 @@ export function kartMetinleri(veri) {
   if (tur === 'zincir') {
     return {
       ozet: `${sayiYaz(yz)} yapay zekâ adımıyla yazıldı, editör onayladı.`,
-      aciklama: 'Yazıyı yapay zekâ adımları hazırladı. Rakamlar ve alıntılar resmî kaynaklarla karşılaştırıldı.',
+      aciklama: diziZinciriMi(veri) ? DIZI_NOTU : 'Yazıyı yapay zekâ adımları hazırladı. Rakamlar ve alıntılar resmî kaynaklarla karşılaştırıldı.',
       sorumluluk: ', gazeteci, yayıncı ve editör, yazıyı yayından önce okudu ve onayladı.',
       insanOkumadi: false,
     };

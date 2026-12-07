@@ -2,6 +2,7 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { CATEGORIES } from './lib/site';
+import { diziSemasi } from './lib/dizi.mjs';
 import { VARSAYILAN_YAZI_TURU, YAZI_TURLERI } from './lib/yazi-turu.mjs';
 
 // Düzeltme notları 1 Aralık 2026'dan önce gösterilmez (yapım aşaması, sitelerin resmî açılışı 1 Aralık; sahibinin kararı, 22 Ekim ve 1 Kasım 2026).
@@ -33,6 +34,8 @@ const haberler = defineCollection({
       author: z.string().optional(),
       // 'yazi-isleri': yazı işleri zincirinin yazısı (yerleştirme yazar); sayfa sonunda zincir notunu alır (src/lib/yapay-zeka-notu.mjs).
       uretim: z.enum(['bot', 'editor', 'yazi-isleri']).optional(),
+      // Rapor dizisi: aynı dizi.kimlik'li yazılar sayfada "Dizi" kutusuyla bağlanır (src/lib/dizi.mjs, haber/DiziKutusu.astro).
+      dizi: diziSemasi.optional(),
       featured: z.boolean().default(false),
       breaking: z.boolean().default(false),
       draft: z.boolean().default(false),
