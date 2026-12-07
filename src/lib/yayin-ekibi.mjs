@@ -56,6 +56,23 @@ export function adimlar(veri, { medya = 0 } = {}) {
       adim('sevgi', 'İmlayı ve dili düzeltti, içeriği değiştirmedi.'),
     ];
   }
+  if (diziZinciriMi(veri)) {
+    // Dizi hattının gerçek sırası: araştırma, yazım, doğrulama, grafik, redaksiyon, dil, son okuma, kör değerlendirme, son doğrulama, hukuk, müdür.
+    // Konu ajanı yok: bölüm sorusu Şenol Dak'ın onayladığı dizi planından gelir.
+    return [
+      adim('burak', 'Raporun sayfalarından rakamları topladı; her rakam için sayfayı ve cümleyi gösterdi.'),
+      adim('ece', 'Dizi planındaki bölüm sorusunu, topladığı kanıta dayanarak taslağa yazdı. Plana Şenol Dak onay vermişti.'),
+      adim('fikret', 'Taslaktaki her rakamı ve alıntıyı raporun sayfalarına karşı denetledi.'),
+      adim('gul', 'Grafik tanımlarını kanıttaki rakamlardan hazırladı.'),
+      adim('hakan', 'Metni, başlığı ve özeti yayına hazır hâle getirdi; olgulara dokunmadı.'),
+      adim('sevgi', 'Metni dil yönünden okudu; bulguları düzeltilmek üzere bildirdi.'),
+      adim('elif', 'Metni baştan sona akıcı hâle getirdi; rakamlara, adlara ve alıntılara dokunmadı.'),
+      adim('tarik', 'Metni ilk kez okuyan bir okur gibi, yazarı ve kaynağı bilmeden puanladı.'),
+      adim('fikret', 'Son hâlindeki rakamları ve alıntıları raporun sayfalarına karşı bir kez daha denetledi.'),
+      adim('cem', 'Metni ve grafikleri hukuki ve itibari risk için okudu.'),
+      adim('ayse', 'Bütün paketi gördü ve yazının Şenol Dak’a gidip gitmeyeceğine karar verdi. Şenol Dak yazıyı okuyup yayına onayladı.'),
+    ];
+  }
   if (tur === 'zincir') {
     return [
       adim('ayse', 'Konuyu ve bakış açısını seçti.'),
@@ -83,7 +100,7 @@ export function adimlar(veri, { medya = 0 } = {}) {
   return [];
 }
 
-const SAYI = { 2: 'İki', 3: 'Üç', 4: 'Dört', 5: 'Beş', 6: 'Altı', 7: 'Yedi', 8: 'Sekiz', 9: 'Dokuz' };
+const SAYI = { 2: 'İki', 3: 'Üç', 4: 'Dört', 5: 'Beş', 6: 'Altı', 7: 'Yedi', 8: 'Sekiz', 9: 'Dokuz', 10: 'On', 11: 'On bir' };
 const sayiYaz = (n) => SAYI[n] ?? String(n);
 const kucuk = (s) => s.toLocaleLowerCase('tr');
 
