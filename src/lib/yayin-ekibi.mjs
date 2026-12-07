@@ -60,8 +60,8 @@ export function adimlar(veri, { medya = 0 } = {}) {
     // Dizi hattının gerçek sırası: araştırma, yazım, doğrulama, grafik, redaksiyon, dil, son okuma, kör değerlendirme, son doğrulama, hukuk, müdür.
     // Konu ajanı yok: bölüm sorusu Şenol Dak'ın onayladığı dizi planından gelir.
     return [
-      adim('burak', 'Raporun sayfalarından rakamları topladı; her rakam için sayfayı ve cümleyi gösterdi.'),
-      adim('ece', 'Dizi planındaki bölüm sorusunu, topladığı kanıta dayanarak taslağa yazdı. Plana Şenol Dak onay vermişti.'),
+      adim('burak', 'Raporun sayfalarından rakamları topladı; her rakam için sayfayı ve ilgili cümleyi ya da tablo satırını gösterdi.'),
+      adim('ece', 'Dizi planındaki bölüm sorusunu, topladığı kanıta dayanarak taslakta yanıtladı. Plana Şenol Dak onay vermişti.'),
       adim('fikret', 'Taslaktaki her rakamı ve alıntıyı raporun sayfalarına karşı denetledi.'),
       adim('gul', 'Grafik tanımlarını kanıttaki rakamlardan hazırladı.'),
       adim('hakan', 'Metni, başlığı ve özeti yayına hazır hâle getirdi; olgulara dokunmadı.'),
