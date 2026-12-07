@@ -25,7 +25,7 @@ coverAlt: "Avrupa · İngiltere'de çiftçilere doğayı koruma ödemelerinde ke
 coverSitede: false
 ---
 
-İngiltere'de Çevre, Gıda ve Köy İşleri Bakanlığı ile Natural England kaynaklarına göre, Hazine Bakanlığı sürdürülebilir tarım teşvik bütçesinin karşılığının verilip verilmediğinin gösterilmesini talep etti. 2025-2026 döneminde 738 milyon sterlin seviyesinde olan bu bütçe kapsamında, çiftçilerin doğayı ve toprağu koruması amacıyla ödemeler yapılıyordu. Bu ödemeler, Avrupa Birliği'nin ortak tarım politikasının yerine geçen ve toprak sahiplerine arazi büyüklüğüne göre ödeme yapılmasını içeren bir paket kapsamında yer alıyordu.
+İngiltere'de Çevre, Gıda ve Köy İşleri Bakanlığı ile Natural England kaynaklarına göre, Hazine Bakanlığı sürdürülebilir tarım teşvik bütçesinin karşılığının verilip verilmediğinin gösterilmesini talep etti. 2025-2026 döneminde 738 milyon sterlin seviyesinde olan bu bütçe kapsamında, çiftçilerin doğayı ve toprağı koruması amacıyla ödemeler yapılıyordu. Bu ödemeler, Avrupa Birliği'nin ortak tarım politikasının yerine geçen ve toprak sahiplerine arazi büyüklüğüne göre ödeme yapılmasını içeren bir paket kapsamında yer alıyordu.
 
 Önerilen değişikliklerin hayata geçmesi durumunda, nehirlerin kirletilmesinin engellenmesi veya kuş yemi saçılması gibi eylemler için doğrudan ödeme yapılmayacağı, bunun yerine yalnızca net ve bağlantılı planlar sunan çiftçilerin destekleneceği kaydediliyor. Hükümetin bazı alanlarda mali teşvik yerine düzenlemelere başvurabileceği ve hazırlanan yol haritasına göre desteğin çekilebileceği ifade ediliyor. Çevre Bakanı Angela Eagle'ın bu değişiklikleri ocak ayındaki Oxford Tarım Konferansı'nda duyurması bekleniyor.
 

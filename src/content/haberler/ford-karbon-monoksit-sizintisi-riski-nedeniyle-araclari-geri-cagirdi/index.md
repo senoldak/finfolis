@@ -28,4 +28,4 @@ Ulusal Karayolu Trafik Güvenliği İdaresi'ne göre, geri çağırma kapsamınd
 
 Ford, ocak ayında egzoz kokusu ve gürültü müşteri bildirimleri üzerine inceleme başlatmış, temmuz ayında ise 2022 model bir Bronco Sport aracında meydana gelen iki ölüm vakasının ardından yeni bir soruşturma açmıştı. Şirket, araç sahiplerinin egzoz kokusu gibi uyarı işaretlerine dikkat etmesini ve sorun yaşamaları durumunda bayilerle iletişime geçmesini istedi.
 
-Çoğu sürücü egzoz kokusu, gürültü ve motor arıza lambası gibi sorunlar bildirirken, bazı raporlarda baş ağrısı, baş dönmesi, bulantı ve bayılma gibi semptomlar da rapor edildi. Ford, araç sahiplerinin kapalı garajlarda veya rölantide egzoz kokusu alılması durumunda motoru rölantide çalıştırmaması gerektiğini belirtti.
+Çoğu sürücü egzoz kokusu, gürültü ve motor arıza lambası gibi sorunlar bildirirken, bazı raporlarda baş ağrısı, baş dönmesi, bulantı ve bayılma gibi semptomlar da rapor edildi. Ford, araç sahiplerinin kapalı garajlarda veya rölantide egzoz kokusu alınması durumunda motoru rölantide çalıştırmaması gerektiğini belirtti.

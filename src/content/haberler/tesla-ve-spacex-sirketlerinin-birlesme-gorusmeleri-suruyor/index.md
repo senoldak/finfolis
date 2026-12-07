@@ -1,6 +1,6 @@
 ---
 title: "Tesla ve SpaceX şirketlerinin birleşme görüşmeleri sürüyor"
-description: "Elon Musk'ın yönetimindeki iki büyük şirket olan Tesla ve SpaceX'in birleşmesi gündeme geldi. 3,4 trilyon dolar değerindeki bu olası birleşme 2026 yılı sonuna kadar duyurulaiblir."
+description: "Elon Musk'ın yönetimindeki iki büyük şirket olan Tesla ve SpaceX'in birleşmesi gündeme geldi. 3,4 trilyon dolar değerindeki bu olası birleşme 2026 yılı sonuna kadar duyurulabilir."
 date: 2026-12-01T11:09:48.000Z
 category: "ekonomi"
 tur: "haber"
