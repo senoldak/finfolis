@@ -16,6 +16,8 @@ interface Props {
   seriMetinleri?: string[];
   seriBicim?: 'yuzde' | 'puan' | 'milyarUsd' | 'milyarTl' | 'yil' | 'kur' | 'endeks';
   oneCikan?: boolean;
+  // Başlık seviyesi: kartlar doğrudan sayfanın H1'inin altındaysa 2, bir H2 bölümünün içindeyse 3 (varsayılan).
+  baslikSeviyesi?: 2 | 3;
 }
 
 const {
@@ -32,7 +34,9 @@ const {
   seriMetinleri,
   seriBicim = 'endeks',
   oneCikan = false,
+  baslikSeviyesi = 3,
 } = Astro.props;
+const Baslik = baslikSeviyesi === 2 ? 'h2' : 'h3';
 
 // Küçük grafikteki değer etiketi.
 const sayi = (v: number, o: number) =>
@@ -85,7 +89,7 @@ if (seri.length >= 2) {
     {kaynak && <span class="kart-kaynak">{kaynak}</span>}
   </div>
 
-  <h3 class="kart-baslik">{baslik}</h3>
+  <Baslik class="kart-baslik">{baslik}</Baslik>
 
   <div class="kart-ana-deger">
     <span class="sayi">{deger}</span>

@@ -68,7 +68,7 @@ const jsonLd = sayfaSemasi({ yol: yolu, ad: baslik, aciklama: description, sayfa
         </div>
       </dl>
       <div class="prose veri-aciklama tahmin-yontem">
-        <h3>Varsayımlar</h3>
+        <h2>Varsayımlar</h2>
         <ul>
           <li>Formül: faiz = r* + π + a × (π − π*). Çıktı açığı terimi yok; Türkiye için aylık resmi çıktı açığı serisi yayımlanmıyor.</li>
           <li>r* (nötr reel faiz): %{taylor.varsayimlar.rYildiz.join(', %')}. Türkiye için resmi bir r* tahmini yok; değerler varsayımdır.</li>
@@ -126,7 +126,9 @@ const jsonLd = sayfaSemasi({ yol: yolu, ad: baslik, aciklama: description, sayfa
   .tablo-sarma {
     overflow-x: auto;
   }
-  .tahmin-yontem h3 {
+  /* Varsayımlar başlığı H2 (H1'den sonra ilk başlık); .prose h2'nin büyük boyutunu almasın diye seçici güçlü. */
+  .tahmin-yontem h3,
+  .prose.tahmin-yontem h2 {
     font-size: 1.05rem;
     margin: 1.5rem 0 0.5rem;
   }
