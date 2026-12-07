@@ -1,4 +1,4 @@
-import { aciklayiciMi } from './yazi-turu.mjs';
+import { aciklayiciMi, diziZinciriMi } from './yazi-turu.mjs';
 
 // Künye (sahibinin onayladığı metin; dört sitede aynı kişi, aynı dört yayın). İlk paragraf kısa kalır: meta açıklaması ve JSON-LD onu kullanır.
 const KUNYE = [
@@ -23,6 +23,8 @@ export const YAZAR = {
 // diğer tüm haber ve bültenlerde yayıncı tüzel kişilik (site adı) görünür.
 export function kisiYazariMi(veri) {
   if (!veri) return false;
+  // Zincirin rapor dizisi bölümünde Şenol Dak yazar değil, yalnız editördür (yazar kuruluştur).
+  if (diziZinciriMi(veri)) return false;
   return (
     veri.yaziTuru === 'analiz' ||
     aciklayiciMi(veri) ||
@@ -44,4 +46,10 @@ export function yazarUrl(siteUrl) {
 export function yazarSemasi(siteUrl, orgId) {
   const url = yazarUrl(siteUrl);
   return { '@type': 'Person', '@id': `${url}#person`, name: YAZAR.ad, jobTitle: YAZAR.unvan, url, worksFor: { '@id': orgId } };
+}
+
+// Yazarlık: 'kisi' (Şenol Dak yazar), 'dizi' (zincirin dizi bölümü: yazar kuruluş, Şenol Dak yalnız editör), 'kurulus'.
+export function yazarTuru(veri) {
+  if (diziZinciriMi(veri)) return 'dizi';
+  return kisiYazariMi(veri) ? 'kisi' : 'kurulus';
 }

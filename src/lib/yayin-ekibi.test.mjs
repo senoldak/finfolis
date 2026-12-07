@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { AJANLAR, adimlar, kartMetinleri, uretimTuru } from './yayin-ekibi.mjs';
+import { DIZI_NOTU } from './yapay-zeka-notu.mjs';
 import { portre } from './portre.mjs';
 
 test('uretimTuru: sahip, zincir, bot, bülten', () => {
@@ -44,4 +45,16 @@ test('bot haberi: adıyla gösterilen kaynak sayısı bulma adımında yazılır
   assert.equal(adimlar({}, { medya: 3 })[0].metin, 'Haberi üç yayında buldu.');
   assert.equal(adimlar({}, { medya: 1 })[0].metin, 'Haberi bir yayında buldu.');
   assert.match(adimlar({}, { medya: 0 })[0].metin, /takip ettiğimiz kaynakların/);
+});
+
+test('dizi zinciri: tür zincir, adımlar korunur, kartın açıklaması DIZI_NOTU; dizi kuralı sahip kartından önce', () => {
+  const dizi = { kimlik: 'a', ad: 'Abc', sira: 1 };
+  for (const veri of [{ uretim: 'yazi-isleri', dizi }, { yaziTuru: 'analiz', uretim: 'yazi-isleri', dizi }]) {
+    assert.equal(uretimTuru(veri), 'zincir');
+    assert.equal(adimlar(veri).length, adimlar({ uretim: 'yazi-isleri' }).length);
+    assert.equal(kartMetinleri(veri).aciklama, DIZI_NOTU);
+  }
+  assert.equal(uretimTuru({ yaziTuru: 'analiz', dizi }), 'sahip');
+  assert.equal(uretimTuru({ uretim: 'bot', dizi }), 'bot');
+  assert.notEqual(kartMetinleri({ uretim: 'yazi-isleri' }).aciklama, DIZI_NOTU);
 });

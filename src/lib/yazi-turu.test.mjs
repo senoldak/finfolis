@@ -38,3 +38,13 @@ test('analizMi: yalnız analiz true; açıklayıcı, haber ve boş false; analiz
   assert.equal(analizMi(undefined), false);
   assert.equal(aciklayiciMi({ yaziTuru: 'analiz' }), false);
 });
+
+test('diziZinciriMi: dizi alanı ve uretim yazi-isleri birlikte; biri eksikse false', async () => {
+  const { diziZinciriMi } = await import('./yazi-turu.mjs');
+  const dizi = { kimlik: 'a', ad: 'Abc', sira: 1 };
+  assert.equal(diziZinciriMi({ dizi, uretim: 'yazi-isleri' }), true);
+  assert.equal(diziZinciriMi({ dizi }), false);
+  assert.equal(diziZinciriMi({ dizi, uretim: 'bot' }), false);
+  assert.equal(diziZinciriMi({ uretim: 'yazi-isleri' }), false);
+  assert.equal(diziZinciriMi(null), false);
+});

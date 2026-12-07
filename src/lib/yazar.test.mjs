@@ -31,3 +31,15 @@ test('kisiYazariMi: analiz, açıklayıcı/referans ve köşe Şenol Dak; haber 
   assert.equal(kisiYazariMi({}), false);
   assert.equal(kisiYazariMi(null), false);
 });
+
+test('yazarTuru: dizi zincirinde dizi (yazar kuruluş, Şenol Dak editör) ve kisiYazariMi false; elle yazılmış dizi yazısı bugünkü gibi', async () => {
+  const { kisiYazariMi, yazarTuru } = await import('./yazar.mjs');
+  const dizi = { kimlik: 'a', ad: 'Abc', sira: 1 };
+  for (const v of [{ uretim: 'yazi-isleri', dizi }, { yaziTuru: 'analiz', uretim: 'yazi-isleri', dizi }, { author: 'Şenol Dak', uretim: 'yazi-isleri', dizi }]) {
+    assert.equal(yazarTuru(v), 'dizi');
+    assert.equal(kisiYazariMi(v), false);
+  }
+  assert.equal(yazarTuru({ yaziTuru: 'analiz', dizi }), 'kisi');
+  assert.equal(yazarTuru({ yaziTuru: 'analiz', uretim: 'yazi-isleri' }), 'kisi');
+  assert.equal(yazarTuru({ uretim: 'bot', dizi }), 'kurulus');
+});

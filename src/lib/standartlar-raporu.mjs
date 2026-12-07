@@ -6,6 +6,7 @@
 //     geminiCagri, kuralDegisiklikleri: ["YYYY-MM-DD"] | null, uretim }
 import { duzeltmeKayitlari } from './duzeltmeler.mjs';
 import { sahipYazisiMi, zincirYazisiMi } from './yapay-zeka-notu.mjs';
+import { diziZinciriMi } from './yazi-turu.mjs';
 
 /** İstanbul takvim günü (YYYY-AA-GG). */
 export const istanbulGunu = (t) => new Date(t).toLocaleDateString('sv-SE', { timeZone: 'Europe/Istanbul' });
@@ -85,7 +86,7 @@ export function ceyrekSayimlari({ haberler = [], kaldirilan = [], sikayetler = [
   let zincir = 0;
   for (const h of haberler) {
     if (!araliktaMi(h.data.date, bas, son)) continue;
-    if (zincirYazisiMi(h.data)) {
+    if (zincirYazisiMi(h.data) || diziZinciriMi(h.data)) {
       zincir++;
       continue;
     }

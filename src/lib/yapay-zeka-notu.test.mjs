@@ -10,6 +10,8 @@ import {
   NASIL_SATIRLAR,
   YONTEM_SATIRI,
   ILKE_SATIRI,
+  DIZI_NOTU,
+  imzaSatiri,
 } from './yapay-zeka-notu.mjs';
 
 test('bot yazısı bot notunu alır', () => {
@@ -75,4 +77,29 @@ test('analiz (yaziTuru analiz, uretim yazi-isleri): sahibin yazısı, yöntem sa
   assert.deepEqual(n.satirlar.map((s) => s.etiket), ['Yazar', 'Dil ve yapay zekâ', 'Rakamlar ve kaynaklar', 'Yöntem', 'İlkeler']);
   assert.equal(zincirYazisiMi({ yaziTuru: 'analiz', uretim: 'yazi-isleri' }), false);
   assert.equal(sahipYazisiMi({ yaziTuru: 'analiz' }), true);
+});
+
+const DIZI = { kimlik: 'isin-gelecegi', ad: 'İşlerin Geleceği', sira: 1, toplam: 10 };
+
+test('dizi zinciri (dizi + uretim yazi-isleri): onaylı dizi kartı metni, satır yok; analiz ya da Şenol Dak yazarı olsa da', () => {
+  const adres = 'https://finfolis.com/haber/x/';
+  for (const veri of [{ uretim: 'yazi-isleri', dizi: DIZI }, { yaziTuru: 'analiz', uretim: 'yazi-isleri', dizi: DIZI }, { author: 'Şenol Dak', uretim: 'yazi-isleri', dizi: DIZI }]) {
+    const n = yapayZekaNotu(veri, 'x', adres);
+    assert.equal(n.metin, DIZI_NOTU);
+    assert.equal(n.satirlar, null);
+    assert.equal(zincirYazisiMi(veri), false);
+    assert.equal(sahipYazisiMi(veri), false);
+    assert.equal(imzaSatiri(veri), 'Editör: Şenol Dak');
+  }
+  assert.equal(DIZI_NOTU, 'Yazıyı yazı işleri zincirinin yapay zekâ ajanları hazırladı; rakamlar rapordaki sayfalarına karşı denetlendi; Şenol Dak okuyup yayına onayladı.');
+});
+
+test('dizi alanı olan ama zincir üretimi olmayan yazı bugünkü kartını korur', () => {
+  const adres = 'https://finfolis.com/haber/x/';
+  assert.equal(yapayZekaNotu({ yaziTuru: 'analiz', dizi: DIZI }, 'x', adres).metin, SAHIP_NOTU);
+  assert.equal(yapayZekaNotu({ author: 'Şenol Dak', uretim: 'editor', dizi: DIZI }, 'x', adres).metin, SAHIP_NOTU);
+  assert.equal(yapayZekaNotu({ uretim: 'bot', dizi: DIZI }, 'x', adres).metin, BOT_NOTU);
+  assert.equal(yapayZekaNotu({ uretim: 'yazi-isleri' }, 'x', adres).metin, ZINCIR_NOTU);
+  assert.equal(imzaSatiri({ yaziTuru: 'analiz', dizi: DIZI }), null);
+  assert.equal(imzaSatiri({}), null);
 });

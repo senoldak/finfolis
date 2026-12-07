@@ -4,6 +4,8 @@ export const ZINCIR_URETIMI: string;
 export const BOT_NOTU: string;
 export const SAHIP_NOTU: string;
 export const ZINCIR_NOTU: string;
+export const DIZI_NOTU: string;
+export const DIZI_IMZASI: string;
 export const BAGLANTI_METNI: string;
 export interface NasilSatiri {
   etiket: string;
@@ -23,3 +25,4 @@ export function yapayZekaNotu(
   baslik: string,
   adres: string,
 ): { metin: string; baglantiMetni: string; baglanti: string; satirlar: NasilSatiri[] | null };
+export function imzaSatiri(veri: { dizi?: unknown; uretim?: string } | null | undefined): string | null;

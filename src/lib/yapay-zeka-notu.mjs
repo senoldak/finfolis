@@ -1,8 +1,8 @@
 // Haber sayfasının sonundaki yapay zekâ notu ve "Hata bildir" bağlantısı (standartlar).
 // Bot haberi (haber, bülten, derleme, karne) tek satırlık bot notunu alır. Sahibin adıyla çıkan yazı (analiz,
 // açıklayıcı, referans ya da yazar Şenol Dak) "Bu yazı nasıl hazırlandı" satırlarını alır; uretim yazi-isleri olsa da.
-// Zincir notu yalnız sahibin olmayan yazi-isleri yazıları için kalır.
-import { aciklayiciMi, analizMi } from './yazi-turu.mjs';
+// Zincir notu yalnız sahibin olmayan yazi-isleri yazıları için kalır. Dizi kuralı (diziZinciriMi) hepsinden önce gelir.
+import { aciklayiciMi, analizMi, diziZinciriMi } from './yazi-turu.mjs';
 
 export const HATA_ADRESI = 'contact@finfolis.com';
 export const SAHIP_ADI = 'Şenol Dak';
@@ -13,6 +13,10 @@ export const SAHIP_NOTU =
   'Yazıyı yazar kendisi yazdı; yapay zekâ araçları yalnız imla ve dil düzeltmesinde kullanıldı. Bütün rakamlar resmî kaynaklardan alındı ve yazar ile program tarafından kontrol edildi.';
 export const ZINCIR_NOTU =
   'Bu yazı yapay zekâ araçlarıyla yazıldı. Rakamlar ve alıntılar resmî kaynaklarla karşılaştırıldı; yazı yayından önce editör tarafından okunup onaylandı.';
+// Rapor dizisi bölümü (zincir yazdı, Şenol Dak okuyup onayladı): sahibin onayladığı metin; kartta ve notta aynı.
+export const DIZI_NOTU =
+  'Yazıyı yazı işleri zincirinin yapay zekâ ajanları hazırladı; rakamlar rapordaki sayfalarına karşı denetlendi; Şenol Dak okuyup yayına onayladı.';
+export const DIZI_IMZASI = `Editör: ${SAHIP_ADI}`;
 export const BAGLANTI_METNI = 'Hata bildir →';
 export const NASIL_BASLIK = 'Bu yazı nasıl hazırlandı';
 export const NASIL_SATIRLAR = [
@@ -41,6 +45,7 @@ export const YZ_SAYFASI = { metin: 'Yapay zekâyı nasıl kullanıyoruz →', ad
 
 // Yazar Şenol Dak olan ya da yazı türü analiz/açıklayıcı/referans olan yazı sahibin yazısıdır.
 export function sahipYazisiMi(veri) {
+  if (diziZinciriMi(veri)) return false;
   return (
     veri?.author === SAHIP_ADI || analizMi(veri) || aciklayiciMi(veri) || (veri?.uretim === 'editor' && Boolean(veri?.author))
   );
@@ -48,7 +53,7 @@ export function sahipYazisiMi(veri) {
 
 // Yazı işleri zincirinin yazısı: uretim yazi-isleri ve sahibin yazısı değil.
 export function zincirYazisiMi(veri) {
-  return veri?.uretim === ZINCIR_URETIMI && !sahipYazisiMi(veri);
+  return veri?.uretim === ZINCIR_URETIMI && !diziZinciriMi(veri) && !sahipYazisiMi(veri);
 }
 
 export function hataBildirAdresi(baslik, adres) {
@@ -59,9 +64,14 @@ export function hataBildirAdresi(baslik, adres) {
 export function yapayZekaNotu(veri, baslik, adres) {
   const sahip = sahipYazisiMi(veri);
   return {
-    metin: sahip ? SAHIP_NOTU : zincirYazisiMi(veri) ? ZINCIR_NOTU : BOT_NOTU,
+    metin: diziZinciriMi(veri) ? DIZI_NOTU : sahip ? SAHIP_NOTU : zincirYazisiMi(veri) ? ZINCIR_NOTU : BOT_NOTU,
     baglantiMetni: BAGLANTI_METNI,
     baglanti: hataBildirAdresi(baslik, adres),
     satirlar: sahip ? [...NASIL_SATIRLAR, ...(analizMi(veri) ? [YONTEM_SATIRI] : []), ILKE_SATIRI] : null,
   };
+}
+
+// Dizi bölümünün yazar satırı ("Editör: Şenol Dak"); dizi zinciri değilse null (sayfa bugünkü satırını kullanır).
+export function imzaSatiri(veri) {
+  return diziZinciriMi(veri) ? DIZI_IMZASI : null;
 }

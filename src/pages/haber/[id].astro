@@ -11,6 +11,7 @@ import Kisaca from '../../components/haber/Kisaca.astro';
 import AracSatiri from '../../components/haber/AracSatiri.astro';
 import NasilHazirlandi from '../../components/haber/NasilHazirlandi.astro';
 import DahaOnce from '../../components/haber/DahaOnce.astro';
+import DiziKutusu from '../../components/haber/DiziKutusu.astro';
 import Degisiklikler from '../../components/haber/Degisiklikler.astro';
 import Yararli from '../../components/haber/Yararli.astro';
 import YerHaritasi from '../../components/haber/YerHaritasi.astro';
@@ -30,8 +31,10 @@ import { okumaSuresi, turEtiketi } from '../../lib/yazi-bilgisi.mjs';
 import { duzeltmeNotu } from '../../lib/duzeltme.mjs';
 import { resmiKaynaklar, adsizKaynakSatiri } from '../../lib/resmi-kaynak.mjs';
 import { haberKaynaklari } from '../../lib/kaynak-adlari.mjs';
-import { YAZAR, yazarSemasi, yazarUrl, kisiYazariMi } from '../../lib/yazar.mjs';
-import { yapayZekaNotu, hataBildirAdresi, NASIL_BASLIK, YZ_SAYFASI } from '../../lib/yapay-zeka-notu.mjs';
+import { YAZAR, yazarSemasi, yazarUrl, yazarTuru } from '../../lib/yazar.mjs';
+import { diziYazilari } from '../../lib/dizi.mjs';
+import { yayinda } from '../../lib/yayinda.mjs';
+import { imzaSatiri, yapayZekaNotu, hataBildirAdresi, NASIL_BASLIK, YZ_SAYFASI } from '../../lib/yapay-zeka-notu.mjs';
 import { adimlar } from '../../lib/yayin-ekibi.mjs';
 import { dahaOnce } from '../../lib/daha-once.mjs';
 import { ilBul } from '../../lib/yer-haritasi.mjs';
@@ -52,29 +55,40 @@ export async function getStaticPaths() {
     aday: h.data.tur !== 'bulten' && indekslenir(h.body),
   }));
   const idIle = new Map(news.map((h) => [h.id, h]));
+  // Dizinin yazıları kendi kutusunda çıkar (yalnız yayımlanmış bölümler); "ilgili" ve "daha önce" listelerine girmez.
+  const yayimlanmis = news.filter((h) => yayinda(h.data));
   return Promise.all(
-    news.map(async (haber, i) => ({
+    news.map(async (haber, i) => {
+      const dizidekiler = diziYazilari(haber, yayimlanmis);
+      const diziIds = new Set(dizidekiler.map((h) => h.id));
+      const disi = ogeler.filter((o) => !diziIds.has(o.id));
+      return {
       params: { id: haber.id },
       props: {
         haber,
-        related: ilgiliSec(ogeler[i], ogeler).map((id) => idIle.get(id)!),
+        dizidekiler,
+        related: ilgiliSec(ogeler[i], disi).map((id) => idIle.get(id)!),
         // Yazının geçtiği ve sayfası olan konular (src/lib/konular.mjs).
         konular: await yazininKonulari(haber),
         // Aynı konudaki eski yazılar (src/lib/daha-once.mjs); ilgili haberlerde tekrar edilmez.
-        once: dahaOnce(ogeler[i], ogeler).map((id) => idIle.get(id)!),
+        once: dahaOnce(ogeler[i], disi).map((id) => idIle.get(id)!),
       },
-    })),
+      };
+    }),
   );
 }
 
 interface Props {
   haber: Haber;
+  dizidekiler: Haber[];
   related: Haber[];
   konular: Konu[];
   once: Haber[];
 }
 
-const { haber, konular, once } = Astro.props;
+const { haber, konular, once, dizidekiler } = Astro.props;
+const yazar = yazarTuru(haber.data);
+const imza = imzaSatiri(haber.data);
 const related = Astro.props.related.filter((h) => !once.includes(h));
 const { title, description, date, category, coverAlt, rakamlar, sirada, tablo, grafik, kaynaklar } = haber.data;
 const duzeltme = duzeltmeNotu(haber.data, 'tr');
@@ -133,7 +147,9 @@ const articleSchema: Record<string, any> = {
   datePublished: published,
   dateModified: modified,
   // Görünen yazar her yazıda aynıdır (src/lib/yazar.mjs); ön bilgideki author alanı kullanılmaz.
-  author: kisiYazariMi(haber.data) ? yazarSemasi(SITE_URL, ORG_ID) : { '@id': ORG_ID },
+  // Zincirin dizi bölümünde yazar kuruluştur; Şenol Dak yalnız editör (yazar diye gösterilmez).
+  author: yazar === 'kisi' ? yazarSemasi(SITE_URL, ORG_ID) : { '@id': ORG_ID },
+  ...(yazar === 'dizi' ? { editor: yazarSemasi(SITE_URL, ORG_ID) } : {}),
   // Yayıncının tek tanımı Base.astro'daki Organization düğümünde (src/lib/seo.ts); aynı @id ile çelişen ikinci logo yazılmaz.
   publisher: { '@id': ORG_ID },
   mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
@@ -188,8 +204,8 @@ const jsonLd = {
 >
   <Fragment slot="head">
     {haber.data.tur === 'bulten' && <meta name="linkedin-gorsel" content={`${SITE_URL}/linkedin/${haber.id}.png`} />}
-    <meta name="author" content={kisiYazariMi(haber.data) ? YAZAR.ad : SITE.name} />
-    {kisiYazariMi(haber.data) && <meta property="article:author" content={yazarUrl(SITE_URL)} />}
+    <meta name="author" content={yazar === 'kisi' ? YAZAR.ad : SITE.name} />
+    {yazar === 'kisi' && <meta property="article:author" content={yazarUrl(SITE_URL)} />}
     <meta property="article:published_time" content={published} />
     <meta property="article:modified_time" content={modified} />
     <meta property="article:section" content={categoryName(category)} />
@@ -208,7 +224,7 @@ const jsonLd = {
           </a>
           {turEtiket && <span class="kunye-tur">{turEtiket}</span>}
           <span>
-            Yazan: {kisiYazariMi(haber.data) ? <a rel="author" href={YAZAR.yol}>{YAZAR.ad}</a> : <strong>{SITE.name}</strong>}
+            {imza ? <a href={YAZAR.yol}>{imza}</a> : <>Yazan: {yazar === 'kisi' ? <a rel="author" href={YAZAR.yol}>{YAZAR.ad}</a> : <strong>{SITE.name}</strong>}</>}
           </span>
           <time datetime={date.toISOString()}>{formatDate(date, true)}</time>
           {okumaDk >= 2 && <span>{okumaDk} dk okuma</span>}
@@ -275,6 +291,8 @@ const jsonLd = {
       }
 
       <Degisiklikler duzeltme={duzeltme} guncellendi={updated} />
+
+      <DiziKutusu post={haber} yazilar={dizidekiler} />
 
       <DahaOnce yazilar={once} baslik={title} tarih={date} />
 

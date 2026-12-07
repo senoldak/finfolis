@@ -13,3 +13,9 @@ export function aciklayiciMi(veri) {
 export function analizMi(veri) {
   return veri?.yaziTuru === 'analiz';
 }
+
+// Yazı işleri zincirinin yazdığı rapor dizisi bölümü: `dizi` alanı var ve uretim yazi-isleri. Elle yazılmış dizi
+// yazısı (uretim yok) ve bot haberi bunun dışındadır, bugünkü kartını korur. Sahip kartından önce bakılır.
+export function diziZinciriMi(veri) {
+  return !!veri?.dizi && veri?.uretim === 'yazi-isleri';
+}

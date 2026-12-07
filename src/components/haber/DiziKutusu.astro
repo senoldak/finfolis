@@ -1,0 +1,35 @@
+---
+// "Dizi: <ad>": yazı bir dizideyse (ön bilgi `dizi`; src/lib/dizi.mjs diziYazilari) dizinin yayımlanmış bölümleri sırayla.
+// Sayfadaki yazı bağlantısız, "bu yazı" olarak işaretlenir. Dizi yoksa çıkmaz. Yazılar yayımlanmış olanlardır
+// (taslak ve ileri tarihli bölüm listede görünmez); toplam planlanan bölüm sayısıdır, bilinenden azsa bilinen alınır.
+import { newsUrl, type Haber } from '../../lib/news';
+
+interface Props {
+  post: Haber;
+  yazilar: Haber[];
+}
+const { post, yazilar } = Astro.props;
+const dizi = post.data.dizi;
+const toplam = Math.max(dizi?.toplam ?? 0, yazilar.length);
+---
+
+{
+  dizi && yazilar.length > 0 && (
+    <section class="ha-dizi" aria-labelledby="dizi-baslik">
+      <h2 id="dizi-baslik">Dizi: {dizi.ad}</h2>
+      <p class="ha-dizi-durum">Bu yazı dizinin {dizi.sira}. bölümü ({toplam} bölüm).</p>
+      <ol>
+        {yazilar.map((h) => (
+          <li>
+            <span class="ha-dizi-sira">{h.data.dizi!.sira}. bölüm</span>
+            {h.id === post.id ? (
+              <span aria-current="page">{h.data.title} <em>(bu yazı)</em></span>
+            ) : (
+              <a href={newsUrl(h)}>{h.data.title}</a>
+            )}
+          </li>
+        ))}
+      </ol>
+    </section>
+  )
+}
