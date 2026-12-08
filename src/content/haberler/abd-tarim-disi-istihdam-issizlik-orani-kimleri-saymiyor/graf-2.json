@@ -1,0 +1,79 @@
+{
+ "tittel": "En geniş ölçü her kasımda manşet oranın üzerinde, aradaki makas yıldan yıla değişiyor",
+ "under": "Her yılın kasım ayı, mevsimsellikten arındırılmış, işgücüne oran",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "U.S. Bureau of Labor Statistics (FRED, Federal Reserve Bank of St. Louis)"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Manşet oran",
+   "En geniş ölçü"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "En geniş ölçü her kasımda manşet oranın üzerinde, aradaki makas yıldan yıla değişiyor",
+   "punkter": [
+    {
+     "x": "2016",
+     "y": 4.7,
+     "y2": 9.4
+    },
+    {
+     "x": "2017",
+     "y": 4.2,
+     "y2": 8
+    },
+    {
+     "x": "2018",
+     "y": 3.8,
+     "y2": 7.6
+    },
+    {
+     "x": "2019",
+     "y": 3.6,
+     "y2": 6.8
+    },
+    {
+     "x": "2020",
+     "y": 6.7,
+     "y2": 11.9
+    },
+    {
+     "x": "2021",
+     "y": 4.1,
+     "y2": 7.7
+    },
+    {
+     "x": "2022",
+     "y": 3.6,
+     "y2": 6.7
+    },
+    {
+     "x": "2023",
+     "y": 3.7,
+     "y2": 7
+    },
+    {
+     "x": "2024",
+     "y": 4.2,
+     "y2": 7.7
+    },
+    {
+     "x": "2025",
+     "y": 4.5,
+     "y2": 8.7
+    },
+    {
+     "x": "2026",
+     "y": 4,
+     "y2": 7.5
+    }
+   ]
+  }
+ ]
+}

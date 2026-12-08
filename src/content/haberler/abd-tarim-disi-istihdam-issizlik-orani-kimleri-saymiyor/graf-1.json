@@ -1,0 +1,38 @@
+{
+ "tittel": "Manşet oranla en geniş ölçü arasındaki makasın çoğu yarı zamanlı çalışmak zorunda kalanlardan geliyor",
+ "under": "Mevsimsellikten arındırılmış, her basamağın eklediği yüzde puanı",
+ "enhet": "Mevsimsellikten arındırılmış, her basamağın eklediği yüzde puanı",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "U.S. Bureau of Labor Statistics"
+ },
+ "form": "bidrag",
+ "serier": [
+  {
+   "navn": "Basamaklar",
+   "punkter": [
+    {
+     "x": "Aramayı bırakanlar",
+     "y": 0.2
+    },
+    {
+     "x": "Marjinal bağlılar",
+     "y": 0.7
+    },
+    {
+     "x": "Ekonomik nedenle yarı zamanlı",
+     "y": 2.6
+    }
+   ]
+  },
+  {
+   "navn": "Makas",
+   "punkter": [
+    {
+     "x": "Toplam makas",
+     "y": 3.5
+    }
+   ]
+  }
+ ]
+}
