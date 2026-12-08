@@ -1,8 +1,8 @@
 {
-  "alinma": "2026-12-08T08:00:00.672Z",
+  "alinma": "2026-12-08T10:04:04.954Z",
   "oecdAlinma": {
-    "kei": "2026-12-08T08:00:00.672Z",
-    "fiyat": "2026-12-08T08:00:00.672Z"
+    "kei": "2026-12-08T10:04:04.954Z",
+    "fiyat": "2026-12-08T10:04:04.954Z"
   },
   "referansTarih": "2026-12-01",
   "kaynaklar": [
@@ -89,12 +89,12 @@
       "ad": "Türkiye",
       "grup": "tr",
       "gsyhCeyrek": {
-        "donem": "2026-Q2",
-        "deger": 1.12
+        "donem": "2026-Q3",
+        "deger": 0.61
       },
       "gsyhYillik": {
-        "donem": "2026-Q2",
-        "deger": 2.56
+        "donem": "2026-Q3",
+        "deger": 2.19
       },
       "tufe": {
         "donem": "2026-10",
