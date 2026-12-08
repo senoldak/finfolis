@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-07T21:41:40.546Z",
+  "guncelleme": "2026-12-08T03:41:08.656Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -7,7 +7,7 @@
       "deger": 51.021,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 42.514,
+      "onceki": 42.567,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -17,10 +17,6 @@
       "gecerlilik": "kur",
       "degisim": 0,
       "gecmis": [
-        {
-          "tarih": "2026-09-08",
-          "deger": 48.46
-        },
         {
           "tarih": "2026-09-09",
           "deger": 48.478
@@ -289,7 +285,7 @@
       "deger": 55.4345,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 49.5072,
+      "onceki": 49.612,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -299,10 +295,6 @@
       "gecerlilik": "kur",
       "degisim": 0.6,
       "gecmis": [
-        {
-          "tarih": "2026-09-08",
-          "deger": 56.2814
-        },
         {
           "tarih": "2026-09-09",
           "deger": 56.4857
@@ -571,7 +563,7 @@
       "deger": 31.802,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 27.388,
+      "onceki": 27.366,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -581,10 +573,6 @@
       "gecerlilik": "kur",
       "degisim": 0.4,
       "gecmis": [
-        {
-          "tarih": "2026-09-08",
-          "deger": 31.407
-        },
         {
           "tarih": "2026-09-09",
           "deger": 31.629
@@ -882,21 +870,17 @@
     {
       "id": "bist100",
       "ad": "BIST 100",
-      "deger": 10922.5,
+      "deger": 10692.4004,
       "ondalik": 2,
       "simge": "fabrika",
       "kaynak": {
         "ad": "Piyasa kapanış verisi",
         "url": "https://finfolis.com/yayin-ilkeleri/#piyasa-verisi"
       },
-      "zaman": "2026-12-04T00:00:00+03:00",
+      "zaman": "2026-12-07T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 0.3,
+      "degisim": -2.1,
       "gecmis": [
-        {
-          "tarih": "2026-09-08",
-          "deger": 14405.2998
-        },
         {
           "tarih": "2026-09-09",
           "deger": 14505.5
@@ -1144,13 +1128,17 @@
         {
           "tarih": "2026-12-04",
           "deger": 10922.5
+        },
+        {
+          "tarih": "2026-12-07",
+          "deger": 10692.4004
         }
       ]
     },
     {
       "id": "altin",
       "ad": "Ons altın (USD)",
-      "deger": 3802.3999,
+      "deger": 3809.8,
       "ondalik": 2,
       "simge": "altigen",
       "kaynak": {
@@ -1159,12 +1147,8 @@
       },
       "zaman": "2026-12-07T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 0.5,
+      "degisim": 0.7,
       "gecmis": [
-        {
-          "tarih": "2026-09-08",
-          "deger": 4439
-        },
         {
           "tarih": "2026-09-09",
           "deger": 4460.7002
@@ -1415,7 +1399,11 @@
         },
         {
           "tarih": "2026-12-07",
-          "deger": 3802.3999
+          "deger": 3784.8
+        },
+        {
+          "tarih": "2026-12-07",
+          "deger": 3809.8
         }
       ],
       "onEk": "$"
