@@ -1,0 +1,34 @@
+{
+ "tittel": "Hanehalkı borcunun büyük bölümü teminatsız kredilerden geliyor",
+ "under": "Teminatlı ve teminatsız borcun GSYH'ye oranı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "bidrag",
+ "serier": [
+  {
+   "navn": "Gruplar",
+   "punkter": [
+    {
+     "x": "Teminatlı",
+     "y": 1.7
+    },
+    {
+     "x": "Teminatsız",
+     "y": 8.4
+    }
+   ]
+  },
+  {
+   "navn": "Toplam",
+   "punkter": [
+    {
+     "x": "Toplam",
+     "y": 10.1
+    }
+   ]
+  }
+ ]
+}

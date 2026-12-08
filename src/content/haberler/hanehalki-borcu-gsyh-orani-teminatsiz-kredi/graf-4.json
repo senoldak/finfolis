@@ -1,0 +1,39 @@
+{
+ "tittel": "Kart payı geriledi, KMH ve TFŞ payları yükseldi",
+ "under": "Toplam hanehalkı borcu içindeki pay, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Eyl 2025",
+   "Eyl 2026"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Kart payı geriledi, KMH ve TFŞ payları yükseldi",
+   "punkter": [
+    {
+     "x": "Kredi kartı",
+     "y": 47.7,
+     "y2": 47
+    },
+    {
+     "x": "KMH",
+     "y": 12.7,
+     "y2": 13.2
+    },
+    {
+     "x": "TFŞ",
+     "y": 1.5,
+     "y2": 4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "tittel": "Hanehalkı borcunun GSYH'ye oranı bir yılda az yükseldi",
+ "under": "Toplam finansal yükümlülüklerin GSYH'ye oranı, yüzde, her boncuk 0,5 puan",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "tall": {
+  "verdi": "0,5 puan",
+  "etikett": "fark, artış"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Toplam yükümlülükler",
+   "punkter": [
+    {
+     "x": "Eyl 2025",
+     "y": 9.6
+    },
+    {
+     "x": "Eyl 2026",
+     "y": 10.1
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Eyl 2026"
+  ]
+ }
+}

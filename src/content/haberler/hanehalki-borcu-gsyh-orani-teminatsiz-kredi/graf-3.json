@@ -1,0 +1,35 @@
+{
+ "tittel": "Kredi kartı borcu GSYH'ye oranla ilk sırada",
+ "under": "Borç kalemlerinin GSYH'ye oranı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "GSYH'ye oran",
+   "punkter": [
+    {
+     "x": "Kredi kartı",
+     "y": 4.7
+    },
+    {
+     "x": "İhtiyaç kredisi",
+     "y": 3.6
+    },
+    {
+     "x": "Konut ve taşıt",
+     "y": 1.7
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Kredi kartı"
+  ]
+ }
+}

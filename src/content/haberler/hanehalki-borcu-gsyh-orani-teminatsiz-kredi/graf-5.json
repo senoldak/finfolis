@@ -1,0 +1,50 @@
+{
+ "tittel": "Kredi kartı ve ihtiyaç kredisi borcun büyük bölümünü tutuyor",
+ "under": "Hanehalkı finansal yükümlülükleri içindeki pay, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "tre",
+ "serier": [
+  {
+   "navn": "Pay",
+   "punkter": [
+    {
+     "x": "Kredi kartı",
+     "y": 47
+    },
+    {
+     "x": "KMH hariç ihtiyaç",
+     "y": 22.3
+    },
+    {
+     "x": "KMH",
+     "y": 13.2
+    },
+    {
+     "x": "Konut kredisi",
+     "y": 10.6
+    },
+    {
+     "x": "Taşıt kredisi",
+     "y": 0.7
+    },
+    {
+     "x": "TFŞ",
+     "y": 4
+    },
+    {
+     "x": "VYŞ alacakları",
+     "y": 2.2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Kredi kartı"
+  ]
+ }
+}
