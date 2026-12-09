@@ -30,6 +30,7 @@ import { googleaKapali } from '../../lib/arama-gorunurluk.mjs';
 import { okumaSuresi, turEtiketi } from '../../lib/yazi-bilgisi.mjs';
 import { duzeltmeNotu } from '../../lib/duzeltme.mjs';
 import { resmiKaynaklar, adsizKaynakSatiri } from '../../lib/resmi-kaynak.mjs';
+import { lisansNotu } from '../../lib/lisans-notu.mjs';
 import { haberKaynaklari } from '../../lib/kaynak-adlari.mjs';
 import { YAZAR, yazarSemasi, yazarUrl, yazarTuru } from '../../lib/yazar.mjs';
 import { diziYazilari } from '../../lib/dizi.mjs';
@@ -96,6 +97,8 @@ const duzeltme = duzeltmeNotu(haber.data, 'tr');
 // Resmî kaynaklı haberde kurumun bağlantısı. Medya kaynaklı haberde yayının adı ve haberine bağlantı, derlemede şifreli
 // kaynak izinden (src/lib/kaynak-adlari.mjs; hukuki koşullarla); çözülemezse ya da bültende adsız satır kalır.
 const resmi = resmiKaynaklar(haber.data);
+// Açık lisanslı veri (CC BY): kaynak, lisans ve "işlendi" satırı gövdenin altında (src/lib/lisans-notu.mjs).
+const lisans = lisansNotu({ govde: haber.body, adresler: resmi.map((k) => k.url), dil: 'tr', site: SITE.name });
 const medya = haberKaynaklari({ ...haber.data, govde: haber.body });
 const adsizKaynak = medya.length ? null : adsizKaynakSatiri(haber.data);
 // Kısa yazılar bütün arama motorlarına kapalı (noindex, follow). Akış çevirileri, bültenler ve kalıp piyasa yazıları
@@ -327,6 +330,8 @@ const jsonLd = {
       }
 
       {adsizKaynak && <p class="resmi-kaynak">{adsizKaynak}</p>}
+
+      {lisans.map((s) => <p class="resmi-kaynak">{s.onEk}<a href={s.lisans.url} rel="license noopener">{s.lisans.ad}</a>{s.sonEk}</p>)}
 
       {
         kartVar ? (
