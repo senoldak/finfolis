@@ -1,5 +1,5 @@
 ---
-title: "Kongre olası hükümet kapanmasını önlemek icin 10 güne sahip"
+title: "Kongre olası hükümet kapanmasını önlemek için 10 güne sahip"
 description: "Federal fonların sona ermesine 10 gün kala Kongre yeni bir bütçe müzakeresi yürütüyor. Hazine'nin borçlanma alanı günde yaklaşık 8 milyar dolar daralıyor."
 date: 2026-12-01T12:03:16.000Z
 category: "ekonomi"
@@ -8,13 +8,13 @@ uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.i33qozKO6pyRPdCK.y65INyAXSNkxRnifnNtLkUEw+iOOmrx8xuHf8I03zaVwqHYRzQSPAobT9I+Ci4bcV4ERze+A23WZ84MpXRjsSkd/aEPl+t5V8GmrMtqUycGA5KCJwtpejFHOFiw6t6vWPgwbzFezzaW6+LUG15Fa0I6NAhFVvczQu9NLb9LJ87w="
 rakamlar:
-  - etiket: "Kalan Sure"
-    deger: "10 gun"
-  - etiket: "Gunluk Borclanma Daralmasi"
+  - etiket: "Kalan Süre"
+    deger: "10 gün"
+  - etiket: "Günlük Borçlanma Daralması"
     deger: "8 milyar dolar"
-  - etiket: "Ulusal Borc (27 Kasim)"
+  - etiket: "Ulusal Borç (27 Kasım)"
     deger: "40,62 trilyon dolar"
-  - etiket: "Borc Siniri Artis Miktari"
+  - etiket: "Borç Sınırı Artış Miktarı"
     deger: "5 trilyon dolar"
 sirada:
   tarih: "11 Aralık 2026"
@@ -25,7 +25,7 @@ key_points:
   - "Ulusal borç 27 Kasım 2026 itibarıyla 40,62 trilyon dolar seviyesinde."
   - "Hazine'nin borçlanma alanı günde yaklaşık 8 milyar dolar artıyor."
 cover: kapak.png
-coverAlt: "Kalan Sure 10 gun"
+coverAlt: "Kalan Süre 10 gün"
 coverSitede: false
 ---
 

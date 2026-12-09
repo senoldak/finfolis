@@ -1,6 +1,6 @@
 ---
 title: "Küresel piyasalarda hareketlilik ve şirket gelişmeleri · 19 Ekim, açılış"
-description: "Kuresel piyasalarda borsa ve kripto varliklar yukselirken, bazi sirketler kar artislarıyla gundeme geldi. Fransa'daki olaylar ekonomi üzerindeki baskıları artırdı."
+description: "Küresel piyasalarda borsa ve kripto varlıklar yükselirken, bazı şirketler kâr artışlarıyla gündeme geldi. Fransa'daki olaylar ekonomi üzerindeki baskıları artırdı."
 date: 2026-10-19T05:12:40.000Z
 category: "piyasalar"
 tur: "haber"
@@ -10,19 +10,19 @@ kaynakIzi: "v1.MLlntawdpY5xZNno.VvLA/svKLbSzVK9/UXGoC7oMRjOLDD24YJxjgkwzz336lvd1
 rakamlar:
   - etiket: "Bitcoin"
     deger: "82.500 dolar"
-  - etiket: "Cin Buyume"
-    deger: "yuzde 4,5"
+  - etiket: "Çin Büyüme"
+    deger: "yüzde 4,5"
   - etiket: "Protestocu"
     deger: "550.000"
-  - etiket: "Kar Artisi"
-    deger: "yuzde 143"
-why_matters: "Kuresel ekonomik veriler, siyasi gelismeler ve sirket kirlilikleri piyasalarin yonunu belirlemeye devam ediyor."
+  - etiket: "Kâr Artışı"
+    deger: "yüzde 143"
+why_matters: "Küresel ekonomik veriler, siyasi gelişmeler ve şirket kârlılıkları piyasaların yönünü belirlemeye devam ediyor."
 key_points:
-  - "Bitcoin 82.500 dolar seviyesinde islem gordu"
-  - "Fransa'daki protestolara yaklasik 550.000 kisi katildi"
-  - "Kross'un net kari yuzde 143 artti"
+  - "Bitcoin 82.500 dolar seviyesinde işlem gördü"
+  - "Fransa'daki protestolara yaklaşık 550.000 kişi katıldı"
+  - "Kross'un net kârı yüzde 143 arttı"
 cover: kapak.png
-coverAlt: "Küresel · Kuresel Piyasalarda Hareketlilik ve Sirket Gelismeleri · 19 Ekim, açılış"
+coverAlt: "Küresel · Küresel Piyasalarda Hareketlilik ve Şirket Gelişmeleri · 19 Ekim, açılış"
 coverSitede: false
 ---
 
