@@ -808,3 +808,6 @@
 /hashtag/* /konu/ 301
 /ticker/* /kategori/borsa/ 301
 
+# Aynı gün yayımlanan üç cari denge yazısı tek yazıda toplandı (9.12.2026).
+/haber/cari-acik-nedir-kalemleri-altin-enerji-haric-denge/ /haber/cari-islemler-dengesi-nedir/ 301
+/haber/cari-islemler-dengesi-nedir-mal-hizmet-gelir-kalemleri/ /haber/cari-islemler-dengesi-nedir/ 301
