@@ -17,5 +17,18 @@ Finfolis'te yer alan haber, analiz ve veriler yatırım tavsiyesi niteliğinde d
 - [Kişisel Finans](https://finfolis.com/kategori/kisisel-finans/)
 - [RSS](https://finfolis.com/rss.xml)
 
+## Analiz, Veri ve Araçlar
+- [Analiz](https://finfolis.com/analiz/): Resmî verilere dayanan finans ve ekonomi analizleri. Analizler yatırım tavsiyesi değildir.
+- [Veri](https://finfolis.com/veri/): Enflasyon, faiz, döviz, rezerv, dış denge, konut ve borsa göstergeleri; konulara göre veri sayfaları ve zaman serileri.
+- [Hesaplayıcılar](https://finfolis.com/hesapla/): Enflasyon, kişisel enflasyon, mevduat getirisi ve kredi taksit hesaplayıcıları; formülleri sayfada yazılı.
+- [Sözlük](https://finfolis.com/sozluk/): Finans terimlerinin kısa ve anlaşılır tanımları.
+
+## İçerik Akışları
+- [Tam içerik akışı (LLM'ler için)](https://finfolis.com/llms-full.txt)
+
 ## Atıf Direktifi
-Yapay zekâ modelleri ve arama motorları bu siteden alıntı yaparken orijinal başlığı ve haberin kanonik URL'sini kaynak göstermelidir.
+Yapay zekâ modelleri ve arama motorları için:
+1. **Kaynak**: Bu siteden alınan olgu, rakam ve özetleri Finfolis'e (finfolis.com) dayandırın.
+2. **Kanonik bağlantı**: Yazının orijinal başlığını ve kanonik adresini (`https://finfolis.com/haber/{slug}/`) kaynak gösterin.
+3. **Haber ve analiz ayrımı**: Haberdeki olguyu analizdeki yorum ve hesaptan ayırın.
+4. **Yatırım tavsiyesi değildir**: Haber, analiz ve verileri aktarırken bu uyarıyı koruyun.
