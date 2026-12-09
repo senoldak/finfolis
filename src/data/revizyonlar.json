@@ -1,6 +1,97 @@
 {
   "revizyonlar": [
     {
+      "bolum": "sanayi",
+      "alan": "yillik",
+      "donem": "2023-06",
+      "eski": 0.8635,
+      "yeni": 0.8762,
+      "fark": 0.0126,
+      "tespit": "2026-12-09T07:50:32.478Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, sanayi üretim endeksi, 2021=100 (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "sanayi",
+      "alan": "yillik",
+      "donem": "2024-05",
+      "eski": 0.0511,
+      "yeni": 0.0401,
+      "fark": -0.011,
+      "tespit": "2026-12-09T07:50:32.478Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, sanayi üretim endeksi, 2021=100 (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "sanayi",
+      "alan": "yillik",
+      "donem": "2024-06",
+      "eski": -5.0032,
+      "yeni": -5.0335,
+      "fark": -0.0303,
+      "tespit": "2026-12-09T07:50:32.478Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, sanayi üretim endeksi, 2021=100 (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "sanayi",
+      "alan": "yillik",
+      "donem": "2024-07",
+      "eski": -3.7658,
+      "yeni": -3.7941,
+      "fark": -0.0283,
+      "tespit": "2026-12-09T07:50:32.478Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, sanayi üretim endeksi, 2021=100 (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "sanayi",
+      "alan": "yillik",
+      "donem": "2025-06",
+      "eski": 8.1504,
+      "yeni": 8.1713,
+      "fark": 0.0209,
+      "tespit": "2026-12-09T07:50:32.478Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, sanayi üretim endeksi, 2021=100 (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "sanayi",
+      "alan": "yillik",
+      "donem": "2025-07",
+      "eski": 4.8961,
+      "yeni": 4.9261,
+      "fark": 0.03,
+      "tespit": "2026-12-09T07:50:32.478Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, sanayi üretim endeksi, 2021=100 (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "sanayi",
+      "alan": "yillik",
+      "donem": "2025-12",
+      "eski": -2.0638,
+      "yeni": -2.0439,
+      "fark": 0.0199,
+      "tespit": "2026-12-09T07:50:32.478Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, sanayi üretim endeksi, 2021=100 (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
       "bolum": "tufeArindirilmis",
       "alan": "aylik",
       "donem": "2026-01",

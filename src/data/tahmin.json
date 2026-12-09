@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-08T06:01:58.225Z",
+  "guncelleme": "2026-12-09T07:52:00.784Z",
   "kapiP": 0.1,
   "modeller": {
     "tufe": {
@@ -545,10 +545,10 @@
           "n": 117,
           "ilk": "2017-01",
           "son": "2026-09",
-          "model": 6.3289,
+          "model": 6.3291,
           "bazlar": {
-            "ar1": 7.2714,
-            "gecenAy": 7.6099
+            "ar1": 7.2709,
+            "gecenAy": 7.6092
           },
           "kapsama80": 0.7607,
           "kapsama95": 0.9402
@@ -557,10 +557,10 @@
           "n": 24,
           "ilk": "2024-10",
           "son": "2026-09",
-          "model": 3.7058,
+          "model": 3.7056,
           "bazlar": {
-            "ar1": 3.2713,
-            "gecenAy": 3.6799
+            "ar1": 3.2694,
+            "gecenAy": 3.6777
           },
           "kapsama80": 0.9167,
           "kapsama95": 1
@@ -569,13 +569,13 @@
         "dm": {
           "ar1": {
             "n": 117,
-            "istatistik": 0.9271,
-            "p": 0.1769
+            "istatistik": 0.9263,
+            "p": 0.1771
           },
           "gecenAy": {
             "n": 117,
-            "istatistik": 1.5101,
-            "p": 0.0655
+            "istatistik": 1.509,
+            "p": 0.0657
           }
         },
         "gecti": false
@@ -1571,9 +1571,9 @@
       },
       "bilgi": {
         "ay": "2026-12",
-        "bultenGunu": 6,
+        "bultenGunu": 7,
         "ilkGun": "2026-12-01",
-        "sonGun": "2026-12-08",
+        "sonGun": "2026-12-09",
         "urun": {
           "toplam": 77,
           "meyve": 23,
