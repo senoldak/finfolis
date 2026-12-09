@@ -1,6 +1,6 @@
 ---
 title: "Bitcoin fiyatı 62.000 doların altına geriledi"
-description: "Bitcoin fiyatı perşembe öğleden sonra 62.000 doların altına düşerek bir ayda yaklaşık yüzde 24 gerileme kaydetti. Düşüş, teknoloji hisselerindeki satış dalgasıyla beraber geldi."
+description: "Bitcoin fiyatı perşembe öğleden sonra 62.000 doların altına düşerek bir ayda yaklaşık yüzde 25 gerileme kaydetti. Düşüş, teknoloji hisselerindeki satış dalgasıyla beraber geldi."
 date: 2026-11-19T21:02:20.000Z
 category: "kripto"
 tur: "haber"
@@ -32,4 +32,4 @@ Bitcoin fiyatı, Look Into Bitcoin verilerine göre 19 Kasım 2026 Perşembe ö�
 
 Anthropic şirketinin halka arzı ve sonrasında teknoloji hisselerinde yaşanan satışlar piyasayı etkiledi. Anthropic hisseleri halka arz fiyatının yüzde 34 üzerinde açılış yaparken, Nasdaq Composite yüzde 2 civarında geriledi ve Dow Jones Industrial Average endeksi yaklaşık 1.000 puan kaybetti. Interactive Brokers baş stratejisti Steve Sosnick, yaşanan durumu yeni bir satış dalgası olarak nitelendirdi. Kripto varlıklar ve madencilik hisseleri de düşüşten etkilendi; Strategy yüzde 4, Galaxy Digital yüzde 6,9 ve Coinbase yüzde 0,9 oranında geriledi.
 
-Fed politikaları da piyasa üzerinde baskı oluşturmaya devam ediyor. Ekim ayı toplantı tutanakları, daha yüksek faiz oranlarını destekleyen politika yapıcıların sayısının arttığını gösterdi. Bitcoin yedinci haftalık kayba doğru ilerlerken, bu seri başladığından bu yana fiyattan yaklaşık 20.000 dolar sildi. Buna karşın kurumsal yatırımcılar üçüncü çeyrekte Amerika Birleşik Devletleri spot Bitcoin borsa yatırım fonları aracılığıyla 49.229 adet Bitcoin ekleyerek varlıklarını 356.491 adet Bitcoin ile rekor seviyeye taşıdı. İsviçre bankası Sygnum, mevcut düşüşü en sığ ayı piyasası olarak nitelendirirken 128.000 dolar yakınlarında yeni bir zirve yolu öngördü.
+Fed politikaları da piyasa üzerinde baskı oluşturmaya devam ediyor. Ekim ayı toplantı tutanakları, daha yüksek faiz oranlarını destekleyen politika yapıcıların sayısının arttığını gösterdi. Bitcoin 19 Ekim'den bu yana yaklaşık 20.000 dolar değer kaybetti. Buna karşın kurumsal yatırımcılar üçüncü çeyrekte Amerika Birleşik Devletleri spot Bitcoin borsa yatırım fonları aracılığıyla 49.229 adet Bitcoin ekleyerek varlıklarını 356.491 adet Bitcoin ile rekor seviyeye taşıdı. İsviçre bankası Sygnum, mevcut düşüşü en sığ ayı piyasası olarak nitelendirirken 128.000 dolar yakınlarında yeni bir zirve yolu öngördü.
