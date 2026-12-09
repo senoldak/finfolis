@@ -43,6 +43,7 @@ import { analizMi } from '../../lib/yazi-turu.mjs';
 import { ilgiliSec } from '../../lib/ilgili.mjs';
 import { yazininKonulari, konuUrl } from '../../lib/konu-sayfalari';
 import type { Konu } from '../../lib/konular.mjs';
+import { govdeKaynaklari } from '../../lib/govde-kaynaklari.mjs';
 
 export async function getStaticPaths() {
   const news = await getNews();
@@ -167,7 +168,8 @@ if (entities.length > 0) {
 Object.assign(
   articleSchema,
   haberAlanlari({
-    kaynaklar: resmi,
+    // Analiz kaynaklarını gövdedeki "## Kaynaklar" listesinde taşır; ön bilgide resmî kaynak yoksa o liste.
+    kaynaklar: resmi.length ? resmi : govdeKaynaklari(haber.body),
     medya,
     yer: il ? { ad: il.ad, boylam: il.m[0], enlem: il.m[1] } : null,
     duzeltme: haber.data.duzeltme,
