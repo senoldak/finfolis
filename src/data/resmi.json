@@ -3562,14 +3562,6 @@
     },
     "satirlar": [
       {
-        "tarih": "2025-12-05",
-        "ihtiyac": 64.57,
-        "tasit": 34.12,
-        "konut": 37.75,
-        "mevduat": 47.74,
-        "politika": 39.5
-      },
-      {
         "tarih": "2025-12-12",
         "ihtiyac": 57.89,
         "tasit": 33.62,
@@ -3976,9 +3968,17 @@
         "konut": 41.15,
         "mevduat": 42.59,
         "politika": 36
+      },
+      {
+        "tarih": "2026-12-04",
+        "ihtiyac": 60.6,
+        "tasit": 47.79,
+        "konut": 41.1,
+        "mevduat": 43.73,
+        "politika": 36
       }
     ],
-    "alinma": "2026-12-03T14:01:57.764Z"
+    "alinma": "2026-12-10T15:59:44.145Z"
   },
   "mevduat": {
     "kaynak": {
@@ -26996,9 +26996,16 @@
         "tasit": 42.92,
         "konut": 41.15,
         "mevduat": 42.59
+      },
+      {
+        "tarih": "2026-12-04",
+        "ihtiyac": 60.6,
+        "tasit": 47.79,
+        "konut": 41.1,
+        "mevduat": 43.73
       }
     ],
-    "alinma": "2026-12-03T14:01:57.764Z"
+    "alinma": "2026-12-10T15:59:44.145Z"
   },
   "birimFiyat": {
     "kaynak": {
@@ -75646,17 +75653,17 @@
       }
     ],
     "son": {
-      "tarih": "2026-12-09",
+      "tarih": "2026-12-10",
       "borcVerme": 39,
       "borcAlma": 34.5,
       "repo": 36,
       "bankalararasi": 34.5,
       "aofm": 39,
-      "fonlama": 945423,
-      "sterilizasyon": 713989.1,
-      "net": 231433.9
+      "fonlama": 805958,
+      "sterilizasyon": 697094.55,
+      "net": 108863.45
     },
-    "alinma": "2026-12-09T15:57:04.480Z"
+    "alinma": "2026-12-10T15:59:44.145Z"
   },
   "paraArzi": {
     "kaynak": {
@@ -117854,6 +117861,26 @@
         "ticariKmhHaric": 44.71,
         "ticariUsd": 8.4,
         "ticariEur": 7.33
+      },
+      {
+        "tarih": "2026-12-04",
+        "tl1a": 43.16,
+        "tl3a": 43.73,
+        "tl6a": 42,
+        "tl1y": 41.88,
+        "tlUzun": 34.9,
+        "tlToplam": 43.31,
+        "tlTasarruf": 43.56,
+        "tlTicari": 43.76,
+        "usd": 3,
+        "eur": 1.99,
+        "tuketici": 58.89,
+        "tuketiciKmh": 59.9,
+        "ihtiyacKmh": 60.42,
+        "ticari": 52.89,
+        "ticariKmhHaric": 47.91,
+        "ticariUsd": 8.67,
+        "ticariEur": 7.09
       }
     ],
     "finansman": [
@@ -118788,7 +118815,7 @@
         "tuketici": 66.43
       }
     ],
-    "alinma": "2026-12-03T14:01:57.764Z"
+    "alinma": "2026-12-10T15:59:44.145Z"
   },
   "dovizHacmi": {
     "kaynak": {
@@ -126772,15 +126799,15 @@
       }
     ],
     "son": {
-      "tarih": "2026-12-02",
-      "spot": 16807.74,
-      "swap": 10800.79,
-      "vadeli": 2437.76,
-      "yurtDisiSwap": 2617.04,
-      "musteriSpot": 3524.56,
-      "efektif": 37.3
+      "tarih": "2026-12-03",
+      "spot": 14697.07,
+      "swap": 6737.25,
+      "vadeli": 2560.37,
+      "yurtDisiSwap": 2235.91,
+      "musteriSpot": 4054.54,
+      "efektif": 103.58
     },
-    "alinma": "2026-12-09T15:57:04.480Z"
+    "alinma": "2026-12-10T15:59:44.145Z"
   },
   "elektrik": {
     "kaynak": {
