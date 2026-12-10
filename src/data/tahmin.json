@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-10T07:54:57.596Z",
+  "guncelleme": "2026-12-10T12:05:35.231Z",
   "kapiP": 0.1,
   "modeller": {
     "tufe": {
@@ -587,34 +587,34 @@
       "surum": "ppk-v1",
       "gecti": false,
       "karne": {
-        "n": 21,
-        "brierModel": 0.5324,
-        "brierBaz": 0.5328,
+        "n": 22,
+        "brierModel": 0.5201,
+        "brierBaz": 0.5589,
         "dm": {
-          "n": 21,
-          "istatistik": 0.005,
-          "p": 0.498
+          "n": 22,
+          "istatistik": 0.4558,
+          "p": 0.3243
         },
-        "tekrarIsabet": 0.7143,
-        "modelIsabet": 0.5238,
+        "tekrarIsabet": 0.6818,
+        "modelIsabet": 0.5455,
         "kalibrasyon": [
           {
             "aralik": [
               0,
               0.2
             ],
-            "n": 31,
+            "n": 32,
             "ortP": 0.0435,
-            "siklik": 0.0968
+            "siklik": 0.0938
           },
           {
             "aralik": [
               0.2,
               0.4
             ],
-            "n": 5,
-            "ortP": 0.3142,
-            "siklik": 0.4
+            "n": 6,
+            "ortP": 0.3179,
+            "siklik": 0.3333
           },
           {
             "aralik": [
@@ -630,9 +630,9 @@
               0.6,
               0.8
             ],
-            "n": 7,
-            "ortP": 0.718,
-            "siklik": 0.5714
+            "n": 8,
+            "ortP": 0.7056,
+            "siklik": 0.625
           },
           {
             "aralik": [
@@ -646,9 +646,9 @@
         ],
         "gecti": false
       },
-      "gozlem": 33,
+      "gozlem": 34,
       "ilk": "2023-07-20",
-      "sonrakiToplanti": "2026-12-10",
+      "sonrakiToplanti": "2027-01-21",
       "simdi": null
     },
     "hal": {

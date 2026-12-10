@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-10T09:41:07.470Z",
+  "guncelleme": "2026-12-10T11:41:38.056Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -862,15 +862,15 @@
       "simge": "banka",
       "kaynak": {
         "ad": "TCMB Para Politikası Kurulu",
-        "url": "https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-45"
+        "url": "https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-53"
       },
-      "zaman": "2026-10-22T00:00:00+03:00",
+      "zaman": "2026-12-10T00:00:00+03:00",
       "gecerlilik": "aciklama"
     },
     {
       "id": "bist100",
       "ad": "BIST 100",
-      "deger": 10794.4297,
+      "deger": 10826.7197,
       "ondalik": 2,
       "simge": "fabrika",
       "kaynak": {
@@ -879,7 +879,7 @@
       },
       "zaman": "2026-12-10T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": -0.2,
+      "degisim": 0.1,
       "gecmis": [
         {
           "tarih": "2026-09-11",
@@ -1135,14 +1135,14 @@
         },
         {
           "tarih": "2026-12-10",
-          "deger": 10794.4297
+          "deger": 10826.7197
         }
       ]
     },
     {
       "id": "altin",
       "ad": "Ons altın (USD)",
-      "deger": 3785.8999,
+      "deger": 3802.8,
       "ondalik": 2,
       "simge": "altigen",
       "kaynak": {
@@ -1151,7 +1151,7 @@
       },
       "zaman": "2026-12-10T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": -0.4,
+      "degisim": 0,
       "gecmis": [
         {
           "tarih": "2026-09-11",
@@ -1407,7 +1407,7 @@
         },
         {
           "tarih": "2026-12-10",
-          "deger": 3785.8999
+          "deger": 3802.8
         }
       ],
       "onEk": "$"
