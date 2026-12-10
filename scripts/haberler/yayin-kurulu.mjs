@@ -13,6 +13,7 @@ import { dilRedaksiyonu, dilDuzeltYazi, dilSorunlari } from './dil-redaksiyon.mj
 import { kesinSorunlar, sorunListesi } from './dil-tr.mjs';
 import { dogrula } from './dogrula.mjs';
 import { olcekKontrol } from './olcek.mjs';
+import { BASLIK_EN_FAZLA, baslikKurallari } from './baslik-kural.mjs';
 import { duzelt, uzat, derlemeUzat, KURALLAR } from './yazar.mjs';
 import { ilgiliKisim } from './kaynak-kirp.mjs';
 import { gizliMedyaAdlari } from './gizli.mjs';
@@ -279,13 +280,25 @@ export function alfabeKontrol(metin = '') {
 // Standartlar Faz 1: "Neden önemli" ve kısa maddeler de sayfada görünür; rakam/alıntı ve ölçek kontrolüne girer.
 const denetlenenMetin = (y) => [butunMetin(y), y.why_matters, ...(y.key_points ?? [])].filter(Boolean).join('\n');
 
+// Başlık (10 Aralık 2026, standartlar/BASLIK-VE-ADRES.md): istemdeki kurallar kodla denetlenir, sorun düzeltme turuna
+// gider. Derleme başlığına " · 30 Kasım 2026, kapanış" (~25 karakter) eklenir; toplam 80'i geçmesin.
+export const DERLEME_BASLIK_EN_FAZLA = 55;
+export function baslikKontrol(baslik = '', { derleme = false } = {}) {
+  const b = String(baslik).trim();
+  const sorunlar = [];
+  if (/^[^:]{1,40}:\s/u.test(b)) sorunlar.push(`Başlık "${b.split(':')[0]}:" gibi iki noktalı bir önekle başlıyor; öneki kaldır, başlığı aranan kelimeyle başlayan düz bir cümle olarak kur`);
+  if (/[?!]$/.test(b)) sorunlar.push('Başlık soru ya da ünlemle bitiyor; olguyu düz cümleyle söyle');
+  sorunlar.push(...baslikKurallari(b, { dil: 'tr', enFazla: derleme ? DERLEME_BASLIK_EN_FAZLA : BASLIK_EN_FAZLA }));
+  return sorunlar;
+}
+
 export function kesinKontrol(yazi, aday) {
   const metin = denetlenenMetin(yazi);
   const { eksik } = dogrula(metin, [aday.kaynakMetni ?? '']);
   const olcek = olcekKontrol(metin, aday.kaynakMetni ?? '');
   const tum = yayimlananMetin(yazi);
   const medya = [...new Set([...medyaKontrol(tum), ...adayMedyaKontrol(tum, aday.gizliKaynaklar), ...yabanciBaslikKontrol(tum)])];
-  return [...eksik.map((e) => `Kaynakta bulunmayan rakam/alıntı: ${e}`), ...olcek, ...medya, ...turkceHarfKontrol(butunMetin(yazi)), ...alfabeKontrol(tum)];
+  return [...baslikKontrol(yazi.baslik, { derleme: Array.isArray(aday.haberler) }), ...eksik.map((e) => `Kaynakta bulunmayan rakam/alıntı: ${e}`), ...olcek, ...medya, ...turkceHarfKontrol(butunMetin(yazi)), ...alfabeKontrol(tum)];
 }
 
 // Kontrol masası: önce kesin kontrol, sonra Gemini. Gemini çalışamazsa onay yok.

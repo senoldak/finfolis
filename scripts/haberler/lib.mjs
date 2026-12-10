@@ -5,6 +5,7 @@ import { geminiCagir } from './istemci.mjs';
 import { kapakCiz } from '../kapak/kapak.mjs';
 import { kategoriDuzelt } from './kategori-duzelt.mjs';
 import { araBasliklariDuzenle, cumleDuzeni } from './baslik-duzeni.mjs';
+import { haberAdresi } from './haber-adresi.mjs';
 import { hintBirimleriniCevir } from './hint-birimleri.mjs';
 import { kalkanNotlari, ozetAlaniTemizle, paragraflaraBol } from './dil-tr.mjs';
 
@@ -126,7 +127,9 @@ export async function yaziYaz(rot, yazi) {
   const taban = path.join(rot, 'src/content/haberler');
   // "Her Kelimesi Büyük" başlık cümle düzenine iner; özel adlar metinden okunur (bkz. baslik-duzeni.mjs).
   const baslik = cumleDuzeni(baslikBuyut(yazi.baslik), `${yazi.spot ?? ''}\n${yazi.govde ?? ''}`);
-  const temel = slugla(yazi.baslik) || 'haber';
+  // Yeni adres kelime sınırında en çok 60 karakter, sonda bağlaç yok (standartlar/BASLIK-VE-ADRES.md); yayımlanmış
+  // adresler değişmez. Derlemede dilim eki adrese de girer, önce kısaltılmış konu gelir.
+  const temel = haberAdresi(yazi.baslik) || 'haber';
   let slug = temel;
   for (let i = 2; ; i++) {
     try {

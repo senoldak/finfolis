@@ -75,7 +75,7 @@ ${KURALLAR}`;
 
 export function yazarIstemi(aday) {
   return `Aşağıdaki kaynaktan Türkçe bir haber yaz.
-- baslik: olanı doğru ve abartısız anlatan kısa başlık. Aranan kelimeyle başlar (kişi, kurum, gösterge ya da olay adı ilk kelime olur). İki noktalı başlangıç kullanma ("Kurum: …" değil); soru cümlesi yazma; "Yeni gelişme", "Dikkat çeken adım" gibi belirsiz başlık yazma. Yalnızca ilk kelime ve özel adlar büyük harfle başlar ("Amerikalıların borç ödemelerinde büyük artış"; "Amerikalıların Borç Ödemelerinde Büyük Artış" değil). Sonda nokta yok.
+- baslik: olanı doğru ve abartısız anlatan başlık; tek olgu, tek cümle, en çok 80 karakter (hedef 50-70). Aranan kelimeyle başlar (kişi, kurum, gösterge ya da olay adı ilk kelime olur). Fiil olayı söyler: "Brent petrol 90 doların üzerine çıktı", "Lululemon kâr tahminini düşürdü". "Yükselişini yaşadı", "düşüş yaşandı", "hareketli", "karşı karşıya" gibi boş ya da çeviri kokan fiiller kullanma; "değer kaybetti" yerine yönü ve oranı söyle. İkinci olguyu "-arak/-erek" ya da "ve" ile ekleme, spota bırak. İki noktalı başlangıç kullanma ("Kurum: …" değil); soru cümlesi yazma; noktalı virgül ve uzun tire kullanma; "Yeni gelişme", "Dikkat çeken adım" gibi belirsiz başlık yazma. Yalnızca ilk kelime ve özel adlar büyük harfle başlar ("Amerikalıların borç ödemelerinde büyük artış"; "Amerikalıların Borç Ödemelerinde Büyük Artış" değil). Sonda nokta yok.
 - spot: en fazla 2 cümle; başlığın söylediğini tekrar etme, onun üstüne ana rakamı ve ait olduğu dönemi ekle.
 - govde: Markdown, 250-400 kelime, 3-5 kısa paragraf. Sırayla: (1) olayın ayrıntısı: kim, ne zaman, hangi gösterge ya da kararda; spotta geçen cümleyi ya da yakın bir yeniden yazımını tekrar etme, spotun söylemediğinden başla; (2) okur ve piyasalar için anlamı, kaynağın verdiği bağlam ve arka planla; (3) ana rakamın ait olduğu tarih, karşılaştırma bilgisi (önceki dönem, beklenti) ve açıklayan kurum ya da kişi. Yalnızca KAYNAK'taki bilgileri kullan: kaynak bu uzunluğa yetmiyorsa uydurma, tekrar ya da dolgu cümlesi yazma. Ara başlık koyma. Kaynak bağlantısı ekleme, otomatik eklenir.
 - rakamlar: en fazla 4 öğe ({etiket, deger}); yalnızca kaynakta aynen geçen rakamlar, Türkçe biçimde. Emin değilsen boş bırak.
@@ -193,7 +193,7 @@ function haberBlogu(aday) {
 export function derlemeIstemi(aday) {
   const { alt, ust } = derlemeHedefi(aday.haberler.length);
   return `Aşağıda aynı zaman diliminden ${aday.haberler.length} kısa haber var. Bunları tek bir Türkçe derleme haberinde topla.
-- baslik: dilimin öne çıkan konularını anlatan kısa başlık; tek bir haberi öne çıkarmaz. İki noktalı başlangıç kullanma; sonda nokta yok. Tarih ve saat yazma.
+- baslik: dilimin öne çıkan konularını anlatan başlık, en çok 55 karakter (sonuna tarih ve dilim eklenir); tek bir haberi öne çıkarmaz. İki noktalı başlangıç kullanma; sonda nokta yok. Tarih ve saat yazma.
 - spot: en fazla 2 cümle; dilimin ana noktası.
 - govde: Markdown, ${alt}-${ust} kelime. Her kategori için bir ara başlık ("## Kategori adı", HABERLER'deki sırayla), altında o kategorideki her haber için bir paragraf. Her paragraf 50-80 kelime (3-4 cümle): haberin konusuyla başlar; ne olduğunu, ana rakamı ve kimin açıkladığını anlatır. Tek cümlelik özet yazma. Yalnızca o haberin KAYNAK bölümündeki bilgileri kullan; bir haberin kaynağında yetmeyen bilgi için başka haberin kaynağını kullanma, uydurma.
 - rakamlar: en fazla 4 öğe ({etiket, deger}); yalnızca kaynakta aynen geçen rakamlar. Emin değilsen boş bırak.

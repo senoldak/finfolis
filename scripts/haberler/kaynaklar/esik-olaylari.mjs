@@ -369,7 +369,8 @@ export function adayYap(o, e, seri) {
     if (!yuksek) olay.yon = 'dusus';
   } else if (o.tur === 'olagandisi') {
     const artis = o.yuzde > 0;
-    baslik = `${e.ad} ${sureTr(o.yil)} en sert günlük ${artis ? 'yükselişini' : 'düşüşünü'} yaşadı`;
+    // "En sert düşüşünü yaşadı" çeviri kalıbıydı; fiil olayı, oran büyüklüğü söyler (mecmua standartlar/BASLIK-VE-ADRES.md).
+    baslik = `${e.ad} %${trSayi(Math.abs(o.yuzde), 1)} ${artis ? 'yükseldi' : 'düştü'}, ${sureTr(o.yil)} en sert günlük ${artis ? 'yükselişi' : 'düşüşü'}`;
     kisa = 'olagandisi';
     vurgu = `Günlük ${artis ? '+' : '−'}%${trSayi(Math.abs(o.yuzde), 1)}`;
     satirlar.push(

@@ -204,7 +204,7 @@ test('olağandışı gün: aynı yönde bu kadar sert gün bir yıldır yoksa ha
   assert.ok(o.yuzde < -3.9);
   const a = adayYap(o, SP, seri);
   assert.equal(a.id, `esik:sp500:olagandisi:${seri.at(-1).tarih}`);
-  assert.match(a.baslik, /son \d+ yılın en sert günlük düşüşünü yaşadı/);
+  assert.match(a.baslik, /%\d+(?:,\d)? düştü, son \d+ yılın en sert günlük düşüşü$/);
   // Eşik altı hareket (−%2) haber değil.
   assert.ok(!olaylariBul(seriYap(N, (i) => (i === 10 ? 900 : i === N - 1 ? 985 : 1000 + (i % 2) * 5)), SP).some((x) => x.tur === 'olagandisi'));
 });
@@ -260,7 +260,7 @@ test('olağandışı gün: altı aydır görülmemiş sertlik yeter, başlık ay
   const o = olaylariBul(seri, SP)[0];
   assert.equal(o.tur, 'olagandisi');
   const a = adayYap(o, SP, seri);
-  assert.match(a.baslik, /son [6-9] ayın en sert günlük düşüşünü yaşadı/);
+  assert.match(a.baslik, /%\d+(?:,\d)? düştü, son [6-9] ayın en sert günlük düşüşü$/);
   assert.match(a.kaynakMetni, /about [6-9] months ago/);
 });
 
