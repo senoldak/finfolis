@@ -211,6 +211,7 @@ test('ilgili hafıza boşsa istem (yok) der; hafızadaki olayla eşleşme yine t
 
 test('resmiMi: merkez bankası modülleri ve resmi beslemeler resmi, gizli kodlar değil', () => {
   assert.ok(resmiMi({ id: 'fed:https://www.federalreserve.gov/x' }));
+  assert.ok(resmiMi({ id: 'eurlex:32026R2547' }));
   assert.ok(resmiMi({ id: 'tcmb:https://www.tcmb.gov.tr/x' }));
   for (const b of RESMI_BESLEMELER) assert.ok(resmiMi({ id: `${b.ad}:https://ornek.example.com/x` }), b.ad);
   assert.ok(!resmiMi({ id: 'k1a2b3c:0123456789abcdef' }));

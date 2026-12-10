@@ -94,3 +94,108 @@ test('kaynakKesiti: madde bölümü yoksa belgenin başı', () => {
   assert.match(k, /Notice of initiation/);
   assert.ok(k.length <= 4000);
 });
+
+// ── Görev 2: belge indirme ve aday ─────────────────────────────────────
+import eurlex, { belgeAl } from './eurlex-ticaret.mjs';
+
+const KESIN = 'Commission Implementing Regulation (EU) 2026/2547 of 13 November 2026 imposing a definitive anti-dumping duty on imports of certain cold-rolled flat steel products originating in India, Japan, Taiwan, Türkiye and Vietnam';
+const XHTML = { 'content-type': 'application/xhtml+xml;charset=UTF-8' };
+const belgeHtml = () => `<html><body><p>${'Whereas the Commission examined the injury. '.repeat(40)}</p>
+<p>HAS ADOPTED THIS REGULATION:</p><p>Article 1</p><table><tr><td>Türkiye</td><td>Borçelik Çelik Sanayi Ticaret A.Ş.</td><td>7,8</td></tr>
+<tr><td>Tatmetal Çelik Sanayi ve Ticaret A. Ş.</td><td>3,0</td></tr></table><p>${'This Regulation shall enter into force on the day following publication. '.repeat(10)}</p></body></html>`;
+
+// Sahte ağ: SPARQL ucu verilen satırları, Cellar her CELEX için belgeyi döndürür.
+function sahteAg({ satirlar = [], belge = () => new Response(belgeHtml(), { headers: XHTML }), sparql } = {}) {
+  const istekler = [];
+  const getir = async (url, opts = {}) => {
+    istekler.push({ url: String(url), opts });
+    if (String(url).includes('/webapi/rdf/sparql')) return sparql ? sparql() : Response.json(yanit(...satirlar));
+    return belge(String(url));
+  };
+  const beklemeler = [];
+  return { getir, bekle: async (ms) => beklemeler.push(ms), istekler, beklemeler };
+}
+const SIMDI = new Date('2026-11-18T08:00:00Z');
+
+test('hent: kesin vergi kararından aday', async () => {
+  const ag = sahteAg({ satirlar: [satir('32026R2547', 'REG_IMPL', KESIN, '2026-11-16T10:00:00Z', '2026-11-13')] });
+  const [a, ...fazla] = await eurlex.hent({ simdi: SIMDI, goruldu: () => false, getir: ag.getir, bekle: ag.bekle });
+  assert.equal(fazla.length, 0);
+  assert.equal(eurlex.ad, 'eurlex');
+  assert.equal(a.id, 'eurlex:32026R2547');
+  assert.equal(a.kategori, 'ekonomi');
+  assert.equal(a.bolge, 'turkiye');
+  assert.equal(a.ucretli, false);
+  assert.equal(a.onem, 70);
+  assert.equal(a.baslik, 'AB ticaret önlemi (kesin vergi): certain cold-rolled flat steel products');
+  assert.deepEqual(a.tarih, new Date('2026-11-13'));
+  assert.deepEqual(a.kaynaklar, [{ ad: 'EUR-Lex', url: 'https://eur-lex.europa.eu/legal-content/TR/TXT/?uri=CELEX:32026R2547' }]);
+  assert.match(a.kaynakMetni, /Borçelik/);
+  assert.ok(a.kaynakMetni.length <= 4000);
+  assert.equal(typeof a.kapak, 'function');
+  assert.ok(a.kapakAlt);
+  const sq = new URL(ag.istekler[0].url);
+  assert.match(sq.searchParams.get('query'), /"2026-11-11T00:00:00"/, 'pencere 7 gün');
+});
+
+test('hent: ürün yoksa resmî başlığın ilk 120 karakteri', async () => {
+  const b = 'Decision No 1/2026 of the EU–Türkiye Customs Cooperation Committee of 16 July 2026 concerning the mutual recognition of the authorised economic operator programmes';
+  const ag = sahteAg({ satirlar: [satir('22026D2303', 'DEC_ADOPT_INTERNATION', b)] });
+  const [a] = await eurlex.hent({ simdi: SIMDI, goruldu: () => false, getir: ag.getir, bekle: ag.bekle });
+  assert.equal(a.baslik, `AB ticaret önlemi (gümrük birliği kararı): ${b.slice(0, 120)}`);
+});
+
+test('hent: görülmüş belge indirilmez', async () => {
+  const ag = sahteAg({ satirlar: [satir('32026R2547', 'REG_IMPL', KESIN)] });
+  const r = await eurlex.hent({ simdi: SIMDI, goruldu: (id) => id === 'eurlex:32026R2547', getir: ag.getir, bekle: ag.bekle });
+  assert.deepEqual(r, []);
+  assert.equal(ag.istekler.length, 1, 'yalnız SPARQL');
+});
+
+test('hent: çalıştırma başına en çok 4 belge, aralarında 1 sn', async () => {
+  const satirlar = [1, 2, 3, 4, 5, 6].map((i) => satir(`32026R000${i}`, 'REG_IMPL', KESIN));
+  const ag = sahteAg({ satirlar });
+  const r = await eurlex.hent({ simdi: SIMDI, goruldu: () => false, getir: ag.getir, bekle: ag.bekle });
+  assert.equal(ag.istekler.filter((x) => x.url.includes('/resource/celex/')).length, 4);
+  assert.equal(r.length, 4);
+  assert.ok(ag.beklemeler.length >= 3 && ag.beklemeler.every((ms) => ms === 1000));
+});
+
+test('hent: ctx.limit aday sayısını sınırlar', async () => {
+  const ag = sahteAg({ satirlar: [1, 2, 3].map((i) => satir(`32026R000${i}`, 'REG_IMPL', KESIN)) });
+  const r = await eurlex.hent({ simdi: SIMDI, goruldu: () => false, limit: 2, getir: ag.getir, bekle: ag.bekle });
+  assert.equal(r.length, 2);
+});
+
+test('belgeAl: Cellar CELEX adresi, İngilizce, XHTML metni', async () => {
+  const ag = sahteAg();
+  const m = await belgeAl('32026R2547', { getir: ag.getir });
+  assert.equal(ag.istekler[0].url, 'http://publications.europa.eu/resource/celex/32026R2547');
+  assert.equal(new Headers(ag.istekler[0].opts.headers).get('accept-language'), 'eng');
+  assert.equal(ag.istekler[0].opts.redirect, 'follow');
+  assert.match(m, /Borçelik Çelik Sanayi Ticaret A\.Ş\./);
+  assert.doesNotMatch(m, /<td>/);
+});
+
+test('belgeAl: HTML olmayan, boş ve 404 yanıt hata', async () => {
+  const dene = (belge) => belgeAl('32026R2547', { getir: sahteAg({ belge }).getir });
+  await assert.rejects(dene(() => new Response('%PDF-1.7', { headers: { 'content-type': 'application/pdf' } })), /32026R2547/);
+  await assert.rejects(dene(() => new Response('', { headers: XHTML })), /32026R2547/);
+  await assert.rejects(dene(() => new Response('yok', { status: 404 })), /404/);
+});
+
+test('hent: metin alınamaz ya da kısaysa aday yok, uyarı CELEX taşır', async (t) => {
+  const uyarilar = [];
+  t.mock.method(console, 'warn', (...a) => uyarilar.push(a.join(' ')));
+  const kisa = sahteAg({ satirlar: [satir('32026R2547', 'REG_IMPL', KESIN)], belge: () => new Response('<p>HAS ADOPTED THIS REGULATION: kısa</p>', { headers: XHTML }) });
+  assert.deepEqual(await eurlex.hent({ simdi: SIMDI, goruldu: () => false, getir: kisa.getir, bekle: kisa.bekle }), []);
+  const yok = sahteAg({ satirlar: [satir('32026R2548', 'REG_IMPL', KESIN)], belge: () => new Response('', { status: 404 }) });
+  assert.deepEqual(await eurlex.hent({ simdi: SIMDI, goruldu: () => false, getir: yok.getir, bekle: yok.bekle }), []);
+  assert.ok(uyarilar.some((u) => u.includes('32026R2547')));
+  assert.ok(uyarilar.some((u) => u.includes('32026R2548')));
+});
+
+test('hent: SPARQL hatası fırlar', async () => {
+  const ag = sahteAg({ sparql: () => new Response('down', { status: 503 }) });
+  await assert.rejects(eurlex.hent({ simdi: SIMDI, goruldu: () => false, getir: ag.getir, bekle: ag.bekle }), /503/);
+});

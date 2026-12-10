@@ -110,10 +110,10 @@ export function ilgiliHafiza(adaylar, hafiza, azami = HAFIZA_AZAMI) {
     .map((x) => x.h);
 }
 
-// Resmi kaynak kimlik önekleri: merkez bankası/SEC modülleri ve resmi RSS beslemelerinin adları.
+// Resmi kaynak kimlik önekleri: merkez bankası/SEC/EUR-Lex modülleri ve resmi RSS beslemelerinin adları.
 const kacir = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const RESMI_ONEK = new RegExp(
-  `^(${['fed', 'ecb', 'boj', 'tcmb', 'sec', ...RESMI_BESLEMELER.map((b) => kacir(b.ad))].join('|')}):`,
+  `^(${['fed', 'ecb', 'boj', 'tcmb', 'sec', 'eurlex', ...RESMI_BESLEMELER.map((b) => kacir(b.ad))].join('|')}):`,
   'i',
 );
 

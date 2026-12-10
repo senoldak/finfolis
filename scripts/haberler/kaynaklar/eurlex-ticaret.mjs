@@ -3,6 +3,19 @@
 // (cmr:creationDate) ve İngilizce başlıkta Türkiye/Turkey geçmesine göre yapılır.
 // Lisans: EUR-Lex 2011/833/AB yeniden kullanım kararı altındadır (bkz. src/lib/lisans-notu.mjs, HARIC).
 
+import { sleep, USER_AGENT } from '../lib.mjs';
+import { kaynakKapagi } from '../../kapak/kapak.mjs';
+import { htmlMetni } from './ortak.mjs';
+
+export const SPARQL_URL = 'https://publications.europa.eu/webapi/rdf/sparql';
+export const PENCERE_GUN = 7;
+// Çalıştırma başına en çok bu kadar belge indirilir (tek karar 2 MB'a varabiliyor; bot iki saatte bir çalışıyor).
+export const EN_COK_BELGE = 4;
+const ARA_MS = 1000;
+const ZAMAN_ASIMI_MS = 60_000;
+// Bundan kısa metinden haber yazılmaz; belge sonraki çalıştırmada yeniden denenir.
+const EN_AZ_METIN = 800;
+
 // Haber değeri olan türler. Dışarıda: dava kayıtları, konsolide metinler, çalışma belgeleri, Parlamento kararları,
 // Konsey kararı önerileri (karar çıkınca DEC_ADOPT_INTERNATION olarak gelir).
 export const TURLER = new Set(['ANNOUNC', 'REG', 'REG_IMPL', 'DEC_IMPL', 'DEC_ADOPT_INTERNATION']);
@@ -95,3 +108,76 @@ export function kaynakKesiti(metin, ust) {
   const pencere = madde.slice(Math.max(MADDE_BASI, j - TURKIYE_ONCESI)).slice(0, yer - bas.length - ara.length);
   return `${ust}\n${bas}${ara}${pencere}`;
 }
+
+// ── Belge ve aday ──────────────────────────────────────────────────────
+
+// Metin Cellar içerik anlaşmasıyla alınır: eur-lex.europa.eu HTML'i otomatik isteklere WAF sınaması (202, boş gövde)
+// döndürüyor; Cellar aynı belgeyi 303 ile XHTML'e yönlendirir.
+export async function belgeAl(celex, { getir = fetch } = {}) {
+  const res = await getir(`http://publications.europa.eu/resource/celex/${celex}`, {
+    headers: { 'User-Agent': USER_AGENT, Accept: 'application/xhtml+xml, text/html;q=0.9', 'Accept-Language': 'eng' },
+    redirect: 'follow',
+    signal: AbortSignal.timeout(ZAMAN_ASIMI_MS),
+  });
+  if (!res.ok) throw new Error(`EUR-Lex ${celex}: Cellar ${res.status}`);
+  const tur = res.headers.get('content-type') ?? '';
+  if (!/html/i.test(tur)) throw new Error(`EUR-Lex ${celex}: beklenmeyen içerik türü ${tur || '(yok)'}`);
+  const metin = htmlMetni(await res.text()).trim();
+  if (!metin) throw new Error(`EUR-Lex ${celex}: boş belge`);
+  return metin;
+}
+
+async function sorgula(fra, getir) {
+  const u = new URL(SPARQL_URL);
+  u.searchParams.set('query', sorgu(fra));
+  u.searchParams.set('format', 'application/sparql-results+json');
+  const res = await getir(u, { headers: { 'User-Agent': USER_AGENT }, signal: AbortSignal.timeout(ZAMAN_ASIMI_MS) });
+  if (!res.ok) throw new Error(`EUR-Lex: SPARQL ${res.status}`);
+  return lesSonuclar(await res.json());
+}
+
+function aday(k, metin) {
+  const e = eylem(k.baslik, k.tur);
+  const konu = urun(k.baslik) ?? k.baslik.slice(0, 120);
+  const tarih = new Date(k.tarih ?? k.girdi);
+  const ust = `${e.ad} (${k.tur}). Document date: ${tarih.toISOString().slice(0, 10)}. CELEX: ${k.celex}. Title: ${k.baslik}`;
+  return {
+    id: `eurlex:${k.celex}`,
+    baslik: `AB ticaret önlemi (${e.ad}): ${konu}`,
+    tarih,
+    onem: e.onem,
+    kategori: 'ekonomi',
+    bolge: 'turkiye',
+    ucretli: false,
+    kaynakMetni: kaynakKesiti(metin, ust),
+    kaynaklar: [{ ad: 'EUR-Lex', url: `https://eur-lex.europa.eu/legal-content/TR/TXT/?uri=CELEX:${k.celex}` }],
+    kapak: kaynakKapagi({ kategori: 'ekonomi', konu: konu.length > 60 ? `${konu.slice(0, 59)}…` : konu, alt: `AB · ${e.ad}` }),
+    kapakAlt: `${konu}, AB ${e.ad}`,
+  };
+}
+
+export default {
+  ad: 'eurlex',
+  // ctx.getir ve ctx.bekle yalnız testler içindir.
+  async hent({ simdi = new Date(), goruldu = () => false, limit, getir = fetch, bekle = sleep } = {}) {
+    const fra = new Date(simdi.getTime() - PENCERE_GUN * 86_400_000).toISOString().slice(0, 10);
+    const yeni = (await sorgula(fra, getir)).filter((k) => !goruldu(`eurlex:${k.celex}`));
+    const adaylar = [];
+    let indirilen = 0;
+    for (const k of yeni) {
+      if (indirilen >= EN_COK_BELGE || (limit != null && adaylar.length >= limit)) break;
+      if (indirilen++ > 0) await bekle(ARA_MS);
+      try {
+        const metin = await belgeAl(k.celex, { getir });
+        if (metin.length < EN_AZ_METIN) {
+          console.warn(`[eurlex] ${k.celex}: metin çok kısa (${metin.length}); sonraki çalıştırmada yeniden denenecek`);
+          continue;
+        }
+        adaylar.push(aday(k, metin));
+      } catch (e) {
+        console.warn(`[eurlex] ${k.celex}: belge alınamadı (${e.message}); sonraki çalıştırmada yeniden denenecek`);
+      }
+    }
+    return adaylar;
+  },
+};
