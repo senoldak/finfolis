@@ -127,8 +127,8 @@ test('hent: kesin vergi kararından aday', async () => {
   assert.equal(a.bolge, 'turkiye');
   assert.equal(a.ucretli, false);
   assert.equal(a.onem, 70);
-  assert.equal(a.baslik, 'AB ticaret önlemi (kesin vergi): certain cold-rolled flat steel products');
-  assert.deepEqual(a.tarih, new Date('2026-11-13'));
+  assert.equal(a.baslik, 'cold-rolled flat steel products: AB kesin vergi');
+  assert.deepEqual(a.tarih, new Date('2026-11-16T10:00:00Z'));
   assert.deepEqual(a.kaynaklar, [{ ad: 'EUR-Lex', url: 'https://eur-lex.europa.eu/legal-content/TR/TXT/?uri=CELEX:32026R2547' }]);
   assert.match(a.kaynakMetni, /Borçelik/);
   assert.ok(a.kaynakMetni.length <= 4000);
@@ -139,10 +139,10 @@ test('hent: kesin vergi kararından aday', async () => {
 });
 
 test('hent: ürün yoksa resmî başlığın ilk 120 karakteri', async () => {
-  const b = 'Decision No 1/2026 of the EU–Türkiye Customs Cooperation Committee of 16 July 2026 concerning the mutual recognition of the authorised economic operator programmes';
-  const ag = sahteAg({ satirlar: [satir('22026D2303', 'DEC_ADOPT_INTERNATION', b)] });
+  const b = 'Commission Implementing Regulation (EU) 2026/1 amending Regulation (EU) 2026/2 as regards the list of third countries including Türkiye and other partner countries';
+  const ag = sahteAg({ satirlar: [satir('32026R0001', 'REG_IMPL', b)] });
   const [a] = await eurlex.hent({ simdi: SIMDI, goruldu: () => false, getir: ag.getir, bekle: ag.bekle });
-  assert.equal(a.baslik, `AB ticaret önlemi (gümrük birliği kararı): ${b.slice(0, 120)}`);
+  assert.equal(a.baslik, `${b.slice(0, 120)}: AB diğer`);
 });
 
 test('hent: görülmüş belge indirilmez', async () => {
@@ -198,4 +198,32 @@ test('hent: metin alınamaz ya da kısaysa aday yok, uyarı CELEX taşır', asyn
 test('hent: SPARQL hatası fırlar', async () => {
   const ag = sahteAg({ sparql: () => new Response('down', { status: 503 }) });
   await assert.rejects(eurlex.hent({ simdi: SIMDI, goruldu: () => false, getir: ag.getir, bekle: ag.bekle }), /503/);
+});
+
+// ── Son inceleme düzeltmeleri ──────────────────────────────────────────
+import { iz, ayniOlay } from '../tekrar.mjs';
+
+async function tekAday(celex, tur, baslik, girdi = '2026-11-16T10:00:00Z', tarih) {
+  const ag = sahteAg({ satirlar: [satir(celex, tur, baslik, girdi, tarih)] });
+  const [a] = await eurlex.hent({ simdi: SIMDI, goruldu: () => false, getir: ag.getir, bekle: ag.bekle });
+  return a;
+}
+
+test('başlık: farklı ürünlere ve farklı gümrük birliği kararlarına ait adaylar mükerrer sayılmaz', async () => {
+  const soguk = await tekAday('32026R2547', 'REG_IMPL', KESIN);
+  const sicak = await tekAday('32026R9999', 'REG_IMPL', 'Commission Implementing Regulation (EU) 2026/9999 imposing a definitive anti-dumping duty on imports of certain hot-rolled flat products of iron, non-alloy or other alloy steel originating in Türkiye');
+  assert.ok(!ayniOlay(iz(soguk), iz(sicak)), `${soguk.baslik} | ${sicak.baslik}`);
+  const aeo = await tekAday('22026D2303', 'DEC_ADOPT_INTERNATION', 'Decision No 1/2026 of the EU–Türkiye Customs Cooperation Committee of 16 July 2026 concerning the mutual recognition of the authorised economic operator programmes');
+  const atr = await tekAday('22025D1239', 'DEC_ADOPT_INTERNATION', 'Decision No 1/2025 of the EU-Türkiye Customs Cooperation Committee of 24 April 2025 on the use of A.TR movement certificates issued electronically');
+  assert.ok(!ayniOlay(iz(aeo), iz(atr)), `${aeo.baslik} | ${atr.baslik}`);
+  assert.equal(aeo.baslik, 'the mutual recognition of the authorised economic operator programmes: AB gümrük birliği kararı');
+});
+
+test('tarih: Cellar giriş tarihi (yayım), belge tarihi değil', async () => {
+  const b = 'Decision No 1/2026 of the EU–Türkiye Customs Cooperation Committee of 16 July 2026 concerning the mutual recognition of the authorised economic operator programmes';
+  const a = await tekAday('22026D2303', 'DEC_ADOPT_INTERNATION', b, '2026-10-13T08:00:00Z', '2026-07-16');
+  assert.deepEqual(a.tarih, new Date('2026-10-13T08:00:00Z'));
+  assert.match(a.kaynakMetni, /Document date: 2026-07-16/);
+  const tarihsiz = await tekAday('32026R2547', 'REG_IMPL', KESIN, '2026-11-16T10:00:00Z');
+  assert.match(tarihsiz.kaynakMetni, /Document date: 2026-11-16/);
 });

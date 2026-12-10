@@ -81,6 +81,9 @@ export function urun(baslik) {
   return baslik.match(/imports of (.+?) originating in/i)?.[1].trim() ?? null;
 }
 
+// Gümrük birliği organı kararının konusu: "Decision No 1/2026 of the … Committee of 16 July 2026 concerning X" → X.
+const kararKonusu = (baslik) => baslik.match(/\d{4}\s+(?:concerning|on|amending)\s+(.+)$/i)?.[1].trim() ?? null;
+
 // ── Metin kesiti ───────────────────────────────────────────────────────
 
 export const KESIT_ENCOK = 4000; // = uyarlayici KAYNAK_METNI_ENCOK
@@ -138,12 +141,17 @@ async function sorgula(fra, getir) {
 
 function aday(k, metin) {
   const e = eylem(k.baslik, k.tur);
-  const konu = urun(k.baslik) ?? k.baslik.slice(0, 120);
-  const tarih = new Date(k.tarih ?? k.girdi);
-  const ust = `${e.ad} (${k.tur}). Document date: ${tarih.toISOString().slice(0, 10)}. CELEX: ${k.celex}. Title: ${k.baslik}`;
+  // "certain" AB ürün adlarının çoğunun başında; ilk kelime olarak kalırsa tekrar denetimi farklı ürünleri birleştirir.
+  const ozne = k.tur === 'DEC_ADOPT_INTERNATION' ? kararKonusu(k.baslik) : urun(k.baslik)?.replace(/^certain\s+/i, '');
+  const konu = (ozne ?? k.baslik).slice(0, 120);
+  // Haber tarihi Cellar'a giriş (≈ Resmî Gazete'de yayım): belge tarihi gümrük birliği kararlarında aylar önce olabilir,
+  // yazıyı geriye tarihler ve bekleyen adayı botun 5 günlük tazelik süzgecinde eletir. Belge tarihi üst bilgide kalır.
+  const tarih = new Date(k.girdi);
+  const belgeTarihi = String(k.tarih ?? k.girdi).slice(0, 10);
+  const ust = `${e.ad} (${k.tur}). Document date: ${belgeTarihi}. CELEX: ${k.celex}. Title: ${k.baslik}`;
   return {
     id: `eurlex:${k.celex}`,
-    baslik: `AB ticaret önlemi (${e.ad}): ${konu}`,
+    baslik: `${konu}: AB ${e.ad}`, // ayırt edici kısım önde (tekrar.mjs ayniOlay ilk kelimeye bakar)
     tarih,
     onem: e.onem,
     kategori: 'ekonomi',
