@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-10T15:41:14.387Z",
+ "guncellendi": "2026-12-10T17:41:16.898Z",
  "gunler": {
   "2026-11-02": {
    "tur": 4,
@@ -650,22 +650,22 @@
    "bekleyen": 93
   },
   "2026-12-10": {
-   "tur": 8,
-   "gorulen": 1943,
-   "degerlendirilen": 797,
+   "tur": 9,
+   "gorulen": 2105,
+   "degerlendirilen": 810,
    "elenen": {
     "bilinen-olay": 61,
-    "tekrar": 73,
+    "tekrar": 79,
     "kontrol-masasi": 8,
     "standart:suc": 2,
     "standart:yatirim-tavsiyesi": 4,
     "standart:kapi-medya-adi": 2,
     "diger": 5
    },
-   "yazilan": 65,
-   "yayimlanan": 62,
+   "yazilan": 72,
+   "yayimlanan": 69,
    "bulten": 3,
-   "bekleyen": 137
+   "bekleyen": 144
   }
  }
 }
