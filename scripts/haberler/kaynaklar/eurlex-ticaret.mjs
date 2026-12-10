@@ -22,6 +22,9 @@ export const TURLER = new Set(['ANNOUNC', 'REG', 'REG_IMPL', 'DEC_IMPL', 'DEC_AD
 // R(01): düzeltme. Başlıkta CFSP ya da kısıtlayıcı önlem: Doğu Akdeniz sondaj yaptırımları (ekonomi haberi değil).
 const ELENEN_CELEX = /R\(\d+\)$/;
 const ELENEN_BASLIK = /\(CFSP\)|restrictive measures|\bcorrect(?:ing|s)\b/i;
+// Ticaret dışı işlemler (katılım öncesi fon, gıda denetim listeleri) başlıkta Türkiye geçse de bu kaynağın konusu değil.
+// Gümrük birliği organlarının kararları türünden tanınır, süzgeçten geçmez.
+const TICARET = /anti-dumping|anti-subsidy|countervailing|safeguard|\bdut(?:y|ies)\b|\bimports?\b|\bcustoms\b|\btariff|\btrade\b/i;
 
 export function sorgu(fra) {
   return `PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
@@ -49,6 +52,7 @@ export function lesSonuclar(json) {
     const tur = String(s.tur?.value ?? '').split('/').pop();
     const baslik = String(s.baslik?.value ?? '').trim();
     if (!celex || tekil.has(celex) || !TURLER.has(tur) || ELENEN_CELEX.test(celex) || ELENEN_BASLIK.test(baslik)) continue;
+    if (tur !== 'DEC_ADOPT_INTERNATION' && !TICARET.test(baslik)) continue;
     tekil.set(celex, { celex, tur, baslik, girdi: s.girdi?.value, tarih: s.tarih?.value });
   }
   return [...tekil.values()].sort((a, b) => new Date(b.girdi) - new Date(a.girdi));
@@ -91,21 +95,21 @@ const MADDE_BASI = 1500;
 const TURKIYE_ONCESI = 200;
 
 // Kararın madde bölümü (vergi oranları ve şirket adları) başından MADDE_BASI karakter; Türkiye satırları bunun
-// dışındaysa (çok ülkeli tablolar) Türkiye'nin baştan sonraki ilk geçişinden bir pencere eklenir. Madde bölümü yoksa
-// (ilanlar) belgenin başı.
+// dışındaysa (çok ülkeli tablolar) baştan sonraki Türkiye geçişinden bir pencere eklenir. Ülke listesindeki ("…, Türkiye
+// and Vietnam") ve "originating in Türkiye" anmaları tablo satırı değildir; önce tablo satırı aranır, yoksa ilk geçiş
+// alınır. Madde bölümü yoksa (ilanlar) belgenin başı.
+const TURKIYE = /Türkiye|Turkey/g;
+const LISTE_ANMASI = (madde, i, uzunluk) =>
+  /^\s*(?:,|and\b|or\b)/.test(madde.slice(i + uzunluk, i + uzunluk + 6)) || /originating in\s*$/i.test(madde.slice(Math.max(0, i - 20), i));
+
 export function kaynakKesiti(metin, ust) {
   const yer = KESIT_ENCOK - ust.length - 1;
   const m = metin.search(/HAS ADOPTED TH/i);
   if (m < 0) return `${ust}\n${metin.slice(0, yer)}`;
   const madde = metin.slice(m);
   const bas = madde.slice(0, MADDE_BASI);
-  let j = -1;
-  for (const x of madde.matchAll(/Türkiye|Turkey/g)) {
-    if (x.index >= MADDE_BASI) {
-      j = x.index;
-      break;
-    }
-  }
+  const sonraki = [...madde.matchAll(TURKIYE)].filter((x) => x.index >= MADDE_BASI);
+  const j = (sonraki.find((x) => !LISTE_ANMASI(madde, x.index, x[0].length)) ?? sonraki[0])?.index ?? -1;
   if (j < 0) return `${ust}\n${madde.slice(0, yer)}`;
   const ara = '\n…\n';
   const pencere = madde.slice(Math.max(MADDE_BASI, j - TURKIYE_ONCESI)).slice(0, yer - bas.length - ara.length);
@@ -122,9 +126,16 @@ export async function belgeAl(celex, { getir = fetch } = {}) {
     redirect: 'follow',
     signal: AbortSignal.timeout(ZAMAN_ASIMI_MS),
   });
-  if (!res.ok) throw new Error(`EUR-Lex ${celex}: Cellar ${res.status}`);
+  // Hata yanıtının gövdesi okunmadan bırakılmaz (bağlantı açık kalmasın).
+  if (!res.ok) {
+    await res.body?.cancel();
+    throw new Error(`EUR-Lex ${celex}: Cellar ${res.status}`);
+  }
   const tur = res.headers.get('content-type') ?? '';
-  if (!/html/i.test(tur)) throw new Error(`EUR-Lex ${celex}: beklenmeyen içerik türü ${tur || '(yok)'}`);
+  if (!/html/i.test(tur)) {
+    await res.body?.cancel();
+    throw new Error(`EUR-Lex ${celex}: beklenmeyen içerik türü ${tur || '(yok)'}`);
+  }
   const metin = htmlMetni(await res.text()).trim();
   if (!metin) throw new Error(`EUR-Lex ${celex}: boş belge`);
   return metin;
@@ -135,7 +146,10 @@ async function sorgula(fra, getir) {
   u.searchParams.set('query', sorgu(fra));
   u.searchParams.set('format', 'application/sparql-results+json');
   const res = await getir(u, { headers: { 'User-Agent': USER_AGENT }, signal: AbortSignal.timeout(ZAMAN_ASIMI_MS) });
-  if (!res.ok) throw new Error(`EUR-Lex: SPARQL ${res.status}`);
+  if (!res.ok) {
+    await res.body?.cancel();
+    throw new Error(`EUR-Lex: SPARQL ${res.status}`);
+  }
   return lesSonuclar(await res.json());
 }
 
@@ -167,13 +181,19 @@ function aday(k, metin) {
 export default {
   ad: 'eurlex',
   // ctx.getir ve ctx.bekle yalnız testler içindir.
-  async hent({ simdi = new Date(), goruldu = () => false, limit, getir = fetch, bekle = sleep } = {}) {
+  // ctx.kesilen: botun ilk çalıştırmasında limit dışında kalan kayıtlar görüldü sayılır (bkz. uyarlayici). İndirme
+  // sınırı (EN_COK_BELGE) yüzünden kalanlar bildirilmez; sonraki çalıştırmada denenir.
+  async hent({ simdi = new Date(), goruldu = () => false, limit, kesilen = () => {}, getir = fetch, bekle = sleep } = {}) {
     const fra = new Date(simdi.getTime() - PENCERE_GUN * 86_400_000).toISOString().slice(0, 10);
     const yeni = (await sorgula(fra, getir)).filter((k) => !goruldu(`eurlex:${k.celex}`));
     const adaylar = [];
     let indirilen = 0;
-    for (const k of yeni) {
-      if (indirilen >= EN_COK_BELGE || (limit != null && adaylar.length >= limit)) break;
+    for (const [n, k] of yeni.entries()) {
+      if (limit != null && adaylar.length >= limit) {
+        for (const kalan of yeni.slice(n)) kesilen(`eurlex:${kalan.celex}`);
+        break;
+      }
+      if (indirilen >= EN_COK_BELGE) break;
       if (indirilen++ > 0) await bekle(ARA_MS);
       try {
         const metin = await belgeAl(k.celex, { getir });

@@ -139,7 +139,7 @@ test('hent: kesin vergi kararından aday', async () => {
 });
 
 test('hent: ürün yoksa resmî başlığın ilk 120 karakteri', async () => {
-  const b = 'Commission Implementing Regulation (EU) 2026/1 amending Regulation (EU) 2026/2 as regards the list of third countries including Türkiye and other partner countries';
+  const b = 'Commission Implementing Regulation (EU) 2026/1 amending Regulation (EU) 2026/2 as regards the customs treatment of certain goods from Türkiye and other partner countries';
   const ag = sahteAg({ satirlar: [satir('32026R0001', 'REG_IMPL', b)] });
   const [a] = await eurlex.hent({ simdi: SIMDI, goruldu: () => false, getir: ag.getir, bekle: ag.bekle });
   assert.equal(a.baslik, `${b.slice(0, 120)}: AB diğer`);
@@ -226,4 +226,53 @@ test('tarih: Cellar giriş tarihi (yayım), belge tarihi değil', async () => {
   assert.match(a.kaynakMetni, /Document date: 2026-07-16/);
   const tarihsiz = await tekAday('32026R2547', 'REG_IMPL', KESIN, '2026-11-16T10:00:00Z');
   assert.match(tarihsiz.kaynakMetni, /Document date: 2026-11-16/);
+});
+
+// ── Ertelenen küçük konular ────────────────────────────────────────────
+test('lesSonuclar: ticaretle ilgisi olmayan başlıklar elenir', () => {
+  const k = lesSonuclar(yanit(
+    satir('32026D0700', 'DEC_IMPL', 'Commission Implementing Decision on the financing of the annual action plan in favour of the Republic of Türkiye for 2026 under the Instrument for Pre-accession Assistance'),
+    satir('32026R0800', 'REG_IMPL', 'Commission Implementing Regulation amending Regulation (EU) 2019/1793 as regards the official controls on hazelnuts from Türkiye'),
+    satir('32026R2547', 'REG_IMPL', KESIN),
+    satir('22026D2303', 'DEC_ADOPT_INTERNATION', 'Decision No 1/2026 of the EU–Türkiye Customs Cooperation Committee of 16 July 2026 concerning the mutual recognition'),
+  ));
+  assert.deepEqual(k.map((x) => x.celex).sort(), ['22026D2303', '32026R2547']);
+});
+
+test('kaynakKesiti: Türkiye yalnız baş kısımdaysa pencere eklenmez', () => {
+  const metin = 'HAS ADOPTED THIS REGULATION: Article 1 imports originating in Türkiye shall be subject to a duty of 7,8 %. ' + 'Article 2 This Regulation shall enter into force. '.repeat(120);
+  const k = kaynakKesiti(metin, 'Üst');
+  assert.doesNotMatch(k, /\n…\n/);
+  assert.ok(k.startsWith('Üst\nHAS ADOPTED'));
+  assert.ok(k.length <= 4000);
+});
+
+test('kaynakKesiti: pencere ülke listesindeki ya da "originating in" sonrasındaki anmayı değil, tablo satırını seçer', () => {
+  const tanim = 'flat-rolled products of iron or non-alloy steel, currently falling under CN codes ex 7209 15 00 , 7209 16 90 '.repeat(15);
+  const metin = `HAS ADOPTED THIS REGULATION: Article 1 1. A definitive anti-dumping duty is imposed on imports of ${tanim} and originating in India, Japan, Taiwan, Türkiye and Vietnam. 2. The rates shall be as follows: ` +
+    'India JSW Steel 9,5 88GB '.repeat(110) + 'Türkiye Borçelik Çelik Sanayi Ticaret A.Ş. 7,8 88GI Tatmetal Çelik 3,0 88GJ ' + 'Vietnam POSCO 16,0 '.repeat(300);
+  const k = kaynakKesiti(metin, 'Üst');
+  assert.match(k, /Türkiye Borçelik Çelik Sanayi Ticaret A\.Ş\. 7,8 88GI Tatmetal/);
+  assert.ok(k.length <= 4000);
+});
+
+test('belgeAl: hata yanıtının gövdesi kapatılır', async () => {
+  for (const [status, tur] of [[404, 'text/html'], [200, 'application/pdf']]) {
+    let kapatildi = false;
+    const govde = new ReadableStream({ pull(c) { c.enqueue(new TextEncoder().encode('x')); }, cancel() { kapatildi = true; } });
+    await assert.rejects(belgeAl('32026R2547', { getir: async () => new Response(govde, { status, headers: { 'content-type': tur } }) }));
+    assert.ok(kapatildi, `${status} ${tur}`);
+  }
+});
+
+test('hent: ilk çalıştırmada limit dışında kalan kayıtlar kesilen sayılır, indirme sınırı dışındakiler sayılmaz', async () => {
+  const kesilen = [];
+  const ag = sahteAg({ satirlar: [1, 2, 3].map((i) => satir(`32026R000${i}`, 'REG_IMPL', KESIN)) });
+  const r = await eurlex.hent({ simdi: SIMDI, goruldu: () => false, limit: 1, kesilen: (id) => kesilen.push(id), getir: ag.getir, bekle: ag.bekle });
+  assert.equal(r.length, 1);
+  assert.deepEqual(kesilen, ['eurlex:32026R0002', 'eurlex:32026R0003']);
+  const kesilen2 = [];
+  const ag2 = sahteAg({ satirlar: [1, 2, 3, 4, 5, 6].map((i) => satir(`32026R000${i}`, 'REG_IMPL', KESIN)) });
+  await eurlex.hent({ simdi: SIMDI, goruldu: () => false, kesilen: (id) => kesilen2.push(id), getir: ag2.getir, bekle: ag2.bekle });
+  assert.deepEqual(kesilen2, [], 'indirme sınırı kalanları sonraki çalıştırmaya bırakır');
 });
