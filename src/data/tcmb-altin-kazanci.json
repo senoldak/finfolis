@@ -1,11 +1,11 @@
 {
-  "guncellenme": "2026-12-10T21:58:38.287Z",
+  "guncellenme": "2026-12-11T03:53:40.414Z",
   "baz_tarih": "2025-03-20",
   "baz_fiyat_usd": 3043.8,
   "rezerv_ons": 20750000,
   "rezerv_ton_esdegeri": 645398,
   "kaynak": "TCMB Bilanço Rezervleri & Spot Ons Altın (XAU/USD)",
-  "kayit_sayisi": 436,
+  "kayit_sayisi": 437,
   "seri": [
     {
       "tarih": "2025-03-20",
@@ -3054,10 +3054,17 @@
     },
     {
       "tarih": "2026-12-10",
-      "ons_fiyat_usd": 3703.7,
+      "ons_fiyat_usd": 3745.8,
       "baz_fiyat_usd": 3043.8,
-      "ons_fark_usd": 659.9,
-      "kazanc_milyar_usd": 13.69
+      "ons_fark_usd": 702,
+      "kazanc_milyar_usd": 14.57
+    },
+    {
+      "tarih": "2026-12-11",
+      "ons_fiyat_usd": 3668.6,
+      "baz_fiyat_usd": 3043.8,
+      "ons_fark_usd": 624.8,
+      "kazanc_milyar_usd": 12.96
     }
   ]
 }

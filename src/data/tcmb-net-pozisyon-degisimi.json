@@ -1,20 +1,9 @@
 {
-  "guncellenme": "2026-12-10T21:58:44.616Z",
+  "guncellenme": "2026-12-11T03:53:48.357Z",
   "kaynak": "TCMB Analitik Bilanço, EVDS & BİST Kıymetli Madenler Piyasası",
   "birim": "milyar USD",
-  "kayit_sayisi": 242,
+  "kayit_sayisi": 241,
   "seri": [
-    {
-      "tarih": "11-12-2025",
-      "etiket": "11.12",
-      "usd_kuru": 42.5179,
-      "altin_ons_usd": 4207,
-      "altin_fiyat_farki_usd": 32,
-      "altin_degerleme_etkisi_milyar_usd": 0.67,
-      "net_rezerv_milyar_usd": 67.71,
-      "ham_degisim_milyar_usd": 0.43,
-      "degisim_altin_arindirilmis_milyar_usd": -0.2
-    },
     {
       "tarih": "12-12-2025",
       "etiket": "12.12",
@@ -2672,11 +2661,11 @@
       "haftaKey": "2025-W50",
       "etiket": "50. Hafta (2025)",
       "tarih_son": "12-12-2025",
-      "toplam_net_degisim_milyar_usd": -0.9,
-      "toplam_ham_degisim_milyar_usd": 2.83,
-      "is_gunu_sayisi": 2,
+      "toplam_net_degisim_milyar_usd": -0.7,
+      "toplam_ham_degisim_milyar_usd": 2.4,
+      "is_gunu_sayisi": 1,
       "alis_gunleri": 0,
-      "satis_gunleri": 2,
+      "satis_gunleri": 1,
       "kapanis_net_rezerv": 70.11
     },
     {
@@ -3258,12 +3247,12 @@
       "ay": 12,
       "ayKey": "2025-12",
       "etiket": "Aralık 2025",
-      "toplam_net_degisim_milyar_usd": -7.6,
-      "toplam_ham_degisim_milyar_usd": -1.19,
-      "toplam_altin_etkisi_milyar_usd": 6.4,
-      "is_gunu_sayisi": 15,
+      "toplam_net_degisim_milyar_usd": -7.4,
+      "toplam_ham_degisim_milyar_usd": -1.62,
+      "toplam_altin_etkisi_milyar_usd": 5.73,
+      "is_gunu_sayisi": 14,
       "alis_gunleri": 5,
-      "satis_gunleri": 10,
+      "satis_gunleri": 9,
       "kapanis_net_rezerv": 66.08,
       "kapanis_usd_kuru": 42.8623
     },
