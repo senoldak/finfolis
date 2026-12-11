@@ -119,13 +119,24 @@ export function kaynakKesiti(metin, ust) {
 // ── Belge ve aday ──────────────────────────────────────────────────────
 
 // Metin Cellar içerik anlaşmasıyla alınır: eur-lex.europa.eu HTML'i otomatik isteklere WAF sınaması (202, boş gövde)
-// döndürüyor; Cellar aynı belgeyi 303 ile XHTML'e yönlendirir.
+// döndürüyor; Cellar aynı belgeyi 303 ile XHTML'e yönlendirir. Birden çok dosyalı işlemlerde Cellar 300 Multiple Choices
+// ile DOC_n listesi verebilir; fetch 300'ü izlemediği için ilk DOC bağlantısı izlenir.
+const DOC_BAGLANTISI = /https?:\/\/publications\.europa\.eu\/resource\/cellar\/[^"'<>\s]+\/DOC_\d+/;
+// Cellar metni FORMEX dosya adıyla başlar ("-", "L_202602547EN.01000101.fmx.xml"); yazara gürültü olarak gitmesin.
+const FORMEX_BASI = /^[\s-]*[A-Z]+_[\dA-Z]+\.\d+\.fmx\.xml\s*/;
+
 export async function belgeAl(celex, { getir = fetch } = {}) {
-  const res = await getir(`http://publications.europa.eu/resource/celex/${celex}`, {
+  const al = (url) => getir(url, {
     headers: { 'User-Agent': USER_AGENT, Accept: 'application/xhtml+xml, text/html;q=0.9', 'Accept-Language': 'eng' },
     redirect: 'follow',
     signal: AbortSignal.timeout(ZAMAN_ASIMI_MS),
   });
+  let res = await al(`http://publications.europa.eu/resource/celex/${celex}`);
+  if (res.status === 300) {
+    const doc = (await res.text()).match(DOC_BAGLANTISI)?.[0];
+    if (!doc) throw new Error(`EUR-Lex ${celex}: Cellar 300, DOC bağlantısı yok`);
+    res = await al(doc);
+  }
   // Hata yanıtının gövdesi okunmadan bırakılmaz (bağlantı açık kalmasın).
   if (!res.ok) {
     await res.body?.cancel();
@@ -136,7 +147,7 @@ export async function belgeAl(celex, { getir = fetch } = {}) {
     await res.body?.cancel();
     throw new Error(`EUR-Lex ${celex}: beklenmeyen içerik türü ${tur || '(yok)'}`);
   }
-  const metin = htmlMetni(await res.text()).trim();
+  const metin = htmlMetni(await res.text()).trim().replace(FORMEX_BASI, '');
   if (!metin) throw new Error(`EUR-Lex ${celex}: boş belge`);
   return metin;
 }

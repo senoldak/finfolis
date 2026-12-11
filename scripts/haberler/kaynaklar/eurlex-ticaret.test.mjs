@@ -265,6 +265,31 @@ test('belgeAl: hata yanıtının gövdesi kapatılır', async () => {
   }
 });
 
+test('belgeAl: Cellar metninin başındaki FORMEX dosya adı atılır', async () => {
+  const getir = async () => new Response('<html><body><p>-</p><p>L_202602547EN.01000101.fmx.xml</p><p>Official Journal of the European Union</p><p>HAS ADOPTED THIS REGULATION:</p></body></html>', { headers: XHTML });
+  const m = await belgeAl('32026R2547', { getir });
+  assert.doesNotMatch(m, /fmx\.xml/);
+  assert.match(m, /^Official Journal/);
+});
+
+test('belgeAl: 300 Multiple Choices yanıtında ilk DOC bağlantısı izlenir', async () => {
+  const cagri = [];
+  const DOC1 = 'http://publications.europa.eu/resource/cellar/abc.0006.03/DOC_1';
+  const getir = async (url) => {
+    cagri.push(String(url));
+    if (String(url).endsWith('/DOC_1')) return new Response('<html><body><p>Annex: duty rates for Türkiye.</p></body></html>', { headers: XHTML });
+    return new Response(`<html><body><a href="${DOC1}">DOC_1</a> <a href="http://publications.europa.eu/resource/cellar/abc.0006.03/DOC_2">DOC_2</a></body></html>`, { status: 300, headers: { 'content-type': 'text/html' } });
+  };
+  const m = await belgeAl('32026R2547', { getir });
+  assert.deepEqual(cagri, ['http://publications.europa.eu/resource/celex/32026R2547', DOC1]);
+  assert.match(m, /duty rates for Türkiye/);
+});
+
+test('belgeAl: DOC bağlantısı olmayan 300 yanıtı CELEX ile hata verir', async () => {
+  const getir = async () => new Response('<html>yok</html>', { status: 300, headers: { 'content-type': 'text/html' } });
+  await assert.rejects(belgeAl('32026R2547', { getir }), /32026R2547.*300/);
+});
+
 test('hent: ilk çalıştırmada limit dışında kalan kayıtlar kesilen sayılır, indirme sınırı dışındakiler sayılmaz', async () => {
   const kesilen = [];
   const ag = sahteAg({ satirlar: [1, 2, 3].map((i) => satir(`32026R000${i}`, 'REG_IMPL', KESIN)) });
