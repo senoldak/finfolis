@@ -1,6 +1,136 @@
 {
   "revizyonlar": [
     {
+      "bolum": "cari",
+      "alan": "cari",
+      "donem": "2025-10",
+      "eski": 448,
+      "yeni": 449,
+      "fark": 1,
+      "tespit": "2026-12-11T07:48:53.370Z",
+      "kaynak": {
+        "ad": "TCMB, ödemeler dengesi istatistikleri (EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "cari",
+      "alan": "cari",
+      "donem": "2026-01",
+      "eski": -6755,
+      "yeni": -6722,
+      "fark": 33,
+      "tespit": "2026-12-11T07:48:53.370Z",
+      "kaynak": {
+        "ad": "TCMB, ödemeler dengesi istatistikleri (EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "cari",
+      "alan": "cari",
+      "donem": "2026-02",
+      "eski": -7492,
+      "yeni": -7454,
+      "fark": 38,
+      "tespit": "2026-12-11T07:48:53.370Z",
+      "kaynak": {
+        "ad": "TCMB, ödemeler dengesi istatistikleri (EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "cari",
+      "alan": "cari",
+      "donem": "2026-03",
+      "eski": -9747,
+      "yeni": -9719,
+      "fark": 28,
+      "tespit": "2026-12-11T07:48:53.370Z",
+      "kaynak": {
+        "ad": "TCMB, ödemeler dengesi istatistikleri (EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "cari",
+      "alan": "cari",
+      "donem": "2026-04",
+      "eski": -5617,
+      "yeni": -5600,
+      "fark": 17,
+      "tespit": "2026-12-11T07:48:53.370Z",
+      "kaynak": {
+        "ad": "TCMB, ödemeler dengesi istatistikleri (EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "cari",
+      "alan": "cari",
+      "donem": "2026-05",
+      "eski": -1368,
+      "yeni": -1353,
+      "fark": 15,
+      "tespit": "2026-12-11T07:48:53.370Z",
+      "kaynak": {
+        "ad": "TCMB, ödemeler dengesi istatistikleri (EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "cari",
+      "alan": "cari",
+      "donem": "2026-06",
+      "eski": -4477,
+      "yeni": -4465,
+      "fark": 12,
+      "tespit": "2026-12-11T07:48:53.370Z",
+      "kaynak": {
+        "ad": "TCMB, ödemeler dengesi istatistikleri (EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "cari",
+      "alan": "cari",
+      "donem": "2026-07",
+      "eski": 201,
+      "yeni": 210,
+      "fark": 9,
+      "tespit": "2026-12-11T07:48:53.370Z",
+      "kaynak": {
+        "ad": "TCMB, ödemeler dengesi istatistikleri (EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "cari",
+      "alan": "cari",
+      "donem": "2026-08",
+      "eski": 4578,
+      "yeni": 4567,
+      "fark": -11,
+      "tespit": "2026-12-11T07:48:53.370Z",
+      "kaynak": {
+        "ad": "TCMB, ödemeler dengesi istatistikleri (EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "cari",
+      "alan": "cari",
+      "donem": "2026-09",
+      "eski": 2720,
+      "yeni": 2699,
+      "fark": -21,
+      "tespit": "2026-12-11T07:48:53.370Z",
+      "kaynak": {
+        "ad": "TCMB, ödemeler dengesi istatistikleri (EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
       "bolum": "sanayi",
       "alan": "yillik",
       "donem": "2024-04",

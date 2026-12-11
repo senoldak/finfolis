@@ -5130,9 +5130,15 @@
         "ay": 11,
         "ay12": 24.04,
         "ay24": 18.02
+      },
+      {
+        "yil": 2026,
+        "ay": 12,
+        "ay12": 24.11,
+        "ay24": 18.58
       }
     ],
-    "alinma": "2026-12-01T03:59:47.676Z"
+    "alinma": "2026-12-11T07:48:43.501Z"
   },
   "kira": {
     "kaynak": {
@@ -33966,9 +33972,15 @@
         "ay": 9,
         "hisse": -47,
         "dibs": -495
+      },
+      {
+        "yil": 2026,
+        "ay": 10,
+        "hisse": -587,
+        "dibs": -652
       }
     ],
-    "alinma": "2026-11-13T07:59:32.839Z"
+    "alinma": "2026-12-11T07:48:43.501Z"
   },
   "cari": {
     "kaynak": {
@@ -37871,10 +37883,10 @@
       {
         "yil": 2025,
         "ay": 4,
-        "cari": -8503,
-        "altinHaric": -6318,
-        "enerjiHaric": -4765.1,
-        "cekirdek": -2580.1,
+        "cari": -8504,
+        "altinHaric": -6319,
+        "enerjiHaric": -4766.1,
+        "cekirdek": -2581.1,
         "altin": -2185,
         "enerji": -3737.89,
         "seyahat": 3917
@@ -37937,10 +37949,10 @@
       {
         "yil": 2025,
         "ay": 10,
-        "cari": 448,
-        "altinHaric": 3192,
-        "enerjiHaric": 4256.45,
-        "cekirdek": 7000.45,
+        "cari": 449,
+        "altinHaric": 3193,
+        "enerjiHaric": 4257.45,
+        "cekirdek": 7001.45,
         "altin": -2744,
         "enerji": -3808.45,
         "seyahat": 6748
@@ -37970,10 +37982,10 @@
       {
         "yil": 2026,
         "ay": 1,
-        "cari": -6755,
-        "altinHaric": -5384,
-        "enerjiHaric": -2579.06,
-        "cekirdek": -1208.06,
+        "cari": -6722,
+        "altinHaric": -5351,
+        "enerjiHaric": -2546.06,
+        "cekirdek": -1175.06,
         "altin": -1371,
         "enerji": -4175.93,
         "seyahat": 3582
@@ -37981,10 +37993,10 @@
       {
         "yil": 2026,
         "ay": 2,
-        "cari": -7492,
-        "altinHaric": -5546,
-        "enerjiHaric": -3456.2,
-        "cekirdek": -1510.2,
+        "cari": -7454,
+        "altinHaric": -5508,
+        "enerjiHaric": -3418.2,
+        "cekirdek": -1472.2,
         "altin": -1946,
         "enerji": -4035.79,
         "seyahat": 2743
@@ -37992,10 +38004,10 @@
       {
         "yil": 2026,
         "ay": 3,
-        "cari": -9747,
-        "altinHaric": -8144,
-        "enerjiHaric": -5627.63,
-        "cekirdek": -4024.63,
+        "cari": -9719,
+        "altinHaric": -8116,
+        "enerjiHaric": -5599.63,
+        "cekirdek": -3996.63,
         "altin": -1603,
         "enerji": -4119.36,
         "seyahat": 2900
@@ -38003,10 +38015,10 @@
       {
         "yil": 2026,
         "ay": 4,
-        "cari": -5617,
-        "altinHaric": -4793,
-        "enerjiHaric": -433.24,
-        "cekirdek": 390.75,
+        "cari": -5600,
+        "altinHaric": -4776,
+        "enerjiHaric": -416.24,
+        "cekirdek": 407.75,
         "altin": -824,
         "enerji": -5183.75,
         "seyahat": 3885
@@ -38014,10 +38026,10 @@
       {
         "yil": 2026,
         "ay": 5,
-        "cari": -1368,
-        "altinHaric": -805,
-        "enerjiHaric": 3190.4,
-        "cekirdek": 3753.4,
+        "cari": -1353,
+        "altinHaric": -790,
+        "enerjiHaric": 3205.4,
+        "cekirdek": 3768.4,
         "altin": -563,
         "enerji": -4558.4,
         "seyahat": 5131
@@ -38025,49 +38037,60 @@
       {
         "yil": 2026,
         "ay": 6,
-        "cari": -4477,
-        "altinHaric": -3317,
-        "enerjiHaric": 33.94,
-        "cekirdek": 1193.94,
+        "cari": -4465,
+        "altinHaric": -3305,
+        "enerjiHaric": 45.33,
+        "cekirdek": 1205.33,
         "altin": -1160,
-        "enerji": -4510.94,
+        "enerji": -4510.33,
         "seyahat": 5801
       },
       {
         "yil": 2026,
         "ay": 7,
-        "cari": 201,
-        "altinHaric": 663,
-        "enerjiHaric": 4662.05,
-        "cekirdek": 5124.05,
+        "cari": 210,
+        "altinHaric": 672,
+        "enerjiHaric": 4671.08,
+        "cekirdek": 5133.08,
         "altin": -462,
-        "enerji": -4461.05,
+        "enerji": -4461.08,
         "seyahat": 7353
       },
       {
         "yil": 2026,
         "ay": 8,
-        "cari": 4578,
-        "altinHaric": 3752,
-        "enerjiHaric": 9542.97,
-        "cekirdek": 8716.97,
+        "cari": 4567,
+        "altinHaric": 3741,
+        "enerjiHaric": 9512.75,
+        "cekirdek": 8686.75,
         "altin": 826,
-        "enerji": -4964.97,
+        "enerji": -4945.75,
         "seyahat": 8848
       },
       {
         "yil": 2026,
         "ay": 9,
-        "cari": 2720,
-        "altinHaric": 2095,
-        "enerjiHaric": 7966.96,
-        "cekirdek": 7341.96,
+        "cari": 2699,
+        "altinHaric": 2074,
+        "enerjiHaric": 7933.34,
+        "cekirdek": 7308.34,
         "altin": 625,
-        "enerji": -5246.96,
+        "enerji": -5234.34,
         "seyahat": 7426
+      },
+      {
+        "yil": 2026,
+        "ay": 10,
+        "cari": 1043,
+        "altinHaric": 1457,
+        "enerjiHaric": 7736.86,
+        "cekirdek": 8150.86,
+        "altin": -414,
+        "enerji": -6693.86,
+        "seyahat": 6546
       }
     ],
-    "alinma": "2026-11-13T07:59:32.839Z"
+    "alinma": "2026-12-11T07:48:43.501Z"
   },
   "disBorc": {
     "kaynak": {
@@ -65965,9 +65988,9 @@
     ],
     "dagilim": {
       "yil": 2026,
-      "ay": 11,
+      "ay": 12,
       "ay12": {
-        "gozlem": 38,
+        "gozlem": 36,
         "kutular": [
           {
             "alt": 0,
@@ -66052,72 +66075,72 @@
           {
             "alt": 18,
             "ust": 18.99,
-            "pay": 0.1289
+            "pay": 0.1361
           },
           {
             "alt": 19,
             "ust": 19.99,
-            "pay": 0.7789
+            "pay": 0.8444
           },
           {
             "alt": 20,
             "ust": 20.99,
-            "pay": 4.7789
+            "pay": 4.0305
           },
           {
             "alt": 21,
             "ust": 21.99,
-            "pay": 13.55
+            "pay": 10.8083
           },
           {
             "alt": 22,
             "ust": 22.99,
-            "pay": 11.7184
+            "pay": 13.4527
           },
           {
             "alt": 23,
             "ust": 23.99,
-            "pay": 15.7394
+            "pay": 18.15
           },
           {
             "alt": 24,
             "ust": 24.99,
-            "pay": 22.5131
+            "pay": 17.8027
           },
           {
             "alt": 25,
             "ust": 25.99,
-            "pay": 11.1763
+            "pay": 13.9111
           },
           {
             "alt": 26,
             "ust": 26.99,
-            "pay": 8.1157
+            "pay": 10.2861
           },
           {
             "alt": 27,
             "ust": 27.99,
-            "pay": 6
+            "pay": 5.9222
           },
           {
             "alt": 28,
             "ust": 28.99,
-            "pay": 2.1973
+            "pay": 2.6777
           },
           {
             "alt": 29,
             "ust": 29.99,
-            "pay": 1.6947
+            "pay": 0.9972
           },
           {
             "alt": 30,
             "ust": 30.99,
-            "pay": 1.4736
+            "pay": 0.6972
           },
           {
             "alt": 31,
             "ust": 31.99,
-            "pay": 0.1342
+            "pay": 0.2833
           },
           {
             "alt": 32,
@@ -66267,7 +66290,7 @@
         ]
       },
       "ay24": {
-        "gozlem": 34,
+        "gozlem": 36,
         "kutular": [
           {
             "alt": 0,
@@ -66302,12 +66325,12 @@
           {
             "alt": 8,
             "ust": 8.99,
-            "pay": 0
+            "pay": 1.3611
           },
           {
             "alt": 9,
             "ust": 9.99,
-            "pay": 0
+            "pay": 1.4166
           },
           {
             "alt": 10,
@@ -66322,107 +66345,107 @@
           {
             "alt": 12,
             "ust": 12.99,
-            "pay": 0.5529
+            "pay": 0.55
           },
           {
             "alt": 13,
             "ust": 13.99,
-            "pay": 5.1352
+            "pay": 4.3888
           },
           {
             "alt": 14,
             "ust": 14.99,
-            "pay": 6.2588
+            "pay": 3.7472
           },
           {
             "alt": 15,
             "ust": 15.99,
-            "pay": 6.9147
+            "pay": 7.6277
           },
           {
             "alt": 16,
             "ust": 16.99,
-            "pay": 11.297
+            "pay": 9.6777
           },
           {
             "alt": 17,
             "ust": 17.99,
-            "pay": 14.4323
+            "pay": 13.1166
           },
           {
             "alt": 18,
             "ust": 18.99,
-            "pay": 14.2382
+            "pay": 15.2833
           },
           {
             "alt": 19,
             "ust": 19.99,
-            "pay": 7.1794
+            "pay": 9.4777
           },
           {
             "alt": 20,
             "ust": 20.99,
-            "pay": 8.9529
+            "pay": 7.8638
           },
           {
             "alt": 21,
             "ust": 21.99,
-            "pay": 7.2705
+            "pay": 5.2472
           },
           {
             "alt": 22,
             "ust": 22.99,
-            "pay": 3.4264
+            "pay": 4.425
           },
           {
             "alt": 23,
             "ust": 23.99,
-            "pay": 1.6382
+            "pay": 3.5888
           },
           {
             "alt": 24,
             "ust": 24.99,
-            "pay": 1.6176
+            "pay": 2.9805
           },
           {
             "alt": 25,
             "ust": 25.99,
-            "pay": 2.7529
+            "pay": 3.0472
           },
           {
             "alt": 26,
             "ust": 26.99,
-            "pay": 1.9941
+            "pay": 2.2222
           },
           {
             "alt": 27,
             "ust": 27.99,
-            "pay": 3.45
+            "pay": 1.05
           },
           {
             "alt": 28,
             "ust": 28.99,
-            "pay": 0.4117
+            "pay": 0.6972
           },
           {
             "alt": 29,
             "ust": 29.99,
-            "pay": 0.7588
+            "pay": 0.8305
           },
           {
             "alt": 30,
             "ust": 30.99,
-            "pay": 1.0058
+            "pay": 0.8388
           },
           {
             "alt": 31,
             "ust": 31.99,
-            "pay": 0.5029
+            "pay": 0.4194
           },
           {
             "alt": 32,
             "ust": 32.99,
-            "pay": 0.2088
+            "pay": 0.1416
           },
           {
             "alt": 33,
@@ -66467,7 +66490,7 @@
         ]
       }
     },
-    "alinma": "2026-11-23T07:55:26.764Z"
+    "alinma": "2026-12-11T07:48:43.501Z"
   },
   "paraPiyasasi": {
     "kaynak": {
@@ -145611,6 +145634,21 @@
         "rusya": 945784,
         "ingiltere": 508851,
         "iran": 392394
+      },
+      {
+        "yil": 2026,
+        "ay": 10,
+        "toplam": 5895871.94,
+        "toplamYillik": -3.69380597,
+        "avrupa": 4307213,
+        "asya": 1151729.94,
+        "amerika": 261642,
+        "afrika": 134679,
+        "okyanusya": 33830,
+        "almanya": 1029864,
+        "rusya": 906874,
+        "ingiltere": 503245,
+        "iran": 294359
       }
     ],
     "gelir": [
@@ -146679,461 +146717,461 @@
     ],
     "ulkeTablosu": {
       "yil": 2026,
-      "ay": 9,
+      "ay": 10,
       "ulkeler": [
         {
           "ad": "Almanya",
-          "sayi": 893515,
-          "yillik": -3.80395931
+          "sayi": 1029864,
+          "yillik": -5.44428234
         },
         {
           "ad": "Arnavutluk",
-          "sayi": 19085,
-          "yillik": 2.97291464
+          "sayi": 11301,
+          "yillik": -0.92056812
         },
         {
           "ad": "Avusturya",
-          "sayi": 76442,
-          "yillik": 10.55638315
+          "sayi": 48329,
+          "yillik": 7.08366569
         },
         {
           "ad": "Belarus (Beyaz Rusya)",
-          "sayi": 44353,
-          "yillik": -4.36010782
+          "sayi": 40304,
+          "yillik": -6.96643738
         },
         {
           "ad": "Belçika",
-          "sayi": 61696,
-          "yillik": -5.96555403
+          "sayi": 46408,
+          "yillik": -12.93874871
         },
         {
           "ad": "Bosna Hersek",
-          "sayi": 22165,
-          "yillik": -3.20538015
+          "sayi": 18478,
+          "yillik": -3.23627985
         },
         {
           "ad": "Bulgaristan",
-          "sayi": 263074,
-          "yillik": -8.71413353
+          "sayi": 249647,
+          "yillik": -7.74179958
         },
         {
           "ad": "Çek Cumhuriyeti",
-          "sayi": 69102,
-          "yillik": -0.62842434
+          "sayi": 37864,
+          "yillik": 3.20259478
         },
         {
           "ad": "Danimarka",
-          "sayi": 37497,
-          "yillik": -5.81246389
+          "sayi": 43746,
+          "yillik": -6.60945305
         },
         {
           "ad": "Estonya",
-          "sayi": 12037,
-          "yillik": -4.74042418
+          "sayi": 23510,
+          "yillik": -9.99234303
         },
         {
           "ad": "Finlandiya",
-          "sayi": 12969,
-          "yillik": 0.84758942
+          "sayi": 17615,
+          "yillik": -2.32338915
         },
         {
           "ad": "Fransa",
-          "sayi": 95234,
-          "yillik": -7.03799149
+          "sayi": 99248,
+          "yillik": -4.82181902
         },
         {
           "ad": "Güney Kıbrıs",
-          "sayi": 1300,
-          "yillik": 4.66988728
+          "sayi": 1538,
+          "yillik": 2.73881096
         },
         {
           "ad": "Hırvatistan",
-          "sayi": 6963,
-          "yillik": -11.05007665
+          "sayi": 8527,
+          "yillik": -8.87036443
         },
         {
           "ad": "Hollanda",
-          "sayi": 130385,
-          "yillik": -1.66524628
+          "sayi": 152007,
+          "yillik": -5.81561778
         },
         {
           "ad": "İngiltere",
-          "sayi": 508851,
-          "yillik": -10.05742809
+          "sayi": 503245,
+          "yillik": -11.1853716
         },
         {
           "ad": "İrlanda",
-          "sayi": 24785,
-          "yillik": 0.13332256
+          "sayi": 26166,
+          "yillik": 2.95494787
         },
         {
           "ad": "İspanya",
-          "sayi": 47058,
-          "yillik": 3.9289737
+          "sayi": 44943,
+          "yillik": 3.62932048
         },
         {
           "ad": "İsveç",
-          "sayi": 38726,
-          "yillik": -0.65161621
+          "sayi": 39763,
+          "yillik": 6.72625278
         },
         {
           "ad": "İsviçre",
-          "sayi": 37738,
-          "yillik": -7.84821254
+          "sayi": 83552,
+          "yillik": -10.6108912
         },
         {
           "ad": "İtalya",
-          "sayi": 94587,
-          "yillik": 14.64674012
+          "sayi": 82089,
+          "yillik": 15.70468096
         },
         {
           "ad": "İzlanda",
-          "sayi": 664,
-          "yillik": -27.03296703
+          "sayi": 908,
+          "yillik": -34.48773449
         },
         {
           "ad": "Karadağ",
-          "sayi": 2584,
-          "yillik": -7.64832023
+          "sayi": 3619,
+          "yillik": 1.65730337
         },
         {
           "ad": "Kosova",
-          "sayi": 25622,
-          "yillik": -5.1458611
+          "sayi": 22455,
+          "yillik": -6.21476006
         },
         {
           "ad": "Letonya",
-          "sayi": 16847,
-          "yillik": 5.91600654
+          "sayi": 28008,
+          "yillik": -8.65268582
         },
         {
           "ad": "Litvanya",
-          "sayi": 33948,
-          "yillik": 0.87659347
+          "sayi": 51644,
+          "yillik": -11.41225106
         },
         {
           "ad": "Lüksemburg",
-          "sayi": 3361,
-          "yillik": -4.29954442
+          "sayi": 1350,
+          "yillik": 1.58013544
         },
         {
           "ad": "Macaristan",
-          "sayi": 43064,
-          "yillik": 10.94965734
+          "sayi": 33132,
+          "yillik": 3.76448481
         },
         {
           "ad": "Kuzey Makedonya",
-          "sayi": 27981,
-          "yillik": -7.25247771
+          "sayi": 26425,
+          "yillik": 3.46920396
         },
         {
           "ad": "Malta",
-          "sayi": 2290,
-          "yillik": -2.4286323
+          "sayi": 1086,
+          "yillik": -19.07600596
         },
         {
           "ad": "Moldova",
-          "sayi": 40661,
-          "yillik": -9.70242061
+          "sayi": 26695,
+          "yillik": -12.43808837
         },
         {
           "ad": "Norveç",
-          "sayi": 19727,
-          "yillik": -1.68452529
+          "sayi": 24453,
+          "yillik": -2.17626115
         },
         {
           "ad": "Polonya",
-          "sayi": 300858,
-          "yillik": -0.18446389
+          "sayi": 232675,
+          "yillik": -4.85391237
         },
         {
           "ad": "Portekiz",
-          "sayi": 13525,
-          "yillik": -3.1784666
+          "sayi": 12770,
+          "yillik": 3.66101145
         },
         {
           "ad": "Romanya",
-          "sayi": 142794,
-          "yillik": -9.10630172
+          "sayi": 96328,
+          "yillik": 4.25108225
         },
         {
           "ad": "Rusya",
-          "sayi": 945784,
-          "yillik": 1.7045314
+          "sayi": 906874,
+          "yillik": -3.45358421
         },
         {
           "ad": "Sırbistan",
-          "sayi": 34967,
-          "yillik": -13.05418107
+          "sayi": 26254,
+          "yillik": -4.6002907
         },
         {
           "ad": "Slovakya",
-          "sayi": 43174,
-          "yillik": -9.44290628
+          "sayi": 12554,
+          "yillik": -11.81511661
         },
         {
           "ad": "Slovenya",
-          "sayi": 5444,
-          "yillik": -4.95810056
+          "sayi": 7612,
+          "yillik": 10.81671277
         },
         {
           "ad": "Ukrayna",
-          "sayi": 138826,
-          "yillik": 9.62428339
+          "sayi": 128306,
+          "yillik": 4.73275215
         },
         {
           "ad": "Yunanistan",
-          "sayi": 45357,
-          "yillik": -8.43074314
+          "sayi": 55362,
+          "yillik": -8.78956126
         },
         {
           "ad": "ABD",
-          "sayi": 175624,
-          "yillik": -5.55767669
+          "sayi": 158026,
+          "yillik": -23.91256199
         },
         {
           "ad": "Arjantin",
-          "sayi": 7587,
-          "yillik": -21.98457584
+          "sayi": 6820,
+          "yillik": -30.66991969
         },
         {
           "ad": "Brezilya",
-          "sayi": 16645,
-          "yillik": 21.85212299
+          "sayi": 15827,
+          "yillik": 13.8469285
         },
         {
           "ad": "Kanada",
-          "sayi": 42727,
-          "yillik": 16.45724877
+          "sayi": 39483,
+          "yillik": -19.43889002
         },
         {
           "ad": "Kolombiya",
-          "sayi": 9011,
-          "yillik": -1.50836157
+          "sayi": 10870,
+          "yillik": -10.14301066
         },
         {
           "ad": "Meksika",
-          "sayi": 14776,
-          "yillik": 4.95809064
+          "sayi": 11778,
+          "yillik": -33.13653137
         },
         {
           "ad": "Şili",
-          "sayi": 3297,
-          "yillik": -14.54121306
+          "sayi": 3446,
+          "yillik": -26.06736752
         },
         {
           "ad": "Venezüella",
-          "sayi": 1911,
-          "yillik": -40.46728972
+          "sayi": 2561,
+          "yillik": -11.07638889
         },
         {
           "ad": "Cezayir",
-          "sayi": 45453,
-          "yillik": 16.59099654
+          "sayi": 37099,
+          "yillik": 14.58796639
         },
         {
           "ad": "Fas",
-          "sayi": 23945,
-          "yillik": 9.55300361
+          "sayi": 20776,
+          "yillik": 5.92974048
         },
         {
           "ad": "Güney Afrika",
-          "sayi": 8035,
-          "yillik": -0.4090233
+          "sayi": 6852,
+          "yillik": -16.27565982
         },
         {
           "ad": "Libya",
-          "sayi": 16552,
-          "yillik": -23.22463936
+          "sayi": 13200,
+          "yillik": -24.61881103
         },
         {
           "ad": "Mısır",
-          "sayi": 26219,
-          "yillik": 25.98625727
+          "sayi": 24767,
+          "yillik": 35.35359056
         },
         {
           "ad": "Sudan",
-          "sayi": 1467,
-          "yillik": 11.30500759
+          "sayi": 1136,
+          "yillik": -0.61242345
         },
         {
           "ad": "Tunus",
-          "sayi": 16232,
-          "yillik": 7.76789271
+          "sayi": 13551,
+          "yillik": 1.88721805
         },
         {
           "ad": "Azerbaycan",
-          "sayi": 85847,
-          "yillik": 4.93973547
+          "sayi": 71507,
+          "yillik": 4.21482183
         },
         {
           "ad": "Birleşik Arap Emirlikleri",
-          "sayi": 4391,
-          "yillik": -2.27019809
+          "sayi": 8458,
+          "yillik": 21.8556404
         },
         {
           "ad": "Bahreyn",
-          "sayi": 4645,
-          "yillik": 1.95346795
+          "sayi": 5504,
+          "yillik": 40.87535193
         },
         {
           "ad": "Bangladeş",
-          "sayi": 2208,
-          "yillik": -21.08649035
+          "sayi": 2252,
+          "yillik": -18.81759193
         },
         {
           "ad": "Çin",
-          "sayi": 57054,
-          "yillik": 55.27010478
+          "sayi": 76077,
+          "yillik": 46.74781066
         },
         {
           "ad": "Endonezya",
-          "sayi": 11641,
-          "yillik": -9.50011661
+          "sayi": 15002,
+          "yillik": -13.01675654
         },
         {
           "ad": "Ermenistan",
-          "sayi": 3921,
-          "yillik": 30.91819699
+          "sayi": 3194,
+          "yillik": 5.16957524
         },
         {
           "ad": "Filipinler",
-          "sayi": 10934,
-          "yillik": -14.67811159
+          "sayi": 10583,
+          "yillik": -16.37297511
         },
         {
           "ad": "Gürcistan",
-          "sayi": 124110,
-          "yillik": -0.29563457
+          "sayi": 116070,
+          "yillik": -2.70501354
         },
         {
           "ad": "Güney Kore",
-          "sayi": 15636,
-          "yillik": -29.6942446
+          "sayi": 19896,
+          "yillik": -33.14965392
         },
         {
           "ad": "Hindistan",
-          "sayi": 21001,
-          "yillik": 8.8191098
+          "sayi": 23983,
+          "yillik": 13.27696958
         },
         {
           "ad": "Irak",
-          "sayi": 144833,
-          "yillik": 8.18767181
+          "sayi": 98047,
+          "yillik": 14.1448479
         },
         {
           "ad": "İran",
-          "sayi": 392394,
-          "yillik": 15.24323626
+          "sayi": 294359,
+          "yillik": 6.56686699
         },
         {
           "ad": "İsrail",
-          "sayi": 14312,
-          "yillik": 33.5572975
+          "sayi": 12632,
+          "yillik": 21.61355541
         },
         {
           "ad": "Japonya",
-          "sayi": 16454,
-          "yillik": -10.2982064
+          "sayi": 11886,
+          "yillik": -21.26912632
         },
         {
           "ad": "Katar",
-          "sayi": 2597,
-          "yillik": 14.50617284
+          "sayi": 3708,
+          "yillik": 31.67613636
         },
         {
           "ad": "Kazakistan",
-          "sayi": 86009,
-          "yillik": 16.71416165
+          "sayi": 62982,
+          "yillik": 13.29327961
         },
         {
           "ad": "Kırgızistan",
-          "sayi": 21959,
-          "yillik": 13.10909653
+          "sayi": 20727,
+          "yillik": -2.54830975
         },
         {
           "ad": "Kuveyt",
-          "sayi": 22030,
-          "yillik": -24.63222716
+          "sayi": 11005,
+          "yillik": 4.42167189
         },
         {
           "ad": "Kuzey Kıbrıs Türk Cumhuriyeti",
-          "sayi": 28138,
-          "yillik": 0.4247118
+          "sayi": 24071,
+          "yillik": -4.09195952
         },
         {
           "ad": "Lübnan",
-          "sayi": 34360,
-          "yillik": 10.16704607
+          "sayi": 20753,
+          "yillik": 1.68054875
         },
         {
           "ad": "Malezya",
-          "sayi": 9249,
-          "yillik": -14.33731592
+          "sayi": 9355,
+          "yillik": -6.87835955
         },
         {
           "ad": "Özbekistan",
-          "sayi": 76570,
-          "yillik": 12.48218824
+          "sayi": 60344,
+          "yillik": 11.18808962
         },
         {
           "ad": "Pakistan",
-          "sayi": 13467,
-          "yillik": 3.77591123
+          "sayi": 13922,
+          "yillik": 8.13203883
         },
         {
           "ad": "Singapur",
-          "sayi": 2651,
-          "yillik": 0.15111447
+          "sayi": 3024,
+          "yillik": -25.31489257
         },
         {
           "ad": "Suriye",
-          "sayi": 14296,
-          "yillik": -9.60480556
+          "sayi": 13198.94,
+          "yillik": -5.50580291
         },
         {
           "ad": "Suudi Arabistan",
-          "sayi": 85991,
-          "yillik": 27.27528381
+          "sayi": 54305,
+          "yillik": 2.47579869
         },
         {
           "ad": "Tacikistan",
-          "sayi": 2609,
-          "yillik": 21.34883721
+          "sayi": 2303,
+          "yillik": 2.53784506
         },
         {
           "ad": "Türkmenistan",
-          "sayi": 13166,
-          "yillik": 22.38334263
+          "sayi": 14422,
+          "yillik": 24.13496299
         },
         {
           "ad": "Tayland",
-          "sayi": 3172,
-          "yillik": -16.12903226
+          "sayi": 4713,
+          "yillik": -20.3346856
         },
         {
           "ad": "Ürdün",
-          "sayi": 33623,
-          "yillik": 5.18034223
+          "sayi": 25418,
+          "yillik": 2.75711514
         },
         {
           "ad": "Yemen",
-          "sayi": 2560,
-          "yillik": 2.60521042
+          "sayi": 2078,
+          "yillik": -5.88768116
         },
         {
           "ad": "Avustralya",
-          "sayi": 34949,
-          "yillik": 20.26083067
+          "sayi": 29759,
+          "yillik": -5.06890392
         },
         {
           "ad": "Yeni Zellanda",
-          "sayi": 5468,
-          "yillik": -16.64634146
+          "sayi": 4005,
+          "yillik": -21.71618452
         }
       ]
     },
-    "alinma": "2026-11-13T11:59:35.503Z"
+    "alinma": "2026-12-11T07:48:43.501Z"
   },
   "uyp": {
     "kaynak": {
@@ -163892,73 +163930,73 @@
         "yil": 2025,
         "ay": 1,
         "banka": 125.86,
-        "diger": 132.01,
+        "diger": 132.31,
         "bankaTahvil": 133.93,
-        "digerTahvil": 155.88
+        "digerTahvil": 156.2
       },
       {
         "yil": 2025,
         "ay": 2,
         "banka": 127.6,
-        "diger": 136.32,
+        "diger": 136.63,
         "bankaTahvil": 133.46,
-        "digerTahvil": 160.49
+        "digerTahvil": 160.82
       },
       {
         "yil": 2025,
         "ay": 3,
         "banka": 129.04,
-        "diger": 141.03,
+        "diger": 141.32,
         "bankaTahvil": 133.72,
-        "digerTahvil": 155.81
+        "digerTahvil": 156.1
       },
       {
         "yil": 2025,
         "ay": 4,
         "banka": 114.88,
-        "diger": 150.48,
+        "diger": 150.78,
         "bankaTahvil": 119.77,
-        "digerTahvil": 156.94
+        "digerTahvil": 157.24
       },
       {
         "yil": 2025,
         "ay": 5,
         "banka": 116.42,
-        "diger": 159.93,
+        "diger": 160.26,
         "bankaTahvil": 123.48,
-        "digerTahvil": 164.87
+        "digerTahvil": 165.18
       },
       {
         "yil": 2025,
         "ay": 6,
         "banka": 113.3,
-        "diger": 149.97,
+        "diger": 150.25,
         "bankaTahvil": 120.58,
-        "digerTahvil": 154.73
+        "digerTahvil": 155
       },
       {
         "yil": 2025,
         "ay": 7,
         "banka": 106.1,
-        "diger": 157.44,
+        "diger": 157.42,
         "bankaTahvil": 118.93,
-        "digerTahvil": 154.8
+        "digerTahvil": 154.79
       },
       {
         "yil": 2025,
         "ay": 8,
         "banka": 109.81,
-        "diger": 156.68,
+        "diger": 156.66,
         "bankaTahvil": 123.21,
-        "digerTahvil": 151.99
+        "digerTahvil": 151.98
       },
       {
         "yil": 2025,
         "ay": 9,
         "banka": 103.13,
-        "diger": 154.18,
+        "diger": 154.16,
         "bankaTahvil": 116.38,
-        "digerTahvil": 163.44
+        "digerTahvil": 163.43
       },
       {
         "yil": 2025,
@@ -163980,84 +164018,92 @@
         "yil": 2025,
         "ay": 12,
         "banka": 108.51,
-        "diger": 196.45,
+        "diger": 196.59,
         "bankaTahvil": 120.11,
-        "digerTahvil": 197.34
+        "digerTahvil": 197.47
       },
       {
         "yil": 2026,
         "ay": 1,
         "banka": 108.19,
-        "diger": 193.2,
+        "diger": 193.35,
         "bankaTahvil": 116.57,
-        "digerTahvil": 197.27
+        "digerTahvil": 197.4
       },
       {
         "yil": 2026,
         "ay": 2,
         "banka": 104.8,
-        "diger": 191.76,
+        "diger": 191.9,
         "bankaTahvil": 111.19,
-        "digerTahvil": 195.63
+        "digerTahvil": 195.76
       },
       {
         "yil": 2026,
         "ay": 3,
         "banka": 107.69,
-        "diger": 182.67,
+        "diger": 182.82,
         "bankaTahvil": 111.48,
-        "digerTahvil": 186.64
+        "digerTahvil": 186.78
       },
       {
         "yil": 2026,
         "ay": 4,
         "banka": 109,
-        "diger": 182.95,
+        "diger": 183.1,
         "bankaTahvil": 110.79,
-        "digerTahvil": 185.93
+        "digerTahvil": 186.07
       },
       {
         "yil": 2026,
         "ay": 5,
         "banka": 110.82,
-        "diger": 171.84,
+        "diger": 172.02,
         "bankaTahvil": 111.5,
-        "digerTahvil": 176.32
+        "digerTahvil": 176.49
       },
       {
         "yil": 2026,
         "ay": 6,
-        "banka": 114.3,
-        "diger": 161.5,
+        "banka": 114.31,
+        "diger": 161.56,
         "bankaTahvil": 111.78,
-        "digerTahvil": 175.21
+        "digerTahvil": 175.27
       },
       {
         "yil": 2026,
         "ay": 7,
         "banka": 114.43,
-        "diger": 160.42,
+        "diger": 160.69,
         "bankaTahvil": 112.35,
-        "digerTahvil": 165.39
+        "digerTahvil": 165.64
       },
       {
         "yil": 2026,
         "ay": 8,
         "banka": 117.22,
-        "diger": 154.45,
-        "bankaTahvil": 114.2,
-        "digerTahvil": 159.12
+        "diger": 154.69,
+        "bankaTahvil": 114.18,
+        "digerTahvil": 159.33
       },
       {
         "yil": 2026,
         "ay": 9,
         "banka": 114.32,
-        "diger": 160.38,
-        "bankaTahvil": 113.24,
-        "digerTahvil": 160.02
+        "diger": 160.61,
+        "bankaTahvil": 113.15,
+        "digerTahvil": 160.24
+      },
+      {
+        "yil": 2026,
+        "ay": 10,
+        "banka": 115.06,
+        "diger": 151.17,
+        "bankaTahvil": 112.37,
+        "digerTahvil": 151.57
       }
     ],
-    "alinma": "2026-11-13T07:59:32.839Z"
+    "alinma": "2026-12-11T07:48:43.501Z"
   },
   "butceAyrinti": {
     "kaynak": {
