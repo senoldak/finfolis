@@ -1,0 +1,34 @@
+{
+ "tittel": "Yİ-ÜFE bir yılda yükselirken TÜFE geriledi",
+ "under": "Yıllık değişim, Kasım ayı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Kasım 2025",
+   "Kasım 2026"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Yİ-ÜFE bir yılda yükselirken TÜFE geriledi",
+   "punkter": [
+    {
+     "x": "Yİ-ÜFE",
+     "y": 27.23352709,
+     "y2": 27.99691636
+    },
+    {
+     "x": "TÜFE",
+     "y": 31.07484104,
+     "y2": 30.08159981
+    }
+   ]
+  }
+ ]
+}

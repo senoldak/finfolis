@@ -1,0 +1,46 @@
+{
+ "tittel": "Yİ-ÜFE ana sanayi gruplarında en yüksek artış madencilikte",
+ "under": "Yıllık değişim, Kasım 2026, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Yıllık değişim",
+   "punkter": [
+    {
+     "x": "Madencilik",
+     "y": 37.48842165
+    },
+    {
+     "x": "Su ve atık yönetimi",
+     "y": 29.49114803
+    },
+    {
+     "x": "İmalat",
+     "y": 29.13587674
+    },
+    {
+     "x": "Elektrik ve gaz",
+     "y": 13.38258938
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Madencilik"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 27.99691636,
+   "tekst": "Yİ-ÜFE geneli: %28,00"
+  }
+ ]
+}
