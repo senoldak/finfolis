@@ -1,5 +1,5 @@
 {
-  "alinma": "2026-12-13T19:46:50.812Z",
+  "alinma": "2026-12-13T21:43:31.352Z",
   "kaynaklar": [
     {
       "ad": "TÜİK ulusal veri yayımlama takvimi (Resmi İstatistik Portalı)",
@@ -15,42 +15,6 @@
     }
   ],
   "olaylar": [
-    {
-      "tarih": "2026-11-13",
-      "saat": "10:00",
-      "kurum": "TCMB",
-      "baslik": "Ödemeler Dengesi İstatistikleri",
-      "donem": "Eylül 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Odemeler+Dengesi+Istatistikleri/",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-11-13",
-      "saat": "10:00",
-      "kurum": "TCMB",
-      "baslik": "Piyasa Katılımcıları Anketi",
-      "donem": "Kasım 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Piyasa+Katilimcilari+Anketi/",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-11-13",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Hizmet Üretim Endeksi",
-      "donem": "Eylül 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet-Üretim-Endeksi-Eylül-2026-58337&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-11-13",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "İnşaat Üretim Endeksi",
-      "donem": "Eylül 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İnşaat-Üretim-Endeksi-Eylül-2026-58323&dil=1",
-      "kaynak": "tuik"
-    },
     {
       "tarih": "2026-11-16",
       "saat": "10:00",
