@@ -1,6 +1,6 @@
 import { test, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
-import esik, { olaylariBul, adayYap, kapanislar, ENSTRUMANLAR, GUNLUK_AZAMI, TR_AZAMI, rekorDenetle, tavanUygula } from './esik-olaylari.mjs';
+import esik, { olaylariBul, adayYap, kapanislar, ENSTRUMANLAR, GUNLUK_AZAMI, TR_AZAMI, rekorDenetle, tavanUygula, esikBasligi } from './esik-olaylari.mjs';
 import { dogrula } from '../dogrula.mjs';
 import { kapakCiz } from '../../kapak/kapak.mjs';
 
@@ -271,4 +271,30 @@ test('aday kaynak metni bağlam taşır (hafta, ay, üç ay, yılbaşı, 12 ay a
   assert.match(a.kaynakMetni, /Previous close: /);
   assert.match(a.kaynakMetni, /one week: .*one month: .*three months: .*year to date: /);
   assert.match(a.kaynakMetni, /12-month range: high 2000\.00 on /);
+});
+
+// Başlık sınırı (mecmua standartlar/BASLIK-VE-ADRES.md, 80 karakter): şablon başlığı modelden geçmez; sınırı aşan başlık
+// yayın kurulunda her seferinde durdurulur. Her enstrüman ve her olay türü en uzun değerlerle sınırın içinde kalmalı.
+test('eşik başlığı: her enstrüman ve olay türünde en çok 80 karakter', () => {
+  const olaylar = [
+    { tur: 'rekor' }, { tur: 'yuksek', yil: 30 }, { tur: 'dusuk', yil: 30 }, { tur: 'olagandisi', yuzde: -12.3, yil: 10 },
+    { tur: 'olagandisi', yuzde: 12.3, yil: 0.5 }, { tur: 'seri', yon: 'asagi', uzunluk: 12 }, { tur: 'seri', yon: 'yukari', uzunluk: 12 },
+    { tur: 'dusus', esik: 50 }, { tur: 'dusus', esik: 10 }, { tur: 'yukselis', esik: 50 }, { tur: 'yukselis', esik: 10 },
+  ];
+  const asan = [];
+  for (const e of ENSTRUMANLAR) for (const o of olaylar) {
+    const b = esikBasligi(o, e);
+    if ([...b].length > 80) asan.push(`${[...b].length} ${b}`);
+  }
+  assert.deepEqual(asan, []);
+});
+
+test('eşik başlığı: sığan başlık değişmez; uzun ad önce parantezsiz, sonra parantez içiyle kısalır', () => {
+  const e = (ad) => ({ ad });
+  assert.equal(esikBasligi({ tur: 'rekor' }, e('BIST 100')), 'BIST 100 tüm zamanların en yüksek kapanışını gördü');
+  assert.equal(esikBasligi({ tur: 'dusus', esik: 10 }, e('AUD/USD (Avustralya doları)')), "AUD/USD son bir yılın zirvesinden yüzde 10'un üzerinde geriledi");
+  assert.equal(esikBasligi({ tur: 'dusus', esik: 10 }, e('Philadelphia yarı iletken endeksi (SOX)')), "SOX son bir yılın zirvesinden yüzde 10'un üzerinde geriledi");
+  assert.equal(esikBasligi({ tur: 'dusus', esik: 10 }, e('Samsung Electronics hissesi')), "Samsung Electronics hissesi bir yılın zirvesinden yüzde 10'un üzerinde geriledi");
+  // Okurun tanıdığı ad koddan önce gelir: kısa kalıp, parantez içindeki koddan (IWM) önce denenir.
+  assert.equal(esikBasligi({ tur: 'dusus', esik: 10 }, e("ABD küçük şirketler ETF'i (IWM)")), "ABD küçük şirketler ETF'i bir yılın zirvesinden yüzde 10'un üzerinde geriledi");
 });

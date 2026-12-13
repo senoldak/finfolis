@@ -11,6 +11,7 @@
 // taşımaz. BIST 100'ün anlamlı rekoru dolar bazında aranır. Türkiye olayları ayrıca günlük tavanla sınırlıdır.
 import { grafikKapagi } from '../../kapak/kapak.mjs';
 import { trSayi } from './ortak.mjs';
+import { BASLIK_EN_FAZLA } from '../baslik-kural.mjs';
 import { sablonYazisi } from './esik-sablon.mjs';
 import { seriOkuyucu, YAHOO_KAYNAK, TURETILMIS } from '../yahoo-seri.mjs';
 
@@ -323,6 +324,31 @@ export function baglamSatirlari(seri, nokta) {
 }
 
 // Olayı haber adayına çevirir: deterministik başlık, kaynak metni (her rakam burada), grafik kapağı.
+// Şablon başlığı (modelden geçmez): olay türüne göre kalıp. Başlık sınırı (BASLIK_EN_FAZLA, mecmua
+// standartlar/BASLIK-VE-ADRES.md) aşılırsa yayın kurulu haberi her seferinde durdururdu; sınırı aşan başlıkta sırayla
+// parantezsiz ad ("AUD/USD"), "son bir yılın" yerine "bir yılın", en son parantez içindeki kod ("SOX") denenir.
+function hamBaslik(o, ad) {
+  if (o.tur === 'rekor') return `${ad} tüm zamanların en yüksek kapanışını gördü`;
+  if (o.tur === 'yuksek' || o.tur === 'dusuk') return `${ad} son ${sure(o.yil)} yılın en ${o.tur === 'yuksek' ? 'yüksek' : 'düşük'} seviyesinde`;
+  if (o.tur === 'olagandisi') {
+    // "En sert düşüşünü yaşadı" çeviri kalıbıydı; fiil olayı, oran büyüklüğü söyler.
+    const artis = o.yuzde > 0;
+    return `${ad} %${trSayi(Math.abs(o.yuzde), 1)} ${artis ? 'yükseldi' : 'düştü'}, ${sureTr(o.yil)} en sert günlük ${artis ? 'yükselişi' : 'düşüşü'}`;
+  }
+  if (o.tur === 'seri') return `${ad} üst üste ${o.uzunluk} işlem günüdür ${o.yon === 'yukari' ? 'yükseliyor' : 'düşüyor'}`;
+  if (o.tur === 'dusus') return `${ad} son bir yılın zirvesinden yüzde ${o.esik}${EK[o.esik] ?? ''} üzerinde geriledi`;
+  return `${ad} son bir yılın dibinden yüzde ${o.esik}${EK[o.esik] ?? ''} üzerinde yükseldi`;
+}
+
+export function esikBasligi(o, e) {
+  const p = /^(.+?)\s*\(([^)]+)\)$/.exec(e.ad);
+  const okunur = p ? [e.ad, p[1]] : [e.ad]; // okurun tanıdığı ad; parantez içindeki kod (IWM, SOX) en son
+  const kalip = (ad) => hamBaslik(o, ad);
+  const kisa = (ad) => kalip(ad).replace(' son bir yılın ', ' bir yılın ');
+  const adaylar = [...okunur.map(kalip), ...okunur.map(kisa), ...(p ? [kalip(p[2]), kisa(p[2])] : [])];
+  return adaylar.find((b) => [...b].length <= BASLIK_EN_FAZLA) ?? kalip(e.ad);
+}
+
 export function adayYap(o, e, seri) {
   const son = seri.at(-1);
   const r = o.referans;
@@ -336,12 +362,12 @@ export function adayYap(o, e, seri) {
     `Close one year earlier: ${nokta(yilOnce.deger)} (${yilOnce.tarih}); change over the year: ${fark(son.deger, yilOnce.deger)}%.`,
     ...baglamSatirlari(seri, nokta),
   ];
-  let baslik, kisa, vurgu, cizgiler, baslangic;
+  const baslik = esikBasligi(o, e);
+  let kisa, vurgu, cizgiler, baslangic;
   // Kapakta veri renginde vurgulanacak günler: varsayılan son gün (bir önceki kapanıştan bugüne).
   let olay = { bas: seri.at(-2).tarih, yon: 'yukselis' };
   let kimlik = son.tarih.slice(0, 7); // rekor ve çok yıllık seviyeler ayda bir haber (ralli süresince her gün değil)
   if (o.tur === 'rekor') {
-    baslik = `${e.ad} tüm zamanların en yüksek kapanışını gördü`;
     kisa = 'rekor';
     vurgu = 'Tüm zamanların en yüksek kapanışı';
     satirlar.push(
@@ -353,7 +379,6 @@ export function adayYap(o, e, seri) {
   } else if (o.tur === 'yuksek' || o.tur === 'dusuk') {
     const yuksek = o.tur === 'yuksek';
     const yon = yuksek ? 'highest' : 'lowest';
-    baslik = `${e.ad} son ${sure(o.yil)} yılın en ${yuksek ? 'yüksek' : 'düşük'} seviyesinde`;
     kisa = yuksek ? 'cok-yillik-zirve' : 'cok-yillik-dip';
     vurgu = `${o.yil} yılın en ${yuksek ? 'yükseği' : 'düşüğü'}`;
     if (o.veriBasi) {
@@ -369,8 +394,6 @@ export function adayYap(o, e, seri) {
     if (!yuksek) olay.yon = 'dusus';
   } else if (o.tur === 'olagandisi') {
     const artis = o.yuzde > 0;
-    // "En sert düşüşünü yaşadı" çeviri kalıbıydı; fiil olayı, oran büyüklüğü söyler (mecmua standartlar/BASLIK-VE-ADRES.md).
-    baslik = `${e.ad} %${trSayi(Math.abs(o.yuzde), 1)} ${artis ? 'yükseldi' : 'düştü'}, ${sureTr(o.yil)} en sert günlük ${artis ? 'yükselişi' : 'düşüşü'}`;
     kisa = 'olagandisi';
     vurgu = `Günlük ${artis ? '+' : '−'}%${trSayi(Math.abs(o.yuzde), 1)}`;
     satirlar.push(
@@ -386,7 +409,6 @@ export function adayYap(o, e, seri) {
   } else if (o.tur === 'seri') {
     const yukari = o.yon === 'yukari';
     const toplam = fark(son.deger, o.baslangic.deger);
-    baslik = `${e.ad} üst üste ${o.uzunluk} işlem günüdür ${yukari ? 'yükseliyor' : 'düşüyor'}`;
     kisa = `seri-${o.yon}`;
     vurgu = `${o.uzunluk} gün üst üste ${yukari ? 'yükseliş' : 'düşüş'}`;
     satirlar.push(
@@ -400,7 +422,6 @@ export function adayYap(o, e, seri) {
     kimlik = o.baslangic.tarih; // seri başına bir haber
     olay = { bas: o.baslangic.tarih, yon: yukari ? 'yukselis' : 'dusus' };
   } else if (o.tur === 'dusus') {
-    baslik = `${e.ad} son bir yılın zirvesinden yüzde ${o.esik}${EK[o.esik] ?? ''} üzerinde geriledi`;
     kisa = `dusus-${o.esik}`;
     vurgu = `Zirveden −%${trSayi(Math.abs(o.yuzde), 1)}`;
     satirlar.push(
@@ -417,7 +438,6 @@ export function adayYap(o, e, seri) {
     kimlik = r.tarih; // zirve başına bir haber
     olay = { bas: r.tarih, yon: 'dusus' };
   } else {
-    baslik = `${e.ad} son bir yılın dibinden yüzde ${o.esik}${EK[o.esik] ?? ''} üzerinde yükseldi`;
     kisa = `yukselis-${o.esik}`;
     vurgu = `Dipten +%${trSayi(o.yuzde, 1)}`;
     satirlar.push(
