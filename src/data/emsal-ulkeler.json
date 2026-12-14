@@ -1,10 +1,10 @@
 {
-  "alinma": "2026-12-14T10:05:06.206Z",
+  "alinma": "2026-12-14T12:02:45.144Z",
   "oecdAlinma": {
-    "kei": "2026-12-14T10:05:06.206Z",
-    "fiyat": "2026-12-14T10:05:06.206Z"
+    "kei": "2026-12-14T12:02:45.144Z",
+    "fiyat": "2026-12-14T12:02:45.144Z"
   },
-  "referansTarih": "2026-12-08",
+  "referansTarih": "2026-12-10",
   "kaynaklar": [
     {
       "ad": "OECD Veri Gezgini, sdmx.oecd.org",
@@ -132,8 +132,8 @@
         "deger": 2.29
       },
       "tufe": {
-        "donem": "2026-11",
-        "deger": 3.68
+        "donem": "2026-09",
+        "deger": 3.74
       },
       "cekirdek": {
         "donem": "2026-08",
@@ -144,11 +144,11 @@
         "deger": 4
       },
       "faiz": {
-        "deger": 3.875,
-        "tarih": "2026-12-08",
+        "deger": 4.125,
+        "tarih": "2026-12-10",
         "aralik": {
-          "alt": 3.75,
-          "ust": 4
+          "alt": 4,
+          "ust": 4.25
         }
       },
       "tahvil": {
@@ -156,8 +156,8 @@
         "deger": 4.97
       },
       "reel": {
-        "deger": 0.19,
-        "tufeDonem": "2026-11"
+        "deger": 0.38,
+        "tufeDonem": "2026-09"
       }
     },
     {
@@ -186,7 +186,7 @@
       },
       "faiz": {
         "deger": 2.5,
-        "tarih": "2026-12-08",
+        "tarih": "2026-12-10",
         "aralik": null
       },
       "tahvil": {
@@ -224,7 +224,7 @@
       },
       "faiz": {
         "deger": 1.25,
-        "tarih": "2026-12-08",
+        "tarih": "2026-12-10",
         "aralik": null
       },
       "tahvil": {
@@ -262,7 +262,7 @@
       },
       "faiz": {
         "deger": 4,
-        "tarih": "2026-12-07",
+        "tarih": "2026-12-09",
         "aralik": null
       },
       "tahvil": {
@@ -300,7 +300,7 @@
       },
       "faiz": {
         "deger": 0,
-        "tarih": "2026-12-08",
+        "tarih": "2026-12-10",
         "aralik": null
       },
       "tahvil": {
@@ -338,7 +338,7 @@
       },
       "faiz": {
         "deger": 2.5,
-        "tarih": "2026-12-07",
+        "tarih": "2026-12-08",
         "aralik": null
       },
       "tahvil": {
@@ -443,7 +443,7 @@
       },
       "faiz": {
         "deger": 4.5,
-        "tarih": "2026-12-07",
+        "tarih": "2026-12-09",
         "aralik": null
       },
       "tahvil": {
@@ -481,7 +481,7 @@
       },
       "faiz": {
         "deger": 2,
-        "tarih": "2026-12-08",
+        "tarih": "2026-12-10",
         "aralik": null
       },
       "tahvil": {
@@ -519,7 +519,7 @@
       },
       "faiz": {
         "deger": 4,
-        "tarih": "2026-12-07",
+        "tarih": "2026-12-09",
         "aralik": null
       },
       "tahvil": {
@@ -544,20 +544,20 @@
         "deger": 3.45
       },
       "tufe": {
-        "donem": "2026-11",
-        "deger": 2.73
+        "donem": "2026-10",
+        "deger": 2.82
       },
       "cekirdek": {
-        "donem": "2026-11",
-        "deger": 2.88
+        "donem": "2026-10",
+        "deger": 2.8
       },
       "issizlik": {
         "donem": "2026-10",
         "deger": 2.5
       },
       "faiz": {
-        "deger": 3,
-        "tarih": "2026-11-02",
+        "deger": 3.25,
+        "tarih": "2026-12-07",
         "aralik": null
       },
       "tahvil": {
@@ -565,8 +565,8 @@
         "deger": 3.9
       },
       "reel": {
-        "deger": 0.27,
-        "tufeDonem": "2026-11"
+        "deger": 0.43,
+        "tufeDonem": "2026-10"
       }
     },
     {
@@ -589,7 +589,7 @@
       "issizlik": null,
       "faiz": {
         "deger": 13.75,
-        "tarih": "2026-12-08",
+        "tarih": "2026-12-10",
         "aralik": null
       },
       "tahvil": {
@@ -627,7 +627,7 @@
       },
       "faiz": {
         "deger": 6.25,
-        "tarih": "2026-12-08",
+        "tarih": "2026-12-10",
         "aralik": null
       },
       "tahvil": {
@@ -665,7 +665,7 @@
       },
       "faiz": {
         "deger": 4.5,
-        "tarih": "2026-12-07",
+        "tarih": "2026-12-10",
         "aralik": null
       },
       "tahvil": {
@@ -741,7 +741,7 @@
       },
       "faiz": {
         "deger": 3.75,
-        "tarih": "2026-12-08",
+        "tarih": "2026-12-10",
         "aralik": null
       },
       "tahvil": {
@@ -779,7 +779,7 @@
       },
       "faiz": {
         "deger": 5.5,
-        "tarih": "2026-12-02",
+        "tarih": "2026-12-09",
         "aralik": null
       },
       "tahvil": {
@@ -811,7 +811,7 @@
       "issizlik": null,
       "faiz": {
         "deger": 7.25,
-        "tarih": "2026-12-07",
+        "tarih": "2026-12-09",
         "aralik": null
       },
       "tahvil": {
@@ -875,7 +875,7 @@
       "issizlik": null,
       "faiz": {
         "deger": 6,
-        "tarih": "2026-12-08",
+        "tarih": "2026-12-09",
         "aralik": null
       },
       "tahvil": null,
@@ -904,7 +904,7 @@
       "issizlik": null,
       "faiz": {
         "deger": 3,
-        "tarih": "2026-12-08",
+        "tarih": "2026-12-10",
         "aralik": null
       },
       "tahvil": {
