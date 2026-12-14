@@ -1,8 +1,8 @@
 {
-  "alinma": "2026-12-14T18:03:41.793Z",
+  "alinma": "2026-12-14T19:58:49.407Z",
   "oecdAlinma": {
-    "kei": "2026-12-14T18:03:41.793Z",
-    "fiyat": "2026-12-14T18:03:41.793Z"
+    "kei": "2026-12-14T19:58:49.407Z",
+    "fiyat": "2026-12-14T19:58:49.407Z"
   },
   "referansTarih": "2026-12-10",
   "kaynaklar": [
@@ -76,12 +76,12 @@
   "baslikDonemleri": {
     "gsyhCeyrek": "2026-Q3",
     "gsyhYillik": "2026-Q3",
-    "tufe": "2026-11",
-    "cekirdek": "2026-11",
+    "tufe": "2026-10",
+    "cekirdek": "2026-10",
     "issizlik": "2026-10",
     "faiz": "2026-12",
     "tahvil": "2026-11",
-    "reel": "2026-11"
+    "reel": "2026-10"
   },
   "satirlar": [
     {
@@ -468,12 +468,12 @@
         "deger": 2.82
       },
       "tufe": {
-        "donem": "2026-11",
-        "deger": 1.87
+        "donem": "2026-10",
+        "deger": 0.91
       },
       "cekirdek": {
-        "donem": "2026-11",
-        "deger": 1.33
+        "donem": "2026-10",
+        "deger": 1.08
       },
       "issizlik": {
         "donem": "2026-10",
@@ -489,8 +489,8 @@
         "deger": 3.03
       },
       "reel": {
-        "deger": 0.13,
-        "tufeDonem": "2026-11"
+        "deger": 1.09,
+        "tufeDonem": "2026-10"
       }
     },
     {
@@ -897,8 +897,8 @@
         "deger": 4.5
       },
       "tufe": {
-        "donem": "2026-11",
-        "deger": 0.6
+        "donem": "2026-10",
+        "deger": 0.7
       },
       "cekirdek": null,
       "issizlik": null,
@@ -912,8 +912,8 @@
         "deger": 1.65
       },
       "reel": {
-        "deger": 2.4,
-        "tufeDonem": "2026-11"
+        "deger": 2.3,
+        "tufeDonem": "2026-10"
       }
     }
   ]
