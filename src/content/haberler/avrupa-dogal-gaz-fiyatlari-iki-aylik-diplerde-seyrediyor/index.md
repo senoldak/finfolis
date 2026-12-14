@@ -25,7 +25,7 @@ coverAlt: "Küresel · Avrupa'da doğal gaz fiyatları iki aylık diplerde seyre
 coverSitede: false
 ---
 
-Avrupa gösterge doğal gaz fiyatları, 10 Aralık'ta Amsterdam'daki erken işlemlerde hafif bir yükseliş kaydetti. Bölgenin spot sıvılaştırılmış doğal gaz tedariğinin büyük kısmını çekmeye devam etmesi ve depolardan çekiş hızını yavaşlatması, fiyatların son iki ayın en düşük seviyeleri yakınında seyretmesini sağladı. Avrupa gösterge fiyatı, ekim ayı başından bu yana ilk defa megavatsaat başına 80 euronun altına gerilemişti. Bu durum, kışa on yılın en düşük gaz stok seviyeleriyle giren kıta için bir rahatlama yarattı.
+Avrupa gösterge doğal gaz fiyatları, 10 Aralık'ta Amsterdam'daki erken işlemlerde hafif bir yükseliş kaydetti. Bölgenin spot sıvılaştırılmış doğal gaz tedarikinin büyük kısmını çekmeye devam etmesi ve depolardan çekiş hızını yavaşlatması, fiyatların son iki ayın en düşük seviyeleri yakınında seyretmesini sağladı. Avrupa gösterge fiyatı, ekim ayı başından bu yana ilk defa megavatsaat başına 80 euronun altına gerilemişti. Bu durum, kışa on yılın en düşük gaz stok seviyeleriyle giren kıta için bir rahatlama yarattı.
 
 Fiyatlar ekim ayındaki megavatsaat başına 100 euro olan dört yıllık zirvesinden gerilemiş olsa da, geçen yılın aynı dönemindeki megavatsaat başına yaklaşık 30 euro seviyesinin hâlâ iki katından fazla bulunuyor. Gaz Altyapısı Avrupa verilerine göre, 9 Aralık itibarıyla Avrupa Birliği genelindeki gaz depolama tesisleri sadece yüzde 59 doluydu. Bu oran, 2025 yılı aralık ayı başında yüzde 70'in üzerindeydi. Güçlü sıvılaştırılmış doğal gaz girişlerine rağmen Avrupa, soğuk hava dalgaları ve düşük rüzgâr enerjisi üretiminin gösterdiği üzere, soğuk bir kış geçirmesi halinde fiyat artışlarına karşı savunmasız kalmaya devam ediyor.
 
