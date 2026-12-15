@@ -80,6 +80,8 @@ jobs:
           KAPI_MOD: ${{ vars.KAPI_MOD }}
           # Önem puanı Gemini Decisions API'den (scripts/haberler/karar.mjs); vars.GEMINI_KARAR=0 ise eski Flash-Lite yoluna döner (boşsa açık).
           GEMINI_KARAR: ${{ vars.GEMINI_KARAR }}
+          # Gölge ölçüm: vars.GEMINI_KARAR_GOLGE=<model> (ör. gemini-decision-2) ise aynı sorular o modele de sorulur, yalnız loga yazılır (boşsa kapalı).
+          GEMINI_KARAR_GOLGE: ${{ vars.GEMINI_KARAR_GOLGE }}
         run: |
           if [ -z "$KAYNAK_ANAHTARI" ]; then echo "::error::KAYNAK_ANAHTARI secret'ı yok; haber beslemeleri okunamaz."; exit 1; fi
           # Merkez bankası PDF duyuruları (BoJ) pdftotext ile okunur (merkez-bankalari.mjs pdfMetni); yoksa başlıkla devam.
