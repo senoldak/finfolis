@@ -1,6 +1,14 @@
 {
-  "guncelleme": "2026-12-15T20:01:05.504Z",
+  "guncelleme": "2026-12-15T21:55:12.946Z",
   "sonNokta": {
+    "tarih": "2026-10-01",
+    "uzunUSD": 1660,
+    "kisaUSD": 6371,
+    "toplamUSD": 8031,
+    "kisaOran": 79.3,
+    "uzunOran": 20.7
+  },
+  "oncekiNokta": {
     "tarih": "2026-09-01",
     "uzunUSD": 1660,
     "kisaUSD": 7315,
@@ -8,16 +16,8 @@
     "kisaOran": 81.5,
     "uzunOran": 18.5
   },
-  "oncekiNokta": {
-    "tarih": "2026-08-01",
-    "uzunUSD": 1622,
-    "kisaUSD": 4109,
-    "toplamUSD": 5731,
-    "kisaOran": 71.7,
-    "uzunOran": 28.3
-  },
-  "aylikDegisimUSD": 3244,
-  "aylikDegisimYuzde": 56.6,
+  "aylikDegisimUSD": -944,
+  "aylikDegisimYuzde": -10.5,
   "tarihselZirve": {
     "tarih": "2015-01-01",
     "toplamUSD": 82431
@@ -26,7 +26,7 @@
     "tarih": "2022-01-01",
     "toplamUSD": 1510
   },
-  "zirvedenFarkYuzde": -89.1,
+  "zirvedenFarkYuzde": -90.3,
   "noktalar": [
     {
       "tarih": "2011-01-01",
@@ -1539,6 +1539,14 @@
       "toplamUSD": 8975,
       "kisaOran": 81.5,
       "uzunOran": 18.5
+    },
+    {
+      "tarih": "2026-10-01",
+      "uzunUSD": 1660,
+      "kisaUSD": 6371,
+      "toplamUSD": 8031,
+      "kisaOran": 79.3,
+      "uzunOran": 20.7
     }
   ]
 }

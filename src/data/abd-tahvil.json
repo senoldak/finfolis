@@ -1,10 +1,10 @@
 {
-  "guncellenme": "2026-12-15T20:01:04.653Z",
-  "sonDonem": "2026-09",
-  "sonEtiket": "Eylül 2026",
-  "sonNetAkimMilyonUsd": 3257,
-  "sonToplamStokMilyonUsd": 8975,
-  "sonTcmbMenkulStokMilyonUsd": 10451,
+  "guncellenme": "2026-12-15T21:55:12.085Z",
+  "sonDonem": "2026-10",
+  "sonEtiket": "Ekim 2026",
+  "sonNetAkimMilyonUsd": -953,
+  "sonToplamStokMilyonUsd": 8031,
+  "sonTcmbMenkulStokMilyonUsd": 9661,
   "son4AyDonem": "Nisan - Ağustos 2026",
   "son4AyTicNetAlimMilyonUsd": 3957,
   "son4AyTicNetAlimMilyarUsd": 3.96,
@@ -854,6 +854,14 @@
       "stok": 8975,
       "tcmbStok": 10451,
       "tcmbAylikFark": 3700
+    },
+    {
+      "donem": "2026-10",
+      "etiket": "Ekim 2026",
+      "netAkim": -953,
+      "stok": 8031,
+      "tcmbStok": 9661,
+      "tcmbAylikFark": -790
     }
   ]
 }
