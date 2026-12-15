@@ -1,8 +1,8 @@
 {
-  "alinma": "2026-12-15T03:55:52.355Z",
+  "alinma": "2026-12-15T06:00:39.380Z",
   "oecdAlinma": {
-    "kei": "2026-12-15T03:55:52.355Z",
-    "fiyat": "2026-12-15T03:55:52.355Z"
+    "kei": "2026-12-15T06:00:39.380Z",
+    "fiyat": "2026-12-15T06:00:39.380Z"
   },
   "referansTarih": "2026-12-10",
   "kaynaklar": [
@@ -76,12 +76,12 @@
   "baslikDonemleri": {
     "gsyhCeyrek": "2026-Q3",
     "gsyhYillik": "2026-Q3",
-    "tufe": "2026-10",
-    "cekirdek": "2026-10",
+    "tufe": "2026-11",
+    "cekirdek": "2026-11",
     "issizlik": "2026-10",
     "faiz": "2026-12",
     "tahvil": "2026-11",
-    "reel": "2026-10"
+    "reel": "2026-11"
   },
   "satirlar": [
     {
@@ -204,11 +204,11 @@
       "grup": "gelismis",
       "gsyhCeyrek": {
         "donem": "2026-Q3",
-        "deger": -0.02
+        "deger": -0.19
       },
       "gsyhYillik": {
         "donem": "2026-Q3",
-        "deger": 1.16
+        "deger": 1.11
       },
       "tufe": {
         "donem": "2026-10",
@@ -295,8 +295,8 @@
         "deger": 0.87
       },
       "issizlik": {
-        "donem": "2026-Q2",
-        "deger": 5.03
+        "donem": "2026-Q3",
+        "deger": 5.33
       },
       "faiz": {
         "deger": 0,
@@ -325,12 +325,12 @@
         "deger": 1.62
       },
       "tufe": {
-        "donem": "2026-10",
-        "deger": 3.09
+        "donem": "2026-11",
+        "deger": 2.36
       },
       "cekirdek": {
-        "donem": "2026-10",
-        "deger": 1.62
+        "donem": "2026-11",
+        "deger": 1.79
       },
       "issizlik": {
         "donem": "2026-11",
@@ -346,8 +346,8 @@
         "deger": 3.72
       },
       "reel": {
-        "deger": -0.59,
-        "tufeDonem": "2026-10"
+        "deger": 0.14,
+        "tufeDonem": "2026-11"
       }
     },
     {
@@ -468,12 +468,12 @@
         "deger": 2.82
       },
       "tufe": {
-        "donem": "2026-10",
-        "deger": 0.91
+        "donem": "2026-11",
+        "deger": 1.87
       },
       "cekirdek": {
-        "donem": "2026-10",
-        "deger": 1.08
+        "donem": "2026-11",
+        "deger": 1.33
       },
       "issizlik": {
         "donem": "2026-10",
@@ -489,8 +489,8 @@
         "deger": 3.03
       },
       "reel": {
-        "deger": 1.09,
-        "tufeDonem": "2026-10"
+        "deger": 0.13,
+        "tufeDonem": "2026-11"
       }
     },
     {
@@ -506,12 +506,12 @@
         "deger": 1.66
       },
       "tufe": {
-        "donem": "2026-10",
+        "donem": "2026-11",
         "deger": 2.39
       },
       "cekirdek": {
-        "donem": "2026-10",
-        "deger": 3.37
+        "donem": "2026-11",
+        "deger": 3.67
       },
       "issizlik": {
         "donem": "2026-10",
@@ -528,7 +528,7 @@
       },
       "reel": {
         "deger": 1.61,
-        "tufeDonem": "2026-10"
+        "tufeDonem": "2026-11"
       }
     },
     {
@@ -537,11 +537,11 @@
       "grup": "gelismis",
       "gsyhCeyrek": {
         "donem": "2026-Q3",
-        "deger": 0.97
+        "deger": 1.06
       },
       "gsyhYillik": {
         "donem": "2026-Q3",
-        "deger": 3.36
+        "deger": 3.45
       },
       "tufe": {
         "donem": "2026-11",
@@ -698,8 +698,8 @@
         "deger": 6.32
       },
       "issizlik": {
-        "donem": "2026-09",
-        "deger": 8.5
+        "donem": "2026-10",
+        "deger": 9.07
       },
       "faiz": {
         "deger": 12.25,
