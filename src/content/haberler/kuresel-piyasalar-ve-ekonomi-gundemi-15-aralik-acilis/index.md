@@ -1,0 +1,36 @@
+---
+title: "Küresel piyasalar ve ekonomi gündemi · 15 Aralık, açılış"
+description: "Küresel piyasalarda ekonomik veriler ve şirket gelişmeleri takip ediliyor. Çin'in kasım ayına ilişkin ekonomik verileri beklentilerin altında kaldı."
+date: 2026-12-15T09:19:55.000Z
+category: "piyasalar"
+tur: "haber"
+uretim: "bot"
+kaynaklar: []
+kaynakIzi: "v1.2upEBME0ed0NzXUW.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"
+rakamlar:
+  - etiket: "Çin Perakende Satışlar"
+    deger: "yüzde 0,5"
+  - etiket: "UK Ücret Artışı"
+    deger: "yüzde 3,4"
+  - etiket: "Pernod Ricard Halka Arz"
+    deger: "1 milyar dolar"
+  - etiket: "UK İşsizlik Oranı"
+    deger: "yüzde 4,7"
+sirada:
+  tarih: "15 Aralık 2026"
+  olay: "G20 liderleri yapay zeka gelişimi tehlikelerini görüşecek."
+why_matters: "Küresel ekonomik veriler ve şirketlerin ticaret kararları, uluslararası piyasalardaki mevcut durumu şekillendiriyor."
+key_points:
+  - "Çin'de perakende satışlar kasım ayında yüzde 0,5 arttı."
+  - "Nvidia, L20, RTX Pro 5000 ve RTX Pro 6000D dahil dört ürünün sevkiyatını askıya aldı."
+  - "Birleşik Krallık'ta işsizlik oranı ekim sonuna kadar olan üç aylık dönemde yüzde 4,7'ye yükseldi."
+cover: kapak.png
+coverAlt: "Çin Perakende Satışlar %0,5"
+coverSitede: false
+---
+
+Çin'de ekonomik veriler kasım ayında beklentilerin altında kaldı. Ulusal İstatistik Bürosu, perakende satışların geçen yılın aynı ayına göre yüzde 0,5 arttığını, sanayi üretiminin ise yüzde 4,6 genişlediğini açıkladı. Beijing yönetimi yıllık büyüme hedefi olan yüzde 4,5 ila yüzde 5 aralığını tutturmaya çalışırken, zayıf iç tüketim ve gayrimenkul sektöründeki kriz ekonomik faaliyetleri baskılamaya devam ediyor. Sabit varlık yatırımlarındaki düşüş de ocak-kasım döneminde derinleşerek yüzde 8,9 oranında geriledi. State news agency bir yetkili Çin ekonomisinin bu yıl yüzde 4,6 civarında büyümesinin beklendiğini belirtti.
+
+Nvidia, ABD'nin ihraç kurallarına uyan yapay zekâ çip sevkiyatlarını askıya aldığını Çinli müşterilerine bildirdi. Konuya yakın iki kaynağa göre bu karar L20, RTX Pro 5000 ve RTX Pro 6000D dahil dört ürünü kapsıyor. Şirket ayrıca aralık ayında planlanan RTX Pro 5500 modelinin küçük ölçekli sevkiyatlarının da iptal edildiğini müşterilerine iletti.
+
+Birleşik Krallık'ta işsizlik oranı ekim sonu itibarıyla üç aylık dönemde yüzde 4,7'ye yükseldi. Aynı dönemde düzenli ücret artışı yıllık bazda yüzde 3,4 olarak gerçekleşti. İngiltere Merkez Bankası daha önce kasım ayında faiz oranlarını yüzde 4 seviyesine yükseltmişti.

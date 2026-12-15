@@ -3176,22 +3176,18 @@
     "alinma": "2026-11-02T13:59:50.416Z"
   },
   "rezerv": {
-    "tarih": "2026-12-11",
-    "netDovizPozisyonu": 22.21,
-    "degisimGunluk": -1.91,
+    "tarih": "2026-12-14",
+    "netDovizPozisyonu": 19.94,
+    "degisimGunluk": -2.27,
     "kalemler": {
-      "disVarliklarUSD": 146.81,
-      "dovizYukumlulukleriUSD": 117.07,
-      "netUluslararasiRezervUSD": 29.74,
+      "disVarliklarUSD": 144.5,
+      "dovizYukumlulukleriUSD": 117.05,
+      "netUluslararasiRezervUSD": 27.45,
       "swapStokuUSD": 0,
-      "hazineDoviziUSD": 7.54,
-      "netPozisyonUSD": 22.21
+      "hazineDoviziUSD": 7.51,
+      "netPozisyonUSD": 19.94
     },
     "gecmis": [
-      {
-        "tarih": "2026-08-07",
-        "deger": 52.23
-      },
       {
         "tarih": "2026-08-10",
         "deger": 54.08
@@ -3547,13 +3543,17 @@
       {
         "tarih": "2026-12-11",
         "deger": 22.21
+      },
+      {
+        "tarih": "2026-12-14",
+        "deger": 19.94
       }
     ],
     "kaynak": {
       "ad": "TCMB Analitik Bilanço (EVDS)",
       "url": "https://evds3.tcmb.gov.tr/"
     },
-    "alinma": "2026-12-14T11:59:16.414Z"
+    "alinma": "2026-12-15T12:07:05.486Z"
   },
   "piyasaFaizleri": {
     "kaynak": {
@@ -102828,23 +102828,23 @@
       }
     ],
     "son": {
-      "tarih": "2026-12-11",
-      "aktif": 11940039680,
-      "disVarlik": 7487922262,
-      "icVarlik": 5221782913,
-      "hazine": 556948664,
-      "bankaKredi": 1307673592,
-      "degerleme": -769665495,
-      "dovizYuk": 5970915929,
-      "mbParasi": 5969123752,
-      "rezervPara": 5066545060,
-      "emisyon": 976649182,
+      "tarih": "2026-12-14",
+      "aktif": 11862636118,
+      "disVarlik": 7372389709,
+      "icVarlik": 5228579996,
+      "hazine": 557685551,
+      "bankaKredi": 1312448212,
+      "degerleme": -738333587,
+      "dovizYuk": 5971825561,
+      "mbParasi": 5890810556,
+      "rezervPara": 4994538012,
+      "emisyon": 964563205,
       "zorunlu": 1030645733,
-      "serbest": 3050682859,
-      "api": 146506148,
-      "kamuMevduat": 756072543
+      "serbest": 2990771317,
+      "api": 171230598,
+      "kamuMevduat": 725041945
     },
-    "alinma": "2026-12-14T11:59:16.414Z"
+    "alinma": "2026-12-15T12:07:05.486Z"
   },
   "faizAyrinti": {
     "kaynak": {
