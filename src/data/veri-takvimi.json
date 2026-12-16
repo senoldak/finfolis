@@ -1,5 +1,5 @@
 {
-  "alinma": "2026-12-16T15:59:05.830Z",
+  "alinma": "2026-12-16T18:00:05.575Z",
   "kaynaklar": [
     {
       "ad": "TÜİK ulusal veri yayımlama takvimi (Resmi İstatistik Portalı)",
@@ -1052,6 +1052,15 @@
       "baslik": "Konut ve İş Yeri Satış İstatistikleri",
       "donem": "Kasım 2026",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Konut-ve-İş-Yeri-Satış-İstatistikleri-Kasım-2026-58349&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2026-12-17",
+      "saat": "13:00",
+      "kurum": "TÜİK",
+      "baslik": "Satınalma Gücü Paritesi",
+      "donem": "2025",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Satınalma-Gücü-Paritesi-2025-62069&dil=1",
       "kaynak": "tuik"
     },
     {
