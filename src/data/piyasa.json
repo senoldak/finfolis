@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-15T21:41:40.239Z",
+  "guncelleme": "2026-12-16T03:41:05.797Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -7,7 +7,7 @@
       "deger": 51.25,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 42.699,
+      "onceki": 42.715,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -17,10 +17,6 @@
       "gecerlilik": "kur",
       "degisim": 0,
       "gecmis": [
-        {
-          "tarih": "2026-09-16",
-          "deger": 48.657
-        },
         {
           "tarih": "2026-09-17",
           "deger": 48.675
@@ -289,7 +285,7 @@
       "deger": 55.0071,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 50.184,
+      "onceki": 50.3008,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -299,10 +295,6 @@
       "gecerlilik": "kur",
       "degisim": -0.2,
       "gecmis": [
-        {
-          "tarih": "2026-09-16",
-          "deger": 56.136
-        },
         {
           "tarih": "2026-09-17",
           "deger": 55.8841
@@ -563,7 +555,7 @@
       "renk": "ochre",
       "simgeDegeri": 2,
       "simgeEtiket": "2 TL",
-      "anlam": "Euronun fiyatı bir yılda yüzde 10 arttı."
+      "anlam": "Euronun fiyatı bir yılda yüzde 9 arttı."
     },
     {
       "id": "yen",
@@ -571,7 +563,7 @@
       "deger": 31.628,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 27.525,
+      "onceki": 27.627,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -581,10 +573,6 @@
       "gecerlilik": "kur",
       "degisim": -0.1,
       "gecmis": [
-        {
-          "tarih": "2026-09-16",
-          "deger": 31.382
-        },
         {
           "tarih": "2026-09-17",
           "deger": 31.264
@@ -894,10 +882,6 @@
       "degisim": 1,
       "gecmis": [
         {
-          "tarih": "2026-09-16",
-          "deger": 13122.5996
-        },
-        {
           "tarih": "2026-09-17",
           "deger": 13509.7998
         },
@@ -1150,7 +1134,7 @@
     {
       "id": "altin",
       "ad": "Ons altın (USD)",
-      "deger": 3731.1001,
+      "deger": 3702.1001,
       "ondalik": 2,
       "simge": "altigen",
       "kaynak": {
@@ -1159,12 +1143,8 @@
       },
       "zaman": "2026-12-15T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 1.1,
+      "degisim": -1,
       "gecmis": [
-        {
-          "tarih": "2026-09-16",
-          "deger": 4387.5
-        },
         {
           "tarih": "2026-09-17",
           "deger": 4399.7002
@@ -1415,7 +1395,11 @@
         },
         {
           "tarih": "2026-12-15",
-          "deger": 3731.1001
+          "deger": 3738.1001
+        },
+        {
+          "tarih": "2026-12-15",
+          "deger": 3702.1001
         }
       ],
       "onEk": "$"
