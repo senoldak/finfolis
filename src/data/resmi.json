@@ -2512,28 +2512,6 @@
     "satirlar": [
       {
         "yil": 2024,
-        "ay": 11,
-        "bolgeler": {
-          "TR": {
-            "endeks": 155.38,
-            "yillik": 29.40784542
-          },
-          "TR10": {
-            "endeks": 145.4,
-            "yillik": 26.25911775
-          },
-          "TR51": {
-            "endeks": 163.84,
-            "yillik": 34.82554312
-          },
-          "TR31": {
-            "endeks": 151.63,
-            "yillik": 26.59041576
-          }
-        }
-      },
-      {
-        "yil": 2024,
         "ay": 12,
         "bolgeler": {
           "TR": {
@@ -3021,25 +2999,47 @@
         "ay": 10,
         "bolgeler": {
           "TR": {
-            "endeks": 240.93,
-            "yillik": 21.14949464
+            "endeks": 240.7,
+            "yillik": 21.0338412
           },
           "TR10": {
-            "endeks": 233.13,
-            "yillik": 24.7551774
+            "endeks": 232.98,
+            "yillik": 24.67490769
           },
           "TR51": {
-            "endeks": 269.18,
-            "yillik": 22.70593062
+            "endeks": 269.09,
+            "yillik": 22.66490404
           },
           "TR31": {
-            "endeks": 229.87,
-            "yillik": 17.9122852
+            "endeks": 229.96,
+            "yillik": 17.95845088
+          }
+        }
+      },
+      {
+        "yil": 2026,
+        "ay": 11,
+        "bolgeler": {
+          "TR": {
+            "endeks": 243.92,
+            "yillik": 19.54518722
+          },
+          "TR10": {
+            "endeks": 237.72,
+            "yillik": 24.25256115
+          },
+          "TR51": {
+            "endeks": 269.62,
+            "yillik": 19.33256617
+          },
+          "TR31": {
+            "endeks": 232.2,
+            "yillik": 16.43183072
           }
         }
       }
     ],
-    "alinma": "2026-11-17T07:56:09.239Z"
+    "alinma": "2026-12-16T07:56:28.266Z"
   },
   "issizlik": {
     "kaynak": {
@@ -7587,130 +7587,156 @@
         "ay": 10,
         "bolgeler": {
           "TR": {
-            "endeks": 343.47,
-            "yillik": 24.49978251,
-            "konutYillik": 21.14949464
+            "endeks": 343.28,
+            "yillik": 24.43091199,
+            "konutYillik": 21.0338412
           },
           "TR10": {
-            "endeks": 334.98,
-            "yillik": 30.96410978,
-            "konutYillik": 24.7551774
+            "endeks": 334.89,
+            "yillik": 30.92892329,
+            "konutYillik": 24.67490769
           },
           "TR51": {
-            "endeks": 376.21,
-            "yillik": 26.62739818,
-            "konutYillik": 22.70593062
+            "endeks": 375.93,
+            "yillik": 26.53315382,
+            "konutYillik": 22.66490404
           },
           "TR31": {
-            "endeks": 332.98,
-            "yillik": 19.98846888,
-            "konutYillik": 17.9122852
+            "endeks": 332.41,
+            "yillik": 19.78307088,
+            "konutYillik": 17.95845088
+          }
+        }
+      },
+      {
+        "yil": 2026,
+        "ay": 11,
+        "bolgeler": {
+          "TR": {
+            "endeks": 350.68,
+            "yillik": 24.90828139,
+            "konutYillik": 19.54518722
+          },
+          "TR10": {
+            "endeks": 347.33,
+            "yillik": 33.516568,
+            "konutYillik": 24.25256115
+          },
+          "TR51": {
+            "endeks": 375.62,
+            "yillik": 23.29963235,
+            "konutYillik": 19.33256617
+          },
+          "TR31": {
+            "endeks": 338.82,
+            "yillik": 20.40939621,
+            "konutYillik": 16.43183072
           }
         }
       }
     ],
     "bolgeTablosu": {
       "yil": 2026,
-      "ay": 10,
+      "ay": 11,
       "bolgeler": [
         {
           "kod": "TR10",
           "ad": "İstanbul",
-          "yillik": 30.96410978
+          "yillik": 33.516568
         },
         {
           "kod": "TR21",
           "ad": "Edirne, Kırklareli, Tekirdağ",
-          "yillik": 17.06180571
+          "yillik": 16.98984641
         },
         {
           "kod": "TR22",
           "ad": "Balıkesir, Çanakkale",
-          "yillik": 17.85851797
+          "yillik": 16.58052655
         },
         {
           "kod": "TR31",
           "ad": "İzmir",
-          "yillik": 19.98846888
+          "yillik": 20.40939621
         },
         {
           "kod": "TR32",
           "ad": "Aydın, Denizli, Muğla",
-          "yillik": 24.23816933
+          "yillik": 22.27735415
         },
         {
           "kod": "TR33",
           "ad": "Afyonkarahisar, Kütahya, Manisa, Uşak",
-          "yillik": 22.13973091
+          "yillik": 19.33551708
         },
         {
           "kod": "TR41",
           "ad": "Bursa, Eskişehir, Bilecik",
-          "yillik": 22.86510591
+          "yillik": 23.40000739
         },
         {
           "kod": "TR42",
           "ad": "Bolu, Kocaeli, Sakarya, Yalova, Düzce",
-          "yillik": 22.04993611
+          "yillik": 21.46809295
         },
         {
           "kod": "TR51",
           "ad": "Ankara",
-          "yillik": 26.62739818
+          "yillik": 23.29963235
         },
         {
           "kod": "TR52",
           "ad": "Konya, Karaman",
-          "yillik": 19.07623253
+          "yillik": 19.29517883
         },
         {
           "kod": "TR61",
           "ad": "Antalya, Burdur, Isparta",
-          "yillik": 25.16088099
+          "yillik": 23.52072991
         },
         {
           "kod": "TR62",
           "ad": "Adana, Mersin",
-          "yillik": 16.22480239
+          "yillik": 18.13211504
         },
         {
           "kod": "TR63",
           "ad": "Hatay, Kahramanmaraş, Osmaniye",
-          "yillik": 22.42244102
+          "yillik": 20.45793556
         },
         {
           "kod": "TR7",
           "ad": "Nevşehir, Niğde, Kırıkkale, Kırşehir, Aksaray, Kayseri, Sivas, Yozgat",
-          "yillik": 27.08646679
+          "yillik": 26.22599201
         },
         {
           "kod": "TR8",
           "ad": "Zonguldak, Karabük, Bartın, Kastamonu, Çankırı, Sinop, Samsun, Tokat, Çorum, Amasya",
-          "yillik": 21.80950273
+          "yillik": 20.81811311
         },
         {
           "kod": "TR9",
           "ad": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",
-          "yillik": 25.94301571
+          "yillik": 25.0569116
         },
         {
           "kod": "TRA",
           "ad": "Erzurum, Erzincan, Bayburt, Ağrı, Kars, Iğdır, Ardahan",
-          "yillik": 22.98963839
+          "yillik": 20.54237486
         },
         {
           "kod": "TRB",
           "ad": "Malatya, Elazığ, Bingöl, Tunceli, Van, Muş, Bitlis, Hakkari",
-          "yillik": 23.90995619
+          "yillik": 24.15177153
         },
         {
           "kod": "TRC",
           "ad": "Gaziantep, Adıyaman, Kilis, Şanlıurfa, Diyarbakır, Mardin, Batman, Şırnak, Siirt",
-          "yillik": 21.32644956
+          "yillik": 27.94897885
         }
       ]
     },
-    "alinma": "2026-11-17T07:56:09.239Z"
+    "alinma": "2026-12-16T07:56:28.266Z"
   },
   "kart": {
     "kaynak": {
@@ -40760,434 +40786,434 @@
       {
         "yil": 2021,
         "ay": 1,
-        "ihracat": 15004011,
-        "ithalat": 18065287,
-        "yatirim": 2519332,
-        "ara": 13774370,
-        "tuketim": 1752417
+        "ihracat": 15003935.219,
+        "ithalat": 18065286.45,
+        "yatirim": 2519346.001,
+        "ara": 13774209.091,
+        "tuketim": 1752563.228
       },
       {
         "yil": 2021,
         "ay": 2,
-        "ihracat": 15952810,
-        "ithalat": 19299649,
-        "yatirim": 2647731,
-        "ara": 14496301,
-        "tuketim": 2112332
+        "ihracat": 15952528.858,
+        "ithalat": 19299664.579,
+        "yatirim": 2647754.77,
+        "ara": 14495994.953,
+        "tuketim": 2112630.762
       },
       {
         "yil": 2021,
         "ay": 3,
-        "ihracat": 18955872,
-        "ithalat": 23621772,
-        "yatirim": 3469480,
-        "ara": 17676915,
-        "tuketim": 2440645
+        "ihracat": 18955706.115,
+        "ithalat": 23621816.532,
+        "yatirim": 3469526.234,
+        "ara": 17676588.792,
+        "tuketim": 2440969.826
       },
       {
         "yil": 2021,
         "ay": 4,
-        "ihracat": 18757122,
-        "ithalat": 21836914,
-        "yatirim": 2870045,
-        "ara": 16599259,
-        "tuketim": 2344709
+        "ihracat": 18756865.083,
+        "ithalat": 21836931.81,
+        "yatirim": 2870045.011,
+        "ara": 16598896.639,
+        "tuketim": 2345089.201
       },
       {
         "yil": 2021,
         "ay": 5,
-        "ihracat": 16468843,
-        "ithalat": 20624350,
-        "yatirim": 2857522,
-        "ara": 15821703,
-        "tuketim": 1920696
+        "ihracat": 16468343.399,
+        "ithalat": 20624373.728,
+        "yatirim": 2857611.741,
+        "ara": 15821406.045,
+        "tuketim": 1920927.27
       },
       {
         "yil": 2021,
         "ay": 6,
-        "ihracat": 19740902,
-        "ithalat": 22610957,
-        "yatirim": 3376315,
-        "ara": 16999627,
-        "tuketim": 2206117
+        "ihracat": 19740427.009,
+        "ithalat": 22610955.419,
+        "yatirim": 3376315.167,
+        "ara": 16998567.187,
+        "tuketim": 2207174.957
       },
       {
         "yil": 2021,
         "ay": 7,
-        "ihracat": 16358547,
-        "ithalat": 20686249,
-        "yatirim": 2671267,
-        "ara": 16096551,
-        "tuketim": 1842961
+        "ihracat": 16357698.212,
+        "ithalat": 20686275.52,
+        "yatirim": 2671267.454,
+        "ara": 16095923.539,
+        "tuketim": 1843613.396
       },
       {
         "yil": 2021,
         "ay": 8,
-        "ihracat": 18861476,
-        "ithalat": 23166487,
-        "yatirim": 2816087,
-        "ara": 18424264,
-        "tuketim": 1898779
+        "ihracat": 18860976.378,
+        "ithalat": 23167833.835,
+        "yatirim": 2816208.107,
+        "ara": 18424267.68,
+        "tuketim": 1900001.783
       },
       {
         "yil": 2021,
         "ay": 9,
-        "ihracat": 20716889,
-        "ithalat": 23320429,
-        "yatirim": 2996055,
-        "ara": 18198844,
-        "tuketim": 2091230
+        "ihracat": 20715563.079,
+        "ithalat": 23322270.407,
+        "yatirim": 2996348.124,
+        "ara": 18198019.266,
+        "tuketim": 2093602.633
       },
       {
         "yil": 2021,
         "ay": 10,
-        "ihracat": 20713741,
-        "ithalat": 22223334,
-        "yatirim": 2667814,
-        "ara": 17638792,
-        "tuketim": 1905953
+        "ihracat": 20713984.277,
+        "ithalat": 22223330.766,
+        "yatirim": 2667814.316,
+        "ara": 17638499.652,
+        "tuketim": 1906242.389
       },
       {
         "yil": 2021,
         "ay": 11,
-        "ihracat": 21458347,
-        "ithalat": 26901852,
-        "yatirim": 3233336,
-        "ara": 21370185,
-        "tuketim": 2268854
+        "ihracat": 21455111.986,
+        "ithalat": 26901992.225,
+        "yatirim": 3234012.875,
+        "ara": 21369469.732,
+        "tuketim": 2269031.722
       },
       {
         "yil": 2021,
         "ay": 12,
-        "ihracat": 22233420,
-        "ithalat": 29065813,
-        "yatirim": 3821458,
-        "ara": 23052579,
-        "tuketim": 2154725
+        "ihracat": 22233318.423,
+        "ithalat": 29064821.761,
+        "yatirim": 3821794.903,
+        "ara": 23050652.503,
+        "tuketim": 2155322.539
       },
       {
         "yil": 2022,
         "ay": 1,
-        "ihracat": 17553745,
-        "ithalat": 27843690,
-        "yatirim": 2775917,
-        "ara": 23349504,
-        "tuketim": 1706348
+        "ihracat": 17553745.067,
+        "ithalat": 27843689.974,
+        "yatirim": 2775917.374,
+        "ara": 23349504.404,
+        "tuketim": 1706348.293
       },
       {
         "yil": 2022,
         "ay": 2,
-        "ihracat": 19904331,
-        "ithalat": 27884541,
-        "yatirim": 2708636,
-        "ara": 23100424,
-        "tuketim": 2063852
+        "ihracat": 19904331.12,
+        "ithalat": 27884541.008,
+        "yatirim": 2708635.72,
+        "ara": 23100424.219,
+        "tuketim": 2063852.031
       },
       {
         "yil": 2022,
         "ay": 3,
-        "ihracat": 22609642,
-        "ithalat": 30876581,
-        "yatirim": 3250598,
-        "ara": 25259073,
-        "tuketim": 2353679
+        "ihracat": 22609642.478,
+        "ithalat": 30876580.616,
+        "yatirim": 3250597.633,
+        "ara": 25259073.148,
+        "tuketim": 2353678.698
       },
       {
         "yil": 2022,
         "ay": 4,
-        "ihracat": 23330991,
-        "ithalat": 29478504,
-        "yatirim": 3196803,
-        "ara": 24061473,
-        "tuketim": 2168213
+        "ihracat": 23330991.125,
+        "ithalat": 29478504.065,
+        "yatirim": 3196802.746,
+        "ara": 24061472.651,
+        "tuketim": 2168213.464
       },
       {
         "yil": 2022,
         "ay": 5,
-        "ihracat": 18931812,
-        "ithalat": 29588390,
-        "yatirim": 3164767,
-        "ara": 24053127,
-        "tuketim": 2348051
+        "ihracat": 18931811.633,
+        "ithalat": 29588390.296,
+        "yatirim": 3164767.018,
+        "ara": 24053126.943,
+        "tuketim": 2348051.337
       },
       {
         "yil": 2022,
         "ay": 6,
-        "ihracat": 23359482,
-        "ithalat": 31595085,
-        "yatirim": 3199736,
-        "ara": 25742418,
-        "tuketim": 2640398
+        "ihracat": 23359482.376,
+        "ithalat": 31595085.166,
+        "yatirim": 3199735.844,
+        "ara": 25742418.32,
+        "tuketim": 2640397.928
       },
       {
         "yil": 2022,
         "ay": 7,
-        "ihracat": 18536548,
-        "ithalat": 29238596,
-        "yatirim": 3311787,
-        "ara": 23548767,
-        "tuketim": 2361179
+        "ihracat": 18536547.531,
+        "ithalat": 29238595.772,
+        "yatirim": 3311787.295,
+        "ara": 23548767.044,
+        "tuketim": 2361178.827
       },
       {
         "yil": 2022,
         "ay": 8,
-        "ihracat": 21275850,
-        "ithalat": 32532085,
-        "yatirim": 3770578,
-        "ara": 25863834,
-        "tuketim": 2868456
+        "ihracat": 21275849.662,
+        "ithalat": 32532085.113,
+        "yatirim": 3770577.861,
+        "ara": 25863833.743,
+        "tuketim": 2868456.293
       },
       {
         "yil": 2022,
         "ay": 9,
-        "ihracat": 22596774,
-        "ithalat": 32203936,
-        "yatirim": 3572149,
-        "ara": 25858231,
-        "tuketim": 2751308
+        "ihracat": 22596774.302,
+        "ithalat": 32203936.312,
+        "yatirim": 3572149.267,
+        "ara": 25858231.098,
+        "tuketim": 2751307.812
       },
       {
         "yil": 2022,
         "ay": 10,
-        "ihracat": 21300785,
-        "ithalat": 29202395,
-        "yatirim": 3361575,
-        "ara": 23170992,
-        "tuketim": 2655189
+        "ihracat": 21300785.132,
+        "ithalat": 29202395.005,
+        "yatirim": 3361574.675,
+        "ara": 23170992.228,
+        "tuketim": 2655189.227
       },
       {
         "yil": 2022,
         "ay": 11,
-        "ihracat": 21871039,
-        "ithalat": 30655219,
-        "yatirim": 3717954,
-        "ara": 23706472,
-        "tuketim": 3195256
+        "ihracat": 21871038.612,
+        "ithalat": 30655219.372,
+        "yatirim": 3717953.854,
+        "ara": 23706472.12,
+        "tuketim": 3195256.35
       },
       {
         "yil": 2022,
         "ay": 12,
-        "ihracat": 22898749,
-        "ithalat": 32611552,
-        "yatirim": 4504595,
-        "ara": 24722392,
-        "tuketim": 3370392
+        "ihracat": 22898748.625,
+        "ithalat": 32611552.064,
+        "yatirim": 4504595.066,
+        "ara": 24722391.768,
+        "tuketim": 3370392.386
       },
       {
         "yil": 2023,
         "ay": 1,
-        "ihracat": 19331709,
-        "ithalat": 33621846,
-        "yatirim": 3701019,
-        "ara": 26974565,
-        "tuketim": 2911144
+        "ihracat": 19331708.505,
+        "ithalat": 33621845.869,
+        "yatirim": 3701019.413,
+        "ara": 26974564.885,
+        "tuketim": 2911144.042
       },
       {
         "yil": 2023,
         "ay": 2,
-        "ihracat": 18565678,
-        "ithalat": 30695902,
-        "yatirim": 3545287,
-        "ara": 23720631,
-        "tuketim": 3392659
+        "ihracat": 18565677.536,
+        "ithalat": 30695901.973,
+        "yatirim": 3545286.539,
+        "ara": 23720630.908,
+        "tuketim": 3392659.429
       },
       {
         "yil": 2023,
         "ay": 3,
-        "ihracat": 23562970,
-        "ithalat": 31938752,
-        "yatirim": 4772886,
-        "ara": 23261270,
-        "tuketim": 3886631
+        "ihracat": 23562969.528,
+        "ithalat": 31938751.767,
+        "yatirim": 4772885.706,
+        "ara": 23261270.481,
+        "tuketim": 3886631.191
       },
       {
         "yil": 2023,
         "ay": 4,
-        "ihracat": 19250045,
-        "ithalat": 27988326,
-        "yatirim": 3893804,
-        "ara": 20461370,
-        "tuketim": 3621345
+        "ihracat": 19250045.119,
+        "ithalat": 27988326.006,
+        "yatirim": 3893804.416,
+        "ara": 20461370.229,
+        "tuketim": 3621345.345
       },
       {
         "yil": 2023,
         "ay": 5,
-        "ihracat": 21633012,
-        "ithalat": 34125638,
-        "yatirim": 4768507,
-        "ara": 25230885,
-        "tuketim": 4108478
+        "ihracat": 21633011.898,
+        "ithalat": 34125637.859,
+        "yatirim": 4768506.961,
+        "ara": 25230885.309,
+        "tuketim": 4108478.256
       },
       {
         "yil": 2023,
         "ay": 6,
-        "ihracat": 20773219,
-        "ithalat": 26071482,
-        "yatirim": 3833780,
-        "ara": 18561318,
-        "tuketim": 3639104
+        "ihracat": 20773219.28,
+        "ithalat": 26071482.426,
+        "yatirim": 3833779.864,
+        "ara": 18561317.684,
+        "tuketim": 3639104.34
       },
       {
         "yil": 2023,
         "ay": 7,
-        "ihracat": 19779817,
-        "ithalat": 32311359,
-        "yatirim": 5138135,
-        "ara": 22447238,
-        "tuketim": 4713295
+        "ihracat": 19779817.067,
+        "ithalat": 32311359.47,
+        "yatirim": 5138135.091,
+        "ara": 22447237.592,
+        "tuketim": 4713294.633
       },
       {
         "yil": 2023,
         "ay": 8,
-        "ihracat": 21556273,
-        "ithalat": 30268059,
-        "yatirim": 4515528,
-        "ara": 21605985,
-        "tuketim": 4132474
+        "ihracat": 21556272.836,
+        "ithalat": 30268058.793,
+        "yatirim": 4515527.601,
+        "ara": 21605984.63,
+        "tuketim": 4132473.716
       },
       {
         "yil": 2023,
         "ay": 9,
-        "ihracat": 22411386,
-        "ithalat": 27506433,
-        "yatirim": 4126568,
-        "ara": 19578842,
-        "tuketim": 3775661
+        "ihracat": 22411385.843,
+        "ithalat": 27506433.202,
+        "yatirim": 4126568.059,
+        "ara": 19578842.171,
+        "tuketim": 3775661.464
       },
       {
         "yil": 2023,
         "ay": 10,
-        "ihracat": 22804541,
-        "ithalat": 29407654,
-        "yatirim": 4625083,
-        "ara": 20041118,
-        "tuketim": 4727765
+        "ihracat": 22804540.823,
+        "ithalat": 29407654.057,
+        "yatirim": 4625082.731,
+        "ara": 20041118.013,
+        "tuketim": 4727764.717
       },
       {
         "yil": 2023,
         "ay": 11,
-        "ihracat": 23000730,
-        "ithalat": 28973697,
-        "yatirim": 4883627,
-        "ara": 19605790,
-        "tuketim": 4464231
+        "ihracat": 23000729.803,
+        "ithalat": 28973696.536,
+        "yatirim": 4883626.929,
+        "ara": 19605789.936,
+        "tuketim": 4464231.31
       },
       {
         "yil": 2023,
         "ay": 12,
-        "ihracat": 22958051,
-        "ithalat": 29057765,
-        "yatirim": 4938063,
-        "ara": 19821943,
-        "tuketim": 4268849
+        "ihracat": 22958050.773,
+        "ithalat": 29057764.81,
+        "yatirim": 4938063.392,
+        "ara": 19821942.551,
+        "tuketim": 4268849.133
       },
       {
         "yil": 2024,
         "ay": 1,
-        "ihracat": 20000625,
-        "ithalat": 26186038,
-        "yatirim": 3675123,
-        "ara": 19159028,
-        "tuketim": 3309133
+        "ihracat": 20000625.079,
+        "ithalat": 26186038.202,
+        "yatirim": 3675122.734,
+        "ara": 19159027.816,
+        "tuketim": 3309133.426
       },
       {
         "yil": 2024,
         "ay": 2,
-        "ihracat": 21091519,
-        "ithalat": 27859429,
-        "yatirim": 4391085,
-        "ara": 19178745,
-        "tuketim": 4275852
+        "ihracat": 21091518.871,
+        "ithalat": 27859429.264,
+        "yatirim": 4391085.475,
+        "ara": 19178745.244,
+        "tuketim": 4275851.701
       },
       {
         "yil": 2024,
         "ay": 3,
-        "ihracat": 22648722,
-        "ithalat": 29951123,
-        "yatirim": 4325415,
-        "ara": 20943994,
-        "tuketim": 4640555
+        "ihracat": 22648722.289,
+        "ithalat": 29951123.232,
+        "yatirim": 4325415.44,
+        "ara": 20943994.108,
+        "tuketim": 4640555.412
       },
       {
         "yil": 2024,
         "ay": 4,
-        "ihracat": 19292521,
-        "ithalat": 29183794,
-        "yatirim": 4013177,
-        "ara": 20293823,
-        "tuketim": 4858427
+        "ihracat": 19292520.563,
+        "ithalat": 29183794.278,
+        "yatirim": 4013176.602,
+        "ara": 20293822.966,
+        "tuketim": 4858427.011
       },
       {
         "yil": 2024,
         "ay": 5,
-        "ihracat": 24180070,
-        "ithalat": 30648252,
-        "yatirim": 4508258,
-        "ara": 21124577,
-        "tuketim": 4932687
+        "ihracat": 24180069.632,
+        "ithalat": 30648252.179,
+        "yatirim": 4508258.306,
+        "ara": 21124577.358,
+        "tuketim": 4932687.478
       },
       {
         "yil": 2024,
         "ay": 6,
-        "ihracat": 19015329,
-        "ithalat": 24904342,
-        "yatirim": 3692434,
-        "ara": 17363577,
-        "tuketim": 3821246
+        "ihracat": 19015328.501,
+        "ithalat": 24904341.921,
+        "yatirim": 3692434.103,
+        "ara": 17363576.86,
+        "tuketim": 3821246.339
       },
       {
         "yil": 2024,
         "ay": 7,
-        "ihracat": 22475505,
-        "ithalat": 29780778,
-        "yatirim": 4722333,
-        "ara": 20449164,
-        "tuketim": 4560758
+        "ihracat": 22475505.181,
+        "ithalat": 29780777.986,
+        "yatirim": 4722332.735,
+        "ara": 20449163.708,
+        "tuketim": 4560758.189
       },
       {
         "yil": 2024,
         "ay": 8,
-        "ihracat": 22000689,
-        "ithalat": 27004525,
-        "yatirim": 4000036,
-        "ara": 18825323,
-        "tuketim": 4165534
+        "ihracat": 22000689.238,
+        "ithalat": 27004524.736,
+        "yatirim": 4000035.604,
+        "ara": 18825322.952,
+        "tuketim": 4165534.052
       },
       {
         "yil": 2024,
         "ay": 9,
-        "ihracat": 21956026,
-        "ithalat": 27117093,
-        "yatirim": 4358456,
-        "ara": 18367307,
-        "tuketim": 4227266
+        "ihracat": 21956025.999,
+        "ithalat": 27117093.006,
+        "yatirim": 4358455.578,
+        "ara": 18367306.564,
+        "tuketim": 4227266.038
       },
       {
         "yil": 2024,
         "ay": 10,
-        "ihracat": 23473313,
-        "ithalat": 29411784,
-        "yatirim": 4197960,
-        "ara": 20064743,
-        "tuketim": 5103255
+        "ihracat": 23473312.787,
+        "ithalat": 29411784.136,
+        "yatirim": 4197959.885,
+        "ara": 20064742.816,
+        "tuketim": 5103254.695
       },
       {
         "yil": 2024,
         "ay": 11,
-        "ihracat": 22236792,
-        "ithalat": 29745132,
-        "yatirim": 4125542,
-        "ara": 20372704,
-        "tuketim": 5154217
+        "ihracat": 22236791.87,
+        "ithalat": 29745131.767,
+        "yatirim": 4125541.761,
+        "ara": 20372704.402,
+        "tuketim": 5154217.231
       },
       {
         "yil": 2024,
         "ay": 12,
-        "ihracat": 23407021,
-        "ithalat": 32217983,
-        "yatirim": 4622741,
-        "ara": 22110217,
-        "tuketim": 5420209
+        "ihracat": 23407021.114,
+        "ithalat": 32217982.695,
+        "yatirim": 4622740.543,
+        "ara": 22110217.235,
+        "tuketim": 5420209.149
       },
       {
         "yil": 2025,
@@ -41388,7 +41414,7 @@
         "tuketim": 4645125.064
       }
     ],
-    "alinma": "2026-11-30T13:59:25.010Z"
+    "alinma": "2026-12-16T07:56:28.266Z"
   },
   "sanayi": {
     "kaynak": {
@@ -155938,13 +155964,21 @@
       {
         "yil": 2026,
         "ay": 10,
-        "yeni": 246.37,
-        "yeniYillik": 21.59814422,
-        "eski": 239.21,
-        "eskiYillik": 21.01482268
+        "yeni": 246.06,
+        "yeniYillik": 21.44514091,
+        "eski": 239.02,
+        "eskiYillik": 20.91870289
+      },
+      {
+        "yil": 2026,
+        "ay": 11,
+        "yeni": 248.86,
+        "yeniYillik": 19.86321164,
+        "eski": 243.13,
+        "eskiYillik": 19.85703722
       }
     ],
-    "alinma": "2026-11-17T07:56:09.239Z"
+    "alinma": "2026-12-16T07:56:28.266Z"
   },
   "krediEgilim": {
     "kaynak": {
@@ -161905,203 +161939,203 @@
           "ad": "Toplam",
           "tur": "toplam",
           "son12": 285641375.42099994,
-          "once12": 270072815.065
+          "once12": 270072815.049
         },
         {
           "ad": "Tarım Ormancılık ve Balıkçılık",
           "tur": "bolum",
           "son12": 10538961.722000001,
-          "once12": 9258363.128000002
+          "once12": 9258363.435000002
         },
         {
           "ad": "Madencilik ve Taş Ocakçılığı",
           "tur": "bolum",
           "son12": 5507287.018,
-          "once12": 4307176.12
+          "once12": 4307175.593
         },
         {
           "ad": "İmalat",
           "tur": "bolum",
           "son12": 267398752.69300002,
-          "once12": 254836558.05200002
+          "once12": 254836557.931
         },
         {
           "ad": "Gıda Ürünlerinin İmalatı",
           "tur": "imalat",
           "son12": 22909276.738,
-          "once12": 22360733.175
+          "once12": 22360733.672000002
         },
         {
           "ad": "İçeceklerin İmalatı",
           "tur": "imalat",
           "son12": 527194.199,
-          "once12": 521137.28500000003
+          "once12": 521137.498
         },
         {
           "ad": "Tütün Ürünleri İmalatı",
           "tur": "imalat",
           "son12": 791886.63,
-          "once12": 786056.1020000001
+          "once12": 786056.3910000001
         },
         {
           "ad": "Tekstil Ürünlerinin İmalatı",
           "tur": "imalat",
           "son12": 12775094.659,
-          "once12": 12927762.460999997
+          "once12": 12927763.200999998
         },
         {
           "ad": "Giyim Eşyalarının İmalatı",
           "tur": "imalat",
           "son12": 16271315.385,
-          "once12": 16898050.667000003
+          "once12": 16898050.116
         },
         {
           "ad": "Deri ve İlgili Ürünlerin İmalatı",
           "tur": "imalat",
           "son12": 1446369.1,
-          "once12": 1596468.445
+          "once12": 1596467.5780000002
         },
         {
           "ad": "Ağaç Ağaç Ürünleri ve Mantar Ürünleri İmalatı (Mobilya Hariç) Saz Saman ve Benzeri Malzemelerden Örülerek Eşya İma.",
           "tur": "imalat",
           "son12": 1785048.0610000002,
-          "once12": 1844694.689
+          "once12": 1844694.9780000001
         },
         {
           "ad": "Kağıt ve Kağıt Ürünlerinin İmalatı",
           "tur": "imalat",
           "son12": 3676130.878,
-          "once12": 3603868.8069999996
+          "once12": 3603868.5919999997
         },
         {
           "ad": "Kayıtlı Medyanın Basılması ve Çoğaltılması",
           "tur": "imalat",
           "son12": 23659.084,
-          "once12": 26659.332999999995
+          "once12": 26658.953999999994
         },
         {
           "ad": "Kok Kömürü ve Rafine Edilmiş Petrol Ürünleri İmalatı",
           "tur": "imalat",
           "son12": 13282580.339,
-          "once12": 13854292.139000002
+          "once12": 13854292.341000002
         },
         {
           "ad": "Kimyasalların ve Kimyasal Ürünlerin İmalatı",
           "tur": "imalat",
           "son12": 20664068.958,
-          "once12": 18414938.534999996
+          "once12": 18414938.96
         },
         {
           "ad": "Temel Eczacılık Ürünlerinin ve Eczacılığa Ait Malzemelerin İmalatı",
           "tur": "imalat",
           "son12": 2527890.0719999997,
-          "once12": 2498626.481
+          "once12": 2498625.975
         },
         {
           "ad": "Kauçuk ve Plastik Ürünlerin İmalatı",
           "tur": "imalat",
           "son12": 12001013.042000001,
-          "once12": 11595470.117
+          "once12": 11595470.276
         },
         {
           "ad": "Diğer Metalik Olmayan Mineral Ürünlerin İmalatı",
           "tur": "imalat",
           "son12": 6687307.013,
-          "once12": 6598919.635
+          "once12": 6598919.596999999
         },
         {
           "ad": "Ana Metal Sanayii",
           "tur": "imalat",
           "son12": 27415791.876,
-          "once12": 23208241.365000002
+          "once12": 23208241.614
         },
         {
           "ad": "Makine ve Teçhizat Hariç Fabrikasyon Metal Ürünleri İmalatı",
           "tur": "imalat",
           "son12": 17807006.7,
-          "once12": 16149360.843999999
+          "once12": 16149360.614000002
         },
         {
           "ad": "Bilgisayarların Elektronik ve Optik Ürünlerin İmalatı",
           "tur": "imalat",
           "son12": 4208972.908,
-          "once12": 3310403.284
+          "once12": 3310402.9609999997
         },
         {
           "ad": "Elektrikli Teçhizat İmalatı",
           "tur": "imalat",
           "son12": 20423034.922000002,
-          "once12": 18860600.151
+          "once12": 18860599.717
         },
         {
           "ad": "Başka Yerde Sınıflandırılmamış Makine ve Teçhizat İmalatı",
           "tur": "imalat",
           "son12": 19049700.273999996,
-          "once12": 18247385.907
+          "once12": 18247385.908
         },
         {
           "ad": "Motorlu Kara Taşıtı Treyler (Römork) ve Yarı Treyler (Yarı Römork) İmalatı",
           "tur": "imalat",
           "son12": 40124177.037,
-          "once12": 38068077.354
+          "once12": 38068076.895
         },
         {
           "ad": "Diğer Ulaşım Araçlarının İmalatı",
           "tur": "imalat",
           "son12": 9266132.009000001,
-          "once12": 7441306.082999999
+          "once12": 7441306.003999999
         },
         {
           "ad": "Mobilya İmalatı",
           "tur": "imalat",
           "son12": 3885846.311,
-          "once12": 4133107.135
+          "once12": 4133106.8499999996
         },
         {
           "ad": "Diğer İmalatlar",
           "tur": "imalat",
           "son12": 9849256.498,
-          "once12": 11890400.058000002
+          "once12": 11890399.239000002
         },
         {
           "ad": "Elektrik Gaz Buhar ve Havalandırma Sistemi Üretim ve Dağıtımı",
           "tur": "bolum",
           "son12": 334052.79,
-          "once12": 401486.68
+          "once12": 401487.237
         },
         {
           "ad": "Su Temini Kanalizasyon Atık Yönetimi ve İyileştirme Faaliyetleri",
           "tur": "bolum",
           "son12": 1630587.2820000001,
-          "once12": 1045497.9839999999
+          "once12": 1045497.5360000001
         },
         {
           "ad": "Ulaştırma ve Depolama",
           "tur": "bolum",
           "son12": 5.757,
-          "once12": 38.528
+          "once12": 39.061
         },
         {
           "ad": "Bilgi ve İletişim",
           "tur": "bolum",
           "son12": 221201.006,
-          "once12": 209068.23500000002
+          "once12": 209069.04200000004
         },
         {
           "ad": "Mesleki Bilimsel ve Teknik Faaliyetler",
           "tur": "bolum",
           "son12": 127.946,
-          "once12": 217.95600000000002
+          "once12": 218.42100000000002
         },
         {
           "ad": "Kültür Sanat Eğlence Dinlence ve Spor",
           "tur": "bolum",
           "son12": 10399.207,
-          "once12": 14406.381999999998
+          "once12": 14406.234
         }
       ]
     },
-    "alinma": "2026-12-10T13:59:20.394Z"
+    "alinma": "2026-12-16T07:56:28.266Z"
   },
   "borcCevirme": {
     "kaynak": {
@@ -167274,7 +167308,7 @@
         "yil": 2002,
         "ceyrek": 1,
         "kredi": 23.95363583,
-        "krediAcigi": -3.1676,
+        "krediAcigi": -3.1675,
         "dsr": 14.5,
         "mb": 24.38322972
       },
@@ -167290,7 +167324,7 @@
         "yil": 2002,
         "ceyrek": 3,
         "kredi": 22.63874799,
-        "krediAcigi": -4.3396,
+        "krediAcigi": -4.3395,
         "dsr": 10.6,
         "mb": 24.12456892
       },
@@ -167322,7 +167356,7 @@
         "yil": 2003,
         "ceyrek": 3,
         "kredi": 19.2033609,
-        "krediAcigi": -6.9326,
+        "krediAcigi": -6.9325,
         "dsr": 7.7,
         "mb": 18.18852659
       },
@@ -167362,7 +167396,7 @@
         "yil": 2004,
         "ceyrek": 4,
         "kredi": 22.04332833,
-        "krediAcigi": -3.5482,
+        "krediAcigi": -3.5481,
         "dsr": 6,
         "mb": 13.50420477
       },
@@ -167418,7 +167452,7 @@
         "yil": 2006,
         "ceyrek": 3,
         "kredi": 35.24293658,
-        "krediAcigi": 7.7097,
+        "krediAcigi": 7.7096,
         "dsr": 8.2,
         "mb": 14.30919144
       },
@@ -167458,7 +167492,7 @@
         "yil": 2007,
         "ceyrek": 4,
         "kredi": 40.38732014,
-        "krediAcigi": 9.5839,
+        "krediAcigi": 9.5838,
         "dsr": 8,
         "mb": 12.51090773
       },
@@ -167522,7 +167556,7 @@
         "yil": 2009,
         "ceyrek": 4,
         "kredi": 48.6511735,
-        "krediAcigi": 10.1273,
+        "krediAcigi": 10.1272,
         "dsr": 7.1,
         "mb": 19.01552897
       },
@@ -167562,14 +167596,14 @@
         "yil": 2011,
         "ceyrek": 1,
         "kredi": 57.17344347,
-        "krediAcigi": 13.1671,
+        "krediAcigi": 13.167,
         "dsr": 7.4,
         "mb": 16.53300602
       },
       {
         "yil": 2011,
         "ceyrek": 2,
-        "kredi": 60.63490722,
+        "kredi": 60.63491192,
         "krediAcigi": 15.2688,
         "dsr": 8.3,
         "mb": 22.73229898
@@ -167577,7 +167611,7 @@
       {
         "yil": 2011,
         "ceyrek": 3,
-        "kredi": 61.53021524,
+        "kredi": 61.53021981,
         "krediAcigi": 14.8074,
         "dsr": 9.6,
         "mb": 24.08720338
@@ -167586,14 +167620,14 @@
         "yil": 2011,
         "ceyrek": 4,
         "kredi": 60.72187728,
-        "krediAcigi": 12.74,
+        "krediAcigi": 12.7399,
         "dsr": 10.2,
         "mb": 18.67129113
       },
       {
         "yil": 2012,
         "ceyrek": 1,
-        "kredi": 60.10747697,
+        "kredi": 60.1074811,
         "krediAcigi": 10.9508,
         "dsr": 10.7,
         "mb": 18.72218805
@@ -167617,7 +167651,7 @@
       {
         "yil": 2012,
         "ceyrek": 4,
-        "kredi": 62.23313717,
+        "kredi": 62.23313325,
         "krediAcigi": 9.601,
         "dsr": 9.5,
         "mb": 17.52859275
@@ -167642,14 +167676,14 @@
         "yil": 2013,
         "ceyrek": 3,
         "kredi": 69.86407284,
-        "krediAcigi": 13.3259,
+        "krediAcigi": 13.3258,
         "dsr": 9.9,
         "mb": 18.77343182
       },
       {
         "yil": 2013,
         "ceyrek": 4,
-        "kredi": 71.13573794,
+        "kredi": 71.13573405,
         "krediAcigi": 13.1723,
         "dsr": 10.2,
         "mb": 18.96535633
@@ -167657,7 +167691,7 @@
       {
         "yil": 2014,
         "ceyrek": 1,
-        "kredi": 70.6247141,
+        "kredi": 70.62472153,
         "krediAcigi": 11.3223,
         "dsr": 11.9,
         "mb": 19.29131841
@@ -167665,7 +167699,7 @@
       {
         "yil": 2014,
         "ceyrek": 2,
-        "kredi": 71.35944059,
+        "kredi": 71.35945159,
         "krediAcigi": 10.7341,
         "dsr": 12,
         "mb": 18.44575219
@@ -167673,7 +167707,7 @@
       {
         "yil": 2014,
         "ceyrek": 3,
-        "kredi": 73.18559404,
+        "kredi": 73.18559038,
         "krediAcigi": 11.1934,
         "dsr": 11.2,
         "mb": 19.21303048
@@ -167681,7 +167715,7 @@
       {
         "yil": 2014,
         "ceyrek": 4,
-        "kredi": 74.2715949,
+        "kredi": 74.2715913,
         "krediAcigi": 10.9109,
         "dsr": 11.4,
         "mb": 18.29835947
@@ -167689,7 +167723,7 @@
       {
         "yil": 2015,
         "ceyrek": 1,
-        "kredi": 76.91689353,
+        "kredi": 76.91690813,
         "krediAcigi": 12.1011,
         "dsr": 12,
         "mb": 19.5731811
@@ -167697,7 +167731,7 @@
       {
         "yil": 2015,
         "ceyrek": 2,
-        "kredi": 79.29268666,
+        "kredi": 79.29270482,
         "krediAcigi": 12.9529,
         "dsr": 12.7,
         "mb": 20.0473679
@@ -167705,7 +167739,7 @@
       {
         "yil": 2015,
         "ceyrek": 3,
-        "kredi": 81.82116458,
+        "kredi": 81.82115374,
         "krediAcigi": 13.8826,
         "dsr": 13.9,
         "mb": 21.85590588
@@ -167713,7 +167747,7 @@
       {
         "yil": 2015,
         "ceyrek": 4,
-        "kredi": 79.3465624,
+        "kredi": 79.34654888,
         "krediAcigi": 10.0111,
         "dsr": 14.2,
         "mb": 19.46224813
@@ -167721,7 +167755,7 @@
       {
         "yil": 2016,
         "ceyrek": 1,
-        "kredi": 78.28551535,
+        "kredi": 78.28552827,
         "krediAcigi": 7.6725,
         "dsr": 14.2,
         "mb": 19.55521902
@@ -167729,23 +167763,23 @@
       {
         "yil": 2016,
         "ceyrek": 2,
-        "kredi": 79.03110507,
-        "krediAcigi": 7.1578,
+        "kredi": 79.03118737,
+        "krediAcigi": 7.1579,
         "dsr": 14.2,
         "mb": 20.18135468
       },
       {
         "yil": 2016,
         "ceyrek": 3,
-        "kredi": 80.19316684,
-        "krediAcigi": 7.0541,
+        "kredi": 80.19311614,
+        "krediAcigi": 7.054,
         "dsr": 13.9,
         "mb": 20.20450848
       },
       {
         "yil": 2016,
         "ceyrek": 4,
-        "kredi": 84.44905778,
+        "kredi": 84.44907386,
         "krediAcigi": 9.8697,
         "dsr": 14.2,
         "mb": 20.19289865
@@ -167753,307 +167787,315 @@
       {
         "yil": 2017,
         "ceyrek": 1,
-        "kredi": 84.51158784,
-        "krediAcigi": 8.5521,
+        "kredi": 84.5116592,
+        "krediAcigi": 8.5522,
         "dsr": 14.4,
         "mb": 20.56887067
       },
       {
         "yil": 2017,
         "ceyrek": 2,
-        "kredi": 84.33397342,
-        "krediAcigi": 7.0666,
+        "kredi": 84.33402104,
+        "krediAcigi": 7.0667,
         "dsr": 14.9,
         "mb": 20.62520569
       },
       {
         "yil": 2017,
         "ceyrek": 3,
-        "kredi": 82.83793093,
-        "krediAcigi": 4.4053,
+        "kredi": 82.83770158,
+        "krediAcigi": 4.4051,
         "dsr": 15.2,
         "mb": 20.14961892
       },
       {
         "yil": 2017,
         "ceyrek": 4,
-        "kredi": 83.566136,
-        "krediAcigi": 3.9854,
+        "kredi": 83.56637811,
+        "krediAcigi": 3.9856,
         "dsr": 15.5,
         "mb": 20.27964742
       },
       {
         "yil": 2018,
         "ceyrek": 1,
-        "kredi": 83.60182261,
-        "krediAcigi": 2.9277,
+        "kredi": 83.60216429,
+        "krediAcigi": 2.928,
         "dsr": 16.3,
         "mb": 20.41208277
       },
       {
         "yil": 2018,
         "ceyrek": 2,
-        "kredi": 85.88483899,
-        "krediAcigi": 4.0477,
+        "kredi": 85.88459428,
+        "krediAcigi": 4.0475,
         "dsr": 17.7,
         "mb": 20.11505107
       },
       {
         "yil": 2018,
         "ceyrek": 3,
-        "kredi": 92.60640421,
-        "krediAcigi": 9.2959,
+        "kredi": 92.60519117,
+        "krediAcigi": 9.2947,
         "dsr": 26.8,
         "mb": 21.86689011
       },
       {
         "yil": 2018,
         "ceyrek": 4,
-        "kredi": 81.54009486,
-        "krediAcigi": -2.5719,
+        "kredi": 81.54065744,
+        "krediAcigi": -2.5713,
         "dsr": 26.4,
         "mb": 18.99973764
       },
       {
         "yil": 2019,
         "ceyrek": 1,
-        "kredi": 82.29051766,
-        "krediAcigi": -2.6161,
+        "kredi": 82.29231517,
+        "krediAcigi": -2.6144,
         "dsr": 21.1,
         "mb": 19.21858957
       },
       {
         "yil": 2019,
         "ceyrek": 2,
-        "kredi": 80.55666152,
-        "krediAcigi": -5.0023,
+        "kredi": 80.55575445,
+        "krediAcigi": -5.0032,
         "dsr": 21.9,
         "mb": 18.93049495
       },
       {
         "yil": 2019,
         "ceyrek": 3,
-        "kredi": 77.75578715,
-        "krediAcigi": -8.2587,
+        "kredi": 77.75258856,
+        "krediAcigi": -8.2618,
         "dsr": 17.4,
         "mb": 17.79712732
       },
       {
         "yil": 2019,
         "ceyrek": 4,
-        "kredi": 78.11432572,
-        "krediAcigi": -8.3378,
+        "kredi": 78.114219,
+        "krediAcigi": -8.3377,
         "dsr": 13.4,
         "mb": 17.89653579
       },
       {
         "yil": 2020,
         "ceyrek": 1,
-        "kredi": 80.55220521,
-        "krediAcigi": -6.4341,
+        "kredi": 80.56109539,
+        "krediAcigi": -6.4256,
         "dsr": 12.2,
         "mb": 19.6523032
       },
       {
         "yil": 2020,
         "ceyrek": 2,
-        "kredi": 88.62243607,
-        "krediAcigi": 0.6994,
+        "kredi": 88.61955922,
+        "krediAcigi": 0.6963,
         "dsr": 12.2,
         "mb": 22.23251661
       },
       {
         "yil": 2020,
         "ceyrek": 3,
-        "kredi": 91.76273886,
-        "krediAcigi": 2.7813,
+        "kredi": 91.75846281,
+        "krediAcigi": 2.7771,
         "dsr": 14.1,
         "mb": 23.4570678
       },
       {
         "yil": 2020,
         "ceyrek": 4,
-        "kredi": 86.60719298,
-        "krediAcigi": -3.0969,
+        "kredi": 86.60873011,
+        "krediAcigi": -3.0953,
         "dsr": 16.8,
         "mb": 24.31596488
       },
       {
         "yil": 2021,
         "ceyrek": 1,
-        "kredi": 86.1373248,
-        "krediAcigi": -4.2193,
+        "kredi": 86.15507282,
+        "krediAcigi": -4.2026,
         "dsr": 18.9,
         "mb": 24.81274587
       },
       {
         "yil": 2021,
         "ceyrek": 2,
-        "kredi": 81.11998538,
-        "krediAcigi": -9.5724,
+        "kredi": 81.12508582,
+        "krediAcigi": -9.5686,
         "dsr": 18.7,
         "mb": 23.59913045
       },
       {
         "yil": 2021,
         "ceyrek": 3,
-        "kredi": 77.1137893,
-        "krediAcigi": -13.6621,
+        "kredi": 77.09029645,
+        "krediAcigi": -13.6855,
         "dsr": 17.5,
         "mb": 26.00464783
       },
       {
         "yil": 2021,
         "ceyrek": 4,
-        "kredi": 85.48483025,
-        "krediAcigi": -5.807,
+        "kredi": 85.49745625,
+        "krediAcigi": -5.795,
         "dsr": 18.8,
         "mb": 33.81528207
       },
       {
         "yil": 2022,
         "ceyrek": 1,
-        "kredi": 82.0223269,
-        "krediAcigi": -9.5587,
+        "kredi": 82.04852051,
+        "krediAcigi": -9.5346,
         "dsr": 20.2,
         "mb": 28.46138397
       },
       {
         "yil": 2022,
         "ceyrek": 2,
-        "kredi": 75.88974219,
-        "krediAcigi": -15.6145,
+        "kredi": 75.89269455,
+        "krediAcigi": -15.6136,
         "dsr": 19.1,
         "mb": 29.1358155
       },
       {
         "yil": 2022,
         "ceyrek": 3,
-        "kredi": 68.69062094,
-        "krediAcigi": -22.3229,
+        "kredi": 68.65309891,
+        "krediAcigi": -22.3604,
         "dsr": 18.7,
         "mb": 25.15419738
       },
       {
         "yil": 2022,
         "ceyrek": 4,
-        "kredi": 63.8352882,
-        "krediAcigi": -26.4143,
+        "kredi": 63.84366279,
+        "krediAcigi": -26.4064,
         "dsr": 13.6,
         "mb": 23.55081649
       },
       {
         "yil": 2023,
         "ceyrek": 1,
-        "kredi": 60.98696846,
-        "krediAcigi": -28.344,
+        "kredi": 60.99449472,
+        "krediAcigi": -28.3373,
         "dsr": 12.1,
         "mb": 21.28424152
       },
       {
         "yil": 2023,
         "ceyrek": 2,
-        "kredi": 64.4145485,
-        "krediAcigi": -24.192,
+        "kredi": 64.42774684,
+        "krediAcigi": -24.1804,
         "dsr": 13.9,
         "mb": 25.04200718
       },
       {
         "yil": 2023,
         "ceyrek": 3,
-        "kredi": 59.43151424,
-        "krediAcigi": -28.1803,
+        "kredi": 59.40059663,
+        "krediAcigi": -28.2111,
         "dsr": 21.9,
         "mb": 26.32763006
       },
       {
         "yil": 2023,
         "ceyrek": 4,
-        "kredi": 56.60477265,
-        "krediAcigi": -29.8688,
+        "kredi": 56.61838344,
+        "krediAcigi": -29.8557,
         "dsr": 29.8,
         "mb": 25.82175965
       },
       {
         "yil": 2024,
         "ceyrek": 1,
-        "kredi": 53.37470584,
-        "krediAcigi": -31.8001,
+        "kredi": 53.34042666,
+        "krediAcigi": -31.833,
         "dsr": 31,
         "mb": 22.9161266
       },
       {
         "yil": 2024,
         "ceyrek": 2,
-        "kredi": 49.62247244,
-        "krediAcigi": -34.0704,
+        "kredi": 49.56741459,
+        "krediAcigi": -34.1211,
         "dsr": 34,
         "mb": 21.81571352
       },
       {
         "yil": 2024,
         "ceyrek": 3,
-        "kredi": 48.5187831,
-        "krediAcigi": -33.6604,
-        "dsr": 31,
+        "kredi": 48.44358275,
+        "krediAcigi": -33.7273,
+        "dsr": 30.9,
         "mb": 20.11087461
       },
       {
         "yil": 2024,
         "ceyrek": 4,
-        "kredi": 46.7990798,
-        "krediAcigi": -33.8034,
+        "kredi": 46.71018111,
+        "krediAcigi": -33.8794,
         "dsr": 28.7,
         "mb": 19.32204922
       },
       {
         "yil": 2025,
         "ceyrek": 1,
-        "kredi": 48.01674224,
-        "krediAcigi": -31.11,
+        "kredi": 47.88133894,
+        "krediAcigi": -31.2254,
         "dsr": 28.7,
         "mb": 19.39049815
       },
       {
         "yil": 2025,
         "ceyrek": 2,
-        "kredi": 48.86368317,
-        "krediAcigi": -28.8665,
-        "dsr": 31.5,
+        "kredi": 48.72296971,
+        "krediAcigi": -28.9801,
+        "dsr": 31.4,
         "mb": 18.48608312
       },
       {
         "yil": 2025,
         "ceyrek": 3,
-        "kredi": 48.81501662,
-        "krediAcigi": -27.548,
-        "dsr": 28.8,
+        "kredi": 48.66754278,
+        "krediAcigi": -27.661,
+        "dsr": 28.7,
         "mb": 20.84621655
       },
       {
         "yil": 2025,
         "ceyrek": 4,
-        "kredi": 49.14278081,
-        "krediAcigi": -25.9034,
-        "dsr": 27,
+        "kredi": 48.98201438,
+        "krediAcigi": -26.022,
+        "dsr": 26.9,
         "mb": 19.72863481
       },
       {
         "yil": 2026,
         "ceyrek": 1,
-        "kredi": 49.08237856,
-        "krediAcigi": -24.6759,
-        "dsr": 25.8,
+        "kredi": 48.87465708,
+        "krediAcigi": -24.8313,
+        "dsr": 25.7,
         "mb": 18.52421816
+      },
+      {
+        "yil": 2026,
+        "ceyrek": 2,
+        "kredi": 48.99694773,
+        "krediAcigi": -23.4506,
+        "dsr": 27.4,
+        "mb": 16.78401458
       }
     ],
     "ulkeler": [
       {
         "ad": "Arjantin",
         "kredi": {
-          "deger": 26.61588268,
+          "deger": 27.72213514,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 19.74636908,
@@ -168064,9 +168106,9 @@
       {
         "ad": "Avusturya",
         "kredi": {
-          "deger": 126.52746872,
+          "deger": 127.15649252,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 50.0463742,
@@ -168077,14 +168119,14 @@
       {
         "ad": "Avustralya",
         "kredi": {
-          "deger": 175.79283326,
+          "deger": 177.79281213,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 20.3,
+          "deger": 20.9,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 12.43807003,
@@ -168095,14 +168137,14 @@
       {
         "ad": "Belçika",
         "kredi": {
-          "deger": 173.38024121,
+          "deger": 174.18594543,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 16.6,
+          "deger": 16.4,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 51.42149631,
@@ -168113,14 +168155,14 @@
       {
         "ad": "Brezilya",
         "kredi": {
-          "deger": 92.52899524,
+          "deger": 92.9083204,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 29.8,
+          "deger": 30.2,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 38.11221264,
@@ -168131,14 +168173,14 @@
       {
         "ad": "Kanada",
         "kredi": {
-          "deger": 218.80977615,
+          "deger": 218.18721337,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 25.5,
+          "deger": 25.3,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 6.94841344,
@@ -168149,14 +168191,14 @@
       {
         "ad": "İsviçre",
         "kredi": {
-          "deger": 257.25087159,
+          "deger": 253.09567789,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 20,
+          "deger": 19.6,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 102.89707224,
@@ -168167,9 +168209,9 @@
       {
         "ad": "Şili",
         "kredi": {
-          "deger": 130.32777714,
+          "deger": 128.59861386,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 15.69151864,
@@ -168180,14 +168222,14 @@
       {
         "ad": "Çin",
         "kredi": {
-          "deger": 204.11207778,
+          "deger": 202.07061449,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 19.1,
+          "deger": 19,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 34.59759097,
@@ -168198,27 +168240,27 @@
       {
         "ad": "Çek Cumhuriyeti",
         "kredi": {
-          "deger": 86.25125481,
+          "deger": 88.63973909,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 9,
+          "deger": 9.2,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         }
       },
       {
         "ad": "Almanya",
         "kredi": {
-          "deger": 134.83526218,
+          "deger": 135.07298252,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 12.2,
+          "deger": 12.1,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 48.13500679,
@@ -168229,14 +168271,14 @@
       {
         "ad": "Danimarka",
         "kredi": {
-          "deger": 219.13017101,
+          "deger": 218.00550194,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 23.1,
+          "deger": 23,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 23.03612604,
@@ -168247,14 +168289,14 @@
       {
         "ad": "İspanya",
         "kredi": {
-          "deger": 119.41015293,
+          "deger": 118.60708548,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 11.7,
+          "deger": 11.8,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 47.04687611,
@@ -168265,14 +168307,14 @@
       {
         "ad": "Finlandiya",
         "kredi": {
-          "deger": 173.39516359,
+          "deger": 175.45799401,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 17.8,
+          "deger": 18.5,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 46.17595183,
@@ -168283,14 +168325,14 @@
       {
         "ad": "Fransa",
         "kredi": {
-          "deger": 214.32920535,
+          "deger": 217.65461505,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 19.9,
+          "deger": 20.3,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 48.14183058,
@@ -168301,22 +168343,22 @@
       {
         "ad": "İngiltere",
         "kredi": {
-          "deger": 128.4363444,
+          "deger": 129.95337056,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 12.9,
+          "deger": 13,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         }
       },
       {
         "ad": "Yunanistan",
         "kredi": {
-          "deger": 96.70441059,
+          "deger": 98.79208255,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 84.92501191,
@@ -168327,27 +168369,27 @@
       {
         "ad": "Hong Kong Çin ÖİB",
         "kredi": {
-          "deger": 338.48460781,
+          "deger": 345.46743925,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 34.3,
+          "deger": 34.8,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         }
       },
       {
         "ad": "Macaristan",
         "kredi": {
-          "deger": 89.5032078,
+          "deger": 87.91014518,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 11.5,
+          "deger": 11.2,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 31.07591044,
@@ -168358,14 +168400,14 @@
       {
         "ad": "Endonezya",
         "kredi": {
-          "deger": 39.80366499,
+          "deger": 50.90443723,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 4.2,
+          "deger": 5.5,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 21.1207862,
@@ -168376,9 +168418,9 @@
       {
         "ad": "İrlanda",
         "kredi": {
-          "deger": 129.26052187,
+          "deger": 131.46170284,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 26.92727789,
@@ -168389,9 +168431,9 @@
       {
         "ad": "İsrail",
         "kredi": {
-          "deger": 116.46634809,
+          "deger": 118.00973816,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 36.04602181,
@@ -168402,14 +168444,14 @@
       {
         "ad": "Hindistan",
         "kredi": {
-          "deger": 105.11723124,
+          "deger": 105.28907919,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
           "deger": 12.5,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 24.63474701,
@@ -168420,14 +168462,14 @@
       {
         "ad": "İtalya",
         "kredi": {
-          "deger": 94.2488382,
+          "deger": 95.12990944,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 9.2,
+          "deger": 9.5,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 46.28088377,
@@ -168438,14 +168480,14 @@
       {
         "ad": "Japonya",
         "kredi": {
-          "deger": 173.7271519,
+          "deger": 173.51215968,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 15.5,
+          "deger": 15.6,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 91.30390022,
@@ -168456,9 +168498,9 @@
       {
         "ad": "Lüksemburg",
         "kredi": {
-          "deger": 454.09729109,
+          "deger": 439.57487153,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 259.46876728,
@@ -168469,14 +168511,14 @@
       {
         "ad": "Meksika",
         "kredi": {
-          "deger": 38.57717237,
+          "deger": 38.27179307,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 5.3,
+          "deger": 5.1,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 13.66446928,
@@ -168487,14 +168529,14 @@
       {
         "ad": "Malezya",
         "kredi": {
-          "deger": 158.94807849,
+          "deger": 156.52233369,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 15.5,
+          "deger": 15.3,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 29.79091644,
@@ -168505,14 +168547,14 @@
       {
         "ad": "Hollanda",
         "kredi": {
-          "deger": 263.42988413,
+          "deger": 263.0134024,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 26.1,
+          "deger": 26.2,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 30.67856863,
@@ -168523,14 +168565,14 @@
       {
         "ad": "Norveç",
         "kredi": {
-          "deger": 224.17076721,
+          "deger": 223.71556305,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 28.3,
+          "deger": 28.4,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 17.42007692,
@@ -168541,9 +168583,9 @@
       {
         "ad": "Yeni Zelanda",
         "kredi": {
-          "deger": 160.48825303,
+          "deger": 159.71903617,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 16.01890526,
@@ -168554,14 +168596,14 @@
       {
         "ad": "Polonya",
         "kredi": {
-          "deger": 57.05743348,
+          "deger": 57.79189556,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 6.3,
+          "deger": 6.2,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 30.45908167,
@@ -168572,14 +168614,14 @@
       {
         "ad": "Portekiz",
         "kredi": {
-          "deger": 128.56960943,
+          "deger": 129.21269905,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
           "deger": 12.2,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 65.48931628,
@@ -168590,22 +168632,22 @@
       {
         "ad": "Rusya",
         "kredi": {
-          "deger": 104.6886912,
+          "deger": 104.65412946,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 20.4,
+          "deger": 20,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         }
       },
       {
         "ad": "Suudi Arabistan",
         "kredi": {
-          "deger": 78.16759593,
+          "deger": 77.74319707,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 39.8489267,
@@ -168616,14 +168658,14 @@
       {
         "ad": "İsveç",
         "kredi": {
-          "deger": 167.8219917,
+          "deger": 167.61041448,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 23.3,
+          "deger": 22.6,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 12.94479136,
@@ -168634,9 +168676,9 @@
       {
         "ad": "Singapur",
         "kredi": {
-          "deger": 236.14816217,
+          "deger": 233.32054838,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 95.09132445,
@@ -168647,14 +168689,14 @@
       {
         "ad": "Tayland",
         "kredi": {
-          "deger": 155.87395186,
+          "deger": 166.34044307,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 13.4,
+          "deger": 14.3,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 55.21460024,
@@ -168665,14 +168707,14 @@
       {
         "ad": "Türkiye",
         "kredi": {
-          "deger": 49.08237856,
+          "deger": 48.99694773,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 25.8,
+          "deger": 27.4,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 16.78401458,
@@ -168683,14 +168725,14 @@
       {
         "ad": "Amerika Birleşik Devletleri",
         "kredi": {
-          "deger": 139.67804446,
+          "deger": 142.47582335,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 13.8,
+          "deger": 14.2,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 20.91806071,
@@ -168701,9 +168743,9 @@
       {
         "ad": "Euro Bölgesi",
         "kredi": {
-          "deger": 153.49485626,
+          "deger": 153.61126439,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 36.77675056,
@@ -168714,14 +168756,14 @@
       {
         "ad": "Güney Afrika",
         "kredi": {
-          "deger": 67.24364864,
+          "deger": 66.04513855,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "dsr": {
-          "deger": 8.3,
+          "deger": 8.1,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 16.0482014,
@@ -168732,9 +168774,9 @@
       {
         "ad": "Güney Kore",
         "dsr": {
-          "deger": 19.3,
+          "deger": 18.6,
           "yil": 2026,
-          "ceyrek": 1
+          "ceyrek": 2
         },
         "mb": {
           "deger": 22.54853958,
@@ -168743,6 +168785,6 @@
         }
       }
     ],
-    "alinma": "2026-12-15T03:53:07.175Z"
+    "alinma": "2026-12-16T07:56:28.266Z"
   }
 }

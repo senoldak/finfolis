@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-16T05:41:19.385Z",
+  "guncelleme": "2026-12-16T07:41:14.799Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -870,16 +870,16 @@
     {
       "id": "bist100",
       "ad": "BIST 100",
-      "deger": 10888.2998,
+      "deger": 10902.8896,
       "ondalik": 2,
       "simge": "fabrika",
       "kaynak": {
         "ad": "Piyasa kapanış verisi",
         "url": "https://finfolis.com/yayin-ilkeleri/#piyasa-verisi"
       },
-      "zaman": "2026-12-14T00:00:00+03:00",
+      "zaman": "2026-12-16T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 1,
+      "degisim": 0.1,
       "gecmis": [
         {
           "tarih": "2026-09-17",
@@ -1128,13 +1128,17 @@
         {
           "tarih": "2026-12-14",
           "deger": 10888.2998
+        },
+        {
+          "tarih": "2026-12-16",
+          "deger": 10902.8896
         }
       ]
     },
     {
       "id": "altin",
       "ad": "Ons altın (USD)",
-      "deger": 3707.6001,
+      "deger": 3705.6001,
       "ondalik": 2,
       "simge": "altigen",
       "kaynak": {
@@ -1143,7 +1147,7 @@
       },
       "zaman": "2026-12-16T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": -0.8,
+      "degisim": -0.9,
       "gecmis": [
         {
           "tarih": "2026-09-17",
@@ -1399,7 +1403,7 @@
         },
         {
           "tarih": "2026-12-16",
-          "deger": 3707.6001
+          "deger": 3705.6001
         }
       ],
       "onEk": "$"

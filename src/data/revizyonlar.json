@@ -1,6 +1,32 @@
 {
   "revizyonlar": [
     {
+      "bolum": "konut",
+      "alan": "bolgeler.TR.yillik",
+      "donem": "2026-10",
+      "eski": 21.1495,
+      "yeni": 21.0338,
+      "fark": -0.1157,
+      "tespit": "2026-12-16T07:56:38.074Z",
+      "kaynak": {
+        "ad": "TCMB, Konut Fiyat Endeksi (EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "kira",
+      "alan": "bolgeler.TR.yillik",
+      "donem": "2026-10",
+      "eski": 24.4998,
+      "yeni": 24.4309,
+      "fark": -0.0689,
+      "tespit": "2026-12-16T07:56:38.074Z",
+      "kaynak": {
+        "ad": "TCMB, Yeni Kiracı Kira Endeksi ve Konut Fiyat Endeksi (EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
       "bolum": "cari",
       "alan": "cari",
       "donem": "2025-10",
