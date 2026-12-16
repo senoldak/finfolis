@@ -1,5 +1,5 @@
 {
-  "alinma": "2026-12-16T19:59:55.910Z",
+  "alinma": "2026-12-16T22:00:06.629Z",
   "kaynaklar": [
     {
       "ad": "TÜİK ulusal veri yayımlama takvimi (Resmi İstatistik Portalı)",
@@ -15,33 +15,6 @@
     }
   ],
   "olaylar": [
-    {
-      "tarih": "2026-11-16",
-      "saat": "10:00",
-      "kurum": "TCMB",
-      "baslik": "Ticari Gayrimenkul Fiyat Endeksi",
-      "donem": "3. Çeyrek 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Reel+Sektor+Istatistikleri/TGFE/",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-11-16",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Motorlu Kara Taşıtları",
-      "donem": "Ekim 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Motorlu-Kara-Taşıtları-Ekim-2026-58049&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-11-16",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Ücretli Çalışan İstatistikleri",
-      "donem": "Eylül 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ücretli-Çalışan-İstatistikleri-Eylül-2026-57962&dil=1",
-      "kaynak": "tuik"
-    },
     {
       "tarih": "2026-11-17",
       "saat": "10:00",
