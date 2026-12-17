@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-17T08:00:45.556Z",
+  "guncelleme": "2026-12-17T11:58:19.722Z",
   "kapiP": 0.1,
   "modeller": {
     "tufe": {
@@ -13,27 +13,27 @@
       "gecti": false,
       "karne": {
         "tum": {
-          "n": 142,
+          "n": 143,
           "ilk": "2015-01",
-          "son": "2026-10",
-          "model": 0.9594,
+          "son": "2026-11",
+          "model": 0.9561,
           "bazlar": {
-            "pka": 1.3924,
-            "ito": 0.9337,
-            "gecenYil": 2.5489
+            "pka": 1.3875,
+            "ito": 0.9304,
+            "gecenYil": 2.5401
           },
-          "kapsama80": 0.7606,
-          "kapsama95": 0.8944
+          "kapsama80": 0.7622,
+          "kapsama95": 0.8951
         },
         "son": {
           "n": 24,
-          "ilk": "2024-11",
-          "son": "2026-10",
-          "model": 0.5551,
+          "ilk": "2024-12",
+          "son": "2026-11",
+          "model": 0.5539,
           "bazlar": {
-            "pka": 0.6045,
-            "ito": 0.5557,
-            "gecenYil": 1.0124
+            "pka": 0.6027,
+            "ito": 0.5293,
+            "gecenYil": 0.9911
           },
           "kapsama80": 0.9583,
           "kapsama95": 0.9583
@@ -41,18 +41,18 @@
         "enIyiBaz": "ito",
         "dm": {
           "pka": {
-            "n": 142,
-            "istatistik": 2.052,
+            "n": 143,
+            "istatistik": 2.0517,
             "p": 0.0201
           },
           "ito": {
-            "n": 142,
-            "istatistik": -0.168,
-            "p": 0.5667
+            "n": 143,
+            "istatistik": -0.1683,
+            "p": 0.5668
           },
           "gecenYil": {
-            "n": 142,
-            "istatistik": 3.53,
+            "n": 143,
+            "istatistik": 3.5292,
             "p": 0.0002
           }
         },
