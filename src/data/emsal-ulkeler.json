@@ -1,8 +1,8 @@
 {
-  "alinma": "2026-12-17T17:26:29.198Z",
+  "alinma": "2026-12-17T18:00:11.124Z",
   "oecdAlinma": {
-    "kei": "2026-12-17T17:26:29.198Z",
-    "fiyat": "2026-12-17T17:26:29.198Z"
+    "kei": "2026-12-17T18:00:11.124Z",
+    "fiyat": "2026-12-17T18:00:11.124Z"
   },
   "referansTarih": "2026-12-15",
   "kaynaklar": [
@@ -897,8 +897,8 @@
         "deger": 4.5
       },
       "tufe": {
-        "donem": "2026-10",
-        "deger": 0.7
+        "donem": "2026-11",
+        "deger": 0.6
       },
       "cekirdek": null,
       "issizlik": null,
@@ -912,8 +912,8 @@
         "deger": 1.65
       },
       "reel": {
-        "deger": 2.3,
-        "tufeDonem": "2026-10"
+        "deger": 2.4,
+        "tufeDonem": "2026-11"
       }
     }
   ]
