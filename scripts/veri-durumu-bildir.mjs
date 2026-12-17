@@ -2,28 +2,84 @@
 // alarm grubuna alarm açılır, sonraki hatasız turda "Düzeldi" gider (saat/src/motor-uc.js POST veri). Betikler iş
 // akışında `|| true` ile çalıştığı için hatalar önceden yalnız loga düşüyordu (enflasyon katkıları 3–26 Kasım 2026).
 //
-// Girdi (iş akışındaki `calistir` işlevi yazar): VERI_BETIKLER (her satır bir betik adı), VERI_HATALAR (betik<TAB>son
-// hata satırı). İşi hiçbir zaman düşürmez.
+// Girdi (iş akışındaki `calistir` işlevi yazar): VERI_BETIKLER (her satır bir betik adı), VERI_HATALAR (klasör; hata
+// veren her betiğin bütün stderr'i <betik>.err dosyasında). Alarm metni stderr'in son satırı değil, `anlamliHata` ile
+// seçilen hata satırıdır: Node'un yakalanmamış hata dökümü "}" ya da "Node.js v22…" ile bittiği için son satır
+// 17 Aralık 2026'da alarmlarda hiçbir şey söylemiyordu. İşi hiçbir zaman düşürmez.
 import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export function veriDurumu(betiklerMetni, hatalarMetni) {
-  const betikler = [...new Set(String(betiklerMetni ?? '').split('\n').map((s) => s.trim()).filter(Boolean))];
-  const hatalar = [];
-  for (const satir of String(hatalarMetni ?? '').split('\n')) {
-    const [betik, ...kalan] = satir.split('\t');
-    if (!betik?.trim() || !betikler.includes(betik.trim()) || hatalar.some((h) => h.betik === betik.trim())) continue;
-    hatalar.push({ betik: betik.trim(), mesaj: kalan.join(' ').trim().slice(0, 300) });
+const AZAMI = 300;
+// Dökümün anlam taşımayan satırları: yığın çerçevesi, Node sürümü, yalnız ayraç ya da işaret, nesne alanı, uyarı.
+const GURULTU = [
+  /^\s*at\s/,
+  /^Node\.js v\d/,
+  /^[\s{}[\]()^,]*$/,
+  /^\s+(\[Symbol\([^)]*\)\]|[\w$]+):\s/,
+  /^\(node:\d+\)/,
+  /^\(Use `node --trace/,
+];
+const KONUM = /^file:\/\/\S+:\d+$/;
+const HATA = /(^|\s)([A-Z]\w*(Error|Exception)|Error|Hata)\b[^:\s(]*:/;
+const NEDEN = /^\s*\[cause\]:\s*/;
+const BASARISIZLIK = /alınamadı|başarısız|hata|fail|error|timeout|ECONN|ENOTFOUND|\b[45]\d\d\b/i;
+
+const sade = (s) => s.replace(/\s*\{$/, '').replace(/\s+/g, ' ').trim();
+
+// stderr'den alarmda gösterilecek tek satır: son üst düzey hata satırı, varsa [cause] satırıyla; nedeni yoksa hemen
+// önündeki başarısızlık satırı eklenir ("Hiçbir yıl listesi alınamadı" ← "Liste alınamadı (2026): fetch failed").
+// Hata satırı yoksa son anlamlı satır; o da yoksa '' (saat 'çıkış kodu 0 değil' yazar).
+export function anlamliHata(stderr) {
+  const satirlar = String(stderr ?? '').split(/\r?\n/);
+  const anlamli = [];
+  for (let i = 0; i < satirlar.length; i++) {
+    const s = satirlar[i];
+    if (KONUM.test(s.trim())) {
+      i++; // konumdan sonraki satır kaynak kodun yankısıdır
+      continue;
+    }
+    if (NEDEN.test(s)) anlamli.push({ s, neden: true });
+    else if (!GURULTU.some((r) => r.test(s))) anlamli.push({ s, ust: !/^\s/.test(s) });
   }
+  let h = -1;
+  for (let i = anlamli.length - 1; i >= 0; i--) {
+    if (anlamli[i].ust && HATA.test(anlamli[i].s)) {
+      h = i;
+      break;
+    }
+  }
+  if (h < 0) return sade(anlamli.at(-1)?.s ?? '').slice(0, AZAMI);
+  let metin = sade(anlamli[h].s);
+  const neden = anlamli.slice(h + 1).find((x) => x.neden);
+  const once = anlamli[h - 1];
+  if (neden) metin += ` — ${sade(neden.s.replace(NEDEN, ''))}`;
+  else if (once && !once.neden && BASARISIZLIK.test(once.s) && sade(once.s) !== metin) metin += ` ← ${sade(once.s)}`;
+  return metin.slice(0, AZAMI);
+}
+
+// hataMetinleri: { betik: stderr } (yalnız hata veren betikler). Listede olmayan betiğin hatası atılır.
+export function veriDurumu(betiklerMetni, hataMetinleri = {}) {
+  const betikler = [...new Set(String(betiklerMetni ?? '').split('\n').map((s) => s.trim()).filter(Boolean))];
+  const hatalar = betikler.filter((b) => Object.hasOwn(hataMetinleri, b)).map((b) => ({ betik: b, mesaj: anlamliHata(hataMetinleri[b]) }));
   return { betikler, hatalar };
 }
 
 async function main() {
   const { MOTOR_URL, MOTOR_ANAHTARI, VERI_BETIKLER, VERI_HATALAR } = process.env;
   if (!MOTOR_URL || !MOTOR_ANAHTARI || !VERI_BETIKLER) return console.log('veri durumu: ayar ya da betik listesi yok, bildirilmedi');
-  const oku = (f) => readFile(f, 'utf8').catch(() => '');
-  const govde = veriDurumu(await oku(VERI_BETIKLER), VERI_HATALAR ? await oku(VERI_HATALAR) : '');
+  const oku = (f) => readFile(f, 'utf8');
+  const betiklerMetni = await oku(VERI_BETIKLER).catch(() => '');
+  const hataMetinleri = {};
+  if (VERI_HATALAR) {
+    for (const b of veriDurumu(betiklerMetni).betikler) {
+      const m = await oku(join(VERI_HATALAR, `${b}.err`)).catch(() => null);
+      if (m !== null) hataMetinleri[b] = m;
+    }
+  }
+  const govde = veriDurumu(betiklerMetni, hataMetinleri);
   if (!govde.betikler.length) return console.log('veri durumu: çalışan betik yok');
+  for (const h of govde.hatalar) console.log(`veri hatası: ${h.betik}: ${h.mesaj}`);
   const r = await fetch(`${MOTOR_URL.replace(/\/$/, '')}/motor/finfolis/veri`, {
     method: 'POST',
     headers: { Authorization: `Bearer ${MOTOR_ANAHTARI}`, 'content-type': 'application/json' },
