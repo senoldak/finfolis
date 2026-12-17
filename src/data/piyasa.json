@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-17T12:38:13.635Z",
+  "guncelleme": "2026-12-17T13:41:04.564Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -870,7 +870,7 @@
     {
       "id": "bist100",
       "ad": "BIST 100",
-      "deger": 10950.79,
+      "deger": 10939.8203,
       "ondalik": 2,
       "simge": "fabrika",
       "kaynak": {
@@ -879,7 +879,7 @@
       },
       "zaman": "2026-12-17T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 2.3,
+      "degisim": 2.2,
       "gecmis": [
         {
           "tarih": "2026-09-18",
@@ -1135,14 +1135,14 @@
         },
         {
           "tarih": "2026-12-17",
-          "deger": 10950.79
+          "deger": 10939.8203
         }
       ]
     },
     {
       "id": "altin",
       "ad": "Ons altın (USD)",
-      "deger": 3702.8,
+      "deger": 3700.3,
       "ondalik": 2,
       "simge": "altigen",
       "kaynak": {
@@ -1151,7 +1151,7 @@
       },
       "zaman": "2026-12-17T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 1.8,
+      "degisim": 1.7,
       "gecmis": [
         {
           "tarih": "2026-09-18",
@@ -1407,7 +1407,7 @@
         },
         {
           "tarih": "2026-12-17",
-          "deger": 3702.8
+          "deger": 3700.3
         }
       ],
       "onEk": "$"
