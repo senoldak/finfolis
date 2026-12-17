@@ -687,17 +687,17 @@ export async function konutSatisAl(simdi, anahtar) {
 // Üretici fiyatları (TÜİK, aylık): formül 0 düzey, 1 bir önceki aya göre, 3 bir yıl öncesinin aynı ayına göre yüzde değişim.
 // Seriler farklı aylarda başlar ve biter; tek satır dizisine zorlanmaz, her dizi kendi alanlarının dolu olduğu aylardan başlar.
 export const UFE_SERILERI = [
-  { kod: 'TP.TUFE1YI.T1', formul: 0, alan: 'endeks', ad: 'Yurt içi üretici fiyat endeksi (2003=100)' },
-  { kod: 'TP.TUFE1YI.T1', formul: 1, alan: 'aylik', ad: 'Yİ-ÜFE, aylık değişim' },
-  { kod: 'TP.TUFE1YI.T1', formul: 3, alan: 'yillik', ad: 'Yİ-ÜFE, yıllık değişim' },
+  { kod: 'TP.YURTICIUFE.BE36', formul: 0, alan: 'endeks', ad: 'Yurt içi üretici fiyat endeksi (2003=100)' },
+  { kod: 'TP.YURTICIUFE.BE36', formul: 1, alan: 'aylik', ad: 'Yİ-ÜFE, aylık değişim' },
+  { kod: 'TP.YURTICIUFE.BE36', formul: 3, alan: 'yillik', ad: 'Yİ-ÜFE, yıllık değişim' },
   { kod: 'TP.TUKFIY2025.GENEL', formul: 3, alan: 'tufeYillik', ad: 'TÜFE, yıllık değişim' },
-  { kod: 'TP.TUFE1YI.T2', formul: 3, alan: 'madencilik', ad: 'Madencilik ve taşocakçılığı' },
-  { kod: 'TP.TUFE1YI.T15', formul: 3, alan: 'imalat', ad: 'İmalat' },
-  { kod: 'TP.TUFE1YI.T118', formul: 3, alan: 'enerji', ad: 'Elektrik, gaz, buhar ve iklimlendirme' },
-  { kod: 'TP.TUFE1YI.T123', formul: 3, alan: 'su', ad: 'Su temini, kanalizasyon, atık yönetimi' },
-  { kod: 'TP.TUFE1YI.T16', formul: 3, alan: 'gida', ad: 'Gıda ürünleri (imalat)' },
-  { kod: 'TP.TUFE1YI.T49', formul: 3, alan: 'petrol', ad: 'Kok ve rafine petrol ürünleri' },
-  { kod: 'TP.TUFE1YI.T73', formul: 3, alan: 'metal', ad: 'Ana metaller' },
+  { kod: 'TP.YURTICIUFE.B', formul: 3, alan: 'madencilik', ad: 'Madencilik ve taşocakçılığı' },
+  { kod: 'TP.YURTICIUFE.C', formul: 3, alan: 'imalat', ad: 'İmalat' },
+  { kod: 'TP.YURTICIUFE.D', formul: 3, alan: 'enerji', ad: 'Elektrik, gaz, buhar ve iklimlendirme' },
+  { kod: 'TP.YURTICIUFE.E', formul: 3, alan: 'su', ad: 'Su temini, kanalizasyon, atık yönetimi' },
+  { kod: 'TP.YURTICIUFE.C10', formul: 3, alan: 'gida', ad: 'Gıda ürünleri (imalat)' },
+  { kod: 'TP.YURTICIUFE.C19', formul: 3, alan: 'petrol', ad: 'Kok ve rafine petrol ürünleri' },
+  { kod: 'TP.YURTICIUFE.C24', formul: 3, alan: 'metal', ad: 'Ana metaller' },
 ];
 export const UFE_HIZMET_SERILERI = [
   { kod: 'TP.HUFEX.HNXK', formul: 1, alan: 'aylik', ad: 'Hizmet ÜFE, aylık değişim' },

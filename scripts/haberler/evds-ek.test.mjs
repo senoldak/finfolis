@@ -274,7 +274,7 @@ const ufeMock =
   async (url) => {
     const u = decodeURIComponent(String(url));
     istekler.push(u);
-    const [bas, n] = u.includes('TUFE1YI')
+    const [bas, n] = u.includes('YURTICIUFE')
       ? [[2005, 1], 261]
       : u.includes('HUFE')
         ? [[2017, 1], 117]
@@ -337,17 +337,17 @@ test('ufeAl: seri istekleri doğru kod ve formüllerle yapılır', async () => {
   globalThis.fetch = ufeMock(istekler);
   await ufeAl(SIMDI, 'x');
   assert.deepEqual(alanlar(istekler[0]), [
-    'TP_TUFE1YI_T1',
-    'TP_TUFE1YI_T1-1',
-    'TP_TUFE1YI_T1-3',
+    'TP_YURTICIUFE_BE36',
+    'TP_YURTICIUFE_BE36-1',
+    'TP_YURTICIUFE_BE36-3',
     'TP_TUKFIY2025_GENEL-3',
-    'TP_TUFE1YI_T2-3',
-    'TP_TUFE1YI_T15-3',
-    'TP_TUFE1YI_T118-3',
-    'TP_TUFE1YI_T123-3',
-    'TP_TUFE1YI_T16-3',
-    'TP_TUFE1YI_T49-3',
-    'TP_TUFE1YI_T73-3',
+    'TP_YURTICIUFE_B-3',
+    'TP_YURTICIUFE_C-3',
+    'TP_YURTICIUFE_D-3',
+    'TP_YURTICIUFE_E-3',
+    'TP_YURTICIUFE_C10-3',
+    'TP_YURTICIUFE_C19-3',
+    'TP_YURTICIUFE_C24-3',
   ]);
   assert.deepEqual(alanlar(istekler[1]), ['TP_HUFEX_HNXK-1', 'TP_HUFEX_HNXK-3']);
   assert.deepEqual(alanlar(istekler[2]), ['TP_TARIMUFE01-3', 'TP_TARIMUFE01-1']);
