@@ -190,3 +190,14 @@ test('guncelle: EVDS serisinin ortasında boşluk varsa bölüm güncellenmez', 
   assert.equal(v.issizlik, undefined);
   assert.ok(v.konut);
 });
+
+test('guncelle: alınamayan bölümler kayıtta, denenenler sayılır (veri alarmı)', async () => {
+  globalThis.fetch = async () => {
+    throw new TypeError('fetch failed');
+  };
+  const kayit = { denenen: 0, hatalar: [] };
+  await guncelle(undefined, SIMDI, { gun: 1, evdsAnahtari: 'deneme-anahtar', kayit });
+  assert.ok(kayit.denenen >= 50);
+  assert.ok(kayit.hatalar.length >= 50 && kayit.hatalar.length <= kayit.denenen);
+  assert.deepEqual(kayit.hatalar.find((h) => h.ad === 'ufe'), { ad: 'ufe', mesaj: 'fetch failed' });
+});

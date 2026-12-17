@@ -89,7 +89,8 @@ jobs:
           node scripts/haberler/hent-haberler.mjs
 
       # Veri sayfaları (/veri/…) için resmi TCMB/TÜİK verisi. Başarısız olursa son bilinen değer tarihiyle kalır;
-      # haber üretimini durdurmaz. Veri değişmediyse dosyaya dokunulmaz, bu yüzden pratikte günde bir değişir.
+      # haber üretimini durdurmaz. Bu dört adım da veri alarmına yazılır (scripts/veri-calistir.sh; resmi-veri ve sektör
+      # karnesi kısmi hataları kendileri yazar). Veri değişmediyse dosyaya dokunulmaz, bu yüzden pratikte günde bir değişir.
       - name: Resmi verileri güncelle
         # Acil durdurma açıksa tur hiçbir şey yazmaz (hent adımı durdu=1 çıktısı verir). Motor turu hata verse de çalışır.
         if: ${{ !cancelled() && steps.hent.outputs.durdu != '1' }}
@@ -98,28 +99,39 @@ jobs:
         env:
           # Konut fiyat endeksi, işsizlik ve piyasa faizleri (TCMB EVDS). Yoksa bu bölümler atlanır, son bilinen değer kalır.
           EVDS_API_KEY: ${{ secrets.EVDS_API_KEY }}
-        run: node scripts/haberler/resmi-veri.mjs --yaz
+          VERI_BETIKLER: ${{ runner.temp }}/veri-betikler.txt
+          VERI_HATALAR: ${{ runner.temp }}/veri-hatalar
+        run: bash scripts/veri-calistir.sh resmi-veri node scripts/haberler/resmi-veri.mjs --yaz
 
       # Resmi verilerdeki revizyonlar: bu turda yazılan resmi.json, HEAD'deki önceki turla karşılaştırılır.
       - name: Veri revizyonlarını izle
         if: ${{ !cancelled() && steps.hent.outputs.durdu != '1' }}
         continue-on-error: true
         timeout-minutes: 2
-        run: node scripts/veri/revizyon.mjs --yaz
+        env:
+          VERI_BETIKLER: ${{ runner.temp }}/veri-betikler.txt
+          VERI_HATALAR: ${{ runner.temp }}/veri-hatalar
+        run: bash scripts/veri-calistir.sh revizyon node scripts/veri/revizyon.mjs --yaz
 
       # BIST sektör ve tematik endeks karnesi (gecikmeli piyasa verisi).
       - name: Sektör karnesini güncelle
         if: ${{ !cancelled() && steps.hent.outputs.durdu != '1' }}
         continue-on-error: true
         timeout-minutes: 5
-        run: node scripts/haberler/sektor-karnesi.mjs --yaz
+        env:
+          VERI_BETIKLER: ${{ runner.temp }}/veri-betikler.txt
+          VERI_HATALAR: ${{ runner.temp }}/veri-hatalar
+        run: bash scripts/veri-calistir.sh sektor-karnesi node scripts/haberler/sektor-karnesi.mjs --yaz
 
       # TÜFE'den arındırılmış reel BİST 30 endeks serisi
       - name: Reel BİST verilerini güncelle
         if: ${{ !cancelled() && steps.hent.outputs.durdu != '1' }}
         continue-on-error: true
         timeout-minutes: 5
-        run: node scripts/haberler/reel-bist-veri.mjs --yaz
+        env:
+          VERI_BETIKLER: ${{ runner.temp }}/veri-betikler.txt
+          VERI_HATALAR: ${{ runner.temp }}/veri-hatalar
+        run: bash scripts/veri-calistir.sh reel-bist-veri node scripts/haberler/reel-bist-veri.mjs --yaz
 
       # TCMB Altın Kazancı (P/L) ve rezerv göstergelerini otomatik güncelle
       - name: TCMB ve makro göstergeleri güncelle

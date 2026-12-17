@@ -8,6 +8,7 @@
 //
 // Kullanım:
 //   node scripts/haberler/sektor-karnesi.mjs [--yaz]
+import { alarmKaydet, ozetle } from '../veri/alarm-kaydi.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { hentJson } from './lib.mjs';
@@ -278,7 +279,8 @@ export function sectorVerisiBirlestir(def, yahooMeta, eskiSektor) {
   };
 }
 
-export async function tumSektorleriGuncelle(eskiVeri = null, simdi = new Date()) {
+// kayit (isteğe bağlı): canlı verisi alınamayan endeksler { ad, mesaj } olarak eklenir (veri alarmı).
+export async function tumSektorleriGuncelle(eskiVeri = null, simdi = new Date(), kayit = { hatalar: [] }) {
   const sonuclar = [];
 
   for (const def of SEKTOR_TANIMLARI) {
@@ -297,6 +299,7 @@ export async function tumSektorleriGuncelle(eskiVeri = null, simdi = new Date())
       sonuclar.push(sectorVerisiBirlestir(def, meta, eski));
     } catch (e) {
       console.warn(`[sektor] ${def.kod} canlı veri alınamadı (${e.message}), eski veya varsayılan değer kullanılıyor.`);
+      kayit.hatalar.push({ ad: def.kod, mesaj: e.message });
       if (eski) {
         sonuclar.push(eski);
       } else {
@@ -323,7 +326,9 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   } catch {}
 
   console.log('BIST Sektör verileri güncelleniyor...');
-  const cikti = await tumSektorleriGuncelle(eski);
+  const kayit = { hatalar: [] };
+  const cikti = await tumSektorleriGuncelle(eski, new Date(), kayit);
+  await alarmKaydet('sektor-karnesi', ozetle(kayit.hatalar, SEKTOR_TANIMLARI.length, 'endeks'));
   console.log(`Tamamlandı: ${cikti.sektorler.length} endeks hazırlandı.`);
 
   const json = JSON.stringify(cikti, null, 2) + '\n';

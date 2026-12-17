@@ -33,6 +33,7 @@
 // dokunulmaz (bot her çalıştığında boş commit oluşmasın).
 //
 // Kullanım: node scripts/haberler/resmi-veri.mjs [--yaz] [--gun 45]
+import { alarmKaydet, ozetle } from '../veri/alarm-kaydi.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { hentMetin } from './lib.mjs';
@@ -317,13 +318,21 @@ function birlestir(eski, yeni, iso) {
   return { ...yeni, alinma: iso };
 }
 
-export async function guncelle(eski, simdi = new Date(), { gun = 14, evdsAnahtari = process.env.EVDS_API_KEY?.replace(/^﻿/, '').trim() } = {}) {
+// kayit (isteğe bağlı): { denenen: 0, hatalar: [] }; denenen her bölüm sayılır, alınamayanlar { ad, mesaj } olarak eklenir
+// (veri alarmı, scripts/veri/alarm-kaydi.mjs).
+export async function guncelle(
+  eski,
+  simdi = new Date(),
+  { gun = 14, evdsAnahtari = process.env.EVDS_API_KEY?.replace(/^﻿/, '').trim(), kayit = { denenen: 0, hatalar: [] } } = {},
+) {
   const iso = simdi.toISOString();
   const dene = async (ad, f) => {
+    kayit.denenen++;
     try {
       return await f();
     } catch (e) {
       console.error(`[resmi] ${ad} alınamadı, son bilinen değer kalıyor: ${e.message}`);
+      kayit.hatalar.push({ ad, mesaj: e.message });
       return null;
     }
   };
@@ -505,7 +514,10 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   } catch {}
   const gi = process.argv.indexOf('--gun');
   const gun = gi > 0 ? Number(process.argv[gi + 1]) || 14 : 14;
-  const veri = await guncelle(eski, new Date(), { gun });
+  const kayit = { denenen: 0, hatalar: [] };
+  const veri = await guncelle(eski, new Date(), { gun, kayit });
+  // Bir bölüm alınamasa da betik 0 ile biter (son bilinen değer kalır); veri alarmı tek adım olarak açılır.
+  await alarmKaydet('resmi-veri', ozetle(kayit.hatalar, kayit.denenen, 'bölüm'));
   const json = JSON.stringify(veri, null, 2) + '\n';
   if (process.argv.includes('--yaz')) {
     if (eski && JSON.stringify(eski, null, 2) + '\n' === json) console.log('Resmi veri değişmedi.');
