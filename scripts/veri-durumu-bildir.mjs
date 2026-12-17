@@ -1,11 +1,11 @@
-// Haber işinin veri betiklerinin (TCMB, OECD, EVDS…) sonucunu mecmua-saat'e bildirir: hata veren betik için Redaksjon
-// alarm grubuna alarm açılır, sonraki hatasız turda "Düzeldi" gider (saat/src/motor-uc.js POST veri). Betikler iş
-// akışında `|| true` ile çalıştığı için hatalar önceden yalnız loga düşüyordu (enflasyon katkıları 3–26 Kasım 2026).
+// Veri adımlarının sonucunu mecmua-saat'e bildirir: hata veren adım için Redaksjon alarm grubuna alarm açılır, sonraki
+// hatasız turda "Düzeldi" gider (saat/src/motor-uc.js POST veri). kifobu ve tidsrost'ta aynı dosya var; site adı ilk
+// argümandır: node scripts/veri-durumu-bildir.mjs <site>.
 //
-// Girdi (iş akışındaki `calistir` işlevi yazar): VERI_BETIKLER (her satır bir betik adı), VERI_HATALAR (klasör; hata
-// veren her betiğin bütün stderr'i <betik>.err dosyasında). Alarm metni stderr'in son satırı değil, `anlamliHata` ile
+// Girdi (scripts/veri-calistir.sh yazar): VERI_BETIKLER (her satır bir adım adı), VERI_HATALAR (klasör; hata veren her
+// adımın bütün stderr'i <ad>.err dosyasında). Alarm metni stderr'in son satırı değil, `anlamliHata` ile
 // seçilen hata satırıdır: Node'un yakalanmamış hata dökümü "}" ya da "Node.js v22…" ile bittiği için son satır
-// 17 Aralık 2026'da alarmlarda hiçbir şey söylemiyordu. İşi hiçbir zaman düşürmez.
+// 17 Aralık 2026'da finfolis alarmlarında hiçbir şey söylemiyordu. İşi hiçbir zaman düşürmez.
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -65,8 +65,9 @@ export function veriDurumu(betiklerMetni, hataMetinleri = {}) {
   return { betikler, hatalar };
 }
 
-async function main() {
+async function main(site) {
   const { MOTOR_URL, MOTOR_ANAHTARI, VERI_BETIKLER, VERI_HATALAR } = process.env;
+  if (!/^[a-z]+$/.test(site ?? '')) return console.log('veri durumu: site adı yok, bildirilmedi');
   if (!MOTOR_URL || !MOTOR_ANAHTARI || !VERI_BETIKLER) return console.log('veri durumu: ayar ya da betik listesi yok, bildirilmedi');
   const oku = (f) => readFile(f, 'utf8');
   const betiklerMetni = await oku(VERI_BETIKLER).catch(() => '');
@@ -80,7 +81,7 @@ async function main() {
   const govde = veriDurumu(betiklerMetni, hataMetinleri);
   if (!govde.betikler.length) return console.log('veri durumu: çalışan betik yok');
   for (const h of govde.hatalar) console.log(`veri hatası: ${h.betik}: ${h.mesaj}`);
-  const r = await fetch(`${MOTOR_URL.replace(/\/$/, '')}/motor/finfolis/veri`, {
+  const r = await fetch(`${MOTOR_URL.replace(/\/$/, '')}/motor/${site}/veri`, {
     method: 'POST',
     headers: { Authorization: `Bearer ${MOTOR_ANAHTARI}`, 'content-type': 'application/json' },
     body: JSON.stringify(govde),
@@ -91,5 +92,5 @@ async function main() {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  main().catch((e) => console.log(`veri durumu bildirilemedi: ${e.message}`));
+  main(process.argv[2]).catch((e) => console.log(`veri durumu bildirilemedi: ${e.message}`));
 }

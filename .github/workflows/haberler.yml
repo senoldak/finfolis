@@ -134,20 +134,13 @@ jobs:
           # Emsal ülkeler: OECD GitHub sunucularına 500 döndüğü için istekler saat Worker'ının aktarıcısından geçer.
           MOTOR_URL: ${{ vars.MOTOR_URL }}
           MOTOR_ANAHTARI: ${{ secrets.MOTOR_ANAHTARI }}
-        # Her betik `calistir` ile çalışır: hata veren betik işi düşürmez ama adı ve bütün stderr'i kaydedilir; sonraki
-        # adım (Veri durumunu saate bildir) anlamlı hata satırını seçip Redaksjon alarm grubuna alarm açar, düzelince
-        # "Düzeldi" gider.
+          VERI_BETIKLER: ${{ runner.temp }}/veri-betikler.txt
+          VERI_HATALAR: ${{ runner.temp }}/veri-hatalar
+        # Her betik `calistir` ile scripts/veri-calistir.sh'tan geçer: adı ve hata çıktısı kaydedilir, sonraki adım (Veri
+        # durumunu saate bildir) Redaksjon alarm grubuna alarm açar, düzelince "Düzeldi" gider. `|| true`: hata veren
+        # betik ötekileri durdurmaz (adımın kabuğu ilk hatada çıkar).
         run: |
-          VB="$RUNNER_TEMP/veri-betikler.txt"; VH="$RUNNER_TEMP/veri-hatalar"; : > "$VB"; rm -rf "$VH"; mkdir -p "$VH"
-          calistir() {
-            local ad err
-            ad=$(basename "$2" .mjs)
-            err="$RUNNER_TEMP/veri-son.err"
-            echo "$ad" >> "$VB"
-            if "$@" 2>"$err"; then cat "$err" >&2; return 0; fi
-            cat "$err" >&2
-            cp "$err" "$VH/$ad.err"
-          }
+          calistir() { bash scripts/veri-calistir.sh "$(basename "$2" .mjs)" "$@" || true; }
           calistir node scripts/tcmb-altin-kazanci.mjs
           calistir node scripts/tcmb-swap-orani.mjs
           calistir node scripts/makro-soklar-uret.mjs
@@ -262,7 +255,7 @@ jobs:
           MOTOR_ANAHTARI: ${{ secrets.MOTOR_ANAHTARI }}
           VERI_BETIKLER: ${{ runner.temp }}/veri-betikler.txt
           VERI_HATALAR: ${{ runner.temp }}/veri-hatalar
-        run: node scripts/veri-durumu-bildir.mjs
+        run: node scripts/veri-durumu-bildir.mjs finfolis
 
       # Katman 0 (Gemini kota planı): bu işin Gemini kullanımını model ve amaç başına mecmua-saat'e bildirir. İşi düşürmez.
       - name: Gemini kullanımını saate bildir
