@@ -1,6 +1,19 @@
 {
   "revizyonlar": [
     {
+      "bolum": "issizlik",
+      "alan": "oran",
+      "donem": "2026-08",
+      "eski": 7.9,
+      "yeni": 7.8,
+      "fark": -0.1,
+      "tespit": "2026-12-17T10:38:58.065Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, TCMB EVDS temel işgücü göstergeleri (mevsimsellikten arındırılmış)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
       "bolum": "konut",
       "alan": "bolgeler.TR.yillik",
       "donem": "2026-10",
