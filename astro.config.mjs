@@ -5,8 +5,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { aramayaAcik } from './src/lib/arama-gorunurluk.mjs';
 import { indekslenir } from './src/lib/uzunluk.mjs';
-import { ARSIV_ESIGI } from './src/lib/arsiv.mjs';
-import { istanbulGunu } from './src/lib/seffaflik.mjs';
+import { haritadanCikanListe } from './src/lib/harita-liste.mjs';
 import { onyuzMaddesiYayinda } from './src/lib/yayinda.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import sozlukBagla from './src/lib/sozluk-bagla.mjs';
@@ -36,8 +35,6 @@ function tarihler() {
   const kisa = new Set();
   const bulten = new Set();
   const ozel = new Set();
-  // Arşiv günü → o gün yayımlanan haber (bülten hariç) sayısı ve en yeni tarih.
-  const gun = new Map();
   let enYeni;
   for (const ad of readdirSync(kok)) {
     let md;
@@ -69,12 +66,8 @@ function tarihler() {
     const govde = md.slice(md.indexOf(on) + on.length).replace(/^\r?\n---/, '');
     if (k && alan('tur') !== 'bulten' && indekslenir(govde) && (!kategori.get(k) || kategori.get(k) < d)) kategori.set(k, d);
     if (!enYeni || enYeni < d) enYeni = d;
-    if (alan('tur') !== 'bulten') {
-      const g = gun.get(istanbulGunu(d)) ?? { sayi: 0, son: d };
-      gun.set(istanbulGunu(d), { sayi: g.sayi + 1, son: g.son < d ? d : g.son });
-    }
   }
-  return { haber, kategori, enYeni, kisa, gun, bulten, ozel };
+  return { haber, kategori, enYeni, kisa, bulten, ozel };
 }
 
 const T = tarihler();
@@ -137,7 +130,6 @@ export default defineConfig({
   integrations: [
     sitemap({
       // 404, yönetim paneli, arama sayfası ve henüz yazısı olmayan (noindex) kategori sayfaları haritaya girmez.
-      // Kategorinin 2. ve sonraki sayfaları (/kategori/<x>/2/) olağan sayfa olarak girer.
       filter: (page) => {
         const yol = new URL(page).pathname;
         // Arama sayfası noindex'tir (sonuçlar tarayıcıda üretilir).
@@ -146,12 +138,11 @@ export default defineConfig({
         if (yol.startsWith('/arsiv/hafta/')) return false;
         // JSON çıktıları (ör. arama verisi) sayfa değildir.
         if (yol.endsWith('.json')) return false;
+        // Sayfalama (/kategori/<x>/2/, /konu/<x>/2/) ve arşiv günleri haritaya girmez (src/lib/harita-liste.mjs).
+        if (haritadanCikanListe(yol)) return false;
         if (V.has(yol) && !V.get(yol)) return false;
         const h = yol.match(/^\/haber\/([^/]+)\/$/);
         if (h && T.kisa.has(decodeURIComponent(h[1]))) return false;
-        // Arşivde az haberli gün (noindex) haritaya girmez; kural src/pages/arsiv/[gun].astro ile ortak.
-        const a = yol.match(/^\/arsiv\/(\d{4}-\d{2}-\d{2})\/$/);
-        if (a && (T.gun.get(a[1])?.sayi ?? 0) < ARSIV_ESIGI) return false;
         const k = yol.match(/^\/kategori\/([^/]+)\/$/);
         return !k || T.kategori.has(k[1]);
       },
@@ -159,10 +150,7 @@ export default defineConfig({
         const yol = new URL(item.url).pathname;
         const h = yol.match(/^\/haber\/([^/]+)\/$/);
         const k = yol.match(/^\/kategori\/([^/]+)\/$/);
-        const a = yol.match(/^\/arsiv\/(\d{4}-\d{2}-\d{2})\/$/);
-        const d = a
-          ? T.gun.get(a[1])?.son
-          : h
+        const d = h
           ? T.haber.get(decodeURIComponent(h[1]))
           : k
             ? T.kategori.get(k[1])

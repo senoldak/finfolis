@@ -4,7 +4,8 @@ import { istanbulGunu } from './seffaflik.mjs';
 import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 
-// Bu sayının altında haberi olan gün sayfası arama motoruna kapalıdır (noindex, follow) ve site haritasına girmez.
+// Bu sayının altında haberi olan gün sayfası arama motoruna kapalıdır (noindex, follow). Gün sayfalarının hiçbiri site
+// haritasına girmez (src/lib/harita-liste.mjs).
 export const ARSIV_ESIGI = 3;
 
 const AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
