@@ -104,7 +104,7 @@ export const KONUT_BOLGELERI = [
   { kod: 'TR51', ad: 'Ankara' },
   { kod: 'TR31', ad: 'İzmir' },
 ];
-export const ISSIZLIK_SERISI = 'TP.TIG08';
+export const ISSIZLIK_SERISI = 'TP.MEA.TOPLAM.TIG08';
 const EVDS_AY = 36;
 export const BEKLENTI_SERILERI = { ay12: 'TP.PKAUO.S01.E.U', ay24: 'TP.PKAUO.S01.F.U' };
 const BEKLENTI_AY = 120;

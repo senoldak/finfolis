@@ -349,7 +349,7 @@ test('ufeAl: seri istekleri doğru kod ve formüllerle yapılır', async () => {
     'TP_TUFE1YI_T49-3',
     'TP_TUFE1YI_T73-3',
   ]);
-  assert.deepEqual(alanlar(istekler[1]), ['TP_HUFE_GK378119440-1', 'TP_HUFE_GK378119440-3']);
+  assert.deepEqual(alanlar(istekler[1]), ['TP_HUFEX_HNXK-1', 'TP_HUFEX_HNXK-3']);
   assert.deepEqual(alanlar(istekler[2]), ['TP_TARIMUFE01-3', 'TP_TARIMUFE01-1']);
   assert.deepEqual(alanlar(istekler[3]), ['TP_TARIMGFE_GK378650484-3', 'TP_TARIMGFE_GK378650484-1']);
 });

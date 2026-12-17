@@ -126,8 +126,8 @@ function evdsYanit(url) {
     }));
     return JSON.stringify({ totalCount: items.length, items });
   }
-  if (u.includes('TP.TIG08')) {
-    const items = aylar([2024, 8], 26).map((a, i) => ({ Tarih: `${a.yil}-${a.ay}`, TP_TIG08: i < 25 ? (8 + i / 10).toFixed(8) : null }));
+  if (u.includes('TP.MEA.TOPLAM.TIG08')) {
+    const items = aylar([2024, 8], 26).map((a, i) => ({ Tarih: `${a.yil}-${a.ay}`, TP_MEA_TOPLAM_TIG08: i < 25 ? (8 + i / 10).toFixed(8) : null }));
     return JSON.stringify({ totalCount: items.length, items });
   }
   return null;
@@ -139,11 +139,11 @@ test('evdsAylik: alan adları seri kodundan ve formülden, boş değer null', as
     baslik = op.headers.key;
     return yanit(evdsYanit(url));
   };
-  const s = await evdsAylik(['TP.TIG08'], [0], SIMDI, 'deneme-anahtar');
+  const s = await evdsAylik(['TP.MEA.TOPLAM.TIG08'], [0], SIMDI, 'deneme-anahtar');
   assert.equal(baslik, 'deneme-anahtar');
   assert.equal(s.length, 26);
-  assert.deepEqual(s[0], { yil: 2024, ay: 8, TP_TIG08: 8 });
-  assert.equal(s.at(-1).TP_TIG08, null);
+  assert.deepEqual(s[0], { yil: 2024, ay: 8, TP_MEA_TOPLAM_TIG08: 8 });
+  assert.equal(s.at(-1).TP_MEA_TOPLAM_TIG08, null);
 });
 
 test('guncelle: anahtar varsa konut ve işsizlik EVDS’den gelir, boş son ay atılır', async () => {
@@ -183,7 +183,7 @@ test('guncelle: EVDS serisinin ortasında boşluk varsa bölüm güncellenmez', 
   globalThis.fetch = async (url, op) => {
     if (!String(url).includes('igmevdsms-dis')) return yedek(url, op);
     const j = JSON.parse(evdsYanit(url));
-    if (j.items[0].TP_TIG08 !== undefined) j.items[10].TP_TIG08 = null;
+    if (j.items[0].TP_MEA_TOPLAM_TIG08 !== undefined) j.items[10].TP_MEA_TOPLAM_TIG08 = null;
     return yanit(JSON.stringify(j));
   };
   const v = await guncelle(undefined, SIMDI, { gun: 1, evdsAnahtari: 'x' });

@@ -700,8 +700,8 @@ export const UFE_SERILERI = [
   { kod: 'TP.TUFE1YI.T73', formul: 3, alan: 'metal', ad: 'Ana metaller' },
 ];
 export const UFE_HIZMET_SERILERI = [
-  { kod: 'TP.HUFE.GK378119440', formul: 1, alan: 'aylik', ad: 'Hizmet ÜFE, aylık değişim' },
-  { kod: 'TP.HUFE.GK378119440', formul: 3, alan: 'yillik', ad: 'Hizmet ÜFE, yıllık değişim' },
+  { kod: 'TP.HUFEX.HNXK', formul: 1, alan: 'aylik', ad: 'Hizmet ÜFE, aylık değişim' },
+  { kod: 'TP.HUFEX.HNXK', formul: 3, alan: 'yillik', ad: 'Hizmet ÜFE, yıllık değişim' },
 ];
 export const UFE_TARIM_SERILERI = [
   { kod: 'TP.TARIMUFE01', formul: 3, alan: 'yillik', ad: 'Tarım ürünleri ÜFE, yıllık değişim' },
