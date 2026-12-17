@@ -1,5 +1,5 @@
 {
-  "alinma": "2026-12-17T20:00:28.140Z",
+  "alinma": "2026-12-17T21:48:42.822Z",
   "kaynaklar": [
     {
       "ad": "TÜİK ulusal veri yayımlama takvimi (Resmi İstatistik Portalı)",
@@ -15,33 +15,6 @@
     }
   ],
   "olaylar": [
-    {
-      "tarih": "2026-11-17",
-      "saat": "10:00",
-      "kurum": "TCMB",
-      "baslik": "Konut Fiyat Endeksi",
-      "donem": "Ekim 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Reel+Sektor+Istatistikleri/Konut+Fiyat+Endeksi/",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-11-17",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Konut ve İş Yeri Satış İstatistikleri",
-      "donem": "Ekim 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Konut-ve-İş-Yeri-Satış-İstatistikleri-Ekim-2026-58348&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-11-17",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Tarım Ürünleri Üretici Fiyat Endeksi",
-      "donem": "Ekim 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tarım-Ürünleri-Üretici-Fiyat-Endeksi-Ekim-2026-57973&dil=1",
-      "kaynak": "tuik"
-    },
     {
       "tarih": "2026-11-18",
       "saat": "10:00",
