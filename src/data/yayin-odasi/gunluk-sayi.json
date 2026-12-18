@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-18T20:21:33.258Z",
+ "guncellendi": "2026-12-18T21:41:20.342Z",
  "gunler": {
   "2026-11-02": {
    "tur": 4,
@@ -812,6 +812,20 @@
    "yayimlanan": 63,
    "bulten": 3,
    "bekleyen": 72
+  },
+  "2026-12-19": {
+   "tur": 1,
+   "gorulen": 179,
+   "degerlendirilen": 16,
+   "elenen": {
+    "tekrar": 1,
+    "kontrol-masasi": 2,
+    "standart:kapi-medya-adi": 1
+   },
+   "yazilan": 9,
+   "yayimlanan": 9,
+   "bulten": 0,
+   "bekleyen": 13
   }
  }
 }
