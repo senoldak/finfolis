@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-18T13:41:27.356Z",
+  "guncelleme": "2026-12-18T15:41:15.426Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -286,7 +286,7 @@
     {
       "id": "euro",
       "ad": "Euro / TL",
-      "deger": 54.9552,
+      "deger": 55.0372,
       "ondalik": 2,
       "simge": "lira",
       "onceki": 50.0799,
@@ -295,7 +295,7 @@
         "ad": "Avrupa Merkez Bankası referans kuru",
         "url": "https://www.frankfurter.dev/"
       },
-      "zaman": "2026-12-17T00:00:00+03:00",
+      "zaman": "2026-12-18T00:00:00+03:00",
       "gecerlilik": "kur",
       "degisim": 0.1,
       "gecmis": [
@@ -558,6 +558,10 @@
         {
           "tarih": "2026-12-17",
           "deger": 54.9552
+        },
+        {
+          "tarih": "2026-12-18",
+          "deger": 55.0372
         }
       ],
       "renk": "ochre",
@@ -568,7 +572,7 @@
     {
       "id": "yen",
       "ad": "100 Japon yeni / TL",
-      "deger": 31.83,
+      "deger": 31.837,
       "ondalik": 2,
       "simge": "lira",
       "onceki": 27.434,
@@ -577,9 +581,9 @@
         "ad": "Avrupa Merkez Bankası referans kuru",
         "url": "https://www.frankfurter.dev/"
       },
-      "zaman": "2026-12-17T00:00:00+03:00",
+      "zaman": "2026-12-18T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 0.6,
+      "degisim": 0,
       "gecmis": [
         {
           "tarih": "2026-09-18",
@@ -840,6 +844,10 @@
         {
           "tarih": "2026-12-17",
           "deger": 31.83
+        },
+        {
+          "tarih": "2026-12-18",
+          "deger": 31.837
         }
       ]
     },
@@ -882,7 +890,7 @@
     {
       "id": "bist100",
       "ad": "BIST 100",
-      "deger": 11004.2002,
+      "deger": 11009.96,
       "ondalik": 2,
       "simge": "fabrika",
       "kaynak": {
@@ -891,7 +899,7 @@
       },
       "zaman": "2026-12-18T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 1,
+      "degisim": 1.1,
       "gecmis": [
         {
           "tarih": "2026-09-21",
@@ -1147,14 +1155,14 @@
         },
         {
           "tarih": "2026-12-18",
-          "deger": 11004.2002
+          "deger": 11009.96
         }
       ]
     },
     {
       "id": "altin",
       "ad": "Ons altın (USD)",
-      "deger": 3663.8,
+      "deger": 3653.2,
       "ondalik": 2,
       "simge": "altigen",
       "kaynak": {
@@ -1163,7 +1171,7 @@
       },
       "zaman": "2026-12-18T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": -1.9,
+      "degisim": -2.2,
       "gecmis": [
         {
           "tarih": "2026-09-21",
@@ -1419,7 +1427,7 @@
         },
         {
           "tarih": "2026-12-18",
-          "deger": 3663.8
+          "deger": 3653.2
         }
       ],
       "onEk": "$"
