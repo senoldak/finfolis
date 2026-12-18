@@ -3176,22 +3176,18 @@
     "alinma": "2026-12-17T10:38:48.438Z"
   },
   "rezerv": {
-    "tarih": "2026-12-16",
-    "netDovizPozisyonu": 23.2,
-    "degisimGunluk": -0.73,
+    "tarih": "2026-12-17",
+    "netDovizPozisyonu": 20.99,
+    "degisimGunluk": -2.21,
     "kalemler": {
-      "disVarliklarUSD": 146.26,
-      "dovizYukumlulukleriUSD": 115.52,
-      "netUluslararasiRezervUSD": 30.74,
+      "disVarliklarUSD": 146.18,
+      "dovizYukumlulukleriUSD": 117.65,
+      "netUluslararasiRezervUSD": 28.53,
       "swapStokuUSD": 0,
-      "hazineDoviziUSD": 7.53,
-      "netPozisyonUSD": 23.2
+      "hazineDoviziUSD": 7.54,
+      "netPozisyonUSD": 20.99
     },
     "gecmis": [
-      {
-        "tarih": "2026-08-12",
-        "deger": 58.43
-      },
       {
         "tarih": "2026-08-13",
         "deger": 57.38
@@ -3547,13 +3543,17 @@
       {
         "tarih": "2026-12-16",
         "deger": 23.2
+      },
+      {
+        "tarih": "2026-12-17",
+        "deger": 20.99
       }
     ],
     "kaynak": {
       "ad": "TCMB Analitik Bilanço (EVDS)",
       "url": "https://evds3.tcmb.gov.tr/"
     },
-    "alinma": "2026-12-17T12:50:58.354Z"
+    "alinma": "2026-12-18T11:57:30.371Z"
   },
   "piyasaFaizleri": {
     "kaynak": {
@@ -102943,40 +102943,40 @@
       },
       {
         "tarih": "2026-12-18",
-        "aktif": 12003375397,
-        "disVarlik": 7483102175,
-        "icVarlik": 5249877165,
-        "hazine": 556579412,
-        "bankaKredi": 1321717926,
-        "degerleme": -729603943,
-        "dovizYuk": 5910525160,
-        "mbParasi": 6092850237,
-        "rezervPara": 5001392525,
-        "emisyon": 960509991,
+        "aktif": 11992703486,
+        "disVarlik": 7482847847,
+        "icVarlik": 5255073302,
+        "hazine": 556455762,
+        "bankaKredi": 1327553654,
+        "degerleme": -745217662,
+        "dovizYuk": 6022292656,
+        "mbParasi": 5970410830,
+        "rezervPara": 4765871429,
+        "emisyon": 960118463,
         "zorunlu": 1030645733,
-        "serbest": 3001971202,
-        "api": 540768718,
-        "kamuMevduat": 550688994
+        "serbest": 2766729328,
+        "api": 683230258,
+        "kamuMevduat": 521309143
       }
     ],
     "son": {
-      "tarih": "2026-12-16",
-      "aktif": 12003375397,
-      "disVarlik": 7483102175,
-      "icVarlik": 5249877165,
-      "hazine": 556579412,
-      "bankaKredi": 1321717926,
-      "degerleme": -729603943,
-      "dovizYuk": 5910525160,
-      "mbParasi": 6092850237,
-      "rezervPara": 5001392525,
-      "emisyon": 960509991,
+      "tarih": "2026-12-17",
+      "aktif": 11992703486,
+      "disVarlik": 7482847847,
+      "icVarlik": 5255073302,
+      "hazine": 556455762,
+      "bankaKredi": 1327553654,
+      "degerleme": -745217662,
+      "dovizYuk": 6022292656,
+      "mbParasi": 5970410830,
+      "rezervPara": 4765871429,
+      "emisyon": 960118463,
       "zorunlu": 1030645733,
-      "serbest": 3001971202,
-      "api": 540768718,
-      "kamuMevduat": 550688994
+      "serbest": 2766729328,
+      "api": 683230258,
+      "kamuMevduat": 521309143
     },
-    "alinma": "2026-12-18T03:50:15.358Z"
+    "alinma": "2026-12-18T11:57:30.371Z"
   },
   "faizAyrinti": {
     "kaynak": {
