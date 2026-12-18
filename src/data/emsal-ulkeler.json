@@ -1,8 +1,8 @@
 {
-  "alinma": "2026-12-18T12:00:21.716Z",
+  "alinma": "2026-12-18T14:02:58.317Z",
   "oecdAlinma": {
-    "kei": "2026-12-18T12:00:21.716Z",
-    "fiyat": "2026-12-18T12:00:21.716Z"
+    "kei": "2026-12-18T14:02:58.317Z",
+    "fiyat": "2026-12-18T14:02:58.317Z"
   },
   "referansTarih": "2026-12-15",
   "kaynaklar": [
@@ -295,8 +295,8 @@
         "deger": 0.87
       },
       "issizlik": {
-        "donem": "2026-Q3",
-        "deger": 5.33
+        "donem": "2026-Q2",
+        "deger": 5.03
       },
       "faiz": {
         "deger": 0,
@@ -325,12 +325,12 @@
         "deger": 1.62
       },
       "tufe": {
-        "donem": "2026-11",
-        "deger": 2.36
+        "donem": "2026-10",
+        "deger": 3.09
       },
       "cekirdek": {
-        "donem": "2026-11",
-        "deger": 1.79
+        "donem": "2026-10",
+        "deger": 1.62
       },
       "issizlik": {
         "donem": "2026-11",
@@ -346,8 +346,8 @@
         "deger": 3.72
       },
       "reel": {
-        "deger": 0.39,
-        "tufeDonem": "2026-11"
+        "deger": -0.34,
+        "tufeDonem": "2026-10"
       }
     },
     {
@@ -506,12 +506,12 @@
         "deger": 1.66
       },
       "tufe": {
-        "donem": "2026-11",
+        "donem": "2026-10",
         "deger": 2.39
       },
       "cekirdek": {
-        "donem": "2026-11",
-        "deger": 3.67
+        "donem": "2026-10",
+        "deger": 3.37
       },
       "issizlik": {
         "donem": "2026-10",
@@ -528,7 +528,7 @@
       },
       "reel": {
         "deger": 1.61,
-        "tufeDonem": "2026-11"
+        "tufeDonem": "2026-10"
       }
     },
     {
@@ -698,8 +698,8 @@
         "deger": 6.27
       },
       "issizlik": {
-        "donem": "2026-10",
-        "deger": 9.07
+        "donem": "2026-09",
+        "deger": 8.5
       },
       "faiz": {
         "deger": 12.25,
@@ -728,8 +728,8 @@
         "deger": 3.64
       },
       "tufe": {
-        "donem": "2026-11",
-        "deger": 3.1
+        "donem": "2026-10",
+        "deger": 3.5
       },
       "cekirdek": {
         "donem": "2025-12",
@@ -749,8 +749,8 @@
         "deger": 6.18
       },
       "reel": {
-        "deger": 0.65,
-        "tufeDonem": "2026-11"
+        "deger": 0.25,
+        "tufeDonem": "2026-10"
       }
     },
     {
@@ -804,8 +804,8 @@
         "deger": 1.25
       },
       "tufe": {
-        "donem": "2026-11",
-        "deger": 5.22
+        "donem": "2026-10",
+        "deger": 5.02
       },
       "cekirdek": null,
       "issizlik": null,
@@ -819,8 +819,8 @@
         "deger": 8.76
       },
       "reel": {
-        "deger": 2.03,
-        "tufeDonem": "2026-11"
+        "deger": 2.23,
+        "tufeDonem": "2026-10"
       }
     },
     {
