@@ -39445,6 +39445,13 @@
         "kalanVade": 240221,
         "orijinalVade": 173075,
         "rezerv": 166069
+      },
+      {
+        "yil": 2026,
+        "ay": 10,
+        "kalanVade": 236332,
+        "orijinalVade": 169596,
+        "rezerv": 158107
       }
     ],
     "ceyrekler": [
@@ -39953,7 +39960,7 @@
         "net": 206731
       }
     ],
-    "alinma": "2026-12-17T09:59:35.806Z"
+    "alinma": "2026-12-18T07:49:10.012Z"
   },
   "disTicaret": {
     "kaynak": {
@@ -51897,7 +51904,7 @@
         "ay": 1,
         "toplam": 102927,
         "toplamYillik": 10.53394618,
-        "arindirilmis": 125926,
+        "arindirilmis": 125962,
         "ilkEl": 29924,
         "ikinciEl": 73003,
         "ipotekli": 17159,
@@ -51908,7 +51915,7 @@
         "ay": 2,
         "toplam": 84396,
         "toplamYillik": -18.40830651,
-        "arindirilmis": 106428,
+        "arindirilmis": 106459,
         "ilkEl": 25348,
         "ikinciEl": 59048,
         "ipotekli": 18329,
@@ -51919,7 +51926,7 @@
         "ay": 3,
         "toplam": 111322,
         "toplamYillik": -23.59400953,
-        "arindirilmis": 108716,
+        "arindirilmis": 108749,
         "ilkEl": 35737,
         "ikinciEl": 75585,
         "ipotekli": 26732,
@@ -51930,7 +51937,7 @@
         "ay": 4,
         "toplam": 92607,
         "toplamYillik": -38.6070285,
-        "arindirilmis": 116504,
+        "arindirilmis": 116519,
         "ilkEl": 31102,
         "ikinciEl": 61505,
         "ipotekli": 22961,
@@ -51941,7 +51948,7 @@
         "ay": 5,
         "toplam": 133287,
         "toplamYillik": 0.65473493,
-        "arindirilmis": 128341,
+        "arindirilmis": 128348,
         "ilkEl": 48810,
         "ikinciEl": 84477,
         "ipotekli": 31033,
@@ -51952,7 +51959,7 @@
         "ay": 6,
         "toplam": 90118,
         "toplamYillik": -44.26288315,
-        "arindirilmis": 112802,
+        "arindirilmis": 112785,
         "ilkEl": 29656,
         "ikinciEl": 60462,
         "ipotekli": 14354,
@@ -51963,7 +51970,7 @@
         "ay": 7,
         "toplam": 117058,
         "toplamYillik": 17.47385746,
-        "arindirilmis": 114029,
+        "arindirilmis": 114001,
         "ilkEl": 35763,
         "ikinciEl": 81295,
         "ipotekli": 15363,
@@ -51974,7 +51981,7 @@
         "ay": 8,
         "toplam": 132124,
         "toplamYillik": 0.31204209,
-        "arindirilmis": 115307,
+        "arindirilmis": 115271,
         "ilkEl": 40713,
         "ikinciEl": 91411,
         "ipotekli": 17486,
@@ -51985,7 +51992,7 @@
         "ay": 9,
         "toplam": 110810,
         "toplamYillik": -10.6587116,
-        "arindirilmis": 105197,
+        "arindirilmis": 105162,
         "ilkEl": 35186,
         "ikinciEl": 75624,
         "ipotekli": 9030,
@@ -51996,7 +52003,7 @@
         "ay": 10,
         "toplam": 106183,
         "toplamYillik": -16.4235846,
-        "arindirilmis": 93874,
+        "arindirilmis": 93849,
         "ilkEl": 37799,
         "ikinciEl": 68384,
         "ipotekli": 6132,
@@ -52007,7 +52014,7 @@
         "ay": 11,
         "toplam": 100579,
         "toplamYillik": -22.93564626,
-        "arindirilmis": 93458,
+        "arindirilmis": 93469,
         "ilkEl": 35047,
         "ikinciEl": 65532,
         "ipotekli": 5668,
@@ -52018,7 +52025,7 @@
         "ay": 12,
         "toplam": 148724,
         "toplamYillik": -34.0829614,
-        "arindirilmis": 97511,
+        "arindirilmis": 97532,
         "ilkEl": 57399,
         "ikinciEl": 91325,
         "ipotekli": 6593,
@@ -52029,7 +52036,7 @@
         "ay": 1,
         "toplam": 84801,
         "toplamYillik": -17.61053951,
-        "arindirilmis": 105046,
+        "arindirilmis": 105062,
         "ilkEl": 27350,
         "ikinciEl": 57451,
         "ipotekli": 6255,
@@ -52040,7 +52047,7 @@
         "ay": 2,
         "toplam": 99558,
         "toplamYillik": 17.96530641,
-        "arindirilmis": 114847,
+        "arindirilmis": 114865,
         "ilkEl": 31549,
         "ikinciEl": 68009,
         "ipotekli": 9387,
@@ -52051,7 +52058,7 @@
         "ay": 3,
         "toplam": 111345,
         "toplamYillik": 0.02066079,
-        "arindirilmis": 124157,
+        "arindirilmis": 124176,
         "ilkEl": 37308,
         "ikinciEl": 74037,
         "ipotekli": 13671,
@@ -52062,7 +52069,7 @@
         "ay": 4,
         "toplam": 80276,
         "toplamYillik": -13.31540812,
-        "arindirilmis": 110892,
+        "arindirilmis": 110894,
         "ilkEl": 26237,
         "ikinciEl": 54039,
         "ipotekli": 7482,
@@ -52073,7 +52080,7 @@
         "ay": 5,
         "toplam": 118926,
         "toplamYillik": -10.77449414,
-        "arindirilmis": 112996,
+        "arindirilmis": 112999,
         "ilkEl": 40024,
         "ikinciEl": 78902,
         "ipotekli": 10828,
@@ -52084,7 +52091,7 @@
         "ay": 6,
         "toplam": 82924,
         "toplamYillik": -7.98286691,
-        "arindirilmis": 116456,
+        "arindirilmis": 116441,
         "ilkEl": 26958,
         "ikinciEl": 55966,
         "ipotekli": 7150,
@@ -52095,7 +52102,7 @@
         "ay": 7,
         "toplam": 132426,
         "toplamYillik": 13.12853457,
-        "arindirilmis": 124533,
+        "arindirilmis": 124508,
         "ilkEl": 43049,
         "ikinciEl": 89377,
         "ipotekli": 11990,
@@ -52106,7 +52113,7 @@
         "ay": 8,
         "toplam": 139411,
         "toplamYillik": 5.51527353,
-        "arindirilmis": 130637,
+        "arindirilmis": 130603,
         "ilkEl": 44080,
         "ikinciEl": 95331,
         "ipotekli": 14117,
@@ -52117,7 +52124,7 @@
         "ay": 9,
         "toplam": 146557,
         "toplamYillik": 32.25972385,
-        "arindirilmis": 137485,
+        "arindirilmis": 137421,
         "ilkEl": 47145,
         "ikinciEl": 99412,
         "ipotekli": 16507,
@@ -52128,7 +52135,7 @@
         "ay": 10,
         "toplam": 171619,
         "toplamYillik": 61.62568396,
-        "arindirilmis": 150251,
+        "arindirilmis": 150149,
         "ilkEl": 60513,
         "ikinciEl": 111106,
         "ipotekli": 21979,
@@ -52139,7 +52146,7 @@
         "ay": 11,
         "toplam": 159805,
         "toplamYillik": 58.88505553,
-        "arindirilmis": 152456,
+        "arindirilmis": 152537,
         "ilkEl": 52168,
         "ikinciEl": 107637,
         "ipotekli": 22789,
@@ -52150,7 +52157,7 @@
         "ay": 12,
         "toplam": 222112,
         "toplamYillik": 49.34509561,
-        "arindirilmis": 140607,
+        "arindirilmis": 140713,
         "ilkEl": 81219,
         "ikinciEl": 140893,
         "ipotekli": 24480,
@@ -52161,7 +52168,7 @@
         "ay": 1,
         "toplam": 117025,
         "toplamYillik": 37.99955189,
-        "arindirilmis": 143815,
+        "arindirilmis": 143878,
         "ilkEl": 34783,
         "ikinciEl": 82242,
         "ipotekli": 17516,
@@ -52172,7 +52179,7 @@
         "ay": 2,
         "toplam": 117586,
         "toplamYillik": 18.10803753,
-        "arindirilmis": 139942,
+        "arindirilmis": 139987,
         "ilkEl": 35695,
         "ikinciEl": 81891,
         "ipotekli": 17593,
@@ -52183,7 +52190,7 @@
         "ay": 3,
         "toplam": 115788,
         "toplamYillik": 3.99030042,
-        "arindirilmis": 138847,
+        "arindirilmis": 138879,
         "ilkEl": 35281,
         "ikinciEl": 80507,
         "ipotekli": 19109,
@@ -52194,7 +52201,7 @@
         "ay": 4,
         "toplam": 123569,
         "toplamYillik": 53.93019084,
-        "arindirilmis": 142209,
+        "arindirilmis": 142210,
         "ilkEl": 36775,
         "ikinciEl": 86794,
         "ipotekli": 18340,
@@ -52205,7 +52212,7 @@
         "ay": 5,
         "toplam": 135664,
         "toplamYillik": 14.0742983,
-        "arindirilmis": 144747,
+        "arindirilmis": 144733,
         "ilkEl": 41860,
         "ikinciEl": 93804,
         "ipotekli": 20325,
@@ -52216,7 +52223,7 @@
         "ay": 6,
         "toplam": 112196,
         "toplamYillik": 35.29979258,
-        "arindirilmis": 142968,
+        "arindirilmis": 142923,
         "ilkEl": 35267,
         "ikinciEl": 76929,
         "ipotekli": 15101,
@@ -52227,7 +52234,7 @@
         "ay": 7,
         "toplam": 148939,
         "toplamYillik": 12.46960567,
-        "arindirilmis": 145625,
+        "arindirilmis": 145556,
         "ilkEl": 46514,
         "ikinciEl": 102425,
         "ipotekli": 19315,
@@ -52238,7 +52245,7 @@
         "ay": 8,
         "toplam": 149440,
         "toplamYillik": 7.19383693,
-        "arindirilmis": 144681,
+        "arindirilmis": 144597,
         "ilkEl": 46459,
         "ikinciEl": 102981,
         "ipotekli": 20646,
@@ -52249,7 +52256,7 @@
         "ay": 9,
         "toplam": 156918,
         "toplamYillik": 7.06960432,
-        "arindirilmis": 140769,
+        "arindirilmis": 140646,
         "ilkEl": 49608,
         "ikinciEl": 107310,
         "ipotekli": 22264,
@@ -52260,7 +52267,7 @@
         "ay": 10,
         "toplam": 170955,
         "toplamYillik": -0.38690355,
-        "arindirilmis": 149657,
+        "arindirilmis": 149493,
         "ilkEl": 57675,
         "ikinciEl": 113280,
         "ipotekli": 24684,
@@ -52271,7 +52278,7 @@
         "ay": 11,
         "toplam": 146989,
         "toplamYillik": -8.0197741,
-        "arindirilmis": 147274,
+        "arindirilmis": 147471,
         "ilkEl": 49174,
         "ikinciEl": 97815,
         "ipotekli": 22523,
@@ -52282,7 +52289,7 @@
         "ay": 12,
         "toplam": 265223,
         "toplamYillik": 19.40957715,
-        "arindirilmis": 152414,
+        "arindirilmis": 152635,
         "ilkEl": 101721,
         "ikinciEl": 163502,
         "ipotekli": 30604,
@@ -52293,7 +52300,7 @@
         "ay": 1,
         "toplam": 111480,
         "toplamYillik": -4.73830378,
-        "arindirilmis": 142666,
+        "arindirilmis": 142793,
         "ilkEl": 34069,
         "ikinciEl": 77411,
         "ipotekli": 20263,
@@ -52304,7 +52311,7 @@
         "ay": 2,
         "toplam": 124549,
         "toplamYillik": 5.92162332,
-        "arindirilmis": 143750,
+        "arindirilmis": 143827,
         "ilkEl": 37785,
         "ikinciEl": 86764,
         "ipotekli": 25035,
@@ -52315,7 +52322,7 @@
         "ay": 3,
         "toplam": 113367,
         "toplamYillik": -2.09089025,
-        "arindirilmis": 132288,
+        "arindirilmis": 132324,
         "ilkEl": 35725,
         "ikinciEl": 77642,
         "ipotekli": 25978,
@@ -52326,7 +52333,7 @@
         "ay": 4,
         "toplam": 126808,
         "toplamYillik": 2.62120758,
-        "arindirilmis": 134006,
+        "arindirilmis": 133995,
         "ilkEl": 40306,
         "ikinciEl": 86502,
         "ipotekli": 25771,
@@ -52337,7 +52344,7 @@
         "ay": 5,
         "toplam": 93333,
         "toplamYillik": -31.20282463,
-        "arindirilmis": 131062,
+        "arindirilmis": 131008,
         "ilkEl": 30196,
         "ikinciEl": 63137,
         "ipotekli": 19754,
@@ -52348,7 +52355,7 @@
         "ay": 6,
         "toplam": 129979,
         "toplamYillik": 15.84994117,
-        "arindirilmis": 132010,
+        "arindirilmis": 131915,
         "ilkEl": 43406,
         "ikinciEl": 86573,
         "ipotekli": 25993,
@@ -52359,7 +52366,7 @@
         "ay": 7,
         "toplam": 123603,
         "toplamYillik": -17.01099108,
-        "arindirilmis": 124495,
+        "arindirilmis": 124364,
         "ilkEl": 42529,
         "ikinciEl": 81074,
         "ipotekli": 23888,
@@ -52370,7 +52377,7 @@
         "ay": 8,
         "toplam": 127410,
         "toplamYillik": -14.74170236,
-        "arindirilmis": 126039,
+        "arindirilmis": 125875,
         "ilkEl": 44378,
         "ikinciEl": 83032,
         "ipotekli": 22131,
@@ -52381,7 +52388,7 @@
         "ay": 9,
         "toplam": 142390,
         "toplamYillik": -9.25833875,
-        "arindirilmis": 128503,
+        "arindirilmis": 128283,
         "ilkEl": 51519,
         "ikinciEl": 90871,
         "ipotekli": 23397,
@@ -52392,506 +52399,517 @@
         "ay": 10,
         "toplam": 131072,
         "toplamYillik": -23.32953116,
-        "arindirilmis": 125093,
+        "arindirilmis": 124852,
         "ilkEl": 50105,
         "ikinciEl": 80967,
         "ipotekli": 23286,
         "isyeri": 16489
+      },
+      {
+        "yil": 2026,
+        "ay": 11,
+        "toplam": 130167,
+        "toplamYillik": -11.4443938,
+        "arindirilmis": 125250,
+        "ilkEl": 48716,
+        "ikinciEl": 81451,
+        "ipotekli": 23454,
+        "isyeri": 19509
       }
     ],
     "ilTablosu": {
       "yil": 2026,
-      "ay": 10,
+      "ay": 11,
       "iller": [
         {
           "ad": "Adana",
-          "toplam": 2752,
-          "yillik": -26.20005363,
-          "ipotekli": 555
+          "toplam": 2767,
+          "yillik": -12.90525653,
+          "ipotekli": 560
         },
         {
           "ad": "Adıyaman",
-          "toplam": 485,
-          "yillik": -30.11527378,
-          "ipotekli": 49
+          "toplam": 498,
+          "yillik": -13.24041812,
+          "ipotekli": 59
         },
         {
           "ad": "Afyonkarahisar",
-          "toplam": 1116,
-          "yillik": -9.19446705,
-          "ipotekli": 139
+          "toplam": 897,
+          "yillik": -13.83285303,
+          "ipotekli": 120
         },
         {
           "ad": "Ağrı",
-          "toplam": 447,
-          "yillik": -14.20345489,
-          "ipotekli": 48
-        },
-        {
-          "ad": "Aksaray",
-          "toplam": 758,
-          "yillik": -35.97972973,
-          "ipotekli": 93
-        },
-        {
-          "ad": "Amasya",
-          "toplam": 601,
-          "yillik": -27.76442308,
-          "ipotekli": 102
-        },
-        {
-          "ad": "Ankara",
-          "toplam": 11515,
-          "yillik": -22.12227783,
-          "ipotekli": 2445
-        },
-        {
-          "ad": "Antalya",
-          "toplam": 6230,
-          "yillik": -19.26914604,
-          "ipotekli": 876
-        },
-        {
-          "ad": "Ardahan",
-          "toplam": 136,
-          "yillik": -1.44927536,
-          "ipotekli": 12
-        },
-        {
-          "ad": "Artvin",
-          "toplam": 147,
-          "yillik": -20.54054054,
-          "ipotekli": 26
-        },
-        {
-          "ad": "Aydın",
-          "toplam": 2256,
-          "yillik": -21.28401954,
-          "ipotekli": 297
-        },
-        {
-          "ad": "Balıkesir",
-          "toplam": 2626,
-          "yillik": -27.81748213,
-          "ipotekli": 329
-        },
-        {
-          "ad": "Bartın",
-          "toplam": 217,
-          "yillik": -3.98230088,
+          "toplam": 402,
+          "yillik": -8.00915332,
           "ipotekli": 49
         },
         {
+          "ad": "Aksaray",
+          "toplam": 728,
+          "yillik": -12.91866029,
+          "ipotekli": 111
+        },
+        {
+          "ad": "Amasya",
+          "toplam": 584,
+          "yillik": -3.63036304,
+          "ipotekli": 90
+        },
+        {
+          "ad": "Ankara",
+          "toplam": 11517,
+          "yillik": -9.88967999,
+          "ipotekli": 2396
+        },
+        {
+          "ad": "Antalya",
+          "toplam": 6512,
+          "yillik": -9.95575221,
+          "ipotekli": 897
+        },
+        {
+          "ad": "Ardahan",
+          "toplam": 112,
+          "yillik": 3.7037037,
+          "ipotekli": 17
+        },
+        {
+          "ad": "Artvin",
+          "toplam": 169,
+          "yillik": 10.45751634,
+          "ipotekli": 35
+        },
+        {
+          "ad": "Aydın",
+          "toplam": 2119,
+          "yillik": -17.12944857,
+          "ipotekli": 323
+        },
+        {
+          "ad": "Balıkesir",
+          "toplam": 2600,
+          "yillik": -11.4742935,
+          "ipotekli": 305
+        },
+        {
+          "ad": "Bartın",
+          "toplam": 187,
+          "yillik": -25.49800797,
+          "ipotekli": 47
+        },
+        {
           "ad": "Batman",
-          "toplam": 807,
-          "yillik": -32.97342193,
-          "ipotekli": 141
+          "toplam": 732,
+          "yillik": -16.91259932,
+          "ipotekli": 144
         },
         {
           "ad": "Bayburt",
-          "toplam": 139,
-          "yillik": -1.41843972,
-          "ipotekli": 16
+          "toplam": 131,
+          "yillik": -0.75757576,
+          "ipotekli": 17
         },
         {
           "ad": "Bilecik",
-          "toplam": 313,
-          "yillik": -23.65853659,
-          "ipotekli": 62
+          "toplam": 367,
+          "yillik": -2.65251989,
+          "ipotekli": 73
         },
         {
           "ad": "Bingöl",
-          "toplam": 288,
-          "yillik": -23.2,
-          "ipotekli": 12
+          "toplam": 374,
+          "yillik": 17.61006289,
+          "ipotekli": 24
         },
         {
           "ad": "Bitlis",
-          "toplam": 613,
-          "yillik": -4.21875,
-          "ipotekli": 66
+          "toplam": 656,
+          "yillik": 4.29252782,
+          "ipotekli": 72
         },
         {
           "ad": "Bolu",
-          "toplam": 638,
-          "yillik": -35.49039434,
-          "ipotekli": 93
+          "toplam": 644,
+          "yillik": -11.53846154,
+          "ipotekli": 98
         },
         {
           "ad": "Burdur",
-          "toplam": 310,
-          "yillik": -18.20580475,
-          "ipotekli": 42
+          "toplam": 282,
+          "yillik": -9.90415335,
+          "ipotekli": 50
         },
         {
           "ad": "Bursa",
-          "toplam": 4263,
-          "yillik": -31.00825376,
-          "ipotekli": 948
+          "toplam": 4005,
+          "yillik": -21.26990368,
+          "ipotekli": 900
         },
         {
           "ad": "Çanakkale",
-          "toplam": 894,
-          "yillik": -41.14549045,
-          "ipotekli": 149
+          "toplam": 1019,
+          "yillik": -15.43568465,
+          "ipotekli": 145
         },
         {
           "ad": "Çankırı",
-          "toplam": 257,
-          "yillik": -19.18238994,
-          "ipotekli": 29
+          "toplam": 243,
+          "yillik": -4.33070866,
+          "ipotekli": 34
         },
         {
           "ad": "Çorum",
-          "toplam": 698,
-          "yillik": -27.29166667,
-          "ipotekli": 111
+          "toplam": 803,
+          "yillik": 4.69361147,
+          "ipotekli": 139
         },
         {
           "ad": "Denizli",
-          "toplam": 1625,
-          "yillik": -23.24043458,
-          "ipotekli": 363
+          "toplam": 1505,
+          "yillik": -12.85466126,
+          "ipotekli": 374
         },
         {
           "ad": "Diyarbakır",
-          "toplam": 2100,
-          "yillik": -31.640625,
-          "ipotekli": 399
-        },
-        {
-          "ad": "Düzce",
-          "toplam": 718,
-          "yillik": -26.43442623,
-          "ipotekli": 111
-        },
-        {
-          "ad": "Edirne",
-          "toplam": 641,
-          "yillik": -22.3030303,
-          "ipotekli": 89
-        },
-        {
-          "ad": "Elazığ",
-          "toplam": 1173,
-          "yillik": -13.17542561,
-          "ipotekli": 135
-        },
-        {
-          "ad": "Erzincan",
-          "toplam": 435,
-          "yillik": -33.89057751,
-          "ipotekli": 56
-        },
-        {
-          "ad": "Erzurum",
-          "toplam": 1156,
-          "yillik": -20.27586207,
-          "ipotekli": 152
-        },
-        {
-          "ad": "Eskişehir",
-          "toplam": 2195,
-          "yillik": -12.79300755,
+          "toplam": 1932,
+          "yillik": -21.65450122,
           "ipotekli": 418
         },
         {
+          "ad": "Düzce",
+          "toplam": 655,
+          "yillik": -19.13580247,
+          "ipotekli": 146
+        },
+        {
+          "ad": "Edirne",
+          "toplam": 562,
+          "yillik": -16.11940299,
+          "ipotekli": 82
+        },
+        {
+          "ad": "Elazığ",
+          "toplam": 1236,
+          "yillik": 16.93472091,
+          "ipotekli": 95
+        },
+        {
+          "ad": "Erzincan",
+          "toplam": 333,
+          "yillik": -11.43617021,
+          "ipotekli": 66
+        },
+        {
+          "ad": "Erzurum",
+          "toplam": 1100,
+          "yillik": -4.67937608,
+          "ipotekli": 151
+        },
+        {
+          "ad": "Eskişehir",
+          "toplam": 1990,
+          "yillik": -12.14128035,
+          "ipotekli": 447
+        },
+        {
           "ad": "Gaziantep",
-          "toplam": 3677,
-          "yillik": -24.16993194,
-          "ipotekli": 662
+          "toplam": 3173,
+          "yillik": -14.70430108,
+          "ipotekli": 582
         },
         {
           "ad": "Giresun",
-          "toplam": 782,
-          "yillik": -28.05887764,
-          "ipotekli": 104
+          "toplam": 768,
+          "yillik": -14.66666667,
+          "ipotekli": 121
         },
         {
           "ad": "Gümüşhane",
-          "toplam": 191,
-          "yillik": 11.04651163,
-          "ipotekli": 11
+          "toplam": 170,
+          "yillik": 7.59493671,
+          "ipotekli": 21
         },
         {
           "ad": "Hakkari",
-          "toplam": 78,
-          "yillik": -55.68181818,
-          "ipotekli": 14
+          "toplam": 79,
+          "yillik": -55.86592179,
+          "ipotekli": 19
         },
         {
           "ad": "Hatay",
           "toplam": 1172,
-          "yillik": -20.64996615,
-          "ipotekli": 160
+          "yillik": -2.08855472,
+          "ipotekli": 142
         },
         {
           "ad": "Iğdır",
-          "toplam": 275,
-          "yillik": 22.76785714,
-          "ipotekli": 44
-        },
-        {
-          "ad": "Isparta",
-          "toplam": 559,
-          "yillik": -28.51662404,
-          "ipotekli": 83
-        },
-        {
-          "ad": "İstanbul",
-          "toplam": 22753,
-          "yillik": -21.54949488,
-          "ipotekli": 4760
-        },
-        {
-          "ad": "İzmir",
-          "toplam": 6803,
-          "yillik": -24.2933452,
-          "ipotekli": 1263
-        },
-        {
-          "ad": "Kahramanmaraş",
-          "toplam": 1109,
-          "yillik": -9.91064175,
-          "ipotekli": 186
-        },
-        {
-          "ad": "Karabük",
-          "toplam": 278,
-          "yillik": -53.27731092,
-          "ipotekli": 62
-        },
-        {
-          "ad": "Karaman",
-          "toplam": 318,
-          "yillik": -35.23421589,
-          "ipotekli": 54
-        },
-        {
-          "ad": "Kars",
-          "toplam": 595,
-          "yillik": -1.49006623,
-          "ipotekli": 60
-        },
-        {
-          "ad": "Kastamonu",
-          "toplam": 549,
-          "yillik": -13.81475667,
-          "ipotekli": 83
-        },
-        {
-          "ad": "Kayseri",
-          "toplam": 2739,
-          "yillik": -23.72598162,
-          "ipotekli": 444
-        },
-        {
-          "ad": "Kırıkkale",
-          "toplam": 610,
-          "yillik": -26.41737033,
-          "ipotekli": 111
-        },
-        {
-          "ad": "Kırklareli",
-          "toplam": 438,
-          "yillik": -34.7242921,
-          "ipotekli": 85
-        },
-        {
-          "ad": "Kırşehir",
-          "toplam": 499,
-          "yillik": -15.99326599,
-          "ipotekli": 59
-        },
-        {
-          "ad": "Kilis",
-          "toplam": 268,
-          "yillik": 4.6875,
+          "toplam": 244,
+          "yillik": 3.38983051,
           "ipotekli": 38
         },
         {
+          "ad": "Isparta",
+          "toplam": 568,
+          "yillik": 1.61001789,
+          "ipotekli": 96
+        },
+        {
+          "ad": "İstanbul",
+          "toplam": 23931,
+          "yillik": -10.615172,
+          "ipotekli": 4913
+        },
+        {
+          "ad": "İzmir",
+          "toplam": 7188,
+          "yillik": -18.12279303,
+          "ipotekli": 1299
+        },
+        {
+          "ad": "Kahramanmaraş",
+          "toplam": 1058,
+          "yillik": -8.0799305,
+          "ipotekli": 173
+        },
+        {
+          "ad": "Karabük",
+          "toplam": 238,
+          "yillik": -31.21387283,
+          "ipotekli": 65
+        },
+        {
+          "ad": "Karaman",
+          "toplam": 277,
+          "yillik": -20.85714286,
+          "ipotekli": 52
+        },
+        {
+          "ad": "Kars",
+          "toplam": 491,
+          "yillik": -17.89297659,
+          "ipotekli": 65
+        },
+        {
+          "ad": "Kastamonu",
+          "toplam": 512,
+          "yillik": 0.39215686,
+          "ipotekli": 75
+        },
+        {
+          "ad": "Kayseri",
+          "toplam": 2418,
+          "yillik": -13.95017794,
+          "ipotekli": 440
+        },
+        {
+          "ad": "Kırıkkale",
+          "toplam": 461,
+          "yillik": -21.86440678,
+          "ipotekli": 97
+        },
+        {
+          "ad": "Kırklareli",
+          "toplam": 470,
+          "yillik": -23.3278956,
+          "ipotekli": 84
+        },
+        {
+          "ad": "Kırşehir",
+          "toplam": 602,
+          "yillik": 11.2754159,
+          "ipotekli": 37
+        },
+        {
+          "ad": "Kilis",
+          "toplam": 244,
+          "yillik": 6.08695652,
+          "ipotekli": 47
+        },
+        {
           "ad": "Kocaeli",
-          "toplam": 3747,
-          "yillik": -15.64610536,
-          "ipotekli": 936
+          "toplam": 3823,
+          "yillik": -3.89643037,
+          "ipotekli": 888
         },
         {
           "ad": "Konya",
-          "toplam": 3505,
-          "yillik": -24.97859589,
-          "ipotekli": 530
+          "toplam": 3423,
+          "yillik": -5.54635762,
+          "ipotekli": 552
         },
         {
           "ad": "Kütahya",
-          "toplam": 819,
-          "yillik": -24.72426471,
-          "ipotekli": 139
+          "toplam": 718,
+          "yillik": -8.30140485,
+          "ipotekli": 130
         },
         {
           "ad": "Malatya",
-          "toplam": 814,
-          "yillik": -19.64461994,
-          "ipotekli": 102
+          "toplam": 730,
+          "yillik": -2.66666667,
+          "ipotekli": 61
         },
         {
           "ad": "Manisa",
-          "toplam": 1952,
-          "yillik": -30.82919915,
-          "ipotekli": 393
+          "toplam": 1835,
+          "yillik": -21.07526882,
+          "ipotekli": 343
         },
         {
           "ad": "Mardin",
-          "toplam": 1050,
-          "yillik": -24.02315485,
-          "ipotekli": 114
+          "toplam": 977,
+          "yillik": -16.99235344,
+          "ipotekli": 87
         },
         {
           "ad": "Mersin",
-          "toplam": 3816,
-          "yillik": -34.08187943,
-          "ipotekli": 633
+          "toplam": 3859,
+          "yillik": -18.13746288,
+          "ipotekli": 678
         },
         {
           "ad": "Muğla",
-          "toplam": 1596,
-          "yillik": -33.13782991,
-          "ipotekli": 261
+          "toplam": 1541,
+          "yillik": -19.4458965,
+          "ipotekli": 220
         },
         {
           "ad": "Muş",
-          "toplam": 376,
-          "yillik": -27.41312741,
-          "ipotekli": 30
+          "toplam": 366,
+          "yillik": -13.06413302,
+          "ipotekli": 23
         },
         {
           "ad": "Nevşehir",
-          "toplam": 398,
-          "yillik": -33.88704319,
-          "ipotekli": 43
+          "toplam": 411,
+          "yillik": -11.03896104,
+          "ipotekli": 56
         },
         {
           "ad": "Niğde",
-          "toplam": 523,
-          "yillik": -28.64938608,
-          "ipotekli": 74
+          "toplam": 535,
+          "yillik": -4.97335702,
+          "ipotekli": 80
         },
         {
           "ad": "Ordu",
-          "toplam": 1027,
-          "yillik": -22.07890744,
-          "ipotekli": 169
+          "toplam": 1193,
+          "yillik": -3.24412003,
+          "ipotekli": 234
         },
         {
           "ad": "Osmaniye",
-          "toplam": 564,
-          "yillik": -12.42236025,
-          "ipotekli": 122
+          "toplam": 549,
+          "yillik": -8.19397993,
+          "ipotekli": 117
         },
         {
           "ad": "Rize",
-          "toplam": 272,
-          "yillik": -21.83908046,
-          "ipotekli": 39
+          "toplam": 213,
+          "yillik": -29.93421053,
+          "ipotekli": 36
         },
         {
           "ad": "Sakarya",
-          "toplam": 2198,
-          "yillik": -17.49249249,
-          "ipotekli": 319
+          "toplam": 2197,
+          "yillik": -3.55575066,
+          "ipotekli": 330
         },
         {
           "ad": "Samsun",
-          "toplam": 2502,
-          "yillik": -22.44265344,
-          "ipotekli": 437
+          "toplam": 2644,
+          "yillik": -5.94094628,
+          "ipotekli": 447
         },
         {
           "ad": "Siirt",
-          "toplam": 321,
-          "yillik": -37.66990291,
+          "toplam": 335,
+          "yillik": 6.34920635,
           "ipotekli": 47
         },
         {
           "ad": "Sinop",
-          "toplam": 243,
-          "yillik": -24.53416149,
-          "ipotekli": 34
+          "toplam": 248,
+          "yillik": 0.4048583,
+          "ipotekli": 38
         },
         {
           "ad": "Sivas",
-          "toplam": 1030,
-          "yillik": -15.78086672,
-          "ipotekli": 156
+          "toplam": 1010,
+          "yillik": 14.38278596,
+          "ipotekli": 167
         },
         {
           "ad": "Şanlıurfa",
-          "toplam": 2779,
-          "yillik": -21.91626861,
-          "ipotekli": 325
+          "toplam": 2702,
+          "yillik": -9.29842229,
+          "ipotekli": 361
         },
         {
           "ad": "Şırnak",
-          "toplam": 168,
-          "yillik": -37.5464684,
-          "ipotekli": 19
+          "toplam": 226,
+          "yillik": -11.02362205,
+          "ipotekli": 21
         },
         {
           "ad": "Tekirdağ",
-          "toplam": 3444,
-          "yillik": -15.42239686,
-          "ipotekli": 800
+          "toplam": 3250,
+          "yillik": -11.94798158,
+          "ipotekli": 801
         },
         {
           "ad": "Tokat",
-          "toplam": 560,
-          "yillik": -32.77310924,
-          "ipotekli": 93
+          "toplam": 602,
+          "yillik": -16.38888889,
+          "ipotekli": 97
         },
         {
           "ad": "Trabzon",
-          "toplam": 754,
-          "yillik": -33.15602837,
-          "ipotekli": 132
+          "toplam": 858,
+          "yillik": -16.6180758,
+          "ipotekli": 135
         },
         {
           "ad": "Tunceli",
-          "toplam": 120,
-          "yillik": -16.08391608,
-          "ipotekli": 13
+          "toplam": 92,
+          "yillik": -72.78106509,
+          "ipotekli": 8
         },
         {
           "ad": "Uşak",
-          "toplam": 589,
-          "yillik": -16.8079096,
-          "ipotekli": 90
+          "toplam": 569,
+          "yillik": -11.37071651,
+          "ipotekli": 107
         },
         {
           "ad": "Van",
-          "toplam": 1189,
-          "yillik": -16.26760563,
-          "ipotekli": 195
+          "toplam": 1080,
+          "yillik": -1.45985401,
+          "ipotekli": 187
         },
         {
           "ad": "Yalova",
-          "toplam": 1201,
-          "yillik": -16.36490251,
-          "ipotekli": 131
+          "toplam": 1160,
+          "yillik": -15.32846715,
+          "ipotekli": 123
         },
         {
           "ad": "Yozgat",
-          "toplam": 592,
-          "yillik": -24.1025641,
-          "ipotekli": 77
+          "toplam": 550,
+          "yillik": -7.09459459,
+          "ipotekli": 59
         },
         {
           "ad": "Zonguldak",
-          "toplam": 681,
-          "yillik": -16.84981685,
-          "ipotekli": 138
+          "toplam": 746,
+          "yillik": -0.92961487,
+          "ipotekli": 171
         }
       ]
     },
-    "alinma": "2026-11-17T07:56:09.239Z"
+    "alinma": "2026-12-18T07:49:10.012Z"
   },
   "ufe": {
     "kaynak": {
@@ -148129,15 +148147,15 @@
       {
         "yil": 2016,
         "ceyrek": 2,
-        "net": -385734,
+        "net": -385735,
         "varlik": 246103,
-        "yukumluluk": 631837,
+        "yukumluluk": 631838,
         "vDogrudan": 37843,
         "vPortfoy": 1426,
         "vTurev": 3593,
         "vDiger": 81441,
         "rezerv": 121800,
-        "yDogrudan": 159747,
+        "yDogrudan": 159748,
         "yPortfoy": 162046,
         "yHisse": 43162,
         "yBorcSenedi": 118884,
@@ -148147,15 +148165,15 @@
       {
         "yil": 2016,
         "ceyrek": 3,
-        "net": -382696,
+        "net": -382697,
         "varlik": 240265,
-        "yukumluluk": 622961,
+        "yukumluluk": 622962,
         "vDogrudan": 38492,
         "vPortfoy": 1503,
         "vTurev": 3360,
         "vDiger": 79066,
         "rezerv": 117844,
-        "yDogrudan": 160839,
+        "yDogrudan": 160840,
         "yPortfoy": 158182,
         "yHisse": 41128,
         "yBorcSenedi": 117054,
@@ -148165,15 +148183,15 @@
       {
         "yil": 2016,
         "ceyrek": 4,
-        "net": -335935,
+        "net": -335936,
         "varlik": 240982,
-        "yukumluluk": 576917,
+        "yukumluluk": 576918,
         "vDogrudan": 39463,
         "vPortfoy": 1284,
         "vTurev": 5286,
         "vDiger": 88838,
         "rezerv": 106111,
-        "yDogrudan": 150286,
+        "yDogrudan": 150287,
         "yPortfoy": 135201,
         "yHisse": 35505,
         "yBorcSenedi": 99696,
@@ -148183,15 +148201,15 @@
       {
         "yil": 2017,
         "ceyrek": 1,
-        "net": -370165,
+        "net": -370166,
         "varlik": 239005,
-        "yukumluluk": 609170,
+        "yukumluluk": 609171,
         "vDogrudan": 40300,
         "vPortfoy": 1385,
         "vTurev": 5197,
         "vDiger": 86426,
         "rezerv": 105697,
-        "yDogrudan": 167313,
+        "yDogrudan": 167314,
         "yPortfoy": 145943,
         "yHisse": 40564,
         "yBorcSenedi": 105379,
@@ -148201,15 +148219,15 @@
       {
         "yil": 2017,
         "ceyrek": 2,
-        "net": -412823,
+        "net": -412824,
         "varlik": 246344,
-        "yukumluluk": 659167,
+        "yukumluluk": 659168,
         "vDogrudan": 41162,
         "vPortfoy": 1343,
         "vTurev": 4915,
         "vDiger": 90219,
         "rezerv": 108705,
-        "yDogrudan": 181122,
+        "yDogrudan": 181123,
         "yPortfoy": 171040,
         "yHisse": 49101,
         "yBorcSenedi": 121939,
@@ -148219,15 +148237,15 @@
       {
         "yil": 2017,
         "ceyrek": 3,
-        "net": -432425,
+        "net": -432427,
         "varlik": 245803,
-        "yukumluluk": 678228,
+        "yukumluluk": 678230,
         "vDogrudan": 41288,
         "vPortfoy": 1136,
         "vTurev": 5402,
         "vDiger": 86037,
         "rezerv": 111940,
-        "yDogrudan": 187047,
+        "yDogrudan": 187049,
         "yPortfoy": 179639,
         "yHisse": 49815,
         "yBorcSenedi": 129824,
@@ -148237,15 +148255,15 @@
       {
         "yil": 2017,
         "ceyrek": 4,
-        "net": -444139,
+        "net": -444140,
         "varlik": 254401,
-        "yukumluluk": 698540,
+        "yukumluluk": 698541,
         "vDogrudan": 46999,
         "vPortfoy": 1153,
         "vTurev": 4875,
         "vDiger": 93644,
         "rezerv": 107730,
-        "yDogrudan": 197840,
+        "yDogrudan": 197841,
         "yPortfoy": 179821,
         "yHisse": 51984,
         "yBorcSenedi": 127837,
@@ -148255,15 +148273,15 @@
       {
         "yil": 2018,
         "ceyrek": 1,
-        "net": -422299,
+        "net": -422300,
         "varlik": 253319,
-        "yukumluluk": 675618,
+        "yukumluluk": 675619,
         "vDogrudan": 48157,
         "vPortfoy": 1072,
         "vTurev": 4707,
         "vDiger": 89095,
         "rezerv": 110288,
-        "yDogrudan": 177011,
+        "yDogrudan": 177012,
         "yPortfoy": 175346,
         "yHisse": 49440,
         "yBorcSenedi": 125906,
@@ -148273,15 +148291,15 @@
       {
         "yil": 2018,
         "ceyrek": 2,
-        "net": -370387,
+        "net": -370388,
         "varlik": 247100,
-        "yukumluluk": 617487,
+        "yukumluluk": 617488,
         "vDogrudan": 48961,
         "vPortfoy": 1622,
         "vTurev": 6461,
         "vDiger": 91671,
         "rezerv": 98385,
-        "yDogrudan": 150544,
+        "yDogrudan": 150545,
         "yPortfoy": 147475,
         "yHisse": 36122,
         "yBorcSenedi": 111353,
@@ -148291,15 +148309,15 @@
       {
         "yil": 2018,
         "ceyrek": 3,
-        "net": -301115,
+        "net": -301117,
         "varlik": 248627,
-        "yukumluluk": 549742,
+        "yukumluluk": 549744,
         "vDogrudan": 49750,
         "vPortfoy": 1147,
         "vTurev": 7250,
         "vDiger": 105765,
         "rezerv": 84715,
-        "yDogrudan": 112868,
+        "yDogrudan": 112870,
         "yPortfoy": 125886,
         "yHisse": 27573,
         "yBorcSenedi": 98313,
@@ -148309,15 +148327,15 @@
       {
         "yil": 2018,
         "ceyrek": 4,
-        "net": -327080,
+        "net": -327081,
         "varlik": 253052,
-        "yukumluluk": 580132,
+        "yukumluluk": 580133,
         "vDogrudan": 46188,
         "vPortfoy": 1142,
         "vTurev": 5378,
         "vDiger": 107316,
         "rezerv": 93028,
-        "yDogrudan": 146103,
+        "yDogrudan": 146104,
         "yPortfoy": 134672,
         "yHisse": 29487,
         "yBorcSenedi": 105185,
@@ -148327,563 +148345,563 @@
       {
         "yil": 2019,
         "ceyrek": 1,
-        "net": -297964,
+        "net": -297968,
         "varlik": 263774,
-        "yukumluluk": 561738,
+        "yukumluluk": 561742,
         "vDogrudan": 46683,
         "vPortfoy": 1592,
         "vTurev": 5608,
         "vDiger": 113624,
         "rezerv": 96267,
-        "yDogrudan": 128903,
+        "yDogrudan": 128904,
         "yPortfoy": 137891,
         "yHisse": 29135,
         "yBorcSenedi": 108756,
         "yTurev": 4670,
-        "yDiger": 290274
+        "yDiger": 290277
       },
       {
         "yil": 2019,
         "ceyrek": 2,
-        "net": -298992,
+        "net": -298996,
         "varlik": 258809,
-        "yukumluluk": 557801,
+        "yukumluluk": 557805,
         "vDogrudan": 47681,
         "vPortfoy": 1563,
         "vTurev": 3405,
         "vDiger": 109834,
         "rezerv": 96326,
-        "yDogrudan": 133115,
+        "yDogrudan": 133116,
         "yPortfoy": 132521,
         "yHisse": 28825,
         "yBorcSenedi": 103696,
         "yTurev": 4630,
-        "yDiger": 287535
+        "yDiger": 287538
       },
       {
         "yil": 2019,
         "ceyrek": 3,
-        "net": -310797,
+        "net": -310800,
         "varlik": 268184,
-        "yukumluluk": 578981,
+        "yukumluluk": 578984,
         "vDogrudan": 48265,
         "vPortfoy": 1422,
         "vTurev": 4469,
         "vDiger": 112915,
         "rezerv": 101113,
-        "yDogrudan": 157158,
+        "yDogrudan": 157159,
         "yPortfoy": 138379,
         "yHisse": 31885,
         "yBorcSenedi": 106494,
         "yTurev": 4076,
-        "yDiger": 279368
+        "yDiger": 279370
       },
       {
         "yil": 2019,
         "ceyrek": 4,
-        "net": -308834,
+        "net": -308837,
         "varlik": 273261,
-        "yukumluluk": 582095,
+        "yukumluluk": 582098,
         "vDogrudan": 50564,
         "vPortfoy": 1594,
         "vTurev": 3132,
         "vDiger": 112276,
         "rezerv": 105695,
-        "yDogrudan": 161317,
+        "yDogrudan": 161318,
         "yPortfoy": 139352,
         "yHisse": 32576,
         "yBorcSenedi": 106776,
         "yTurev": 2444,
-        "yDiger": 278982
+        "yDiger": 278984
       },
       {
         "yil": 2020,
         "ceyrek": 1,
-        "net": -260789,
+        "net": -260792,
         "varlik": 254648,
-        "yukumluluk": 515437,
+        "yukumluluk": 515440,
         "vDogrudan": 51127,
         "vPortfoy": 1514,
         "vTurev": 3788,
         "vDiger": 106074,
         "rezerv": 92145,
-        "yDogrudan": 129260,
+        "yDogrudan": 129261,
         "yPortfoy": 113053,
         "yHisse": 21863,
         "yBorcSenedi": 91190,
         "yTurev": 2275,
-        "yDiger": 270849
+        "yDiger": 270851
       },
       {
         "yil": 2020,
         "ceyrek": 2,
-        "net": -308700,
+        "net": -308703,
         "varlik": 242342,
-        "yukumluluk": 551042,
+        "yukumluluk": 551045,
         "vDogrudan": 51511,
         "vPortfoy": 1371,
         "vTurev": 3081,
         "vDiger": 100034,
         "rezerv": 86345,
-        "yDogrudan": 163540,
+        "yDogrudan": 163541,
         "yPortfoy": 112251,
         "yHisse": 24672,
         "yBorcSenedi": 87579,
         "yTurev": 2026,
-        "yDiger": 273225
+        "yDiger": 273227
       },
       {
         "yil": 2020,
         "ceyrek": 3,
-        "net": -322011,
+        "net": -322014,
         "varlik": 244169,
-        "yukumluluk": 566180,
+        "yukumluluk": 566183,
         "vDogrudan": 52588,
         "vPortfoy": 1674,
         "vTurev": 2913,
         "vDiger": 107314,
         "rezerv": 79680,
-        "yDogrudan": 183082,
+        "yDogrudan": 183083,
         "yPortfoy": 99738,
         "yHisse": 20435,
         "yBorcSenedi": 79303,
         "yTurev": 2627,
-        "yDiger": 280733
+        "yDiger": 280735
       },
       {
         "yil": 2020,
         "ceyrek": 4,
-        "net": -383349,
+        "net": -383353,
         "varlik": 258617,
-        "yukumluluk": 641966,
+        "yukumluluk": 641970,
         "vDogrudan": 51064,
         "vPortfoy": 1893,
         "vTurev": 3697,
         "vDiger": 108374,
         "rezerv": 93589,
-        "yDogrudan": 229697,
+        "yDogrudan": 229698,
         "yPortfoy": 120419,
         "yHisse": 29168,
         "yBorcSenedi": 91251,
         "yTurev": 3677,
-        "yDiger": 288173
+        "yDiger": 288176
       },
       {
         "yil": 2021,
         "ceyrek": 1,
-        "net": -296076,
+        "net": -296083,
         "varlik": 264427,
-        "yukumluluk": 560503,
+        "yukumluluk": 560510,
         "vDogrudan": 51846,
         "vPortfoy": 2383,
         "vTurev": 5158,
         "vDiger": 118351,
         "rezerv": 86689,
-        "yDogrudan": 163796,
+        "yDogrudan": 163797,
         "yPortfoy": 108141,
         "yHisse": 22597,
         "yBorcSenedi": 85544,
         "yTurev": 2488,
-        "yDiger": 286078
+        "yDiger": 286084
       },
       {
         "yil": 2021,
         "ceyrek": 2,
-        "net": -267254,
+        "net": -267258,
         "varlik": 279135,
-        "yukumluluk": 546389,
+        "yukumluluk": 546393,
         "vDogrudan": 52923,
         "vPortfoy": 2685,
         "vTurev": 3945,
         "vDiger": 121890,
         "rezerv": 97692,
-        "yDogrudan": 141372,
+        "yDogrudan": 141373,
         "yPortfoy": 110047,
         "yHisse": 20511,
         "yBorcSenedi": 89536,
         "yTurev": 1993,
-        "yDiger": 292977
+        "yDiger": 292980
       },
       {
         "yil": 2021,
         "ceyrek": 3,
-        "net": -263266,
+        "net": -263270,
         "varlik": 306981,
-        "yukumluluk": 570247,
+        "yukumluluk": 570251,
         "vDogrudan": 55292,
         "vPortfoy": 2314,
         "vTurev": 4006,
         "vDiger": 124113,
         "rezerv": 121256,
-        "yDogrudan": 159165,
+        "yDogrudan": 159166,
         "yPortfoy": 110022,
         "yHisse": 21443,
         "yBorcSenedi": 88579,
         "yTurev": 1994,
-        "yDiger": 299066
+        "yDiger": 299069
       },
       {
         "yil": 2021,
         "ceyrek": 4,
-        "net": -236658,
+        "net": -236661,
         "varlik": 291625,
-        "yukumluluk": 528283,
+        "yukumluluk": 528286,
         "vDogrudan": 52682,
         "vPortfoy": 2313,
         "vTurev": 3727,
         "vDiger": 121722,
         "rezerv": 111181,
-        "yDogrudan": 139284,
+        "yDogrudan": 139285,
         "yPortfoy": 93144,
         "yHisse": 18435,
         "yBorcSenedi": 74709,
         "yTurev": 2697,
-        "yDiger": 293158
+        "yDiger": 293160
       },
       {
         "yil": 2022,
         "ceyrek": 1,
-        "net": -217525,
+        "net": -217528,
         "varlik": 289363,
-        "yukumluluk": 506888,
+        "yukumluluk": 506891,
         "vDogrudan": 53911,
         "vPortfoy": 2279,
         "vTurev": 3089,
         "vDiger": 124166,
         "rezerv": 105918,
-        "yDogrudan": 115319,
+        "yDogrudan": 115320,
         "yPortfoy": 87255,
         "yHisse": 18864,
         "yBorcSenedi": 68391,
         "yTurev": 2618,
-        "yDiger": 301696
+        "yDiger": 301698
       },
       {
         "yil": 2022,
         "ceyrek": 2,
-        "net": -193544,
+        "net": -193547,
         "varlik": 285599,
-        "yukumluluk": 479143,
+        "yukumluluk": 479146,
         "vDogrudan": 55198,
         "vPortfoy": 2493,
         "vTurev": 3076,
         "vDiger": 126489,
         "rezerv": 98343,
-        "yDogrudan": 104439,
+        "yDogrudan": 104440,
         "yPortfoy": 72251,
         "yHisse": 15587,
         "yBorcSenedi": 56664,
         "yTurev": 2580,
-        "yDiger": 299873
+        "yDiger": 299875
       },
       {
         "yil": 2022,
         "ceyrek": 3,
-        "net": -196330,
+        "net": -196333,
         "varlik": 293499,
-        "yukumluluk": 489829,
+        "yukumluluk": 489832,
         "vDogrudan": 56388,
         "vPortfoy": 2729,
         "vTurev": 3152,
         "vDiger": 124188,
         "rezerv": 107042,
-        "yDogrudan": 113173,
+        "yDogrudan": 113174,
         "yPortfoy": 71371,
         "yHisse": 18088,
         "yBorcSenedi": 53283,
         "yTurev": 2435,
-        "yDiger": 302850
+        "yDiger": 302852
       },
       {
         "yil": 2022,
         "ceyrek": 4,
-        "net": -341109,
+        "net": -341112,
         "varlik": 311079,
-        "yukumluluk": 652188,
+        "yukumluluk": 652191,
         "vDogrudan": 55573,
         "vPortfoy": 2760,
         "vTurev": 2694,
         "vDiger": 121316,
         "rezerv": 128736,
-        "yDogrudan": 244593,
+        "yDogrudan": 244594,
         "yPortfoy": 87979,
         "yHisse": 29598,
         "yBorcSenedi": 58381,
         "yTurev": 1945,
-        "yDiger": 317671
+        "yDiger": 317673
       },
       {
         "yil": 2023,
         "ceyrek": 1,
-        "net": -277210,
-        "varlik": 310807,
-        "yukumluluk": 588017,
+        "net": -277214,
+        "varlik": 310805,
+        "yukumluluk": 588019,
         "vDogrudan": 56995,
         "vPortfoy": 3506,
         "vTurev": 2808,
-        "vDiger": 125082,
+        "vDiger": 125080,
         "rezerv": 122416,
         "yDogrudan": 169254,
         "yPortfoy": 84261,
         "yHisse": 25383,
         "yBorcSenedi": 58878,
         "yTurev": 1507,
-        "yDiger": 332995
+        "yDiger": 332997
       },
       {
         "yil": 2023,
         "ceyrek": 2,
-        "net": -269346,
-        "varlik": 297631,
-        "yukumluluk": 566977,
+        "net": -269350,
+        "varlik": 297629,
+        "yukumluluk": 566979,
         "vDogrudan": 58288,
         "vPortfoy": 3318,
         "vTurev": 1617,
-        "vDiger": 125828,
+        "vDiger": 125826,
         "rezerv": 108580,
         "yDogrudan": 150012,
         "yPortfoy": 79560,
         "yHisse": 23413,
         "yBorcSenedi": 56147,
         "yTurev": 1234,
-        "yDiger": 336171
+        "yDiger": 336173
       },
       {
         "yil": 2023,
         "ceyrek": 3,
-        "net": -307955,
-        "varlik": 310543,
-        "yukumluluk": 618498,
+        "net": -307962,
+        "varlik": 310540,
+        "yukumluluk": 618502,
         "vDogrudan": 60054,
         "vPortfoy": 2560,
         "vTurev": 2489,
-        "vDiger": 123244,
+        "vDiger": 123241,
         "rezerv": 122196,
-        "yDogrudan": 185827,
+        "yDogrudan": 185829,
         "yPortfoy": 92263,
         "yHisse": 33117,
         "yBorcSenedi": 59146,
         "yTurev": 1113,
-        "yDiger": 339295
+        "yDiger": 339297
       },
       {
         "yil": 2023,
         "ceyrek": 4,
-        "net": -308196,
-        "varlik": 339515,
-        "yukumluluk": 647711,
+        "net": -308207,
+        "varlik": 339510,
+        "yukumluluk": 647717,
         "vDogrudan": 64584,
         "vPortfoy": 3450,
         "vTurev": 2450,
-        "vDiger": 128147,
+        "vDiger": 128142,
         "rezerv": 140884,
-        "yDogrudan": 194364,
+        "yDogrudan": 194368,
         "yPortfoy": 98751,
         "yHisse": 30747,
         "yBorcSenedi": 68004,
         "yTurev": 1381,
-        "yDiger": 353215
+        "yDiger": 353217
       },
       {
         "yil": 2024,
         "ceyrek": 1,
-        "net": -352259,
-        "varlik": 327138,
-        "yukumluluk": 679397,
+        "net": -352273,
+        "varlik": 327130,
+        "yukumluluk": 679403,
         "vDogrudan": 65778,
         "vPortfoy": 4251,
         "vTurev": 2875,
-        "vDiger": 131115,
+        "vDiger": 131107,
         "rezerv": 123119,
-        "yDogrudan": 223957,
+        "yDogrudan": 223961,
         "yPortfoy": 105753,
         "yHisse": 35532,
         "yBorcSenedi": 70221,
         "yTurev": 1431,
-        "yDiger": 348256
+        "yDiger": 348258
       },
       {
         "yil": 2024,
         "ceyrek": 2,
-        "net": -367166,
-        "varlik": 354259,
-        "yukumluluk": 721425,
+        "net": -367182,
+        "varlik": 354250,
+        "yukumluluk": 721432,
         "vDogrudan": 67309,
         "vPortfoy": 4386,
         "vTurev": 2090,
-        "vDiger": 137564,
+        "vDiger": 137555,
         "rezerv": 142910,
-        "yDogrudan": 237576,
+        "yDogrudan": 237581,
         "yPortfoy": 124540,
         "yHisse": 41556,
         "yBorcSenedi": 82984,
         "yTurev": 2758,
-        "yDiger": 356551
+        "yDiger": 356553
       },
       {
         "yil": 2024,
         "ceyrek": 3,
-        "net": -314573,
-        "varlik": 371691,
-        "yukumluluk": 686264,
+        "net": -314591,
+        "varlik": 371680,
+        "yukumluluk": 686271,
         "vDogrudan": 68817,
         "vPortfoy": 4544,
         "vTurev": 2273,
-        "vDiger": 143990,
+        "vDiger": 143979,
         "rezerv": 152067,
-        "yDogrudan": 198789,
+        "yDogrudan": 198794,
         "yPortfoy": 124489,
         "yHisse": 36044,
         "yBorcSenedi": 88445,
         "yTurev": 2753,
-        "yDiger": 360233
+        "yDiger": 360235
       },
       {
         "yil": 2024,
         "ceyrek": 4,
-        "net": -352852,
-        "varlik": 366428,
-        "yukumluluk": 719280,
+        "net": -352858,
+        "varlik": 366416,
+        "yukumluluk": 719274,
         "vDogrudan": 65358,
         "vPortfoy": 3966,
         "vTurev": 2232,
-        "vDiger": 139640,
+        "vDiger": 139628,
         "rezerv": 155232,
-        "yDogrudan": 231907,
+        "yDogrudan": 231879,
         "yPortfoy": 127443,
         "yHisse": 36412,
         "yBorcSenedi": 91031,
         "yTurev": 2550,
-        "yDiger": 357380
+        "yDiger": 357402
       },
       {
         "yil": 2025,
         "ceyrek": 1,
-        "net": -333271,
-        "varlik": 377306,
-        "yukumluluk": 710577,
+        "net": -333309,
+        "varlik": 377292,
+        "yukumluluk": 710601,
         "vDogrudan": 67507,
         "vPortfoy": 4776,
         "vTurev": 2790,
-        "vDiger": 145722,
+        "vDiger": 145708,
         "rezerv": 156511,
-        "yDogrudan": 221302,
+        "yDogrudan": 221275,
         "yPortfoy": 122950,
         "yHisse": 32421,
         "yBorcSenedi": 90529,
         "yTurev": 1777,
-        "yDiger": 364548
+        "yDiger": 364599
       },
       {
         "yil": 2025,
         "ceyrek": 2,
-        "net": -333784,
-        "varlik": 379028,
-        "yukumluluk": 712812,
+        "net": -333810,
+        "varlik": 379012,
+        "yukumluluk": 712822,
         "vDogrudan": 69809,
         "vPortfoy": 5016,
         "vTurev": 2362,
-        "vDiger": 151944,
+        "vDiger": 151928,
         "rezerv": 149897,
-        "yDogrudan": 206342,
+        "yDogrudan": 206302,
         "yPortfoy": 121060,
         "yHisse": 34089,
         "yBorcSenedi": 86971,
         "yTurev": 3495,
-        "yDiger": 381915
+        "yDiger": 381965
       },
       {
         "yil": 2025,
         "ceyrek": 3,
-        "net": -320512,
-        "varlik": 417785,
-        "yukumluluk": 738297,
+        "net": -320541,
+        "varlik": 417766,
+        "yukumluluk": 738307,
         "vDogrudan": 72489,
         "vPortfoy": 6446,
         "vTurev": 3406,
-        "vDiger": 155323,
+        "vDiger": 155304,
         "rezerv": 180121,
-        "yDogrudan": 210891,
+        "yDogrudan": 210852,
         "yPortfoy": 137466,
         "yHisse": 38956,
         "yBorcSenedi": 98510,
         "yTurev": 2898,
-        "yDiger": 387042
+        "yDiger": 387091
       },
       {
         "yil": 2025,
         "ceyrek": 4,
-        "net": -341088,
-        "varlik": 428746,
-        "yukumluluk": 769834,
+        "net": -341141,
+        "varlik": 428726,
+        "yukumluluk": 769867,
         "vDogrudan": 75841,
         "vPortfoy": 6733,
         "vTurev": 3080,
-        "vDiger": 159071,
+        "vDiger": 159051,
         "rezerv": 184021,
-        "yDogrudan": 221209,
+        "yDogrudan": 221170,
         "yPortfoy": 142503,
         "yHisse": 40697,
         "yBorcSenedi": 101806,
         "yTurev": 3483,
-        "yDiger": 402639
+        "yDiger": 402711
       },
       {
         "yil": 2026,
         "ceyrek": 1,
-        "net": -362101,
-        "varlik": 411256,
-        "yukumluluk": 773357,
+        "net": -362331,
+        "varlik": 411208,
+        "yukumluluk": 773539,
         "vDogrudan": 78681,
         "vPortfoy": 10228,
         "vTurev": 3093,
-        "vDiger": 168480,
+        "vDiger": 168432,
         "rezerv": 150774,
-        "yDogrudan": 219110,
+        "yDogrudan": 219072,
         "yPortfoy": 142154,
         "yHisse": 43330,
         "yBorcSenedi": 98824,
         "yTurev": 6627,
-        "yDiger": 405466
+        "yDiger": 405686
       },
       {
         "yil": 2026,
         "ceyrek": 2,
-        "net": -389768,
-        "varlik": 400751,
-        "yukumluluk": 790519,
+        "net": -393198,
+        "varlik": 400723,
+        "yukumluluk": 793921,
         "vDogrudan": 81181,
         "vPortfoy": 9102,
         "vTurev": 2462,
-        "vDiger": 160580,
+        "vDiger": 160552,
         "rezerv": 147426,
-        "yDogrudan": 212991,
+        "yDogrudan": 212955,
         "yPortfoy": 154519,
         "yHisse": 49661,
         "yBorcSenedi": 104858,
         "yTurev": 6984,
-        "yDiger": 416025
+        "yDiger": 419463
       },
       {
         "yil": 2026,
         "ceyrek": 3,
-        "net": -320399,
-        "varlik": 428490,
-        "yukumluluk": 748889,
+        "net": -324825,
+        "varlik": 428462,
+        "yukumluluk": 753287,
         "vDogrudan": 83048,
         "vPortfoy": 9188,
         "vTurev": 3054,
-        "vDiger": 167131,
+        "vDiger": 167103,
         "rezerv": 166069,
-        "yDogrudan": 175172,
-        "yPortfoy": 149451,
+        "yDogrudan": 175167,
+        "yPortfoy": 149588,
         "yHisse": 41398,
-        "yBorcSenedi": 108053,
+        "yBorcSenedi": 108190,
         "yTurev": 4071,
-        "yDiger": 420195
+        "yDiger": 424461
       }
     ],
-    "alinma": "2026-11-20T07:56:22.637Z"
+    "alinma": "2026-12-18T07:49:10.012Z"
   },
   "reelGuven": {
     "kaynak": {
