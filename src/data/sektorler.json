@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-19T03:54:35.326Z",
+  "guncelleme": "2026-12-19T05:54:25.770Z",
   "donemEtiketi": "BIST Sektör Performans Karnesi",
   "kaynak": {
     "ad": "Borsa İstanbul & Piyasa Verisi",
@@ -287,7 +287,7 @@
       ],
       "dinamik": "Sanayi üretimi kapasite kullanım oranı, ihracat pazarları (özellikle AB) ve emtia fiyatlarına duyarlıdır.",
       "deger": 13070.49,
-      "gunluk": 1.8,
+      "gunluk": 3.2,
       "oncekiKapanis": 12668.3,
       "zaman": "2026-12-18T15:10:12.000Z"
     },
@@ -344,8 +344,8 @@
       ],
       "dinamik": "Yabancı sermaye giriş-çıkışları, küresel risk iştahı ve makro ekonomik göstergelerin birincil özetidir.",
       "deger": 11009.96,
-      "gunluk": 1.1,
-      "oncekiKapanis": 10707.8,
+      "gunluk": 2.8,
+      "oncekiKapanis": 10891.5,
       "zaman": "2026-12-18T15:10:11.000Z"
     },
     {
@@ -439,7 +439,7 @@
       ],
       "dinamik": "Türkiye borsa toplam piyasa değerinin yaklaşık %75’ini temsil eder; en derin ve en likit pazardır.",
       "deger": 13918.55,
-      "gunluk": 1.5,
+      "gunluk": 3.4,
       "oncekiKapanis": 13458.2,
       "zaman": "2026-12-18T15:10:10.000Z"
     },
@@ -458,7 +458,7 @@
       ],
       "dinamik": "TCMB faiz kararları, net faiz marjı, kredi büyümesi ve ülke risk primi (CDS) ile doğrudan koreledir.",
       "deger": 13964.18,
-      "gunluk": 0.1,
+      "gunluk": 1.7,
       "oncekiKapanis": 13730.5,
       "zaman": "2026-12-18T15:10:12.000Z"
     },
