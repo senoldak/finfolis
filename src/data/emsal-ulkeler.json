@@ -1,8 +1,8 @@
 {
-  "alinma": "2026-12-19T17:54:11.027Z",
+  "alinma": "2026-12-19T19:48:30.339Z",
   "oecdAlinma": {
-    "kei": "2026-12-19T17:54:11.027Z",
-    "fiyat": "2026-12-19T17:54:11.027Z"
+    "kei": "2026-12-19T19:48:30.339Z",
+    "fiyat": "2026-12-19T19:48:30.339Z"
   },
   "referansTarih": "2026-12-15",
   "kaynaklar": [
@@ -249,12 +249,12 @@
         "deger": 1.94
       },
       "tufe": {
-        "donem": "2026-10",
-        "deger": 3.7
+        "donem": "2026-11",
+        "deger": 3.6
       },
       "cekirdek": {
-        "donem": "2026-10",
-        "deger": 3.1
+        "donem": "2026-11",
+        "deger": 3
       },
       "issizlik": {
         "donem": "2026-Q3",
@@ -270,8 +270,8 @@
         "deger": 5.2
       },
       "reel": {
-        "deger": 0.3,
-        "tufeDonem": "2026-10"
+        "deger": 0.4,
+        "tufeDonem": "2026-11"
       }
     },
     {
@@ -393,12 +393,12 @@
       "ad": "Yeni Zelanda",
       "grup": "gelismis",
       "gsyhCeyrek": {
-        "donem": "2026-Q2",
-        "deger": 0.36
+        "donem": "2026-Q3",
+        "deger": 0.6
       },
       "gsyhYillik": {
-        "donem": "2026-Q2",
-        "deger": 3.01
+        "donem": "2026-Q3",
+        "deger": 2.34
       },
       "tufe": null,
       "cekirdek": null,
@@ -728,8 +728,8 @@
         "deger": 3.64
       },
       "tufe": {
-        "donem": "2026-10",
-        "deger": 3.5
+        "donem": "2026-11",
+        "deger": 3.1
       },
       "cekirdek": {
         "donem": "2025-12",
@@ -749,8 +749,8 @@
         "deger": 6.18
       },
       "reel": {
-        "deger": 0.25,
-        "tufeDonem": "2026-10"
+        "deger": 0.65,
+        "tufeDonem": "2026-11"
       }
     },
     {
@@ -804,8 +804,8 @@
         "deger": 1.25
       },
       "tufe": {
-        "donem": "2026-10",
-        "deger": 5.02
+        "donem": "2026-11",
+        "deger": 5.22
       },
       "cekirdek": null,
       "issizlik": null,
@@ -819,8 +819,8 @@
         "deger": 8.76
       },
       "reel": {
-        "deger": 2.23,
-        "tufeDonem": "2026-10"
+        "deger": 2.03,
+        "tufeDonem": "2026-11"
       }
     },
     {
