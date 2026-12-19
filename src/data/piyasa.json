@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-18T21:41:20.342Z",
+  "guncelleme": "2026-12-19T03:41:15.322Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -7,7 +7,7 @@
       "deger": 51.417,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 42.734,
+      "onceki": 42.809,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -293,7 +293,7 @@
       "deger": 55.0372,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 50.0799,
+      "onceki": 50.1381,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -579,7 +579,7 @@
       "deger": 31.837,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 27.434,
+      "onceki": 27.227,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -894,16 +894,16 @@
     {
       "id": "bist100",
       "ad": "BIST 100",
-      "deger": 10891.5,
+      "deger": 11010,
       "ondalik": 2,
       "simge": "fabrika",
       "kaynak": {
         "ad": "Piyasa kapanış verisi",
         "url": "https://finfolis.com/yayin-ilkeleri/#piyasa-verisi"
       },
-      "zaman": "2026-12-17T00:00:00+03:00",
+      "zaman": "2026-12-18T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 1.7,
+      "degisim": 1.1,
       "gecmis": [
         {
           "tarih": "2026-09-21",
@@ -1156,13 +1156,17 @@
         {
           "tarih": "2026-12-17",
           "deger": 10891.5
+        },
+        {
+          "tarih": "2026-12-18",
+          "deger": 11010
         }
       ]
     },
     {
       "id": "altin",
       "ad": "Ons altın (USD)",
-      "deger": 3669.5,
+      "deger": 3675.1001,
       "ondalik": 2,
       "simge": "altigen",
       "kaynak": {
@@ -1171,7 +1175,7 @@
       },
       "zaman": "2026-12-18T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": -1.7,
+      "degisim": -1.6,
       "gecmis": [
         {
           "tarih": "2026-09-21",
@@ -1427,7 +1431,7 @@
         },
         {
           "tarih": "2026-12-18",
-          "deger": 3669.5
+          "deger": 3675.1001
         }
       ],
       "onEk": "$"
