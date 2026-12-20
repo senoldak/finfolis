@@ -1,5 +1,5 @@
 {
-  "alinma": "2026-12-20T19:45:55.163Z",
+  "alinma": "2026-12-20T21:43:49.682Z",
   "kaynaklar": [
     {
       "ad": "TÜİK ulusal veri yayımlama takvimi (Resmi İstatistik Portalı)",
@@ -15,105 +15,6 @@
     }
   ],
   "olaylar": [
-    {
-      "tarih": "2026-11-20",
-      "saat": "10:00",
-      "kurum": "TCMB",
-      "baslik": "İktisadi Yönelim İstatistikleri ve Reel Kesim Güven Endeksi",
-      "donem": "Kasım 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Iktisadi+Yonelim+Istatistikleri+ve+Reel+Kesim+Guven+Endeksi/",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-11-20",
-      "saat": "10:00",
-      "kurum": "TCMB",
-      "baslik": "İmalat Sanayi Kapasite Kullanım Oranı",
-      "donem": "Kasım 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Reel+Sektor+Istatistikleri/Imalat+Sanayi+Kapasite+Kullanim+Orani/",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-11-20",
-      "saat": "10:00",
-      "kurum": "TCMB",
-      "baslik": "Türkiye Dış Borç İstatistikleri",
-      "donem": "3. Çeyrek 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Dis+Borc/",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-11-20",
-      "saat": "10:00",
-      "kurum": "TCMB",
-      "baslik": "Uluslararası Yatırım Pozisyonu (Aylık)",
-      "donem": "Eylül 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Yatirim+Pozisyonu/",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-11-20",
-      "saat": "10:00",
-      "kurum": "TCMB",
-      "baslik": "Uluslararası Yatırım Pozisyonu (Üç Aylık)",
-      "donem": "3. Çeyrek 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Yatirim+Pozisyonu/",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-11-20",
-      "saat": "10:00",
-      "kurum": "TCMB",
-      "baslik": "Yatırım Eğilimi İstatistikleri",
-      "donem": "Güz 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Yatirim+Egilimi+Istatistikleri/",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-11-20",
-      "saat": "10:00",
-      "kurum": "TCMB",
-      "baslik": "Yurt Dışı Portföy Yatırım İstatistikleri",
-      "donem": "3. Çeyrek 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Yatirim+Pozisyonu/",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-11-20",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Çocuklarda Bilişim Teknolojileri Kullanım Araştırması",
-      "donem": "2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Çocuklarda-Bilişim-Teknolojileri-Kullanım-Araştırması-2026-58136&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-11-20",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Tarımsal Girdi Fiyat Endeksi",
-      "donem": "Eylül 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tarımsal-Girdi-Fiyat-Endeksi-Eylül-2026-58086&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-11-20",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Tüketici Güven Endeksi",
-      "donem": "Kasım 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tüketici-Güven-Endeksi-Kasım-2026-58179&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-11-20",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Yurt Dışı Üretici Fiyat Endeksi",
-      "donem": "Ekim 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yurt-Dışı-Üretici-Fiyat-Endeksi-Ekim-2026-58111&dil=1",
-      "kaynak": "tuik"
-    },
     {
       "tarih": "2026-11-23",
       "saat": "10:00",

@@ -96,6 +96,38 @@
         1726.036
       ],
       "birim": "milyonUsd"
+    },
+    {
+      "model": "hal-toplam",
+      "surum": "hal-toplam-v1",
+      "hedef": "2026-12",
+      "yapildi": "2026-12-21",
+      "tahmin": 3.3918,
+      "a80": [
+        -3.0301,
+        15.1707
+      ],
+      "a95": [
+        -12.389,
+        18.223
+      ],
+      "birim": "yuzde"
+    },
+    {
+      "model": "hal-sebze",
+      "surum": "hal-sebze-v1",
+      "hedef": "2026-12",
+      "yapildi": "2026-12-21",
+      "tahmin": 6.0444,
+      "a80": [
+        -2.1324,
+        20.1885
+      ],
+      "a95": [
+        -7.6248,
+        23.0044
+      ],
+      "birim": "yuzde"
     }
   ]
 }
