@@ -1,8 +1,8 @@
 {
-  "alinma": "2026-12-20T05:45:31.866Z",
+  "alinma": "2026-12-20T07:47:58.290Z",
   "oecdAlinma": {
-    "kei": "2026-12-20T05:45:31.866Z",
-    "fiyat": "2026-12-20T05:45:31.866Z"
+    "kei": "2026-12-20T07:47:58.290Z",
+    "fiyat": "2026-12-20T07:47:58.290Z"
   },
   "referansTarih": "2026-12-15",
   "kaynaklar": [
@@ -97,12 +97,12 @@
         "deger": 2.19
       },
       "tufe": {
-        "donem": "2026-11",
-        "deger": 30.08
+        "donem": "2026-10",
+        "deger": 29.77
       },
       "cekirdek": {
-        "donem": "2026-11",
-        "deger": 27.7
+        "donem": "2026-10",
+        "deger": 28.23
       },
       "issizlik": {
         "donem": "2026-10",
@@ -115,8 +115,8 @@
       },
       "tahvil": null,
       "reel": {
-        "deger": 5.92,
-        "tufeDonem": "2026-11"
+        "deger": 6.23,
+        "tufeDonem": "2026-10"
       }
     },
     {
@@ -393,12 +393,12 @@
       "ad": "Yeni Zelanda",
       "grup": "gelismis",
       "gsyhCeyrek": {
-        "donem": "2026-Q2",
-        "deger": 0.36
+        "donem": "2026-Q3",
+        "deger": 0.6
       },
       "gsyhYillik": {
-        "donem": "2026-Q2",
-        "deger": 3.01
+        "donem": "2026-Q3",
+        "deger": 2.34
       },
       "tufe": null,
       "cekirdek": null,
