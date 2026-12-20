@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-19T05:41:22.028Z",
+  "guncelleme": "2026-12-20T03:41:26.887Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -17,10 +17,6 @@
       "gecerlilik": "kur",
       "degisim": 0.2,
       "gecmis": [
-        {
-          "tarih": "2026-09-18",
-          "deger": 48.785
-        },
         {
           "tarih": "2026-09-21",
           "deger": 48.799
@@ -304,10 +300,6 @@
       "degisim": 0.1,
       "gecmis": [
         {
-          "tarih": "2026-09-18",
-          "deger": 55.9077
-        },
-        {
           "tarih": "2026-09-21",
           "deger": 56.0701
         },
@@ -589,10 +581,6 @@
       "gecerlilik": "kur",
       "degisim": 0,
       "gecmis": [
-        {
-          "tarih": "2026-09-18",
-          "deger": 30.899
-        },
         {
           "tarih": "2026-09-21",
           "deger": 31.029
