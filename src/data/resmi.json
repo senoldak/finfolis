@@ -22691,9 +22691,18 @@
         "tuketim": 72.6,
         "ara": 74.5,
         "yatirim": 72.5
+      },
+      {
+        "yil": 2026,
+        "ay": 12,
+        "arindirilmis": 73.3,
+        "ham": 73.4,
+        "tuketim": 72.1,
+        "ara": 74.2,
+        "yatirim": 69.5
       }
     ],
-    "alinma": "2026-11-20T07:56:22.637Z"
+    "alinma": "2026-12-21T07:56:39.265Z"
   },
   "kurHaftalik": {
     "kaynak": {
@@ -152296,6 +152305,20 @@
         "ihracat": 115.2,
         "yatirim": 99.8,
         "gidisat": 85.6
+      },
+      {
+        "yil": 2026,
+        "ay": 12,
+        "endeks": 97.5,
+        "ham": 94.5,
+        "siparis": 82.5,
+        "stok": 96.4,
+        "uretim": 114.1,
+        "istihdam": 100.5,
+        "siparisSon3": 98.3,
+        "ihracat": 110.4,
+        "yatirim": 97.2,
+        "gidisat": 80.5
       }
     ],
     "finans": [
@@ -153700,7 +153723,7 @@
         "talepGelecek3": 178.6
       }
     ],
-    "alinma": "2026-11-23T07:55:26.764Z"
+    "alinma": "2026-12-21T07:56:39.265Z"
   },
   "ticariGayrimenkul": {
     "kaynak": {
