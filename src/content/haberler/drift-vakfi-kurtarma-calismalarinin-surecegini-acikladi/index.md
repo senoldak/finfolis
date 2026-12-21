@@ -22,7 +22,7 @@ sirada:
 why_matters: "Milyonlarca doların dondurulduğu ve kurtarma havuzu ödemelerinin hızlandığı bu süreç, kripto varlık güvenliği ve mağdur tazminatlarının takibi açısından önem taşıyor."
 key_points:
   - "Drift Vakfı, 295 milyon dolarlık saldırı sonrası kurtarma çalışmalarının süreceğini açıkladı."
-  - "Toplam redemtion ödemeleri pazartesi günkü yaklaşık 6.300 dolardan 27.790 dolara yükseldi."
+  - "Toplam redemption ödemeleri pazartesi günkü yaklaşık 6.300 dolardan 27.790 dolara yükseldi."
   - "Kurtarma havuzunun büyüklüğü çarşamba günü 3,09 milyon dolar olarak kaydedildi."
 cover: kapak.png
 coverAlt: "Küresel · Drift Vakfı kurtarma çalışmalarının süreceğini açıkladı"

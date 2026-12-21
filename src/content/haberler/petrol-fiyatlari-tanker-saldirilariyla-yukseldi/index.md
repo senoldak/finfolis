@@ -16,7 +16,7 @@ rakamlar:
     deger: "2,1 milyon varil"
   - etiket: "Toplam stok"
     deger: "422,5 milyon varil"
-why_matters: "Orta Doğu'daki jeotaktik gerilimler ve arz endişeleri küresel enerji fiyatlarının dalgalanmasına yol açarak piyasaları etkiliyor."
+why_matters: "Orta Doğu'daki jeopolitik gerilimler ve arz endişeleri küresel enerji fiyatlarının dalgalanmasına yol açarak piyasaları etkiliyor."
 key_points:
   - "Brent petrol vadeli işlemleri varil başına 87,99 dolara çıktı"
   - "ABD ham petrol stokları 2,1 milyon varil azaldı"

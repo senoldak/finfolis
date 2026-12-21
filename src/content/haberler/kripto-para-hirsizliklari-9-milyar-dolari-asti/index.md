@@ -16,7 +16,7 @@ rakamlar:
     deger: "6,3 milyar dolar"
   - etiket: "Bitcoin değer kaybı"
     deger: "yüzde 50"
-why_matters: "Artan kripto para hırsızlıkları ve siber güvenlik açıkreducing dijital varlıkların güvenilirliğini sarsarken, piyasalarda ve teknoloji sektöründe daha sıkı güvenlik standartlarının benimsenmesi yönündeki kaygıları artırıyor."
+why_matters: "Artan kripto para hırsızlıkları ve siber güvenlik açıkları dijital varlıkların güvenilirliğini sarsarken, piyasalarda ve teknoloji sektöründe daha sıkı güvenlik standartlarının benimsenmesi yönündeki kaygıları artırıyor."
 key_points:
   - "Kripto para hırsızlıkları 2026 yılında 9 milyar doları geçti"
   - "Siber saldırı kayıpları 2025 yılına göre yüzde 210 arttı"

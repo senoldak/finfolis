@@ -21,7 +21,7 @@ coverAlt: "Piyasa bülteninin öne çıkan başlıkları"
 
 ## ABD
 
-- **ABD Borsalarında Düşüş:** Yapay zekâ ticaretine yönelik devam eden endişeler ve para politikalası yetkililerinin şahin eğilimli adımları nedeniyle ABD hisse senetleri genel olarak düşüşle kapandı.
+- **ABD Borsalarında Düşüş:** Yapay zekâ ticaretine yönelik devam eden endişeler ve para politikası yetkililerinin şahin eğilimli adımları nedeniyle ABD hisse senetleri genel olarak düşüşle kapandı.
 - **Oracle Hisselerinde Artış:** Google ve Meta ile yapılan yeni bulut sözleşmeleri, yatırımcılara Oracle'ın yapay zekâ hamlesi konusunda güven veriyor.
 
 ## Avrupa

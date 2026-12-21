@@ -25,7 +25,7 @@ coverAlt: "Avrupa · Hükümet refah harcamalarını azaltmak için yoğun şeki
 coverSitede: false
 ---
 
-Hükümet, artan refah harcamalarının maliyetini düşürmek amacıyla çalışmalarını sürdürüyor. Bütçenin ardından Hazine Bakanı John Healey, yardımların yükselen maliyetleri nedeniyle yayın kuruluşları tarafından sorularla karşılaştı. Sorumluluk Ofisi (OBR), hastalık ve engellilik yardımlarının on yılın sonundan önce yılda 100 milyar sterline ulaşabileceği uyarısında bulundu. Hazine yetkilileri, Healey'in açıklamalarının bir sonraki seçimden önce faturanın düşmeye başlaymasını istediği şeklinde yorumlanmasına karşı çıktı.
+Hükümet, artan refah harcamalarının maliyetini düşürmek amacıyla çalışmalarını sürdürüyor. Bütçenin ardından Hazine Bakanı John Healey, yardımların yükselen maliyetleri nedeniyle yayın kuruluşları tarafından sorularla karşılaştı. Sorumluluk Ofisi (OBR), hastalık ve engellilik yardımlarının on yılın sonundan önce yılda 100 milyar sterline ulaşabileceği uyarısında bulundu. Hazine yetkilileri, Healey'in açıklamalarının bir sonraki seçimden önce faturanın düşmeye başlamasını istediği şeklinde yorumlanmasına karşı çıktı.
 
 Başbakan Andy Burnham, 29 Ekim 2026 Perşembe günü Derby ziyareti sırasında yaptığı açıklamada refah faturasını olabilecek en kısa sürede aşağı çekmek istediklerini ve bu doğrultuda yoğun bir şekilde çalıştıklarını ifade etti. Bütçenin ardından önlerindeki en büyük önceliğin uzun süredir beklenen Milburn raporunun yayımlanması olduğunu belirten Burnham, insanları yardımlardan uzaklaştırıp iş sahibi olmaya desteklemek istediklerini vurguladı ve bu konuda herhangi bir gecikme olmayacağını kaydetti.
 

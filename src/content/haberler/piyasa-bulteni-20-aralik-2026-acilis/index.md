@@ -31,7 +31,7 @@ coverAlt: "Piyasa bülteninin öne çıkan başlıkları"
 ## Küresel
 
 - **Rus Dizeline Yeni Alıcılar:** Rusya, ABD tarafından reddedilen dizel yakıtı için yeni alıcılar buldu.
-- **Almanya Enerji İhtiyacı:** Almanya'nın ışıkları açık tutabilmek için 50 yeni güç santrazine ihtiyaç duyabileceği belirtildi.
+- **Almanya Enerji İhtiyacı:** Almanya'nın ışıkları açık tutabilmek için 50 yeni güç santraline ihtiyaç duyabileceği belirtildi.
 - **Körfez Taşımacılığı Testi:** Suudi Arabistan'ın Doğu-Batı boru hattındaki hasar ve Fujairah saldırıları Körfezdeki mekik taşımacılığını test ediyor.
 
 ## Göstergeler

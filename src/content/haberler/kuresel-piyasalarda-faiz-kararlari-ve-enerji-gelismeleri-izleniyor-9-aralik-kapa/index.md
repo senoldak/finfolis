@@ -1,6 +1,6 @@
 ---
 title: "Küresel piyasalarda faiz kararları ve enerji gelişmeleri izleniyor · 9 Aralık, kapanış"
-description: "Amerika Birleşik Devletleri Merkez Bankasının faiz adımları ve küresel piyasalardaki gelişmeler yatırımcıların odağında yer alıyor. Çin'in en büyük petrol refinerisi Sinopec, ülkenin petrol talebinde rekor bir düşüş görüldüğünü bildirdi."
+description: "Amerika Birleşik Devletleri Merkez Bankasının faiz adımları ve küresel piyasalardaki gelişmeler yatırımcıların odağında yer alıyor. Çin'in en büyük petrol rafinerisi Sinopec, ülkenin petrol talebinde rekor bir düşüş görüldüğünü bildirdi."
 date: 2026-12-10T04:29:40.000Z
 category: "ekonomi"
 tur: "haber"
@@ -37,4 +37,4 @@ Başkan Donald Trump, Federal Rezerv yetkililerine borçlanma maliyetlerini dü�
 
 Öte yandan, ABD tüketici fiyat verileri öncesinde piyasalar ocak ayındaki olası bir faiz kararını değerlendiriyor. Manşet enflasyonun enerji fiyatlarındaki düşüşle birlikte aylık bazda yüzde 0,1 oranında gerilemesi bekleniyor. Çekirdek enflasyonun ise aylık bazda yüzde 0,2 artış göstermesi öngörülüyor. Morgan Stanley çekirdek okumanın ocak ayında sabit tutulabileceğini öngörürken, JPMorgan ve BofA artış bekliyor.
 
-Amerika Birleşik Devletleri borsaları, merkez bankasının faiz artışı sinyalleri vermesi ve ek faiz artışlarına işaret etmesinin ardından düşüş yaşadı. S&P 500 ve Dow Jones Endeksi yaklaşık yüzde 0,8 oranında gerilerken, Nasdaq Bileşik Endeksi yüzde 0,7 civarında düşüş kaydetti. Faiz oranının yüzde 4,00 ile yüzde 4,25 aralığına yükseltilmesi, 2026 yılı içerisindeki ikinci faiz artışı olarak kayıtlara geçti. Çin'in en büyük petrol refinerisi Sinopec, ülkenin petrol talebinde rekor bir düşüş görüldüğünü açıkladı.
+Amerika Birleşik Devletleri borsaları, merkez bankasının faiz artışı sinyalleri vermesi ve ek faiz artışlarına işaret etmesinin ardından düşüş yaşadı. S&P 500 ve Dow Jones Endeksi yaklaşık yüzde 0,8 oranında gerilerken, Nasdaq Bileşik Endeksi yüzde 0,7 civarında düşüş kaydetti. Faiz oranının yüzde 4,00 ile yüzde 4,25 aralığına yükseltilmesi, 2026 yılı içerisindeki ikinci faiz artışı olarak kayıtlara geçti. Çin'in en büyük petrol rafinerisi Sinopec, ülkenin petrol talebinde rekor bir düşüş görüldüğünü açıkladı.
