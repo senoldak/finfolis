@@ -1,5 +1,5 @@
 {
-  "alinma": "2026-12-22T20:00:40.786Z",
+  "alinma": "2026-12-22T21:55:00.374Z",
   "kaynaklar": [
     {
       "ad": "TÜİK ulusal veri yayımlama takvimi (Resmi İstatistik Portalı)",
@@ -1421,6 +1421,15 @@
       "saat": null,
       "kurum": "TCMB",
       "baslik": "PPK toplantı özeti",
+      "donem": null,
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim",
+      "kaynak": "tcmb-takvim"
+    },
+    {
+      "tarih": "2027-04-22",
+      "saat": null,
+      "kurum": "TCMB",
+      "baslik": "PPK toplantı kararı",
       "donem": null,
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim",
       "kaynak": "tcmb-takvim"
