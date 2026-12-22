@@ -1,7 +1,7 @@
 {
   "kur": {
-    "tarih": "2026-12-21",
-    "bultenNo": "2026/240",
+    "tarih": "2026-12-22",
+    "bultenNo": "2026/241",
     "kaynak": {
       "ad": "TCMB gösterge niteliğindeki döviz kurları",
       "url": "https://www.tcmb.gov.tr/kurlar/today.xml"
@@ -11,116 +11,116 @@
         "kod": "USD",
         "ad": "ABD DOLARI",
         "birim": 1,
-        "dovizAlis": 51.3481,
-        "dovizSatis": 51.4406,
-        "efektifAlis": 51.3122,
-        "efektifSatis": 51.5178
+        "dovizAlis": 51.3744,
+        "dovizSatis": 51.467,
+        "efektifAlis": 51.3385,
+        "efektifSatis": 51.5442
       },
       {
         "kod": "AUD",
         "ad": "AVUSTRALYA DOLARI",
         "birim": 1,
-        "dovizAlis": 33.1996,
-        "dovizSatis": 33.4161,
-        "efektifAlis": 33.0469,
-        "efektifSatis": 33.6166
+        "dovizAlis": 33.2969,
+        "dovizSatis": 33.514,
+        "efektifAlis": 33.1437,
+        "efektifSatis": 33.7151
       },
       {
         "kod": "DKK",
         "ad": "DANİMARKA KRONU",
         "birim": 1,
-        "dovizAlis": 7.3325,
-        "dovizSatis": 7.3685,
-        "efektifAlis": 7.3274,
-        "efektifSatis": 7.3855
+        "dovizAlis": 7.3418,
+        "dovizSatis": 7.3779,
+        "efektifAlis": 7.3367,
+        "efektifSatis": 7.3949
       },
       {
         "kod": "EUR",
         "ad": "EURO",
         "birim": 1,
-        "dovizAlis": 54.901,
-        "dovizSatis": 54.9999,
-        "efektifAlis": 54.8625,
-        "efektifSatis": 55.0824
+        "dovizAlis": 54.9634,
+        "dovizSatis": 55.0624,
+        "efektifAlis": 54.9249,
+        "efektifSatis": 55.145
       },
       {
         "kod": "GBP",
         "ad": "İNGİLİZ STERLİNİ",
         "birim": 1,
-        "dovizAlis": 65.5057,
-        "dovizSatis": 65.8472,
-        "efektifAlis": 65.4598,
-        "efektifSatis": 65.946
+        "dovizAlis": 65.5093,
+        "dovizSatis": 65.8509,
+        "efektifAlis": 65.4635,
+        "efektifSatis": 65.9497
       },
       {
         "kod": "CHF",
         "ad": "İSVİÇRE FRANGI",
         "birim": 1,
-        "dovizAlis": 59.045,
-        "dovizSatis": 59.4241,
-        "efektifAlis": 58.9564,
-        "efektifSatis": 59.5132
+        "dovizAlis": 59.2175,
+        "dovizSatis": 59.5977,
+        "efektifAlis": 59.1286,
+        "efektifSatis": 59.6871
       },
       {
         "kod": "SEK",
         "ad": "İSVEÇ KRONU",
         "birim": 1,
-        "dovizAlis": 4.8585,
-        "dovizSatis": 4.9088,
-        "efektifAlis": 4.8551,
-        "efektifSatis": 4.9201
+        "dovizAlis": 4.8698,
+        "dovizSatis": 4.9202,
+        "efektifAlis": 4.8664,
+        "efektifSatis": 4.9315
       },
       {
         "kod": "CAD",
         "ad": "KANADA DOLARI",
         "birim": 1,
-        "dovizAlis": 35.5769,
-        "dovizSatis": 35.7373,
-        "efektifAlis": 35.4452,
-        "efektifSatis": 35.8731
+        "dovizAlis": 35.7128,
+        "dovizSatis": 35.8739,
+        "efektifAlis": 35.5807,
+        "efektifSatis": 36.0102
       },
       {
         "kod": "KWD",
         "ad": "KUVEYT DİNARI",
         "birim": 1,
-        "dovizAlis": 164.6044,
-        "dovizSatis": 166.7583,
-        "efektifAlis": 162.1354,
-        "efektifSatis": 169.2597
+        "dovizAlis": 164.742,
+        "dovizSatis": 166.8976,
+        "efektifAlis": 162.2708,
+        "efektifSatis": 169.4011
       },
       {
         "kod": "NOK",
         "ad": "NORVEÇ KRONU",
         "birim": 1,
-        "dovizAlis": 5.1395,
-        "dovizSatis": 5.174,
-        "efektifAlis": 5.1359,
-        "efektifSatis": 5.1859
+        "dovizAlis": 5.1585,
+        "dovizSatis": 5.1932,
+        "efektifAlis": 5.1549,
+        "efektifSatis": 5.2052
       },
       {
         "kod": "SAR",
         "ad": "SUUDİ ARABİSTAN RİYALİ",
         "birim": 1,
-        "dovizAlis": 13.6876,
-        "dovizSatis": 13.7123,
-        "efektifAlis": 13.5849,
-        "efektifSatis": 13.8151
+        "dovizAlis": 13.6966,
+        "dovizSatis": 13.7212,
+        "efektifAlis": 13.5938,
+        "efektifSatis": 13.8241
       },
       {
         "kod": "JPY",
         "ad": "JAPON YENİ",
         "birim": 100,
-        "dovizAlis": 31.6926,
-        "dovizSatis": 31.9025,
-        "efektifAlis": 31.5753,
-        "efektifSatis": 32.0237
+        "dovizAlis": 31.7265,
+        "dovizSatis": 31.9366,
+        "efektifAlis": 31.6091,
+        "efektifSatis": 32.058
       },
       {
         "kod": "RON",
         "ad": "RUMEN LEYİ",
         "birim": 1,
-        "dovizAlis": 10.2083,
-        "dovizSatis": 10.3419,
+        "dovizAlis": 10.2176,
+        "dovizSatis": 10.3512,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -128,8 +128,8 @@
         "kod": "RUB",
         "ad": "RUS RUBLESİ",
         "birim": 1,
-        "dovizAlis": 0.61406,
-        "dovizSatis": 0.6221,
+        "dovizAlis": 0.61827,
+        "dovizSatis": 0.62636,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -137,8 +137,8 @@
         "kod": "CNY",
         "ad": "ÇİN YUANI",
         "birim": 1,
-        "dovizAlis": 7.6142,
-        "dovizSatis": 7.7138,
+        "dovizAlis": 7.6175,
+        "dovizSatis": 7.7171,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -146,8 +146,8 @@
         "kod": "PKR",
         "ad": "PAKİSTAN RUPİSİ",
         "birim": 1,
-        "dovizAlis": 0.1847,
-        "dovizSatis": 0.18712,
+        "dovizAlis": 0.185,
+        "dovizSatis": 0.18742,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -155,8 +155,8 @@
         "kod": "QAR",
         "ad": "KATAR RİYALİ",
         "birim": 1,
-        "dovizAlis": 14.0125,
-        "dovizSatis": 14.1958,
+        "dovizAlis": 14.0184,
+        "dovizSatis": 14.2018,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -164,8 +164,8 @@
         "kod": "KRW",
         "ad": "GÜNEY KORE WONU",
         "birim": 1,
-        "dovizAlis": 0.03828,
-        "dovizSatis": 0.03878,
+        "dovizAlis": 0.03813,
+        "dovizSatis": 0.03863,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -173,8 +173,8 @@
         "kod": "AZN",
         "ad": "AZERBAYCAN YENİ MANATI",
         "birim": 1,
-        "dovizAlis": 30.0355,
-        "dovizSatis": 30.4285,
+        "dovizAlis": 30.0509,
+        "dovizSatis": 30.4441,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -182,8 +182,8 @@
         "kod": "AED",
         "ad": "BİRLEŞİK ARAP EMİRLİKLERİ DİRHEMİ",
         "birim": 1,
-        "dovizAlis": 13.9022,
-        "dovizSatis": 14.0841,
+        "dovizAlis": 13.9089,
+        "dovizSatis": 14.0909,
         "efektifAlis": null,
         "efektifSatis": null
       },
@@ -191,13 +191,28 @@
         "kod": "KZT",
         "ad": "KAZAKİSTAN TENGESİ",
         "birim": 1,
-        "dovizAlis": 0.11002,
-        "dovizSatis": 0.11145,
+        "dovizAlis": 0.1101,
+        "dovizSatis": 0.11154,
         "efektifAlis": null,
         "efektifSatis": null
       }
     ],
     "gecmis": [
+      {
+        "tarih": "2026-12-22",
+        "USD": {
+          "alis": 51.3744,
+          "satis": 51.467
+        },
+        "EUR": {
+          "alis": 54.9634,
+          "satis": 55.0624
+        },
+        "GBP": {
+          "alis": 65.5093,
+          "satis": 65.8509
+        }
+      },
       {
         "tarih": "2026-12-21",
         "USD": {
@@ -632,24 +647,9 @@
           "alis": 66.6892,
           "satis": 67.0369
         }
-      },
-      {
-        "tarih": "2026-11-10",
-        "USD": {
-          "alis": 50.1078,
-          "satis": 50.1981
-        },
-        "EUR": {
-          "alis": 56.2781,
-          "satis": 56.3795
-        },
-        "GBP": {
-          "alis": 67.2269,
-          "satis": 67.5774
-        }
       }
     ],
-    "alinma": "2026-12-21T14:03:27.490Z"
+    "alinma": "2026-12-22T14:04:27.830Z"
   },
   "faiz": {
     "oran": 36,
@@ -40011,80 +40011,80 @@
       {
         "yil": 2013,
         "ay": 1,
-        "ihracat": 12263324.26,
-        "ithalat": 19564482.49,
+        "ihracat": 12263324.263,
+        "ithalat": 20396868.046,
         "yatirim": 2652643.748,
-        "ara": 14659694.65,
+        "ara": 14659694.645,
         "tuketim": 2103754.829
       },
       {
         "yil": 2013,
         "ay": 2,
-        "ihracat": 13155175.59,
-        "ithalat": 20345696.27,
+        "ihracat": 13155175.588,
+        "ithalat": 20921032.381,
         "yatirim": 2866832.535,
-        "ara": 14929019.95,
+        "ara": 14929019.953,
         "tuketim": 2517329.07
       },
       {
         "yil": 2013,
         "ay": 3,
-        "ihracat": 14066303.61,
-        "ithalat": 21322812,
+        "ihracat": 14066303.609,
+        "ithalat": 21144502.732,
         "yatirim": 2947137.935,
-        "ara": 15386025.05,
+        "ara": 15386025.045,
         "tuketim": 2960254.42
       },
       {
         "yil": 2013,
         "ay": 4,
         "ihracat": 13450014.59,
-        "ithalat": 23688344.8,
+        "ithalat": 23865018.558,
         "yatirim": 3326384.647,
-        "ara": 17525491.66,
+        "ara": 17525491.664,
         "tuketim": 2785158.832
       },
       {
         "yil": 2013,
         "ay": 5,
-        "ihracat": 14141542.93,
-        "ithalat": 23838797.46,
+        "ihracat": 14141542.927,
+        "ithalat": 24016216.59,
         "yatirim": 3521730.669,
-        "ara": 17306046.9,
+        "ara": 17306046.901,
         "tuketim": 2944402.551
       },
       {
         "yil": 2013,
         "ay": 6,
-        "ihracat": 13053396.67,
-        "ithalat": 21694291.37,
+        "ihracat": 13053396.669,
+        "ithalat": 21628131.332,
         "yatirim": 3152961.717,
-        "ara": 15823680.86,
+        "ara": 15823680.855,
         "tuketim": 2678974.553
       },
       {
         "yil": 2013,
         "ay": 7,
-        "ihracat": 13804867.16,
-        "ithalat": 23981807.87,
+        "ihracat": 13804867.164,
+        "ithalat": 23673026.213,
         "yatirim": 3506291.237,
-        "ara": 17242267.93,
+        "ara": 17242267.926,
         "tuketim": 3183254.571
       },
       {
         "yil": 2013,
         "ay": 8,
-        "ihracat": 11859734.32,
-        "ithalat": 19104383.08,
+        "ihracat": 11859734.323,
+        "ithalat": 19317256.667,
         "yatirim": 2709387.156,
-        "ara": 13762057.65,
+        "ara": 13762057.645,
         "tuketim": 2594922.184
       },
       {
         "yil": 2013,
         "ay": 9,
         "ihracat": 13824599.43,
-        "ithalat": 21328134.4,
+        "ithalat": 21387270.08,
         "yatirim": 3095053.444,
         "ara": 15277993.86,
         "tuketim": 2913529.091
@@ -40092,44 +40092,44 @@
       {
         "yil": 2013,
         "ay": 10,
-        "ihracat": 12846390.34,
-        "ithalat": 20443785.39,
+        "ihracat": 12846390.344,
+        "ithalat": 20329380.765,
         "yatirim": 2951453.11,
-        "ara": 14616276.59,
+        "ara": 14616276.589,
         "tuketim": 2846076.991
       },
       {
         "yil": 2013,
         "ay": 11,
-        "ihracat": 15100053.12,
-        "ithalat": 21916511.49,
+        "ihracat": 15100053.117,
+        "ithalat": 21961600.256,
         "yatirim": 3226048.5,
-        "ara": 15633651.08,
+        "ara": 15633651.077,
         "tuketim": 2983483.002
       },
       {
         "yil": 2013,
         "ay": 12,
-        "ihracat": 13915512.68,
-        "ithalat": 23593756.39,
+        "ihracat": 13915512.678,
+        "ithalat": 24157129.242,
         "yatirim": 3725188.314,
-        "ara": 16990235.42,
+        "ara": 16990235.419,
         "tuketim": 2839342.128
       },
       {
         "yil": 2014,
         "ay": 1,
-        "ihracat": 13056096.76,
-        "ithalat": 20139261.17,
+        "ihracat": 13056096.762,
+        "ithalat": 20944670.647,
         "yatirim": 2621452.451,
-        "ara": 15085957.67,
+        "ara": 15085957.671,
         "tuketim": 2402045.892
       },
       {
         "yil": 2014,
         "ay": 2,
-        "ihracat": 13707842.6,
-        "ithalat": 18829030.62,
+        "ihracat": 13707842.597,
+        "ithalat": 19360882.363,
         "yatirim": 2669320.394,
         "ara": 13642726.98,
         "tuketim": 2491524.729
@@ -40137,125 +40137,125 @@
       {
         "yil": 2014,
         "ay": 3,
-        "ihracat": 15431727.48,
-        "ithalat": 21284960.61,
+        "ihracat": 15431727.477,
+        "ithalat": 21286495.542,
         "yatirim": 3292024.551,
-        "ara": 14979182.12,
+        "ara": 14979182.116,
         "tuketim": 2962113.281
       },
       {
         "yil": 2014,
         "ay": 4,
-        "ihracat": 14209640.81,
-        "ithalat": 21425915.49,
+        "ihracat": 14209640.806,
+        "ithalat": 21659684.742,
         "yatirim": 3457012.597,
-        "ara": 15281665.96,
+        "ara": 15281665.962,
         "tuketim": 2652558.551
       },
       {
         "yil": 2014,
         "ay": 5,
-        "ihracat": 14460399.06,
-        "ithalat": 21480370.94,
+        "ihracat": 14460399.063,
+        "ithalat": 21337178.061,
         "yatirim": 3135716.812,
-        "ara": 15548903.05,
+        "ara": 15548903.049,
         "tuketim": 2764717.654
       },
       {
         "yil": 2014,
         "ay": 6,
-        "ihracat": 13554949.3,
-        "ithalat": 21554236.25,
+        "ihracat": 13554949.303,
+        "ithalat": 21501893.176,
         "yatirim": 3002742.965,
-        "ara": 15899355.94,
+        "ara": 15899355.943,
         "tuketim": 2597702.529
       },
       {
         "yil": 2014,
         "ay": 7,
-        "ihracat": 14039020.31,
-        "ithalat": 20769697.66,
+        "ihracat": 14039020.307,
+        "ithalat": 20718205.678,
         "yatirim": 2995790.603,
-        "ara": 14852187.81,
+        "ara": 14852187.808,
         "tuketim": 2889913.244
       },
       {
         "yil": 2014,
         "ay": 8,
-        "ihracat": 12095069.21,
-        "ithalat": 20282406.29,
+        "ihracat": 12095069.206,
+        "ithalat": 20326739.35,
         "yatirim": 2796237.583,
-        "ara": 14739920.27,
+        "ara": 14739920.269,
         "tuketim": 2714650.196
       },
       {
         "yil": 2014,
         "ay": 9,
-        "ihracat": 14376629.01,
-        "ithalat": 21463952.72,
+        "ihracat": 14376629.005,
+        "ithalat": 21747004.386,
         "yatirim": 2973744.231,
-        "ara": 15746749.12,
+        "ara": 15746749.118,
         "tuketim": 2709813.439
       },
       {
         "yil": 2014,
         "ay": 10,
-        "ihracat": 13573184.59,
-        "ithalat": 20051056.65,
+        "ihracat": 13573184.591,
+        "ithalat": 20137677.769,
         "yatirim": 2931687.952,
-        "ara": 14404934.41,
+        "ara": 14404934.412,
         "tuketim": 2682265.153
       },
       {
         "yil": 2014,
         "ay": 11,
-        "ihracat": 13782563.87,
-        "ithalat": 21707150.21,
+        "ihracat": 13782563.867,
+        "ithalat": 22146133.027,
         "yatirim": 2975078.624,
-        "ara": 16071432.85,
+        "ara": 16071432.848,
         "tuketim": 2640923.198
       },
       {
         "yil": 2014,
         "ay": 12,
-        "ihracat": 14217738.81,
-        "ithalat": 22154390.61,
+        "ihracat": 14217738.811,
+        "ithalat": 21944747.794,
         "yatirim": 3694184.116,
-        "ara": 15337341.42,
+        "ara": 15337341.424,
         "tuketim": 3074356.378
       },
       {
         "yil": 2015,
         "ay": 1,
-        "ihracat": 12910127.49,
-        "ithalat": 17055167.31,
+        "ihracat": 12910127.485,
+        "ithalat": 17515539.21,
         "yatirim": 2579508.053,
-        "ara": 12437293.57,
+        "ara": 12437293.572,
         "tuketim": 2008381.764
       },
       {
         "yil": 2015,
         "ay": 2,
-        "ihracat": 12846416.72,
-        "ithalat": 17781871.29,
+        "ihracat": 12846416.717,
+        "ithalat": 17702891.325,
         "yatirim": 2542420.146,
-        "ara": 12753864.81,
+        "ara": 12753864.811,
         "tuketim": 2440655.426
       },
       {
         "yil": 2015,
         "ay": 3,
-        "ihracat": 13215986.35,
-        "ithalat": 19529300.81,
+        "ihracat": 13215986.349,
+        "ithalat": 18972359.445,
         "yatirim": 2936482.851,
-        "ara": 13655877.05,
+        "ara": 13655877.045,
         "tuketim": 2909387.273
       },
       {
         "yil": 2015,
         "ay": 4,
-        "ihracat": 13953422.58,
-        "ithalat": 18760215.91,
+        "ihracat": 13953422.579,
+        "ithalat": 17915873.32,
         "yatirim": 3703805.576,
         "ara": 12358522.29,
         "tuketim": 2640628.33
@@ -40263,17 +40263,17 @@
       {
         "yil": 2015,
         "ay": 5,
-        "ihracat": 11607981.55,
-        "ithalat": 18319537.27,
+        "ihracat": 11607981.553,
+        "ithalat": 17860613.436,
         "yatirim": 3253697.121,
-        "ara": 12539478.18,
+        "ara": 12539478.181,
         "tuketim": 2494993.505
       },
       {
         "yil": 2015,
         "ay": 6,
-        "ihracat": 12606056.61,
-        "ithalat": 18734960.92,
+        "ihracat": 12606056.614,
+        "ithalat": 17819468.962,
         "yatirim": 3158538.47,
         "ara": 12664342.72,
         "tuketim": 2871498.443
@@ -40281,26 +40281,26 @@
       {
         "yil": 2015,
         "ay": 7,
-        "ihracat": 11745880.83,
-        "ithalat": 18976962.9,
+        "ihracat": 11745880.832,
+        "ithalat": 17892481.144,
         "yatirim": 3272730.319,
-        "ara": 12758784.85,
+        "ara": 12758784.852,
         "tuketim": 2904409.578
       },
       {
         "yil": 2015,
         "ay": 8,
-        "ihracat": 11522156.39,
-        "ithalat": 16420827.88,
+        "ihracat": 11522156.393,
+        "ithalat": 15533977.859,
         "yatirim": 2523834.227,
-        "ara": 11321363.11,
+        "ara": 11321363.109,
         "tuketim": 2538387.404
       },
       {
         "yil": 2015,
         "ay": 9,
-        "ihracat": 12065120.41,
-        "ithalat": 15912472.71,
+        "ihracat": 12065120.414,
+        "ithalat": 15462425.052,
         "yatirim": 2803755.612,
         "ara": 10885139.11,
         "tuketim": 2199981.119
@@ -40308,35 +40308,35 @@
       {
         "yil": 2015,
         "ay": 10,
-        "ihracat": 13838696.31,
-        "ithalat": 17372152.88,
+        "ihracat": 13838696.312,
+        "ithalat": 16270552.503,
         "yatirim": 3005882.305,
-        "ara": 11600653.77,
+        "ara": 11600653.773,
         "tuketim": 2735915.203
       },
       {
         "yil": 2015,
         "ay": 11,
-        "ihracat": 12311852.1,
-        "ithalat": 16256783.24,
+        "ihracat": 12311852.097,
+        "ithalat": 15479526.657,
         "yatirim": 2707441.094,
-        "ara": 11127426.2,
+        "ara": 11127426.196,
         "tuketim": 2386811.363
       },
       {
         "yil": 2015,
         "ay": 12,
-        "ihracat": 12358416.42,
-        "ithalat": 18498958.33,
+        "ihracat": 12358416.421,
+        "ithalat": 17825058.153,
         "yatirim": 3196125.668,
-        "ara": 12708748.42,
+        "ara": 12708748.422,
         "tuketim": 2569272.353
       },
       {
         "yil": 2016,
         "ay": 1,
         "ihracat": 9956568.792,
-        "ithalat": 13635978.71,
+        "ithalat": 13415013.463,
         "yatirim": 2133883.437,
         "ara": 9756020.095,
         "tuketim": 1718152.923
@@ -40345,34 +40345,34 @@
         "yil": 2016,
         "ay": 2,
         "ihracat": 12939347.18,
-        "ithalat": 16112878.42,
+        "ithalat": 14829641.656,
         "yatirim": 2858389.91,
-        "ara": 10706830.24,
+        "ara": 10706830.237,
         "tuketim": 2514211.501
       },
       {
         "yil": 2016,
         "ay": 3,
-        "ihracat": 13384191.89,
-        "ithalat": 18252854.12,
+        "ihracat": 13384191.887,
+        "ithalat": 16514311.751,
         "yatirim": 3492919.982,
-        "ara": 11762753.51,
+        "ara": 11762753.513,
         "tuketim": 2963796.398
       },
       {
         "yil": 2016,
         "ay": 4,
-        "ihracat": 12533489.67,
-        "ithalat": 16396255.05,
+        "ihracat": 12533489.672,
+        "ithalat": 15122351.905,
         "yatirim": 3033609.053,
-        "ara": 10906764.36,
+        "ara": 10906764.358,
         "tuketim": 2427068.129
       },
       {
         "yil": 2016,
         "ay": 5,
-        "ihracat": 12637024.95,
-        "ithalat": 17684751.76,
+        "ihracat": 12637024.952,
+        "ithalat": 16256522.957,
         "yatirim": 3276949.261,
         "ara": 11767284.38,
         "tuketim": 2595840.189
@@ -40380,80 +40380,80 @@
       {
         "yil": 2016,
         "ay": 6,
-        "ihracat": 13465844.8,
-        "ithalat": 19866846.22,
+        "ihracat": 13465844.799,
+        "ithalat": 18229787.119,
         "yatirim": 4115480.015,
-        "ara": 12937357.67,
+        "ara": 12937357.669,
         "tuketim": 2782665.589
       },
       {
         "yil": 2016,
         "ay": 7,
-        "ihracat": 10286292.93,
-        "ithalat": 15128604.11,
+        "ihracat": 10286292.933,
+        "ithalat": 14163680.707,
         "yatirim": 2840915.312,
-        "ara": 10048111.3,
+        "ara": 10048111.303,
         "tuketim": 2224080.977
       },
       {
         "yil": 2016,
         "ay": 8,
-        "ihracat": 12342120.33,
-        "ithalat": 16859473.73,
+        "ihracat": 12342120.329,
+        "ithalat": 15641175.126,
         "yatirim": 2869672.922,
-        "ara": 11445250.93,
+        "ara": 11445250.933,
         "tuketim": 2509386.335
       },
       {
         "yil": 2016,
         "ay": 9,
-        "ihracat": 11376777.02,
-        "ithalat": 15644417.05,
+        "ihracat": 11376777.023,
+        "ithalat": 14298783.735,
         "yatirim": 2632276.363,
-        "ara": 10585571.89,
+        "ara": 10585571.891,
         "tuketim": 2381903.588
       },
       {
         "yil": 2016,
         "ay": 10,
-        "ihracat": 13491939.03,
-        "ithalat": 17023966.73,
+        "ihracat": 13491939.034,
+        "ithalat": 15571473.41,
         "yatirim": 3022195.16,
-        "ara": 11301277.86,
+        "ara": 11301277.862,
         "tuketim": 2658246.677
       },
       {
         "yil": 2016,
         "ay": 11,
-        "ihracat": 13378228.02,
-        "ithalat": 17023106.1,
+        "ihracat": 13378228.023,
+        "ithalat": 15580104.225,
         "yatirim": 2684917.988,
-        "ara": 11558412.7,
+        "ara": 11558412.704,
         "tuketim": 2749517.21
       },
       {
         "yil": 2016,
         "ay": 12,
-        "ihracat": 13455174.64,
-        "ithalat": 18560109.87,
+        "ihracat": 13455174.639,
+        "ithalat": 17782943.542,
         "yatirim": 3016301.179,
-        "ara": 13020356.05,
+        "ara": 13020356.047,
         "tuketim": 2473173.902
       },
       {
         "yil": 2017,
         "ay": 1,
-        "ihracat": 11738727.56,
-        "ithalat": 16090782.41,
+        "ihracat": 11738727.564,
+        "ithalat": 16273841.678,
         "yatirim": 2104534.093,
-        "ara": 12121832.13,
+        "ara": 12121832.132,
         "tuketim": 1819993.5
       },
       {
         "yil": 2017,
         "ay": 2,
-        "ihracat": 12643609.01,
-        "ithalat": 16266371.71,
+        "ihracat": 12643609.013,
+        "ithalat": 15883388.358,
         "yatirim": 2380953.834,
         "ara": 11692866.34,
         "tuketim": 2156568.663
@@ -40461,89 +40461,89 @@
       {
         "yil": 2017,
         "ay": 3,
-        "ihracat": 15075608.16,
-        "ithalat": 19443396.97,
+        "ihracat": 15075608.163,
+        "ithalat": 18725815.516,
         "yatirim": 2502253.888,
-        "ara": 14427248.07,
+        "ara": 14427248.069,
         "tuketim": 2439346.935
       },
       {
         "yil": 2017,
         "ay": 4,
-        "ihracat": 13420425.68,
-        "ithalat": 17863642.56,
+        "ihracat": 13420425.677,
+        "ithalat": 17424219.74,
         "yatirim": 2515993.768,
-        "ara": 13017678.36,
+        "ara": 13017678.364,
         "tuketim": 2284832.709
       },
       {
         "yil": 2017,
         "ay": 5,
-        "ihracat": 14213768.01,
-        "ithalat": 21342618.9,
+        "ihracat": 14213768.007,
+        "ithalat": 20568519.005,
         "yatirim": 2661048.321,
-        "ara": 15866372.24,
+        "ara": 15866372.242,
         "tuketim": 2762923.049
       },
       {
         "yil": 2017,
         "ay": 6,
-        "ihracat": 13671983.57,
-        "ithalat": 19570302.01,
+        "ihracat": 13671983.566,
+        "ithalat": 18570508.069,
         "yatirim": 2638615.74,
-        "ara": 14204860.12,
+        "ara": 14204860.121,
         "tuketim": 2686217.702
       },
       {
         "yil": 2017,
         "ay": 7,
-        "ihracat": 13179496.04,
-        "ithalat": 21886375.19,
+        "ihracat": 460468.163,
+        "ithalat": 20997056.233,
         "yatirim": 3117535.798,
-        "ara": 16020730.36,
+        "ara": 16020730.357,
         "tuketim": 2626605.004
       },
       {
         "yil": 2017,
         "ay": 8,
-        "ihracat": 13916052.55,
-        "ithalat": 19473137.03,
+        "ihracat": 13916052.548,
+        "ithalat": 18776400.171,
         "yatirim": 2894539.933,
-        "ara": 14009779.26,
+        "ara": 14009779.259,
         "tuketim": 2528265.407
       },
       {
         "yil": 2017,
         "ay": 9,
         "ihracat": 12391566.74,
-        "ithalat": 20792641.51,
+        "ithalat": 19860719.634,
         "yatirim": 2747123.118,
-        "ara": 15353796.03,
+        "ara": 15353796.032,
         "tuketim": 2624613.362
       },
       {
         "yil": 2017,
         "ay": 10,
-        "ihracat": 14672918.16,
-        "ithalat": 21653372.89,
+        "ihracat": 14672918.156,
+        "ithalat": 20524532.134,
         "yatirim": 3228925.511,
-        "ara": 15419653.85,
+        "ara": 15419653.849,
         "tuketim": 2994814.878
       },
       {
         "yil": 2017,
         "ay": 11,
-        "ihracat": 14909379.88,
-        "ithalat": 20984733.45,
+        "ihracat": 14909379.879,
+        "ithalat": 19830153.867,
         "yatirim": 2920112.081,
-        "ara": 15059296.71,
+        "ara": 15059296.711,
         "tuketim": 2957220.926
       },
       {
         "yil": 2017,
         "ay": 12,
-        "ihracat": 14661083.97,
-        "ithalat": 23347753.29,
+        "ihracat": 14661083.966,
+        "ithalat": 22423090.928,
         "yatirim": 3719451.057,
         "ara": 16550032.15,
         "tuketim": 2930848.791
@@ -40551,332 +40551,332 @@
       {
         "yil": 2018,
         "ay": 1,
-        "ihracat": 13080096.76,
-        "ithalat": 22177186.46,
+        "ihracat": 13080096.762,
+        "ithalat": 22063515.723,
         "yatirim": 2767869.502,
-        "ara": 17077669.7,
+        "ara": 17077669.697,
         "tuketim": 2279745.186
       },
       {
         "yil": 2018,
         "ay": 2,
-        "ihracat": 13827132.66,
-        "ithalat": 19877242.64,
+        "ihracat": 13827132.655,
+        "ithalat": 19392863.374,
         "yatirim": 2728611.376,
-        "ara": 14704071.23,
+        "ara": 14704071.234,
         "tuketim": 2399583.872
       },
       {
         "yil": 2018,
         "ay": 3,
-        "ihracat": 16338253.92,
-        "ithalat": 22262238.3,
+        "ihracat": 16338253.918,
+        "ithalat": 21234179.698,
         "yatirim": 2863338.816,
-        "ara": 16556362.7,
+        "ara": 16556362.698,
         "tuketim": 2772172.329
       },
       {
         "yil": 2018,
         "ay": 4,
-        "ihracat": 14530822.87,
-        "ithalat": 21203475.43,
+        "ihracat": 14530822.873,
+        "ithalat": 20364164.758,
         "yatirim": 2730252.462,
-        "ara": 15922184.51,
+        "ara": 15922184.512,
         "tuketim": 2478343.599
       },
       {
         "yil": 2018,
         "ay": 5,
-        "ihracat": 15166648.04,
-        "ithalat": 23190666.03,
+        "ihracat": 15166648.044,
+        "ithalat": 22207887.195,
         "yatirim": 2914510.356,
-        "ara": 17545937.09,
+        "ara": 17545937.089,
         "tuketim": 2708345.944
       },
       {
         "yil": 2018,
         "ay": 6,
-        "ihracat": 13657091.16,
-        "ithalat": 19542776.72,
+        "ihracat": 13657091.159,
+        "ithalat": 18505149.118,
         "yatirim": 2581583.003,
-        "ara": 14219624.79,
+        "ara": 14219624.791,
         "tuketim": 2562232.356
       },
       {
         "yil": 2018,
         "ay": 7,
-        "ihracat": 14771360.7,
-        "ithalat": 20957948.65,
+        "ihracat": 14771360.698,
+        "ithalat": 20760536.156,
         "yatirim": 2927134.607,
-        "ara": 15666035.51,
+        "ara": 15666035.512,
         "tuketim": 2317010.92
       },
       {
         "yil": 2018,
         "ay": 8,
-        "ihracat": 12926754.2,
-        "ithalat": 15566872.96,
+        "ihracat": 12926754.199,
+        "ithalat": 15786070.125,
         "yatirim": 1979340.716,
-        "ara": 11945167.26,
+        "ara": 11945167.259,
         "tuketim": 1621173.087
       },
       {
         "yil": 2018,
         "ay": 9,
-        "ihracat": 15247368.85,
-        "ithalat": 16931336.46,
+        "ihracat": 15247368.846,
+        "ithalat": 17245867.002,
         "yatirim": 2094309.684,
-        "ara": 13247286.7,
+        "ara": 13247286.703,
         "tuketim": 1519435.469
       },
       {
         "yil": 2018,
         "ay": 10,
         "ihracat": 16590652.49,
-        "ithalat": 16402671.37,
+        "ithalat": 16830051.261,
         "yatirim": 1984208.669,
-        "ara": 12712969.72,
+        "ara": 12712969.721,
         "tuketim": 1619623.293
       },
       {
         "yil": 2018,
         "ay": 11,
-        "ihracat": 16386878.39,
-        "ithalat": 16295393.47,
+        "ihracat": 16386878.393,
+        "ithalat": 16467551.196,
         "yatirim": 2187737.121,
-        "ara": 12552849.82,
+        "ara": 12552849.815,
         "tuketim": 1506277.572
       },
       {
         "yil": 2018,
         "ay": 12,
-        "ihracat": 14645696.25,
-        "ithalat": 16744674.18,
+        "ihracat": 14645696.251,
+        "ithalat": 17646531.034,
         "yatirim": 2381381.333,
-        "ara": 12653086.92,
+        "ara": 12653086.918,
         "tuketim": 1636883.496
       },
       {
         "yil": 2019,
         "ay": 1,
-        "ihracat": 13875105.18,
-        "ithalat": 16164882.39,
-        "yatirim": 1580680.765,
-        "ara": 12983596.72,
-        "tuketim": 1541280.006
+        "ihracat": 13874826.012,
+        "ithalat": 17248877.702,
+        "yatirim": 1580680.764,
+        "ara": 12983596.716,
+        "tuketim": 1541281.205
       },
       {
         "yil": 2019,
         "ay": 2,
-        "ihracat": 14323197.51,
-        "ithalat": 16056511,
+        "ihracat": 14323043.042,
+        "ithalat": 16863672.641,
         "yatirim": 2344739.451,
-        "ara": 12135176.09,
-        "tuketim": 1509371.874
+        "ara": 12135175.953,
+        "tuketim": 1509374.593
       },
       {
         "yil": 2019,
         "ay": 3,
-        "ihracat": 16336019.24,
-        "ithalat": 18250424.05,
-        "yatirim": 2081294.529,
-        "ara": 14316584.45,
-        "tuketim": 1825305.889
+        "ihracat": 16335862.397,
+        "ithalat": 18835082.341,
+        "yatirim": 2081294.981,
+        "ara": 14316579.319,
+        "tuketim": 1825362.823
       },
       {
         "yil": 2019,
         "ay": 4,
-        "ihracat": 15341642.23,
-        "ithalat": 18073122.74,
-        "yatirim": 1985007.092,
-        "ara": 14359028.13,
-        "tuketim": 1673820.479
+        "ihracat": 15340619.825,
+        "ithalat": 18562148.437,
+        "yatirim": 1985007.112,
+        "ara": 14359024.788,
+        "tuketim": 1673848.841
       },
       {
         "yil": 2019,
         "ay": 5,
-        "ihracat": 16855276.44,
-        "ithalat": 18540975.38,
-        "yatirim": 2193561.146,
-        "ara": 14499002.17,
-        "tuketim": 1810375.891
+        "ihracat": 16855105.097,
+        "ithalat": 18886551.242,
+        "yatirim": 2194872.708,
+        "ara": 14498992.543,
+        "tuketim": 1810446.579
       },
       {
         "yil": 2019,
         "ay": 6,
-        "ihracat": 11635155.96,
-        "ithalat": 15064938.7,
-        "yatirim": 1886444.948,
-        "ara": 11525378.18,
-        "tuketim": 1611596.604
+        "ihracat": 11634653.881,
+        "ithalat": 15219581.627,
+        "yatirim": 1886708.786,
+        "ara": 11525081.438,
+        "tuketim": 1611168.217
       },
       {
         "yil": 2019,
         "ay": 7,
-        "ihracat": 15932825.86,
-        "ithalat": 19229093.98,
-        "yatirim": 2820264.692,
-        "ara": 14411250.7,
-        "tuketim": 1956530.218
+        "ihracat": 15932004.724,
+        "ithalat": 19502275.88,
+        "yatirim": 2820264.671,
+        "ara": 14411241.849,
+        "tuketim": 1956592.403
       },
       {
         "yil": 2019,
         "ay": 8,
-        "ihracat": 13224033.75,
-        "ithalat": 15564693.23,
-        "yatirim": 1765509.004,
-        "ara": 12253324.48,
-        "tuketim": 1497436.313
+        "ihracat": 13222876.223,
+        "ithalat": 16190583.418,
+        "yatirim": 1765551.08,
+        "ara": 12253325.081,
+        "tuketim": 1496408.466
       },
       {
         "yil": 2019,
         "ay": 9,
-        "ihracat": 15275275.1,
-        "ithalat": 16940616.39,
-        "yatirim": 2042189.93,
-        "ara": 13078039.95,
-        "tuketim": 1784837.9
+        "ihracat": 15273579.961,
+        "ithalat": 17179302.419,
+        "yatirim": 2042189.87,
+        "ara": 13078061.018,
+        "tuketim": 1784837.964
       },
       {
         "yil": 2019,
         "ay": 10,
-        "ihracat": 16414316.14,
-        "ithalat": 18176350.24,
-        "yatirim": 2275501.783,
-        "ara": 13943603.64,
-        "tuketim": 1907848.104
+        "ihracat": 16410781.68,
+        "ithalat": 18303318.264,
+        "yatirim": 2275465.233,
+        "ara": 13943650.306,
+        "tuketim": 1907951.193
       },
       {
         "yil": 2019,
         "ay": 11,
-        "ihracat": 16249041.3,
-        "ithalat": 18228550.68,
-        "yatirim": 2359873.679,
-        "ara": 13951017.3,
-        "tuketim": 1859300.504
+        "ihracat": 16242650.391,
+        "ithalat": 18441395.104,
+        "yatirim": 2359695.886,
+        "ara": 13951041.689,
+        "tuketim": 1859288.339
       },
       {
         "yil": 2019,
         "ay": 12,
-        "ihracat": 15408952.26,
-        "ithalat": 20056730.82,
-        "yatirim": 2731751.342,
-        "ara": 15075395.71,
-        "tuketim": 2219500.26
+        "ihracat": 15386718.469,
+        "ithalat": 20321044.301,
+        "yatirim": 2731407.938,
+        "ara": 15074175.077,
+        "tuketim": 2219347.973
       },
       {
         "yil": 2020,
         "ay": 1,
-        "ihracat": 14701347,
-        "ithalat": 19214398.178,
-        "yatirim": 2300789.134,
-        "ara": 14998400.56,
-        "tuketim": 1805480.709
+        "ihracat": 14701346.982,
+        "ithalat": 20074169.027,
+        "yatirim": 2299891.899,
+        "ara": 14999653.668,
+        "tuketim": 1805218.105
       },
       {
         "yil": 2020,
         "ay": 2,
-        "ihracat": 14608290,
-        "ithalat": 17643981.702,
-        "yatirim": 2187481.325,
-        "ara": 13448272.712,
-        "tuketim": 1966905.063
+        "ihracat": 14608289.785,
+        "ithalat": 17876072.896,
+        "yatirim": 2186463.416,
+        "ara": 13449901.952,
+        "tuketim": 1966249.33
       },
       {
         "yil": 2020,
         "ay": 3,
-        "ihracat": 13353076,
-        "ithalat": 18822162.535,
-        "yatirim": 2556704.165,
-        "ara": 14163831.145,
-        "tuketim": 2068480.427
+        "ihracat": 13353075.963,
+        "ithalat": 18538874.508,
+        "yatirim": 2555642.871,
+        "ara": 14165564.201,
+        "tuketim": 2067880.97
       },
       {
         "yil": 2020,
         "ay": 4,
-        "ihracat": 8978291,
-        "ithalat": 13559434.963,
-        "yatirim": 2121422.3,
-        "ara": 10008539.43,
-        "tuketim": 1398012.538
+        "ihracat": 8978290.759,
+        "ithalat": 12984564.969,
+        "yatirim": 2120603.334,
+        "ara": 10009538.294,
+        "tuketim": 1397814.193
       },
       {
         "yil": 2020,
         "ay": 5,
-        "ihracat": 9957512,
-        "ithalat": 13393625.167,
-        "yatirim": 1944366.242,
-        "ara": 10268084.349,
-        "tuketim": 1125697.88
+        "ihracat": 9957512.181,
+        "ithalat": 12981476.708,
+        "yatirim": 1943750.647,
+        "ara": 10268819.729,
+        "tuketim": 1125586.148
       },
       {
         "yil": 2020,
         "ay": 6,
-        "ihracat": 13460252,
-        "ithalat": 16318144.199,
-        "yatirim": 2406255.067,
-        "ara": 12018568.217,
-        "tuketim": 1861663.701
+        "ihracat": 13460251.822,
+        "ithalat": 15244861.803,
+        "yatirim": 2405401.288,
+        "ara": 12019975.268,
+        "tuketim": 1860852.711
       },
       {
         "yil": 2020,
         "ay": 7,
-        "ihracat": 14890653,
-        "ithalat": 17717772.843,
-        "yatirim": 2708549.725,
-        "ara": 12811193.679,
-        "tuketim": 2158764.152
+        "ihracat": 14890653.468,
+        "ithalat": 17034350.882,
+        "yatirim": 2707604.31,
+        "ara": 12812682.933,
+        "tuketim": 2158211.456
       },
       {
         "yil": 2020,
         "ay": 8,
-        "ihracat": 12456453,
-        "ithalat": 18753214.226,
-        "yatirim": 2462288.966,
-        "ara": 14443111.055,
-        "tuketim": 1802807.127
+        "ihracat": 12456453.473,
+        "ithalat": 18159001.961,
+        "yatirim": 2465058.087,
+        "ara": 14444393.22,
+        "tuketim": 1802400.345
       },
       {
         "yil": 2020,
         "ay": 9,
-        "ihracat": 15990798,
-        "ithalat": 20846245.265,
-        "yatirim": 2994870.986,
-        "ara": 15619318.042,
-        "tuketim": 2197253.977
+        "ihracat": 15990797.705,
+        "ithalat": 20376008.215,
+        "yatirim": 2993824.931,
+        "ara": 15620916.139,
+        "tuketim": 2197051.986
       },
       {
         "yil": 2020,
         "ay": 10,
-        "ihracat": 17315266,
-        "ithalat": 19713269.082,
-        "yatirim": 3586846.973,
-        "ara": 13712938.202,
-        "tuketim": 2393878.036
+        "ihracat": 17315266.203,
+        "ithalat": 18626119.216,
+        "yatirim": 3586305.593,
+        "ara": 13714723.392,
+        "tuketim": 2393631.389
       },
       {
         "yil": 2020,
         "ay": 11,
-        "ihracat": 16088682,
-        "ithalat": 21142392.396,
-        "yatirim": 3131283.15,
-        "ara": 15284284.207,
-        "tuketim": 2631126.351
+        "ihracat": 16088682.231,
+        "ithalat": 20051918.809,
+        "yatirim": 3130203.169,
+        "ara": 15286117.829,
+        "tuketim": 2630681.462
       },
       {
         "yil": 2020,
         "ay": 12,
-        "ihracat": 17837135,
-        "ithalat": 22385196.412,
-        "yatirim": 3423249.735,
-        "ara": 16220511.22,
-        "tuketim": 2711672.701
+        "ihracat": 17837134.738,
+        "ithalat": 21405628.047,
+        "yatirim": 3422275.431,
+        "ara": 16222444.781,
+        "tuketim": 2712307.51
       },
       {
         "yil": 2021,
         "ay": 1,
         "ihracat": 15003935.219,
-        "ithalat": 18065286.45,
+        "ithalat": 18109060.821,
         "yatirim": 2519346.001,
         "ara": 13774209.091,
         "tuketim": 1752563.228
@@ -40885,7 +40885,7 @@
         "yil": 2021,
         "ay": 2,
         "ihracat": 15952528.858,
-        "ithalat": 19299664.579,
+        "ithalat": 18938987.603,
         "yatirim": 2647754.77,
         "ara": 14495994.953,
         "tuketim": 2112630.762
@@ -40894,7 +40894,7 @@
         "yil": 2021,
         "ay": 3,
         "ihracat": 18955706.115,
-        "ithalat": 23621816.532,
+        "ithalat": 23351168.884,
         "yatirim": 3469526.234,
         "ara": 17676588.792,
         "tuketim": 2440969.826
@@ -40903,7 +40903,7 @@
         "yil": 2021,
         "ay": 4,
         "ihracat": 18756865.083,
-        "ithalat": 21836931.81,
+        "ithalat": 21697779.803,
         "yatirim": 2870045.011,
         "ara": 16598896.639,
         "tuketim": 2345089.201
@@ -40912,7 +40912,7 @@
         "yil": 2021,
         "ay": 5,
         "ihracat": 16468343.399,
-        "ithalat": 20624373.728,
+        "ithalat": 20718253.282,
         "yatirim": 2857611.741,
         "ara": 15821406.045,
         "tuketim": 1920927.27
@@ -40921,7 +40921,7 @@
         "yil": 2021,
         "ay": 6,
         "ihracat": 19740427.009,
-        "ithalat": 22610955.419,
+        "ithalat": 22752323.726,
         "yatirim": 3376315.167,
         "ara": 16998567.187,
         "tuketim": 2207174.957
@@ -40930,7 +40930,7 @@
         "yil": 2021,
         "ay": 7,
         "ihracat": 16357698.212,
-        "ithalat": 20686275.52,
+        "ithalat": 21474137.999,
         "yatirim": 2671267.454,
         "ara": 16095923.539,
         "tuketim": 1843613.396
@@ -40939,7 +40939,7 @@
         "yil": 2021,
         "ay": 8,
         "ihracat": 18860976.378,
-        "ithalat": 23167833.835,
+        "ithalat": 23887392.289,
         "yatirim": 2816208.107,
         "ara": 18424267.68,
         "tuketim": 1900001.783
@@ -40948,7 +40948,7 @@
         "yil": 2021,
         "ay": 9,
         "ihracat": 20715563.079,
-        "ithalat": 23322270.407,
+        "ithalat": 23789956.493,
         "yatirim": 2996348.124,
         "ara": 18198019.266,
         "tuketim": 2093602.633
@@ -40957,7 +40957,7 @@
         "yil": 2021,
         "ay": 10,
         "ihracat": 20713984.277,
-        "ithalat": 22223330.766,
+        "ithalat": 24075221.599,
         "yatirim": 2667814.316,
         "ara": 17638499.652,
         "tuketim": 1906242.389
@@ -40966,7 +40966,7 @@
         "yil": 2021,
         "ay": 11,
         "ihracat": 21455111.986,
-        "ithalat": 26901992.225,
+        "ithalat": 29224179.371,
         "yatirim": 3234012.875,
         "ara": 21369469.732,
         "tuketim": 2269031.722
@@ -40975,7 +40975,7 @@
         "yil": 2021,
         "ay": 12,
         "ihracat": 22233318.423,
-        "ithalat": 29064821.761,
+        "ithalat": 32126101.574,
         "yatirim": 3821794.903,
         "ara": 23050652.503,
         "tuketim": 2155322.539
@@ -40984,7 +40984,7 @@
         "yil": 2022,
         "ay": 1,
         "ihracat": 17553745.067,
-        "ithalat": 27843689.974,
+        "ithalat": 33368486.568,
         "yatirim": 2775917.374,
         "ara": 23349504.404,
         "tuketim": 1706348.293
@@ -40993,7 +40993,7 @@
         "yil": 2022,
         "ay": 2,
         "ihracat": 19904331.12,
-        "ithalat": 27884541.008,
+        "ithalat": 31831133.253,
         "yatirim": 2708635.72,
         "ara": 23100424.219,
         "tuketim": 2063852.031
@@ -41002,7 +41002,7 @@
         "yil": 2022,
         "ay": 3,
         "ihracat": 22609642.478,
-        "ithalat": 30876580.616,
+        "ithalat": 34819830.183,
         "yatirim": 3250597.633,
         "ara": 25259073.148,
         "tuketim": 2353678.698
@@ -41011,7 +41011,7 @@
         "yil": 2022,
         "ay": 4,
         "ihracat": 23330991.125,
-        "ithalat": 29478504.065,
+        "ithalat": 32925007.079,
         "yatirim": 3196802.746,
         "ara": 24061472.651,
         "tuketim": 2168213.464
@@ -41020,7 +41020,7 @@
         "yil": 2022,
         "ay": 5,
         "ihracat": 18931811.633,
-        "ithalat": 29588390.296,
+        "ithalat": 31619307.706,
         "yatirim": 3164767.018,
         "ara": 24053126.943,
         "tuketim": 2348051.337
@@ -41029,7 +41029,7 @@
         "yil": 2022,
         "ay": 6,
         "ihracat": 23359482.376,
-        "ithalat": 31595085.166,
+        "ithalat": 34111930.9,
         "yatirim": 3199735.844,
         "ara": 25742418.32,
         "tuketim": 2640397.928
@@ -41038,7 +41038,7 @@
         "yil": 2022,
         "ay": 7,
         "ihracat": 18536547.531,
-        "ithalat": 29238595.772,
+        "ithalat": 31429313.644,
         "yatirim": 3311787.295,
         "ara": 23548767.044,
         "tuketim": 2361178.827
@@ -41047,7 +41047,7 @@
         "yil": 2022,
         "ay": 8,
         "ihracat": 21275849.662,
-        "ithalat": 32532085.113,
+        "ithalat": 35551571.39,
         "yatirim": 3770577.861,
         "ara": 25863833.743,
         "tuketim": 2868456.293
@@ -41056,7 +41056,7 @@
         "yil": 2022,
         "ay": 9,
         "ihracat": 22596774.302,
-        "ithalat": 32203936.312,
+        "ithalat": 35147000.243,
         "yatirim": 3572149.267,
         "ara": 25858231.098,
         "tuketim": 2751307.812
@@ -41065,7 +41065,7 @@
         "yil": 2022,
         "ay": 10,
         "ihracat": 21300785.132,
-        "ithalat": 29202395.005,
+        "ithalat": 31150327.377,
         "yatirim": 3361574.675,
         "ara": 23170992.228,
         "tuketim": 2655189.227
@@ -41074,7 +41074,7 @@
         "yil": 2022,
         "ay": 11,
         "ihracat": 21871038.612,
-        "ithalat": 30655219.372,
+        "ithalat": 32126363.861,
         "yatirim": 3717953.854,
         "ara": 23706472.12,
         "tuketim": 3195256.35
@@ -41083,7 +41083,7 @@
         "yil": 2022,
         "ay": 12,
         "ihracat": 22898748.625,
-        "ithalat": 32611552.064,
+        "ithalat": 34339082.657,
         "yatirim": 4504595.066,
         "ara": 24722391.768,
         "tuketim": 3370392.386
@@ -41092,7 +41092,7 @@
         "yil": 2023,
         "ay": 1,
         "ihracat": 19331708.505,
-        "ithalat": 33621845.869,
+        "ithalat": 36951574.865,
         "yatirim": 3701019.413,
         "ara": 26974564.885,
         "tuketim": 2911144.042
@@ -41101,7 +41101,7 @@
         "yil": 2023,
         "ay": 2,
         "ihracat": 18565677.536,
-        "ithalat": 30695901.973,
+        "ithalat": 31841202.236,
         "yatirim": 3545286.539,
         "ara": 23720630.908,
         "tuketim": 3392659.429
@@ -41110,7 +41110,7 @@
         "yil": 2023,
         "ay": 3,
         "ihracat": 23562969.528,
-        "ithalat": 31938751.767,
+        "ithalat": 31470392.267,
         "yatirim": 4772885.706,
         "ara": 23261270.481,
         "tuketim": 3886631.191
@@ -41119,7 +41119,7 @@
         "yil": 2023,
         "ay": 4,
         "ihracat": 19250045.119,
-        "ithalat": 27988326.006,
+        "ithalat": 26912985.668,
         "yatirim": 3893804.416,
         "ara": 20461370.229,
         "tuketim": 3621345.345
@@ -41128,7 +41128,7 @@
         "yil": 2023,
         "ay": 5,
         "ihracat": 21633011.898,
-        "ithalat": 34125637.859,
+        "ithalat": 32688513.215,
         "yatirim": 4768506.961,
         "ara": 25230885.309,
         "tuketim": 4108478.256
@@ -41137,7 +41137,7 @@
         "yil": 2023,
         "ay": 6,
         "ihracat": 20773219.28,
-        "ithalat": 26071482.426,
+        "ithalat": 24719690.023,
         "yatirim": 3833779.864,
         "ara": 18561317.684,
         "tuketim": 3639104.34
@@ -41146,7 +41146,7 @@
         "yil": 2023,
         "ay": 7,
         "ihracat": 19779817.067,
-        "ithalat": 32311359.47,
+        "ithalat": 29909251.925,
         "yatirim": 5138135.091,
         "ara": 22447237.592,
         "tuketim": 4713294.633
@@ -41155,7 +41155,7 @@
         "yil": 2023,
         "ay": 8,
         "ihracat": 21556272.836,
-        "ithalat": 30268058.793,
+        "ithalat": 28812288.795,
         "yatirim": 4515527.601,
         "ara": 21605984.63,
         "tuketim": 4132473.716
@@ -41164,7 +41164,7 @@
         "yil": 2023,
         "ay": 9,
         "ihracat": 22411385.843,
-        "ithalat": 27506433.202,
+        "ithalat": 26405477.666,
         "yatirim": 4126568.059,
         "ara": 19578842.171,
         "tuketim": 3775661.464
@@ -41173,7 +41173,7 @@
         "yil": 2023,
         "ay": 10,
         "ihracat": 22804540.823,
-        "ithalat": 29407654.057,
+        "ithalat": 27653941.343,
         "yatirim": 4625082.731,
         "ara": 20041118.013,
         "tuketim": 4727764.717
@@ -41182,7 +41182,7 @@
         "yil": 2023,
         "ay": 11,
         "ihracat": 23000729.803,
-        "ithalat": 28973696.536,
+        "ithalat": 27797209.168,
         "yatirim": 4883626.929,
         "ara": 19605789.936,
         "tuketim": 4464231.31
@@ -41191,7 +41191,7 @@
         "yil": 2023,
         "ay": 12,
         "ihracat": 22958050.773,
-        "ithalat": 29057764.81,
+        "ithalat": 28929140.926,
         "yatirim": 4938063.392,
         "ara": 19821942.551,
         "tuketim": 4268849.133
@@ -41200,7 +41200,7 @@
         "yil": 2024,
         "ay": 1,
         "ihracat": 20000625.079,
-        "ithalat": 26186038.202,
+        "ithalat": 26753551.497,
         "yatirim": 3675122.734,
         "ara": 19159027.816,
         "tuketim": 3309133.426
@@ -41209,7 +41209,7 @@
         "yil": 2024,
         "ay": 2,
         "ihracat": 21091518.871,
-        "ithalat": 27859429.264,
+        "ithalat": 26935290.38,
         "yatirim": 4391085.475,
         "ara": 19178745.244,
         "tuketim": 4275851.701
@@ -41218,7 +41218,7 @@
         "yil": 2024,
         "ay": 3,
         "ihracat": 22648722.289,
-        "ithalat": 29951123.232,
+        "ithalat": 28347786.247,
         "yatirim": 4325415.44,
         "ara": 20943994.108,
         "tuketim": 4640555.412
@@ -41227,7 +41227,7 @@
         "yil": 2024,
         "ay": 4,
         "ihracat": 19292520.563,
-        "ithalat": 29183794.278,
+        "ithalat": 26902091.989,
         "yatirim": 4013176.602,
         "ara": 20293822.966,
         "tuketim": 4858427.011
@@ -41236,7 +41236,7 @@
         "yil": 2024,
         "ay": 5,
         "ihracat": 24180069.632,
-        "ithalat": 30648252.179,
+        "ithalat": 28460740.146,
         "yatirim": 4508258.306,
         "ara": 21124577.358,
         "tuketim": 4932687.478
@@ -41245,7 +41245,7 @@
         "yil": 2024,
         "ay": 6,
         "ihracat": 19015328.501,
-        "ithalat": 24904341.921,
+        "ithalat": 23601582.568,
         "yatirim": 3692434.103,
         "ara": 17363576.86,
         "tuketim": 3821246.339
@@ -41254,7 +41254,7 @@
         "yil": 2024,
         "ay": 7,
         "ihracat": 22475505.181,
-        "ithalat": 29780777.986,
+        "ithalat": 28119920.995,
         "yatirim": 4722332.735,
         "ara": 20449163.708,
         "tuketim": 4560758.189
@@ -41263,7 +41263,7 @@
         "yil": 2024,
         "ay": 8,
         "ihracat": 22000689.238,
-        "ithalat": 27004524.736,
+        "ithalat": 25746708.165,
         "yatirim": 4000035.604,
         "ara": 18825322.952,
         "tuketim": 4165534.052
@@ -41272,7 +41272,7 @@
         "yil": 2024,
         "ay": 9,
         "ihracat": 21956025.999,
-        "ithalat": 27117093.006,
+        "ithalat": 25093028.476,
         "yatirim": 4358455.578,
         "ara": 18367306.564,
         "tuketim": 4227266.038
@@ -41280,8 +41280,8 @@
       {
         "yil": 2024,
         "ay": 10,
-        "ihracat": 23473312.787,
-        "ithalat": 29411784.136,
+        "ihracat": 259937.853,
+        "ithalat": 26851914.236,
         "yatirim": 4197959.885,
         "ara": 20064742.816,
         "tuketim": 5103254.695
@@ -41290,7 +41290,7 @@
         "yil": 2024,
         "ay": 11,
         "ihracat": 22236791.87,
-        "ithalat": 29745131.767,
+        "ithalat": 28150674.508,
         "yatirim": 4125541.761,
         "ara": 20372704.402,
         "tuketim": 5154217.231
@@ -41299,7 +41299,7 @@
         "yil": 2024,
         "ay": 12,
         "ihracat": 23407021.114,
-        "ithalat": 32217982.695,
+        "ithalat": 31129850.294,
         "yatirim": 4622740.543,
         "ara": 22110217.235,
         "tuketim": 5420209.149
@@ -41308,7 +41308,7 @@
         "yil": 2025,
         "ay": 1,
         "ihracat": 21160019.38,
-        "ithalat": 28655956.302,
+        "ithalat": 28591138.925,
         "yatirim": 3738008.453,
         "ara": 20891211.184,
         "tuketim": 3978719.212
@@ -41317,7 +41317,7 @@
         "yil": 2025,
         "ay": 2,
         "ihracat": 20727903.12,
-        "ithalat": 28524190.835,
+        "ithalat": 28491609.473,
         "yatirim": 3470468.373,
         "ara": 20742361.138,
         "tuketim": 4241421.34
@@ -41326,7 +41326,7 @@
         "yil": 2025,
         "ay": 3,
         "ihracat": 23405171.218,
-        "ithalat": 30600207.565,
+        "ithalat": 29401918.131,
         "yatirim": 4495738.404,
         "ara": 20843373.045,
         "tuketim": 5215020.254
@@ -41335,7 +41335,7 @@
         "yil": 2025,
         "ay": 4,
         "ihracat": 20779136.831,
-        "ithalat": 32891433.033,
+        "ithalat": 30533555.928,
         "yatirim": 4596835.264,
         "ara": 22829819.015,
         "tuketim": 5357085.601
@@ -41344,7 +41344,7 @@
         "yil": 2025,
         "ay": 5,
         "ihracat": 24815506.616,
-        "ithalat": 31458166.047,
+        "ithalat": 28278727.344,
         "yatirim": 4601995.072,
         "ara": 21267346.907,
         "tuketim": 5562568.228
@@ -41353,7 +41353,7 @@
         "yil": 2025,
         "ay": 6,
         "ihracat": 20467852.903,
-        "ithalat": 28685581.117,
+        "ithalat": 26078717.961,
         "yatirim": 4195258.344,
         "ara": 19398283.396,
         "tuketim": 5053260.826
@@ -41362,7 +41362,7 @@
         "yil": 2025,
         "ay": 7,
         "ihracat": 24909273.953,
-        "ithalat": 31372196.692,
+        "ithalat": 28770916.983,
         "yatirim": 5393496.586,
         "ara": 20452819.917,
         "tuketim": 5343483.533
@@ -41371,7 +41371,7 @@
         "yil": 2025,
         "ay": 8,
         "ihracat": 21701089.581,
-        "ithalat": 25984391.325,
+        "ithalat": 24484842.455,
         "yatirim": 3912788.082,
         "ara": 17722729.428,
         "tuketim": 4277147.958
@@ -41380,7 +41380,7 @@
         "yil": 2025,
         "ay": 9,
         "ihracat": 22513547.826,
-        "ithalat": 29470791.203,
+        "ithalat": 27240950.924,
         "yatirim": 4378118.655,
         "ara": 20370920.244,
         "tuketim": 4555860.015
@@ -41389,7 +41389,7 @@
         "yil": 2025,
         "ay": 10,
         "ihracat": 23949500.637,
-        "ithalat": 31511198.99,
+        "ithalat": 29427300.181,
         "yatirim": 5045268.217,
         "ara": 21522999.975,
         "tuketim": 4885284.176
@@ -41398,7 +41398,7 @@
         "yil": 2025,
         "ay": 11,
         "ihracat": 22506333.344,
-        "ithalat": 30516680.933,
+        "ithalat": 28161315.276,
         "yatirim": 4660262.798,
         "ara": 20677813.816,
         "tuketim": 4962486.098
@@ -41407,7 +41407,7 @@
         "yil": 2025,
         "ay": 12,
         "ihracat": 26298394.438,
-        "ithalat": 35735507.208,
+        "ithalat": 33633245.5,
         "yatirim": 6406606.722,
         "ara": 23407589.903,
         "tuketim": 5785070.801
@@ -41416,7 +41416,7 @@
         "yil": 2026,
         "ay": 1,
         "ihracat": 20330216.307,
-        "ithalat": 28696153.22,
+        "ithalat": 28448609.242,
         "yatirim": 4103914.102,
         "ara": 20687376.539,
         "tuketim": 3763113.209
@@ -41425,7 +41425,7 @@
         "yil": 2026,
         "ay": 2,
         "ihracat": 21019402.456,
-        "ithalat": 30078176.664,
+        "ithalat": 29110692.588,
         "yatirim": 4018773.565,
         "ara": 21725724.918,
         "tuketim": 4146044.191
@@ -41434,7 +41434,7 @@
         "yil": 2026,
         "ay": 3,
         "ihracat": 21913114.467,
-        "ithalat": 33079360.715,
+        "ithalat": 31743364.685,
         "yatirim": 4846073.693,
         "ara": 23134333.746,
         "tuketim": 4937861.283
@@ -41443,7 +41443,7 @@
         "yil": 2026,
         "ay": 4,
         "ihracat": 25382887.346,
-        "ithalat": 33911460.192,
+        "ithalat": 32938355.336,
         "yatirim": 4670360.324,
         "ara": 24115581.797,
         "tuketim": 4990977.899
@@ -41452,7 +41452,7 @@
         "yil": 2026,
         "ay": 5,
         "ihracat": 22390211.064,
-        "ithalat": 28072214.076,
+        "ithalat": 28030822.536,
         "yatirim": 3761975.047,
         "ara": 20397801.503,
         "tuketim": 3887816.422
@@ -41461,7 +41461,7 @@
         "yil": 2026,
         "ay": 6,
         "ihracat": 24876908.45,
-        "ithalat": 35280465.308,
+        "ithalat": 33521394.287,
         "yatirim": 5015674.088,
         "ara": 25205285.447,
         "tuketim": 4995119.794
@@ -41470,7 +41470,7 @@
         "yil": 2026,
         "ay": 7,
         "ihracat": 25615537.852,
-        "ithalat": 32965417.873,
+        "ithalat": 30756744.382,
         "yatirim": 4770912.439,
         "ara": 22869147.707,
         "tuketim": 5274060.922
@@ -41479,7 +41479,7 @@
         "yil": 2026,
         "ay": 8,
         "ihracat": 23468498.83,
-        "ithalat": 28705618.979,
+        "ithalat": 27154877.233,
         "yatirim": 3881947.656,
         "ara": 20289418.447,
         "tuketim": 4451278.376
@@ -41488,7 +41488,7 @@
         "yil": 2026,
         "ay": 9,
         "ihracat": 25966254.029,
-        "ithalat": 31137675.762,
+        "ithalat": 30076365.123,
         "yatirim": 4794845.43,
         "ara": 21754020.587,
         "tuketim": 4539977.476
@@ -41497,13 +41497,13 @@
         "yil": 2026,
         "ay": 10,
         "ihracat": 25873616.838,
-        "ithalat": 32579997.004,
+        "ithalat": 32989662.302,
         "yatirim": 4384328.212,
         "ara": 23359891.713,
         "tuketim": 4645125.064
       }
     ],
-    "alinma": "2026-12-16T07:56:28.266Z"
+    "alinma": "2026-12-22T14:04:27.830Z"
   },
   "sanayi": {
     "kaynak": {

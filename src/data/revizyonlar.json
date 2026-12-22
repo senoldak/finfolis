@@ -1,6 +1,45 @@
 {
   "revizyonlar": [
     {
+      "bolum": "disTicaret",
+      "alan": "ihracat",
+      "donem": "2017-07",
+      "eski": 13179496.04,
+      "yeni": 460468.163,
+      "fark": -12719027.877,
+      "tespit": "2026-12-22T14:04:37.418Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, genel ticaret sistemine göre dış ticaret, BEC sınıflaması (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "disTicaret",
+      "alan": "ihracat",
+      "donem": "2019-12",
+      "eski": 15408952.26,
+      "yeni": 15386718.469,
+      "fark": -22233.791,
+      "tespit": "2026-12-22T14:04:37.418Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, genel ticaret sistemine göre dış ticaret, BEC sınıflaması (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "disTicaret",
+      "alan": "ihracat",
+      "donem": "2024-10",
+      "eski": 23473312.787,
+      "yeni": 259937.853,
+      "fark": -23213374.934,
+      "tespit": "2026-12-22T14:04:37.418Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, genel ticaret sistemine göre dış ticaret, BEC sınıflaması (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
       "bolum": "issizlik",
       "alan": "oran",
       "donem": "2026-08",
