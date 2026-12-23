@@ -1,8 +1,8 @@
 {
-  "alinma": "2026-12-22T21:57:25.775Z",
+  "alinma": "2026-12-23T04:02:59.878Z",
   "oecdAlinma": {
-    "kei": "2026-12-22T21:57:25.775Z",
-    "fiyat": "2026-12-22T21:57:25.775Z"
+    "kei": "2026-12-23T04:02:59.878Z",
+    "fiyat": "2026-12-23T04:02:59.878Z"
   },
   "referansTarih": "2026-12-15",
   "kaynaklar": [
@@ -393,12 +393,12 @@
       "ad": "Yeni Zelanda",
       "grup": "gelismis",
       "gsyhCeyrek": {
-        "donem": "2026-Q2",
-        "deger": 0.36
+        "donem": "2026-Q3",
+        "deger": 0.6
       },
       "gsyhYillik": {
-        "donem": "2026-Q2",
-        "deger": 3.01
+        "donem": "2026-Q3",
+        "deger": 2.34
       },
       "tufe": null,
       "cekirdek": null,

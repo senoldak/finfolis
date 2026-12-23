@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-22T21:41:41.451Z",
+  "guncelleme": "2026-12-23T03:41:21.364Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -7,7 +7,7 @@
       "deger": 51.462,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 42.81,
+      "onceki": 42.83,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -17,10 +17,6 @@
       "gecerlilik": "kur",
       "degisim": 0,
       "gecmis": [
-        {
-          "tarih": "2026-09-23",
-          "deger": 48.837
-        },
         {
           "tarih": "2026-09-24",
           "deger": 48.855
@@ -289,7 +285,7 @@
       "deger": 55.0132,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 50.2795,
+      "onceki": 50.4793,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -299,10 +295,6 @@
       "gecerlilik": "kur",
       "degisim": -0.1,
       "gecmis": [
-        {
-          "tarih": "2026-09-23",
-          "deger": 55.7283
-        },
         {
           "tarih": "2026-09-24",
           "deger": 55.5332
@@ -571,7 +563,7 @@
       "deger": 31.829,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 27.212,
+      "onceki": 27.451,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -581,10 +573,6 @@
       "gecerlilik": "kur",
       "degisim": 0,
       "gecmis": [
-        {
-          "tarih": "2026-09-23",
-          "deger": 30.926
-        },
         {
           "tarih": "2026-09-24",
           "deger": 30.754
@@ -894,10 +882,6 @@
       "degisim": 0.8,
       "gecmis": [
         {
-          "tarih": "2026-09-23",
-          "deger": 13251.9004
-        },
-        {
           "tarih": "2026-09-24",
           "deger": 12888.2998
         },
@@ -1150,7 +1134,7 @@
     {
       "id": "altin",
       "ad": "Ons altın (USD)",
-      "deger": 3612.8999,
+      "deger": 3614.8,
       "ondalik": 2,
       "simge": "altigen",
       "kaynak": {
@@ -1159,12 +1143,8 @@
       },
       "zaman": "2026-12-22T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": -0.6,
+      "degisim": 0.2,
       "gecmis": [
-        {
-          "tarih": "2026-09-23",
-          "deger": 4318.3999
-        },
         {
           "tarih": "2026-09-24",
           "deger": 4298
@@ -1415,7 +1395,11 @@
         },
         {
           "tarih": "2026-12-22",
-          "deger": 3612.8999
+          "deger": 3607.3
+        },
+        {
+          "tarih": "2026-12-22",
+          "deger": 3614.8
         }
       ],
       "onEk": "$"
