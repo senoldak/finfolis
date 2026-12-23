@@ -1,5 +1,5 @@
 {
-  "alinma": "2026-12-23T20:00:08.976Z",
+  "alinma": "2026-12-23T22:00:27.893Z",
   "kaynaklar": [
     {
       "ad": "TÜİK ulusal veri yayımlama takvimi (Resmi İstatistik Portalı)",
@@ -15,51 +15,6 @@
     }
   ],
   "olaylar": [
-    {
-      "tarih": "2026-11-23",
-      "saat": "10:00",
-      "kurum": "TCMB",
-      "baslik": "Finansal Hizmetler İstatistikleri ve Finansal Hizmetler Güven Endeksi",
-      "donem": "Kasım 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Finansal+Hizmetler+Istatistikleri+ve+Finansal+Hizmetler+Guven+Endeksi/",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-11-23",
-      "saat": "10:00",
-      "kurum": "TCMB",
-      "baslik": "Hanehalkı Beklenti Anketi",
-      "donem": "Kasım 2026",
-      "url": null,
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-11-23",
-      "saat": "10:00",
-      "kurum": "TCMB",
-      "baslik": "Sektörel Enflasyon Beklentileri",
-      "donem": "Kasım 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Sektorel+Enflasyon+Beklentileri/",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-11-23",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "İşgücü Girdi Endeksleri",
-      "donem": "III. Çeyrek: Temmuz-Eylül 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İşgücü-Girdi-Endeksleri-III.-Çeyrek:-Temmuz-Eylül-2026-57963&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-11-23",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Taşıt-kilometre İstatistikleri",
-      "donem": "2025",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Taşıt-kilometre-İstatistikleri-2025-58135&dil=1",
-      "kaynak": "tuik"
-    },
     {
       "tarih": "2026-11-24",
       "saat": "10:00",
