@@ -65821,6 +65821,13 @@
         "piyasa": 24.04,
         "reel": 31.7,
         "hanehalki": 43.24
+      },
+      {
+        "yil": 2026,
+        "ay": 12,
+        "piyasa": 24.11,
+        "reel": 31.5,
+        "hanehalki": 43.37
       }
     ],
     "hane": [
@@ -66054,6 +66061,27 @@
         "gelecekDayanikli": 5.25,
         "gelecekEgitim": 4.75,
         "gelecekDiger": 0.27
+      },
+      {
+        "yil": 2026,
+        "ay": 12,
+        "altinda": 17.02,
+        "ayni": 18.33,
+        "uzerinde": 64.66,
+        "gecmisGida": 38.75,
+        "gecmisEnerji": 35.92,
+        "gecmisLokanta": 2.29,
+        "gecmisKira": 14.06,
+        "gecmisDayanikli": 4.37,
+        "gecmisEgitim": 4.21,
+        "gecmisDiger": 0.4,
+        "gelecekGida": 37.75,
+        "gelecekEnerji": 33.55,
+        "gelecekLokanta": 3.03,
+        "gelecekKira": 15.05,
+        "gelecekDayanikli": 5.74,
+        "gelecekEgitim": 4.54,
+        "gelecekDiger": 0.34
       }
     ],
     "dagilim": {
@@ -66560,7 +66588,7 @@
         ]
       }
     },
-    "alinma": "2026-12-11T07:48:43.501Z"
+    "alinma": "2026-12-23T07:58:30.011Z"
   },
   "paraPiyasasi": {
     "kaynak": {
