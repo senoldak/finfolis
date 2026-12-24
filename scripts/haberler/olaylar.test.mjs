@@ -524,7 +524,7 @@ test('BANTLAR, PUAN_YONERGESI ve PUAN_SORUSU', () => {
   assert.match(soru, /finfolis/);
 });
 
-// 5 Aralık 2026: olayın onem'inin kaynağı (onemKaynak) terfi eşiğini seçer (Decisions 55, diğerleri 60).
+// 5 Aralık 2026: olayın onem'inin kaynağı (onemKaynak) terfi eşiğini seçer (Decisions 53, diğerleri 60).
 test('onemKaynak: Decisions puanı en yüksekse karar, Flash puanı belirlediyse flash, taban onem ise yok', async () => {
   const { yeni } = await olaylariGrupla([aday('a', { onem: 40 }), aday('b', { onem: 90 }), aday('c', { onem: 20 }), aday('d', { onem: 20 })], [], {
     env: KARAR_ENV,

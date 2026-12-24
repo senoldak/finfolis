@@ -103,7 +103,8 @@ export const RSS_TERFI_ESIGI = 60;
 // 5 Aralık 2026 sahibinin kararı: onem'i Gemini Decisions puanından gelen olay 55'le terfi eder (Decisions puanları
 // ölçümde ~8 puan düşük geldi; ölçüm notu mecmua deposunda docs/olcum-decisions-puan-2026-12-05.md). Flash yedek yolu ve
 // GEMINI_KARAR=0 bugünkü 60 kuralına döner.
-export const TERFI_ESIGI_KARAR = 55;
+// 24 Aralık 2026: gemini-decision-2 ile 53. Aynı 6.640 soruda Decision 1'in 55'te geçirdiği olay sayısını korur.
+export const TERFI_ESIGI_KARAR = 53;
 const terfiEsigi = (o) =>
   o.onemKaynak === 'karar' ? TERFI_ESIGI_KARAR : (o.adaylar ?? []).some(olaylarModulu.resmiMi) ? TERFI_ESIGI : RSS_TERFI_ESIGI;
 export const terfiMi = (o) => o.onem >= terfiEsigi(o) && o.icerikli && !o.ucretliTek;
@@ -402,7 +403,7 @@ export function uyarlayiciKur({ durum, simdi, ayar = {}, bag = {} }) {
     // Şablon yazılan adaylar (eşik olayları) Gemini'siz yazılır: gruplama çağrısına girmez, her biri kendi olayıdır.
     // Mükerrer denetimi yine çalışır: tekrarlariAyikla (72 saat) ve olayYaz içindeki mukerrerBul, ikisi de Gemini'siz.
     const sablonAdaylari = gelen.filter((a) => a.sablonYazi);
-    const { yeni: grupYeni, bilinen, grupHatasi } = await B.olaylar.olaylariGrupla(gelen.filter((a) => !a.sablonYazi), durum.olaylar, { gemini: B.gemini, onbellek: durum.olayOnbellek, surumEki: `esik${TERFI_ESIGI}/${RSS_TERFI_ESIGI}/${TERFI_ESIGI_KARAR}/karar1`, simdi, gomme: B.gommeAyari({ onbellekDosyasi: GOMME_ONBELLEGI }) });
+    const { yeni: grupYeni, bilinen, grupHatasi } = await B.olaylar.olaylariGrupla(gelen.filter((a) => !a.sablonYazi), durum.olaylar, { gemini: B.gemini, onbellek: durum.olayOnbellek, surumEki: `esik${TERFI_ESIGI}/${RSS_TERFI_ESIGI}/${TERFI_ESIGI_KARAR}/karar2`, simdi, gomme: B.gommeAyari({ onbellekDosyasi: GOMME_ONBELLEGI }) });
     if (grupHatasi) {
       // Gruplama yoksa mükerrer yayın riski: terfi ve bülten atlanır, adaylar görülmedi kalır.
       hatalar.push('olay gruplama başarısız; terfi ve bülten sonraki çalıştırmaya kaldı');
