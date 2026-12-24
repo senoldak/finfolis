@@ -1,5 +1,5 @@
 {
-  "alinma": "2026-12-24T19:50:36.229Z",
+  "alinma": "2026-12-24T21:44:43.934Z",
   "kaynaklar": [
     {
       "ad": "TÜİK ulusal veri yayımlama takvimi (Resmi İstatistik Portalı)",
@@ -15,33 +15,6 @@
     }
   ],
   "olaylar": [
-    {
-      "tarih": "2026-11-24",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Hizmet, Perakende Ticaret ve İnşaat Güven Endeksleri",
-      "donem": "Kasım 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet,-Perakende-Ticaret-ve-İnşaat-Güven-Endeksleri-Kasım-2026-58160&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-11-24",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Yapı İzin İstatistikleri",
-      "donem": "III. Çeyrek: Temmuz-Eylül 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yapı-İzin-İstatistikleri-III.-Çeyrek:-Temmuz-Eylül-2026-58301&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-11-24",
-      "saat": "14:30",
-      "kurum": "TCMB",
-      "baslik": "Finansal Kesim Dışındaki Firmaların Döviz Varlık ve Yükümlülükleri",
-      "donem": "Eylül 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Finansal+Kesim+Disindaki+Firmalarin+Doviz+Varlik+ve+Yukumlulukleri/",
-      "kaynak": "tcmb-api"
-    },
     {
       "tarih": "2026-11-26",
       "saat": "14:30",
