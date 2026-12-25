@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-25T07:41:07.005Z",
+  "guncelleme": "2026-12-25T09:41:13.096Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -882,7 +882,7 @@
     {
       "id": "bist100",
       "ad": "BIST 100",
-      "deger": 11094.4404,
+      "deger": 11056.6201,
       "ondalik": 2,
       "simge": "fabrika",
       "kaynak": {
@@ -891,7 +891,7 @@
       },
       "zaman": "2026-12-25T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 0,
+      "degisim": -0.3,
       "gecmis": [
         {
           "tarih": "2026-09-28",
@@ -1147,7 +1147,7 @@
         },
         {
           "tarih": "2026-12-25",
-          "deger": 11094.4404
+          "deger": 11056.6201
         }
       ]
     },
