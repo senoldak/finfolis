@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-25T03:41:06.082Z",
+  "guncelleme": "2026-12-25T07:41:07.005Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -882,16 +882,16 @@
     {
       "id": "bist100",
       "ad": "BIST 100",
-      "deger": 11094.4004,
+      "deger": 11094.4404,
       "ondalik": 2,
       "simge": "fabrika",
       "kaynak": {
         "ad": "Piyasa kapanış verisi",
         "url": "https://finfolis.com/yayin-ilkeleri/#piyasa-verisi"
       },
-      "zaman": "2026-12-24T00:00:00+03:00",
+      "zaman": "2026-12-25T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 1.3,
+      "degisim": 0,
       "gecmis": [
         {
           "tarih": "2026-09-28",
@@ -1144,6 +1144,10 @@
         {
           "tarih": "2026-12-24",
           "deger": 11094.4004
+        },
+        {
+          "tarih": "2026-12-25",
+          "deger": 11094.4404
         }
       ]
     },
