@@ -149,53 +149,6 @@
     "k146593:50383fb285d07e00": {
       "zaman": "2026-10-27T03:41:07.644Z"
     },
-    "kf045f1:b9f03553a4219ccb": {
-      "zaman": "2026-10-26T21:41:04.127Z"
-    },
-    "k069caf:aafb02ff027ca1c7": {
-      "zaman": "2026-10-26T21:41:04.127Z"
-    },
-    "kf045f1:6d0f59d764d9121e": {
-      "zaman": "2026-10-26T21:41:04.127Z"
-    },
-    "k37ea46:9f2bea118c5542ce": {
-      "zaman": "2026-10-26T21:41:04.127Z"
-    },
-    "k5bfe66:4e88cc927226fe5f": {
-      "zaman": "2026-10-26T21:41:04.127Z"
-    },
-    "ka819b4:fe21cc8e2a9ea30e": {
-      "zaman": "2026-10-26T21:41:04.127Z"
-    },
-    "k376384:97e46b0254dc6581": {
-      "zaman": "2026-10-26T21:41:04.127Z"
-    },
-    "kfb116f:ed94ca01b3e61e08": {
-      "zaman": "2026-10-26T21:41:04.127Z"
-    },
-    "kfb116f:3000a81e52e03c83": {
-      "zaman": "2026-10-26T21:41:04.127Z"
-    },
-    "kfb116f:1b59c3eb5f089226": {
-      "zaman": "2026-10-26T21:41:04.127Z"
-    },
-    "kfb116f:934e26ade50181f3": {
-      "zaman": "2026-10-26T21:41:04.127Z"
-    },
-    "k376384:76d241f86f9ea304": {
-      "zaman": "2026-10-26T21:41:04.127Z"
-    },
-    "kfb116f:dbc1aa51d4c673ad": {
-      "zaman": "2026-10-26T21:41:04.127Z"
-    },
-    "kfb116f:83bd693f4afb322f": {
-      "zaman": "2026-10-26T21:41:04.127Z"
-    },
-    "k85aeb5:b7a576c3cfb0c45d": {
-      "zaman": "2026-10-26T21:41:04.127Z",
-      "yazildi": true,
-      "gerekce": "standart:sari:turkiye-resmi,secim"
-    },
     "kf0d847:8065b5890b4ce3c3": {
       "zaman": "2026-10-27T03:41:07.644Z",
       "yazildi": true,
@@ -208,10 +161,6 @@
     },
     "k178392:6f4b956c556ff87e": {
       "zaman": "2026-10-27T03:41:07.644Z"
-    },
-    "esik:bovespa:olagandisi:2026-10-26": {
-      "zaman": "2026-10-26T21:41:04.127Z",
-      "yazildi": true
     },
     "k4f67e2:315ae37ab773f372": {
       "zaman": "2026-10-27T03:41:07.644Z"
@@ -234,14 +183,6 @@
     "k376384:d26ecf24618db417": {
       "zaman": "2026-10-27T03:41:07.644Z"
     },
-    "kfb116f:d60ed3861823b55d": {
-      "zaman": "2026-10-26T21:41:04.127Z",
-      "yazildi": true
-    },
-    "kf045f1:b7ad142d048722fa": {
-      "zaman": "2026-10-26T21:41:04.127Z",
-      "yazildi": true
-    },
     "kf0d847:91edba00f62fdc1d": {
       "zaman": "2026-10-27T03:41:07.644Z"
     },
@@ -254,14 +195,6 @@
     "k6ef72e:7ffa8a04345ad0d2": {
       "zaman": "2026-10-27T03:41:07.644Z"
     },
-    "kfb116f:5dc2354b99b842bc": {
-      "zaman": "2026-10-26T21:41:04.127Z",
-      "yazildi": true
-    },
-    "k6720d3:0b8f8ab85da518c6": {
-      "zaman": "2026-10-26T21:41:04.127Z",
-      "yazildi": true
-    },
     "k2639b3:afe77b1d30e1bb92": {
       "zaman": "2026-10-27T03:41:07.644Z"
     },
@@ -273,10 +206,6 @@
     },
     "k178392:392332d63f5593d6": {
       "zaman": "2026-10-27T03:41:07.644Z"
-    },
-    "k146593:cfa69b52f9f0b9f4": {
-      "zaman": "2026-10-26T21:41:04.127Z",
-      "yazildi": true
     },
     "k146593:2e44e660769cb735": {
       "zaman": "2026-10-27T03:41:07.644Z"
@@ -172392,6 +172321,9 @@
     },
     "k361368:ecd61bc5a63fb662": {
       "zaman": "2026-12-25T19:41:09.864Z"
+    },
+    "kde24e1:fb2a354221772a74": {
+      "zaman": "2026-12-25T21:42:00.658Z"
     }
   },
   "sonBulten": {
@@ -172474,61 +172406,6 @@
     "eurlex": "2026-12-10T11:41:38.056Z"
   },
   "olaylar": [
-    {
-      "id": "k146593:5a7eeacb533825bf",
-      "zaman": "2026-12-18T20:21:33.258Z",
-      "ozetSifreli": "v1.Cp3xXGQ2jle4obY7.TAcXqWa5fSH2xYOU/MR672QHFRvbRpYW6nZ3PXJD1sgEjRO7JQwwrCgjLlIGTgJ/ydQs6rpd9T5c0tIAApL+0dCt79JOKTVrQDsXMoimqcrh7OnJdJ38GbrvfdUDMyU4E2wUPsm10jntmgNLKd6rjDCGGtWIvDinQoM6CcB9o6G4hXQ9OhglDi7FPMew0NNaiiPFhEgPyYGY3mHUnGWohivV+MM1nR51qfaufPZmyueTdVa6GryXTuBRoiMFEb4GCPu1LGRp1mAS3xU3uZAH7UI="
-    },
-    {
-      "id": "k146593:95b7b48230c183a4",
-      "zaman": "2026-12-18T20:21:33.258Z",
-      "ozetSifreli": "v1.46nlTFHb5wEGxOfr.hQaSdEJraAQ4ulQZtIiNUDeaaqPlrIhnJN49L1njQMPO+Wt3jmb9bwdPAZkiwrzZeHooATjNqEenKcxWpsHBX7ly3eMiXErJ+peMDMWhYGp986iF5mXV6WzESkie5VqjAMr080SXj0I4GNUnX+DSc1f5A7Xi//oRQ2y4xRxoJgoiMHQN8XBBKwkO2myJzDCez2Twp67ebIfBqOTaeuhGx0ZaL1lSV5qD2oFLJKv6Y2wr7AF0X8mbeoIzGo/Dss6HykwZw9RA3FUYC65HCCkn79DnxlS4U+S5adnhiNqbGos2/JbIy9Dw3fzurZE2lSdBMLUKFe1qTTUcG8FtYoDH1HzT/gL2eJs6XDgSDdoHhl6dDA=="
-    },
-    {
-      "id": "k361368:38e77fbcc4df400f",
-      "zaman": "2026-12-18T21:41:20.342Z",
-      "ozetSifreli": "v1.qqRGxu17ci0js0lX.Da8pnbNpgMYWsGD9VypMBdwPaB5CQPkEPw6eNfRezyJ6YSgUiXRdM+htxUqIAqOLscTYNFD4LC0JKwoNP0+Ju2pYOwLy9wXf74Ar4AHON1eTxJf5CA3iGBIH3S6PzQh7X7b2s95jir6yTVS9vzH/sMyBPexdzWQmfu3xcyXIAPd15Tch6jgIYHq+yQhYNLD9QFCZ+5kZRaPplCh2kOzSZTYfdyKtziPJUznFg/pPatKp75dAo4GpzbohTO4V4qCfZUhkGKWUg9CUelddgMS1UQN/KfzohktmrUc24dR6O/gWrztXcqyKNU8rOSRZ9RdpdmUfYSEXMaZD3GdhW1pjnbx7NyAmxYLYIrDCyHI9Ugw6bvOYel9nbDWY3Z7rnFekyyD5DmSux7vWW1pgIacMsZo="
-    },
-    {
-      "id": "k2639b3:e5245efc0116b8cd",
-      "zaman": "2026-12-18T21:41:20.342Z",
-      "ozetSifreli": "v1.SJG0yAG/fF3c4dh1.uj7Lh3gJF8QuIgD5ioo9efaFUG2Mqn3abKqjusH2qctKPH7nrWX/9J+wmpkU8LMgMZodWY44um4/uZ6bnohzQbbQasdl1AhNVIiuoGt8It+ujwqRozRcytZhfQSRh1uNWc4Umlz68ho7BOjmDxvrFO6IZakZNZOgdsjv92crNaW2XVZysqZ8Jux5prkGqyR3Jb0SKiVEKtRSgeaeuDu6Mp2NDQqY/TGgX4ETzDDVyaDBdw0IJvSJrBZiEvyXAWcwIPcVqqC6LVOfAHI+XiM8aku0abGXn1aRxK/5afXjZovefAMWwR1HUb0o3zxr"
-    },
-    {
-      "id": "k2639b3:98ff4bc1629d638c",
-      "zaman": "2026-12-18T21:41:20.342Z",
-      "ozetSifreli": "v1.z8o2km0e2cauNZN2./YqHnNF+Pez4Izq4sMYBk9CaVU5x98uWlQaeaaCj6FGZmnaDJWQt4HAiwauRMRcQF1EEzo/NVQFeRPhe9bu132z44EXlHZc/ZzdHnvaEV4ztQ094SAEZlMnkJ1Immk+Kx+Pshh3fFUnlBTYJLo+FRIEKSYr+5BEAbcaZynwPl0/P/vzLbo3idxwgj0rk60kQsrHQqR78cqMHh+H79BEhVAQVqbz8vLaP0P3J3s6wZN+mqLJT9Uy7miaHfORMP9WihLD2ga0DzXyv+rd6xOe1vOWy7m+ifc605jP/ENlLf8fUSofh5Q=="
-    },
-    {
-      "id": "k85aeb5:c775cb8c3b6eb7af",
-      "zaman": "2026-12-18T21:41:20.342Z",
-      "ozetSifreli": "v1.b0894Tzaz8Y2+EHL.4TBOX0CETJSMX/SwWypumECoWX5CD+TGKRoq2TwB2eMIEcLodQMf1nVpSDV3AbPrDbPDwhjhDR+3RjxjDwYuz8/cEH2P+sjhofC9soOuMVqCr/5c/MljEiAAlsRMmj/bVSX+zM4FuViAfb6Gg2wpEnGbmFyW3DLDDkGAEWBIG8XGkdbWXXXUWSYcaoXMEX74vUAY8t0RTUp+sxC7QO6YrY1T5haTlP/D1Oli1gx90u9aHD7wicBXFt1BxU9yYEOsRsAcQbnIXXrZqTuDcL8g"
-    },
-    {
-      "id": "k7adf3c:59f9306e40d221a4",
-      "zaman": "2026-12-18T21:41:20.342Z",
-      "ozetSifreli": "v1.4IF4ZlzH+Pp0ZtiU.kX9bRRZZZHrlh/QcqmY2tEeqUIpXNwISWcPXFz2FyHticiDXMTvmN4p3vnPHI7gdo7NoSjoGq01tq0/jqHBZZ04PRsosJkXEEUB99MheBYlutNP/q9rh2HyJdxUkEJo0Xts10bBgoQWEHg6lm2DXsabnLdMDMas8iV4dQ5OhAQUSDrEyB3/MG55EdJwHtzTskqbJKBdNwvbC6izrK4b0NslRz7p9k7unxXhfFTxXSaLcNWlBva//ZqQ888TEeAu0Tks8KuSDlTyVh01vAVf+A/1MeOxuNTdnBDEeuAum0YiesLBDksp+X6iSXdNvblFSffzx9d9TgNY2Sip0Jbwth5my"
-    },
-    {
-      "id": "k1eb283:85e591fefb936234",
-      "zaman": "2026-12-18T21:41:20.342Z",
-      "ozetSifreli": "v1.GRrU+jgQy0O+sLR4.EX+aa25WtqZNSURsk/KtpZZeJrflelbl/E/p+VlOkvJV6HPhRt/ytITj4HFAmQcX9azSp/KapAgdFp+vvw09Df7pR+4O1DWJZQjPJhyqJ1o7KTcUdsWpXTD3Q7tDZVMKQT+/Oc/RwdjzY0AE91v33uIgDQteaDITF9RZWsBX2JK51RmEwt6SITRYoDJd/dQuYgSvoo0sLMUeDMtZgw=="
-    },
-    {
-      "id": "k2639b3:54e6526bf3c4e7bc",
-      "zaman": "2026-12-18T21:41:20.342Z",
-      "ozetSifreli": "v1.6HRMXvRr1kuhx5fS.bwpGeLesLyiJgTmASpMKtPXFBv2hqmV/etu7Kj5Dp6+VWYZ2liJsTLvaJoRF1LvEPTLmsfzhcXcU/vigRCIyngo/GtQFQPESDDdMq0uf1BMZt5ROdThaO+qEpmSk8lsfRQsLNsbqNtTRSw8kFoeVTpcDnv2qt8m9pw7+c2CKhrLmxVc74N7gPxU+4zvukg5lKQ/cgu8LDUT0p3LX2e+Oc32bYM9NQOvp7R0kqNOkgfSE/EbUC2fHGI+Ytu4T80/myJ+SXo7udSNsaWDJeC+8Qg5S5QG6Gcdn3jquhE9Fpit7pRr7qNF+AOre"
-    },
-    {
-      "id": "k6c89da:e69808bbe49852f4",
-      "zaman": "2026-12-18T21:41:20.342Z",
-      "ozetSifreli": "v1.k85ht2MlKhh9IswL.6jOFyf648y3r0/eAM/Fd7dN0aVUW1vcAZuNrQKRY+i5775wA2cnkfh6UjWAj2ib7IspJNQ3s94FrV/4v7gRyhAVvnVyRyX4ds3sLb+fn30YWREEQojCqQpoghRZGUu1N+5nKCUEnA0Q8qQqidGX0AwJaReow8YX5FlFidHjbVSyCoVnOhslCRkpvD3yKA+rCzaozx5Kwn2DndNJFaDrnVqSx22lAblKxztESp4JoPTHXuSmgS1GtGi8iLqeuDZWsp/u5+OqCddpkhG0bPzKFNVUdQuA5UNJmeNlU7ltESPrtVziVNrNl2KgIiGVUjTgGGuyhUVj/aEV6ti9MJAjUk6wazUEyQlBsHb0lXYxfg602krg="
-    },
-    {
-      "id": "kfb7f7a:f96137a1fdfe8edc",
-      "zaman": "2026-12-18T21:41:20.342Z",
-      "ozetSifreli": "v1.vaZxyW5io7PkyzCA.yQYdJH/5SkYs/gbHuBY4L+OaN3d06x4ducIK6GsSTlrnp5LmG4JRMaQDCpAFgP3wCqeIIZ7Fngxjb0VuBUbvZTWtPN/OqZ1LCAHTsABgglYWsOSVJQXENDuFhkxzGnrJu27yFdzA8l83DQPzQE7Zww36/4juinAB0dB3yHPmkN6ontH9WVtS6MWh0b6tFQr9jqtU2m70PUQJSLm8BMGxfBUAaiqchGJLSn0x1LP4UDxqKdd4cIloQBED8PiTyuyckot9Wku5kXWwhdgKwh6Rel7/F1hs+EZAzWE03NNhOuzm/AE9jmQEnDiOCaA="
-    },
     {
       "id": "k146593:8c9a2857ac213360",
       "zaman": "2026-12-19T03:41:15.322Z",
@@ -187322,144 +187199,12 @@
   ],
   "karne": {
     "enflasyon": "2026-11",
-    "hafta": "2026-12-18",
+    "hafta": "2026-12-25",
     "hisseHafta": "2026-12-18",
     "ay": "2026-11",
     "sektorAy": "2026-11"
   },
   "yayinlar": [
-    {
-      "slug": "abd-hazinesi-13-milyar-dolarlik-20-yillik-tahvil-ihalesi",
-      "baslik": "The US treasury auctions of $13B of 20 year bonds at a high yield of 5.440%",
-      "zaman": "2026-12-22T19:41:11.664Z",
-      "kaynaklarSifreli": "v1.K2ayy7yIaR8UC2LN.M1897eM435wWZ4Dlf7dRR6xmw/aEIEIvU69AU8HyZ8Db5VMI48j1IzjHtgtvIFvcppnCZfNr6U2mn8kBcveuk6KHtyTxXGbGG/Sjeuk7vBCRK4Zo9eRuYzoty77KJeSo+6W8uR41XIN6Jacf9jdpPmzBPA4r/fFUtQIcJ4oatIXpImtu5wzYHffPYn3LinROXgrl5Ptm2/rkMjzddTDquh2RPYm+yIY5OqvLSwqt+VVINnslaAUJZKeMk4jK782sQIugy3dRP0Hc5Uv8WBt3dwcwKOw4FyJOG2SamZUv6QedFMf/429SBHRdwI7uB80XXrBUBmqwO0Qe6ZjYDfe8fap3LWjmFJWyZuRTjSvmgC0nzaHQko2LghJIO0BUPDqx02C80pfzruLmwCzaWS4xzqMXK5VRXd5HJmx+xhaI4B5Iyf/qhHwxEnkcEQMTLZF4fua3Se+NO1JIYbBxOIFX1tCn2jFaT7bbaGIDVLV09Ga42pZfoRAUG5+x9pgbd4lmdqnJv/mI9Aw/JrHqPRjddsUn0vBeTqBd0onmnBHeof0="
-    },
-    {
-      "slug": "su-sirketlerine-getirilen-yeni-kurallar-4-milyar-sterlinlik-borc",
-      "baslik": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
-      "zaman": "2026-12-22T19:41:11.664Z",
-      "kaynaklarSifreli": "v1.w6rpRo1G/5xcOI/6.jtbQxPwJiIbw7puKSAnuPOes63NLd+R2d4FBZb8hb9hBGEL4IjBG4BUf2pq62/yiF568m19v1vC8Vi8ugXcdmdUlfWeVX/2OBWOZTVPVKJG6UaOCD7ahqWkm2yMBYnimfH6WyAyJ7T9jba25dSBCT9RWAJy7rj8tWOyW4WBN0LE7ikwYJ8QRgEmty8qoS6pQfoV4G0ub3JU2qK9EyPELT6J2aOkC/0PP6UXHMxzhjsBRq4U7KryibRoR/j6HBfL32OfVCmzbQkGeN600M4UtCAMiM2wURDTgcOrDzedx9o0I0DKyG/p5hWf9OmyRuR0oJ5W/rgrNAavnFBOZ8Ln+8/c+XFh54e/9nV/cl7rR0pWLixP3nLxCJX19ghJ3KOi3SS1qDizRCeDUZQk9m3+xAmSpOQvktmeCHmUO5WPaRc3ZUtZ6SeKM5qmaq3zThSQ1yxEwT5cRXabdZRnO6/dE0b7kvceTZ7GEh2HMt+1AmAVpWaQJGDIaJRFpBkJTVM/6PgV9J4VRfyOwsOQ3uV0WGHPR52RU+SN4QHQVB8Jphe6iWznbvNU3Vp/AZyI="
-    },
-    {
-      "slug": "vaneck-stablecoin-ihraccilarina-yonelik-yeni-fonunu-duyurdu",
-      "baslik": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "zaman": "2026-12-22T19:41:11.664Z",
-      "kaynaklarSifreli": "v1.TwCZ0t8Oiubo7236.tBJaAtVeUWudGGe0ZCFjXaorV2HnE2mGoUU9kIEbR1XemYJ/pjtHTA3uKVXkaP5pH6xPxeVfY41r1d6aOMb22Y5h+FusyMPRYnoOyhf9XRXdfF55M9zsj5bKY3zjDLREtc1VEdGF6MarPDrqjDyh/KYOtn9pk5GAK4KH3tnAIa5zdNjVYS8Xi2MRN1OxkUhoQg6v3B6EqjI/ftobrqmcaU66ZRWWCMOGhQMNjgp6N0dCLydx7f/ewl7Ad9EPS64InyvE5gNVpqcbgiZ156Qn/KuOO6+dayH2qeo1iPfw4cLKBzcPhcx+VGc4oCs="
-    },
-    {
-      "slug": "nike-kevin-durant-ile-olan-sozlesmesini-sonlandirdi",
-      "baslik": "Kevin Durant blasts ‘heartbreaking’ loss of Nike contract as shoe giant confirms ‘terminated’ deal — its stock is down nearly 50% on the year",
-      "zaman": "2026-12-22T19:41:11.664Z",
-      "kaynaklarSifreli": "v1.0kOmqbcV08ip1Ifi.3vakxFuEwAGbPSjD1fiBdaC6186kXtw4ayV6/WANvGQLQbouLnRlE8z2+gFMlQzD6FmToDWG292vtPhN10B4hz2ce6G243xb3GK8YZFWxPvxx0ZJIduwnxazDHr5xsaRECkLhhrGudc/UnTjstGrG0ERtggPYl6/y+vbcsoJxJhYwhsHGNahpbpqzrTxt7EFqijqj30pEv3BycXc8GmTEdr2AW71nTY3nVGKIX6N92YnZapLbftl6O72Gqlbl0KOBBGutrXLdXagRmcRf1CrcfZYeFeYDFEPPdm3kf844/RLAiyvzokGMLowSKpPmY9BtQAvWeK60d++N90FKvetAVsBxbYosp0LSRqTSb+fjyxjT3PyJpxt6NtUKUoOvlfvi/hMv+mWygGp+I/0HabEU1zw0snm56m1WDe0+8G1"
-    },
-    {
-      "slug": "fujairah-yakit-yagi-stoklari-aralik-ayinda-yuzde-50-artti",
-      "baslik": "Fujairah fuel oil inventories rise 50% in December",
-      "zaman": "2026-12-22T19:41:11.664Z",
-      "kaynaklarSifreli": "v1.GnWW2V7Q3y1aruT4.G9FfvJew6CWuqgByQhgFHyn6hpxwGVkeZaiUcluroelXMKOQHw9Rbkw4vDz6i+/ahJWQruXgBGvSWpabRxmK7GOEJojBb8+arM8zpvDwgA494td4Bs0GpzFdnpiPmYxQp6RKsP4BVnbBdJtre0nojOYsPQPbZDLChvSYmGCIwh6gFSUBWvxrka2FXk7215+aiJkEn0ejRZ8CPoVDCtjedaaRaixPXGcZUw6Gyhx0W4XWdxmGjoNyRQLwyIc3QD1waiuRO4wysxcFt+u9PiYk+bFhZUpd8TI8pfxwQO6iLhbbtkiMJy1Q6J52cUYUManycnlZWiBOg3QiOibhHe7IhGAJFGI6oHJfN5DeWUrs6d0UiDoXVo7+D4ZF0SRfDD0BIGZVIHoqRE8uedmDyYEybPDafUz9XhlTKGSFs14+apU8K/TsUTuxyd8G6REl2cxqFzenyBbFQ7Id5mQX7tTlPO/EBwCbLaWQGZ53bEK4BsjxGYSmXK3Bc/BAf78tQJ6vc4hvAnbl4ys7Soc="
-    },
-    {
-      "slug": "ab-ve-birlesik-krallik-celik-tarifelerinde-yil-sonuna-kadar-anlasmayi",
-      "baslik": "EU, UK aim to strike deal on steel tariffs by year-end",
-      "zaman": "2026-12-22T19:41:11.664Z",
-      "kaynaklarSifreli": "v1.E3GeHoM5PXz+iEIe.bTZVNQKXCl0endOITBuGmXAUq62RDNnfe8S9uDaVTRN66b+mmvyoZ7l8ufdpuQWe8yyIjYrz4/TAlvVSCD6RPmRjFbdKY5hhNO+QFmg9xNje7wrhTdir7tZ0zLAsTDNicCZZb+ZpmARKqXPVd7raZJaIJg0uKtm4bv5VSucP2mpsvjoza5i851s7cT/sfAqT3dFrnOG8sCvXYTPu7yScwl8aRqPbDni1APCMV3NrBhlleuydTRbs4MobPxviYjlLn3Uk2OSdR/Eo+8FcmwRBAx3Aakh8C0pScof79L8d9BVGBhf53UPinSthcjk9StkRR3P+zp2ZVap75UXKHUPvaZWQ6+fGipo2r0pWH/TbVOqGjOF7izT2JyAQXfDz5UQWoC2byNp9dUHniYb59Rtosj+ZelZtG/GRj0ljvqCViaA/Pt2lKBx7qmEv6wgLlzsJKzarXcdqKs1PEp1JY9KKcFjW6WWpNlGEgiHeGNA9Cp5IVj0aRk8suFLNG6ewNe1EvtGcC0kQDseKpROqasfB"
-    },
-    {
-      "slug": "rbi-doviz-rezervlerini-artirma-yollarini-degerlendiriyor",
-      "baslik": "RBI explores ways to rebuild forex reserves without hurting rupee recovery",
-      "zaman": "2026-12-22T19:41:11.664Z",
-      "kaynaklarSifreli": "v1.Qi5fqQRoM6Yt8BHX.MI8NEteAfZi2GWdiQ/coZz2Uv9zPlyS44I3bm4TbGzlPBwsVEv3SZb1bRmA8kzh4NbP4c4IWB7EwOtKtoUb4dyoenwr1t8yqLyDImPxI0eCXzCFMuDPAVH62sJbT8SDq4TRbu34iPdFNVoYPJygvOX8ZVQsX7Sjgbjhx+TJhSD+D/7sk8k2+JzeFolJHGJlLFO8ATKtgmZzxcFBXcS8PYh/BRcszM3vZA6W0BHSxhrKNxz5bvQSJ/o7mTkQWUtMKdXnlZkMj73AyMfucK2lKAkHZ6Undi0Z3xQPwbv6YVV/48ksuUVgFhydtouR8pBf2aenyun524ypF1QEaObPylw8xjcvo"
-    },
-    {
-      "slug": "aldar-dubai-yeni-projesinde-5-5-milyar-dirhemlik-konut-satisi-yapti",
-      "baslik": "Aldar makes Dh5.5bn in home sales from new Dh30bn Dubai project",
-      "zaman": "2026-12-22T19:41:11.664Z",
-      "kaynaklarSifreli": "v1.uxtGSE8alJSxd9Y5.mY+KPrBXl3DZHOCHtvobfEm/+M76+fkt1iqQatXZvmBlDHNluewmNtcvj1nNUSHcVnfuS33AxhkXHG8F+L70fBourqw8mOQE793kuPuiadWMxNMeNIs5Z/raTS1tXuYI2UrXnZ21QPw="
-    },
-    {
-      "slug": "tuik-verilerine-gore-en-zengin-yuzde-20-toplam-gelirden-yuzde-47-6",
-      "baslik": "Top 20 percent receive nearly half of Türkiye’s income",
-      "zaman": "2026-12-22T19:41:11.664Z",
-      "kaynaklarSifreli": "v1.O/yqA++3tGefYCmW.sRKg/Ic/u8l9B1SONLzS/F8+H4TwcTF9xLr/mgaDDJKYmudMu+yv5y9+rBGISIh4uAGWOB8VyKh1x72M48gX/rh4u1Zir6NKJiJmq69X/UQ97TllQnKwDCsHRAHWe/yowq3Zxs+DYeLBZ/W7/890DfVzpqK89AeUvG9angkc//L7h64406OU8qyqzHcamXnrmuVu9oXQKGFl5nsWJUzn7Pv662ysh0J6aMGDqlpp8N/Tad2R49Uv0j545/w4ejLuY23nqUA3uswric/cwWc5bZ0aZ4/zwy0el7VV+49e/xHDkpjjCxx0stkVRiiFCCE1kQWqi6DLRhiVfwoR/wxGCzw94kZ/o8LuSlHGLd1SgEV3jB016aip6Ok0Wg/9AlQifyXEJSrwu6crvg=="
-    },
-    {
-      "slug": "ingiltere-perakende-satislar-aralik-ayinda-dusus-gosterdi",
-      "baslik": "High Street suffers nightmare before Christmas as sales slump and retailers fear worse is to come",
-      "zaman": "2026-12-22T19:41:11.664Z",
-      "kaynaklarSifreli": "v1.jcx4703nROo5Du9d.ONECVW5fpPG4Mpd5NcawHh1shsRzza+8CXgWwN9Ykzhv0TyL6N54NAcmQbLrOTZZYvanNbCT7sB818RS8vQtg0Cp+eVJkJu788xLMk2VHM2MYkzYdPlj53KywXhnCObG+5qjlG4HpiAFPeshJeG2rRChHs969do3/tKkdpcyuDU/iAQ7d9xO3ZzySnuwNCQBRvr9jPhiRHLnC6kmc85/LrBcbCIeW0IiGuh4OWDYQ7VaovlK7BSd3IpneXvqsoT29he4dcATGYY5IQySbRkTq44tkkGE3rCOAi2Oa33ulNeRPvb9O/ZvZtWNGbEnOUfW+lwipH8AjTKkKt4LnqWjDzVYk1zY80n4019Mw6adsiycXhlFIHUKUm/k/Z6WndrtgnMSWr0t"
-    },
-    {
-      "slug": "dolar-endeksi-abd-enflasyon-verisi-oncesinde-hafif-geriledi",
-      "baslik": "Dollar slips ahead of PCE inflation data",
-      "zaman": "2026-12-22T21:41:41.451Z",
-      "kaynaklarSifreli": "v1.CoTiYw5NkW3ePdzE.QzVcLc+/U6q5yk23npgQNBFwK7BtWpVCY/JRHXcGiQWWQdVzvJa0hqXX8d/DC61AONBq2dmIEXn4hlXDwhk+tKIgPk0e68UVie25tAAkhKj9"
-    },
-    {
-      "slug": "bitcoin-45-bin-dolar-seviyesinde-seyrederken-cip-hisseleri-deger",
-      "baslik": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "zaman": "2026-12-22T21:41:41.451Z",
-      "kaynaklarSifreli": "v1.IoQOWaRQo+tIh9Vn.u2AoQ4M0Sbj7pW+6/denKqu7Z9PDXDLNQZHlA1AnD2bbwJPw4YpXFDb0erj/HgZ1PRPXcZT3edF0usRzvtjwcQaYbaJ5laTretQAWZ5z/LRNIFXz3TDbS/AwxCnTcKebm7d7QGxrvglmXWYugZNMB1OSMUGKVMsd1nQRvdY4JLvQ/8bcP1SIzc0/atTaIxHAuaTUJohJePMzQebAt+ayW9ybSnMEAyPiELCgpAf1LrRVIb1MrZdVj4uxvdmfGA6mcVLkNtGYSDDvbbcBBJJaXvkRkFun3dDaJ8G6BJrq8TU4hCTrgA=="
-    },
-    {
-      "slug": "abd-tahvil-getirileri-petrol-fiyatlarindaki-artisla-dengelendi",
-      "baslik": "US yields subdued as oil climb offsets drop in stocks",
-      "zaman": "2026-12-22T21:41:41.451Z",
-      "kaynaklarSifreli": "v1.VcK24mKYC69O5Zoy.L8qkNW/6tkhvmrP7lsgO1J2HlcbP237XufFMWdlZLCm/hUG7E4B/XUh/4VY55ea6X0mbGQ6ZYuqOqDLPTKgEgta2TzNlNbliu2rjLqlln3nBRba4eBofdhgkutebEz4bLRa25gBp1qa4pGON0Lpy7SDFsnLfDa781t2XCJGpUej6Ce3HF+QK/xPQSzvWMRGnHlIvgxANxvG4SBh608MrW7mFD9Xmxxu2OGXrTSaoz+83L/NqzKVdlTSJjLvs"
-    },
-    {
-      "slug": "stripe-istiraki-bridge-national-trust-bank-faaliyet-izni-aldi",
-      "baslik": "Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins",
-      "zaman": "2026-12-22T21:41:41.451Z",
-      "kaynaklarSifreli": "v1.CkdcxyB/pdWMx38Z.DdgMaRmWSp6/7Pw/ei+UjwdJaDJn2ovF5pFrEXBRo52KX20IRBb8jCmRtv+ID/i2najE56wBxul4uPC0o1PyKsC3n+dycA5hdD59834i1LZlTziZAQffiF1Xj8Xuq5FqzGVQ/AXKEyfsT9DQwyNV0hd0W7H3eqIIOwBmWqWlVKnKAS7GoxIO4Ibf761kr7RzsS0kf88tcv/A+Kb5lzCE2drBq9akr8FRGIwY1wxiwuO20gQMi4CRgRM7pzSyGUY2HmTJGsgzUgfyb8PIE7zxPrnkO6LjtLN262F2GUebZtKDCE4lV4cy9UqA/+uDOa99E1aqOQ3BlAk2WV1T8uLriNaHFiIzl5J52aSLg436eow4c6KCt6dx3G+CdkihHogUlt4/kCkiUp/Pt10w9piQaUB/mACJ/40rDYjdhRNiPLnagqDXkXR4OYQY3N/xRajg4zhXSbFmU9MT+H879dY2yxt/jgjRLYQqUJAalFge7GLVvO8droSzlRoJIK3R6e246MX0PSRgjVgb3cGrG6suSWu7C4T859/gvxOgkudGAn1cpdi7Cvc8R4WjYPSK1Iw="
-    },
-    {
-      "slug": "gemini-tahmin-piyasasi-altyapisini-juicex-anlasmasiyla-genisletiyor",
-      "baslik": "Gemini expands prediction market business as crypto trading slows",
-      "zaman": "2026-12-22T21:41:41.451Z",
-      "kaynaklarSifreli": "v1.YZS+lAVbLba2gZMm.oTDd4hE5e+2z5IvBBRz13tPs5wyU/i5gZSrKoe8pt8Czddluf19ewVxaL3fIvvBQW9EUz2wuL9iz1gVqc7P/fWCQxPNBdR2qYNVVaQlQNqZGhHKFwdOCoEqvcsa0Y2cmnqHVShRAE0Kak13wqm/W+2VxRnX4uE9rSRIiey7XuNkagqF9TnaabEK1IPns39koyCvpsge+ni5b3df1UdoJl9f/FhhGUklIHR2SPKeSAl5uX5fknldPfHDs7R6uuNn4DfsoCHzIbFF3rilLj/SvqO5iwrfBpgSlUzf0hegQ5dsDOZf+jNI+QOIIs5bOtrnG9w=="
-    },
-    {
-      "slug": "temsilciler-meclisi-savas-ve-olum-uzerine-bahisleri-yasaklayan",
-      "baslik": "House passes bill banning prediction market bets on war and death, sending it to Trump's desk",
-      "zaman": "2026-12-22T21:41:41.451Z",
-      "kaynaklarSifreli": "v1.jVO+MjWnLCGLYDfW.PEGIAICedtC8FNf87S0e5A7Wp4QfjzMeWK7euAT93ongkXmzExz/7EtC6kETXAqzV6LM8Y2xtGN309RXQNMhqmPeHseCPvPdS1Ulxjb0wyYbZN2LFMxOQxC/mbBdmQ4chLoy2s3brl1aLgqu+rQ7NvXCxTH3GvM1CTXXRNUT4LfPXILfkqpk0Hmd/xyuuoiHDF0YPBNxucFEl60EiP1r+Rc5/ewUeU8XYg=="
-    },
-    {
-      "slug": "nomura-kripto-birimindeki-islemleri-durdurarak-satis-ihtimalini",
-      "baslik": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-      "zaman": "2026-12-22T21:41:41.451Z",
-      "kaynaklarSifreli": "v1.HRmhVs/hFdYtwYjb.jeLkzRM8Cayq7CmS7DLr+E1NGMYL8PFeO9RhTqOEw65ELy1qngtmixmmwMRma6burCOSLLYBaSk+CwdbuY4LWqVan25bcvxdbrtGFFyIGuZDz6nGZiCYnf/WxyRrNq/YYe2iobB38j3pBRoDvmaiSkiWHKDoI3Z6RtUgydWYbD6gP4q2fzQV5N8y6ai2ljrcR+zu0jpH8bfZXR6flMXxRp0IqfB8AjQrg6k8nFy3k7oj9LzgN4xu82qWNNMi/1tu5QLo6GVkTRXFdApy0REzkFHzD/O1ihz53jzwQXzPV7jxKq463bHOWLGOHAF37DLdYig8/FRUKHlkSDdHh9mRLpQHSJc="
-    },
-    {
-      "slug": "whatsapp-hindistan-rakip-yapay-zeka-araclarini-engelledigi",
-      "baslik": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-      "zaman": "2026-12-22T21:41:41.451Z",
-      "kaynaklarSifreli": "v1.+2vJ+/U2YGTzIvB8.GRMxsmYsidwpZK2O5CJ1PBI5184b1VMIO+kjR7jdaCSEFykWLZV/Nz1tRUiRPtJka0Erki9ty71v1MVMHg3FYwu3G/Nlb5xM5r8LQBw9jg7cqHT6miwflZ6FuFFEEdAlApqtkl5ZI0ddCFbbTgeim21XGu4Y/g7B"
-    },
-    {
-      "slug": "abd-rafineri-kapasitesini-gunluk-40-000-varil-artirmayi-hedefliyor",
-      "baslik": "US aims to boost refining 40,000 barrels per day amid crunch",
-      "zaman": "2026-12-22T21:41:41.451Z",
-      "kaynaklarSifreli": "v1.7OTTR6yRbwFdvMa0.RcA4j241QbUz21lNGA9O3MXN+g3mEeEP2Lw13ThofMqscIdn2feuJo5ee/bL9WtCBGVkMbdnMiktEyrfzASbIV89CgZfWbmSMa2U840/zGgs+AvPkNQqpOW43jPnOFIhYRsoJVnpFRQbE10MhwtERc00mMc9/z4MgQwiq1Do01IOd0+45Pb+Z+0GPQoADnnwPoym24drXOhnP0zZqsg9oyv8yEvhijBGM5S4TnhIRYfQh9QVaxml2rzLlGcrFhkSr4Mxep8kPBQStouvNfaAM82LKu+0SeJdfvQdu8VUWmKcrQntIaG3BBMnrozTZg+EavslDuFq5Y7wS45k2vcDkZFcgz9+qohrxJWYt2YGCZC4gRs9JTq+nA=="
-    },
-    {
-      "slug": "tmrw-sports-girisimi-1-2-milyar-dolar-degerlemeye-ulasti",
-      "baslik": "Sports venture founded by Tiger Woods and Rory McIlroy hits $1.2bn valuation",
-      "zaman": "2026-12-22T21:41:41.451Z",
-      "kaynaklarSifreli": "v1.xmNQmZ5Uwc7FbhKb.oIlK8RBmY0IbtzjwM+tTMoT0SVYI5owSCOneKnZyfCWwrNxto8CUUk/L6qYKraZZrb0M2yE+E5tahVKQ+9HpuwD2DanH8GkeWH2ElN1vHp0lSlo3cMqj+FK7TQ8+RIaRLj7jCcBDKOZ4OonESWSo6jRJ+9JLiRH8Lhn/LpPtjD/bx4YWwgODWA5QJZJ3EGHZnN20D0NjkAzFVNpNn6ZOcErg14r7qrG4f9S4nFTBfWYv0DeU+O356rwSKhs79BxuBSLXq1ON2PuX4wi/SuUwP2BTz9/Mqg=="
-    },
-    {
-      "slug": "singapur-hsfo-fiyatlari-ekim-ayina-gore-yuzde-32-geriledi",
-      "baslik": "Singapore HSFO average price nearly a third below October, but Hi5 spreads stay wide",
-      "zaman": "2026-12-22T21:41:41.451Z",
-      "kaynaklarSifreli": "v1.S5h1mG3JTRHZ4ZRR.2JeSnmGex/MV3PRe70IeGma5UJEdsl7AxYkjye366QO3B679hIkFGhXKyh5AClbY5uLVslLKnrM7rtfaVf61GqsqwgHHvAZv+zY0HgEPKS/V/x8Umo03nqBp7nTKEBTPQqdIUbCYcH7L9NWjP0zt3+8sWtZTByNu8poiJd4xiUghk7A5Lq2EvEiTOPMLMrkxFcB0muYG/CoJHjHfXA0G/hckKCenlMQif7IkDfkd5mECfcVvf0+KvgCQ51Jwt3FDWP/a7dfYfT/SEiJEWQ9xapK/gaKpGiRdWx932S/fn89R0dKTzz012rmSAM2fY6aXckbBPRUdM30cgEoEK0jKOG2MHyy2PEHuuabC0wdxzs7jdUTKB9ylA/DXs171OownfQKnw+EeRmFWhOj1pWb8bqPWkJ39q3PwZu+NPIUg1B02VsC21uhSi1Ygdxrwf9JRwEv87/S3nhNdYSCYEILOS/G2rKdzQdGxB2Qxid/QbRI8eG9ARkRnSxsFsyoaBwOWkq10RX6CSAzoAorVuLDln0giO9JyfhOba0whtf8hsz+SIcmiJnx28aq/AAyMqDo="
-    },
-    {
-      "slug": "bybit-kucoin-transfer-kisitlamalarini-kuresel-platformuna-genisletti",
-      "baslik": "Bybit extends KuCoin transfer restrictions beyond the EU",
-      "zaman": "2026-12-22T21:41:41.451Z",
-      "kaynaklarSifreli": "v1.j0vWa9oIiI/wZPKz.2d5b7pzTDFQEcrK5np5auT98T9QvR+tH8kF3MTGGFJB+6IsHFE8lP9/Ku37n5NnKrL1cLFfAeISDIbT0R4nKPZGneqGg6fsH+o0kPq6NTeWTst6kdIyuEo0EgIcc29k1eYHBdk7ccOPv4zI96INCdMDdB+7ESTWU4a1JktBD8/ztD7E9vJsnt+E2u8J4FqYuk04jO4VlaiW+795g1yc0N0RdVlPQQvHQqZwZVnCXRnmG7Xm9GjYG5MmVPTBtGmvG6zYAfoP9fqbXoA5sM2PqLTXRO1EgZIv+dRFG1eicEdwX2I62cx4l/bJuLiWJBY+0e1U7j30qbK3PDdMxfmAAa5sMMInA3jBZgaDUvmafyykzmDAxpPbTf5p9PegNLURcPxXFHLUIX0DbSKKD8OGb39CzOsmuO8iQW5XSjLTPUjWsqIL5pofxQ3LQmUCinxR2zQjlDltXDJ9h06Hge/njY5L2UJRQdX9qLCfC/e7gyQS2NSXK8NHgWTbuMMYHPuOxojIT1dzwPY3ZaAsn8g=="
-    },
     {
       "slug": "donald-trump-yapay-zeka-cipi-ihracat-kisitlamalari-hakkinda-net",
       "baslik": "Trump leaves open whether he’ll sign AI chip export control bill",
@@ -189908,7 +189653,7 @@
         "puan": 46,
         "kaynak": "karar",
         "grup": "kef23b7:0e83f51f29a43a52",
-        "zaman": "2026-12-25T19:41:09.864Z"
+        "zaman": "2026-12-25T21:42:00.658Z"
       },
       "k2639b3:3672ef2be69f33b4": {
         "puan": 55,
@@ -189917,10 +189662,10 @@
         "zaman": "2026-12-25T17:41:47.155Z"
       },
       "k1245cd:f4b3755d151c2783": {
-        "puan": 51,
+        "puan": 52,
         "kaynak": "karar",
         "grup": "k1245cd:f4b3755d151c2783",
-        "zaman": "2026-12-25T19:41:09.864Z"
+        "zaman": "2026-12-25T21:42:00.658Z"
       },
       "k6c89da:ecde0ba8db51ab82": {
         "puan": 46,
@@ -189929,76 +189674,112 @@
         "zaman": "2026-12-25T17:41:47.155Z"
       },
       "k6c89da:860657236c2817f2": {
-        "puan": 43,
+        "puan": 45,
         "kaynak": "karar",
         "grup": "k6c89da:860657236c2817f2",
-        "zaman": "2026-12-25T19:41:09.864Z"
+        "zaman": "2026-12-25T21:42:00.658Z"
       },
       "k146593:8f3b48919d635733": {
         "puan": 35,
         "kaynak": "karar",
         "grup": "k146593:8f3b48919d635733",
-        "zaman": "2026-12-25T19:41:09.864Z"
+        "zaman": "2026-12-25T21:42:00.658Z"
       },
       "k6797d6:61fa344f20bce003": {
-        "puan": 24,
+        "puan": 23,
         "kaynak": "karar",
         "grup": "k6797d6:61fa344f20bce003",
-        "zaman": "2026-12-25T19:41:09.864Z"
+        "zaman": "2026-12-25T21:42:00.658Z"
       },
       "k6797d6:e54b5491bf7c16e9": {
-        "puan": 18,
+        "puan": 19,
         "kaynak": "karar",
         "grup": "k6797d6:e54b5491bf7c16e9",
-        "zaman": "2026-12-25T19:41:09.864Z"
+        "zaman": "2026-12-25T21:42:00.658Z"
       },
       "k178392:b617a06a52a89813": {
-        "puan": 24,
+        "puan": 25,
         "kaynak": "karar",
         "grup": "k178392:b617a06a52a89813",
-        "zaman": "2026-12-25T19:41:09.864Z"
+        "zaman": "2026-12-25T21:42:00.658Z"
       },
       "k361368:e4df6624d3d1a176": {
         "puan": 35,
         "kaynak": "karar",
         "grup": "k361368:e4df6624d3d1a176",
-        "zaman": "2026-12-25T19:41:09.864Z"
+        "zaman": "2026-12-25T21:42:00.658Z"
       },
       "k361368:8333a38571e7db3a": {
         "puan": 27,
         "kaynak": "karar",
         "grup": "k361368:8333a38571e7db3a",
-        "zaman": "2026-12-25T19:41:09.864Z"
+        "zaman": "2026-12-25T21:42:00.658Z"
       },
       "k6f19bd:1db838578cb40357": {
         "puan": 49,
         "kaynak": "karar",
         "grup": "k6f19bd:1db838578cb40357",
-        "zaman": "2026-12-25T19:41:09.864Z"
+        "zaman": "2026-12-25T21:42:00.658Z"
       },
       "k2639b3:77306f15baf8d988": {
-        "puan": 19,
+        "puan": 20,
         "kaynak": "karar",
         "grup": "k2639b3:77306f15baf8d988",
-        "zaman": "2026-12-25T19:41:09.864Z"
+        "zaman": "2026-12-25T21:42:00.658Z"
       },
       "k1245cd:d8614121e5689dcd": {
         "puan": 21,
         "kaynak": "karar",
         "grup": "k1245cd:d8614121e5689dcd",
-        "zaman": "2026-12-25T19:41:09.864Z"
+        "zaman": "2026-12-25T21:42:00.658Z"
       },
       "k2bd8fb:9fba34e3346d2602": {
         "puan": 26,
         "kaynak": "karar",
         "grup": "k2bd8fb:9fba34e3346d2602",
-        "zaman": "2026-12-25T19:41:09.864Z"
+        "zaman": "2026-12-25T21:42:00.658Z"
       },
       "k178392:49040fb0a98719c8": {
         "puan": 20,
         "kaynak": "karar",
         "grup": "k178392:49040fb0a98719c8",
-        "zaman": "2026-12-25T19:41:09.864Z"
+        "zaman": "2026-12-25T21:42:00.658Z"
+      },
+      "ka819b4:539cfcd18000c110": {
+        "puan": 18,
+        "kaynak": "karar",
+        "grup": "ka819b4:539cfcd18000c110",
+        "zaman": "2026-12-25T21:42:00.658Z"
+      },
+      "k9836af:f9724cdde2bdee51": {
+        "puan": 17,
+        "kaynak": "karar",
+        "grup": "k9836af:f9724cdde2bdee51",
+        "zaman": "2026-12-25T21:42:00.658Z"
+      },
+      "kde24e1:fb2a354221772a74": {
+        "puan": 66,
+        "kaynak": "karar",
+        "grup": "kde24e1:fb2a354221772a74",
+        "zaman": "2026-12-25T21:42:00.658Z"
+      },
+      "k95308a:470bc348121ae05c": {
+        "puan": 21,
+        "kaynak": "karar",
+        "grup": "k95308a:470bc348121ae05c",
+        "zaman": "2026-12-25T21:42:00.658Z"
+      },
+      "k2bd8fb:045b4f2930c8f037": {
+        "puan": 42,
+        "kaynak": "karar",
+        "grup": "k2bd8fb:045b4f2930c8f037",
+        "zaman": "2026-12-25T21:42:00.658Z"
+      },
+      "k361368:f08ae2505a60f47c": {
+        "puan": 47,
+        "kaynak": "karar",
+        "grup": "k361368:f08ae2505a60f47c",
+        "zaman": "2026-12-25T21:42:00.658Z"
       }
     }
   },
@@ -190019,11 +189800,8 @@
   "grafikKapak": {
     "brent": "2026-12-25T09:41:13.096Z",
     "bitcoin": "2026-12-25T09:41:13.096Z",
-    "msft": "2026-12-23T19:41:15.354Z",
     "dxy": "2026-12-24T19:41:05.690Z",
     "sp500": "2026-12-24T19:41:05.690Z",
-    "bakir": "2026-12-23T21:41:25.614Z",
-    "toyota": "2026-12-23T21:41:25.614Z",
     "nasdaq": "2026-12-24T13:41:14.362Z",
     "nikkei": "2026-12-25T03:41:06.082Z",
     "nifty": "2026-12-25T03:41:06.082Z",
