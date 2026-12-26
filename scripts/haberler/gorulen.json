@@ -170061,6 +170061,12 @@
     "k178392:7e277b2e43ce974a": {
       "zaman": "2026-12-26T15:41:41.356Z",
       "gerekce": "kapi:temiz @gemini-decision-2#e0f36edb163e"
+    },
+    "k361368:0721fd147bd15c17": {
+      "zaman": "2026-12-26T17:41:15.559Z"
+    },
+    "kef23b7:fa9a46da8bc590c2": {
+      "zaman": "2026-12-26T17:41:15.559Z"
     }
   },
   "sonBulten": {
@@ -170143,41 +170149,6 @@
     "eurlex": "2026-12-10T11:41:38.056Z"
   },
   "olaylar": [
-    {
-      "id": "k361368:43b702e2d437fe84",
-      "zaman": "2026-12-19T17:41:14.749Z",
-      "ozetSifreli": "v1.x94A/6wdX2o5wQ14.7dg47MlmyyCcWwiP8cJKzcaTk1BHEpgiYj3Sy7i6oxL7oTAsF5PSwcBwJCKenXAXoWd53i9C2+qIbd8WukG13hhxfGuy1zep0JcEv4eXxvv3y6GzpWRk2r4uwJVEvTcIIC1ncxACti6Rzv5qp1f74YnnjrdQ+oRkF7Uc2k93LpmSYpAbbqlotRyJBsqYfC8bGNKCZbxOKYGYAOLyQj/lAFqE8HjInvc4YLu3+YhrPf/mxUuf+fjAXIFnAZHtmfHMO3Rjsnkc8HRKK+ES35Wtw1i10kRs6j0Trq76onTzeifnv30aykBENUgR6Uwy+JGDV87RzTLtJIjU8t3BrW3t6cV1VZ/3VaUbw5RAasfryOmhB23brWQ6Iaed3AxtfF7PgtSsYWLiosnJT7NQEUwHZ6vJDF6yJo5J/UA="
-    },
-    {
-      "id": "k6720d3:40ef978189471692",
-      "zaman": "2026-12-19T17:41:14.749Z",
-      "ozetSifreli": "v1.xzxuXWSzpBo14LF2.A+tu2cGfm4O0mmaDDicsGm7af0ZwbpKvdd2zy6OMhpTUuICTYykxpsYXn2/IhqKKwgidF5lpaeGRrvI4hVS2xI5mB4oBhR8ATi3uNbK/xQXrJes9IBHBfkhlxfldoo6iqhWjNQP4V090E4TM6jEU6py4o12WIWiovunZiB1a0DzOvbhbHKz2kn1chemp4JmL43cAaPpNsoZD1KC5V42lvXh0Jtvq4rd7fRBOnSRm9JTTSQu/44Cd00mw9ZXIuhDCgZbpseuqrq1olnoJJIq1KAT4wj2+/nfXQWc6/ZjWwbGVWjA1EWSu/VLCYZ0Wj6mJTKoz2QxEayZYt1TEu1WgM7saR2Rd+1nNQGxAJpb+7m7Ix7hZ+3H6asMH11bH"
-    },
-    {
-      "id": "k1245cd:8473cbbc646ad2b5",
-      "zaman": "2026-12-19T17:41:14.749Z",
-      "ozetSifreli": "v1.QDKFKoonINKuZLqd.vGjrYIe974iSmylPUyXDwyTW0PVIWta9yQw20sM6vVMQu7YFKSC9A9UTRMpaAacE6va8ESQrYmiknBh7wl8irK/HIfaiyBOrBlr7DP1mT/RE10ofW49fqGi6H0IYe0wMqJJplVUAAZi0dhu9zO3KkEAduIG44LtCJhLYUImCDoKQe2UkfeBfrJPZUTNtiB4FkKlcLYEqppnyx7EKGsxmooKnTiL1nzlFCIIP9xuO9YmoZO4GB/2dlNZpWoG2z9fClz5Gj8GDJhOIdkh19gJkzRH3XwcmG0ygP17fVAoIHBXMUFdTbwa5Ywww0C3/Gd+OfV2gIg=="
-    },
-    {
-      "id": "k95308a:7f12f5b61663d772",
-      "zaman": "2026-12-19T17:41:14.749Z",
-      "ozetSifreli": "v1.a3l30t/L3hzE9Xjj.+vzKYvdL/QL5wcP8kqVii8KTVm6SX9fzOuoH/NnxHuilcbzbTVmiHEvfYTdjhCTx7xTtKMhcaDB/TPSjyVXiGjYxXSoRQRvwlwn3zqHuyUipRwJgSqJvZUk9qHtKVqTXw31J1iCu/R+qiMdxV0Q1pDg988uINrOCXzWx3X+mxV0AKafy14DBro3LdAPkxJQjhACzwbcmIcS4361PzcE0KCIqNgxSdwSeYFuoSlQbQ1UkHqCtOQ4nxDUwgnrhfRr2QAWZh1AWoESZCDUQMYu774wTg4Bhd+4yu+7i9Ht968DLdfDo09/zbbk3g2+HoQUAf5ftcTdp0y6dMJI9iMJZLt07QN9XWZkwhsZpu047UEeQOPBxWTB17GqfI1iGRsZ7GQ=="
-    },
-    {
-      "id": "k6ef72e:096c7381c9761464",
-      "zaman": "2026-12-19T17:41:14.749Z",
-      "ozetSifreli": "v1.T6dWOyUXL80Xruhm.AVax6c98KJ6Wi9KGm3QoCDOM7dNNIca1F5XcCH1ME63qoYqCcMFZrX4BtgWJ5X/smn2k67MfCwlI2jBRNeYoAI8oYXZkKlCIHFlCPJtGWvRFSPzNgYoWsTEaIT7CvgMkLgN8MkALJ0aNJdlcMhWQgawqsxHGYqwY8yd4JpbbEdUHMIk92xSJDpPJ+4Dnkeuge+vcucfFPgd/4G+5lR/O+De4D9AE5Ra26unaQO/NY9widV2wR12tenyhgtr+vHBVyrOfpadApkqsExF+PX73ETgGaGdt3vib91WV7rgarXA/DjXs3OERgX0iC5Llfczm0XsJhFnObIdCFpT9ENJTT0n7dqojTQLoTHCkyupXvoerB7yquOhPz4ofLnQ="
-    },
-    {
-      "id": "kfb116f:f6e7b381381f86bd",
-      "zaman": "2026-12-19T17:41:14.749Z",
-      "ozetSifreli": "v1.rQsdlhXmEaeVrFFy.EJ2rXvzd4iazVWOWSpnGBICBoJ25cue4dDtxgQtSPNCjBd1WtHdL0gE6VaqOJF3Jlqy9noa+lYHZpQFYenAIEQcNVxQSa2ceef8OD1NeebtkG5A7uz4vnxTz4HCLChRV5/YzdDM9DnVasYSZ8WYmCPPFG1kHJ0GJKjC3YgUAsgG1Y0unSzEKGbWnHMFfFGwq204fGNc3hxzIBAN66Vxz5r2btEAEhBoDrjyDE0CLRmU1iazok9yRzsstbcerRDRM5cACMnpmWs6XrzQ80zB6dQ85nqhg5Rx41Hv4ykN1Bv/60SGHH7z/DlSw1xD8ei0QjNEYBE388vb0090fN3AzRmKYqCB7"
-    },
-    {
-      "id": "ka819b4:914f9b6870e3e15c",
-      "zaman": "2026-12-19T17:41:14.749Z",
-      "ozetSifreli": "v1.GsTDP3yDT7RGMKEQ.EUQEBskdZGpYrKfm9I5fj4GKZGR96Pm9g59WLiouky/ZkpwXHKx8Vn8Z6xfWMLqVrOLx0NlFLqSnUJHEjaEyPNPZjFYHZib5W7YDLjHC6zZxiOEhLtX352ISQ0W+7jWK8C4MUfIuryFDYQBR7oXM129bFHqrCwhBCzWhU62L1upw3akBkmbqF7+n3WXeZ+e4vtijZ4Ggvl4r1NPK41q5IZKT8sLUhUTk5vigTPVIQUb96DMkz079qZKhXMqm"
-    },
     {
       "id": "k361368:1e4b5803a79e8672",
       "zaman": "2026-12-19T19:41:53.505Z",
@@ -183373,36 +183344,6 @@
   },
   "yayinlar": [
     {
-      "slug": "altria-ve-japan-tobacco-imperial-brands-icin-teklifini-38-milyar",
-      "baslik": "Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer",
-      "zaman": "2026-12-23T17:41:15.077Z",
-      "kaynaklarSifreli": "v1.DH1LGMOVlVM+J6ec.zYrtKupBSFUIEFUppuL26IBVIQwSfNeJXINtyAn4uakhHHpNQlXXSNxW3akA+RvQclSU2Mi8TZZXSPhuLhABnDyi0WCIcbufzigm5zjciHr4rKQMBeWS7eTPXlxzucD5Br0QWHAEIYBeEjefEVm3yzGlw5OoYcwYQ2VKhA5DNRiyug/JVONXo9oqfTakqA2k2+ZzKK6ixoDyj6mYXGpdSTuy5ZIvksywqYeOvtuqTIkXm/liwUP3AkBIkstyEPVXMsabJ/zkTevIqLzKhh1nSfctTRXkbkdV0n9Jj/c3+fsY6FP9vMJLPg/lWmy2eELQucsuCgYHOmRt556TnOC3MOye2xDOuxchTu4M9kVLXrV/yZNnOw5nKOYWTLBNV4VJdfsSSB9TEP0BCocYIyr35I1cw4K/x+pm9WUjjJl7vipIyT4iEc5Dy7hJS2PS5YqLJqRCIzWE8fFQcFKGR4mWiP0Mk1caNuxsBl1TYtf1AhSOYA6Yq73trHgV2pA2OrQerg2d4Q8BzIvwYDMAytmENEpjQ6yTuyykD77dPhAx3T+riQjm5kBn3ShLXYnzyNTCwT7f+iP7A1Tcz8pt5ApfzY7MJks5SJC6GYRFVGO67qTsdyvc0D2H0P4lm+l7kVGaGSOtZK3A3C4pawehxKgEw6Wa7Y0AUb9qk4a4jyWqlmprrj0oRn8="
-    },
-    {
-      "slug": "amerikalilarin-harcamalari-gelir-artisini-geride-birakiyor",
-      "baslik": "Americans’ spending grew 6.4% over the past year. Their paychecks grew 3.9%",
-      "zaman": "2026-12-23T17:41:15.077Z",
-      "kaynaklarSifreli": "v1.ZJgAhI4wEwKpmJdy.uvqMhYLQkR9Ru32h8Cj2TLnhgEB6cEXgxAB3NHbVjD50ZnSJ0ycbUIxEFfpCoEx0pnbPl7iKBoqGZr6EmIna9Dn/AhGw6ckgoXegLhJhM8QqWe5BE1xvCRy79KYdKSbWs6TSZZ9+Nr1qleSmBW5eq7AxFCtXEwpf3tsXr3QrL6zD3nr77KLCreQlUzuQwRG9qyiW5pYxUrBE8KAuG79v7fNTBqeEyMnphSwv3OcMuZpMWZvmncAw4mFcETG10NkZomzjOkirPdXWgU1UtC5iDBP1im21MH8gHkiNSq2QFqMx8Tztghzwd2eSb+5x0Mrb/M9G7fbj7mpIFDgr/A=="
-    },
-    {
-      "slug": "piyasalarda-enflasyon-ve-enerji-gundemi-23-aralik-ogle",
-      "baslik": "Piyasalarda enflasyon ve enerji gündemi · 23 Aralık, öğle",
-      "zaman": "2026-12-23T17:41:15.077Z",
-      "kaynaklarSifreli": "v1.JKCZZduKkhAedB7T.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"
-    },
-    {
-      "slug": "asya-yapay-zeka-hissesi-hareketliligi-hedge-fon-gelirlerini-artirdi",
-      "baslik": "Up 70%: AI stock frenzy puts Asia neck and neck with Americas for Wall Street’s hedge-fund riches",
-      "zaman": "2026-12-23T17:41:15.077Z",
-      "kaynaklarSifreli": "v1.RC55KbcWLAMbl1CG.PjM+ELT4mPmKd6t9F56vJSvlpG6k1TCfehm/dg8fBdchBR60Yn3sF/dEzjxVF0R4nh7Yz51kBkgpIR86Vj07GgwkE58lS6C0aKEHDF+LOFOxomFQfe+Wfkq4h9S0RN+vmX+2OHmeIu0pEumkhkMd5l6l1BuZ9xgtb+5iwhHrMCoX2cNTYelFJtLW777LmWa9I983BuAyTdHtL6/YDNF2/6UJ06x/0Iv5x6IErt9URAXW4bzCo+Y50bH8fYXr9fD3tCU1k6VWAJV3SXFhgw6q8UoBBc8cY16iRZXedDBlLXXC/zH0OYKzRVgVDRmbCjhzjc4TJ2Oqv0u71ttH3tXtoEV+B57zchf3kA+Xr/UdMI7+"
-    },
-    {
-      "slug": "abd-yeni-konut-satislari-kasim-ayinda-562-bine-geriledi",
-      "baslik": "US November new home sales 562K vs 650K expected",
-      "zaman": "2026-12-23T17:41:15.077Z",
-      "kaynaklarSifreli": "v1.aajQVVYBO3gJI15X.xiUGspqrJVLW7y1NWtyIK3CC8DsnVW4uGTN79tjvvb+3FEWMo9gYqeh2vsi7jxxwKk3z8oUHWKoYpdLrm7xG0W0XlyGMuDqJkxKOsoUpFVRpYxnE+tIfXdetZlXCa6JqMRZl4IJOWn+q/HFZaZWqVvEduVMUps0znK3q/BEWsL7BfB4EwSf2Q0VmTMgJDLnT04ydMDe3dY3JpdaSBJg6BiIYqaKlgvaLVtd1rs1uSj1joJ7OGN6Ad9PG+A9NvKNXcqKvo4TCe/T/DU4ISKR+Os9MwB8hjFVZWaZU13GXc/iJ7OXrYKo0zns2ece9BOPO1ovL9GWZOaEn8w275N+e5W2we3wJyJ70m41uRI6J1bQ92LZOxsp77BHWR7YG6MwqgJV50r8LipxzH5aK8lgxgFuTwRKkNeRwg8w31zeJ1+40DiVgLehuPoKCgy6J17/cATHCoIRBVTIcsj4ekkY6ggKiImmhZmYFgLEmheE54KRAXSR/0efQvFcstCBP7uJKhiTd0kA="
-    },
-    {
       "slug": "rusya-petrol-geliri-fiyat-artisina-ragmen-alti-yilin-en-dusugunde",
       "baslik": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
       "zaman": "2026-12-23T19:41:15.354Z",
@@ -186523,6 +186464,96 @@
         "kaynak": "karar",
         "grup": "k361368:3d6047c1d42fd251",
         "zaman": "2026-12-26T15:41:41.356Z"
+      },
+      "kf045f1:5de7f49c31f56e94": {
+        "puan": 39,
+        "kaynak": "karar",
+        "grup": "kf045f1:5de7f49c31f56e94",
+        "zaman": "2026-12-26T17:41:15.559Z"
+      },
+      "kde24e1:2aa2704e40f38fdd": {
+        "puan": 23,
+        "kaynak": "karar",
+        "grup": "kde24e1:2aa2704e40f38fdd",
+        "zaman": "2026-12-26T17:41:15.559Z"
+      },
+      "k069caf:b59f763d0a44fd9d": {
+        "puan": 18,
+        "kaynak": "karar",
+        "grup": "k069caf:b59f763d0a44fd9d",
+        "zaman": "2026-12-26T17:41:15.559Z"
+      },
+      "kef23b7:fa9a46da8bc590c2": {
+        "puan": 49,
+        "kaynak": "karar",
+        "grup": "kef23b7:fa9a46da8bc590c2",
+        "zaman": "2026-12-26T17:41:15.559Z"
+      },
+      "k95308a:ba7ae1dfedaffce4": {
+        "puan": 20,
+        "kaynak": "karar",
+        "grup": "k95308a:ba7ae1dfedaffce4",
+        "zaman": "2026-12-26T17:41:15.559Z"
+      },
+      "k146593:fa184d07cd9c2373": {
+        "puan": 50,
+        "kaynak": "karar",
+        "grup": "k146593:fa184d07cd9c2373",
+        "zaman": "2026-12-26T17:41:15.559Z"
+      },
+      "k318da0:3ac71f8cdf1d9b05": {
+        "puan": 20,
+        "kaynak": "karar",
+        "grup": "k318da0:3ac71f8cdf1d9b05",
+        "zaman": "2026-12-26T17:41:15.559Z"
+      },
+      "k318da0:796137f116e5d34d": {
+        "puan": 20,
+        "kaynak": "karar",
+        "grup": "k318da0:796137f116e5d34d",
+        "zaman": "2026-12-26T17:41:15.559Z"
+      },
+      "k318da0:1a0eca6d9104101a": {
+        "puan": 21,
+        "kaynak": "karar",
+        "grup": "k318da0:1a0eca6d9104101a",
+        "zaman": "2026-12-26T17:41:15.559Z"
+      },
+      "k318da0:43d96786a7ac147c": {
+        "puan": 28,
+        "kaynak": "karar",
+        "grup": "k318da0:43d96786a7ac147c",
+        "zaman": "2026-12-26T17:41:15.559Z"
+      },
+      "k318da0:4616fe6230351b2e": {
+        "puan": 39,
+        "kaynak": "karar",
+        "grup": "k318da0:4616fe6230351b2e",
+        "zaman": "2026-12-26T17:41:15.559Z"
+      },
+      "k318da0:0b2334ca6fd69b24": {
+        "puan": 20,
+        "kaynak": "karar",
+        "grup": "k318da0:0b2334ca6fd69b24",
+        "zaman": "2026-12-26T17:41:15.559Z"
+      },
+      "k178392:ce3f0c569f47550d": {
+        "puan": 41,
+        "kaynak": "karar",
+        "grup": "k178392:ce3f0c569f47550d",
+        "zaman": "2026-12-26T17:41:15.559Z"
+      },
+      "k361368:2173d2bf95d787a4": {
+        "puan": 46,
+        "kaynak": "karar",
+        "grup": "k361368:2173d2bf95d787a4",
+        "zaman": "2026-12-26T17:41:15.559Z"
+      },
+      "k361368:0721fd147bd15c17": {
+        "puan": 57,
+        "kaynak": "karar",
+        "grup": "k361368:0721fd147bd15c17",
+        "zaman": "2026-12-26T17:41:15.559Z"
       }
     }
   },
