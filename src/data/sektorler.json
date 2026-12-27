@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-27T13:48:52.631Z",
+  "guncelleme": "2026-12-27T15:54:32.639Z",
   "donemEtiketi": "BIST Sektör Performans Karnesi",
   "kaynak": {
     "ad": "Borsa İstanbul & Piyasa Verisi",
@@ -41,7 +41,7 @@
       "dinamik": "Küçük ve bireysel yatırımcı ilgisinin, piyasadaki genel likidite ve risk iştahının temel barometresidir.",
       "deger": 138835.5,
       "gunluk": -0.1,
-      "oncekiKapanis": 138979.58,
+      "oncekiKapanis": 138980,
       "zaman": "2026-12-25T15:10:11.000Z"
     },
     {
@@ -60,7 +60,7 @@
       "dinamik": "BIST 100 dışı likidite hareketlerinden ve yerli yatırımcı spekülasyonlarından doğrudan etkilenir.",
       "deger": 23181.7,
       "gunluk": 0.5,
-      "oncekiKapanis": 23059.71,
+      "oncekiKapanis": 23059.7,
       "zaman": "2026-12-25T15:10:12.000Z"
     },
     {
@@ -79,7 +79,7 @@
       "dinamik": "Borsanın günlük toplam işlem hacmi, komisyon gelirleri ve faiz ortamı doğrudan kârlılığı belirler.",
       "deger": 44107.84,
       "gunluk": -0.1,
-      "oncekiKapanis": 44150.47,
+      "oncekiKapanis": 44150.5,
       "zaman": "2026-12-25T15:10:12.000Z"
     },
     {
@@ -136,7 +136,7 @@
       "dinamik": "Yerli küçük yatırımcı iştahını ve yan tahta hareketliliğini gösterir; likiditesi düşüktür.",
       "deger": 35803.89,
       "gunluk": 0.7,
-      "oncekiKapanis": 35555.55,
+      "oncekiKapanis": 35555.6,
       "zaman": "2026-12-25T15:10:11.000Z"
     },
     {
@@ -155,7 +155,7 @@
       "dinamik": "Kamu yatırımları, yurt dışı müteahhitlik ihaleleri ve faiz oranlarındaki dalgalanmalar yön verir.",
       "deger": 13399.85,
       "gunluk": 0,
-      "oncekiKapanis": 13393.89,
+      "oncekiKapanis": 13393.9,
       "zaman": "2026-12-25T15:10:12.000Z"
     },
     {
@@ -193,7 +193,7 @@
       "dinamik": "Bireysel ve kurumsal katılım fonlarının zorunlu portföy tercihi nedeniyle güçlü düzenli fon akışı alır.",
       "deger": 12417.3,
       "gunluk": 0,
-      "oncekiKapanis": 12420.27,
+      "oncekiKapanis": 12420.3,
       "zaman": "2026-12-25T15:10:11.000Z"
     },
     {
@@ -212,7 +212,7 @@
       "dinamik": "Türkiye ekonomisinin finansal nabzıdır; TCMB politika faizi ve makroekonomik istikrara en bağımlı sektördür.",
       "deger": 12423.18,
       "gunluk": 0.6,
-      "oncekiKapanis": 12346.31,
+      "oncekiKapanis": 12346.3,
       "zaman": "2026-12-25T15:10:12.000Z"
     },
     {
@@ -269,7 +269,7 @@
       "dinamik": "Talep esnekliği düşük olduğu için kriz ve enflasyon dönemlerinde defansif (güvenli liman) nitelik taşır.",
       "deger": 10524.55,
       "gunluk": 0.8,
-      "oncekiKapanis": 10446.09,
+      "oncekiKapanis": 10446.1,
       "zaman": "2026-12-25T15:10:12.000Z"
     },
     {
@@ -288,7 +288,7 @@
       "dinamik": "Sanayi üretimi kapasite kullanım oranı, ihracat pazarları (özellikle AB) ve emtia fiyatlarına duyarlıdır.",
       "deger": 12777.71,
       "gunluk": -0.5,
-      "oncekiKapanis": 12846.22,
+      "oncekiKapanis": 12846.2,
       "zaman": "2026-12-25T15:10:12.000Z"
     },
     {
@@ -307,7 +307,7 @@
       "dinamik": "Turizm sezonu, yolcu doluluk oranları, jet yakıtı maliyetleri ve küresel hava sahası jeopolitiği yönlendirir.",
       "deger": 37206.5,
       "gunluk": -0.9,
-      "oncekiKapanis": 37546.45,
+      "oncekiKapanis": 37546.4,
       "zaman": "2026-12-25T15:10:12.000Z"
     },
     {
@@ -326,7 +326,7 @@
       "dinamik": "İç tüketim canlılığı ve hanehalkı harcamalarının doğrudan yansıdığı lokomotif çatı endekstir.",
       "deger": 10001.28,
       "gunluk": -0.2,
-      "oncekiKapanis": 10025.36,
+      "oncekiKapanis": 10025.4,
       "zaman": "2026-12-25T15:10:12.000Z"
     },
     {
@@ -345,7 +345,7 @@
       "dinamik": "Yabancı sermaye giriş-çıkışları, küresel risk iştahı ve makro ekonomik göstergelerin birincil özetidir.",
       "deger": 11073.51,
       "gunluk": -0.2,
-      "oncekiKapanis": 11094.44,
+      "oncekiKapanis": 11094.4,
       "zaman": "2026-12-25T15:10:11.000Z"
     },
     {
@@ -364,7 +364,7 @@
       "dinamik": "VİOP vadeli işlem kontratlarına ve varantlara dayanak oluşturan temel çekirdek şirketler grubudur.",
       "deger": 10461.51,
       "gunluk": -0.3,
-      "oncekiKapanis": 10492.71,
+      "oncekiKapanis": 10492.7,
       "zaman": "2026-12-25T15:10:11.000Z"
     },
     {
@@ -383,7 +383,7 @@
       "dinamik": "Uzun vadeli değer ve gelir yatırımcılarının ana sığınağıdır; temettü sezonunda (Mart-Mayıs) talep artar.",
       "deger": 13557.27,
       "gunluk": -0.1,
-      "oncekiKapanis": 13571.85,
+      "oncekiKapanis": 13571.8,
       "zaman": "2026-12-25T15:10:11.000Z"
     },
     {
@@ -402,7 +402,7 @@
       "dinamik": "Şirket yönetiminin hissesine güvendiğini ve fiyat tabanı oluşturma iradesini simgeler.",
       "deger": 11105.29,
       "gunluk": -0.4,
-      "oncekiKapanis": 11152.22,
+      "oncekiKapanis": 11152.2,
       "zaman": "2026-12-25T15:10:11.000Z"
     },
     {
@@ -421,7 +421,7 @@
       "dinamik": "Bankacılık regülasyonlarından ve faiz baskısından bağımsız reel sektör rüzgarını gösterir.",
       "deger": 17684.2,
       "gunluk": -0.7,
-      "oncekiKapanis": 17804.37,
+      "oncekiKapanis": 17804.4,
       "zaman": "2026-12-25T15:10:11.000Z"
     },
     {
@@ -440,7 +440,7 @@
       "dinamik": "Türkiye borsa toplam piyasa değerinin yaklaşık %75’ini temsil eder; en derin ve en likit pazardır.",
       "deger": 14020.53,
       "gunluk": -0.4,
-      "oncekiKapanis": 14071.11,
+      "oncekiKapanis": 14071.1,
       "zaman": "2026-12-25T15:10:11.000Z"
     },
     {
@@ -459,7 +459,7 @@
       "dinamik": "TCMB faiz kararları, net faiz marjı, kredi büyümesi ve ülke risk primi (CDS) ile doğrudan koreledir.",
       "deger": 14959.38,
       "gunluk": 1,
-      "oncekiKapanis": 14811.15,
+      "oncekiKapanis": 14811.2,
       "zaman": "2026-12-25T15:10:12.000Z"
     },
     {
@@ -477,7 +477,7 @@
       "dinamik": "Yabancı kurumsal yatırımcıların bankacılık sektörüne giriş-çıkışlarında ilk kullandığı enstrümandır.",
       "deger": 13756.61,
       "gunluk": 1.2,
-      "oncekiKapanis": 13592.84,
+      "oncekiKapanis": 13592.8,
       "zaman": "2026-12-25T15:10:11.000Z"
     },
     {
@@ -495,7 +495,7 @@
       "dinamik": "Hızlı nakit akışı ve enflasyonu fiyatlara hızlı yansıtma kabiliyeti sayesinde enflasyonist dönemlerin lideridir.",
       "deger": 30794.33,
       "gunluk": -0.5,
-      "oncekiKapanis": 30934.54,
+      "oncekiKapanis": 30934.5,
       "zaman": "2026-12-25T15:10:12.000Z"
     }
   ]
