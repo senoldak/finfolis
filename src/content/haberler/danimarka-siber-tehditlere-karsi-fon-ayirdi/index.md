@@ -15,7 +15,7 @@ rakamlar:
 why_matters: "Kuzey Avrupa'nın bütün toplum savunması modeli, artan siber saldırılar ve hibrit tehditler karşısında diğer ülkelere sivil hazırlık konusunda rehberlik ediyor."
 key_points:
   - "Danimarka 15 Aralık 2026 tarihinde 822 milyon Danimarka kronu değerinde hazırlık paketi açıkladı."
-  - "Polonya 2027-2031 yılları arasında sığınaklar ve altyapı için yaklaşık 100 milyar zlotı ayırdı."
+  - "Polonya 2027-2031 yılları arasında sığınaklar ve altyapı için yaklaşık 100 milyar zloti ayırdı."
   - "İsveç'in 2025–2030 dönemi toplam savunma planı yedi senaryo içeriyor."
 cover: kapak.png
 coverAlt: "ABD · Danimarka siber tehditlere karşı fon ayırdı"
@@ -26,4 +26,4 @@ Danimarka'nın yanı sıra İsveç, Norveç ve Finlandiya gibi Kuzey Avrupa ülk
 
 Danimarka'nın Dirençlilik ve Hazırlıktan Sorumlu Bakanı Lisbeth Bech-Nielsen, ülkesinin 15 Aralık 2026 tarihinde açıkladığı 822 milyon Danimarka kronu yani 118 milyon dolar değerindeki hazırlık paketinin polisin bilgi işlem sistemlerinden Danimarka Meteoroloji Enstitüsüne kadar çeşitli alanlara fon sağladığını ifade etti. Bech-Nielsen, hazırlığın toplumun tüm kesimlerinin rol oynaması gereken bir proje olduğunu vurguladı. İsveç Sivil Savunma ve Dirençlilik Ajansı genel direktörü Mikael Frisell ise şirketlerin hangi operasyonların sürekli devam etmesi gerektiğini belirlemesi gerektiğini ifade etti. İsveç'in 2025–2030 dönemi toplam savunma planı, hibrit ve siber tehditler dahil yedi senaryo içeriyor.
 
-Avrupa genelinde sivil hazırlıklar sürerken Polonya 2027 ile 2031 yılları arasında sığınaklar, acil durum malzemeleri ve altyapı için yaklaşık 100 milyar zlotı yani 25 milyar dolar ayırdı. Litvanya da sivil koruma yaklaşımını incelemek amacıyla mart ayında Finlandiya ile görüştü. Gothenburg Üniversitesi Küresel Çalışmalar Okulu profesörü Joakim Berndtsson, hükümetlerin karşılaştıkları riskler konusunda açık olması gerektiğine dikkat çekti. Uzmanlar, hazırlık kültürünün onlarca yılda inşa edildiğini ve ülkelerin bu ilkeleri kendi sosyal bağlamlarına göre uyarlaması gerektiğini belirtiyor.
+Avrupa genelinde sivil hazırlıklar sürerken Polonya 2027 ile 2031 yılları arasında sığınaklar, acil durum malzemeleri ve altyapı için yaklaşık 100 milyar zloti yani 25 milyar dolar ayırdı. Litvanya da sivil koruma yaklaşımını incelemek amacıyla mart ayında Finlandiya ile görüştü. Gothenburg Üniversitesi Küresel Çalışmalar Okulu profesörü Joakim Berndtsson, hükümetlerin karşılaştıkları riskler konusunda açık olması gerektiğine dikkat çekti. Uzmanlar, hazırlık kültürünün onlarca yılda inşa edildiğini ve ülkelerin bu ilkeleri kendi sosyal bağlamlarına göre uyarlaması gerektiğini belirtiyor.

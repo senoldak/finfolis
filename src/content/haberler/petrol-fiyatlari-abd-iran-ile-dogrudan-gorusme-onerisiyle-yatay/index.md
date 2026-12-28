@@ -15,7 +15,7 @@ rakamlar:
   - etiket: "Yıllık artış"
     deger: "yüzde 40"
 tablo: {"baslik":"Petrol göstergelerinde son durum","sutunlar":["Gösterge","Fiyat (Dolar)"],"satirlar":[["Brent Petrol","90,75"],["Batı Teksas (WTI)","81,05"]]}
-why_matters: "Orta Doğu'daki askeri ve diplomatik gelişmeler, küresel petrol arzı ve fiyat istikrarı üzerinde doğrudan etkide bulunuyor. Küresel enerji piyasalarında yaşanan bu dalgalanmalar küresel ekonominin geneli açısından kritik önem taşıyorler."
+why_matters: "Orta Doğu'daki askeri ve diplomatik gelişmeler, küresel petrol arzı ve fiyat istikrarı üzerinde doğrudan etkide bulunuyor. Küresel enerji piyasalarında yaşanan bu dalgalanmalar küresel ekonominin geneli açısından kritik önem taşıyorlar."
 cover: kapak.png
 coverAlt: "Brent petrol son altı ay günlük kapanış grafiği: altı ayda +%20,6, son kapanış $90,80"
 ---
