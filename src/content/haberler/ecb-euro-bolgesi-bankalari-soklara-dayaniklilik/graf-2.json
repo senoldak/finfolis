@@ -1,0 +1,43 @@
+{
+ "tittel": "İki oran da istenen düzeyin üzerinde, bir yıl öncesinin altında",
+ "under": "Euro bölgesi, üçüncü çeyrek; istenen düzeye ve bir yıl öncesine göre fark, puan",
+ "enhet": "Euro bölgesi, üçüncü çeyrek; istenen düzeye ve bir yıl öncesine göre fark, puan",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "ECB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Eşik farkı",
+   "punkter": [
+    {
+     "x": "Sermaye",
+     "y": 4.54
+    },
+    {
+     "x": "Likidite",
+     "y": 53.52
+    }
+   ]
+  },
+  {
+   "navn": "Yıllık",
+   "punkter": [
+    {
+     "x": "Sermaye",
+     "y": -0.33
+    },
+    {
+     "x": "Likidite",
+     "y": -3.18
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Sermaye"
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "tittel": "İkinci çeyreklerde en yüksek özkaynak kârlılığı son gözlemde",
+ "under": "Euro bölgesi, ikinci çeyrek değerleri; yıl içi birikimli ve yıllıklandırılmış, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "ECB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Özkaynak kârlılığı",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 6.16
+    },
+    {
+     "x": "2016",
+     "y": 5.36
+    },
+    {
+     "x": "2017",
+     "y": 7.08
+    },
+    {
+     "x": "2018",
+     "y": 6.88
+    },
+    {
+     "x": "2019",
+     "y": 6.01
+    },
+    {
+     "x": "2020",
+     "y": 0.01
+    },
+    {
+     "x": "2021",
+     "y": 6.92
+    },
+    {
+     "x": "2022",
+     "y": 7.59
+    },
+    {
+     "x": "2023",
+     "y": 10.04
+    },
+    {
+     "x": "2024",
+     "y": 10.11
+    },
+    {
+     "x": "2025",
+     "y": 10.11
+    },
+    {
+     "x": "2026",
+     "y": 10.72
+    }
+   ]
+  }
+ ]
+}

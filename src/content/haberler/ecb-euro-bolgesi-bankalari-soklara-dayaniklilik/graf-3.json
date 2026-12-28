@@ -1,0 +1,65 @@
+{
+ "tittel": "İkinci çeyreklerde çekirdek sermaye oranı uzun dönemde yükseldi",
+ "under": "Euro bölgesi, ikinci çeyrek değerleri, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "ECB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Çekirdek sermaye oranı",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 12.72
+    },
+    {
+     "x": "2016",
+     "y": 13.51
+    },
+    {
+     "x": "2017",
+     "y": 13.88
+    },
+    {
+     "x": "2018",
+     "y": 14.1
+    },
+    {
+     "x": "2019",
+     "y": 14.33
+    },
+    {
+     "x": "2020",
+     "y": 14.89
+    },
+    {
+     "x": "2021",
+     "y": 15.6
+    },
+    {
+     "x": "2022",
+     "y": 14.96
+    },
+    {
+     "x": "2023",
+     "y": 15.71
+    },
+    {
+     "x": "2024",
+     "y": 15.81
+    },
+    {
+     "x": "2025",
+     "y": 16.09
+    },
+    {
+     "x": "2026",
+     "y": 16.01
+    }
+   ]
+  }
+ ]
+}

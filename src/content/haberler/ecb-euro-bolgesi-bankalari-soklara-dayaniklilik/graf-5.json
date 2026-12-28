@@ -1,0 +1,42 @@
+{
+ "tittel": "Kârlılığı en yüksek İspanya'nın sermaye oranı beş ülkenin en düşüğü",
+ "under": "Yatayda özkaynak kârlılığı, dikeyde çekirdek sermaye oranı; üçüncü çeyrek, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "ECB"
+ },
+ "form": "spredning",
+ "serier": [
+  {
+   "navn": "Kârlılığı en yüksek İspanya'nın sermaye oranı beş ülkenin en düşüğü",
+   "punkter": [
+    {
+     "x": 7.21,
+     "y": 16.65,
+     "navn": "Almanya"
+    },
+    {
+     "x": 7.58,
+     "y": 15.71,
+     "navn": "Fransa"
+    },
+    {
+     "x": 14.66,
+     "y": 15.88,
+     "navn": "İtalya"
+    },
+    {
+     "x": 16.04,
+     "y": 12.73,
+     "navn": "İspanya"
+    },
+    {
+     "x": 11.21,
+     "y": 16.47,
+     "navn": "Hollanda"
+    }
+   ]
+  }
+ ]
+}

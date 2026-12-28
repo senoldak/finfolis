@@ -1,0 +1,43 @@
+{
+ "tittel": "Stres testinde en büyük kayıp krediden, en büyük destek gelirden",
+ "under": "Olumsuz senaryoda çekirdek sermaye oranına etkinin büyüklüğü, puan",
+ "enhet": "Olumsuz senaryoda çekirdek sermaye oranına etkinin büyüklüğü, puan",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "ECB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Etki",
+   "punkter": [
+    {
+     "x": "Kredi karşılıkları (düşürür)",
+     "y": 5
+    },
+    {
+     "x": "Net gelirler (destekler)",
+     "y": 4.8
+    },
+    {
+     "x": "Piyasa riski (düşürür)",
+     "y": 1.3
+    },
+    {
+     "x": "Risk tutarı artışı (düşürür)",
+     "y": 1.1
+    },
+    {
+     "x": "Operasyonel ve diğer (düşürür)",
+     "y": 0.7
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Kredi karşılıkları (düşürür)"
+  ]
+ }
+}
