@@ -1,0 +1,50 @@
+{
+ "tittel": "Seçilen göstergelerde en büyük fark iklim düzenlemesinde",
+ "under": "Türkiye eksi küresel değer, puan",
+ "enhet": "Türkiye eksi küresel değer, puan",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Dünya Ekonomik Forumu"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Fark",
+   "punkter": [
+    {
+     "x": "İklim düzenlemesi",
+     "y": 21
+    },
+    {
+     "x": "İstihdam artışı beklentisi",
+     "y": 9
+    },
+    {
+     "x": "Eğitim gerekmeyen",
+     "y": 4
+    },
+    {
+     "x": "Beceri değişimi",
+     "y": 2
+    },
+    {
+     "x": "Yapısal iş değişimi",
+     "y": -6
+    },
+    {
+     "x": "Yapay zekâ eğilimi",
+     "y": -8
+    },
+    {
+     "x": "İnsan kaynağı kısıtı",
+     "y": -12
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "İklim düzenlemesi"
+  ]
+ }
+}

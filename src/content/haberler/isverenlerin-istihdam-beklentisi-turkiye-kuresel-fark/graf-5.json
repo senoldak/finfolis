@@ -1,0 +1,64 @@
+{
+ "tittel": "Eğitim ihtiyacının dağılımı küresel tabloya yakın",
+ "under": "Çalışanların eğitim ihtiyacına göre payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Dünya Ekonomik Forumu"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Eğitim gerekmeyen",
+   "punkter": [
+    {
+     "x": "Türkiye",
+     "y": 40
+    },
+    {
+     "x": "Küresel",
+     "y": 36
+    }
+   ]
+  },
+  {
+   "navn": "Mevcut işinde eğitim",
+   "punkter": [
+    {
+     "x": "Türkiye",
+     "y": 30
+    },
+    {
+     "x": "Küresel",
+     "y": 31
+    }
+   ]
+  },
+  {
+   "navn": "Eğitimle başka işe",
+   "punkter": [
+    {
+     "x": "Türkiye",
+     "y": 18
+    },
+    {
+     "x": "Küresel",
+     "y": 19
+    }
+   ]
+  },
+  {
+   "navn": "Eğitim alamayacak",
+   "punkter": [
+    {
+     "x": "Türkiye",
+     "y": 12
+    },
+    {
+     "x": "Küresel",
+     "y": 14
+    }
+   ]
+  }
+ ]
+}

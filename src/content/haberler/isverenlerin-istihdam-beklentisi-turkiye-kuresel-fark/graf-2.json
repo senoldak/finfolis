@@ -1,0 +1,35 @@
+{
+ "tittel": "İklim düzenlemesini Türkiye'de daha çok işveren seçiyor",
+ "under": "İklim ve enerji piyasası düzenlemesini seçen işverenlerin payı, yüzde, her boncuk 2 puan",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Dünya Ekonomik Forumu"
+ },
+ "tall": {
+  "verdi": "21 puan",
+  "etikett": "fark, artış"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Seçenlerin payı",
+   "punkter": [
+    {
+     "x": "Küresel",
+     "y": 23
+    },
+    {
+     "x": "Türkiye",
+     "y": 44
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Türkiye"
+  ]
+ }
+}

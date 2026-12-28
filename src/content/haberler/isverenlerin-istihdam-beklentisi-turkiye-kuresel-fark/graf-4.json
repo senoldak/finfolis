@@ -1,0 +1,54 @@
+{
+ "tittel": "Altı meslekte beklenen değişimin yönü aynı, boyutu farklı",
+ "under": "Beklenen net büyüme, bugünkü istihdama oranla, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Dünya Ekonomik Forumu"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Küresel",
+   "Türkiye"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Altı meslekte beklenen değişimin yönü aynı, boyutu farklı",
+   "punkter": [
+    {
+     "x": "Yapay zekâ uzmanları",
+     "y": 38,
+     "y2": 91
+    },
+    {
+     "x": "Montaj işçileri",
+     "y": 3,
+     "y2": 14
+    },
+    {
+     "x": "Genel müdürler",
+     "y": 3,
+     "y2": 1
+    },
+    {
+     "x": "Muhasebeciler",
+     "y": -10,
+     "y2": -20
+    },
+    {
+     "x": "Muhasebe memurları",
+     "y": -21,
+     "y2": -24
+    },
+    {
+     "x": "Veri giriş memurları",
+     "y": -25,
+     "y2": -30
+    }
+   ]
+  }
+ ]
+}
