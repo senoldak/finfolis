@@ -1,0 +1,39 @@
+{
+ "tittel": "Eğitimini tamamlayanların payı her ankette yükseldi",
+ "under": "Eğitimini tamamlamış işgücünün payı, işveren bildirimi, yüzde, her boncuk 5 puan",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "tall": {
+  "verdi": "18 puan",
+  "etikett": "fark, artış"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Eğitimini tamamlayanlar",
+   "punkter": [
+    {
+     "x": "2023",
+     "y": 41
+    },
+    {
+     "x": "Önceki baskı",
+     "y": 50
+    },
+    {
+     "x": "2026",
+     "y": 59
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "2026"
+  ]
+ }
+}

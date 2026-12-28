@@ -1,0 +1,34 @@
+{
+ "tittel": "Eğitim ihtiyacı da dışarıda kalma beklentisi de arttı",
+ "under": "İşveren beklentisine göre her yüz kişide çalışan sayısı",
+ "enhet": "İşveren beklentisine göre her yüz kişide çalışan sayısı",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Önceki baskı",
+   "Yeni baskı"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Eğitim ihtiyacı da dışarıda kalma beklentisi de arttı",
+   "punkter": [
+    {
+     "x": "İhtiyaç duymayacak",
+     "y": 41,
+     "y2": 36
+    },
+    {
+     "x": "Eğitim alamayacak",
+     "y": 11,
+     "y2": 14
+    }
+   ]
+  }
+ ]
+}

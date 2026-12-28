@@ -1,0 +1,44 @@
+{
+ "tittel": "Türkiye'de eğitim dışında kalması beklenenlerin payı dünya genelinden düşük",
+ "under": "İşveren beklentisine göre çalışanların payı, 2027–2032, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Dünya",
+   "Türkiye"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Türkiye'de eğitim dışında kalması beklenenlerin payı dünya genelinden düşük",
+   "punkter": [
+    {
+     "x": "İhtiyaç duymayacak",
+     "y": 36,
+     "y2": 40
+    },
+    {
+     "x": "Görevinde gelişecek",
+     "y": 31,
+     "y2": 30
+    },
+    {
+     "x": "Başka göreve geçecek",
+     "y": 19,
+     "y2": 18
+    },
+    {
+     "x": "Eğitim alamayacak",
+     "y": 14,
+     "y2": 12
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "tittel": "Seçilmiş sektörlerde eğitimden dışarıda kalma beklentisi en düşük petrol ve gazda",
+ "under": "Gerekli eğitimi alması olası görülmeyen çalışanların payı, 2027–2032, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Eğitim alamayacakların payı",
+   "punkter": [
+    {
+     "x": "Madencilik ve metal",
+     "y": 20
+    },
+    {
+     "x": "Elektronik",
+     "y": 17
+    },
+    {
+     "x": "Sağlık",
+     "y": 16
+    },
+    {
+     "x": "Kurumsal yatırımcılar",
+     "y": 16
+    },
+    {
+     "x": "Elektrik",
+     "y": 11
+    },
+    {
+     "x": "Su ve atık yönetimi",
+     "y": 10
+    },
+    {
+     "x": "Petrol ve gaz",
+     "y": 9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Petrol ve gaz"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 14,
+   "tekst": "Dünya ortalaması: %14"
+  }
+ ]
+}

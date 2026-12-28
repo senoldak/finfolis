@@ -1,0 +1,42 @@
+{
+ "tittel": "Çalışanların çoğunun ek eğitime ihtiyaç duyması bekleniyor",
+ "under": "İşveren beklentisine göre temsilî çalışan grubunun eğitim ihtiyacı, 2027–2032",
+ "enhet": "İşveren beklentisine göre temsilî çalışan grubunun eğitim ihtiyacı, 2027–2032",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "bidrag",
+ "serier": [
+  {
+   "navn": "Gruplar",
+   "punkter": [
+    {
+     "x": "İhtiyaç duymayacak",
+     "y": 36
+    },
+    {
+     "x": "Görevinde gelişecek",
+     "y": 31
+    },
+    {
+     "x": "Başka göreve geçecek",
+     "y": 19
+    },
+    {
+     "x": "Eğitim alamayacak",
+     "y": 14
+    }
+   ]
+  },
+  {
+   "navn": "Toplam",
+   "punkter": [
+    {
+     "x": "Tüm çalışanlar",
+     "y": 100
+    }
+   ]
+  }
+ ]
+}

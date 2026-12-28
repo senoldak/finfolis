@@ -1,0 +1,41 @@
+{
+ "tittel": "En sık beklenen geri dönüş süresi altı ay ile bir yıl arası",
+ "under": "Eğitimin yararının maliyetini aşması için beklenen süre, işverenlerin payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "smultring",
+ "serier": [
+  {
+   "navn": "İşverenler",
+   "punkter": [
+    {
+     "x": "İlk ay içinde",
+     "y": 3
+    },
+    {
+     "x": "Bir–üç ay",
+     "y": 11
+    },
+    {
+     "x": "Üç–altı ay",
+     "y": 19
+    },
+    {
+     "x": "Altı ay–bir yıl",
+     "y": 34
+    },
+    {
+     "x": "Bir yıldan uzun",
+     "y": 20
+    },
+    {
+     "x": "Değerlendirmesi güç",
+     "y": 13
+    }
+   ]
+  }
+ ]
+}
