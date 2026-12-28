@@ -1,0 +1,87 @@
+{
+ "tittel": "Yapay zekâ becerileri hem temel sayılmada hem zor bulunmada önde",
+ "under": "Yatay: beceriyi temel sayan, dikey: işe alımda zor bulan işveren payı, 2027",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "spredning",
+ "serier": [
+  {
+   "navn": "Yapay zekâ becerileri hem temel sayılmada hem zor bulunmada önde",
+   "punkter": [
+    {
+     "x": 53,
+     "y": 33,
+     "navn": "Yapay zekâ okuryazarlığı"
+    },
+    {
+     "x": 52,
+     "y": 33,
+     "navn": "Yapay zekâ uygulamaları"
+    },
+    {
+     "x": 46,
+     "y": 18,
+     "navn": "Çeviklik ve dayanıklılık"
+    },
+    {
+     "x": 45,
+     "y": 21,
+     "navn": "Analitik düşünme"
+    },
+    {
+     "x": 42,
+     "y": 23,
+     "navn": "Yaratıcı düşünme"
+    },
+    {
+     "x": 39,
+     "y": 21,
+     "navn": "Liderlik"
+    },
+    {
+     "x": 39,
+     "y": 15,
+     "navn": "Merak ve öğrenme"
+    },
+    {
+     "x": 39,
+     "y": 8,
+     "navn": "İş birliği"
+    },
+    {
+     "x": 33,
+     "y": 16,
+     "navn": "Teknoloji okuryazarlığı"
+    },
+    {
+     "x": 31,
+     "y": 6,
+     "navn": "Müşteri hizmeti"
+    },
+    {
+     "x": 27,
+     "y": 22,
+     "navn": "Siber güvenlik"
+    },
+    {
+     "x": 11,
+     "y": 13,
+     "navn": "Otonom sistemler"
+    },
+    {
+     "x": 13,
+     "y": 11,
+     "navn": "Programlama"
+    },
+    {
+     "x": 20,
+     "y": 4,
+     "navn": "Finansal okuryazarlık"
+    }
+   ]
+  }
+ ]
+}

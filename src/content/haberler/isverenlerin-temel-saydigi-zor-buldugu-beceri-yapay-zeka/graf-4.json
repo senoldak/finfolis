@@ -1,0 +1,51 @@
+{
+ "tittel": "Yapay zekâ becerilerinde işe alım güçlüğü sektöre göre değişiyor",
+ "under": "Zor bulan işveren payı, 2027; uygulama: yapay zekâ, otomasyon ve veri",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Dünya",
+   "punkter": [
+    {
+     "x": "Okuryazarlık",
+     "y": 33
+    },
+    {
+     "x": "Uygulama",
+     "y": 33
+    }
+   ]
+  },
+  {
+   "navn": "Telekom",
+   "punkter": [
+    {
+     "x": "Okuryazarlık",
+     "y": 46
+    },
+    {
+     "x": "Uygulama",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "navn": "Madencilik",
+   "punkter": [
+    {
+     "x": "Okuryazarlık",
+     "y": 57
+    },
+    {
+     "x": "Uygulama",
+     "y": 46
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "tittel": "Yapay zekâ okuryazarlığında artış beklentisi belirgin, programlamada görüşler bölünmüş",
+ "under": "Becerinin önemi için artış ve azalış bekleyen işveren payı, 2027–2032",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Azalış bekleyen",
+   "Artış bekleyen"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Yapay zekâ okuryazarlığında artış beklentisi belirgin, programlamada görüşler bölünmüş",
+   "punkter": [
+    {
+     "x": "Yapay zekâ okuryazarlığı",
+     "y": 5,
+     "y2": 82
+    },
+    {
+     "x": "Liderlik ve sosyal etki",
+     "y": 5,
+     "y2": 54
+    },
+    {
+     "x": "İş birliği",
+     "y": 7,
+     "y2": 51
+    },
+    {
+     "x": "Programlama",
+     "y": 24,
+     "y2": 36
+    },
+    {
+     "x": "İnşa etme ve kurulum",
+     "y": 22,
+     "y2": 22
+    }
+   ]
+  }
+ ]
+}

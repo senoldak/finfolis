@@ -1,0 +1,35 @@
+{
+ "tittel": "Aynı ölçüde temel sayılan beceriler işe alımda ayrışıyor",
+ "under": "Beceriyi zor bulan işveren payı, 2027; üçü de temel sayılmada eşit",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Zor bulan",
+   "punkter": [
+    {
+     "x": "Liderlik ve sosyal etki",
+     "y": 21
+    },
+    {
+     "x": "Merak ve yaşam boyu öğrenme",
+     "y": 15
+    },
+    {
+     "x": "İş birliği",
+     "y": 8
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Liderlik ve sosyal etki"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "tittel": "Programlamayı temel sayan işverenlerin payı geriledi",
+ "under": "Temel beceri sayan işveren payı, raporun iki baskısı, her boncuk 1 puan",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "tall": {
+  "verdi": "4 puan",
+  "etikett": "fark, düşüş"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Temel sayan",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 17
+    },
+    {
+     "x": "2027",
+     "y": 13
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": []
+ }
+}
