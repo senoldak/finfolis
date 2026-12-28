@@ -2,7 +2,7 @@
  "tittel": "Son on iki ayın cari açığı bir yıl öncesine göre büyüdü",
  "under": "Son on iki ayın toplamı, dolar; eksi değer açık, milyar dolar",
  "enhet": "milyar dolar",
- "desimaler": 0,
+ "desimaler": 1,
  "kilde": {
   "navn": "TCMB"
  },
@@ -12,23 +12,23 @@
    "navn": "Cari denge",
    "punkter": [
     {
-     "x": "Eyl 2025",
-     "y": -25.847
+     "x": "Eki 2025",
+     "y": -27.096
     },
     {
      "x": "Ara 2025",
      "y": -30.288
     },
     {
-     "x": "Eyl 2026",
-     "y": -39.15
+     "x": "Eki 2026",
+     "y": -38.435
     }
    ]
   }
  ],
  "valg": {
   "fremhev": [
-   "Eyl 2026"
+   "Eki 2026"
   ]
  }
 }

@@ -1,6 +1,6 @@
 {
  "tittel": "Enerji, C endeksinin en çok üzerinde kalan grup oldu",
- "under": "Ekim ayı, yıllık değişim, yüzde",
+ "under": "Kasım 2026, yıllık değişim, yüzde",
  "enhet": "prosent",
  "desimaler": 2,
  "kilde": {
@@ -13,35 +13,35 @@
    "punkter": [
     {
      "x": "Enerji",
-     "y": 51.37
+     "y": 48.26
     },
     {
      "x": "TÜFE",
-     "y": 29.77
+     "y": 30.08
     },
     {
      "x": "İşlenmiş gıda",
-     "y": 29.25
+     "y": 29.27
     },
     {
      "x": "Alkollü içecekler ve tütün",
-     "y": 28.73
+     "y": 25.72
     },
     {
      "x": "B endeksi",
-     "y": 28.46
+     "y": 28.17
     },
     {
      "x": "Gıda ve alkolsüz içecekler",
-     "y": 27.73
+     "y": 31.5
     },
     {
      "x": "İşlenmemiş gıda",
-     "y": 25.95
+     "y": 34.46
     },
     {
      "x": "Altın",
-     "y": 18.26
+     "y": 12.47
     }
    ]
   }
@@ -55,8 +55,8 @@
  "merknader": [
   {
    "type": "mal",
-   "y": 28.28,
-   "tekst": "C endeksi: %28,28"
+   "y": 27.92,
+   "tekst": "C endeksi: %27,92"
   }
  ]
 }

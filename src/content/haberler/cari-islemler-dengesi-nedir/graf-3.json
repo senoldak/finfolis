@@ -2,7 +2,7 @@
  "tittel": "Altın ve enerji çıkarılınca cari denge fazla veriyor",
  "under": "Cari işlemler dengesi, dolar; eksi değer açık, milyar dolar",
  "enhet": "milyar dolar",
- "desimaler": 1,
+ "desimaler": 2,
  "kilde": {
   "navn": "TCMB"
  },
@@ -19,14 +19,14 @@
    "navn": "Altın ve enerji çıkarılınca cari denge fazla veriyor",
    "punkter": [
     {
-     "x": "Eylül 2026, aylık",
-     "y": 2.72,
-     "y2": 7.34196
+     "x": "Ekim 2026, aylık",
+     "y": 1.043,
+     "y2": 8.15086
     },
     {
      "x": "Son on iki ay",
-     "y": -39.15,
-     "y2": 27.89939
+     "y": -38.435,
+     "y2": 29.13738
     }
    ]
   }
