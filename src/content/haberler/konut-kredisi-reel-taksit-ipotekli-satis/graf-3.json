@@ -1,0 +1,35 @@
+{
+ "tittel": "Yeni kiracı kirası hem TÜFE'yi hem konut fiyatını geride bıraktı",
+ "under": "Eylül 2023'ten Eylül 2026'ya endeksin kaç katına çıktığı",
+ "enhet": "Eylül 2023'ten Eylül 2026'ya endeksin kaç katına çıktığı",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB, TÜİK"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Kat değişimi",
+   "punkter": [
+    {
+     "x": "Yeni kiracı kirası",
+     "y": 2.83
+    },
+    {
+     "x": "TÜFE",
+     "y": 2.58
+    },
+    {
+     "x": "Konut fiyatı",
+     "y": 2.06
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Yeni kiracı kirası"
+  ]
+ }
+}

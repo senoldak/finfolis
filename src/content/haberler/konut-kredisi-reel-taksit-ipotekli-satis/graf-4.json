@@ -1,0 +1,155 @@
+{
+ "tittel": "İpotekli satışın payı her ay bir yıl öncesini aştı",
+ "under": "İpotekli satışların toplam konut satışları içindeki payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TÜİK"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Ocak",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 15
+    },
+    {
+     "x": "2026",
+     "y": 18.2
+    }
+   ]
+  },
+  {
+   "navn": "Şubat",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 15
+    },
+    {
+     "x": "2026",
+     "y": 20.1
+    }
+   ]
+  },
+  {
+   "navn": "Mart",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 16.5
+    },
+    {
+     "x": "2026",
+     "y": 22.9
+    }
+   ]
+  },
+  {
+   "navn": "Nisan",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 14.8
+    },
+    {
+     "x": "2026",
+     "y": 20.3
+    }
+   ]
+  },
+  {
+   "navn": "Mayıs",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 15
+    },
+    {
+     "x": "2026",
+     "y": 21.2
+    }
+   ]
+  },
+  {
+   "navn": "Haziran",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 13.5
+    },
+    {
+     "x": "2026",
+     "y": 20
+    }
+   ]
+  },
+  {
+   "navn": "Temmuz",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 13
+    },
+    {
+     "x": "2026",
+     "y": 19.3
+    }
+   ]
+  },
+  {
+   "navn": "Ağustos",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 13.8
+    },
+    {
+     "x": "2026",
+     "y": 17.4
+    }
+   ]
+  },
+  {
+   "navn": "Eylül",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 14.2
+    },
+    {
+     "x": "2026",
+     "y": 16.4
+    }
+   ]
+  },
+  {
+   "navn": "Ekim",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 14.4
+    },
+    {
+     "x": "2026",
+     "y": 17.8
+    }
+   ]
+  },
+  {
+   "navn": "Kasım",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 15.3
+    },
+    {
+     "x": "2026",
+     "y": 18
+    }
+   ]
+  }
+ ]
+}

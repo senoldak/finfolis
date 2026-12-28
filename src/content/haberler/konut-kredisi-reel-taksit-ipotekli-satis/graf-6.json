@@ -1,0 +1,29 @@
+{
+ "tittel": "Hanelerin büyük bölümü konut masrafını biraz yük sayıyor",
+ "under": "Konut masrafının getirdiği yüke göre hanelerin payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TÜİK"
+ },
+ "form": "smultring",
+ "serier": [
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "Çok yük",
+     "y": 12.9
+    },
+    {
+     "x": "Biraz yük",
+     "y": 71.8
+    },
+    {
+     "x": "Yük getirmiyor",
+     "y": 15.3
+    }
+   ]
+  }
+ ]
+}

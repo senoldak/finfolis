@@ -1,0 +1,56 @@
+{
+ "tittel": "Konut kredisi faizi kıyas döneminden sonra yükselip yüksek kaldı",
+ "under": "Yeni konut kredilerinde yıllık ortalama faiz, eylül sonu haftaları, yüzde; gölgeli alan raporun kıyas dönemi",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Konut kredisi faizi",
+   "punkter": [
+    {
+     "x": "2019",
+     "y": 13.06
+    },
+    {
+     "x": "2020",
+     "y": 14.8
+    },
+    {
+     "x": "2021",
+     "y": 17.91
+    },
+    {
+     "x": "2022",
+     "y": 20.42
+    },
+    {
+     "x": "2023",
+     "y": 42.21
+    },
+    {
+     "x": "2024",
+     "y": 42.93
+    },
+    {
+     "x": "2025",
+     "y": 38.12
+    },
+    {
+     "x": "2026",
+     "y": 41.82
+    }
+   ]
+  }
+ ],
+ "merknader": [
+  {
+   "type": "periode",
+   "fra": "2019",
+   "til": "2022"
+  }
+ ]
+}

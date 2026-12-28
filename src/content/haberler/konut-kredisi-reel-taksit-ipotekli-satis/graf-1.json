@@ -1,0 +1,30 @@
+{
+ "tittel": "İpotekli satışlar artarken toplam konut satışları azaldı",
+ "under": "Ocak–Kasım 2026 satışları, bir önceki yılın aynı dönemine göre değişim, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TÜİK"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Değişim",
+   "punkter": [
+    {
+     "x": "İpotekli satış",
+     "y": 19.1
+    },
+    {
+     "x": "Toplam satış",
+     "y": -9.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "İpotekli satış"
+  ]
+ }
+}
