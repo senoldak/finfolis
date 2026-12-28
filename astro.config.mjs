@@ -108,24 +108,6 @@ const V = veriTarihleri();
 export default defineConfig({
   // Astro 7 varsayılanı "jsx": satır sonundaki boşluğu etiket kenarında siler (ör. "</a>" + yeni satır + "kelime" bitişik çıkar). true: tek boşluğa indirir.
   compressHTML: true,
-  // Rasathane ana sayfası yok: giriş doğrudan emtia ekranına.
-  redirects: {
-    '/rasathane': '/rasathane/emtia/',
-    '/rasathane/viop/vadeli': '/rasathane/viop/',
-    '/rasathane/viop/varant': '/rasathane/viop/',
-    '/rasathane/viop/on-vade': '/rasathane/viop/',
-    '/rasathane/viop/takvim': '/rasathane/viop/',
-    '/rasathane/varant': '/rasathane/viop/',
-    '/rasathane/opsi': '/rasathane/viop/',
-    '/rasathane/grafix': '/rasathane/emtia/',
-    '/rasathane/fx/pano': '/rasathane/fx/',
-    '/rasathane/fx/fed': '/rasathane/fx/',
-    '/rasathane/fx/politika': '/rasathane/fx/',
-    '/rasathane/fx/risk': '/rasathane/fx/',
-    '/rasathane/fx/fonlar': '/rasathane/fx/',
-    '/rasathane/inseeder/islemler': '/rasathane/inseeder/',
-    '/rasathane/biof/takvim': '/rasathane/biof/',
-  },
   site: 'https://finfolis.com',
   integrations: [
     sitemap({
