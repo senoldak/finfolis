@@ -1,0 +1,93 @@
+{
+ "tittel": "Reel konut fiyatı zirvesinin altında, ilk düzeyinin üzerinde",
+ "under": "Tüketici enflasyonundan arındırılmış Konut Fiyat Endeksi, son ayın fiyatlarıyla",
+ "enhet": "Tüketici enflasyonundan arındırılmış Konut Fiyat Endeksi, son ayın fiyatlarıyla",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Reel KFE",
+   "punkter": [
+    {
+     "x": "Oca 2010",
+     "y": 118.9479
+    },
+    {
+     "x": "Kas 2010",
+     "y": 120.2223
+    },
+    {
+     "x": "Kas 2011",
+     "y": 119.563
+    },
+    {
+     "x": "Kas 2012",
+     "y": 124.3476
+    },
+    {
+     "x": "Kas 2013",
+     "y": 129.7833
+    },
+    {
+     "x": "Kas 2014",
+     "y": 135.4728
+    },
+    {
+     "x": "Kas 2015",
+     "y": 146.0372
+    },
+    {
+     "x": "Kas 2016",
+     "y": 151.4375
+    },
+    {
+     "x": "Kas 2017",
+     "y": 146.7131
+    },
+    {
+     "x": "Kas 2018",
+     "y": 129.684
+    },
+    {
+     "x": "Kas 2019",
+     "y": 125.7921
+    },
+    {
+     "x": "Kas 2020",
+     "y": 145.9402
+    },
+    {
+     "x": "Kas 2021",
+     "y": 173.9346
+    },
+    {
+     "x": "Kas 2022",
+     "y": 260.8094
+    },
+    {
+     "x": "Haz 2023",
+     "y": 320.6637
+    },
+    {
+     "x": "Kas 2023",
+     "y": 301.1348
+    },
+    {
+     "x": "Kas 2024",
+     "y": 264.9295
+    },
+    {
+     "x": "Kas 2025",
+     "y": 265.4185
+    },
+    {
+     "x": "Kas 2026",
+     "y": 243.92
+    }
+   ]
+  }
+ ]
+}

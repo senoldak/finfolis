@@ -1,0 +1,35 @@
+{
+ "tittel": "Zirveden bu yana tüketici fiyatları konut fiyatlarından hızlı arttı",
+ "under": "Haziran ayındaki zirveden son aya yüzde değişim",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Değişim",
+   "punkter": [
+    {
+     "x": "Nominal KFE",
+     "y": 155
+    },
+    {
+     "x": "TÜFE",
+     "y": 235.2
+    },
+    {
+     "x": "Reel KFE",
+     "y": -23.9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Reel KFE"
+  ]
+ }
+}
