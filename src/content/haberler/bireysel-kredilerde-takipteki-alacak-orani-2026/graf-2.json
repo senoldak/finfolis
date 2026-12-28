@@ -1,0 +1,43 @@
+{
+ "tittel": "Bireysel kredilerde oranın yükselişi mayıstan sonra hızlandı",
+ "under": "Takipteki alacak oranı, TCMB raporlarında yayımlandığı hâliyle, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Bireysel krediler",
+   "punkter": [
+    {
+     "x": "May 2025",
+     "y": 3.7
+    },
+    {
+     "x": "Ara 2025",
+     "y": 4
+    },
+    {
+     "x": "May 2026",
+     "y": 4.3
+    },
+    {
+     "x": "Kas 2026",
+     "y": 5.5
+    }
+   ]
+  },
+  {
+   "navn": "2010–2025 ortalaması",
+   "punkter": [
+    {
+     "x": "Kas 2026",
+     "y": 3.2
+    }
+   ],
+   "stil": "esik"
+  }
+ ]
+}

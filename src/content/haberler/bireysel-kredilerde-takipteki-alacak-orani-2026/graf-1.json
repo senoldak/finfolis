@@ -1,0 +1,31 @@
+{
+ "tittel": "Bireysel kredilerde takipteki alacak oranı ortalamasının üzerinde, ticaride altında",
+ "under": "Takipteki alacak oranının kendi uzun dönem ortalamasına uzaklığı, Kasım 2026, puan",
+ "enhet": "Takipteki alacak oranının kendi uzun dönem ortalamasına uzaklığı, Kasım 2026, puan",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Ortalamaya uzaklık",
+   "punkter": [
+    {
+     "x": "Bireysel (üzerinde)",
+     "y": 2.3
+    },
+    {
+     "x": "Ticari (altında)",
+     "y": 0.7
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Bireysel (üzerinde)"
+  ]
+ }
+}

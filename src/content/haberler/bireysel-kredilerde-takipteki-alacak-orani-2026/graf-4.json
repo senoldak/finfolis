@@ -1,0 +1,85 @@
+{
+ "tittel": "Kredili mevduat hesabında oran öteki ihtiyaç kredilerinin altına geçti",
+ "under": "Takipteki alacak oranı, kredili mevduat hesabı (KMH) ve KMH dışı ihtiyaç kredileri, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "baand",
+ "serier": [
+  {
+   "navn": "KMH – KMH dışı",
+   "punkter": [
+    {
+     "x": "Ara 2020",
+     "y": 5.3,
+     "y2": 3.2
+    },
+    {
+     "x": "Ara 2021",
+     "y": 4.3,
+     "y2": 4.1
+    },
+    {
+     "x": "Ara 2022",
+     "y": 3.1,
+     "y2": 3.6
+    },
+    {
+     "x": "Ara 2023",
+     "y": 2,
+     "y2": 3.2
+    },
+    {
+     "x": "Ara 2024",
+     "y": 3.2,
+     "y2": 4.5
+    },
+    {
+     "x": "Ara 2025",
+     "y": 4.3,
+     "y2": 5
+    },
+    {
+     "x": "Eyl 2026",
+     "y": 5.5,
+     "y2": 6.8
+    }
+   ]
+  },
+  {
+   "navn": "KMH",
+   "punkter": [
+    {
+     "x": "Ara 2020",
+     "y": 5.3
+    },
+    {
+     "x": "Ara 2021",
+     "y": 4.3
+    },
+    {
+     "x": "Ara 2022",
+     "y": 3.1
+    },
+    {
+     "x": "Ara 2023",
+     "y": 2
+    },
+    {
+     "x": "Ara 2024",
+     "y": 3.2
+    },
+    {
+     "x": "Ara 2025",
+     "y": 4.3
+    },
+    {
+     "x": "Eyl 2026",
+     "y": 5.5
+    }
+   ]
+  }
+ ]
+}

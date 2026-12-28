@@ -1,0 +1,35 @@
+{
+ "tittel": "Yakın izlemede kart ve ihtiyaç kredisi konut ile taşıtın belirgin üzerinde",
+ "under": "Yakın izlemedeki kredilerin payı, Eylül 2026, yüzde; her boncuk bir yüzde, her boncuk 1 puan",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Yakın izleme oranı",
+   "punkter": [
+    {
+     "x": "Konut ve taşıt",
+     "y": 5
+    },
+    {
+     "x": "İhtiyaç kredisi",
+     "y": 15
+    },
+    {
+     "x": "Kredi kartı",
+     "y": 16
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Kredi kartı"
+  ]
+ }
+}
