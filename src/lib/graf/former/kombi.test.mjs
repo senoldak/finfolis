@@ -34,4 +34,5 @@ test('smaa: panel sayısı = seri sayısı, ortak ölçek', () => {
   assert.equal((t.svg.match(/<g data-i=/g) || []).length, 4);
   assert.match(t.punkter[0].tekst, /S0\nSon: %3,0/);
 });
+test('smaa: yüzdelerin farkı puandır, yüzde değil', () => assert.match(smaa(sm(2)).punkter[0].tekst, /sonrası\): \+2(,0)? puan$/));
 test('smaa: tek x NaN yok', () => assert.ok(!smaa({ ...sm(2), serier: sm(2).serier.map((s) => ({ ...s, punkter: s.punkter.slice(0, 1) })) }).svg.includes('NaN')));

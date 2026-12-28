@@ -23,7 +23,7 @@ export function tegn(d) {
     deler.push(tekst(cx + (R + 14) * Math.cos(a), cy + (R + 14) * Math.sin(a), mal.tekst, `class="g-mal-t" text-anchor="${a < Math.PI * 1.5 ? 'end' : 'start'}"`));
   }
   deler.push(tekst(cx, cy - 22, `${deger(p.y, des, enh)}`, 'text-anchor="middle" class="g-midt"'));
-  if (mal) deler.push(tekst(cx, cy, `${deger(Math.abs(p.y - mal.y), des, enh)} hedefin ${p.y >= mal.y ? 'üzerinde' : 'altında'}`, 'text-anchor="middle" class="g-t-blekk"'));
+  if (mal) deler.push(tekst(cx, cy, `${deger(Math.abs(p.y - mal.y), des, enh === '%' ? ' puan' : enh)} hedefin ${p.y >= mal.y ? 'üzerinde' : 'altında'}`, 'text-anchor="middle" class="g-t-blekk"'));
   deler.push(tekst(cx - R + w / 2, cy + 18, '0', 'text-anchor="middle"'));
   deler.push(tekst(cx + R - w / 2, cy + 18, `${deger(maks, 0, enh)}`, 'text-anchor="middle"'));
 

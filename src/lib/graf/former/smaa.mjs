@@ -26,7 +26,7 @@ export function tegn(d, o = {}) {
     deler.push(`<path class="g-smaa-linje" d="${sti(s.punkter.map((p, i) => ({ x: x(i), y: tom(p.y) ? null : y(p.y) })))}"/>`);
     if (siste) deler.push(tekst(x(s.punkter.lastIndexOf(siste)) + 4, y(siste.y) + 4, tall(siste.y, des), 'class="g-siste"'));
     deler.push('</g>');
-    const endring = siste && forste && siste !== forste ? `\nDeğişim (${forste.x} sonrası): ${deger(siste.y - forste.y, des, enh, true)}` : '';
+    const endring = siste && forste && siste !== forste ? `\nDeğişim (${forste.x} sonrası): ${deger(siste.y - forste.y, des, enh === '%' ? ' puan' : enh, true)}` : '';
     return { x: px + pw / 2, y: py + 4, tekst: `${s.navn}\nSon: ${siste ? `${deger(siste.y, des, enh)} (${siste.x})` : '–'}${endring}` };
   });
   const etiketter = d.serier[0].punkter.map((p) => String(p.x));
