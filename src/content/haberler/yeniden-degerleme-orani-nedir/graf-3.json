@@ -1,0 +1,35 @@
+{
+ "tittel": "2026 yılı başında ilan edilen yeniden değerleme oranının altında bir oran uygulandı",
+ "under": "Motorlu taşıtlar vergisi ve maktu harçlarda 2026 yılı başındaki artış oranı, yüzde, her boncuk 2 puan",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "Hazine ve Maliye Bakanlığı (Gelir İdaresi Başkanlığı), Cumhurbaşkanlığı"
+ },
+ "tall": {
+  "verdi": "6,54 puan",
+  "etikett": "fark, düşüş"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Artış oranı",
+   "punkter": [
+    {
+     "x": "İlan edilen",
+     "y": 25.49
+    },
+    {
+     "x": "Uygulanan",
+     "y": 18.95
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Uygulanan"
+  ]
+ }
+}

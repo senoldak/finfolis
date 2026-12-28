@@ -1,0 +1,102 @@
+{
+ "tittel": "Oran 2023'ten bu yana ekim ayındaki yıllık TÜFE'nin altında kaldı",
+ "under": "Yeniden değerleme oranı eksi ekim ayındaki yıllık enflasyon, yüzde puanı",
+ "enhet": "Yeniden değerleme oranı eksi ekim ayındaki yıllık enflasyon, yüzde puanı",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TÜİK (TCMB EVDS), Gelir İdaresi Başkanlığı, TÜİK, Hazine ve Maliye Bakanlığı (Gelir İdaresi Başkanlığı)"
+ },
+ "form": "gruppert",
+ "serier": [
+  {
+   "navn": "Yİ-ÜFE’ye göre",
+   "punkter": [
+    {
+     "x": "2017",
+     "y": -2.81
+    },
+    {
+     "x": "2018",
+     "y": -21.28
+    },
+    {
+     "x": "2019",
+     "y": 20.88
+    },
+    {
+     "x": "2020",
+     "y": -9.09
+    },
+    {
+     "x": "2021",
+     "y": -10.11
+    },
+    {
+     "x": "2022",
+     "y": -34.76
+    },
+    {
+     "x": "2023",
+     "y": 19.07
+    },
+    {
+     "x": "2024",
+     "y": 11.69
+    },
+    {
+     "x": "2025",
+     "y": -1.51
+    },
+    {
+     "x": "2026",
+     "y": 0.42
+    }
+   ]
+  },
+  {
+   "navn": "TÜFE’ye göre",
+   "punkter": [
+    {
+     "x": "2017",
+     "y": 2.57
+    },
+    {
+     "x": "2018",
+     "y": -1.51
+    },
+    {
+     "x": "2019",
+     "y": 14.03
+    },
+    {
+     "x": "2020",
+     "y": -2.78
+    },
+    {
+     "x": "2021",
+     "y": 16.31
+    },
+    {
+     "x": "2022",
+     "y": 37.42
+    },
+    {
+     "x": "2023",
+     "y": -2.9
+    },
+    {
+     "x": "2024",
+     "y": -4.65
+    },
+    {
+     "x": "2025",
+     "y": -7.38
+    },
+    {
+     "x": "2026",
+     "y": -1.94
+    }
+   ]
+  }
+ ]
+}
