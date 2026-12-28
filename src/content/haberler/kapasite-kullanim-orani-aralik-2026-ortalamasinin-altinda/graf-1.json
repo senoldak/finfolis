@@ -1,0 +1,54 @@
+{
+ "tittel": "Taşıtlar kendi ortalamasının altında, tütün üstünde",
+ "under": "Aralık oranı ile uzun dönem ortalaması, yüzde; mevsim etkisinden arındırılmamış",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "2007–2026 ortalaması",
+   "Aralık 2026"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Taşıtlar kendi ortalamasının altında, tütün üstünde",
+   "punkter": [
+    {
+     "x": "Motorlu kara taşıtları",
+     "y": 77.15,
+     "y2": 66.69351112
+    },
+    {
+     "x": "Makine ve ekipman",
+     "y": 72.75,
+     "y2": 64.6470866
+    },
+    {
+     "x": "Tekstil",
+     "y": 75.34,
+     "y2": 68.57480075
+    },
+    {
+     "x": "Deri",
+     "y": 62.04,
+     "y2": 61.53374933
+    },
+    {
+     "x": "Eczacılık",
+     "y": 72.49,
+     "y2": 76.56803941
+    },
+    {
+     "x": "Tütün",
+     "y": 72.93,
+     "y2": 81.18381201
+    }
+   ]
+  }
+ ]
+}
