@@ -10,154 +10,169 @@
   </text>
   
       <line x1="60" y1="410" x2="920" y2="410" stroke="#cfccc2" stroke-width="1" />
-      <text x="50" y="414" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">-7</text>
+      <text x="50" y="414" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">-6</text>
     
-      <line x1="60" y1="362.8571428571429" x2="920" y2="362.8571428571429" stroke="#cfccc2" stroke-width="1" />
-      <text x="50" y="366.8571428571429" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">-5</text>
+      <line x1="60" y1="382.5" x2="920" y2="382.5" stroke="#cfccc2" stroke-width="1" />
+      <text x="50" y="386.5" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">-5</text>
     
-      <line x1="60" y1="315.7142857142857" x2="920" y2="315.7142857142857" stroke="#cfccc2" stroke-width="1" />
-      <text x="50" y="319.7142857142857" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">-3</text>
+      <line x1="60" y1="355" x2="920" y2="355" stroke="#cfccc2" stroke-width="1" />
+      <text x="50" y="359" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">-4</text>
     
-      <line x1="60" y1="268.57142857142856" x2="920" y2="268.57142857142856" stroke="#cfccc2" stroke-width="1" />
-      <text x="50" y="272.57142857142856" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">-1</text>
+      <line x1="60" y1="327.5" x2="920" y2="327.5" stroke="#cfccc2" stroke-width="1" />
+      <text x="50" y="331.5" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">-3</text>
     
-      <line x1="60" y1="221.42857142857144" x2="920" y2="221.42857142857144" stroke="#cfccc2" stroke-width="1" />
-      <text x="50" y="225.42857142857144" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">+1</text>
+      <line x1="60" y1="300" x2="920" y2="300" stroke="#cfccc2" stroke-width="1" />
+      <text x="50" y="304" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">-2</text>
     
-      <line x1="60" y1="174.28571428571428" x2="920" y2="174.28571428571428" stroke="#cfccc2" stroke-width="1" />
-      <text x="50" y="178.28571428571428" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">+3</text>
+      <line x1="60" y1="272.5" x2="920" y2="272.5" stroke="#cfccc2" stroke-width="1" />
+      <text x="50" y="276.5" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">-1</text>
     
-      <line x1="60" y1="127.14285714285717" x2="920" y2="127.14285714285717" stroke="#cfccc2" stroke-width="1" />
-      <text x="50" y="131.14285714285717" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">+5</text>
+      <line x1="60" y1="245" x2="920" y2="245" stroke="#1b1b1b" stroke-width="1.5" />
+      <text x="50" y="249" fill="#1b1b1b" font-size="12" font-weight="600" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">0</text>
+    
+      <line x1="60" y1="217.5" x2="920" y2="217.5" stroke="#cfccc2" stroke-width="1" />
+      <text x="50" y="221.5" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">+1</text>
+    
+      <line x1="60" y1="190" x2="920" y2="190" stroke="#cfccc2" stroke-width="1" />
+      <text x="50" y="194" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">+2</text>
+    
+      <line x1="60" y1="162.5" x2="920" y2="162.5" stroke="#cfccc2" stroke-width="1" />
+      <text x="50" y="166.5" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">+3</text>
+    
+      <line x1="60" y1="135" x2="920" y2="135" stroke="#cfccc2" stroke-width="1" />
+      <text x="50" y="139" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">+4</text>
+    
+      <line x1="60" y1="107.5" x2="920" y2="107.5" stroke="#cfccc2" stroke-width="1" />
+      <text x="50" y="111.5" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">+5</text>
     
       <line x1="60" y1="80" x2="920" y2="80" stroke="#cfccc2" stroke-width="1" />
-      <text x="50" y="84" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">+7</text>
+      <text x="50" y="84" fill="#5d5b55" font-size="12" font-weight="400" font-family="system-ui, -apple-system, sans-serif" text-anchor="end">+6</text>
     
   
-      <rect x="66.0" y="245.0" width="22.4" height="153.2" fill="#a3243b" />
-      <text x="77.2" y="412.2" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -6,5</text>
+      <rect x="66.0" y="245.0" width="22.4" height="159.5" fill="#a3243b" />
+      <text x="77.2" y="418.5" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -5,8</text>
     
-      <rect x="100.4" y="245.0" width="22.4" height="136.7" fill="#a3243b" />
-      <text x="111.6" y="395.7" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -5,8</text>
+      <rect x="100.4" y="143.3" width="22.4" height="101.7" fill="#3f7350" />
+      <text x="111.6" y="135.3" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +3,7</text>
     
-      <rect x="134.8" y="157.8" width="22.4" height="87.2" fill="#3f7350" />
-      <text x="146.0" y="149.8" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +3,7</text>
+      <rect x="134.8" y="245.0" width="22.4" height="16.5" fill="#a3243b" />
+      <text x="146.0" y="275.5" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -0,6</text>
     
-      <rect x="169.2" y="245.0" width="22.4" height="14.1" fill="#a3243b" />
-      <text x="180.4" y="273.1" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -0,6</text>
+      <rect x="169.2" y="214.8" width="22.4" height="30.3" fill="#3f7350" />
+      <text x="180.4" y="206.8" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +1,1</text>
     
-      <rect x="203.6" y="219.1" width="22.4" height="25.9" fill="#3f7350" />
-      <text x="214.8" y="211.1" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +1,1</text>
+      <rect x="203.6" y="168.0" width="22.4" height="77.0" fill="#3f7350" />
+      <text x="214.8" y="160.0" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +2,8</text>
     
-      <rect x="238.0" y="179.0" width="22.4" height="66.0" fill="#3f7350" />
-      <text x="249.2" y="171.0" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +2,8</text>
+      <rect x="238.0" y="190.0" width="22.4" height="55.0" fill="#3f7350" />
+      <text x="249.2" y="182.0" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +2,0</text>
     
-      <rect x="272.4" y="197.9" width="22.4" height="47.1" fill="#3f7350" />
-      <text x="283.6" y="189.9" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +2,0</text>
+      <rect x="272.4" y="228.5" width="22.4" height="16.5" fill="#3f7350" />
+      <text x="283.6" y="220.5" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +0,6</text>
     
-      <rect x="306.8" y="230.9" width="22.4" height="14.1" fill="#3f7350" />
-      <text x="318.0" y="222.9" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +0,6</text>
+      <rect x="306.8" y="110.3" width="22.4" height="134.8" fill="#3f7350" />
+      <text x="318.0" y="102.3" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +4,9</text>
     
-      <rect x="341.2" y="129.5" width="22.4" height="115.5" fill="#3f7350" />
-      <text x="352.4" y="121.5" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +4,9</text>
+      <rect x="341.2" y="245.0" width="22.4" height="49.5" fill="#a3243b" />
+      <text x="352.4" y="308.5" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -1,8</text>
     
-      <rect x="375.6" y="245.0" width="22.4" height="42.4" fill="#a3243b" />
-      <text x="386.8" y="301.4" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -1,8</text>
+      <rect x="375.6" y="214.8" width="22.4" height="30.3" fill="#3f7350" />
+      <text x="386.8" y="206.8" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +1,1</text>
     
-      <rect x="410.0" y="219.1" width="22.4" height="25.9" fill="#3f7350" />
-      <text x="421.2" y="211.1" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +1,1</text>
+      <rect x="410.0" y="245.0" width="22.4" height="8.3" fill="#a3243b" />
+      <text x="421.2" y="267.3" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -0,3</text>
     
-      <rect x="444.4" y="245.0" width="22.4" height="7.1" fill="#a3243b" />
-      <text x="455.6" y="266.1" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -0,3</text>
+      <rect x="444.4" y="198.2" width="22.4" height="46.8" fill="#3f7350" />
+      <text x="455.6" y="190.2" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +1,7</text>
     
-      <rect x="478.8" y="204.9" width="22.4" height="40.1" fill="#3f7350" />
-      <text x="490.0" y="196.9" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +1,7</text>
+      <rect x="478.8" y="220.2" width="22.4" height="24.8" fill="#3f7350" />
+      <text x="490.0" y="212.2" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +0,9</text>
     
-      <rect x="513.2" y="223.8" width="22.4" height="21.2" fill="#3f7350" />
-      <text x="524.4" y="215.8" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +0,9</text>
+      <rect x="513.2" y="245.0" width="22.4" height="22.0" fill="#a3243b" />
+      <text x="524.4" y="281.0" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -0,8</text>
     
-      <rect x="547.6" y="245.0" width="22.4" height="18.9" fill="#a3243b" />
-      <text x="558.8" y="277.9" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -0,8</text>
+      <rect x="547.6" y="245.0" width="22.4" height="19.3" fill="#a3243b" />
+      <text x="558.8" y="278.3" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -0,7</text>
     
-      <rect x="582.0" y="245.0" width="22.4" height="16.5" fill="#a3243b" />
-      <text x="593.2" y="275.5" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -0,7</text>
+      <rect x="582.0" y="245.0" width="22.4" height="46.8" fill="#a3243b" />
+      <text x="593.2" y="305.8" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -1,7</text>
     
-      <rect x="616.4" y="245.0" width="22.4" height="40.1" fill="#a3243b" />
-      <text x="627.6" y="299.1" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -1,7</text>
+      <rect x="616.4" y="107.5" width="22.4" height="137.5" fill="#3f7350" />
+      <text x="627.6" y="99.5" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +5,0</text>
     
-      <rect x="650.8" y="127.1" width="22.4" height="117.9" fill="#3f7350" />
-      <text x="662.0" y="119.1" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +5,0</text>
+      <rect x="650.8" y="239.5" width="22.4" height="5.5" fill="#3f7350" />
+      <text x="662.0" y="231.5" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +0,2</text>
     
-      <rect x="685.2" y="240.3" width="22.4" height="4.7" fill="#3f7350" />
-      <text x="696.4" y="232.3" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +0,2</text>
+      <rect x="685.2" y="245.0" width="22.4" height="107.3" fill="#a3243b" />
+      <text x="696.4" y="366.3" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -3,9</text>
     
-      <rect x="719.6" y="245.0" width="22.4" height="91.9" fill="#a3243b" />
-      <text x="730.8" y="350.9" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -3,9</text>
+      <rect x="719.6" y="245.0" width="22.4" height="2.8" fill="#a3243b" />
+      <text x="730.8" y="261.8" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -0,1</text>
     
-      <rect x="754.0" y="245.0" width="22.4" height="2.4" fill="#a3243b" />
-      <text x="765.2" y="261.4" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -0,1</text>
+      <rect x="754.0" y="214.8" width="22.4" height="30.3" fill="#3f7350" />
+      <text x="765.2" y="206.8" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +1,1</text>
     
-      <rect x="788.4" y="219.1" width="22.4" height="25.9" fill="#3f7350" />
-      <text x="799.6" y="211.1" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +1,1</text>
+      <rect x="788.4" y="206.5" width="22.4" height="38.5" fill="#3f7350" />
+      <text x="799.6" y="198.5" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +1,4</text>
     
-      <rect x="822.8" y="212.0" width="22.4" height="33.0" fill="#3f7350" />
-      <text x="834.0" y="204.0" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +1,4</text>
+      <rect x="822.8" y="201.0" width="22.4" height="44.0" fill="#3f7350" />
+      <text x="834.0" y="193.0" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +1,6</text>
     
-      <rect x="857.2" y="207.3" width="22.4" height="37.7" fill="#3f7350" />
-      <text x="868.4" y="199.3" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +1,6</text>
+      <rect x="857.2" y="245.0" width="22.4" height="49.5" fill="#a3243b" />
+      <text x="868.4" y="308.5" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -1,8</text>
     
-      <rect x="891.6" y="245.0" width="22.4" height="42.4" fill="#a3243b" />
-      <text x="902.8" y="301.4" fill="#a3243b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▼ -1,8</text>
+      <rect x="891.6" y="220.2" width="22.4" height="24.8" fill="#3f7350" />
+      <text x="902.8" y="212.2" fill="#3f7350" font-size="11" font-weight="700" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">▲ +0,9</text>
     
   
-        <text x="77.2" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 77.2 434)">20.11</text>
+        <text x="77.2" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 77.2 434)">23.11</text>
       
-        <text x="111.6" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 111.6 434)">23.11</text>
+        <text x="111.6" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 111.6 434)">24.11</text>
       
-        <text x="146.0" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 146.0 434)">24.11</text>
+        <text x="146.0" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 146.0 434)">25.11</text>
       
-        <text x="180.4" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 180.4 434)">25.11</text>
+        <text x="180.4" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 180.4 434)">26.11</text>
       
-        <text x="214.8" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 214.8 434)">26.11</text>
+        <text x="214.8" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 214.8 434)">27.11</text>
       
-        <text x="249.2" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 249.2 434)">27.11</text>
+        <text x="249.2" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 249.2 434)">30.11</text>
       
-        <text x="283.6" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 283.6 434)">30.11</text>
+        <text x="283.6" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 283.6 434)">01.12</text>
       
-        <text x="318.0" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 318.0 434)">01.12</text>
+        <text x="318.0" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 318.0 434)">02.12</text>
       
-        <text x="352.4" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 352.4 434)">02.12</text>
+        <text x="352.4" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 352.4 434)">03.12</text>
       
-        <text x="386.8" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 386.8 434)">03.12</text>
+        <text x="386.8" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 386.8 434)">04.12</text>
       
-        <text x="421.2" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 421.2 434)">04.12</text>
+        <text x="421.2" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 421.2 434)">07.12</text>
       
-        <text x="455.6" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 455.6 434)">07.12</text>
+        <text x="455.6" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 455.6 434)">08.12</text>
       
-        <text x="490.0" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 490.0 434)">08.12</text>
+        <text x="490.0" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 490.0 434)">09.12</text>
       
-        <text x="524.4" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 524.4 434)">09.12</text>
+        <text x="524.4" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 524.4 434)">10.12</text>
       
-        <text x="558.8" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 558.8 434)">10.12</text>
+        <text x="558.8" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 558.8 434)">11.12</text>
       
-        <text x="593.2" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 593.2 434)">11.12</text>
+        <text x="593.2" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 593.2 434)">14.12</text>
       
-        <text x="627.6" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 627.6 434)">14.12</text>
+        <text x="627.6" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 627.6 434)">15.12</text>
       
-        <text x="662.0" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 662.0 434)">15.12</text>
+        <text x="662.0" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 662.0 434)">16.12</text>
       
-        <text x="696.4" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 696.4 434)">16.12</text>
+        <text x="696.4" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 696.4 434)">17.12</text>
       
-        <text x="730.8" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 730.8 434)">17.12</text>
+        <text x="730.8" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 730.8 434)">18.12</text>
       
-        <text x="765.2" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 765.2 434)">18.12</text>
+        <text x="765.2" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 765.2 434)">21.12</text>
       
-        <text x="799.6" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 799.6 434)">21.12</text>
+        <text x="799.6" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 799.6 434)">22.12</text>
       
-        <text x="834.0" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 834.0 434)">22.12</text>
+        <text x="834.0" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 834.0 434)">23.12</text>
       
-        <text x="868.4" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 868.4 434)">23.12</text>
+        <text x="868.4" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 868.4 434)">24.12</text>
       
-        <text x="902.8" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 902.8 434)">24.12</text>
+        <text x="902.8" y="434" fill="#5d5b55" font-size="11" font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" transform="rotate(-35 902.8 434)">25.12</text>
       
 </svg>
