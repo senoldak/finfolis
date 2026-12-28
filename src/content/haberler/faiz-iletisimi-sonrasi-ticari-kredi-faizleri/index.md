@@ -1,5 +1,5 @@
 ---
-date: 2027-01-01T08:00:00+03:00
+date: 2026-12-31T08:00:00+03:00
 yaziTuru: analiz
 kjede: {"runder":{"arastirma":1},"kontrollert":145,"hentet":44}
 cover: ./cover.png
