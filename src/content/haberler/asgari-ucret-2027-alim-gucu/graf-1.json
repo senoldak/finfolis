@@ -1,0 +1,71 @@
+{
+ "tittel": "2027 yılı asgari ücretinin alım gücü Ocak 2024'tekinden düşük",
+ "under": "Net ücret, yürürlükten önceki kasımın endeksiyle Kasım 2026 fiyatlarına çevrildi, TL",
+ "enhet": "Net ücret, yürürlükten önceki kasımın endeksiyle Kasım 2026 fiyatlarına çevrildi, TL",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Çalışma ve Sosyal Güvenlik Bakanlığı, TÜİK (TCMB EVDS)"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Net asgari ücret",
+   "punkter": [
+    {
+     "x": "2016",
+     "y": 21913.83
+    },
+    {
+     "x": "2017",
+     "y": 22102.64
+    },
+    {
+     "x": "2018",
+     "y": 22336.06
+    },
+    {
+     "x": "2019",
+     "y": 23151.79
+    },
+    {
+     "x": "2020",
+     "y": 24088.14
+    },
+    {
+     "x": "2021",
+     "y": 25679.48
+    },
+    {
+     "x": "2022",
+     "y": 31861.05
+    },
+    {
+     "x": "2023",
+     "y": 34558.47
+    },
+    {
+     "x": "2024",
+     "y": 42641.2
+    },
+    {
+     "x": "2025",
+     "y": 37689.4
+    },
+    {
+     "x": "2026",
+     "y": 36521.06
+    },
+    {
+     "x": "2027",
+     "y": 36521.1
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "2027"
+  ]
+ }
+}

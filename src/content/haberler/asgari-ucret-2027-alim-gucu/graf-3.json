@@ -1,0 +1,39 @@
+{
+ "tittel": "Asgari ücretin alım gücü üç yılda da ocaktan kasıma azaldı",
+ "under": "Net ücret, 2024–2026; ocak ve kasımın kendi endeksiyle Kasım 2026 fiyatlarına çevrildi, TL",
+ "enhet": "Net ücret, 2024–2026; ocak ve kasımın kendi endeksiyle Kasım 2026 fiyatlarına çevrildi, TL",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Çalışma ve Sosyal Güvenlik Bakanlığı, TÜİK (TCMB EVDS)"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Ocak",
+   "Kasım"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Asgari ücretin alım gücü üç yılda da ocaktan kasıma azaldı",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 38825.89,
+     "y2": 28989.34
+    },
+    {
+     "x": "2025",
+     "y": 35518.38,
+     "y2": 28754.11
+    },
+    {
+     "x": "2026",
+     "y": 34528.52,
+     "y2": 28075.5
+    }
+   ]
+  }
+ ]
+}

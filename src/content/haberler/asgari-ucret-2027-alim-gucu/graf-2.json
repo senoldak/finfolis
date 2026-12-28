@@ -1,0 +1,61 @@
+{
+ "tittel": "2026 yılı asgari ücretinin alım gücü ocaktan kasıma her ay azaldı",
+ "under": "Net ücret, her ayın kendi endeksiyle Kasım 2026 fiyatlarına çevrildi, TL",
+ "enhet": "Net ücret, her ayın kendi endeksiyle Kasım 2026 fiyatlarına çevrildi, TL",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Çalışma ve Sosyal Güvenlik Bakanlığı, TÜİK (TCMB EVDS)"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Alım gücü",
+   "punkter": [
+    {
+     "x": "Oca 2026",
+     "y": 34528.52
+    },
+    {
+     "x": "Şub 2026",
+     "y": 33534.63
+    },
+    {
+     "x": "Mar 2026",
+     "y": 32896.9
+    },
+    {
+     "x": "Nis 2026",
+     "y": 31576.34
+    },
+    {
+     "x": "May 2026",
+     "y": 31044.02
+    },
+    {
+     "x": "Haz 2026",
+     "y": 30740.72
+    },
+    {
+     "x": "Tem 2026",
+     "y": 30201.69
+    },
+    {
+     "x": "Ağu 2026",
+     "y": 29654.81
+    },
+    {
+     "x": "Eyl 2026",
+     "y": 29118.89
+    },
+    {
+     "x": "Eki 2026",
+     "y": 28386.63
+    },
+    {
+     "x": "Kas 2026",
+     "y": 28075.5
+    }
+   ]
+  }
+ ]
+}
