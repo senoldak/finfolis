@@ -1,0 +1,67 @@
+{
+ "tittel": "Sayıca en büyük net iş artışı tarım işçilerinde bekleniyor",
+ "under": "Seçilmiş rollerde beklenen net iş artışı, iş sayısı, 2027–2032, milyon jobs",
+ "enhet": "milyon jobs",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Net artış",
+   "punkter": [
+    {
+     "x": "Tarım işçileri",
+     "y": 12
+    },
+    {
+     "x": "İnşaat işçileri",
+     "y": 10
+    },
+    {
+     "x": "Hemşireler",
+     "y": 8
+    },
+    {
+     "x": "Bahçıvanlar",
+     "y": 8
+    },
+    {
+     "x": "Yiyecek servisi",
+     "y": 7
+    },
+    {
+     "x": "Sosyal hizmet uzmanları",
+     "y": 5
+    },
+    {
+     "x": "Sağlık teknisyenleri",
+     "y": 4
+    },
+    {
+     "x": "Gıda işleme",
+     "y": 4
+    },
+    {
+     "x": "Kişisel bakım",
+     "y": 4
+    },
+    {
+     "x": "Balıkçılık ve avcılık",
+     "y": 3
+    },
+    {
+     "x": "İlkokul ve erken çocukluk öğretmenleri",
+     "y": 2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Tarım işçileri"
+  ]
+ }
+}

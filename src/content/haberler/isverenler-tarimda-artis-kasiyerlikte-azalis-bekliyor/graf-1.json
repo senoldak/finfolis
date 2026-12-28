@@ -1,0 +1,34 @@
+{
+ "tittel": "Yaratılması beklenen işlerin bir bölümü kalkanları karşılıyor, kalanı net artış",
+ "under": "İşveren beklentilerine göre iş sayısı, 2027–2032, milyon jobs",
+ "enhet": "milyon jobs",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "bidrag",
+ "serier": [
+  {
+   "navn": "Parçalar",
+   "punkter": [
+    {
+     "x": "Kalkan işi karşılayan",
+     "y": 128
+    },
+    {
+     "x": "Net artış",
+     "y": 89
+    }
+   ]
+  },
+  {
+   "navn": "Toplam",
+   "punkter": [
+    {
+     "x": "Yaratılan iş",
+     "y": 217
+    }
+   ]
+  }
+ ]
+}

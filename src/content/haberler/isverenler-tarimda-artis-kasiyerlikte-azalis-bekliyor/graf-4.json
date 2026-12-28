@@ -1,0 +1,50 @@
+{
+ "tittel": "En çok iş kaybeden on beş rolde net kaybın üçte ikisi üç meslekte",
+ "under": "Net kaybı en büyük on beş rolde beklenen net iş kaybı, 2027–2032, milyon jobs",
+ "enhet": "milyon jobs",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Üç rolün toplamı",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Üç rolün toplam kaybı",
+     "y": 21
+    }
+   ]
+  },
+  {
+   "navn": "Grubun tamamı",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "On beş rolün toplam net kaybı",
+     "y": 31
+    }
+   ]
+  },
+  {
+   "navn": "Üç rol",
+   "rol": "kunye",
+   "punkter": [
+    {
+     "x": "Kasiyerler",
+     "y": 11
+    },
+    {
+     "x": "Stok görevlileri",
+     "y": 5
+    },
+    {
+     "x": "İdari asistanlar",
+     "y": 5
+    }
+   ]
+  }
+ ]
+}

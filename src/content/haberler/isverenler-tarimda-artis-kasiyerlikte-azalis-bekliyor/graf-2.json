@@ -1,0 +1,70 @@
+{
+ "tittel": "Emniyet uzmanlarında artış, posta çalışanlarında azalış beklentisi öne çıkıyor",
+ "under": "Seçilmiş rollerde beklenen net istihdam değişimi, 2027–2032, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Net değişim",
+   "punkter": [
+    {
+     "x": "Emniyet yönetimi uzmanı",
+     "y": 44
+    },
+    {
+     "x": "Süreç otomasyonu uzmanı",
+     "y": 43
+    },
+    {
+     "x": "Yapay zekâ uzmanı",
+     "y": 38
+    },
+    {
+     "x": "Nesnelerin interneti uzmanı",
+     "y": 35
+    },
+    {
+     "x": "Hemşire",
+     "y": 33
+    },
+    {
+     "x": "Veri analisti ve bilimci",
+     "y": 25
+    },
+    {
+     "x": "Telefonla satış elemanı",
+     "y": -14
+    },
+    {
+     "x": "Kasiyer",
+     "y": -16
+    },
+    {
+     "x": "Web geliştirici",
+     "y": -22
+    },
+    {
+     "x": "Stok görevlisi",
+     "y": -25
+    },
+    {
+     "x": "Veri giriş elemanı",
+     "y": -26
+    },
+    {
+     "x": "Posta çalışanı",
+     "y": -30
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Emniyet yönetimi uzmanı"
+  ]
+ }
+}
