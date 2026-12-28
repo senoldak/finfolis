@@ -75,6 +75,12 @@ function grafikKur(y: (typeof karne)[number]) {
     alt: s.alt != null ? py(s.alt) : null,
     ust: s.ust != null ? py(s.ust) : null,
     ara: s.araHedef != null ? py(s.araHedef) : null,
+    ipucu: [
+      s.donem,
+      `Orta tahmin: ${s.orta != null ? yuzde(s.orta) : 'yok'}`,
+      s.alt != null && s.ust != null ? `%70 aralığı: ${yuzde(s.alt)}–${yuzde(s.ust)}` : '',
+      s.araHedef != null ? `Ara hedef: ${yuzde(s.araHedef)}` : '',
+    ].filter(Boolean).join('\n'),
   }));
   const ozet = nk.map((s) => `${s.donem}: ${s.orta != null ? yuzde(s.orta) : 'tahmin yok'}${s.alt != null ? ` (aralık ${yuzde(s.alt)}–${yuzde(s.ust)})` : ''}`).join('; ');
   return {
@@ -230,7 +236,8 @@ const jsonLd = sayfaSemasi({
                     ))}
                     {g.gy != null && <line class="gercek" x1={G.sol} x2={G.w - G.sag} y1={g.gy} y2={g.gy} />}
                     {g.noktalar.map((n) => (
-                      <>
+                      <g data-ipucu={n.ipucu}>
+                        <rect x={n.x - 11} y={G.ust} width="22" height={G.h - G.ust} fill="transparent" />
                         {n.alt != null && n.ust != null && (
                           <>
                             <line class="aralik" x1={n.x} x2={n.x} y1={n.ust} y2={n.alt} />
@@ -242,7 +249,7 @@ const jsonLd = sayfaSemasi({
                         {n.orta != null && <circle class={n.ortaIsaret ? 'orta bos' : 'orta'} cx={n.x} cy={n.orta} r="4.5" />}
                         <text class="eksen" x={n.x} y={G.h - G.alt + 18} text-anchor="middle">{n.roma}</text>
                         {n.yilBasi && <text class="eksen yil" x={n.x} y={G.h - G.alt + 34} text-anchor="middle">{n.yil}</text>}
-                      </>
+                      </g>
                     ))}
                   </svg>
                   <p class="karne-lejant">

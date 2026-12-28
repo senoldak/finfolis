@@ -1,0 +1,36 @@
+{
+ "tittel": "Hangi enflasyonla, hangi faizle karşılaştırıldığına göre fark değişiyor",
+ "under": "Politika faizi eksi Eylül 2026 yıllık TÜFE'si ve eksi Ekim 2026 anketindeki bir yıl sonrası beklenti; eski faiz %37, yeni faiz %36 (23 Ekim'den geçerli). Yüzde puanı",
+ "enhet": "puan",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB, TÜİK"
+ },
+ "form": "rangering",
+ "valg": {
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Fark",
+   "punkter": [
+    {
+     "x": "Eylül TÜFE'sine göre, eski faizle",
+     "y": 7.27
+    },
+    {
+     "x": "Eylül TÜFE'sine göre, yeni faizle",
+     "y": 6.27
+    },
+    {
+     "x": "Beklentiye göre, eski faizle",
+     "y": 13.11
+    },
+    {
+     "x": "Beklentiye göre, yeni faizle",
+     "y": 12.11
+    }
+   ]
+  }
+ ]
+}

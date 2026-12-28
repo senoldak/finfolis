@@ -1,0 +1,34 @@
+{
+ "tittel": "Fatura gecikmesi iki gelir grubunda da konut ödemesindekinden yaygın",
+ "under": "Euro bölgesi, 2025: ödemesi geciken hanelerde yaşayanların payı, yüzde",
+ "enhet": "yüzde",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Eurostat"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Diğerleri",
+   "Düşük gelirli"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Fatura gecikmesi iki gelir grubunda da konut ödemesindekinden yaygın",
+   "punkter": [
+    {
+     "x": "Kira ya da kredi",
+     "y": 2.4,
+     "y2": 8.2
+    },
+    {
+     "x": "Fatura",
+     "y": 5.2,
+     "y2": 16.5
+    }
+   ]
+  }
+ ]
+}

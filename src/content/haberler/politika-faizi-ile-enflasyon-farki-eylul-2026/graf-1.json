@@ -1,0 +1,94 @@
+{
+ "tittel": "Faiz sabitken yıllık enflasyon önce yükseldi, sonra geriledi",
+ "under": "Ay sonunda yürürlükteki politika faizi ve yıllık TÜFE, Ocak–Eylül 2026, yüzde. Ocak'ta ay sonundaki %37 kullanıldı; oran 23 Ocak'a kadar %38'di",
+ "enhet": "yüzde",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB, TÜİK"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Politika faizi",
+   "punkter": [
+    {
+     "x": "Oca 2026",
+     "y": 37
+    },
+    {
+     "x": "Şub 2026",
+     "y": 37
+    },
+    {
+     "x": "Mar 2026",
+     "y": 37
+    },
+    {
+     "x": "Nis 2026",
+     "y": 37
+    },
+    {
+     "x": "May 2026",
+     "y": 37
+    },
+    {
+     "x": "Haz 2026",
+     "y": 37
+    },
+    {
+     "x": "Tem 2026",
+     "y": 37
+    },
+    {
+     "x": "Ağu 2026",
+     "y": 37
+    },
+    {
+     "x": "Eyl 2026",
+     "y": 37
+    }
+   ]
+  },
+  {
+   "navn": "Yıllık TÜFE",
+   "punkter": [
+    {
+     "x": "Oca 2026",
+     "y": 30.65
+    },
+    {
+     "x": "Şub 2026",
+     "y": 31.53
+    },
+    {
+     "x": "Mar 2026",
+     "y": 30.87
+    },
+    {
+     "x": "Nis 2026",
+     "y": 32.37
+    },
+    {
+     "x": "May 2026",
+     "y": 32.61
+    },
+    {
+     "x": "Haz 2026",
+     "y": 32.11
+    },
+    {
+     "x": "Tem 2026",
+     "y": 31.75
+    },
+    {
+     "x": "Ağu 2026",
+     "y": 31.51
+    },
+    {
+     "x": "Eyl 2026",
+     "y": 29.73
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "tittel": "2027 yılı tahminleri son turda birbirine yaklaştı",
+ "under": "Türkiye, reel GSYH büyümesi tahmini, yüzde; her kurumun ilk ve son turundan düşük ve yüksek olanı",
+ "enhet": "yüzde",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "IMF, OECD, Dünya Bankası"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Düşük olan tur",
+   "Yüksek olan tur"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "2027 yılı tahminleri son turda birbirine yaklaştı",
+   "punkter": [
+    {
+     "x": "IMF",
+     "y": 3.37,
+     "y2": 3.58
+    },
+    {
+     "x": "OECD",
+     "y": 3.6,
+     "y2": 3.96
+    },
+    {
+     "x": "Dünya Bankası",
+     "y": 3.7,
+     "y2": 4.4
+    }
+   ]
+  }
+ ]
+}

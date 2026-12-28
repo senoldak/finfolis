@@ -1,0 +1,39 @@
+{
+ "tittel": "Ticari kredi ile mevduat arasındaki eylül ayrışması aralıkta daraldı",
+ "under": "14 Ağustos'ta biten haftaya göre faiz değişimi, puan",
+ "enhet": "puan",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "25 Eylül haftası",
+   "18 Aralık haftası"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Ticari kredi ile mevduat arasındaki eylül ayrışması aralıkta daraldı",
+   "punkter": [
+    {
+     "x": "Ticari kredi",
+     "y": -1.06,
+     "y2": -1.9
+    },
+    {
+     "x": "Ticari mevduat",
+     "y": -3.61,
+     "y2": -2.25
+    },
+    {
+     "x": "Tasarruf mevduatı",
+     "y": -2.95,
+     "y2": -2.83
+    }
+   ]
+  }
+ ]
+}

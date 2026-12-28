@@ -92,8 +92,9 @@ export function trappSti(punkter) {
 
 /** İpucu için kısa birim: yüzde → '%' (deger() öne koyar), puan → " puan", TL/dolar → " TL"/" milyar TL"…, öteki → "". */
 export function kortEnhet(enhet) {
-  if (/puan/i.test(enhet)) return ' puan';
-  if (/y[üu]zde|%/i.test(enhet)) return '%';
+  if (/puan|prosentpoeng/i.test(enhet)) return ' puan';
+  // Zincirin yazdığı kartlarda yüzde birimi 'prosent' gelir.
+  if (/y[üu]zde|prosent|%/i.test(enhet)) return '%';
   const tl = /(^|[^\p{L}])TL([^\p{L}]|$)|lira|₺/iu.test(enhet);
   const dolar = /dolar|\$|usd/i.test(enhet);
   const para = tl ? 'TL' : dolar ? 'dolar' : '';
@@ -138,3 +139,6 @@ export function xEtiketter(etiketter, xAv, H, antall = 4) {
 export function svgKabuk(bredde, H, beskrivelse, innhold) {
   return `<svg viewBox="0 0 ${bredde} ${H}" class="g-svg" role="img" aria-label="${esc(beskrivelse)}">${innhold}</svg>`;
 }
+
+/** Birimli değer, sitenin yazımıyla (ipucu ve açıklama metni). */
+export const verdiTekst = (v, desimaler, enh) => deger(v, desimaler, enh);

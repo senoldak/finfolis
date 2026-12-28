@@ -1,0 +1,46 @@
+{
+ "tittel": "Vade uzadıkça faiz artışı iki ülkede de küçüldü",
+ "under": "Devlet tahvili faizinde mayıs sonu ile kasım arasındaki artış, puan",
+ "enhet": "puan",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "ECB"
+ },
+ "form": "gruppert",
+ "serier": [
+  {
+   "navn": "Almanya",
+   "punkter": [
+    {
+     "x": "İki yıllık",
+     "y": 0.52
+    },
+    {
+     "x": "On yıllık",
+     "y": 0.33
+    },
+    {
+     "x": "Otuz yıllık",
+     "y": 0.13
+    }
+   ]
+  },
+  {
+   "navn": "ABD",
+   "punkter": [
+    {
+     "x": "İki yıllık",
+     "y": 0.7
+    },
+    {
+     "x": "On yıllık",
+     "y": 0.51
+    },
+    {
+     "x": "Otuz yıllık",
+     "y": 0.34
+    }
+   ]
+  }
+ ]
+}

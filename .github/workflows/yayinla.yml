@@ -51,6 +51,10 @@ jobs:
           path: node_modules/.astro
           key: astro-gorsel-${{ hashFiles('package-lock.json') }}-${{ github.run_id }}
           restore-keys: astro-gorsel-${{ hashFiles('package-lock.json') }}-
+      # Önbellekte Astro'nun içerik deposu da var: markdown değişmeden yanındaki graf-N.json değişirse eski HTML (resim)
+      # kalırdı. Görsel türevleri korunur, içerik deposu her derlemede baştan kurulur.
+      - name: Astro içerik deposunu sil
+        run: rm -rf node_modules/.astro/data-store.json node_modules/.astro/data-store
 
       - name: Derle
         # Kaynak adları derlemede şifreli kaynak izinden çözülür (src/lib/kaynak-adlari.mjs); adlar repoda ve logda açık durmaz.

@@ -1,0 +1,38 @@
+{
+ "tittel": "Eylül artışı düzeltmeyle neredeyse sıfıra indi, ekim artışı da aşağı çekildi",
+ "under": "Tarım dışı istihdamda bir önceki aya göre değişim, kişi",
+ "enhet": "kişi",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "U.S. Bureau of Labor Statistics"
+ },
+ "form": "gruppert",
+ "serier": [
+  {
+   "navn": "İlk açıklanan",
+   "punkter": [
+    {
+     "x": "Eyl 2026",
+     "y": 60000
+    },
+    {
+     "x": "Eki 2026",
+     "y": 165000
+    }
+   ]
+  },
+  {
+   "navn": "Düzeltilmiş",
+   "punkter": [
+    {
+     "x": "Eyl 2026",
+     "y": 3000
+    },
+    {
+     "x": "Eki 2026",
+     "y": 144000
+    }
+   ]
+  }
+ ]
+}

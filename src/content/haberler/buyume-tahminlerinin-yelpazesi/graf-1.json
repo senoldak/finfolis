@@ -1,0 +1,39 @@
+{
+ "tittel": "Üç kurum da 2026 yılı büyüme tahminini ilk turdan son tura düşürdü",
+ "under": "Türkiye, reel GSYH büyümesi tahmini, yüzde; her kurumun son ve ilk turu",
+ "enhet": "yüzde",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "IMF, OECD, Dünya Bankası"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "İlk tur",
+   "Son tur"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Üç kurum da 2026 yılı büyüme tahminini ilk turdan son tura düşürdü",
+   "punkter": [
+    {
+     "x": "IMF",
+     "y": 3.19,
+     "y2": 2.65
+    },
+    {
+     "x": "OECD",
+     "y": 3.38,
+     "y2": 2.7
+    },
+    {
+     "x": "Dünya Bankası",
+     "y": 3.7,
+     "y2": 2.8
+    }
+   ]
+  }
+ ]
+}

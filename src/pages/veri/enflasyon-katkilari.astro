@@ -118,7 +118,7 @@ const jsonLd = sayfaSemasi({
             </p>
             <ul class="katki-liste" role="list">
               {b.cubuk.liste.map((c) => (
-                <li>
+                <li data-ipucu={`${c.ad}\n${puan(c.deger)} puan\nGruplar toplamı: ${puan(b.toplam)} puan`}>
                   <div class="katki-ust">
                     <span>{c.ad}</span>
                     <span class="katki-sayi">{puan(c.deger)}</span>

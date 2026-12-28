@@ -1,0 +1,49 @@
+{
+ "tittel": "Anlamlı fark tasarruf mevduatında bulundu, ticari mevduatta bulunmadı",
+ "under": "Yüksek fon bağımlılığı olan bankaların faiz değişiminde diğerlerinden farkı, puan; ticari katsayılar istatistiki olarak anlamlı değil",
+ "enhet": "puan",
+ "desimaler": 3,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Tasarruf",
+   "Ticari"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Anlamlı fark tasarruf mevduatında bulundu, ticari mevduatta bulunmadı",
+   "punkter": [
+    {
+     "x": "Temel model",
+     "y": 2.072,
+     "y2": -0.605
+    },
+    {
+     "x": "Mevduat/aktif",
+     "y": 1.947,
+     "y2": -0.613
+    },
+    {
+     "x": "Likidite",
+     "y": 2.352,
+     "y2": -0.297
+    },
+    {
+     "x": "Mevduat dışı",
+     "y": 2.201,
+     "y2": -0.583
+    },
+    {
+     "x": "Özkaynak",
+     "y": 1.884,
+     "y2": -0.349
+    }
+   ]
+  }
+ ]
+}

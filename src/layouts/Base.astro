@@ -10,6 +10,8 @@ import VeriAtif from '../components/VeriAtif.astro';
 import { kisalt, siteJsonLd } from '../lib/seo';
 import '../styles/global.css';
 import '../styles/baslik.css';
+import '../styles/ipucu.css';
+import '../styles/tablo-sirala.css';
 
 interface Props {
   title?: string;
@@ -298,5 +300,9 @@ const tarihKisa = new Date().toLocaleDateString(SITE.locale, { day: 'numeric', m
         Gravür: İstanbul, Haliç girişinden<span class="fot-kaynak-uzun">; Thomas Allom'un çiziminden, <i>Constantinople and the Scenery of the Seven Churches of Asia Minor</i></span> (1839).<span class="fot-kaynak-uzun"> Telif hakkı yoktur.</span>
       </p>
     </footer>
+    <script>
+      import '../lib/ipucu.mjs';
+      import '../lib/tablo-sirala.mjs';
+    </script>
   </body>
 </html>

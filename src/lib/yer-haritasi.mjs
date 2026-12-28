@@ -30,6 +30,6 @@ export function yerHaritasi(ad, liste = oku()) {
       for (let i = 0; i < h.length; i += 2) d += `${i ? 'L' : 'M'}${x(h[i])} ${y(h[i + 1])}`;
       return `${d}Z`;
     }).join('');
-  const parcalar = liste.map((il) => `<path d="${yol(il.r)}"${il === sec ? ' class="secili"' : ''}/>`).join('');
+  const parcalar = liste.map((il) => `<path d="${yol(il.r)}" data-ipucu="${il.ad}"${il === sec ? ' class="secili"' : ''}/>`).join('');
   return `<svg viewBox="0 0 ${GEN} ${yuk}" role="img" aria-label="Türkiye haritasında ${sec.ad}">${parcalar}<circle cx="${x(sec.m[0])}" cy="${y(sec.m[1])}" r="5" class="nokta"/></svg>`;
 }

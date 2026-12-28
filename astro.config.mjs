@@ -160,7 +160,8 @@ export default defineConfig({
   ],
   // Haber gövdesinde ilk geçen finans terimleri /sozluk/ sayfalarına bağlanır (src/lib/sozluk-bagla.mjs); yanında graf-N.json
   // olan graf-N.svg resimleri etkileşimli karta döner (src/lib/graf/yazi-grafik.mjs).
-  markdown: { processor: satteri({ hastPlugins: [sozlukBagla, satteriGraf()] }) },
+  // Grafik önce gelir: açıklamaya giren sözlük bağlantısı kart dönüşümünü durdurur.
+  markdown: { processor: satteri({ hastPlugins: [satteriGraf(), sozlukBagla] }) },
   // CSP (public/_headers) satır içi stile izin vermez; tüm CSS ayrı dosya olarak yüklenir.
   build: { concurrency: 1, inlineStylesheets: 'never' },
   // Aynı nedenle betikler de satır içine gömülmez (küçük betikler varsayılan olarak gömülür ve CSP'ye takılır).
