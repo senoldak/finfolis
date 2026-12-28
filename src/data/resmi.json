@@ -131218,10 +131218,17 @@
       },
       {
         "tarih": "2026-12-18",
-        "tuketim": 1072100.21285714,
-        "uretim": 1101452.31,
+        "tuketim": 1072232.32,
+        "uretim": 1101584.41571429,
         "ithalat": 1039.40857143,
         "ihracat": 30391.51142857
+      },
+      {
+        "tarih": "2026-12-25",
+        "tuketim": 1022089.74142857,
+        "uretim": 1050028.35428571,
+        "ithalat": 578.6,
+        "ihracat": 28518.18428571
       }
     ],
     "gunluk": [
@@ -134728,42 +134735,105 @@
       },
       {
         "tarih": "2026-12-17",
-        "tuketim": 1119174.51,
-        "uretim": 1147188.94,
+        "tuketim": 1119170.58,
+        "uretim": 1147184.98,
         "ithalat": 1397.53,
         "ihracat": 29411.95,
-        "yenilenebilir": 614206.327,
+        "yenilenebilir": 614202.373,
         "yenilenemez": 533109.04
       },
       {
         "tarih": "2026-12-18",
-        "tuketim": 1105017.81,
-        "uretim": 1131634.2,
+        "tuketim": 1105946.49,
+        "uretim": 1132562.9,
         "ithalat": 844.33,
         "ihracat": 27460.73,
-        "yenilenebilir": 592081.911,
-        "yenilenemez": 539595.602
+        "yenilenebilir": 592888.849,
+        "yenilenemez": 539709.242
       },
       {
         "tarih": "2026-12-19",
-        "tuketim": 1029275.82,
-        "uretim": 1063133.56,
+        "tuketim": 1030847.21,
+        "uretim": 1064950.23,
         "ithalat": 116.9,
         "ihracat": 34219.91,
-        "yenilenebilir": 679048.821,
-        "yenilenemez": 383581.117
+        "yenilenebilir": 680432.503,
+        "yenilenemez": 384015.697
       },
       {
         "tarih": "2026-12-20",
-        "tuketim": 901587.92,
-        "uretim": 937683.52,
+        "tuketim": 905914.32,
+        "uretim": 942342.52,
         "ithalat": 28.82,
         "ihracat": 36457,
-        "yenilenebilir": 622537.209,
-        "yenilenemez": 314874.624
+        "yenilenebilir": 625442.367,
+        "yenilenemez": 316644.744
+      },
+      {
+        "tarih": "2026-12-21",
+        "tuketim": 1032723.31,
+        "uretim": 1047800.41,
+        "ithalat": 289.8,
+        "ihracat": 15366.89,
+        "yenilenebilir": 700599.327,
+        "yenilenemez": 347004.817
+      },
+      {
+        "tarih": "2026-12-22",
+        "tuketim": 1056423.84,
+        "uretim": 1083558.08,
+        "ithalat": 984.29,
+        "ihracat": 28118.53,
+        "yenilenebilir": 725315.779,
+        "yenilenemez": 357807.281
+      },
+      {
+        "tarih": "2026-12-23",
+        "tuketim": 1044140.86,
+        "uretim": 1072511.49,
+        "ithalat": 281.91,
+        "ihracat": 28652.54,
+        "yenilenebilir": 618886.018,
+        "yenilenemez": 453597.821
+      },
+      {
+        "tarih": "2026-12-24",
+        "tuketim": 1045373.87,
+        "uretim": 1073288.2,
+        "ithalat": 347.81,
+        "ihracat": 28262.13,
+        "yenilenebilir": 619952.831,
+        "yenilenemez": 453260.037
+      },
+      {
+        "tarih": "2026-12-25",
+        "tuketim": 1039204.78,
+        "uretim": 1065747.55,
+        "ithalat": 2000.67,
+        "ihracat": 28550.29,
+        "yenilenebilir": 643296.164,
+        "yenilenemez": 421100.766
+      },
+      {
+        "tarih": "2026-12-26",
+        "tuketim": 991509.56,
+        "uretim": 1025797.65,
+        "ithalat": 330.78,
+        "ihracat": 34672.82,
+        "yenilenebilir": 656257.799,
+        "yenilenemez": 368627.467
+      },
+      {
+        "tarih": "2026-12-27",
+        "tuketim": 903664.83,
+        "uretim": 939021.88,
+        "ithalat": 40.53,
+        "ihracat": 35658.97,
+        "yenilenebilir": 633495.902,
+        "yenilenemez": 304988.06
       }
     ],
-    "alinma": "2026-12-28T04:00:07.083Z"
+    "alinma": "2026-12-28T09:55:15.965Z"
   },
   "cek": {
     "kaynak": {
