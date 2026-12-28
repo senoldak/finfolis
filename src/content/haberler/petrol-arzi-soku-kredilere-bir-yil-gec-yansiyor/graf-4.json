@@ -1,0 +1,34 @@
+{
+ "tittel": "Takipteki kredi oranı bir yılda üç grupta da geriledi",
+ "under": "2025'in ikinci çeyreğinden 2026'nın ikinci çeyreğine değişim, puan; ECB'nin doğrudan denetlediği bankalar",
+ "enhet": "2025'in ikinci çeyreğinden 2026'nın ikinci çeyreğine değişim, puan; ECB'nin doğrudan denetlediği bankalar",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "European Central Bank"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Yıllık değişim",
+   "punkter": [
+    {
+     "x": "Toplam",
+     "y": -0.05
+    },
+    {
+     "x": "Şirketler",
+     "y": -0.06
+    },
+    {
+     "x": "KOBİ",
+     "y": -0.13
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "KOBİ"
+  ]
+ }
+}

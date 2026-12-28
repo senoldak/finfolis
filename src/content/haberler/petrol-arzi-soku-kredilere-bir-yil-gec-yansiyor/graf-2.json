@@ -1,0 +1,22 @@
+{
+ "tittel": "Petrol arzı şokunun takipteki kredi oranına etkisi yıllar içinde birikiyor",
+ "under": "Bir standart sapmalık şokun üç yıl sonundaki toplam etkisi; model sonucu",
+ "enhet": "Bir standart sapmalık şokun üç yıl sonundaki toplam etkisi; model sonucu",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "European Central Bank"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Toplam etki",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Üç yıl sonunda",
+     "y": 0.64
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "tittel": "Petrol arzı şoku temerrüt göstergesini en çok ulaştırmada yükseltiyor",
+ "under": "Beklenen temerrüt sıklığında artış, puan; tüm şirketler ve ticarette dört, ulaştırmada iki çeyrek sonra, her boncuk 0,01",
+ "enhet": "",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "European Central Bank"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Artış",
+   "punkter": [
+    {
+     "x": "Tüm şirketler",
+     "y": 0.04
+    },
+    {
+     "x": "Ticaret",
+     "y": 0.12
+    },
+    {
+     "x": "Ulaştırma",
+     "y": 0.2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Ulaştırma"
+  ]
+ }
+}
