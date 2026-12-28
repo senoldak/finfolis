@@ -1,0 +1,35 @@
+{
+ "tittel": "Brüt rezervin en büyük kalemi altın",
+ "under": "TCMB brüt rezerv kalemleri, ABD doları, 18 Aralık 2026, milyar ABD doları",
+ "enhet": "milyar ABD doları",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Brüt rezerv",
+   "punkter": [
+    {
+     "x": "Altın",
+     "y": 86.2
+    },
+    {
+     "x": "Döviz varlıkları",
+     "y": 49.6
+    },
+    {
+     "x": "IMF pozisyonu ve SDR",
+     "y": 7.5
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Altın"
+  ]
+ }
+}

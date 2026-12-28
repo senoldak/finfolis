@@ -1,0 +1,42 @@
+{
+ "tittel": "Dış varlıkların büyük bölümünün karşısında döviz yükümlülüğü var",
+ "under": "TCMB analitik bilançosu, Türk lirası, 18 Aralık 2026, milyar TL",
+ "enhet": "milyar TL",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "bidrag",
+ "serier": [
+  {
+   "navn": "Kalemler",
+   "punkter": [
+    {
+     "x": "Banka döviz mevduatı",
+     "y": 4894.359139
+    },
+    {
+     "x": "Dış yükümlülükler",
+     "y": 690.419623
+    },
+    {
+     "x": "Kamu ve diğer mevduat",
+     "y": 421.752749
+    },
+    {
+     "x": "Kalan tutar",
+     "y": 1450.531366
+    }
+   ]
+  },
+  {
+   "navn": "Dış varlıklar",
+   "punkter": [
+    {
+     "x": "Dış varlıklar",
+     "y": 7457.062878
+    }
+   ]
+  }
+ ]
+}

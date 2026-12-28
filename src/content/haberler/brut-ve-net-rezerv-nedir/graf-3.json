@@ -1,0 +1,54 @@
+{
+ "tittel": "Swap hariç net rezerv, brüt rezervin belirgin biçimde altında",
+ "under": "TCMB rezervleri, ABD doları, açıklandığı tarihler, milyar dolar",
+ "enhet": "milyar dolar",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Brüt rezerv",
+   "punkter": [
+    {
+     "x": "Şub 2026",
+     "y": 208
+    },
+    {
+     "x": "May 2026",
+     "y": 172
+    },
+    {
+     "x": "Ağu 2026",
+     "y": 185
+    },
+    {
+     "x": "Kas 2026",
+     "y": 161
+    }
+   ]
+  },
+  {
+   "navn": "Swap hariç net",
+   "punkter": [
+    {
+     "x": "Şub 2026",
+     "y": 78
+    },
+    {
+     "x": "May 2026",
+     "y": 39
+    },
+    {
+     "x": "Ağu 2026",
+     "y": 56
+    },
+    {
+     "x": "Kas 2026",
+     "y": 28
+    }
+   ]
+  }
+ ]
+}
