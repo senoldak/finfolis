@@ -1,0 +1,46 @@
+{
+ "tittel": "Hızlı büyüyecek işlerin payı her uzaklıkta büyüyen mesleklerde daha yüksek",
+ "under": "Medyanın üstünde büyümesi beklenen hedeflerin payı, meslek yakınlığına göre, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Azalan meslek",
+   "punkter": [
+    {
+     "x": "Çok yakın",
+     "y": 27
+    },
+    {
+     "x": "Yakın",
+     "y": 40
+    },
+    {
+     "x": "Uzak",
+     "y": 32
+    }
+   ]
+  },
+  {
+   "navn": "Büyüyen meslek",
+   "punkter": [
+    {
+     "x": "Çok yakın",
+     "y": 52
+    },
+    {
+     "x": "Yakın",
+     "y": 65
+    },
+    {
+     "x": "Uzak",
+     "y": 56
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "tittel": "Azalan mesleklerde büyüyecek hedeflerin payı en yakın halkada en düşük",
+ "under": "Azalan mesleklerden büyümesi beklenen hedeflerin toplam payı, yakınlığa göre, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Büyüyecek hedefler",
+   "punkter": [
+    {
+     "x": "Çok yakın",
+     "y": 56
+    },
+    {
+     "x": "Yakın",
+     "y": 71
+    },
+    {
+     "x": "Uzak",
+     "y": 70
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Yakın"
+  ]
+ }
+}

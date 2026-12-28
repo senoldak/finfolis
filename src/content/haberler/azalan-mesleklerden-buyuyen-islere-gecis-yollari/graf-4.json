@@ -1,0 +1,38 @@
+{
+ "tittel": "Başka sektörden işe alımların payı gerilerken başvuruların payı değişmedi",
+ "under": "Yedi ekonomide başka sektörün işe alım ve başvurulardaki payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "İşe alımlar",
+   "punkter": [
+    {
+     "x": "2022",
+     "y": 30.4
+    },
+    {
+     "x": "2025",
+     "y": 26
+    }
+   ]
+  },
+  {
+   "navn": "Başvurular",
+   "punkter": [
+    {
+     "x": "2022",
+     "y": 74
+    },
+    {
+     "x": "2025",
+     "y": 74
+    }
+   ]
+  }
+ ]
+}

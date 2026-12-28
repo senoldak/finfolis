@@ -1,0 +1,39 @@
+{
+ "tittel": "Azalan mesleklere çok yakın işlerde küçülme beklentisi daha yaygın",
+ "under": "Çok yakın mesleklerin beklenen büyümeye göre payı, 2027–2032, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Büyüyen meslekten",
+   "Azalan meslekten"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Azalan mesleklere çok yakın işlerde küçülme beklentisi daha yaygın",
+   "punkter": [
+    {
+     "x": "Azalacak",
+     "y": 11,
+     "y2": 44
+    },
+    {
+     "x": "Medyan altında",
+     "y": 38,
+     "y2": 29
+    },
+    {
+     "x": "Medyan üstünde",
+     "y": 52,
+     "y2": 27
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "tittel": "Sanayi ve imalat, başka sektörden gelenlere en açık grup",
+ "under": "Başka sektörden gelen işe alımların payı, dört ekonomi ortalaması, 2025, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "World Economic Forum"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Başka sektörden gelenler",
+   "punkter": [
+    {
+     "x": "Sanayi ve imalat",
+     "y": 29
+    },
+    {
+     "x": "Tüketim malları ve ticaret",
+     "y": 28
+    },
+    {
+     "x": "Lojistik ve taşımacılık",
+     "y": 26
+    },
+    {
+     "x": "Tarım, gıda ve turizm",
+     "y": 16
+    },
+    {
+     "x": "Eğitim ve istihdam",
+     "y": 15
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Sanayi ve imalat"
+  ]
+ }
+}
