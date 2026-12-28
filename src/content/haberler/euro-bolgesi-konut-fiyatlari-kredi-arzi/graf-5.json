@@ -1,0 +1,43 @@
+{
+ "tittel": "ECB ülkeleri kredi ve sahiplik yapısındaki eşiklere göre ayırıyor",
+ "under": "Faiz duyarlılığı karşılaştırmasında kullanılan eşikler, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "ECB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Eşik",
+   "punkter": [
+    {
+     "x": "Değişken faizli kredi payı",
+     "y": 20
+    },
+    {
+     "x": "Kredi/değer sınırı",
+     "y": 90
+    },
+    {
+     "x": "Fiyat/gelir sapması",
+     "y": 25
+    },
+    {
+     "x": "Kredisiz alım payı",
+     "y": 30
+    },
+    {
+     "x": "Konut sahipliği",
+     "y": 70
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Kredisiz alım payı"
+  ]
+ }
+}

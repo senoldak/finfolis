@@ -1,0 +1,107 @@
+{
+ "tittel": "Portekiz'de yıllık artış en hızlı, Finlandiya'da gerileme en derin",
+ "under": "Konut fiyatlarının yıllık değişimi, 2026'nın ikinci çeyreği, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Eurostat"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Yıllık değişim",
+   "punkter": [
+    {
+     "x": "Euro bölgesi",
+     "y": 4
+    },
+    {
+     "x": "Portekiz",
+     "y": 16.5
+    },
+    {
+     "x": "İspanya",
+     "y": 12.1
+    },
+    {
+     "x": "İrlanda",
+     "y": 6
+    },
+    {
+     "x": "Hollanda",
+     "y": 4.3
+    },
+    {
+     "x": "İtalya",
+     "y": 4
+    },
+    {
+     "x": "Avusturya",
+     "y": 5.1
+    },
+    {
+     "x": "Almanya",
+     "y": 0.6
+    },
+    {
+     "x": "Fransa",
+     "y": -0.8
+    },
+    {
+     "x": "Finlandiya",
+     "y": -2.7
+    },
+    {
+     "x": "Belçika",
+     "y": 2.1
+    },
+    {
+     "x": "Bulgaristan",
+     "y": 15.5
+    },
+    {
+     "x": "Estonya",
+     "y": 5.8
+    },
+    {
+     "x": "Hırvatistan",
+     "y": 12.7
+    },
+    {
+     "x": "Kıbrıs",
+     "y": 7.9
+    },
+    {
+     "x": "Letonya",
+     "y": 11.4
+    },
+    {
+     "x": "Litvanya",
+     "y": 14.3
+    },
+    {
+     "x": "Lüksemburg",
+     "y": -2.2
+    },
+    {
+     "x": "Malta",
+     "y": 6.9
+    },
+    {
+     "x": "Slovenya",
+     "y": 9.1
+    },
+    {
+     "x": "Slovakya",
+     "y": 13.6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Euro bölgesi"
+  ]
+ }
+}

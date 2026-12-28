@@ -1,0 +1,62 @@
+{
+ "tittel": "Kredi ve fiyat artışı iki uçta örtüşüyor, arada eşleşme zayıf",
+ "under": "Yatayda konut kredisi büyümesi (Ekim 2026), dikeyde konut fiyatlarının yıllık değişimi (2026'nın ikinci çeyreği), yüzde",
+ "enhet": "prosent",
+ "desimaler": 3,
+ "kilde": {
+  "navn": "ECB, Eurostat"
+ },
+ "form": "spredning",
+ "serier": [
+  {
+   "navn": "Kredi ve fiyat artışı iki uçta örtüşüyor, arada eşleşme zayıf",
+   "punkter": [
+    {
+     "x": 11.108564977894364,
+     "y": 16.5,
+     "navn": "Portekiz"
+    },
+    {
+     "x": 3.9842825152044403,
+     "y": 12.1,
+     "navn": "İspanya"
+    },
+    {
+     "x": 5.5977046379613205,
+     "y": 6,
+     "navn": "İrlanda"
+    },
+    {
+     "x": 5.796352316440756,
+     "y": 4.3,
+     "navn": "Hollanda"
+    },
+    {
+     "x": 3.601947603624578,
+     "y": 4,
+     "navn": "İtalya"
+    },
+    {
+     "x": 2.1351112397658634,
+     "y": 5.1,
+     "navn": "Avusturya"
+    },
+    {
+     "x": 2.378338896222365,
+     "y": 0.6,
+     "navn": "Almanya"
+    },
+    {
+     "x": 0.9524598250716609,
+     "y": -0.8,
+     "navn": "Fransa"
+    },
+    {
+     "x": -0.11756806042195755,
+     "y": -2.7,
+     "navn": "Finlandiya"
+    }
+   ]
+  }
+ ]
+}
