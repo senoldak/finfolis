@@ -1,0 +1,38 @@
+{
+ "tittel": "Kart borcundaki yavaşlama ağırlıkla kurallardan sonra geldi",
+ "under": "Yıllık borç artış hızındaki değişim, ocak kurallarından önce ve sonra, puan",
+ "enhet": "Yıllık borç artış hızındaki değişim, ocak kurallarından önce ve sonra, puan",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Değişim",
+   "punkter": [
+    {
+     "x": "KMH önce",
+     "y": -38.6
+    },
+    {
+     "x": "KMH sonra",
+     "y": -30
+    },
+    {
+     "x": "Kart önce",
+     "y": -1.4
+    },
+    {
+     "x": "Kart sonra",
+     "y": -16.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Kart sonra"
+  ]
+ }
+}

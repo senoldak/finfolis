@@ -1,0 +1,35 @@
+{
+ "tittel": "Kart ve KMH borcu limitlerden hızlı büyüdü",
+ "under": "Eylül ayında yıllık büyüme, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Yıllık büyüme",
+   "punkter": [
+    {
+     "x": "Limitler",
+     "y": 31
+    },
+    {
+     "x": "Kart borcu",
+     "y": 40.9
+    },
+    {
+     "x": "KMH borcu",
+     "y": 48.5
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Limitler"
+  ]
+ }
+}

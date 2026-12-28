@@ -1,0 +1,34 @@
+{
+ "tittel": "Kart ve KMH limitlerinin büyüme hızı aynı orana indi",
+ "under": "Toplam limitlerin yıllık büyümesi, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Ara 2025",
+   "Eyl 2026"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Kart ve KMH limitlerinin büyüme hızı aynı orana indi",
+   "punkter": [
+    {
+     "x": "Kart",
+     "y": 79,
+     "y2": 31
+    },
+    {
+     "x": "KMH",
+     "y": 98,
+     "y2": 31
+    }
+   ]
+  }
+ ]
+}

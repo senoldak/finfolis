@@ -1,0 +1,22 @@
+{
+ "tittel": "Kart kullanıcılarının büyük çoğunluğu eşiğin altında",
+ "under": "Toplam kart limiti yeni karardaki eşiğin altında olan kullanıcıların payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "BDDK"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Eşiğin altındaki kullanıcılar",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Aralık 2025",
+     "y": 75
+    }
+   ]
+  }
+ ]
+}
