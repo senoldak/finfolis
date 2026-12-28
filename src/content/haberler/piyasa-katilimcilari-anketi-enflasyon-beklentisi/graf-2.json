@@ -1,0 +1,53 @@
+{
+ "tittel": "Nokta tahminleri ortalamanın aralığında olasılıklara göre daha yoğun toplandı",
+ "under": "Aralık 2026 anketi, on iki ay sonrası enflasyon; orta aralık uygun ortalamayı içeriyor, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Nokta tahmini",
+   "punkter": [
+    {
+     "x": "Alt aralık",
+     "y": 34.92
+    },
+    {
+     "x": "Orta aralık",
+     "y": 41.27
+    },
+    {
+     "x": "Üst aralık",
+     "y": 11.11
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Olasılık",
+   "punkter": [
+    {
+     "x": "Alt aralık",
+     "y": 31.6
+    },
+    {
+     "x": "Orta aralık",
+     "y": 31.71
+    },
+    {
+     "x": "Üst aralık",
+     "y": 16.21
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Orta aralık"
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "tittel": "2013–2024 aralık anketlerinde enflasyon beklentiyi biri dışında hep aştı",
+ "under": "Anket yılı–hedef yılı; aralık anketinde on iki ay sonrası beklenti ve hedef aralığın yıllık TÜFE artışı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Beklenti",
+   "Gerçekleşme"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "2013–2024 aralık anketlerinde enflasyon beklentiyi biri dışında hep aştı",
+   "punkter": [
+    {
+     "x": "2013–2014",
+     "y": 6.74,
+     "y2": 8.16994977
+    },
+    {
+     "x": "2014–2015",
+     "y": 7.21,
+     "y2": 8.80832584
+    },
+    {
+     "x": "2015–2016",
+     "y": 7.56,
+     "y2": 8.53305969
+    },
+    {
+     "x": "2016–2017",
+     "y": 8.04,
+     "y2": 11.91973179
+    },
+    {
+     "x": "2017–2018",
+     "y": 9.3,
+     "y2": 20.30177142
+    },
+    {
+     "x": "2018–2019",
+     "y": 16.46,
+     "y2": 11.83608746
+    },
+    {
+     "x": "2019–2020",
+     "y": 10.07,
+     "y2": 14.5993225
+    },
+    {
+     "x": "2020–2021",
+     "y": 10.84,
+     "y2": 36.08089706
+    },
+    {
+     "x": "2021–2022",
+     "y": 21.39,
+     "y2": 64.26959938
+    },
+    {
+     "x": "2022–2023",
+     "y": 34.92,
+     "y2": 64.77291823
+    },
+    {
+     "x": "2023–2024",
+     "y": 41.23,
+     "y2": 44.37877178
+    },
+    {
+     "x": "2024–2025",
+     "y": 27.07,
+     "y2": 30.89232878
+    }
+   ]
+  }
+ ]
+}
