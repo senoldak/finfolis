@@ -1,0 +1,106 @@
+{
+ "tittel": "Reel düşüş en az İstanbul bölgesinde, en çok Edirne bölgesinde",
+ "under": "Bölgelere göre yıllık reel konut fiyat değişimi, TÜFE ile düzeltilmiş, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Reel değişim",
+   "punkter": [
+    {
+     "x": "İstanbul",
+     "y": -4.5
+    },
+    {
+     "x": "Kayseri, Sivas ve çevresi",
+     "y": -6.6
+    },
+    {
+     "x": "Gaziantep, Diyarbakır ve çevresi",
+     "y": -7
+    },
+    {
+     "x": "Hatay, Kahramanmaraş, Osmaniye",
+     "y": -7.1
+    },
+    {
+     "x": "Erzurum, Kars ve çevresi",
+     "y": -7.9
+    },
+    {
+     "x": "Bursa, Eskişehir, Bilecik",
+     "y": -8.2
+    },
+    {
+     "x": "Antalya, Burdur, Isparta",
+     "y": -8.2
+    },
+    {
+     "x": "Ankara",
+     "y": -8.3
+    },
+    {
+     "x": "Trabzon ve Doğu Karadeniz",
+     "y": -8.3
+    },
+    {
+     "x": "Bolu, Kocaeli, Sakarya ve çevresi",
+     "y": -8.9
+    },
+    {
+     "x": "Konya, Karaman",
+     "y": -8.9
+    },
+    {
+     "x": "Aydın, Denizli, Muğla",
+     "y": -9.4
+    },
+    {
+     "x": "Adana, Mersin",
+     "y": -10.2
+    },
+    {
+     "x": "İzmir",
+     "y": -10.5
+    },
+    {
+     "x": "Zonguldak, Samsun ve çevresi",
+     "y": -10.6
+    },
+    {
+     "x": "Malatya, Van ve çevresi",
+     "y": -11.5
+    },
+    {
+     "x": "Afyonkarahisar, Manisa ve çevresi",
+     "y": -12.1
+    },
+    {
+     "x": "Balıkesir, Çanakkale",
+     "y": -12.7
+    },
+    {
+     "x": "Edirne, Kırklareli, Tekirdağ",
+     "y": -15
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Edirne, Kırklareli, Tekirdağ"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": -8.1,
+   "tekst": "Türkiye: −%8,1"
+  }
+ ]
+}
