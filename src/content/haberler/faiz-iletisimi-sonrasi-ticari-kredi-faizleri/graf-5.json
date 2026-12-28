@@ -1,0 +1,43 @@
+{
+ "tittel": "Fonlama maliyeti repo ihalelerinin açık olduğu günlerde daha düşüktü",
+ "under": "TCMB ağırlıklı ortalama fonlama maliyeti, seçilmiş günler, yüzde, her boncuk 2 puan",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Fonlama maliyeti",
+   "punkter": [
+    {
+     "x": "13 Ağu",
+     "y": 40
+    },
+    {
+     "x": "21 Ağu",
+     "y": 40
+    },
+    {
+     "x": "24 Ağu",
+     "y": 37
+    },
+    {
+     "x": "20 Kas",
+     "y": 36
+    },
+    {
+     "x": "25 Ara",
+     "y": 39
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "24 Ağu"
+  ]
+ }
+}

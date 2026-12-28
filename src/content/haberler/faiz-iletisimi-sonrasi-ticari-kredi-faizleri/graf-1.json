@@ -1,0 +1,32 @@
+{
+ "tittel": "Ortalama ticari kredi faizi iletişimden sonraki günlerde neredeyse yerinde saydı",
+ "under": "TL ticari kredide tutar ağırlıklı ortalama bileşik faiz, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Son gün",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "21 Ağustos 2026",
+     "y": 50.6
+    }
+   ]
+  },
+  {
+   "navn": "İletişim günü",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "13 Ağustos 2026",
+     "y": 50.7
+    }
+   ]
+  }
+ ]
+}

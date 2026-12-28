@@ -1,0 +1,72 @@
+{
+ "tittel": "Haftalık ticari kredi faizi iletişimden önce de sonra da dalgalıydı",
+ "under": "Yeni TL ticari kredilerde haftalık faiz, yüzde; gölge faiz iletişimi ile repo ihalelerinin başlaması arasındaki haftalar",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Ticari kredi",
+   "punkter": [
+    {
+     "x": "10 Tem",
+     "y": 48.21
+    },
+    {
+     "x": "17 Tem",
+     "y": 48.94
+    },
+    {
+     "x": "24 Tem",
+     "y": 51.72
+    },
+    {
+     "x": "31 Tem",
+     "y": 48.48
+    },
+    {
+     "x": "7 Ağu",
+     "y": 51.32
+    },
+    {
+     "x": "14 Ağu",
+     "y": 49.08
+    },
+    {
+     "x": "21 Ağu",
+     "y": 49.77
+    },
+    {
+     "x": "28 Ağu",
+     "y": 47.26
+    },
+    {
+     "x": "4 Eyl",
+     "y": 49.3
+    },
+    {
+     "x": "11 Eyl",
+     "y": 48.66
+    },
+    {
+     "x": "18 Eyl",
+     "y": 49.77
+    },
+    {
+     "x": "25 Eyl",
+     "y": 48.02
+    }
+   ]
+  }
+ ],
+ "merknader": [
+  {
+   "type": "periode",
+   "fra": "14 Ağu",
+   "til": "21 Ağu"
+  }
+ ]
+}

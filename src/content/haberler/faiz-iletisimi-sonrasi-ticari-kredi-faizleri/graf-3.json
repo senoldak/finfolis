@@ -1,0 +1,39 @@
+{
+ "tittel": "İhalelerin başladığı hafta kredi ve mevduat faizleri birlikte geriledi",
+ "under": "Haftalık ağırlıklı ortalama TL faizleri, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "21 Ağustos haftası",
+   "28 Ağustos haftası"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "İhalelerin başladığı hafta kredi ve mevduat faizleri birlikte geriledi",
+   "punkter": [
+    {
+     "x": "Ticari kredi",
+     "y": 49.77,
+     "y2": 47.26
+    },
+    {
+     "x": "Ticari mevduat",
+     "y": 46.66,
+     "y2": 44.83
+    },
+    {
+     "x": "Tasarruf mevduatı",
+     "y": 46.92,
+     "y2": 45.2
+    }
+   ]
+  }
+ ]
+}
