@@ -1,0 +1,61 @@
+{
+ "tittel": "Yüksek borçlu ülkelerde kısa vadeli borçlanmanın payı arttı",
+ "under": "Brüt borçlanmadaki pay, üçüncü çeyrek, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "ECB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "Yüksek, kısa",
+     "y": 47.99254502482323
+    },
+    {
+     "x": "Yüksek, uzun",
+     "y": 25.934523068626188
+    },
+    {
+     "x": "Düşük, kısa",
+     "y": 39.49487792207273
+    },
+    {
+     "x": "Düşük, uzun",
+     "y": 35.61738807028008
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "2026",
+   "punkter": [
+    {
+     "x": "Yüksek, kısa",
+     "y": 51.68941669514774
+    },
+    {
+     "x": "Yüksek, uzun",
+     "y": 23.622167270111632
+    },
+    {
+     "x": "Düşük, kısa",
+     "y": 41.17689923298578
+    },
+    {
+     "x": "Düşük, uzun",
+     "y": 26.873137328108204
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Yüksek, kısa"
+  ]
+ }
+}

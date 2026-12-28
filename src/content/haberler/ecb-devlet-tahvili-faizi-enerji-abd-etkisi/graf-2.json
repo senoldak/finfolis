@@ -1,0 +1,66 @@
+{
+ "tittel": "Enerji enflasyonu eksiden artıya geçti",
+ "under": "Euro bölgesinde yıllık enerji enflasyonu, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Eurostat"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Enerji enflasyonu",
+   "punkter": [
+    {
+     "x": "Oca 2026",
+     "y": -4
+    },
+    {
+     "x": "Şub 2026",
+     "y": -3.1
+    },
+    {
+     "x": "Mar 2026",
+     "y": 5.1
+    },
+    {
+     "x": "Nis 2026",
+     "y": 10.8
+    },
+    {
+     "x": "May 2026",
+     "y": 10.8
+    },
+    {
+     "x": "Haz 2026",
+     "y": 8.5
+    },
+    {
+     "x": "Tem 2026",
+     "y": 10.3
+    },
+    {
+     "x": "Ağu 2026",
+     "y": 14.3
+    },
+    {
+     "x": "Eyl 2026",
+     "y": 19
+    },
+    {
+     "x": "Eki 2026",
+     "y": 21
+    },
+    {
+     "x": "Kas 2026",
+     "y": 17.9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Eki 2026"
+  ]
+ }
+}
