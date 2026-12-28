@@ -1,0 +1,34 @@
+{
+ "tittel": "Para piyasası fonlarındaki azalışın en büyük bölümü yurt içi tüzel kişilerden geldi",
+ "under": "Para piyasası ve benzeri fonlardaki azalışın yatırımcı grubuna dağılımı, ağustos sonundan kasım başına, milyar TL",
+ "enhet": "milyar TL",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "tre",
+ "serier": [
+  {
+   "navn": "Azalış",
+   "punkter": [
+    {
+     "x": "Yurt içi tüzel",
+     "y": 569
+    },
+    {
+     "x": "Yurt içi gerçek",
+     "y": 295
+    },
+    {
+     "x": "Yurt dışı tüzel",
+     "y": 212
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Yurt içi tüzel"
+  ]
+ }
+}

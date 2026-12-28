@@ -1,0 +1,34 @@
+{
+ "tittel": "Gerilemenin büyük bölümü ihalelerin ilk haftasından sonra geldi",
+ "under": "Yeni açılan TL mevduatın ortalama faizindeki değişim, puan",
+ "enhet": "Yeni açılan TL mevduatın ortalama faizindeki değişim, puan",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "İlk hafta",
+   "Sonraki haftalar"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Gerilemenin büyük bölümü ihalelerin ilk haftasından sonra geldi",
+   "punkter": [
+    {
+     "x": "Tasarruf",
+     "y": -1.72,
+     "y2": -2.69
+    },
+    {
+     "x": "Ticari",
+     "y": -1.83,
+     "y2": -3.36
+    }
+   ]
+  }
+ ]
+}

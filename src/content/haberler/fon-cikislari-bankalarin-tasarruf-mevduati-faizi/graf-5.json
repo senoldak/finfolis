@@ -1,0 +1,53 @@
+{
+ "tittel": "Aralıkta ticari mevduat faizi tasarruf faizinin üzerine çıktı",
+ "under": "Ortalama fonlama maliyeti ve yeni açılan TL mevduat faizi, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "13 Kas",
+   "punkter": [
+    {
+     "x": "Fonlama maliyeti",
+     "y": 36
+    },
+    {
+     "x": "Tasarruf faizi",
+     "y": 42.51
+    },
+    {
+     "x": "Ticari faiz",
+     "y": 41.47
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "18 Ara",
+   "punkter": [
+    {
+     "x": "Fonlama maliyeti",
+     "y": 39
+    },
+    {
+     "x": "Tasarruf faizi",
+     "y": 44.02
+    },
+    {
+     "x": "Ticari faiz",
+     "y": 44.57
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Ticari faiz"
+  ]
+ }
+}
