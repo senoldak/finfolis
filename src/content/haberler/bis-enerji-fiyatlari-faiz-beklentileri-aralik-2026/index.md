@@ -42,7 +42,7 @@ Rapor bu ayrımı, tüketici fiyatlarını ölçen sepetlere akaryakıt ve doğa
 
 BIS'e göre büyük gelişmiş ekonomilerde enflasyon hızlandı ve 2027 yılı tahminleri yukarı çekildi, ama revizyonun büyüklüğü ülkeden ülkeye belirgin biçimde değişti. Merkez bankalarının kendi projeksiyonları bu farkı gösteriyor.
 
-Euro bölgesi için Eurosystem uzmanlarının hazırladığı, ECB'nin Aralık 2026'da yayımladığı projeksiyonda 2027 yılı enflasyon tahmini %3,1 ile eylüldeki tahminin 0,6 puan üzerinde. ABD Merkez Bankası (Fed) yetkililerinin aynı yıl için medyan, yani ortadaki tahmini ise eylülden aralığa %2,3'ten %2,4'e çıktı. İki kurum farklı fiyat endeksleri kullanıyor, ECB yıl ortalamasını, Fed ise dördüncü çeyrekten dördüncü çeyreğe değişimi tahmin ediyor; bu yüzden düzeyler karşılaştırılamaz, revizyonların büyüklüğü da yalnız kabaca karşılaştırılabilir.
+Euro bölgesi için Eurosystem uzmanlarının hazırladığı, ECB'nin Aralık 2026'da yayımladığı projeksiyonda 2027 yılı enflasyon tahmini %3,1 ile eylüldeki tahminin 0,6 puan üzerinde. ABD Merkez Bankası (Fed) yetkililerinin aynı yıl için medyan, yani ortadaki tahmini ise eylülden aralığa %2,3'ten %2,4'e çıktı. İki kurum farklı fiyat endeksleri kullanıyor, ECB yıl ortalamasını, Fed ise dördüncü çeyrekten dördüncü çeyreğe değişimi tahmin ediyor; bu yüzden düzeyler karşılaştırılamaz, revizyonların büyüklüğü de yalnız kabaca karşılaştırılabilir.
 
 ECB'nin yayımladığı projeksiyondaki enerji varsayımları, BIS'in petrol ile gaz arasında yaptığı ayrımla örtüşüyor. Doğal gaz fiyatı için 2027 yılı varsayımı eylüle göre %56,6, Brent varsayımı yalnız %6,4 yükseltildi.
 

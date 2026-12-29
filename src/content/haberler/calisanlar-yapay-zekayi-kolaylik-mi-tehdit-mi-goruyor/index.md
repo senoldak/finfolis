@@ -129,6 +129,7 @@ Meslek bilgisi serbest metin yanıtlardan bir büyük dil modeliyle çıkarılm�
 ## Kaynaklar
 
 - [BIS Üç Aylık Değerlendirmesi, Aralık 2026](https://www.bis.org/publications/qr-202612.pdf)
+- [BIS, hane anketi makalesinin grafik verileri](https://www.bis.org/publications/qrdec26-art-defioreetal-graphunderlyingdata.xlsx)
 - [Eurostat, bireylerin üretken yapay zekâ kullanımı](https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table?lang=en)
 - [ECB, yapay zekâ ve euro bölgesi ekonomisi konuşması, 23 Mart 2026](https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp260323_1~1e06784a89.en.html)
 - [ECB Blog, yapay zekâ, işler ve fiyatlar, 27 Kasım 2026](https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html)

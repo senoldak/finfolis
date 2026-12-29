@@ -77,7 +77,7 @@ Biri yüksek, öteki düşük borçlu iki büyük euro bölgesi ülkesi yan yana
 
 Yaz sonuna kadar iki seri küçük inişlerle birlikte yükseldi ve aradaki fark sınırlı kaldı. Ekimde ise yönler ayrıldı: Fransa'da aylık ortalama %4,44'ten %4,89'a çıkarken Almanya'da faiz %3,47'den %3,42'ye geriledi. Kasımda ikisi de düştü; Fransa %4,81, Almanya %3,29 düzeyindeydi.
 
-Rapor bu dönemi ülkeye özgü gelişmelerle anlatıyor: Eylül sonundan itibaren ülke içindeki belirsizlik, Fransa'da süregelen mali kaygılara eklendi ve uzun vadeli devlet tahvili faizlerini yıllardır görülmeyen düzeylere taşıdı. Alman tahvilleriyle fark da sert biçimde açıldı, sonra kısmen daraldı.
+Rapor bu dönemi ülkeye özgü gelişmelerle anlatıyor: Eylül sonundan itibaren ülke içindeki belirsizlik, Fransa'da süregelen mali kaygılara eklendi ve uzun vadeli devlet tahvili faizlerini yıllardır görülmeyen düzeylere taşıdı. Alman tahvilleriyle fark da sert biçimde açıldı, sonra kısmen daraldı. Bu kısmi daralma ECB'nin aylık ortalamalarında görünmüyor: fark ekimde 1,47 puan, kasımda 1,52 puandı.
 
 Fransa örneği, borç oranının neden tek başına yeterli bir ölçü olmadığını da gösteriyor. Net borcu daha yüksek olan İtalya'da faiz Kasım 2026'da ortalama %4,50 ile Fransa'nın altındaydı. Faiz düzeyi borç sırasını izlemiyor; BIS'in Fransa anlatımında da mali kaygıların yanına ülke içindeki belirsizlik ekleniyor.
 
