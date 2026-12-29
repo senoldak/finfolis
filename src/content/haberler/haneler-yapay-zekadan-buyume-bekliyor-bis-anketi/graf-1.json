@@ -1,0 +1,87 @@
+{
+ "tittel": "Büyümede artış, istihdamda azalış yanıtları ağır basıyor",
+ "under": "Yapay zekânın etkisine ilişkin yanıtların dağılımı, yanıtlayanların payı, anket ekonomileri, 2026",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Bank for International Settlements"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Büyüme",
+   "punkter": [
+    {
+     "x": "Güçlü azaltır",
+     "y": 2.20326707974571
+    },
+    {
+     "x": "Azaltır",
+     "y": 10.6590488452563
+    },
+    {
+     "x": "Etkisi olmaz",
+     "y": 26.11893457793514
+    },
+    {
+     "x": "Artırır",
+     "y": 49.22829323247767
+    },
+    {
+     "x": "Güçlü artırır",
+     "y": 11.79045626458518
+    }
+   ]
+  },
+  {
+   "navn": "İstihdam",
+   "punkter": [
+    {
+     "x": "Güçlü azaltır",
+     "y": 10.54960972076929
+    },
+    {
+     "x": "Azaltır",
+     "y": 39.4125694053271
+    },
+    {
+     "x": "Etkisi olmaz",
+     "y": 18.79134143397441
+    },
+    {
+     "x": "Artırır",
+     "y": 23.66621067031464
+    },
+    {
+     "x": "Güçlü artırır",
+     "y": 7.580268769614549
+    }
+   ]
+  },
+  {
+   "navn": "Enflasyon",
+   "punkter": [
+    {
+     "x": "Güçlü azaltır",
+     "y": 2.591132212118774
+    },
+    {
+     "x": "Azaltır",
+     "y": 13.64448378530619
+    },
+    {
+     "x": "Etkisi olmaz",
+     "y": 44.76703951074274
+    },
+    {
+     "x": "Artırır",
+     "y": 31.67618894342963
+    },
+    {
+     "x": "Güçlü artırır",
+     "y": 7.321155548402672
+    }
+   ]
+  }
+ ]
+}

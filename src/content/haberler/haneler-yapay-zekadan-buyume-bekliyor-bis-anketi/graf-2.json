@@ -1,0 +1,34 @@
+{
+ "tittel": "Denge yalnız istihdamda azalış bekleyenlerden yana",
+ "under": "Artış bekleyenlerin payı eksi azalış bekleyenlerin payı, puan, 2026",
+ "enhet": "Artış bekleyenlerin payı eksi azalış bekleyenlerin payı, puan, 2026",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Bank for International Settlements"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Net fark",
+   "punkter": [
+    {
+     "x": "Büyüme",
+     "y": 48.2
+    },
+    {
+     "x": "İstihdam",
+     "y": -18.7
+    },
+    {
+     "x": "Enflasyon",
+     "y": 22.8
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "İstihdam"
+  ]
+ }
+}

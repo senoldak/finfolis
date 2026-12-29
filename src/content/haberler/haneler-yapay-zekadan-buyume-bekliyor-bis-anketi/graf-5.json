@@ -1,0 +1,38 @@
+{
+ "tittel": "Yapay zekâdan artış bekleyenler kişisel beklentilerinde de daha iyimser",
+ "under": "Net pay (artar diyenler eksi azalır diyenler), puan, 2026; gruplar yapay zekânın büyümeye (gelir) ya da istihdama (işsizlik) etkisine verilen yanıta göre",
+ "enhet": "Net pay (artar diyenler eksi azalır diyenler), puan, 2026; gruplar yapay zekânın büyümeye (gelir) ya da istihdama (işsizlik) etkisine verilen yanıta göre",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Bank for International Settlements"
+ },
+ "form": "gruppert",
+ "serier": [
+  {
+   "navn": "Gelirim artacak",
+   "punkter": [
+    {
+     "x": "Azaltır",
+     "y": 15.01528502067974
+    },
+    {
+     "x": "Artırır",
+     "y": 36.77505630630631
+    }
+   ]
+  },
+  {
+   "navn": "İşsizlik artacak",
+   "punkter": [
+    {
+     "x": "Azaltır",
+     "y": 35.00267094017094
+    },
+    {
+     "x": "Artırır",
+     "y": 26.37072084608961
+    }
+   ]
+  }
+ ]
+}

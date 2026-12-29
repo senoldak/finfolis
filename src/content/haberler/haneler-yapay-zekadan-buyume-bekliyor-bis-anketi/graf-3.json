@@ -1,0 +1,50 @@
+{
+ "tittel": "Büyüme ve fiyat beklentisinde ülke grupları farklı sıralanıyor",
+ "under": "Grupların medyan ülke skoru (ABD ve Çin için ülke skoru); artı değer artış beklentisi, 2026. Diğer gelişen grubunda Türkiye de var; Gelişen Asya, Çin dışındaki ekonomiler",
+ "enhet": "Grupların medyan ülke skoru (ABD ve Çin için ülke skoru); artı değer artış beklentisi, 2026. Diğer gelişen grubunda Türkiye de var; Gelişen Asya, Çin dışındaki ekonomiler",
+ "desimaler": 3,
+ "kilde": {
+  "navn": "Bank for International Settlements"
+ },
+ "form": "kuler",
+ "serier": [
+  {
+   "navn": "Büyüme",
+   "punkter": [
+    {
+     "x": "ABD",
+     "y": 0.258
+    },
+    {
+     "x": "Euro bölgesi",
+     "y": 0.1745
+    },
+    {
+     "x": "Gelişmiş Asya",
+     "y": 0.377
+    },
+    {
+     "x": "Diğer gelişmiş",
+     "y": 0.29
+    },
+    {
+     "x": "Çin",
+     "y": 0.373
+    },
+    {
+     "x": "Gelişen Asya",
+     "y": 0.3905
+    },
+    {
+     "x": "Diğer gelişen",
+     "y": 0.2545
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Gelişmiş Asya"
+  ]
+ }
+}
