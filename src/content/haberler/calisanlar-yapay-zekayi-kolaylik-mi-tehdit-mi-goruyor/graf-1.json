@@ -1,0 +1,53 @@
+{
+ "tittel": "Kolaylık beklentisine katılım, tehdit görüşüne katılımdan yaygın",
+ "under": "BIS hane anketi, iki ayrı ifadeye verilen yanıtların payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Bank for International Settlements (BIS)"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Kolaylık",
+   "punkter": [
+    {
+     "x": "Katılmıyor",
+     "y": 13.4
+    },
+    {
+     "x": "Kararsız",
+     "y": 20.81199297169988
+    },
+    {
+     "x": "Katılıyor",
+     "y": 65.8
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Tehdit",
+   "punkter": [
+    {
+     "x": "Katılmıyor",
+     "y": 43.8
+    },
+    {
+     "x": "Kararsız",
+     "y": 24.99345769935325
+    },
+    {
+     "x": "Katılıyor",
+     "y": 31.2
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Katılıyor"
+  ]
+ }
+}

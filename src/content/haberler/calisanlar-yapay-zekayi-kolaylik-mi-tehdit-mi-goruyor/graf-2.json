@@ -1,0 +1,70 @@
+{
+ "tittel": "Medyan üstü gelirde kolaylık puanı yüksek, tehdit puanı düşük",
+ "under": "Öteki özellikler sabitken katılma puanı farkı",
+ "enhet": "Öteki özellikler sabitken katılma puanı farkı",
+ "desimaler": 4,
+ "kilde": {
+  "navn": "Bank for International Settlements (BIS)"
+ },
+ "form": "gruppert",
+ "serier": [
+  {
+   "navn": "Kolaylık",
+   "punkter": [
+    {
+     "x": "Lise sonrası eğitim",
+     "y": 0.227300334340861
+    },
+    {
+     "x": "Medyan üstü gelir",
+     "y": 0.120907255544419
+    },
+    {
+     "x": "Ev sahipliği",
+     "y": 0.0654066934956035
+    },
+    {
+     "x": "Finansal okuryazarlık",
+     "y": -0.021502393777593
+    },
+    {
+     "x": "Kadınlar",
+     "y": -0.0674254402148609
+    },
+    {
+     "x": "Elli yaş üstü",
+     "y": -0.17909205812964
+    }
+   ]
+  },
+  {
+   "navn": "Tehdit",
+   "punkter": [
+    {
+     "x": "Lise sonrası eğitim",
+     "y": 0.0714176732619394
+    },
+    {
+     "x": "Medyan üstü gelir",
+     "y": -0.147902582988585
+    },
+    {
+     "x": "Ev sahipliği",
+     "y": 0.0360815217997205
+    },
+    {
+     "x": "Finansal okuryazarlık",
+     "y": -0.130022223796626
+    },
+    {
+     "x": "Kadınlar",
+     "y": 0.0357407677499176
+    },
+    {
+     "x": "Elli yaş üstü",
+     "y": -0.163120251009386
+    }
+   ]
+  }
+ ]
+}

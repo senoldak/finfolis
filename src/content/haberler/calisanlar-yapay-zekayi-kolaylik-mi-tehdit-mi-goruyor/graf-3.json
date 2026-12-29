@@ -1,0 +1,103 @@
+{
+ "tittel": "Finans ve sigortada tehdit puanı öteki sektörlerin üzerinde",
+ "under": "Sektörlerin karşılaştırma grubuna göre katılma puanı farkı; yatayda kolaylık, dikeyde tehdit",
+ "enhet": "Sektörlerin karşılaştırma grubuna göre katılma puanı farkı; yatayda kolaylık, dikeyde tehdit",
+ "desimaler": 4,
+ "kilde": {
+  "navn": "Bank for International Settlements (BIS)"
+ },
+ "form": "spredning",
+ "serier": [
+  {
+   "navn": "Finans ve sigortada tehdit puanı öteki sektörlerin üzerinde",
+   "punkter": [
+    {
+     "x": 0.287417684882479,
+     "y": 0.180879903376739,
+     "navn": "Bilgi ve iletişim"
+    },
+    {
+     "x": 0.244080392935215,
+     "y": 0.315064020902841,
+     "navn": "Finans ve sigorta"
+    },
+    {
+     "x": 0.195877549074052,
+     "y": 0.112358704230518,
+     "navn": "İmalat"
+    },
+    {
+     "x": 0.165901284123606,
+     "y": 0.0165546352586267,
+     "navn": "İnşaat ve gayrimenkul"
+    },
+    {
+     "x": 0.1621822179806,
+     "y": 0.131204762729567,
+     "navn": "Mesleki hizmetler"
+    },
+    {
+     "x": 0.146322017746297,
+     "y": 0.0354546965710536,
+     "navn": "Kamu ve idare"
+    },
+    {
+     "x": 0.144736800925839,
+     "y": 0.0932265353166299,
+     "navn": "Ticaret"
+    },
+    {
+     "x": 0.141491903937502,
+     "y": 0.0818720669338614,
+     "navn": "Ulaştırma ve lojistik"
+    },
+    {
+     "x": 0.114041257649097,
+     "y": 0.131248238523559,
+     "navn": "Birincil sektörler"
+    },
+    {
+     "x": 0.0800820522125688,
+     "y": -0.0300030389744667,
+     "navn": "Eğitim"
+    },
+    {
+     "x": 0.0548129682923734,
+     "y": -0.00894316535242261,
+     "navn": "Konaklama"
+    },
+    {
+     "x": -0.00288743004450256,
+     "y": -0.132693678230127,
+     "navn": "Sağlık ve sosyal hizmet"
+    },
+    {
+     "x": -0.0433289474986649,
+     "y": 0.101102769401316,
+     "navn": "Sanat ve eğlence"
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "akser": [
+   {
+    "navn": "Kolaylık puanı",
+    "desimaler": 4,
+    "prosent": false
+   },
+   {
+    "navn": "Tehdit puanı",
+    "desimaler": 4,
+    "prosent": false
+   }
+  ],
+  "fremhev": [
+   "Finans ve sigorta",
+   "Bilgi ve iletişim",
+   "Eğitim",
+   "Sağlık ve sosyal hizmet",
+   "Sanat ve eğlence"
+  ]
+ }
+}

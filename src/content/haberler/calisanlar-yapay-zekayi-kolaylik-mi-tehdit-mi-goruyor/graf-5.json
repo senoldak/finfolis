@@ -1,0 +1,43 @@
+{
+ "tittel": "Türkiye'de iş amaçlı kullanım arttı, AB ortalamasının altında kaldı",
+ "under": "Son üç ayda üretken yapay zekâyı iş için kullanan çalışanların payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Eurostat"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Türkiye",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 10.53
+    },
+    {
+     "x": "2026",
+     "y": 23.73
+    }
+   ]
+  },
+  {
+   "navn": "AB",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 21.8
+    },
+    {
+     "x": "2026",
+     "y": 32.69
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Türkiye"
+  ]
+ }
+}

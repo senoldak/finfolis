@@ -1,0 +1,58 @@
+{
+ "tittel": "Büro çalışanlarında tehdit puanı yöneticilerdekinden yüksek",
+ "under": "Kol gücü ve genel işlerde çalışanlara göre tehdit ifadesine katılma puanı farkı",
+ "enhet": "Kol gücü ve genel işlerde çalışanlara göre tehdit ifadesine katılma puanı farkı",
+ "desimaler": 4,
+ "kilde": {
+  "navn": "Bank for International Settlements (BIS)"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Tehdit puanı farkı",
+   "punkter": [
+    {
+     "x": "Yöneticiler",
+     "y": 0.05537230020133403
+    },
+    {
+     "x": "Profesyonel meslekler",
+     "y": 0.06889886361643155
+    },
+    {
+     "x": "Sınıflanmamış işler",
+     "y": 0.2256058986705593
+    },
+    {
+     "x": "Teknisyenler",
+     "y": 0.02507817222428776
+    },
+    {
+     "x": "Büro çalışanları",
+     "y": 0.2231362355874221
+    },
+    {
+     "x": "Nitelikli tarım işçileri",
+     "y": 0.01571924567248072
+    },
+    {
+     "x": "Hizmet ve satış",
+     "y": 0.04420202495522553
+    },
+    {
+     "x": "Makine operatörleri",
+     "y": 0.09176259610995131
+    },
+    {
+     "x": "Zanaatkârlar",
+     "y": -0.16748504515731
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Büro çalışanları"
+  ]
+ }
+}
