@@ -1,0 +1,34 @@
+{
+ "tittel": "Faiz beklentisi euro bölgesinde çok daha az yükseldi",
+ "under": "Gelecek yılın sonu için beklenen politika faizinde eylül başından kasım sonuna yaklaşık artış, baz puan",
+ "enhet": "Gelecek yılın sonu için beklenen politika faizinde eylül başından kasım sonuna yaklaşık artış, baz puan",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "BIS"
+ },
+ "form": "sylinder",
+ "serier": [
+  {
+   "navn": "Beklenti artışı",
+   "punkter": [
+    {
+     "x": "ABD",
+     "y": 30
+    },
+    {
+     "x": "Euro bölgesi",
+     "y": 8
+    },
+    {
+     "x": "Birleşik Krallık",
+     "y": 35
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Euro bölgesi"
+  ]
+ }
+}

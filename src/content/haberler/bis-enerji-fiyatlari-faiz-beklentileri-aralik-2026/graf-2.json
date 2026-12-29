@@ -1,0 +1,30 @@
+{
+ "tittel": "ECB doğal gaz varsayımını petrolünkinden çok daha fazla yükseltti",
+ "under": "Gelecek yılın fiyat varsayımında eylül projeksiyonuna göre değişim, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "ECB"
+ },
+ "form": "etikettsoyle",
+ "serier": [
+  {
+   "navn": "Varsayım değişimi",
+   "punkter": [
+    {
+     "x": "Doğal gaz",
+     "y": 56.6
+    },
+    {
+     "x": "Brent petrol",
+     "y": 6.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Doğal gaz"
+  ]
+ }
+}

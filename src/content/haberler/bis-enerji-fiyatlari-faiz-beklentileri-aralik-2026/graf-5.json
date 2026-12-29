@@ -1,0 +1,53 @@
+{
+ "tittel": "Fed yetkililerinin faiz tahminleri aralıkta yukarı kaydı",
+ "under": "Gelecek yıl sonu için politika faizi tahmini, Fed projeksiyonları, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Federal Reserve"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Eyl 2026",
+   "punkter": [
+    {
+     "x": "En düşük",
+     "y": 3.1
+    },
+    {
+     "x": "Medyan",
+     "y": 4.1
+    },
+    {
+     "x": "En yüksek",
+     "y": 4.4
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Ara 2026",
+   "punkter": [
+    {
+     "x": "En düşük",
+     "y": 3.6
+    },
+    {
+     "x": "Medyan",
+     "y": 4.6
+    },
+    {
+     "x": "En yüksek",
+     "y": 4.9
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Medyan"
+  ]
+ }
+}

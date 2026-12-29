@@ -1,0 +1,76 @@
+{
+ "tittel": "Brent sonbaharda ilkbahar tepesini aştı, kasımda geriledi",
+ "under": "Aylık ortalama, varil başına dolar; gölgeli aylar BIS raporunun incelediği sonbahar dönemi",
+ "enhet": "Aylık ortalama, varil başına dolar; gölgeli aylar BIS raporunun incelediği sonbahar dönemi",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "EIA (FRED)"
+ },
+ "form": "vindu",
+ "serier": [
+  {
+   "navn": "Brent",
+   "punkter": [
+    {
+     "x": "Kas 2025",
+     "y": 63.8
+    },
+    {
+     "x": "Ara 2025",
+     "y": 62.54
+    },
+    {
+     "x": "Oca 2026",
+     "y": 66.6
+    },
+    {
+     "x": "Şub 2026",
+     "y": 70.89
+    },
+    {
+     "x": "Mar 2026",
+     "y": 103.13
+    },
+    {
+     "x": "Nis 2026",
+     "y": 117.29
+    },
+    {
+     "x": "May 2026",
+     "y": 107.14
+    },
+    {
+     "x": "Haz 2026",
+     "y": 85.4
+    },
+    {
+     "x": "Tem 2026",
+     "y": 83.76
+    },
+    {
+     "x": "Ağu 2026",
+     "y": 91.08
+    },
+    {
+     "x": "Eyl 2026",
+     "y": 114.16
+    },
+    {
+     "x": "Eki 2026",
+     "y": 123.93
+    },
+    {
+     "x": "Kas 2026",
+     "y": 95.66
+    }
+   ]
+  }
+ ],
+ "merknader": [
+  {
+   "type": "periode",
+   "fra": "Eyl 2026",
+   "til": "Kas 2026"
+  }
+ ]
+}

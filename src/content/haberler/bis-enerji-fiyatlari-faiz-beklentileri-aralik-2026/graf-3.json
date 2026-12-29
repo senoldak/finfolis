@@ -1,0 +1,43 @@
+{
+ "tittel": "ABD'de enerji artışı yavaşlarken genel enflasyon hızlandı",
+ "under": "Tüketici fiyatlarında yıllık değişim, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "BLS (FRED)"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Genel enflasyon",
+   "punkter": [
+    {
+     "x": "Ağu 2026",
+     "y": 3.4
+    },
+    {
+     "x": "Kas 2026",
+     "y": 3.7
+    }
+   ]
+  },
+  {
+   "navn": "Enerji",
+   "punkter": [
+    {
+     "x": "Ağu 2026",
+     "y": 16.3
+    },
+    {
+     "x": "Kas 2026",
+     "y": 13.9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Genel enflasyon"
+  ]
+ }
+}
