@@ -1,0 +1,43 @@
+{
+ "tittel": "IMF iki ülke grubunda da brüt borç oranının yükseleceğini öngörüyor",
+ "under": "Brüt kamu borcunun GSYH'ye oranı, yüzde; son yıl IMF tahmini",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "IMF"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Gelişmiş ekonomiler",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 108
+    },
+    {
+     "x": "2031",
+     "y": 115
+    }
+   ]
+  },
+  {
+   "navn": "Yükselen ve gelişmekte",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 74
+    },
+    {
+     "x": "2031",
+     "y": 84
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Gelişmiş ekonomiler"
+  ]
+ }
+}

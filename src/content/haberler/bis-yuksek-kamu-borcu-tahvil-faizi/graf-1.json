@@ -1,0 +1,55 @@
+{
+ "tittel": "İtalya, Fransa, Belçika ve İspanya'nın net borç oranı daha yüksek",
+ "under": "Net kamu borcunun GSYH'ye oranı, 2026, IMF tahmini, yüzde",
+ "enhet": "prosent",
+ "desimaler": 3,
+ "kilde": {
+  "navn": "IMF"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Net borç",
+   "punkter": [
+    {
+     "x": "İtalya",
+     "y": 128.4657119457
+    },
+    {
+     "x": "Fransa",
+     "y": 111.28111557571
+    },
+    {
+     "x": "Belçika",
+     "y": 95.513297240898
+    },
+    {
+     "x": "İspanya",
+     "y": 82.070247383556
+    },
+    {
+     "x": "Almanya",
+     "y": 49.620654266724
+    },
+    {
+     "x": "Hollanda",
+     "y": 37.423919543725
+    },
+    {
+     "x": "İsveç",
+     "y": 13.756285253717
+    },
+    {
+     "x": "Lüksemburg",
+     "y": -0.018675155538626
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Fransa"
+  ]
+ }
+}

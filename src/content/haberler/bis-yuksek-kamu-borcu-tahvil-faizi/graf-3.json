@@ -1,0 +1,49 @@
+{
+ "tittel": "Faiz artışının sıralaması borç sıralamasını birebir izlemiyor",
+ "under": "On yıllık faiz değişimi, Aralık 2025–Kasım 2026, puan; ülkeler net borç sırasında",
+ "enhet": "On yıllık faiz değişimi, Aralık 2025–Kasım 2026, puan; ülkeler net borç sırasında",
+ "desimaler": 3,
+ "kilde": {
+  "navn": "ECB"
+ },
+ "form": "piksel",
+ "serier": [
+  {
+   "navn": "Faiz değişimi",
+   "punkter": [
+    {
+     "x": "İtalya",
+     "y": 0.945
+    },
+    {
+     "x": "Fransa",
+     "y": 1.25
+    },
+    {
+     "x": "Belçika",
+     "y": 1.02
+    },
+    {
+     "x": "İspanya",
+     "y": 0.617
+    },
+    {
+     "x": "Almanya",
+     "y": 0.48
+    },
+    {
+     "x": "Hollanda",
+     "y": 0.424
+    },
+    {
+     "x": "İsveç",
+     "y": 0.21
+    },
+    {
+     "x": "Lüksemburg",
+     "y": 0.443
+    }
+   ]
+  }
+ ]
+}

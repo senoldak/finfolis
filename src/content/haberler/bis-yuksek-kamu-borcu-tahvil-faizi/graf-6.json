@@ -1,0 +1,32 @@
+{
+ "tittel": "Türkiye'nin net borç oranı gelişmiş ekonomilerin çok altında",
+ "under": "Net kamu borcunun GSYH'ye oranı, 2026, IMF tahmini, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "IMF"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Türkiye",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Türkiye",
+     "y": 18.324455454182
+    }
+   ]
+  },
+  {
+   "navn": "Karşılaştırma",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "Gelişmiş ekonomiler",
+     "y": 79.051530422418
+    }
+   ]
+  }
+ ]
+}

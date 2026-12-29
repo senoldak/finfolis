@@ -1,0 +1,31 @@
+{
+ "tittel": "Borcu yüksek ülkelerde faiz ortalamada daha çok arttı",
+ "under": "On yıllık faiz artışının basit ortalaması, Aralık 2025–Kasım 2026, puan, her boncuk 0,1",
+ "enhet": "",
+ "desimaler": 3,
+ "kilde": {
+  "navn": "ECB"
+ },
+ "form": "kuler",
+ "serier": [
+  {
+   "navn": "Ortalama artış",
+   "punkter": [
+    {
+     "x": "Borcu düşük dörtlü",
+     "y": 0.389
+    },
+    {
+     "x": "Borcu yüksek dörtlü",
+     "y": 0.958
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "prikk": 0.1,
+  "fremhev": [
+   "Borcu yüksek dörtlü"
+  ]
+ }
+}
