@@ -1,7 +1,7 @@
 ---
 // Yazar sayfası ("portre bandı"): üstte fotoğraf, ad ve künye; altında dört sitenin imzalı yazılarını gösteren gün ızgarası
 // (her gün 2x2 kutu, her site kendi renginde); sonra finfolis'in imzalı yazıları ay ay iki sütunlu dizin.
-// Künye sahibinin onayladığı metindir (YAZAR.kunye); biyografi uydurulmaz. Satır içi stil yok (CSP style-src 'self').
+// Künye sahibinin onayladığı metindir (HAKKINDA); biyografi uydurulmaz. Satır içi stil yok (CSP style-src 'self').
 import Base from '../../layouts/Base.astro';
 import { jsonLdMetni } from '../../lib/json-ld.mjs';
 import { YAZAR, yazarUrl, kisiYazariMi } from '../../lib/yazar.mjs';
@@ -9,6 +9,7 @@ import { getNews, newsUrl } from '../../lib/news';
 import { formatDate } from '../../lib/site';
 import { ORG_ID, SITE_URL, WEBSITE_ID } from '../../lib/seo';
 import { kunyeParcalari } from '../../lib/kunye.mjs';
+import { HAKKINDA } from '../../lib/hakkinda.mjs';
 import { turEtiketi } from '../../lib/yazi-bilgisi.mjs';
 import { aarsRutenett } from '../../lib/aktivitet.mjs';
 import yazarAktivite from '../../data/yazar-aktivite.json';
@@ -135,9 +136,16 @@ const jsonLd = {
         <h1 class="yz-ad" id="yz-ad">{YAZAR.ad}</h1>
         <p class="yz-rol">{YAZAR.rol}</p>
         <div class="yz-bio">
-          {YAZAR.kunye.map((p, i) => (
-            <p class={i === 0 ? 'yz-giris' : undefined}>{kunyeParcalari(p).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
+          {HAKKINDA.bolumler.map((b, i) => (
+            <>
+              <h2>{b.baslik}</h2>
+              {b.paragraflar.map((p, j) => (
+                <p class={i === 0 && j === 0 ? 'yz-giris' : undefined}>{kunyeParcalari(p).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
+              ))}
+            </>
           ))}
+          <p><strong>{HAKKINDA.kapanis}</strong></p>
+          <p>{HAKKINDA.imza}</p>
         </div>
         <a class="yz-eposta" href={`mailto:${EPOSTA}`}>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -284,6 +292,16 @@ const jsonLd = {
     line-height: 1.4;
     color: var(--toprak-text);
     margin: 0 0 24px;
+  }
+  .yz-bio h2 {
+    margin: 36px 0 14px;
+    font-family: var(--sans);
+    font-weight: 700;
+    font-size: clamp(1.375rem, 2.2vw, 1.75rem);
+    line-height: 1.2;
+  }
+  .yz-bio h2:first-child {
+    margin-top: 0;
   }
   .yz-bio p {
     font-size: 1.0625rem;
