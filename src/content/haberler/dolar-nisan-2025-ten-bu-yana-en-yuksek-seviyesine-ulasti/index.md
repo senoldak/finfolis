@@ -13,7 +13,7 @@ rakamlar:
   - etiket: "Euro/Dolar"
     deger: "1,10093"
   - etiket: "Bitcoin"
-    deger: "64.110"
+    deger: "64.110 dolar"
   - etiket: "Faiz Artış İhtimali"
     deger: "%93,4"
 sirada:

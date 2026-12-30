@@ -13,9 +13,9 @@ rakamlar:
   - etiket: "BSE Sensex"
     deger: "73.852,90"
   - etiket: "Union Bank Kar"
-    deger: "5.537"
+    deger: "55,37 milyar rupi"
   - etiket: "Bitcoin"
-    deger: "83.000"
+    deger: "83.000 dolar"
 why_matters: "Küresel tahvil getirilerindeki hareketlilik ve şirketlerin çeyrek dönem sonuçları, piyasalardaki risk iştahını ve borçlanma maliyetlerini doğrudan etkiliyor."
 key_points:
   - "Nifty 50 endeksi yüzde 1,11 düşüşle 22.888,95 puandan kapandı."

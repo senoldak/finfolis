@@ -9,9 +9,9 @@ kaynaklar: []
 kaynakIzi: "v1.5XK1ujZ7f+YpXhPS.MKgydWyB2jmqLVP4WJbt4swHApARl9sFke+PHAocdp5ByPmKB+AmSJR08Zc2W8rfFKOtAvzEPLTsc7NJ66akv6tH1GK3VM93ljUzNJ0vixqPV93J8cgD7YKzzuPtjOi2HUEu0MlWxdoqv4wgqliceEbSS4y+FW4="
 rakamlar:
   - etiket: "Brent petrol (varil)"
-    deger: "89,49"
+    deger: "89,49 dolar"
   - etiket: "WTI ham petrol (varil)"
-    deger: "81,09"
+    deger: "81,09 dolar"
   - etiket: "ABD stratejik rezerv (varil)"
     deger: "267,1 milyon"
   - etiket: "Çin günlük ithalat (varil)"

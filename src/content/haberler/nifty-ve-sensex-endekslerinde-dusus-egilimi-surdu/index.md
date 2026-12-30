@@ -14,8 +14,6 @@ rakamlar:
     deger: "73.246,03"
   - etiket: "Bank Nifty"
     deger: "54.267,40"
-  - etiket: "Ham Petrol"
-    deger: "9.705,00"
 why_matters: "Ham petrol fiyatlarındaki dalgalanmalar ve teknoloji sektöründeki satış baskısı, yatırımcıların risk iştahını etkileyerek borsa endekslerinde yön arayışına neden oluyor."
 cover: kapak.png
 coverAlt: "Asya · Nifty ve Sensex endekslerinde düşüş eğilimi sürdü"
