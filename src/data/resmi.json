@@ -3049,28 +3049,23 @@
     "satirlar": [
       {
         "yil": 2024,
-        "ay": 10,
-        "oran": 8.7
-      },
-      {
-        "yil": 2024,
         "ay": 11,
-        "oran": 8.4
+        "oran": 8.3
       },
       {
         "yil": 2024,
         "ay": 12,
-        "oran": 8.6
-      },
-      {
-        "yil": 2025,
-        "ay": 1,
         "oran": 8.5
       },
       {
         "yil": 2025,
+        "ay": 1,
+        "oran": 8.4
+      },
+      {
+        "yil": 2025,
         "ay": 2,
-        "oran": 8.2
+        "oran": 8.1
       },
       {
         "yil": 2025,
@@ -3080,7 +3075,7 @@
       {
         "yil": 2025,
         "ay": 4,
-        "oran": 8.7
+        "oran": 8.6
       },
       {
         "yil": 2025,
@@ -3100,32 +3095,32 @@
       {
         "yil": 2025,
         "ay": 8,
-        "oran": 8.6
+        "oran": 8.7
       },
       {
         "yil": 2025,
         "ay": 9,
-        "oran": 8.5
-      },
-      {
-        "yil": 2025,
-        "ay": 10,
-        "oran": 8.4
-      },
-      {
-        "yil": 2025,
-        "ay": 11,
         "oran": 8.6
       },
       {
         "yil": 2025,
+        "ay": 10,
+        "oran": 8.5
+      },
+      {
+        "yil": 2025,
+        "ay": 11,
+        "oran": 8.5
+      },
+      {
+        "yil": 2025,
         "ay": 12,
-        "oran": 7.8
+        "oran": 7.7
       },
       {
         "yil": 2026,
         "ay": 1,
-        "oran": 8.1
+        "oran": 8
       },
       {
         "yil": 2026,
@@ -3145,7 +3140,7 @@
       {
         "yil": 2026,
         "ay": 5,
-        "oran": 8.1
+        "oran": 8.2
       },
       {
         "yil": 2026,
@@ -3160,20 +3155,25 @@
       {
         "yil": 2026,
         "ay": 8,
-        "oran": 7.8
+        "oran": 7.9
       },
       {
         "yil": 2026,
         "ay": 9,
-        "oran": 8.4
+        "oran": 8.5
       },
       {
         "yil": 2026,
         "ay": 10,
-        "oran": 8.3
+        "oran": 8.4
+      },
+      {
+        "yil": 2026,
+        "ay": 11,
+        "oran": 9.3
       }
     ],
-    "alinma": "2026-12-17T10:38:48.438Z"
+    "alinma": "2026-12-30T08:02:08.693Z"
   },
   "rezerv": {
     "tarih": "2026-12-28",
@@ -57388,6 +57388,12 @@
         "ay": 10,
         "aylik": 1.07174341,
         "yillik": 34.39910842
+      },
+      {
+        "yil": 2026,
+        "ay": 11,
+        "aylik": -0.17529764,
+        "yillik": 35.11302113
       }
     ],
     "tarim": [
@@ -58600,7 +58606,7 @@
         "aylik": 3.63680378
       }
     ],
-    "alinma": "2026-12-22T10:05:38.008Z"
+    "alinma": "2026-12-30T08:02:08.693Z"
   },
   "insaatIzin": {
     "kaynak": {
@@ -157787,7 +157793,7 @@
         "binek": 39624,
         "kamyonet": 29475,
         "kamyon": 3620,
-        "cekici": null,
+        "cekici": 0,
         "otobus": 551,
         "midibus": 542,
         "minibus": 2502,
@@ -158220,8 +158226,8 @@
         "kamyonet": 48092,
         "kamyon": 3358,
         "cekici": 0,
-        "otobus": 621,
-        "midibus": 970,
+        "otobus": 620,
+        "midibus": 971,
         "minibus": 2341,
         "traktor": 2610
       },
@@ -158232,8 +158238,8 @@
         "kamyonet": 52552,
         "kamyon": 3274,
         "cekici": 0,
-        "otobus": 812,
-        "midibus": 1055,
+        "otobus": 807,
+        "midibus": 1060,
         "minibus": 2276,
         "traktor": 2677
       },
@@ -158268,8 +158274,8 @@
         "kamyonet": 15965,
         "kamyon": 3423,
         "cekici": 0,
-        "otobus": 530,
-        "midibus": 730,
+        "otobus": 520,
+        "midibus": 740,
         "minibus": 1285,
         "traktor": 783
       },
@@ -158280,8 +158286,8 @@
         "kamyonet": 36122,
         "kamyon": 3388,
         "cekici": 0,
-        "otobus": 558,
-        "midibus": 826,
+        "otobus": 546,
+        "midibus": 838,
         "minibus": 1670,
         "traktor": 2048
       },
@@ -158316,8 +158322,8 @@
         "kamyonet": 13278,
         "kamyon": 2436,
         "cekici": 0,
-        "otobus": 615,
-        "midibus": 767,
+        "otobus": 607,
+        "midibus": 775,
         "minibus": 886,
         "traktor": 836
       },
@@ -159105,8 +159111,8 @@
         "yil": 2014,
         "ay": 6,
         "binek": 67013,
-        "kamyonet": 34087,
-        "kamyon": 2965,
+        "kamyonet": 34352,
+        "kamyon": 2700,
         "cekici": 0,
         "otobus": 534,
         "midibus": 496,
@@ -159117,8 +159123,8 @@
         "yil": 2014,
         "ay": 7,
         "binek": 61151,
-        "kamyonet": 30554,
-        "kamyon": 2468,
+        "kamyonet": 30727,
+        "kamyon": 2295,
         "cekici": 0,
         "otobus": 548,
         "midibus": 268,
@@ -159129,8 +159135,8 @@
         "yil": 2014,
         "ay": 8,
         "binek": 37330,
-        "kamyonet": 14698,
-        "kamyon": 2183,
+        "kamyonet": 14942,
+        "kamyon": 1939,
         "cekici": 0,
         "otobus": 534,
         "midibus": 472,
@@ -159141,8 +159147,8 @@
         "yil": 2014,
         "ay": 9,
         "binek": 72120,
-        "kamyonet": 36265,
-        "kamyon": 3504,
+        "kamyonet": 36589,
+        "kamyon": 3180,
         "cekici": 0,
         "otobus": 446,
         "midibus": 290,
@@ -159153,8 +159159,8 @@
         "yil": 2014,
         "ay": 10,
         "binek": 62001,
-        "kamyonet": 32052,
-        "kamyon": 2764,
+        "kamyonet": 32363,
+        "kamyon": 2453,
         "cekici": 0,
         "otobus": 435,
         "midibus": 394,
@@ -159165,8 +159171,8 @@
         "yil": 2014,
         "ay": 11,
         "binek": 69466,
-        "kamyonet": 35921,
-        "kamyon": 2995,
+        "kamyonet": 36276,
+        "kamyon": 2640,
         "cekici": 0,
         "otobus": 582,
         "midibus": 272,
@@ -159177,8 +159183,8 @@
         "yil": 2014,
         "ay": 12,
         "binek": 70480,
-        "kamyonet": 41540,
-        "kamyon": 3480,
+        "kamyonet": 41890,
+        "kamyon": 3130,
         "cekici": 0,
         "otobus": 533,
         "midibus": 468,
@@ -159476,7 +159482,7 @@
       {
         "yil": 2017,
         "ay": 1,
-        "binek": 93683,
+        "binek": 93682,
         "kamyonet": 28948,
         "kamyon": 924,
         "cekici": 0,
@@ -159488,7 +159494,7 @@
       {
         "yil": 2017,
         "ay": 2,
-        "binek": 97129,
+        "binek": 97128,
         "kamyonet": 34823,
         "kamyon": 1678,
         "cekici": 0,
@@ -159500,7 +159506,7 @@
       {
         "yil": 2017,
         "ay": 3,
-        "binek": 109443,
+        "binek": 109442,
         "kamyonet": 40214,
         "kamyon": 2122,
         "cekici": 0,
@@ -159516,7 +159522,7 @@
         "kamyonet": 39911,
         "kamyon": 1614,
         "cekici": 0,
-        "otobus": 771,
+        "otobus": 781,
         "midibus": 235,
         "minibus": 4650,
         "traktor": 4062
@@ -159524,7 +159530,7 @@
       {
         "yil": 2017,
         "ay": 5,
-        "binek": 104653,
+        "binek": 104652,
         "kamyonet": 42058,
         "kamyon": 1822,
         "cekici": 0,
@@ -159536,9 +159542,9 @@
       {
         "yil": 2017,
         "ay": 6,
-        "binek": 94839,
+        "binek": 94838,
         "kamyonet": 38198,
-        "kamyon": 2005,
+        "kamyon": 2004,
         "cekici": 0,
         "otobus": 720,
         "midibus": 185,
@@ -159548,7 +159554,7 @@
       {
         "yil": 2017,
         "ay": 7,
-        "binek": 97985,
+        "binek": 98009,
         "kamyonet": 43087,
         "kamyon": 1539,
         "cekici": 0,
@@ -159560,11 +159566,11 @@
       {
         "yil": 2017,
         "ay": 8,
-        "binek": 50453,
+        "binek": 50452,
         "kamyonet": 16668,
-        "kamyon": 1068,
+        "kamyon": 1072,
         "cekici": 0,
-        "otobus": 580,
+        "otobus": 572,
         "midibus": 317,
         "minibus": 2377,
         "traktor": 3853
@@ -159584,11 +159590,11 @@
       {
         "yil": 2017,
         "ay": 10,
-        "binek": 102404,
+        "binek": 102365,
         "kamyonet": 44596,
         "kamyon": 2460,
         "cekici": 0,
-        "otobus": 594,
+        "otobus": 591,
         "midibus": 393,
         "minibus": 5856,
         "traktor": 5182
@@ -159600,7 +159606,7 @@
         "kamyonet": 47732,
         "kamyon": 3011,
         "cekici": 0,
-        "otobus": 589,
+        "otobus": 588,
         "midibus": 497,
         "minibus": 5144,
         "traktor": 5280
@@ -159608,7 +159614,7 @@
       {
         "yil": 2017,
         "ay": 12,
-        "binek": 72993,
+        "binek": 95060,
         "kamyonet": 48696,
         "kamyon": 2701,
         "cekici": 0,
@@ -159632,9 +159638,9 @@
       {
         "yil": 2018,
         "ay": 2,
-        "binek": 94113,
+        "binek": 94117,
         "kamyonet": 39738,
-        "kamyon": 2553,
+        "kamyon": 2561,
         "cekici": 0,
         "otobus": 657,
         "midibus": 349,
@@ -159656,7 +159662,7 @@
       {
         "yil": 2018,
         "ay": 4,
-        "binek": 90789,
+        "binek": 90805,
         "kamyonet": 38848,
         "kamyon": 2502,
         "cekici": 0,
@@ -159668,7 +159674,7 @@
       {
         "yil": 2018,
         "ay": 5,
-        "binek": 95677,
+        "binek": 95680,
         "kamyonet": 43690,
         "kamyon": 2577,
         "cekici": 0,
@@ -159768,8 +159774,8 @@
         "kamyonet": 31118,
         "kamyon": 1394,
         "cekici": 0,
-        "otobus": 762,
-        "midibus": 138,
+        "otobus": 749,
+        "midibus": 134,
         "minibus": 5062,
         "traktor": 1061
       },
@@ -159777,12 +159783,12 @@
         "yil": 2019,
         "ay": 2,
         "binek": 80077,
-        "kamyonet": 31525,
+        "kamyonet": 31524,
         "kamyon": 1690,
         "cekici": 0,
         "otobus": 677,
         "midibus": 135,
-        "minibus": 5369,
+        "minibus": 5370,
         "traktor": 1635
       },
       {
@@ -159817,7 +159823,7 @@
         "kamyon": 1411,
         "cekici": 0,
         "otobus": 902,
-        "midibus": 252,
+        "midibus": 248,
         "minibus": 3880,
         "traktor": 2046
       },
@@ -159841,7 +159847,7 @@
         "kamyon": 2347,
         "cekici": 0,
         "otobus": 881,
-        "midibus": 252,
+        "midibus": 251,
         "minibus": 6635,
         "traktor": 2042
       },
@@ -159853,8 +159859,8 @@
         "kamyon": 1756,
         "cekici": 0,
         "otobus": 464,
-        "midibus": 169,
-        "minibus": 2577,
+        "midibus": 170,
+        "minibus": 2537,
         "traktor": 1198
       },
       {
@@ -159889,7 +159895,7 @@
         "kamyon": 1341,
         "cekici": 0,
         "otobus": 869,
-        "midibus": 253,
+        "midibus": 237,
         "minibus": 5622,
         "traktor": 2768
       },
@@ -159920,7 +159926,7 @@
       {
         "yil": 2020,
         "ay": 2,
-        "binek": 87589,
+        "binek": 87710,
         "kamyonet": 32255,
         "kamyon": 1748,
         "cekici": 0,
@@ -159932,7 +159938,7 @@
       {
         "yil": 2020,
         "ay": 3,
-        "binek": 72093,
+        "binek": 72102,
         "kamyonet": 24370,
         "kamyon": 2176,
         "cekici": 0,
@@ -159960,7 +159966,7 @@
         "kamyonet": 14768,
         "kamyon": 1137,
         "cekici": 0,
-        "otobus": 522,
+        "otobus": 524,
         "midibus": 126,
         "minibus": 3328,
         "traktor": 1900
@@ -159970,7 +159976,7 @@
         "ay": 6,
         "binek": 74264,
         "kamyonet": 22160,
-        "kamyon": 1649,
+        "kamyon": 1749,
         "cekici": 0,
         "otobus": 904,
         "midibus": 184,
@@ -159996,7 +160002,7 @@
         "kamyonet": 24252,
         "kamyon": 2113,
         "cekici": 0,
-        "otobus": 459,
+        "otobus": 460,
         "midibus": 143,
         "minibus": 3163,
         "traktor": 2968
@@ -160088,7 +160094,7 @@
       {
         "yil": 2021,
         "ay": 4,
-        "binek": 76334,
+        "binek": 74727,
         "kamyonet": 23324,
         "kamyon": 3431,
         "cekici": 0,
@@ -160103,9 +160109,9 @@
         "binek": 66976,
         "kamyonet": 12718,
         "kamyon": 2529,
-        "cekici": null,
+        "cekici": 0,
         "otobus": 472,
-        "midibus": 139,
+        "midibus": 141,
         "minibus": 26,
         "traktor": 4400
       },
@@ -160113,7 +160119,7 @@
         "yil": 2021,
         "ay": 6,
         "binek": 62441,
-        "kamyonet": 37661,
+        "kamyonet": 37677,
         "kamyon": 2871,
         "cekici": 0,
         "otobus": 612,
@@ -160124,8 +160130,8 @@
       {
         "yil": 2021,
         "ay": 7,
-        "binek": 33529,
-        "kamyonet": 25508,
+        "binek": 36213,
+        "kamyonet": 25573,
         "kamyon": 2080,
         "cekici": 0,
         "otobus": 505,
@@ -160137,35 +160143,35 @@
         "yil": 2021,
         "ay": 8,
         "binek": 59539,
-        "kamyonet": 38719,
-        "kamyon": 2343,
+        "kamyonet": 38791,
+        "kamyon": 2341,
         "cekici": 0,
-        "otobus": 450,
-        "midibus": 264,
-        "minibus": 5433,
+        "otobus": 449,
+        "midibus": 265,
+        "minibus": 5439,
         "traktor": 3041
       },
       {
         "yil": 2021,
         "ay": 9,
         "binek": 59335,
-        "kamyonet": 39591,
+        "kamyonet": 39567,
         "kamyon": 2244,
         "cekici": 0,
-        "otobus": 345,
-        "midibus": 285,
-        "minibus": 5229,
+        "otobus": 341,
+        "midibus": 276,
+        "minibus": 5225,
         "traktor": 4919
       },
       {
         "yil": 2021,
         "ay": 10,
-        "binek": 64637,
+        "binek": 64183,
         "kamyonet": 34289,
-        "kamyon": 4190,
+        "kamyon": 4189,
         "cekici": 0,
-        "otobus": 527,
-        "midibus": 220,
+        "otobus": 528,
+        "midibus": 219,
         "minibus": 4215,
         "traktor": 4610
       },
@@ -160174,11 +160180,11 @@
         "ay": 11,
         "binek": 70974,
         "kamyonet": 34093,
-        "kamyon": 5640,
+        "kamyon": 5752,
         "cekici": 0,
-        "otobus": 562,
-        "midibus": 132,
-        "minibus": 3677,
+        "otobus": 616,
+        "midibus": 202,
+        "minibus": 3667,
         "traktor": 5056
       },
       {
@@ -160200,7 +160206,7 @@
         "kamyonet": 35038,
         "kamyon": 2625,
         "cekici": 0,
-        "otobus": 243,
+        "otobus": 246,
         "midibus": 138,
         "minibus": 4698,
         "traktor": 3594
@@ -160209,10 +160215,10 @@
         "yil": 2022,
         "ay": 2,
         "binek": 61544,
-        "kamyonet": 36296,
+        "kamyonet": 36295,
         "kamyon": 2924,
         "cekici": 0,
-        "otobus": 363,
+        "otobus": 366,
         "midibus": 210,
         "minibus": 4307,
         "traktor": 4314
@@ -160222,11 +160228,11 @@
         "ay": 3,
         "binek": 57041,
         "kamyonet": 38008,
-        "kamyon": 5946,
+        "kamyon": 5952,
         "cekici": 0,
-        "otobus": 712,
+        "otobus": 710,
         "midibus": 268,
-        "minibus": 4600,
+        "minibus": 4586,
         "traktor": 4768
       },
       {
@@ -160234,7 +160240,7 @@
         "ay": 4,
         "binek": 62837,
         "kamyonet": 35697,
-        "kamyon": 3797,
+        "kamyon": 3810,
         "cekici": 0,
         "otobus": 483,
         "midibus": 234,
@@ -160281,8 +160287,8 @@
         "yil": 2022,
         "ay": 8,
         "binek": 62560,
-        "kamyonet": 22822,
-        "kamyon": 3012,
+        "kamyonet": 22846,
+        "kamyon": 2988,
         "cekici": 0,
         "otobus": 863,
         "midibus": 295,
@@ -160341,24 +160347,24 @@
         "yil": 2023,
         "ay": 1,
         "binek": 70723,
-        "kamyonet": 32089,
-        "kamyon": 3987,
+        "kamyonet": 32100,
+        "kamyon": 3966,
         "cekici": 0,
         "otobus": 445,
         "midibus": 256,
-        "minibus": 4337,
+        "minibus": 4347,
         "traktor": 4893
       },
       {
         "yil": 2023,
         "ay": 2,
         "binek": 63751,
-        "kamyonet": 38378,
-        "kamyon": 3994,
+        "kamyonet": 38410,
+        "kamyon": 3938,
         "cekici": 0,
-        "otobus": 649,
+        "otobus": 651,
         "midibus": 303,
-        "minibus": 4884,
+        "minibus": 4908,
         "traktor": 5042
       },
       {
@@ -160389,10 +160395,10 @@
         "yil": 2023,
         "ay": 5,
         "binek": 90739,
-        "kamyonet": 34653,
+        "kamyonet": 34654,
         "kamyon": 5157,
         "cekici": 0,
-        "otobus": 957,
+        "otobus": 956,
         "midibus": 422,
         "minibus": 5084,
         "traktor": 5143
@@ -160401,7 +160407,7 @@
         "yil": 2023,
         "ay": 6,
         "binek": 75974,
-        "kamyonet": 32829,
+        "kamyonet": 32830,
         "kamyon": 4392,
         "cekici": 0,
         "otobus": 824,
@@ -160413,7 +160419,7 @@
         "yil": 2023,
         "ay": 7,
         "binek": 88214,
-        "kamyonet": 36708,
+        "kamyonet": 36707,
         "kamyon": 4236,
         "cekici": 0,
         "otobus": 884,
@@ -160426,7 +160432,7 @@
         "ay": 8,
         "binek": 49300,
         "kamyonet": 15254,
-        "kamyon": 3765,
+        "kamyon": 3766,
         "cekici": 0,
         "otobus": 945,
         "midibus": 446,
@@ -160448,7 +160454,7 @@
       {
         "yil": 2023,
         "ay": 10,
-        "binek": 91511,
+        "binek": 91512,
         "kamyonet": 35151,
         "kamyon": 4868,
         "cekici": 0,
@@ -160486,7 +160492,7 @@
         "ay": 1,
         "binek": 67059,
         "kamyonet": 33507,
-        "kamyon": 3660,
+        "kamyon": 3642,
         "cekici": 0,
         "otobus": 909,
         "midibus": 418,
@@ -160498,7 +160504,7 @@
         "ay": 2,
         "binek": 83955,
         "kamyonet": 38689,
-        "kamyon": 5588,
+        "kamyon": 4186,
         "cekici": 0,
         "otobus": 1123,
         "midibus": 484,
@@ -160522,7 +160528,7 @@
         "ay": 4,
         "binek": 61835,
         "kamyonet": 28630,
-        "kamyon": 2561,
+        "kamyon": 2563,
         "cekici": 0,
         "otobus": 748,
         "midibus": 361,
@@ -160557,19 +160563,19 @@
         "yil": 2024,
         "ay": 7,
         "binek": 81434,
-        "kamyonet": 25603,
+        "kamyonet": 25602,
         "kamyon": 2818,
         "cekici": 0,
         "otobus": 535,
-        "midibus": 330,
-        "minibus": 5849,
+        "midibus": 332,
+        "minibus": 5888,
         "traktor": 3576
       },
       {
         "yil": 2024,
         "ay": 8,
         "binek": 29398,
-        "kamyonet": 16917,
+        "kamyonet": 16918,
         "kamyon": 1919,
         "cekici": 0,
         "otobus": 562,
@@ -160582,7 +160588,7 @@
         "ay": 9,
         "binek": 85573,
         "kamyonet": 26802,
-        "kamyon": 3070,
+        "kamyon": 3069,
         "cekici": 0,
         "otobus": 681,
         "midibus": 327,
@@ -160593,19 +160599,19 @@
         "yil": 2024,
         "ay": 10,
         "binek": 85155,
-        "kamyonet": 25205,
+        "kamyonet": 25305,
         "kamyon": 2840,
         "cekici": 0,
         "otobus": 800,
         "midibus": 429,
-        "minibus": 7541,
+        "minibus": 7514,
         "traktor": 3702
       },
       {
         "yil": 2024,
         "ay": 11,
         "binek": 80058,
-        "kamyonet": 26276,
+        "kamyonet": 27943,
         "kamyon": 2619,
         "cekici": 0,
         "otobus": 859,
@@ -160776,9 +160782,9 @@
         "kamyonet": 32335,
         "kamyon": 2187,
         "cekici": 0,
-        "otobus": 993,
-        "midibus": 381,
-        "minibus": 7847,
+        "otobus": 1006,
+        "midibus": 382,
+        "minibus": 7856,
         "traktor": 1617
       },
       {
@@ -160790,19 +160796,19 @@
         "cekici": 0,
         "otobus": 1008,
         "midibus": 514,
-        "minibus": 8356,
+        "minibus": 8360,
         "traktor": 1802
       },
       {
         "yil": 2026,
         "ay": 3,
         "binek": 60541,
-        "kamyonet": 35621,
+        "kamyonet": 34932,
         "kamyon": 3172,
         "cekici": 0,
         "otobus": 1145,
         "midibus": 516,
-        "minibus": 5577,
+        "minibus": 6266,
         "traktor": 1741
       },
       {
@@ -160813,7 +160819,7 @@
         "kamyon": 3360,
         "cekici": 0,
         "otobus": 1099,
-        "midibus": 482,
+        "midibus": 481,
         "minibus": 8651,
         "traktor": 1938
       },
@@ -160824,7 +160830,7 @@
         "kamyonet": 29214,
         "kamyon": 2390,
         "cekici": 0,
-        "otobus": 845,
+        "otobus": 846,
         "midibus": 332,
         "minibus": 6418,
         "traktor": 1299
@@ -160833,22 +160839,22 @@
         "yil": 2026,
         "ay": 6,
         "binek": 67113,
-        "kamyonet": 41354,
-        "kamyon": 3653,
+        "kamyonet": 41356,
+        "kamyon": 3654,
         "cekici": 0,
         "otobus": 1165,
-        "midibus": 546,
+        "midibus": 547,
         "minibus": 10848,
         "traktor": 1817
       },
       {
         "yil": 2026,
         "ay": 7,
-        "binek": 56187,
+        "binek": 56186,
         "kamyonet": 36713,
         "kamyon": 2071,
         "cekici": 0,
-        "otobus": 1085,
+        "otobus": 1082,
         "midibus": 399,
         "minibus": 7362,
         "traktor": 1908
@@ -160858,7 +160864,7 @@
         "ay": 8,
         "binek": 33503,
         "kamyonet": 30269,
-        "kamyon": 2929,
+        "kamyon": 2931,
         "cekici": 0,
         "otobus": 853,
         "midibus": 314,
@@ -160902,7 +160908,7 @@
         "traktor": 1981
       }
     ],
-    "alinma": "2026-12-29T13:59:51.622Z"
+    "alinma": "2026-12-30T08:02:08.693Z"
   },
   "disTicaretAyrinti": {
     "kaynak": {
