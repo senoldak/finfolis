@@ -13,6 +13,7 @@
     "astro": "astro",
     "test:bot": "node --test \"scripts/**/*.test.mjs\"",
     "test:site": "node --test \"src/lib/**/*.test.{mjs,ts}\"",
+    "tip": "astro check && tsc --noEmit -p .",
     "test": "node --test \"{scripts,src,worker}/**/*.test.{mjs,ts}\"",
     "veri:guncelle": "node scripts/tcmb-altin-kazanci.mjs && node scripts/tcmb-swap-orani.mjs && node scripts/tcmb-net-pozisyon-degisimi.mjs",
     "veri:swap": "node scripts/tcmb-swap-orani.mjs",
@@ -32,5 +33,16 @@
     "fontkitten": "^1.0.3",
     "sharp": "^0.35.6",
     "yaml": "^2.9.1"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    },
+    "domutils": "^4.1.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.3"
   }
 }
