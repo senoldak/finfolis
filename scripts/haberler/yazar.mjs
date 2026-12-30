@@ -137,6 +137,9 @@ export function grafikAyikla(g) {
     if (!etiket || !metin || deger === null || deger < 0) return null;
     satirlar.push({ etiket, metin, deger });
   }
+  // Simge sayısı yalnız rakamdan hesaplanır: "1,55 milyar" ile "450 milyon" aynı grafikte ölçeksiz kalır.
+  const buyukluk = (s) => s.metin.match(/\b(bin|milyon|milyar|trilyon)\b/i)?.[1].toLocaleLowerCase('tr-TR') ?? '';
+  if (new Set(satirlar.map(buyukluk)).size > 1) return null;
   const birim = birimSec(Math.max(...satirlar.map((s) => s.deger)));
   const birimAdi = mojibakeDuzelt(g.birimEtiket.trim());
   if (!birimAdi) return null;

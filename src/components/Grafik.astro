@@ -17,7 +17,8 @@ interface Props {
 }
 
 const { grafik, kaynak, tarih } = Astro.props;
-const ondalik = grafik.birim < 1 ? 1 : 0;
+// Birim 2,5 ya da 0,25 olabilir: lejant yuvarlanmadan yazılır.
+const ondalik = String(grafik.birim).split('.')[1]?.length ?? 0;
 ---
 
 <section class="haber-grafik" aria-labelledby="haber-grafik-baslik">

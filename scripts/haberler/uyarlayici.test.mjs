@@ -677,3 +677,10 @@ test('adayYuku ve adayiKur: veriSayfasi alanını taşır', () => {
   const kurulan = adayiKur(yuk, [{ ad: 'A' }]);
   assert.equal(kurulan.veriSayfasi, '/veri/yabanci-portfoy-akimlari/');
 });
+
+test('isle: geçici Gemini kesintisi deneme sayılmaz', async () => {
+  const k = await kur({ liste: [aday('a1', 'Kesinti haberi', 90)], bag: { yaz: async () => { throw hata('çok fazla deneme', { gecici: true }); } } });
+  const x = sonucu(await turla(k), 'a1');
+  assert.equal(x.durum, 'bekliyor');
+  assert.equal(x.sayilmaz, true);
+});

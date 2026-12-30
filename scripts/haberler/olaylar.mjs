@@ -192,6 +192,7 @@ ${ilgili.length ? ilgili.map((h) => `[${h.id}] ${String(h.ozet ?? '').slice(0, H
       r = await gemini({ sistem: puanIste ? SISTEM : SISTEM_GRUPLAMA, istem, sema: puanIste ? SEMA : SEMA_GRUPLAMA, dusunme: 'minimal' });
       if (!r) console.warn(`[olaylar] gruplama: Gemini boş yanıt verdi (${deneme}. deneme)`);
     } catch (e) {
+      if (e.konfig) throw e; // anahtar/model hatası: yapılandırma alarmı çağıranda verilir
       console.warn(`[olaylar] gruplama: Gemini hatası (${deneme}. deneme): ${e.message}`);
       r = null;
     }

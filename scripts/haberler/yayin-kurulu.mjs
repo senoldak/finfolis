@@ -343,13 +343,15 @@ export async function yayinKurulu(taslak, aday, { gemini = varsayilanGemini, enA
   const derleme = Array.isArray(aday.haberler);
   enAzKelime ??= derleme ? derlemeEnAz(aday.haberler.length) : aday.adaylar?.some((a) => a.veriHaberi) ? VERI_HABERI_EN_AZ : EN_AZ_KELIME;
   let yazi = seridiSuz(taslak, aday);
-  // düzeltme ve redaksiyon yalnızca baslik/spot/govde döndürür; şerit değişmeden taşınır
+  // Şerit (rakamlar, sırada, tablo, grafik) kaynağa karşı yalnız ilk taslakta denetlenir (seridiSuz). Uzatma ve düzeltme
+  // aynı şemayı kullandığı için yeni şerit döndürebilir: yalnız metni alınır, denetlenmiş şerit değişmeden taşınır.
   const serit = {
     ...(yazi.rakamlar ? { rakamlar: yazi.rakamlar } : {}),
     ...(yazi.sirada ? { sirada: yazi.sirada } : {}),
     ...(yazi.tablo ? { tablo: yazi.tablo } : {}),
     ...(yazi.grafik ? { grafik: yazi.grafik } : {}),
   };
+  const metniAl = ({ rakamlar, sirada, tablo, grafik, ...metin }) => ({ ...metin, ...serit });
   const kisa = (y) => kelimeSay(y.govde) < enAzKelime;
   let uzatmaOncesi = null; // logda uzatmanın gerçekten çalışıp çalışmadığı görünsün
   const kisaDur = () => ({
@@ -365,7 +367,7 @@ export async function yayinKurulu(taslak, aday, { gemini = varsayilanGemini, enA
   if (kisa(yazi)) {
     if (!derleme && !veriHaberi && kelimeSay(yazi.govde) < UZATMA_ESIGI) return kisaDur();
     uzatmaOncesi = kelimeSay(yazi.govde);
-    yazi ={ ...(await (derleme ? derlemeUzat : uzat)(yazi, aday, kelimeSay(yazi.govde), g)), ...serit };
+    yazi = metniAl(await (derleme ? derlemeUzat : uzat)(yazi, aday, kelimeSay(yazi.govde), g));
     if (kisa(yazi)) return kisaDur();
   }
   // Kontrol, sorun varsa düzeltme; en fazla 2 düzeltme turu, ardından son bir kontrol.
@@ -378,13 +380,13 @@ export async function yayinKurulu(taslak, aday, { gemini = varsayilanGemini, enA
     // Denetim çalışmadıysa (boş ya da bozuk yanıt) metin düzeltmeye gönderilmez; haber bu tur yayımlanmaz, sonraki turda yeniden denenir.
     if (karar.calismadi) return { dur: 'Yayın kurulu denetimi çalıştırılamadı; sonraki turda yeniden denenecek', bekle: true };
     if (tur >= 2) return { dur: `Yayın kurulu onaylamadı: ${karar.sorunlar.join('; ')}` };
-    yazi = { ...(await duzelt(yazi, aday, karar.sorunlar, g)), ...serit };
+    yazi = metniAl(await duzelt(yazi, aday, karar.sorunlar, g));
     // Düzeltme sorunlu cümleleri silerek derlemeyi alt sınırın altına indirebiliyor (18 Ekim: 8 haber, 135 kelime);
     // derleme bir kez daha kendi kaynaklarından genişletilir, sonra yine denetime girer.
     if (derleme && kisa(yazi) && !derlemeYenidenUzatildi) {
       derlemeYenidenUzatildi = true;
       uzatmaOncesi = kelimeSay(yazi.govde);
-      yazi = { ...(await derlemeUzat(yazi, aday, uzatmaOncesi, g)), ...serit };
+      yazi = metniAl(await derlemeUzat(yazi, aday, uzatmaOncesi, g));
     }
   }
 
@@ -403,7 +405,7 @@ export async function yayinKurulu(taslak, aday, { gemini = varsayilanGemini, enA
   ];
   const redakte = async (sorunMetni) => {
     const r = await dilRedaksiyonu(yazi, aday, { gemini, sorunMetni, isle, kontrol: dilKontrol, enAz: enAzKelime });
-    if (r.yazi) yazi = { ...r.yazi, ...serit };
+    if (r.yazi) yazi = metniAl(r.yazi);
     else not(`dil redaksiyonu atıldı: ${r.atildi}`);
   };
   yazi = isle(yazi);

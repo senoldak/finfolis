@@ -517,3 +517,11 @@ test('alfabeKontrol: Latin sözcüğe karışan yabancı alfabe harfi takılır,
   assert.equal(alfabeKontrol('Petrol fiyatları gerileді ve 13,4 milyار dolar oldu.').length, 1);
   assert.deepEqual(alfabeKontrol('Petrol fiyatları geriledi; α-sinüklein çalışması ve Москва adı geçti.'), []);
 });
+
+test('yayinKurulu: düzeltmenin getirdiği denetlenmemiş tablo, grafik ve şerit yayımlanmaz', async () => {
+  const uydurma = { tablo: { baslik: 'Uydurma', sutunlar: ['A', 'B'], satirlar: [['x', '99,91']] }, grafik: { baslik: 'U', satirlar: [] }, rakamlar: [{ etiket: 'x', deger: '99,91' }] };
+  const { gemini } = sahte({ duzelt: () => ({ ...iyi, ...uydurma }) });
+  const r = await yayinKurulu(kotu, aday, { enAzKelime: 0, gemini, log: () => {} });
+  assert.ok(r.yazi, r.dur);
+  for (const k of ['tablo', 'grafik', 'rakamlar', 'sirada']) assert.equal(r.yazi[k], undefined, k);
+});

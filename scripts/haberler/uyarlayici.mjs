@@ -403,7 +403,17 @@ export function uyarlayiciKur({ durum, simdi, ayar = {}, bag = {} }) {
     // Şablon yazılan adaylar (eşik olayları) Gemini'siz yazılır: gruplama çağrısına girmez, her biri kendi olayıdır.
     // Mükerrer denetimi yine çalışır: tekrarlariAyikla (72 saat) ve olayYaz içindeki mukerrerBul, ikisi de Gemini'siz.
     const sablonAdaylari = gelen.filter((a) => a.sablonYazi);
-    const { yeni: grupYeni, bilinen, grupHatasi } = await B.olaylar.olaylariGrupla(gelen.filter((a) => !a.sablonYazi), durum.olaylar, { gemini: B.gemini, onbellek: durum.olayOnbellek, surumEki: `esik${TERFI_ESIGI}/${RSS_TERFI_ESIGI}/${TERFI_ESIGI_KARAR}/karar2`, simdi, gomme: B.gommeAyari({ onbellekDosyasi: GOMME_ONBELLEGI }) });
+    let gruplama;
+    try {
+      gruplama = await B.olaylar.olaylariGrupla(gelen.filter((a) => !a.sablonYazi), durum.olaylar, { gemini: B.gemini, onbellek: durum.olayOnbellek, surumEki: `esik${TERFI_ESIGI}/${RSS_TERFI_ESIGI}/${TERFI_ESIGI_KARAR}/karar2`, simdi, gomme: B.gommeAyari({ onbellekDosyasi: GOMME_ONBELLEGI }) });
+    } catch (e) {
+      if (!e.konfig) throw e;
+      hatalar.push(`Gemini yapılandırma hatası: ${e.message}`);
+      console.error(`  ! yapılandırma hatası: ${e.message}`);
+      ozet.konfigHatasi = true;
+      return sonuclar;
+    }
+    const { yeni: grupYeni, bilinen, grupHatasi } = gruplama;
     if (grupHatasi) {
       // Gruplama yoksa mükerrer yayın riski: terfi ve bülten atlanır, adaylar görülmedi kalır.
       hatalar.push('olay gruplama başarısız; terfi ve bülten sonraki çalıştırmaya kaldı');
@@ -560,8 +570,8 @@ export function uyarlayiciKur({ durum, simdi, ayar = {}, bag = {} }) {
           dur = true;
           return;
         }
-        // Günlük kota bitti: haberin suçu değil, deneme sayılmaz; yayımlanmaz, sonraki turda yeniden denenir.
-        if (e.kota) {
+        // Günlük kota bitti ya da geçici Gemini kesintisi: haberin suçu değil, deneme sayılmaz; yayımlanmaz, sonraki turda yeniden denenir.
+        if (e.kota || e.gecici) {
           hatalar.push(`${o.id}: ${e.message}`);
           log(`  - ${o.id}: bekletildi (${e.message})`);
           bekliyorO(o, e.message, { sayilmaz: true });
@@ -784,12 +794,18 @@ export function uyarlayiciKur({ durum, simdi, ayar = {}, bag = {} }) {
           // Tavan dışı kalanlar da görüldü sayılır ve hafızaya girer: başka kaynaktan gelen kopyaları geri dönmesin.
           bultendekiler = bultenOlaylari.filter((o) => !bultenBekleyen.has(o.id) && !bultenElenen.has(o.id));
           bultenYedek.splice(0, bultenYedek.length, ...bultenYedek.filter((o) => bultenBekleyen.has(o.id))); // satır oldu, havuza dönmez (bekletilenler hariç)
+          // Tavanı aşan ya da madde denetiminden geçemeyen olay bültende satır olmadı: yayımlandı diye kaydedilmez.
+          const satirOlan = b.olaylar ? new Set(b.olaylar.map((o) => o.id)) : null;
           for (const o of bultendekiler) {
             const sariGerekce0 = (izleyici.sari ?? []).find((m) => m.olay.id === o.id)?.gerekce;
             const sariGerekce = kb?.karar === 'gec' ? kapiGerekcesi(sariGerekce0, kb) : sariGerekce0;
             for (const a of o.adaylar) if (!durum.gorulen[a.id]?.yazildi) durum.gorulen[a.id] = { zaman: iso, ...(sariGerekce ? { gerekce: sariGerekce } : {}) };
             // Bülten satırı olan her üye yazıldı sayılır (haberin kendi yazısı varsa onun sonucu kalır).
-            for (const a of o.adaylar) if (simdiki(a.id)?.durum !== 'yazildi') yazildiO({ adaylar: [a] }, slug, sariGerekce);
+            for (const a of o.adaylar) {
+              if (simdiki(a.id)?.durum === 'yazildi') continue;
+              if (!satirOlan || satirOlan.has(o.id)) yazildiO({ adaylar: [a] }, slug, sariGerekce);
+              else elendiO({ adaylar: [a] }, 'bülten tavanı ya da madde denetimi dışında kaldı');
+            }
             if (sariGerekce0) await motoraYaz(sariKayit(adayIdleri(o), slug, sariGerekce));
           }
           log(`  + bülten ${slug}`);

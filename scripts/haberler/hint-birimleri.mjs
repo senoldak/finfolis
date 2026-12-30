@@ -17,6 +17,8 @@ const BIRIMLER = [
 
 /** "1.234,56" (Türkçe) ya da "5.84.624" (Hint gruplaması) -> { tam: '123456', ondalik: 2 } */
 function sayiCoz(s) {
+  // "82.84 crore": tek nokta ve ardından 1-2 hane ondalıktır (Hint gruplaması son grupta üç hane ister).
+  if (/^\d+\.\d{1,2}$/.test(s)) s = s.replace('.', ',');
   const [tamKisim, kesir = ''] = s.split(',');
   const tam = tamKisim.replace(/\./g, '');
   if (!/^\d+$/.test(tam) || !/^\d*$/.test(kesir)) return null;
@@ -52,7 +54,7 @@ export function hintSayisi(sayi, birim) {
 }
 
 // Sayı: Türkçe ya da Hint gruplaması, ardından birim. "crore" büyük/küçük harf; "lak" yazım hatası da yakalanır.
-const DESEN = /(?<![\d.,])(\d{1,3}(?:\.\d{2,3})+(?:,\d+)?|\d+(?:,\d+)?)\s+(lakh?\s+crore|crore|lakh?)\b/gi;
+const DESEN = /(?<![\d.,])(\d{1,3}(?:\.\d{2,3})+(?:,\d+)?|\d+\.\d{1,2}|\d+(?:,\d+)?)\s+(lakh?\s+crore|crore|lakh?)\b/gi;
 
 /** Metindeki "sayı + Hint birimi" kalıplarını çevirir. -> { metin, sayi } */
 export function hintBirimleriniCevir(metin) {
