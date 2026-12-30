@@ -8,7 +8,7 @@ import { YAZAR, yazarUrl, kisiYazariMi } from '../../lib/yazar.mjs';
 import { getNews, newsUrl } from '../../lib/news';
 import { formatDate } from '../../lib/site';
 import { ORG_ID, SITE_URL, WEBSITE_ID } from '../../lib/seo';
-import { kunyeParcalari } from '../../lib/kunye.mjs';
+import { KISISEL_SAYFA, kunyeParcalari } from '../../lib/kunye.mjs';
 import { HAKKINDA } from '../../lib/hakkinda.mjs';
 import { turEtiketi } from '../../lib/yazi-bilgisi.mjs';
 import { aarsRutenett } from '../../lib/aktivitet.mjs';
@@ -109,6 +109,7 @@ const jsonLd = {
         jobTitle: YAZAR.unvan,
         description: YAZAR.aciklama,
         url: pageUrl,
+        sameAs: [KISISEL_SAYFA],
         email: EPOSTA,
         image: `${SITE_URL}${foto}`,
         worksFor: { '@id': ORG_ID },
@@ -135,12 +136,13 @@ const jsonLd = {
       <div class="yz-metin">
         <h1 class="yz-ad" id="yz-ad">{YAZAR.ad}</h1>
         <p class="yz-rol">{YAZAR.rol}</p>
+        <p class="yz-kisisel">{HAKKINDA.kisisel.etiket}: <a href={HAKKINDA.kisisel.adres} rel="me">ferden.dev</a></p>
         <div class="yz-bio">
           {HAKKINDA.bolumler.map((b, i) => (
             <>
               <h2>{b.baslik}</h2>
               {b.paragraflar.map((p, j) => (
-                <p class={i === 0 && j === 0 ? 'yz-giris' : undefined}>{kunyeParcalari(p).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
+                <p class={i === 0 && j === 0 ? 'yz-giris' : undefined}>{kunyeParcalari(p, HAKKINDA.kisisel.adres).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
               ))}
             </>
           ))}
@@ -293,6 +295,11 @@ const jsonLd = {
     color: var(--toprak-text);
     margin: 0 0 24px;
   }
+  .yz-kisisel {
+    margin: -10px 0 26px;
+    font-size: 1.0625rem;
+    line-height: 1.5;
+  }
   .yz-bio h2 {
     margin: 36px 0 14px;
     font-family: var(--sans);
@@ -315,12 +322,14 @@ const jsonLd = {
     line-height: 1.5;
     color: var(--ink);
   }
-  .yz-bio a {
+  .yz-bio a,
+  .yz-kisisel a {
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 0.18em;
   }
-  .yz-bio a:hover {
+  .yz-bio a:hover,
+  .yz-kisisel a:hover {
     color: var(--toprak-text);
   }
   .yz-eposta {

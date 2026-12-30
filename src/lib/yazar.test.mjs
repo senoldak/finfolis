@@ -16,6 +16,7 @@ test('yazarSemasi: Person düğümü, yayıncıya bağlı', () => {
   assert.equal(s.name, 'Şenol Dak');
   assert.equal(s.jobTitle, 'Gazeteci');
   assert.equal(s.url, 'https://finfolis.com/yazar/senol-dak/');
+  assert.deepEqual(s.sameAs, ['https://ferden.dev/']);
   assert.deepEqual(s.worksFor, { '@id': 'https://finfolis.com/#organization' });
 });
 

@@ -1,4 +1,5 @@
 import { aciklayiciMi, diziZinciriMi } from './yazi-turu.mjs';
+import { KISISEL_SAYFA } from './kunye.mjs';
 
 // Kısa tanıtım (sahibinin onayladığı metin): yazar sayfasının meta açıklaması ve JSON-LD. Sayfadaki uzun metin hakkinda.mjs'de.
 const ACIKLAMA =
@@ -40,7 +41,7 @@ export function yazarUrl(siteUrl) {
 // Haber sayfasındaki NewsArticle.author düğümü (yayıncı Organization olarak ayrı kalır).
 export function yazarSemasi(siteUrl, orgId) {
   const url = yazarUrl(siteUrl);
-  return { '@type': 'Person', '@id': `${url}#person`, name: YAZAR.ad, jobTitle: YAZAR.unvan, url, worksFor: { '@id': orgId } };
+  return { '@type': 'Person', '@id': `${url}#person`, name: YAZAR.ad, jobTitle: YAZAR.unvan, url, sameAs: [KISISEL_SAYFA], worksFor: { '@id': orgId } };
 }
 
 // Yazarlık: 'kisi' (Şenol Dak yazar), 'dizi' (zincirin dizi bölümü: yazar kuruluş, Şenol Dak yalnız editör), 'kurulus'.
