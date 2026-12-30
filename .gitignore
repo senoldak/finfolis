@@ -49,3 +49,5 @@ public/rasathane/
 .impeccable/
 # gömme önbelleği: Actions önbelleğinde durur (.github/workflows/haberler.yml)
 scripts/haberler/gomme-onbellek.json
+# prebuild çıktısı (scripts/yazar-aktivite.mjs)
+src/data/yazar-aktivite.yerel.json

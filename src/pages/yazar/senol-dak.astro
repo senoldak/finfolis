@@ -12,7 +12,7 @@ import { KISISEL_SAYFA, kunyeParcalari } from '../../lib/kunye.mjs';
 import { HAKKINDA } from '../../lib/hakkinda.mjs';
 import { turEtiketi } from '../../lib/yazi-bilgisi.mjs';
 import { aarsRutenett } from '../../lib/aktivitet.mjs';
-import yazarAktivite from '../../data/yazar-aktivite.json';
+import yazarAktivite from '../../lib/yazar-aktivite';
 
 const haberler = (await getNews({ indeksli: true })).filter((h) => kisiYazariMi(h.data));
 const pageUrl = yazarUrl(SITE_URL);
@@ -50,7 +50,7 @@ const SITELER = [
 ];
 // Bu sitenin yazıları içerikten; diğer üç site derlemede çekilen listeden (scripts/yazar-aktivite.mjs, prebuild).
 const kendi = haberler.map((h) => ({ site: 'finfolis', date: h.data.date.toISOString() }));
-const digerleri = Object.entries((yazarAktivite as { sider?: Record<string, string[]> }).sider ?? {})
+const digerleri = Object.entries(yazarAktivite.sider ?? {})
   .filter(([site]) => site !== 'finfolis')
   .flatMap(([site, tarihler]) => tarihler.map((date) => ({ site, date })))
   .filter((x) => new Date(x.date) <= new Date());
