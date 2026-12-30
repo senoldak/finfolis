@@ -34,13 +34,14 @@
 //
 // Kullanım: node scripts/haberler/resmi-veri.mjs [--yaz] [--gun 45]
 import { alarmKaydet, ozetle } from '../veri/alarm-kaydi.mjs';
-import { readFile, writeFile } from 'node:fs/promises';
+import { writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { hentMetin } from './lib.mjs';
 import { tcmbSonKarar, tufeSatirlari, TUFE_URL } from './piyasa-verisi.mjs';
 import { rezerviAl } from './tcmb-rezerv.mjs';
 import { piyasaFaizleriniAl } from './tcmb-piyasa-faizleri.mjs';
 import { mevduatiAl } from './tcmb-mevduat.mjs';
+import { arsivOku } from '../veri/arsiv-oku.mjs';
 import {
   kiraAl,
   kartAl,
@@ -508,10 +509,7 @@ export async function guncelle(
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
-  let eski;
-  try {
-    eski = JSON.parse(await readFile(DOSYA, 'utf8'));
-  } catch {}
+  const eski = await arsivOku(DOSYA, undefined);
   const gi = process.argv.indexOf('--gun');
   const gun = gi > 0 ? Number(process.argv[gi + 1]) || 14 : 14;
   const kayit = { denenen: 0, hatalar: [] };

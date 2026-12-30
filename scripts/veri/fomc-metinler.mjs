@@ -7,6 +7,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { hentMetin, sleep } from '../haberler/lib.mjs';
 import { FED_TAKVIM, takvimdenToplantilar, aciklamaAyristir, tutanakAyristir, cumleBol } from '../../src/lib/fomc-metin.mjs';
+import { arsivOku } from './arsiv-oku.mjs';
 
 const HEDEF = fileURLToPath(new URL('../../src/data/fomc-metinler.json', import.meta.url));
 const ILK_TARIH = '2023-01-01'; // Ocak 2023'ten önceki toplantılar kapsam dışı
@@ -14,11 +15,9 @@ const BEKLEME_MS = 1000;
 const KAYNAK = { ad: 'Federal Reserve FOMC toplantı takvimi', url: FED_TAKVIM };
 
 async function mevcutOku() {
-  try {
-    const j = JSON.parse(await readFile(HEDEF, 'utf-8'));
-    if (Array.isArray(j.belgeler)) return j;
-  } catch {}
-  return { alinma: null, kaynak: KAYNAK, atlanan: [], belgeler: [] };
+  const j = await arsivOku(HEDEF, { alinma: null, kaynak: KAYNAK, atlanan: [], belgeler: [] });
+  if (!Array.isArray(j.belgeler)) throw new Error(`${HEDEF}: belgeler dizisi yok; arşivin üstüne yazılmadı`);
+  return j;
 }
 
 export async function fomcMetinleriUret({ simdi = new Date(), indir = hentMetin, bekle = sleep, log = console.log } = {}) {

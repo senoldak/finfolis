@@ -27,7 +27,7 @@ async function fetchEvds(series, start = '01-01-2004', end = formatTarihEvds()) 
   const apiKey = evdsAnahtariAl();
   if (!apiKey) throw new Error('EVDS API anahtarı bulunamadı (~/.evds-mcp.json veya EVDS_API_KEY)');
   const url = `https://evds3.tcmb.gov.tr/igmevdsms-dis/series=${series}&startDate=${start}&endDate=${end}&type=json`;
-  const res = await fetch(url, { headers: { key: apiKey } });
+  const res = await fetch(url, { headers: { key: apiKey }, signal: AbortSignal.timeout(30_000) });
   if (!res.ok) throw new Error(`EVDS error ${res.status} for ${series}`);
   const data = await res.json();
   return data.items || [];
@@ -36,7 +36,7 @@ async function fetchEvds(series, start = '01-01-2004', end = formatTarihEvds()) 
 // 2. Fetch BIST 100 from Yahoo Finance
 async function fetchBist100() {
   const url = 'https://query1.finance.yahoo.com/v8/finance/chart/XU100.IS?range=25y&interval=1mo';
-  const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' } });
+  const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(30_000) });
   const data = await res.json();
   const quote = data.chart.result[0];
   const timestamps = quote.timestamp;

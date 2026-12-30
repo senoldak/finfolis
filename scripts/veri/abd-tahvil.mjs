@@ -10,7 +10,7 @@ const HEDEF_SVG = resolve(__dirname, '../../public/grafikler/turkiye-abd-tahvil-
 // 1. FRED CSV İndirici
 async function fredCsvCek(seriesId) {
   const url = `https://fred.stlouisfed.org/graph/fredgraph.csv?id=${seriesId}`;
-  const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (Finfolis Data Bot)' } });
+  const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (Finfolis Data Bot)' }, signal: AbortSignal.timeout(30_000) });
   if (!res.ok) {
     throw new Error(`FRED verisi çekilemedi (${seriesId}): ${res.status} ${res.statusText}`);
   }
@@ -48,7 +48,7 @@ async function evdsMenkulKiymetCek() {
   const bitis = [bugun.getDate(), bugun.getMonth() + 1].map((n) => String(n).padStart(2, '0')).join('-') + `-${bugun.getFullYear()}`;
   const url = `https://evds3.tcmb.gov.tr/igmevdsms-dis/series=TP.REZVARPD.K3&startDate=${baslangic}&endDate=${bitis}&type=json`;
 
-  const res = await fetch(url, { headers: { key: apiKey } });
+  const res = await fetch(url, { headers: { key: apiKey }, signal: AbortSignal.timeout(30_000) });
   if (!res.ok) throw new Error(`EVDS API hatası (TP.REZVARPD.K3): ${res.status} ${res.statusText}`);
   const json = await res.json();
   const data = new Map();

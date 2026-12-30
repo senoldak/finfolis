@@ -65,9 +65,10 @@ export function derlemeSuz(yazi, kaynakMetni = '', denetle = standartDenetle) {
   return { karar: son.karar === 'sari' ? 'sari' : 'temiz', yazi: yeni, atilan, sari: son.sari, gerekce: son.gerekce, ozet: son };
 }
 
-// Tur başı acil durdurma. Döner: { durdu, neden }; ayarsız ya da saate ulaşılamazsa tur sürer (bkz. standart.mjs).
+// Tur başı acil durdurma. Döner: { durdu, neden }; ayarsızsa tur sürer; saate ulaşılamazsa durur ve iş kırmızı biter.
 export async function acilDurdurma({ env = process.env, site = 'finfolis', log = console.log, fetchFn = fetch } = {}) {
   const d = await yayinDurduMu({ url: env.MOTOR_URL, anahtar: env.MOTOR_ANAHTARI, site, fetchFn });
+  if (d.ulasilamadi) process.exitCode = 1;
   log(d.durdu ? `Acil durdurma açık: ${d.neden}` : `Acil durdurma kontrolü: ${d.neden}`);
   return d;
 }

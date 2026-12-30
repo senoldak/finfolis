@@ -23,7 +23,7 @@ if (!apiKey) {
 async function evdsCek(seriler, baslangic, bitis) {
   const seriStr = Array.isArray(seriler) ? seriler.join('-') : seriler;
   const url = `https://evds3.tcmb.gov.tr/igmevdsms-dis/series=${seriStr}&startDate=${baslangic}&endDate=${bitis}&type=json`;
-  const res = await fetch(url, { headers: { key: apiKey } });
+  const res = await fetch(url, { headers: { key: apiKey }, signal: AbortSignal.timeout(30_000) });
   if (!res.ok) {
     throw new Error(`EVDS API hatası (${seriStr}): ${res.status} ${res.statusText}`);
   }

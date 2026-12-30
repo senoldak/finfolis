@@ -235,7 +235,7 @@ export async function calistir({
 }
 
 
-// Tur girişi. Acil durdurma bayrağı açıksa Gemini'ye hiç dokunmadan, hiçbir şey yazmadan döner (çıkış kodu 0, workflow'daki
+// Tur girişi. Acil durdurma bayrağı açıksa Gemini'ye hiç dokunmadan, hiçbir şey yazmadan döner (saate ulaşılamadıysa çıkış kodu 1, workflow'daki
 // sonraki adımlar durdu=1 çıktısıyla atlanır). Döner: { durdu }.
 export async function turBaslat({ kuru = false, env = process.env, acil = acilDurdurma, calis = calistir, durumDosyasi = DURUM_DOSYASI, log = console.log } = {}) {
   if (!kuru) {

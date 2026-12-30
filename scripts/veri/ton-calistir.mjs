@@ -2,9 +2,10 @@
 // henüz puanlanmamış olanları Gemini'ye okutur, sonucu ton dosyasına ekler. Puanlanmış metin bir daha okunmaz (istem
 // sürümü değişmedikçe). Gemini kotasını korumak için bir turda en çok --en-cok (varsayılan 4) metin, en yeniden eskiye;
 // her metin OKUMA_SAYISI kez okunur.
-import { readFile, writeFile } from 'node:fs/promises';
+import { writeFile } from 'node:fs/promises';
 import { gemini } from '../haberler/lib.mjs';
 import { SEMA, yanitDogrula, belgeListesi, yarimPuan } from '../../src/lib/ppk-ton.mjs';
+import { arsivOku } from './arsiv-oku.mjs';
 
 // Her belge üç kez okunur, iki puanın her biri ayrı ayrı ortancayla yazılır. Flash, aynı metnin ileri yön puanını
 // okumadan okumaya 0,5 ile 1,5 arasında oynatıyordu (7 Aralık 2026 pilotu: 20 PPK kararının 6'sında; duruş sabit).
@@ -31,14 +32,6 @@ export function ortancaOkuma(okumalar) {
   return { ...yakin, ileriYon, durus };
 }
 
-const oku = async (yol, yedek) => {
-  try {
-    return JSON.parse(await readFile(yol, 'utf8'));
-  } catch {
-    return yedek;
-  }
-};
-
 // ayar: { ad, metinDosyasi, tonDosyasi, turler, sistem, istemKur, istemSurumu, amac, metin? }
 // metin(belge): modele verilen ve alıntıların arandığı metin; yoksa belgenin bütün paragrafları.
 // kall, log: testler için.
@@ -50,12 +43,12 @@ export async function tonCalistir(ayar, argv = process.argv, { kall = gemini, lo
     console.log('GEMINI_API_KEY yok; puanlama atlandı.');
     return;
   }
-  const metinler = belgeListesi(await oku(ayar.metinDosyasi, null));
+  const metinler = belgeListesi(await arsivOku(ayar.metinDosyasi, null));
   if (!metinler.belgeler.length) {
     console.log(`${ayar.ad}: metin dosyası yok ya da boş; puanlama atlandı.`);
     return;
   }
-  const ton = await oku(ayar.tonDosyasi, { istemSurumu: ayar.istemSurumu, puanlar: {} });
+  const ton = await arsivOku(ayar.tonDosyasi, { istemSurumu: ayar.istemSurumu, puanlar: {} });
   const bekleyen = metinler.belgeler
     .filter((b) => ayar.turler.includes(b.tur) && ton.puanlar[b.id]?.istemSurumu !== ayar.istemSurumu)
     .sort((a, b) => b.tarih.localeCompare(a.tarih))

@@ -31,7 +31,7 @@ async function evdsCek(seri, baslangic = '01-05-2021', bitis = formatTarihEvds()
     throw new Error('EVDS API anahtarı bulunamadı (~/.evds-mcp.json veya EVDS_API_KEY)');
   }
   const url = `https://evds3.tcmb.gov.tr/igmevdsms-dis/series=${seri}&startDate=${baslangic}&endDate=${bitis}&type=json`;
-  const res = await fetch(url, { headers: { key: apiKey } });
+  const res = await fetch(url, { headers: { key: apiKey }, signal: AbortSignal.timeout(30_000) });
   if (!res.ok) {
     throw new Error(`EVDS API hatası (${seri}): ${res.status} ${res.statusText}`);
   }

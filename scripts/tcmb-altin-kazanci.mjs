@@ -10,8 +10,10 @@ export const TCMB_NET_ALTIN_ONS = 20.75e6;
 export const BAZ_TARIH = '2025-03-20';
 
 export async function altinFiyatlariniGetir() {
-  const url = 'https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=1d&range=2y';
-  const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)' } });
+  // Pencere baz tarihin 10 gün öncesinden başlar: kayan "range=2y" Mart 2027'de baz günü dışarıda bırakırdı.
+  const bas = Math.floor(Date.parse(BAZ_TARIH) / 1000) - 10 * 86_400;
+  const url = `https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=1d&period1=${bas}&period2=${Math.floor(Date.now() / 1000)}`;
+  const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)' }, signal: AbortSignal.timeout(30_000) });
   if (!res.ok) {
     throw new Error(`Altın fiyatı çekilemedi: ${res.status} ${res.statusText}`);
   }
@@ -53,7 +55,7 @@ export function hesaplaAltinPL(fiyatSerisi, bazTarihStr = BAZ_TARIH, rezervOns =
     }
   }
 
-  if (!bazNoktasi) {
+  if (!bazNoktasi || minFark > 7 * 86_400_000) {
     throw new Error(`Baz tarih (${bazTarihStr}) için fiyat verisi bulunamadı.`);
   }
 

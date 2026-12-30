@@ -12,6 +12,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { hentMetin, sleep, USER_AGENT } from '../haberler/lib.mjs';
 import { cumleBol } from '../../src/lib/ppk-metin.mjs';
+import { arsivOku } from './arsiv-oku.mjs';
 import {
   KONUSMA_TABAN, RAPOR_TABAN, konusmaListesi, konusmaAyristir, konusmaci, raporListesi, raporSayfasi,
   genelDegerlendirmeBolumu, raporParagraflari, raporMetniBozuk, tamMetindenGenelDegerlendirme, sunumParagraflari,
@@ -27,11 +28,9 @@ const RAPOR_YAYIN_GUN = 45; // rapor tarihinden sonra içeriği boş sayfanın b
 const KAYNAK = { ad: 'TCMB Başkanın Konuşmaları, Enflasyon Raporu, Finansal İstikrar Raporu', url: 'https://www.tcmb.gov.tr' };
 
 async function mevcutOku() {
-  try {
-    const j = JSON.parse(await readFile(HEDEF, 'utf-8'));
-    if (Array.isArray(j.belgeler)) return j;
-  } catch {}
-  return { alinma: null, kaynak: KAYNAK, atlanan: [], belgeler: [] };
+  const j = await arsivOku(HEDEF, { alinma: null, kaynak: KAYNAK, atlanan: [], belgeler: [] });
+  if (!Array.isArray(j.belgeler)) throw new Error(`${HEDEF}: belgeler dizisi yok; arşivin üstüne yazılmadı`);
+  return j;
 }
 
 async function pdfIndir(url) {

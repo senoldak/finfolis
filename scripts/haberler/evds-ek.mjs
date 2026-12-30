@@ -818,12 +818,17 @@ export const HANE_BEKLENTI_SERILERI = [
   })),
 ];
 
+// Bir EVDS veri grubunun seri listesi.
+async function seriListesi(kod, anahtar) {
+  const yanit = await fetch(`${EVDS}/serieList/type=json&code=${kod}`, { headers: { key: anahtar }, signal: AbortSignal.timeout(30_000) });
+  if (!yanit.ok) throw new Error(`EVDS seri listesi ${yanit.status}`);
+  return yanit.json();
+}
+
 // Olasılık dağılımı aralıkları EVDS seri listesinden: "(18.00-18.99) 12 Ay Sonrası…", "(0.00-2.99) …", "(>=40.00) …",
 // "(Gözlem Sayısı) …". Alt ve üst sınır yüzde; son aralığın üstü açıktır (null).
 async function dagilimSerileri(anahtar) {
-  const yanit = await fetch(`${EVDS}/serieList/type=json&code=bie_bekodtufeyeni`, { headers: { key: anahtar } });
-  if (!yanit.ok) throw new Error(`EVDS seri listesi ${yanit.status}`);
-  const liste = await yanit.json();
+  const liste = await seriListesi('bie_bekodtufeyeni', anahtar);
   const vade = { 12: { gozlem: null, kutular: [] }, 24: { gozlem: null, kutular: [] } };
   for (const s of liste) {
     const m = String(s.SERIE_NAME).match(/^\((.+?)\) (12|24) Ay Sonrası/);
@@ -1252,9 +1257,7 @@ export const TURIZM_GELIR_SERILERI = [
 
 // Ülke listesi EVDS'den (bie_odemgzs): kıta toplamları (…TOP), genel toplam ve "Diğer …" kalemleri ülke değildir.
 async function ziyaretciUlkeleri(anahtar) {
-  const yanit = await fetch(`${EVDS}/serieList/type=json&code=bie_odemgzs`, { headers: { key: anahtar } });
-  if (!yanit.ok) throw new Error(`EVDS seri listesi ${yanit.status}`);
-  const ulkeler = (await yanit.json())
+  const ulkeler = (await seriListesi('bie_odemgzs', anahtar))
     .filter((s) => !/TOP$|GTOPLAM$/.test(s.SERIE_CODE) && !/^Diğer/.test(String(s.SERIE_NAME)))
     .map((s) => ({ kod: s.SERIE_CODE, ad: String(s.SERIE_NAME).trim() }));
   if (ulkeler.length < 50) throw new Error('Ziyaretçi ülke listesi eksik');
@@ -1464,9 +1467,7 @@ export const DIS_TICARET_ENDEKS_SERILERI = [
 // ISIC Rev.4 ihracat sektörleri EVDS seri listesinden: toplam (TT), ana bölümler (tek harf) ve imalatın iki haneli alt
 // sektörleri (10–33); yayımlanmayan (başlangıcı boş) seriler atlanır. Adlardaki "3.1." gibi numaralar kaldırılır.
 async function ihracatSektorleri(anahtar) {
-  const yanit = await fetch(`${EVDS}/serieList/type=json&code=bie_ihrisicrev4`, { headers: { key: anahtar } });
-  if (!yanit.ok) throw new Error(`EVDS seri listesi ${yanit.status}`);
-  return (await yanit.json())
+  return (await seriListesi('bie_ihrisicrev4', anahtar))
     .filter((s) => s.START_DATE && /^TP\.IHRISICREV4\.(TT|[A-Z]|1\d|2\d|3[0-3])$/.test(s.SERIE_CODE))
     .map((s) => {
       const kod = s.SERIE_CODE.split('.').at(-1);
@@ -1576,9 +1577,7 @@ export async function bisAl(simdi, anahtar) {
   const bas = new Date(Date.UTC(simdi.getUTCFullYear() - 3, 0, 1));
   const ulkeler = new Map();
   for (const g of BIS_GRUPLARI) {
-    const yanit = await fetch(`${EVDS}/serieList/type=json&code=${g.kod}`, { headers: { key: anahtar } });
-    if (!yanit.ok) throw new Error(`EVDS seri listesi ${yanit.status}`);
-    const seriler = (await yanit.json()).filter((s) => s.START_DATE && g.uygun(s.SERIE_CODE)).map((s) => ({ kod: s.SERIE_CODE, ulke: g.ulke(String(s.SERIE_NAME)).trim() }));
+    const seriler = (await seriListesi(g.kod, anahtar)).filter((s) => s.START_DATE && g.uygun(s.SERIE_CODE)).map((s) => ({ kod: s.SERIE_CODE, ulke: g.ulke(String(s.SERIE_NAME)).trim() }));
     for (let i = 0; i < seriler.length; i += KONUT_IL_PARCA) {
       const parca = seriler.slice(i, i + KONUT_IL_PARCA);
       const ham = (await evdsCek(parca.map((p) => p.kod), parca.map(() => 0), bas, simdi, anahtar)).filter((h) => h.ceyrek);

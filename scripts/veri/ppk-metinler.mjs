@@ -7,6 +7,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { hentMetin, sleep } from '../haberler/lib.mjs';
 import { TCMB_TABAN, listedenBelgeler, belgeAyristir, cumleBol } from '../../src/lib/ppk-metin.mjs';
+import { arsivOku } from './arsiv-oku.mjs';
 
 const HEDEF = fileURLToPath(new URL('../../src/data/ppk-metinler.json', import.meta.url));
 const ILK_YIL = 2023;
@@ -15,11 +16,9 @@ const BEKLEME_MS = 1000;
 const KAYNAK = { ad: 'TCMB duyurular', url: 'https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Basin' };
 
 async function mevcutOku() {
-  try {
-    const j = JSON.parse(await readFile(HEDEF, 'utf-8'));
-    if (Array.isArray(j.belgeler)) return j;
-  } catch {}
-  return { alinma: null, kaynak: KAYNAK, atlanan: [], belgeler: [] };
+  const j = await arsivOku(HEDEF, { alinma: null, kaynak: KAYNAK, atlanan: [], belgeler: [] });
+  if (!Array.isArray(j.belgeler)) throw new Error(`${HEDEF}: belgeler dizisi yok; arşivin üstüne yazılmadı`);
+  return j;
 }
 
 export async function ppkMetinleriUret({ simdi = new Date(), indir = hentMetin, bekle = sleep, log = console.log } = {}) {
