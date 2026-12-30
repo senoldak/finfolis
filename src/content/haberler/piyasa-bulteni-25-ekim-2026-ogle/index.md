@@ -30,7 +30,7 @@ coverAlt: "Piyasa bülteninin öne çıkan başlıkları"
 
 ## Asya
 
-- **Altın Fiyatlarında Düşüş:** MCX altın vadeli işlemleri, 29 Ocak 2026 tarihindeki rekor seviyesinden yüzde 21,43 düşüşle 10 gram başına 1.42.024 rupi seviyesinde kapandı. ([Ayrıntı](https://finfolis.com/haber/altin-fiyatlarinda-rekor-seviyeden-sert-dusus/))
+- **Altın Fiyatlarında Düşüş:** MCX altın vadeli işlemleri, 29 Ocak 2026 tarihindeki rekor seviyesinden yüzde 21,43 düşüşle 10 gram başına 142.024 rupi seviyesinde kapandı. ([Ayrıntı](https://finfolis.com/haber/altin-fiyatlarinda-rekor-seviyeden-sert-dusus/))
 
 ## Küresel
 

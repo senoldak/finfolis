@@ -27,7 +27,7 @@ coverAlt: "Asya · Paras Healthcare çapa yatırımcılardan 6,525 milyar rupi t
 coverSitede: false
 ---
 
-Paras Health markası altında hastaneler işleten Paras Healthcare Ltd, 14,5 milyar rupi büyüklüğündeki ilk halka arzı (IPO) öncesinde çapa yatırımcılardan 6,525 milyar rupi elde etti. Şirket, yerli ve küresel çapa yatırımcıların katılımını çekti. Borsaların internet sitelerine yüklenen sirkülere göre Paras Healthcare, 39 fon için hisse başına 693 rupi fiyatla 94.15.584 adet pay tahsis etti ve toplam tutar 6,525 milyar rupi oldu.
+Paras Health markası altında hastaneler işleten Paras Healthcare Ltd, 14,5 milyar rupi büyüklüğündeki ilk halka arzı (IPO) öncesinde çapa yatırımcılardan 6,525 milyar rupi elde etti. Şirket, yerli ve küresel çapa yatırımcıların katılımını çekti. Borsaların internet sitelerine yüklenen sirkülere göre Paras Healthcare, 39 fon için hisse başına 693 rupi fiyatla 9.415.584 adet pay tahsis etti ve toplam tutar 6,525 milyar rupi oldu.
 
 Çapa turuna katılan yatırımcılar arasında SBI Mutual Fund (MF), HDFC MF, ICICI Prudential MF, Kotak MF, Whiteoak Capital MF, Abu Dhabi Investment Authority, BlackRock ve Eastspring Investments yer aldı. Paras Healthcare halka arzı 21 Ekim 2026 tarihinde açılacak ve 23 Ekim 2026 tarihinde sona erecek. Hisse başına fiyat aralığı 660 ila 693 rupi olarak belirlendi. Öngörülen halka arz, 5 milyar rupi değerinde yeni pay ihracı ve satan hissedar tarafından 9,5 milyar rupi değerinde hisse satışı (OFS) içeriyor. Gurugram merkezli şirket, daha önce planlanan 18 milyar rupilik büyüklüğü düşürdü.
 

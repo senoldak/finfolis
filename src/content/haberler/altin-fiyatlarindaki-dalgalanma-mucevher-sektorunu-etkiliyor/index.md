@@ -11,11 +11,11 @@ rakamlar:
   - etiket: "Altın Düşüşü"
     deger: "yüzde 13"
   - etiket: "En Düşük Fiyat"
-    deger: "1.17.906 rupi"
+    deger: "117.906 rupi"
   - etiket: "Toparlanma Oranı"
     deger: "yüzde 7,1"
   - etiket: "En Yüksek Fiyat"
-    deger: "1.26.251 rupi"
+    deger: "126.251 rupi"
 why_matters: "Altın fiyatlarındaki volatilite, mücevher perakendecilerinin satış hacimlerini, tüketici talebini ve kâr marjlarını etkilediği için piyasa tarafından yakından izleniyor."
 key_points:
   - "Kasım ayında altın fiyatlarında yaklaşık yüzde 13'lük düşüş yaşandı."

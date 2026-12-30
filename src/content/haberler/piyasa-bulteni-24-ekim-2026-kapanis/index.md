@@ -30,7 +30,7 @@ coverAlt: "Piyasa bülteninin öne çıkan başlıkları"
 - **Japonya Çekirdek Enflasyonu:** Japonya'da eylül ayında çekirdek enflasyon yüzde 2,1 seviyesine yükselerek dokuz ayda ilk kez Japonya Merkez Bankası'nın yüzde 2 hedefinin üzerine çıktı.
 - **Çin Borsasında Düşüş:** Çin hisse senetleri ayı piyasasına girerken, mayıs ayındaki zirvesinden bu yana toplam 2,4 trilyon dolar kaybetti. Yatırımcılar yapay zeka şirketlerinin kârlılığından ve zayıf iç talepden endişe duyuyor.
 - **Swiggy Hisselerinde Düşüş:** Swiggy hisseleri, hızlı ticaret segmentindeki artan zararların nakit yakma ve kârlılığa ulaşma endişelerini artırmasıyla yüzde 16,4 düşerek 176,70 rupi ile rekor düşük seviyeye geriledi.
-- **Gümüşte Sert Düşüş:** Çok Emtia Borsası'nda (MCX) gümüş vadeli işlemleri cuma günü kilogram başına yüzde 3,4 düşüşle 1.92.800 rupiye geriledi. Fiyatlar son 10 seanslık süreçte yüzde 14'ten fazla değer kaybetti.
+- **Gümüşte Sert Düşüş:** Çok Emtia Borsası'nda (MCX) gümüş vadeli işlemleri cuma günü kilogram başına yüzde 3,4 düşüşle 192.800 rupiye geriledi. Fiyatlar son 10 seanslık süreçte yüzde 14'ten fazla değer kaybetti.
 - **RBI ve Kur Politikası:** Hindistan Merkez Bankası (RBI) Başkanı Sanjay Malhotra, merkez bankasının ABD doları karşısında rupi için belirli bir kur seviyesini hedeflemediğini, temel amacının döviz piyasasında düzenli koşulları sağlamak ve aşırı oynaklığı önlemek olduğunu belirtti.
 - **Ham Petrol Fiyatları:** Petrol piyasaları, olası ABD saldırılarına ilişkin haberlerin arz ve ham petrol fiyatlarının görünümüne dair endişeleri artırmasıyla yeni bir belirsizlikle karşı karşıya kaldı.
 

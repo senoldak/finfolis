@@ -9,9 +9,9 @@ kaynaklar: []
 kaynakIzi: "v1.vZMxN2guL4aMW3Ro.1fZaMZvDCvjh1sRok1vi/dMgcZt4cB5GczsTLsFFb1IMKGX3f38jm7P05ZrqbPWrf/3/BLr6SBocN8z5Kc8SCGSbXVq3oXTEhAPOqlKZwAjWSVw6byvPfAu01W1I+DD5Vt4XO0g8B1zn3VIptOaZVzE9RjKRY5W9qy8sM9kKjaQxd2IGyZb0TDyRmEUiUgD9EVGfFeYLLBlbIW0UEvg93n4S+XQMVQSDwh7IwhAME2zBvHL7QHbsWOK42uuAgRxO4dAu+mkg0jEjtx8VYudkbSV26UHJ4x5wId8RxjQ/YLnf5w=="
 rakamlar:
   - etiket: "Altın Vadeli İşlemleri"
-    deger: "1.29.600 rupi"
+    deger: "129.600 rupi"
   - etiket: "Gümüş Vadeli İşlemleri"
-    deger: "1.58.570 rupi"
+    deger: "158.570 rupi"
   - etiket: "Yıllık Enflasyon Oranı"
     deger: "yüzde 3,8"
   - etiket: "Faiz Artışı Beklentisi"

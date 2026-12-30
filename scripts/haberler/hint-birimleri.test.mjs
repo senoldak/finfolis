@@ -44,3 +44,9 @@ test('hintBirimleriYazida: başlık, gövde, rakamlar, tablo çevrilir; tarih ve
   assert.equal(y.tablo.satirlar[0][0], '2,5 trilyon');
   assert.equal(y.tarih, tarih);
 });
+
+test('hintBirimleriniCevir: Hint gruplaması Türkçe binliğe çevrilir; tarih, Türkçe sayı ve saat değişmez', () => {
+  assert.equal(hintBirimleriniCevir('1.26.251 rupi, ₹1.80.000, 4.52.78.757 adet.').metin, '126.251 rupi, ₹180.000, 45.278.757 adet.');
+  const ayni = '21.10.2026, 1.265.251, 12.30, 26.251,45 ve 1.26';
+  assert.deepEqual(hintBirimleriniCevir(ayni), { metin: ayni, sayi: 0 });
+});

@@ -11,23 +11,23 @@ rakamlar:
   - etiket: "Altın Toparlanma"
     deger: "₹8.345"
   - etiket: "MCX Altın Zirvesi"
-    deger: "₹1.26.251"
+    deger: "₹126.251"
 sirada:
   tarih: "1 Aralık 2026"
   olay: "ABD Merkez Bankasının (Fed) gelecek ayki toplantısında faiz artırımı kararı alması bekleniyor."
 why_matters: "Altın fiyatlarındaki bu hareket, küresel ekonomik veriler, dolar kuru ve Fed'in faiz beklentileri ekseninde piyasalardaki risk iştahını ve yatırımcı eğilimlerini yansıtıyor."
 key_points:
   - "Altın fiyatları Çarşamba günkü dip seviyeden ₹8.345 yükseldi."
-  - "Aralık vadeli altın kontratı 10 gram başına ₹1.26.251 seviyesine ulaştı."
+  - "Aralık vadeli altın kontratı 10 gram başına ₹126.251 seviyesine ulaştı."
   - "Altın iki haftalık düşüş serisini sonlandırmaya hazırlandı."
 cover: kapak.png
 coverAlt: "Altın Toparlanma ₹8.345"
 coverSitede: false
 ---
 
-Cuma günkü işlemlerde Multi Commodity Exchange (MCX) üzerindeki altın fiyatları yukarı yönlü seyrini sürdürdü ve önceki seansın geç saatlerindeki toparlanmayı genişletti. Teknoloji ve yapay zekâ hisselerindeki istikrarın ardından gelen bu hareket, kıymetli madenler üzerindeki likidite odaklı baskıyı hafifletti ve altın fiyatlarındaki toparlanmayı destekledi. Aralık vadeli altın kontratı, 10 gram başına yaklaşık ₹ 4.000 artışla gün içi en yüksek ₹ 1.26.251 seviyesine ulaştı ve kazanç serisini ikinci art arda seansa taşıdı.
+Cuma günkü işlemlerde Multi Commodity Exchange (MCX) üzerindeki altın fiyatları yukarı yönlü seyrini sürdürdü ve önceki seansın geç saatlerindeki toparlanmayı genişletti. Teknoloji ve yapay zekâ hisselerindeki istikrarın ardından gelen bu hareket, kıymetli madenler üzerindeki likidite odaklı baskıyı hafifletti ve altın fiyatlarındaki toparlanmayı destekledi. Aralık vadeli altın kontratı, 10 gram başına yaklaşık ₹ 4.000 artışla gün içi en yüksek ₹ 126.251 seviyesine ulaştı ve kazanç serisini ikinci art arda seansa taşıdı.
 
-26 Kasım Çarşamba günü Ekim 2025'ten bu yana en düşük seviyesine gerileyen Aralık vadeli altın kontratı, 10 gram başına ₹ 1.17.906 seviyesinin altına düşmüştü. Piyasa analisti A. Ksheerasagar'ın aktardığına göre, 26 Kasım Çarşamba günkü dip seviyeye kıyasla metal ₹ 8.345'lik bir toparlanma kaydetti. Yaşanan dalgalı hareketlere rağmen altın, hafta boyunca pozitif bölgeye geçerek iki haftalık kayıp serisini bitirme yoluna girdi. Bu iki haftalık süreçte altın kümülatif olarak yüzde 14,6 düşüş yaşamıştı.
+26 Kasım Çarşamba günü Ekim 2025'ten bu yana en düşük seviyesine gerileyen Aralık vadeli altın kontratı, 10 gram başına ₹ 117.906 seviyesinin altına düşmüştü. Piyasa analisti A. Ksheerasagar'ın aktardığına göre, 26 Kasım Çarşamba günkü dip seviyeye kıyasla metal ₹ 8.345'lik bir toparlanma kaydetti. Yaşanan dalgalı hareketlere rağmen altın, hafta boyunca pozitif bölgeye geçerek iki haftalık kayıp serisini bitirme yoluna girdi. Bu iki haftalık süreçte altın kümülatif olarak yüzde 14,6 düşüş yaşamıştı.
 
 Son toparlanma, ayın en düşük seviyesindeki yüzde 20'ye yakın düşüşle karşılaştırıldığında aylık kayıpların yüzde 10 civarına gerilemesine yardımcı oldu. Fiyatlardaki bu toparlanma, ABD dolarındaki hafif geri çekilmeyle de aynı döneme denk geldi. Doların zayıflaması, diğer para birimlerini kullananlar için metal fiyatlarını daha az masraflı hale getirdi ve talebi destekledi. Cuma günü 103,7 civarında işlem gören dolar, Mart 2025'ten bu yana en güçlü seviyelerine yakın kaldı.
 

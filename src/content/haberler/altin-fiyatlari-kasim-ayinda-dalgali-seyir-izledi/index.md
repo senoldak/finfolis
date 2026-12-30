@@ -11,9 +11,9 @@ rakamlar:
   - etiket: "Kasım ayı düşüş"
     deger: "yüzde 13"
   - etiket: "26 Kasım düşük"
-    deger: "1.17.906 rupi"
+    deger: "117.906 rupi"
   - etiket: "27 Kasım yüksek"
-    deger: "1.26.251 rupi"
+    deger: "126.251 rupi"
   - etiket: "Haftalık kapanış"
     deger: "yüzde 2,8"
 sirada:
@@ -22,13 +22,13 @@ sirada:
 why_matters: "Amerika Birleşik Devletleri Merkez Bankası'nın faiz kararları ve para politikası yönlendirmeleri, küresel piyasalarda altın fiyatlarının yönünü belirlemede kritik rol oynamaktadır."
 key_points:
   - "Çoklu Emtia Borsası'nda altın vadeli işlemleri kasım ayında yaklaşık yüzde 13 düştü"
-  - "26 Kasım 2026 tarihinde altın fiyatı 10 gram başına 1.17.906 rupiye geriledi"
+  - "26 Kasım 2026 tarihinde altın fiyatı 10 gram başına 117.906 rupiye geriledi"
   - "Amerika Birleşik Devletleri Merkez Bankası'nın politika toplantısı 8 ila 9 Aralık 2026 tarihlerinde yapılacak"
 cover: kapak.png
 coverAlt: "Ons altın son altı ay günlük kapanış grafiği: altı ayda −%20,1, son kapanış $3.668,50"
 ---
 
-Altın fiyatları kasım ayında sert bir düşüşün ardından güçlü bir toparlanma yaşayarak dalgalı bir seyir izledi. Çoklu Emtia Borsası'nda altın vadeli işlemleri, faiz oranlarına ilişkin endişeler, güçlenen Amerikan doları ve kâr realizasyonu nedeniyle 26 Kasım 2026 tarihinde 10 gram başına 1.17.906 rupi seviyesine kadar geriledi. Bu dönemde vadeli işlem fonlarının satışları da düzeltmede etkili oldu. Düşük seviyelerden gelen alım ilgisi ise kayıpların bir kısmının telafi edilmesini sağladı. Altın, 27 Kasım 2026 tarihinde seans içinde 10 gram başına 1.26.251 rupiye ulaştı.
+Altın fiyatları kasım ayında sert bir düşüşün ardından güçlü bir toparlanma yaşayarak dalgalı bir seyir izledi. Çoklu Emtia Borsası'nda altın vadeli işlemleri, faiz oranlarına ilişkin endişeler, güçlenen Amerikan doları ve kâr realizasyonu nedeniyle 26 Kasım 2026 tarihinde 10 gram başına 117.906 rupi seviyesine kadar geriledi. Bu dönemde vadeli işlem fonlarının satışları da düzeltmede etkili oldu. Düşük seviyelerden gelen alım ilgisi ise kayıpların bir kısmının telafi edilmesini sağladı. Altın, 27 Kasım 2026 tarihinde seans içinde 10 gram başına 126.251 rupiye ulaştı.
 
 Piyasa uzmanlarına göre Amerika Birleşik Devletleri Merkez Bankası'nın faiz kararı ve gelecekteki politika patikasına yönelik değerlendirmeleri altın fiyatları için temel tetikleyiciler arasında yer alıyor. 2026 yılında Amerikan para politikasındaki değişen beklentiler altın fiyatlarını etkileyen ana unsurlar arasında bulunurken, yüksek faiz oranları altın gibi getiri sağlamayan varlıkları tutmanın fırsat maliyetini artırıyor. Amerika Birleşik Devletleri Hazine tahvili getirilerindeki hareketler ve doların seyri de kıymetli madenin fiyatını etkileyen diğer önemli faktörler olarak öne çıkıyor.
 
