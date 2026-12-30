@@ -1,5 +1,5 @@
 {
-  "alinma": "2026-12-30T20:00:36.789Z",
+  "alinma": "2026-12-30T21:59:32.414Z",
   "kaynaklar": [
     {
       "ad": "TÜİK ulusal veri yayımlama takvimi (Resmi İstatistik Portalı)",
@@ -15,42 +15,6 @@
     }
   ],
   "olaylar": [
-    {
-      "tarih": "2026-11-30",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Dış Ticaret İstatistikleri",
-      "donem": "Ekim 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Dış-Ticaret-İstatistikleri-Ekim-2026-58241&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-11-30",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "Hizmet Üretici Fiyat Endeksi",
-      "donem": "Ekim 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet-Üretici-Fiyat-Endeksi-Ekim-2026-58099&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-11-30",
-      "saat": "10:00",
-      "kurum": "TÜİK",
-      "baslik": "İşgücü İstatistikleri",
-      "donem": "Ekim 2026",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İşgücü-İstatistikleri-Ekim-2026-57989&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-11-30",
-      "saat": "14:30",
-      "kurum": "TCMB",
-      "baslik": "Aylık Para ve Banka İstatistikleri",
-      "donem": "Ekim 2026",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Aylik+Para+ve+Banka+Istatistikleri/",
-      "kaynak": "tcmb-api"
-    },
     {
       "tarih": "2026-12-01",
       "saat": "10:00",
