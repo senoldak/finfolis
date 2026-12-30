@@ -164,12 +164,12 @@ async function main() {
     const sw = swapNet.find(x => x.Tarih === d.Tarih);
     const dv = dovizRes.find(x => x.Tarih === d.Tarih);
     const al = altinRes.find(x => x.Tarih === d.Tarih);
-    if (!sw) continue;
-
-    const toplamVal = parseFloat(d.TP_REZVARPD_K1 || 0);
-    const dovizVal = parseFloat(dv?.TP_REZVARPD_K2 || 0);
-    const altinVal = parseFloat(al?.TP_REZVARPD_K10 || 0);
-    const swapVal = Math.abs(parseFloat(sw.TP_DOVVARNC_K15 || 0));
+    const toplamVal = parseFloat(d.TP_REZVARPD_K1);
+    const dovizVal = parseFloat(dv?.TP_REZVARPD_K2);
+    const altinVal = parseFloat(al?.TP_REZVARPD_K10);
+    const swapVal = Math.abs(parseFloat(sw?.TP_DOVVARNC_K15));
+    // Bir serisi henüz gelmemiş ay sıfırla doldurulmaz, atlanır.
+    if (![toplamVal, dovizVal, altinVal, swapVal].every(Number.isFinite)) continue;
 
     const swapPayiToplam = toplamVal > 0 ? Number(((swapVal / toplamVal) * 100).toFixed(1)) : 0;
     const swapPayiDoviz = dovizVal > 0 ? Number(((swapVal / dovizVal) * 100).toFixed(1)) : 0;
@@ -185,6 +185,8 @@ async function main() {
       swap_payi_doviz_yuzde: swapPayiDoviz
     });
   }
+
+  if (!sonuclar.length) throw new Error('EVDS yanıtında dört serinin de dolu olduğu ay yok (seri kodu değişmiş olabilir); eski veri korunuyor.');
 
   // Çıktı Klasörleri
   const dataDir = resolve(__dirname, '../public/data');

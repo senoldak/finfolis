@@ -39,36 +39,27 @@ async function evdsMenkulKiymetCek() {
       const conf = JSON.parse(readFileSync(configPath, 'utf8').replace(/^\uFEFF+/, ''));
       apiKey = conf.api_key;
     } catch {
-      console.warn('Uyarı: EVDS API anahtarı bulunamadı, TCMB serisi atlanıyor.');
-      return new Map();
+      throw new Error('EVDS API anahtarı bulunamadı (~/.evds-mcp.json veya EVDS_API_KEY); eski veri korunuyor.');
     }
   }
 
   const baslangic = '01-01-2018';
-  const bitis = '01-10-2026';
+  const bugun = new Date();
+  const bitis = [bugun.getDate(), bugun.getMonth() + 1].map((n) => String(n).padStart(2, '0')).join('-') + `-${bugun.getFullYear()}`;
   const url = `https://evds3.tcmb.gov.tr/igmevdsms-dis/series=TP.REZVARPD.K3&startDate=${baslangic}&endDate=${bitis}&type=json`;
 
-  try {
-    const res = await fetch(url, { headers: { key: apiKey } });
-    if (!res.ok) return new Map();
-    const json = await res.json();
-    const data = new Map();
-    if (json.items) {
-      for (const it of json.items) {
-        if (!it.Tarih || !it.TP_REZVARPD_K3) continue;
-        const [yil, ay] = it.Tarih.split('-');
-        const donem = `${yil}-${ay.padStart(2, '0')}`;
-        const val = parseFloat(it.TP_REZVARPD_K3);
-        if (!isNaN(val)) {
-          data.set(donem, val);
-        }
-      }
-    }
-    return data;
-  } catch (err) {
-    console.warn('EVDS bağlantı hatası:', err.message);
-    return new Map();
+  const res = await fetch(url, { headers: { key: apiKey } });
+  if (!res.ok) throw new Error(`EVDS API hatası (TP.REZVARPD.K3): ${res.status} ${res.statusText}`);
+  const json = await res.json();
+  const data = new Map();
+  for (const it of json.items ?? []) {
+    if (!it.Tarih || !it.TP_REZVARPD_K3) continue;
+    const [yil, ay] = it.Tarih.split('-');
+    const val = parseFloat(it.TP_REZVARPD_K3);
+    if (!isNaN(val)) data.set(`${yil}-${ay.padStart(2, '0')}`, val);
   }
+  if (!data.size) throw new Error('EVDS TP.REZVARPD.K3 serisi boş döndü; eski veri korunuyor.');
+  return data;
 }
 
 function ayAdiTr(donem) {

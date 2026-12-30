@@ -166,6 +166,10 @@ async function main() {
   if (items.length < 2) {
     throw new Error('Yeterli veri bulunamadı.');
   }
+  // Altın fiyatı kaybolursa altın etkisi sessizce sıfır hesaplanır; seri kodu değişmiş olabilir.
+  if (items.slice(-10).every((x) => !x.TP_ALTINPIYASA_KAP03)) {
+    throw new Error('Altın fiyatı serisi (TP.ALTINPIYASA.KAP03) son günlerde boş; eski veri korunuyor.');
+  }
 
   // TCMB net altın rezervi (~21.0M troy ons)
   const TAHMINI_ALTIN_ONS_STOKU = 21.0;
@@ -213,6 +217,8 @@ async function main() {
       degisim_altin_arindirilmis_milyar_usd: Number(altinArindirilmisDegisim.toFixed(1))
     });
   }
+
+  if (!sonuclar.length) throw new Error('EVDS yanıtında bilanço ve kur serilerinin dolu olduğu gün yok; eski veri korunuyor.');
 
   // --- 2. AY VE HAFTA BAZINDA KÜMÜLATİF TOPLAMLAR (ÖZETLER) ---
 
@@ -338,5 +344,5 @@ async function main() {
 
 main().catch(err => {
   console.error('TCMB net pozisyon verisi güncellenirken hata oluştu:', err.message || err);
-  process.exit(process.env.CI ? 0 : 1);
+  process.exit(1); // veri alarmı bu koda bakar; iş akışı `|| true` ile sürer
 });

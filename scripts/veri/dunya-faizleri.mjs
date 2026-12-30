@@ -41,6 +41,7 @@ export async function dunyaFaizleriUret() {
     hentMetin(`${BIS}/WS_LONG_CPI/M.${bisKodlari()}.771/all?startPeriod=${tufeBas}&format=csv&detail=dataonly`, { timeout: 90000 }),
   ]);
   const tufeler = tufeSonlari(tufeCsv);
+  if (!Object.keys(tufeler).length) throw new Error('BIS TÜFE serisi boş geldi');
 
   const eksik = ULKELER.filter((u) => !seriler[u.bis]?.length).map((u) => u.kod);
   if (eksik.length) throw new Error(`BIS politika faizi serisi eksik: ${eksik.join(', ')}`);
