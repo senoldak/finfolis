@@ -36,7 +36,7 @@ export const GOSTERGELER = [
   { anahtar: 'tufe', ad: 'TÜFE yıllık (%)', kaynak: 'OECD, Consumer price indices', uc: 'OECD.SDD.TPS,DSD_PRICES_COICOP2018@DF_PRICES_C2018_ALL ve OECD.SDD.TPS,DSD_PRICES@DF_PRICES_ALL', olcu: 'CPI, tüm kalemler (_T), yıllık değişim (GY)' },
   { anahtar: 'cekirdek', ad: 'Çekirdek TÜFE yıllık (%)', kaynak: 'OECD, Consumer price indices', uc: 'OECD.SDD.TPS,DSD_PRICES_COICOP2018@DF_PRICES_C2018_ALL ve OECD.SDD.TPS,DSD_PRICES@DF_PRICES_ALL', olcu: 'CPI, gıda ve enerji hariç (_TXCP01_NRG), yıllık değişim (GY)' },
   { anahtar: 'issizlik', ad: 'İşsizlik (%)', kaynak: 'OECD, Key Short-Term Economic Indicators', uc: 'OECD.SDD.STES,DSD_KEI@DF_KEI', olcu: 'UNEMP, işgücüne oran; aylık varsa aylık, yoksa çeyreklik' },
-  { anahtar: 'faiz', ad: 'Politika faizi (%)', kaynak: 'BIS, merkez bankası politika faizleri', uc: 'WS_CBPOL (stats.bis.org)', olcu: 'günlük, son gözlem' },
+  { anahtar: 'faiz', ad: 'Politika faizi (%)', kaynak: 'BIS, merkez bankası politika faizleri', uc: 'WS_CBPOL (data.bis.org)', olcu: 'günlük, son gözlem' },
   { anahtar: 'tahvil', ad: '10 yıllık tahvil getirisi (%)', kaynak: 'OECD, Key Short-Term Economic Indicators', uc: 'OECD.SDD.STES,DSD_KEI@DF_KEI', olcu: 'IRLT, uzun vadeli devlet tahvili getirisi, aylık' },
   { anahtar: 'reel', ad: 'Reel faiz (puan)', kaynak: 'Hesaplama', uc: 'politika faizi (BIS) − TÜFE (OECD)', olcu: 'aynı satırdaki iki değerin farkı' },
 ];

@@ -2,6 +2,7 @@
 // Kaynaklar (Uluslararası Ödemeler Bankası, BIS veri portalı):
 //  - WS_CBPOL: günlük politika faizi (https://stats.bis.org/api/v1/data/WS_CBPOL/D.<ülkeler>/all, csv)
 //  - WS_LONG_CPI: aylık TÜFE, yıllık değişim (birim 771) (https://stats.bis.org/api/v1/data/WS_LONG_CPI/M.<ülkeler>.771/all, csv)
+// API kapalıysa iki seri de BIS'in toplu indirme dosyalarından alınır (bis-toplu.mjs).
 // Türkiye için BIS serisi TCMB kararlarının gerisinde kalabilir; BIS'in son gözleminden sonraki TCMB kararları
 // finfolis'in TCMB verisinden (src/data/resmi.json, 1 hafta repo tablosu) eklenir.
 //
@@ -10,7 +11,8 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { hentMetin } from '../haberler/lib.mjs';
-import { ULKELER, bisSeriler, tufeSonlari, faizSatiri, ayinSonu, ayAnahtari, ayEkle, cogunlukDonemi, tcmbIleUzat } from '../../src/lib/dunya-faizleri.mjs';
+import { bisTopluIndir } from './bis-toplu.mjs';
+import { ULKELER, bisSeriler, bisTopluSeriler, tufeSonlari, faizSatiri, ayinSonu, ayAnahtari, ayEkle, cogunlukDonemi, tcmbIleUzat } from '../../src/lib/dunya-faizleri.mjs';
 
 const HEDEF_DOSYA = fileURLToPath(new URL('../../src/data/dunya-faizleri.json', import.meta.url));
 const RESMI_DOSYA = fileURLToPath(new URL('../../src/data/resmi.json', import.meta.url));
@@ -24,23 +26,44 @@ export const GRAFIK_GRUPLARI = [
   { id: 'gelismis', ad: 'Gelişmişler', kodlar: ['USA', 'XM', 'GBR', 'JPN'] },
 ];
 
+// BIS haftada bir güncellenir; tatil haftaları da sığsın.
+const ESKIME_GUN = 28;
+const sonGun = (seriler) => ULKELER.map((u) => seriler[u.bis]?.at(-1)?.t ?? '').sort().at(-1);
+
 const bugunIso = () => new Date().toISOString().slice(0, 10);
 const bisKodlari = () => ULKELER.map((u) => u.bis).join('+');
 
 // BIS günlük politika faizi serileri, BIS ülke koduyla.
 export async function bisFaizSerileri({ baslangic = '2018-01-01' } = {}) {
-  const csv = await hentMetin(`${BIS}/WS_CBPOL/D.${bisKodlari()}/all?startPeriod=${baslangic}&format=csv&detail=dataonly`, { timeout: 90000 });
-  return bisSeriler(csv);
+  let seriler;
+  try {
+    seriler = bisSeriler(await hentMetin(`${BIS}/WS_CBPOL/D.${bisKodlari()}/all?startPeriod=${baslangic}&format=csv&detail=dataonly`, { timeout: 90000 }));
+  } catch (e) {
+    console.warn(`BIS API'si yanıt vermedi, toplu dosya deneniyor: ${e?.message ?? e}`);
+    seriler = bisTopluSeriler(await bisTopluIndir('WS_CBPOL'), { frekans: 'D', baslangic });
+    const eski = JSON.parse(await readFile(HEDEF_DOSYA, 'utf8').catch(() => '{}')).referansTarih;
+    if (eski && sonGun(seriler) < eski) throw new Error(`BIS toplu dosyası sitedeki veriden eski: ${sonGun(seriler)} < ${eski}`);
+  }
+  // Toplu dosya da güncellenmezse adım sessizce eski faizle sürmesin.
+  const gun = sonGun(seriler);
+  if (gun && Date.parse(bugunIso()) - Date.parse(gun) > ESKIME_GUN * 864e5) throw new Error(`BIS politika faizi verisi ${ESKIME_GUN} günden eski: ${gun}`);
+  return seriler;
+}
+
+async function bisTufeler(baslangic) {
+  try {
+    return tufeSonlari(await hentMetin(`${BIS}/WS_LONG_CPI/M.${bisKodlari()}.771/all?startPeriod=${baslangic}&format=csv&detail=dataonly`, { timeout: 90000 }));
+  } catch (e) {
+    console.warn(`BIS API'si yanıt vermedi, toplu dosya deneniyor: ${e?.message ?? e}`);
+    const seriler = bisTopluSeriler(await bisTopluIndir('WS_LONG_CPI'), { frekans: 'M', birim: '771', baslangic });
+    return Object.fromEntries(Object.entries(seriler).map(([k, s]) => [k, { donem: s.at(-1).t, deger: s.at(-1).v }]));
+  }
 }
 
 export async function dunyaFaizleriUret() {
   const bugun = bugunIso();
   const tufeBas = ayEkle(`${bugun.slice(0, 7)}-01`, -18).slice(0, 7);
-  const [seriler, tufeCsv] = await Promise.all([
-    bisFaizSerileri(),
-    hentMetin(`${BIS}/WS_LONG_CPI/M.${bisKodlari()}.771/all?startPeriod=${tufeBas}&format=csv&detail=dataonly`, { timeout: 90000 }),
-  ]);
-  const tufeler = tufeSonlari(tufeCsv);
+  const [seriler, tufeler] = await Promise.all([bisFaizSerileri(), bisTufeler(tufeBas)]);
   if (!Object.keys(tufeler).length) throw new Error('BIS TÜFE serisi boş geldi');
 
   const eksik = ULKELER.filter((u) => !seriler[u.bis]?.length).map((u) => u.kod);

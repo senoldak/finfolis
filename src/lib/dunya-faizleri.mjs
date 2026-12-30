@@ -31,8 +31,8 @@ export const ULKELER = [
 
 const yuvarla = (n, o = 2) => Math.round(n * 10 ** o) / 10 ** o;
 
-// Tırnaklı alan destekleyen küçük CSV ayrıştırıcı; başlık satırına göre nesne dizisi verir.
-export function csvAyristir(metin) {
+// Tırnaklı alan destekleyen küçük CSV ayrıştırıcı; satırları hücre dizisi olarak verir.
+function csvSatirlari(metin) {
   const satirlar = [];
   let alan = '';
   let satir = [];
@@ -62,8 +62,13 @@ export function csvAyristir(metin) {
     bitirAlan();
     satirlar.push(satir);
   }
-  if (!satirlar.length) return [];
-  const [baslik, ...govde] = satirlar;
+  return satirlar;
+}
+
+// Başlık satırına göre nesne dizisi.
+export function csvAyristir(metin) {
+  const [baslik, ...govde] = csvSatirlari(metin);
+  if (!baslik) return [];
   return govde.map((s) => Object.fromEntries(baslik.map((b, i) => [b, s[i] ?? ''])));
 }
 
@@ -77,6 +82,22 @@ export function bisSeriler(csv) {
     (sonuc[r.REF_AREA] ??= []).push({ t: r.TIME_PERIOD, v: Number(r.OBS_VALUE) });
   }
   for (const k of Object.keys(sonuc)) sonuc[k].sort((a, b) => (a.t < b.t ? -1 : a.t > b.t ? 1 : 0));
+  return sonuc;
+}
+
+// BIS toplu dosyası (…_csv_col): her satır bir seri, her dönem bir sütun. Çıktı bisSeriler ile aynı biçimdedir.
+// frekans: 'D' günlük, 'M' aylık; birim: UNIT_MEASURE kodu (yoksa bakılmaz); baslangic: bundan eski dönemler atılır.
+export function bisTopluSeriler(csv, { frekans, birim = null, baslangic }) {
+  const [baslik = [], ...govde] = csvSatirlari(csv);
+  const no = (ad) => baslik.indexOf(ad);
+  const donemKalibi = frekans === 'D' ? /^\d{4}-\d{2}-\d{2}$/ : /^\d{4}-\d{2}$/;
+  const donemler = baslik.map((t, i) => [t, i]).filter(([t]) => donemKalibi.test(t) && t >= baslangic);
+  const sonuc = {};
+  for (const s of govde) {
+    if (s[no('FREQ')] !== frekans || (birim && s[no('UNIT_MEASURE')] !== birim)) continue;
+    const seri = donemler.filter(([, i]) => sayiMi(s[i] ?? '')).map(([t, i]) => ({ t, v: Number(s[i]) }));
+    if (seri.length) sonuc[s[no('REF_AREA')]] = seri;
+  }
   return sonuc;
 }
 
