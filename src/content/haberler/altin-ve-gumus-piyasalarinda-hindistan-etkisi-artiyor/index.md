@@ -7,15 +7,6 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.7EyP9W1bJQxVHKem.COh+6tJ6VDbY0Gbu8zc+RI7YHxk+MloErYH/P6p6DIOPWouL1uEDyhQl6nivyh0AbvUoOwM4VZ+WxGgGUMg9LxSLHBOXQ+8pbdSbijk9Tc0Da5FboQ6Bku2SXfre510Ub25zz0GygfL/VxaLMEbylpFqyLLgWqWkKv/A93dhA8BbQkqcB5U1xpsvgWcGNQl+cmUG3gydq8Bi0OQsGdqIzqd4+ydA7oQj4vSTqLQs0UMirbJlZjB15wsEE4U="
-rakamlar:
-  - etiket: "Altın"
-    deger: "121.808,00"
-  - etiket: "Gümüş"
-    deger: "148.325,00"
-  - etiket: "Sensex"
-    deger: "83.919,71"
-  - etiket: "Nifty"
-    deger: "25.800,60"
 why_matters: "Hindistan'ın değerli metal piyasalarındaki yapısal dönüşümü, küresel arz ve talep dengelerini etkileyerek, ülkenin fiyat belirleme ve risk yönetimi süreçlerinde daha merkezi bir rol üstlenmesini sağlıyor."
 key_points:
   - "Yıllık küresel altın talebi 5.000 tona yaklaştı."

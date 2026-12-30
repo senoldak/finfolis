@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { tabloAyikla, yaz } from './yazar.mjs';
-import { birimsizFiyat, seridiSuz, tabloKaynaktaMi } from './yayin-kurulu.mjs';
+import { birimsizFiyat, birimsizRakam, seridiSuz, tabloKaynaktaMi } from './yayin-kurulu.mjs';
 
 const KAYNAK = 'Enflasyon yüzde 3,7 oldu. Önceki ay yüzde 3,3 idi. Dolar 49,2 liraya çıktı.';
 const iyiTablo = { baslik: 'Enflasyon', sutunlar: ['Ay', 'Yıllık'], satirlar: [['Eylül', 'yüzde 3,7'], ['Ağustos', 'yüzde 3,3']] };
@@ -76,6 +76,16 @@ test('grafikKaynaktaMi ve seridiSuz: kaynaksız grafik düşer', () => {
   assert.equal(seridiSuz({ baslik: 'b', spot: 's', govde: 'g', grafik: iyi }, aday).grafik, iyi);
   const kotu = grafikAyikla({ ...grafik, satirlar: [{ etiket: 'A', deger: 'yüzde 9,9' }, { etiket: 'B', deger: 'yüzde 3,3' }] });
   assert.equal('grafik' in seridiSuz({ baslik: 'b', spot: 's', govde: 'g', grafik: kotu }, aday), false);
+});
+
+test('birimsizRakam: şeritte para birimi yazmayan fiyat düşer', () => {
+  const altin = { etiket: 'Altın', deger: '121.808,00' };
+  assert.equal(birimsizRakam(altin), true);
+  assert.equal(birimsizRakam({ etiket: 'Altın', deger: '3.601 dolar' }), false);
+  assert.equal(birimsizRakam({ etiket: 'Brent (dolar)', deger: '88,43' }), false);
+  for (const [etiket, deger] of [['Nifty', '25.800,60'], ['Toplam Bitcoin', '853.500'], ['Risk altındaki istihdam', '11.000'], ['Petrol talebi zirve tahmini', '2030'], ['Yeni fiyat hedefi', '28.000']])
+    assert.equal(birimsizRakam({ etiket, deger }), false, etiket);
+  assert.equal('rakamlar' in seridiSuz({ baslik: 'b', spot: 's', govde: 'g', rakamlar: [altin] }, { kaynakMetni: 'Altın 121.808,00' }), false);
 });
 
 test('birimsizFiyat: para birimi hiçbir yerde yazmayan fiyat tablosu düşer', () => {
