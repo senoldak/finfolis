@@ -115,7 +115,8 @@ const pkaNoktalari: (number | null)[][] = [];
 for (let t = ilkT; t <= sonT; t++) pkaNoktalari.push([t, beklentiHarita.get(t) ?? null, gercekHarita.get(t) ?? null]);
 
 // ---- 3) İletişim karnesi ---------------------------------------------------------------------------------------
-type Puan = { ileriYon: number; durus: number };
+// Politika içeriği olmayan okumada puanlar boştur (politikaYok); donguler bunları saymaz.
+type Puan = { ileriYon: number | null; durus: number | null };
 const belgeler = belgeListesi(metinVerisi).belgeler as { id: string; tur: string; tarih: string }[];
 const puanlar = ((tonVerisi as { puanlar?: Record<string, Puan> }).puanlar ?? {}) as Record<string, Puan>;
 const dongu = donguler(belgeler, puanlar);

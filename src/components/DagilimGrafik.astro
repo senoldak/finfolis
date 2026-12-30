@@ -42,7 +42,7 @@ const kimlik = `dg-${baslik.toLowerCase().replace(/[^a-z0-9ğüşıöç]+/g, '-'
         gruplar.length > 1 && (
           <div class="filtre-kumesi" role="group" aria-label={grupEtiketi ?? 'Seçim'}>
             {gruplar.map((g, i) => (
-              <button type="button" class:list={['filtre-btn', { aktif: i === 0 }]} data-grup={g.id} aria-pressed={String(i === 0)}>
+              <button type="button" class:list={['filtre-btn', { aktif: i === 0 }]} data-grup={g.id} aria-pressed={String(i === 0) as 'true' | 'false'}>
                 {g.ad}
               </button>
             ))}
@@ -53,7 +53,7 @@ const kimlik = `dg-${baslik.toLowerCase().replace(/[^a-z0-9ğüşıöç]+/g, '-'
         donemler.length > 1 && (
           <div class="filtre-kumesi" role="group" aria-label="Dönem">
             {donemler.map((d, i) => (
-              <button type="button" class:list={['filtre-btn', { aktif: i === 0 }]} data-donem={d.id} aria-pressed={String(i === 0)}>
+              <button type="button" class:list={['filtre-btn', { aktif: i === 0 }]} data-donem={d.id} aria-pressed={String(i === 0) as 'true' | 'false'}>
                 {d.ad}
               </button>
             ))}

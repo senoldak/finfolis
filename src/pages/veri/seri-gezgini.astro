@@ -325,7 +325,7 @@ const ornekler = [
   };
 
   const kok = document.querySelector<HTMLElement>('[data-seri-gezgini]')!;
-  const q = <T extends HTMLElement>(s: string) => kok.querySelector<T>(s)!;
+  const q = <T extends Element = HTMLElement>(s: string) => kok.querySelector<T>(s)!;
 
   const araKutu = q<HTMLInputElement>('[data-ara]');
   const bolumKume = q<HTMLElement>('[data-bolum-kume]');
@@ -434,7 +434,7 @@ const ornekler = [
   const tarihCsv = (iso: string, siklik: Siklik) =>
     siklik === 'ay' ? iso.slice(0, 7) : siklik === 'ceyrek' ? `${iso.slice(0, 4)}-Q${Math.floor((+iso.slice(5, 7) - 1) / 3) + 1}` : iso;
 
-  const el = (ad: string, oz: Record<string, string | number>, ebeveyn: Element = svg) => {
+  const el = (ad: string, oz: Record<string, string | number | undefined>, ebeveyn: Element = svg) => {
     const e = document.createElementNS(SVG, ad);
     for (const [k, d] of Object.entries(oz)) e.setAttribute(k, String(d));
     ebeveyn.appendChild(e);

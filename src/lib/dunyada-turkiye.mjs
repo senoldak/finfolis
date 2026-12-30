@@ -53,7 +53,8 @@ function gozlem(satir, g, faizSatirlari) {
  * Tüm göstergeler için sıralama.
  * @param emsal emsal-ulkeler.json içeriği
  * @param faizler dunya-faizleri.json içeriği
- * @returns {Array} her gösterge için: { k, ad, kisa, n, sira, yon, yonSira, deger, donem, baslikDonem, ustte, altta, medyan,
+ * @returns {Array<Record<string, any> & { dizi: { kod: string, ad: string, tr: boolean, deger: number, donem: string | null }[] }>}
+ *   her gösterge için: { k, ad, kisa, n, sira, yon, yonSira, deger, donem, baslikDonem, ustte, altta, medyan,
  *   dizi, eksik, donemFarkli, uygun }
  *   sira: büyükten küçüğe sıra (eşitlikte aynı sıra); yon/yonSira: "en yüksek 2." ya da "en düşük 5." (yakın uca göre).
  */

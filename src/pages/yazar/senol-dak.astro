@@ -23,7 +23,6 @@ const tur = (h: (typeof haberler)[number]) => {
   const t = h.data.yaziTuru;
   if (t === 'aciklayici') return 'Açıklayıcı';
   if (t === 'referans') return 'Referans';
-  if (t === 'kose' || t === 'kose-yazisi') return 'Köşe yazısı';
   return turEtiketi(h.data) ?? 'Yazı';
 };
 

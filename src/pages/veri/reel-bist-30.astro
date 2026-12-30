@@ -98,7 +98,7 @@ const jsonLd = sayfaSemasi({
     <!-- finfolis Kimliğine Özel Grafik Bileşeni -->
     <ReelBistGrafik
       noktalar={noktalar}
-      donemler={donemler}
+      donemler={donemler as (Omit<(typeof donemler)[number], 'sinirlar'> & { sinirlar: [string, string] })[]}
       zirve={istatistik.zirve}
       dip={istatistik.dip}
     />

@@ -26,6 +26,9 @@ export function ayBasligi(ay) {
  * Haberleri günlere ayırır. Girdi { id, data: { date, tur } } listesi (koleksiyon girdisi biçimi).
  * Çıktı yeniden eskiye: [{ gun, haberler (eskiden yeniye), bultenler (eskiden yeniye),
  * bulten (günün son bülteni ya da undefined) }]
+ * @template {{ data: { date: Date, tur?: string } }} T
+ * @param {T[]} haberler
+ * @returns {{ gun: string, haberler: T[], bultenler: T[], bulten: T | undefined }[]}
  */
 export function gunlereAyir(haberler) {
   const harita = new Map();
@@ -34,7 +37,7 @@ export function gunlereAyir(haberler) {
     if (!harita.has(gun)) harita.set(gun, { gun, haberler: [], bultenler: [] });
     harita.get(gun)[h.data.tur === 'bulten' ? 'bultenler' : 'haberler'].push(h);
   }
-  const zaman = (h) => h.data.date.valueOf();
+  const zaman = (/** @type {T} */ h) => h.data.date.valueOf();
   return [...harita.values()]
     .map(({ gun, haberler: hs, bultenler }) => ({
       gun,
@@ -47,7 +50,9 @@ export function gunlereAyir(haberler) {
 
 /**
  * Ay takvimi: pazartesiyle başlayan haftalar; her hücre { gun, sayi } ya da boşluk için null.
- * @param ay "YYYY-AA"  @param sayilar Map<gun, haber sayısı>
+ * @param {string} ay "YYYY-AA"
+ * @param {Map<string, number>} sayilar gün → haber sayısı
+ * @returns {({ gun: string, no: number, sayi: number } | null)[][]}
  */
 export function ayTakvimi(ay, sayilar) {
   const [y, a] = ay.split('-').map(Number);
@@ -107,7 +112,12 @@ export function isoHafta(gun) {
   return { yil, no, anahtar: `${yil}-${String(no).padStart(2, '0')}` };
 }
 
-/** Günleri (gunlereAyir çıktısı) ISO haftalarına toplar; yeni hafta önce. */
+/**
+ * Günleri (gunlereAyir çıktısı) ISO haftalarına toplar; yeni hafta önce.
+ * @template {{ gun: string, haberler: unknown[] }} G
+ * @param {G[]} gunler
+ * @returns {{ yil: number, no: number, anahtar: string, gunler: G[], ilk: string, son: string, sayi: number }[]}
+ */
 export function haftalaraAyir(gunler) {
   const harita = new Map();
   for (const g of gunler) {

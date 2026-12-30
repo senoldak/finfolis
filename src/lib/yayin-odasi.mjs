@@ -64,8 +64,10 @@ const SAYI_ALANLARI = ['tur', 'gorulen', 'degerlendirilen', 'yazilan', 'yayimlan
 // Sayaç henüz kayıt tutmuyorsa gösterilecek sabit tarih (sayacın ilk günü, kayıt gelince veriden hesaplanır).
 export const SAYAC_BASLANGICI = '2026-11-03';
 
+/** @typedef {Record<'tur' | 'gorulen' | 'degerlendirilen' | 'yazilan' | 'yayimlanan' | 'bulten' | 'bekleyen', number>} Sayilar */
+
 function topla(gunler) {
-  const t = Object.fromEntries(SAYI_ALANLARI.map((k) => [k, 0]));
+  const t = /** @type {Sayilar} */ (Object.fromEntries(SAYI_ALANLARI.map((k) => [k, 0])));
   const elenen = {};
   for (const g of gunler) {
     for (const k of SAYI_ALANLARI) t[k] += Number(g?.[k] ?? 0) || 0;
@@ -78,10 +80,6 @@ function topla(gunler) {
 const botHaberi = (y) => (y.uretim === undefined || y.uretim === 'bot') && !y.author && (y.tur ?? 'haber') === 'haber' && (!y.yaziTuru || y.yaziTuru === 'haber');
 const haberUrl = (slug) => `/haber/${slug}/`;
 
-/**
- * @param {{ sayac?: { gunler?: Record<string, object> }, yazilar?: Array<{ slug: string, title: string, date: Date, draft?: boolean,
- *   tur?: string, uretim?: string, yaziTuru?: string, author?: string }>, simdi?: Date }} p
- */
 /** Ön bilgideki kjede → pano satırları; kayıt yoksa ya da biçimsizse null (sayı tahmin edilmez). */
 export function zincirKaydi(kjede) {
   const sayi = (v) => Number.isInteger(v) && v >= 0;
@@ -90,6 +88,10 @@ export function zincirKaydi(kjede) {
   return { geriDonus: geri, karsilastirilan: kjede.kontrollert, yenidenCekilen: kjede.hentet };
 }
 
+/**
+ * @param {{ sayac?: { gunler?: Record<string, object> }, yazilar?: Array<{ slug: string, title: string, date: Date, draft?: boolean,
+ *   tur?: string, uretim?: string, yaziTuru?: string, author?: string, kjede?: object }>, simdi?: Date }} p
+ */
 export function yayinOdasiVerisi({ sayac, yazilar = [], simdi = new Date() } = {}) {
   const bugun = istanbulGunu(simdi);
   const kayitli = Object.keys(sayac?.gunler ?? {}).sort();
@@ -100,7 +102,7 @@ export function yayinOdasiVerisi({ sayac, yazilar = [], simdi = new Date() } = {
 
   const dun = dunGunu ? { tarih: dunGunu, ...topla([sayac.gunler[dunGunu]]).sayilar } : null;
   const haftaToplam = son7.length ? topla(son7.map((g) => sayac.gunler[g])) : null;
-  const hafta = haftaToplam ? { bas: son7[0], son: son7.at(-1), gun: son7.length, ...haftaToplam.sayilar } : null;
+  const hafta = haftaToplam ? { bas: son7[0], son: /** @type {string} */ (son7.at(-1)), gun: son7.length, ...haftaToplam.sayilar } : null;
 
   const yayinda = yazilar.filter((y) => !y.draft && y.date <= simdi).sort((a, b) => b.date - a.date);
   const uzun = yayinda.find((y) => y.uretim === 'yazi-isleri');

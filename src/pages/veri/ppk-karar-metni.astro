@@ -132,16 +132,16 @@ const jsonLd = sayfaSemasi({
               </div>
               <div>
                 <dt>Değişiklik (cümle)</dt>
-                <dd>{toplam(son.fark.ozet)}</dd>
+                <dd>{toplam(son.fark!.ozet)}</dd>
               </div>
               <div>
                 <dt>Aynı kalan cümle</dt>
-                <dd>{son.fark.ozet.ayni}</dd>
+                <dd>{son.fark!.ozet.ayni}</dd>
               </div>
             </dl>
-            <div class="ppk-fark" set:html={listeHtml(son.fark.satirlar)} />
+            <div class="ppk-fark" set:html={listeHtml(son.fark!.satirlar)} />
             <p class="veri-notu ppk-sayim">
-              Eklenen {son.fark.ozet.eklenen} · silinen {son.fark.ozet.silinen} · değişen {son.fark.ozet.degisen} · aynı {son.fark.ozet.ayni} cümle.
+              Eklenen {son.fark!.ozet.eklenen} · silinen {son.fark!.ozet.silinen} · değişen {son.fark!.ozet.degisen} · aynı {son.fark!.ozet.ayni} cümle.
             </p>
           </section>
 

@@ -125,7 +125,10 @@ const nadirMi = (w) => {
 // Gövdedeki bağlantı adresleri sayılmaz, yalnız metin.
 const govdeMetni = (s) => String(s ?? '').replace(/\]\([^)]*\)/g, ']');
 
-/** Haberin gösterilecek kaynakları; bülten, anahtar yoksa, iz yoksa ya da çözülemezse boş. govde: haberin metni. */
+/**
+ * Haberin gösterilecek kaynakları; bülten, anahtar yoksa, iz yoksa ya da çözülemezse boş. govde: haberin metni.
+ * @returns {{ ad: string, url: string }[]}
+ */
 export function haberKaynaklari(haber) {
   if (!haber?.kaynakIzi || haber.tur === 'bulten') return [];
   let iz;

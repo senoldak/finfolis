@@ -58,7 +58,8 @@ const gercekBul = (k: any) => {
   if (k.model === 'tufe') return bul(RESMI.enflasyon?.satirlar ?? [])?.aylik ?? null;
   if (k.model === 'sanayi') return bul(RESMI.sanayi?.satirlar ?? [])?.yillik ?? null;
   if (k.model.startsWith('hal-')) {
-    const d = halTuik[k.hedef]?.[k.model.slice(4)];
+    // Dönüşüm kütüphanesi tipsizdir: ay → grup → log değişim.
+    const d = (halTuik as Record<string, Record<string, number> | undefined>)[k.hedef]?.[k.model.slice(4)];
     return d == null ? null : yuzdeye(d);
   }
   return null;
@@ -212,7 +213,7 @@ const durumYaz = (ad: string) =>
             </dl>
             <p class="veri-notu">
               Örneklem dışı hata {hataYaz(ad, m.karne.tum.model)}, en iyi tabanınki {hataYaz(ad, m.karne.tum.bazlar[m.karne.enIyiBaz])} ({BAZ_AD[m.karne.enIyiBaz]}).
-              {c.n > 0 && ` Canlı karne: yayımlanan ${c.n} tahminin hatası ${hataYaz(ad, c.rmse)}.`}{' '}
+              {c.n > 0 && ` Canlı karne: yayımlanan ${c.n} tahminin hatası ${hataYaz(ad, c.rmse!)}.`}{' '}
               <a href={`#${ad}`}>Karne ve yöntem</a>
             </p>
             {ad.startsWith('hal-') && <p class="veri-notu">{halBilgi} Hal fiyatındaki değişim: {yuzdeYaz(m.simdi.hal, 1)}.</p>}
@@ -366,7 +367,7 @@ const durumYaz = (ad: string) =>
               {oran(k.son.kapsama80)} ve {oran(k.son.kapsama95)}. Fark testindeki p değeri küçüldükçe, model ile taban
               arasındaki farkın şans eseri çıkmış olma ihtimali azalır. Kapı için p, {sayiYaz(T.kapiP, 2)} altında olmalı.
               {c.n > 0 &&
-                ` Canlı karne: yayımlanan ${c.n} tahminin hatası ${hataYaz(ad, c.rmse)}. Gerçekleşenin %80 aralıkta kaldığı tahminlerin payı ${oran(c.kapsama80)}.`}
+                ` Canlı karne: yayımlanan ${c.n} tahminin hatası ${hataYaz(ad, c.rmse!)}. Gerçekleşenin %80 aralıkta kaldığı tahminlerin payı ${oran(c.kapsama80!)}.`}
             </p>
 
             <div class="prose veri-aciklama tahmin-yontem">

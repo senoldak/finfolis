@@ -5,6 +5,11 @@
 const AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
 const oranYaz = (n) => `%${String(n).replace('.', ',')}`;
 
+/**
+ * @param {{ tarih: string, oran: number }[] | undefined} gecmis
+ * @param {string} [siklik]
+ * @returns {{ t: number, ad: string, yon: 'artis' | 'indirim' }[]}
+ */
 export function ppkOlaylari(gecmis, siklik = 'ay') {
   const sonuc = [];
   const sirali = [...(gecmis ?? [])].filter((g) => g && typeof g.oran === 'number' && /^\d{4}-\d{2}-\d{2}/.test(g.tarih ?? ''));

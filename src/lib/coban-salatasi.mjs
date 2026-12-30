@@ -28,6 +28,8 @@ export const TARIF = [
 const ayNo = (ay) => Number(ay.slice(0, 4)) * 12 + Number(ay.slice(5, 7)) - 1;
 const degisim = (simdi, once) => (once > 0 ? 100 * (simdi / once - 1) : null);
 
+/** @typedef {{ ad: string, miktar: number, birim: string, anahtar: string, fiyat: number, tutar: number }} Kalem */
+
 // Bir ayın ürün fiyatlarından ({ anahtar: [fiyat, gün] }) tarifin maliyeti: { toplam, kalemler } ya da null.
 export function maliyet(urunler) {
   const kalemler = [];
@@ -41,6 +43,11 @@ export function maliyet(urunler) {
 }
 
 // Kalemlerin toplam içindeki payı (yüzde).
+/**
+ * @template {{ tutar: number }} K
+ * @param {K[]} kalemler
+ * @returns {(K & { pay: number })[]}
+ */
 export function paylar(kalemler) {
   const toplam = kalemler.reduce((p, c) => p + c.tutar, 0);
   return kalemler.map((k) => ({ ...k, pay: toplam > 0 ? (100 * k.tutar) / toplam : 0 }));
@@ -48,6 +55,7 @@ export function paylar(kalemler) {
 
 // [{ ay, t, gun, toplam, aylik, yillik, ort12, kalemler: [{ ..., aylik, yillik }] }], hesaplanamayan aylar yok.
 export function salataSerisi(aylar) {
+  /** @type {Record<string, { toplam: number, kalemler: Kalem[] }>} */
   const m = {};
   for (const ay of Object.keys(aylar)) {
     const r = maliyet(aylar[ay].urunler ?? {});

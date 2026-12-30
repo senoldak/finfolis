@@ -93,7 +93,7 @@ const kimlik = `zg-${baslik.toLowerCase().replace(/[^a-z0-9ğüşıöç]+/g, '-'
         gruplar.length > 1 && (
           <div class="filtre-kumesi grup-kumesi" role="group" aria-label={grupEtiketi ?? 'Seçim'}>
             {gruplar.map((g, i) => (
-              <button type="button" class:list={['filtre-btn', { aktif: i === 0 }]} data-grup={g.id} aria-pressed={String(i === 0)}>
+              <button type="button" class:list={['filtre-btn', { aktif: i === 0 }]} data-grup={g.id} aria-pressed={String(i === 0) as 'true' | 'false'}>
                 {g.ad}
               </button>
             ))}
@@ -104,7 +104,7 @@ const kimlik = `zg-${baslik.toLowerCase().replace(/[^a-z0-9ğüşıöç]+/g, '-'
         !araliksiz && (
           <div class="filtre-kumesi" role="group" aria-label="Zaman aralığı">
             {araliklar.map((a) => (
-              <button type="button" class:list={['filtre-btn', { aktif: a.id === 'tum' }]} data-aralik={a.id} aria-pressed={String(a.id === 'tum')}>
+              <button type="button" class:list={['filtre-btn', { aktif: a.id === 'tum' }]} data-aralik={a.id} aria-pressed={String(a.id === 'tum') as 'true' | 'false'}>
                 {a.ad}
               </button>
             ))}

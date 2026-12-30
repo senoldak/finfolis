@@ -28,13 +28,22 @@ const logOrtalama = (a, b, grup, sinir) => {
 };
 
 // [{ ay, t, gun, aylik: {toplam, sebze, meyve}, yillik: {...}, urun: { aylik: {...}, yillik: {...} } }], değerler yüzde.
+/** @typedef {Record<'toplam' | 'sebze' | 'meyve', number | null>} GrupDegerleri */
+
 export function degisimSerisi(aylar) {
   const deg = halDegisimleri(aylar);
   return Object.keys(aylar)
     .sort()
     .map((ay) => {
       const once = aylar[oncekiAy(ay, 12)]?.urunler;
-      const r = { ay, t: ayNo(ay), gun: aylar[ay].gunler.length, aylik: {}, yillik: {}, urun: { aylik: deg[ay]?.urun ?? {}, yillik: {} } };
+      const r = {
+        ay,
+        t: ayNo(ay),
+        gun: aylar[ay].gunler.length,
+        aylik: /** @type {GrupDegerleri} */ ({}),
+        yillik: /** @type {GrupDegerleri} */ ({}),
+        urun: { aylik: deg[ay]?.urun ?? {}, yillik: /** @type {Partial<Record<keyof GrupDegerleri, number>>} */ ({}) },
+      };
       for (const g of GRUPLAR) {
         r.aylik[g] = deg[ay]?.[g] != null ? yuzdeye(deg[ay][g]) : null;
         const y = once ? logOrtalama(aylar[ay].urunler, once, g, LN10) : null;

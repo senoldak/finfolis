@@ -444,7 +444,7 @@ const sonTuzelPay = son && son.toplam > 0 ? (son.tuzel / son.toplam) * 100 : 0;
 
     function guncelleGrafik(veri: MevduatItem[]) {
       aktifVeri = veri;
-      container.dataset.aktifSeri = aktifSeri;
+      container!.dataset.aktifSeri = aktifSeri;
       yenileEksenler(aktifVeri);
 
       cizgiToplam.setAttribute('d', cizgiUret(aktifVeri, 'toplam'));

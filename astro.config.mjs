@@ -17,7 +17,7 @@ import { grafEtkilesimDenetle } from './src/lib/graf/etkilesim-denetim.mjs';
 const grafEtkilesim = () => ({
   name: 'graf-etkilesim',
   hooks: {
-    'astro:build:done': async ({ dir, logger }) => {
+    'astro:build:done': async (/** @type {{ dir: URL, logger: import('astro').AstroIntegrationLogger }} */ { dir, logger }) => {
       const { sayfa, grafik, hatalar } = await grafEtkilesimDenetle(fileURLToPath(dir));
       if (hatalar.length) throw new Error(`Etkileşimsiz grafik (${hatalar.length}):\n${hatalar.slice(0, 20).join('\n')}`);
       logger.info(`${sayfa} sayfada ${grafik} grafik: hepsi etkileşimli.`);
@@ -44,7 +44,7 @@ function tarihler() {
       continue;
     }
     const on = md.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
-    const alan = (k) => on.match(new RegExp(`^${k}:\\s*"?([^"\\r\\n]*)"?`, 'm'))?.[1]?.trim();
+    const alan = (/** @type {string} */ k) => on.match(new RegExp(`^${k}:\\s*"?([^"\\r\\n]*)"?`, 'm'))?.[1]?.trim();
     if (alan('draft') === 'true' || !onyuzMaddesiYayinda(md)) continue;
     const d = new Date(alan('date') ?? '');
     if (Number.isNaN(d.valueOf())) continue;
@@ -73,7 +73,7 @@ function tarihler() {
 const T = tarihler();
 
 // Haber adresinin kimliği (/haber/<id>/ → id) ya da undefined.
-const haberId = (url) => {
+const haberId = (/** @type {string} */ url) => {
   const h = new URL(url).pathname.match(/^\/haber\/([^/]+)\/$/);
   return h ? decodeURIComponent(h[1]) : undefined;
 };
@@ -81,11 +81,13 @@ const haberId = (url) => {
 // Veri sayfalarının (/veri/…) lastmod'u: resmi verinin siteye alındığı zaman (src/data/resmi.json).
 // Bölümü hiç alınamamış sayfa noindex olur ve haritaya girmez.
 function veriTarihleri() {
+  /** @typedef {{ alinma?: string }} Bolum */
+  /** @type {Partial<Record<'kur' | 'faiz' | 'enflasyon' | 'konut' | 'issizlik' | 'rezerv', Bolum>>} */
   let r = {};
   try {
     r = JSON.parse(readFileSync('./src/data/resmi.json', 'utf8'));
   } catch {}
-  const t = (b) => (b?.alinma ? new Date(b.alinma) : undefined);
+  const t = (/** @type {Bolum | undefined} */ b) => (b?.alinma ? new Date(b.alinma) : undefined);
   const harita = new Map([
     ['/veri/dolar-kuru/', t(r.kur)],
     ['/veri/euro-kuru/', t(r.kur)],

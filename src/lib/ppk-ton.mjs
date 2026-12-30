@@ -123,7 +123,7 @@ const ort = (xs) => (xs.length ? Math.round((xs.reduce((a, b) => a + b, 0) / xs.
 // Aynı gün yayımlanan metinlerde karar önce gelir (ECB'nin basın toplantısı metni kararla aynı gün).
 const TUR_GRUBU = { konusma: 'konusma', rapor_er: 'rapor', rapor_fir: 'rapor' };
 
-export function donguler(belgeler, puanlar, { ikinci = 'ozet', ekGruplar = TUR_GRUBU } = {}) {
+export function donguler(belgeler, puanlar, /** @type {{ ikinci?: string, ekGruplar?: Record<string, string> }} */ { ikinci = 'ozet', ekGruplar = TUR_GRUBU } = {}) {
   const sirali = [...belgeler].sort((a, b) => a.tarih.localeCompare(b.tarih) || (b.tur === 'karar') - (a.tur === 'karar'));
   const grupAdlari = [...new Set(Object.values(ekGruplar))];
   const sonuc = [];

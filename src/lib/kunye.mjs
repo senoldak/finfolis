@@ -12,7 +12,12 @@ export const KISISEL_SAYFA = 'https://ferden.dev/';
 
 const AD = /(kifobu|finfolis|JEN DUME|jenDume|tidsrøst|ferden\.dev)/;
 
-/** Paragrafı parçalara böler: [{ metin, adres? }]; yayın adı ya da ferden.dev olan parçanın adresi dolu. kisiselAdres: ferden.dev'in sayfanın dilindeki adresi. */
+/**
+ * Paragrafı parçalara böler: [{ metin, adres? }]; yayın adı ya da ferden.dev olan parçanın adresi dolu. kisiselAdres: ferden.dev'in sayfanın dilindeki adresi.
+ * @param {string} paragraf
+ * @param {string} [kisiselAdres]
+ * @returns {{ metin: string, adres?: string }[]}
+ */
 export function kunyeParcalari(paragraf, kisiselAdres = KISISEL_SAYFA) {
   const adresler = { ...YAYINLAR, 'ferden.dev': kisiselAdres };
   return paragraf

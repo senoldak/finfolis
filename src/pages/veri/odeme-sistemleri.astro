@@ -52,7 +52,7 @@ const noktalar1 = satirlar.map((s) => [
 ]);
 // Sayfa hesabı: ortalama FAST ödemesi, TL.
 const gruplar2 = [{ id: 'ort', ad: 'Ortalama', seriler: [{ id: 'ort', ad: 'Ortalama FAST ödemesi', renk: 'murekkep' as const }] }];
-const noktalar2 = satirlar.filter((s) => s.fastAdet && s.fastTutar).map((s) => [ayAnahtari(s), s.fastTutar! / s.fastAdet!]);
+const noktalar2 = satirlar.filter((s) => s.fastAdet && s.fastTutar).map((s) => [ayAnahtari(s), (s.fastTutar as number) / s.fastAdet!]);
 
 const amacToplamTutar = amac ? amac.amaclar.reduce((a, x) => a + x.tutar, 0) : 0;
 const amacToplamAdet = amac ? amac.amaclar.reduce((a, x) => a + x.adet, 0) : 0;

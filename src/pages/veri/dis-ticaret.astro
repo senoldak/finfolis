@@ -27,7 +27,7 @@ const kayan = Object.fromEntries(ALANLAR.map((a) => [a, kayanToplam(satirlar, a,
 const t = (s: { yil: number; ay: number }) => s.yil * 12 + s.ay - 1;
 const noktalar = (alanlar: readonly Alan[]) =>
   satirlar
-    .map((s, i) => [t(s), ...alanlar.map((a) => (kayan[a][i] == null ? null : kayan[a][i]! / 1e6))])
+    .map((s, i) => [t(s), ...alanlar.map((a) => (kayan[a][i] == null ? null : (kayan[a][i] as number) / 1e6))])
     .filter((n) => n.slice(1).some((v) => v != null));
 const k12Ihracat = satirlar.length >= 12 ? (kayan.ihracat.at(-1) as number) : null;
 

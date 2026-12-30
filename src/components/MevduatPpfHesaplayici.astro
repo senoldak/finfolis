@@ -179,19 +179,19 @@ const {
 <script>
   import { mevduatHesapla, ppfHesapla } from '../lib/hesap/mevduat-ppf.mjs';
 
-  const formatPara = (sayi) => '₺' + sayi.toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  const formatYuzde = (sayi) => '%' + sayi.toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  const oranYaz = (o) => '%' + (o * 100).toLocaleString('tr-TR', { maximumFractionDigits: 1 }) + ' stopaj';
-  const yaz = (id, metin) => {
+  const formatPara = (sayi: number) => '₺' + sayi.toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const formatYuzde = (sayi: number) => '%' + sayi.toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const oranYaz = (o: number) => '%' + (o * 100).toLocaleString('tr-TR', { maximumFractionDigits: 1 }) + ' stopaj';
+  const yaz = (id: string, metin: string) => {
     const e = document.getElementById(id);
     if (e) e.textContent = metin;
   };
 
   function hesapla() {
-    const anapara = parseFloat(document.getElementById('hesap-anapara').value) || 0;
-    const gun = parseInt(document.getElementById('hesap-gun').value, 10) || 1;
-    const mev = mevduatHesapla({ anapara, yillikFaiz: parseFloat(document.getElementById('hesap-mevduat-faiz').value) || 0, gun });
-    const ppf = ppfHesapla({ anapara, yillikGetiri: parseFloat(document.getElementById('hesap-ppf-getiri').value) || 0, gun });
+    const anapara = parseFloat((document.getElementById('hesap-anapara') as HTMLInputElement).value) || 0;
+    const gun = parseInt((document.getElementById('hesap-gun') as HTMLInputElement).value, 10) || 1;
+    const mev = mevduatHesapla({ anapara, yillikFaiz: parseFloat((document.getElementById('hesap-mevduat-faiz') as HTMLInputElement).value) || 0, gun });
+    const ppf = ppfHesapla({ anapara, yillikGetiri: parseFloat((document.getElementById('hesap-ppf-getiri') as HTMLInputElement).value) || 0, gun });
 
     yaz('mevduat-stopaj-rozet', oranYaz(mev.stopajOrani || 0));
     yaz('mevduat-net-kazanc', formatPara(mev.netKazanc));
@@ -229,7 +229,7 @@ const {
     btn.addEventListener('click', () => {
       document.querySelectorAll('.gun-buton').forEach((b) => b.classList.remove('aktif'));
       btn.classList.add('aktif');
-      document.getElementById('hesap-gun').value = btn.getAttribute('data-gun');
+      (document.getElementById('hesap-gun') as HTMLInputElement).value = btn.getAttribute('data-gun')!;
       hesapla();
     });
   });

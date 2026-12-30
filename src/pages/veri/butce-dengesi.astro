@@ -32,7 +32,7 @@ const mt = (binTl: number, isaretli = false, o = 1) => {
 };
 
 const noktalar1 = satirlar
-  .map((s, i) => [ayAnahtari(s), kDenge[i] == null ? null : kDenge[i]! / 1e6, kFaizDisi[i] == null ? null : kFaizDisi[i]! / 1e6])
+  .map((s, i) => [ayAnahtari(s), kDenge[i] == null ? null : (kDenge[i] as number) / 1e6, kFaizDisi[i] == null ? null : (kFaizDisi[i] as number) / 1e6])
   .filter((n) => n[1] != null);
 const gruplar1 = [
   {
@@ -44,7 +44,7 @@ const gruplar1 = [
     ],
   },
 ];
-const noktalar2 = satirlar.map((s, i) => [ayAnahtari(s), kFaiz[i] == null ? null : kFaiz[i]! / 1e6]).filter((n) => n[1] != null);
+const noktalar2 = satirlar.map((s, i) => [ayAnahtari(s), kFaiz[i] == null ? null : (kFaiz[i] as number) / 1e6]).filter((n) => n[1] != null);
 const gruplar2 = [
   {
     id: 'hepsi',
@@ -149,7 +149,7 @@ const payNoktalari = ba.flatMap((s, i) => {
   const v = toplamBa('vergi', i);
   const g = toplamBa('gider', i);
   if (!v || !g) return [];
-  const p = (a: BaAlan, b: number) => (toplamBa(a, i)! / b) * 100;
+  const p = (a: BaAlan, b: number) => ((toplamBa(a, i) as number) / b) * 100;
   return [[ayAnahtari(s), ((toplamBa('kdvDahil', i)! + toplamBa('kdvIthal', i)!) / v) * 100, p('gelirVergisi', v), p('kurumlar', v), p('otv', v), p('faiz', g), p('personel', g), p('cariTransfer', g), p('sermaye', g)]];
 });
 const trilyonBa = (n: number | null) => (n == null ? '–' : sayiYaz(n / 1e9, 2));

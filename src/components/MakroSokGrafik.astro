@@ -94,6 +94,19 @@ const gostergeler = veri.gostergeler;
 <script type="application/json" id="makro-sok-veriler" set:html={JSON.stringify(veri)} />
 
 <script>
+interface Sok {
+  label: string;
+  olay: string;
+  diff?: number;
+  pct?: number;
+  sameRet: number | null;
+  nextRet: number | null;
+  ret3m: number | null;
+}
+type Vade = 'sameRet' | 'nextRet' | 'ret3m';
+// İstatistik alanları JSON'dan gelir; tipi yok.
+type Gosterge = { top10: Sok[]; birim?: string; istatistik: any };
+
 function initMakroGrafik() {
     const dataEl = document.getElementById('makro-sok-veriler');
     if (!dataEl) return;
@@ -107,10 +120,10 @@ function initMakroGrafik() {
     if (!root) return;
 
     let seciliGosterge = 'tge';
-    let seciliVade = 'nextRet'; // 'sameRet', 'nextRet', 'ret3m'
+    let seciliVade: Vade = 'nextRet'; // 'sameRet', 'nextRet', 'ret3m'
     let seciliIndeks = 0;
 
-    const gostergeData = veriler.gostergeler;
+    const gostergeData: Record<string, Gosterge> = veriler.gostergeler;
     const svg = document.getElementById('sok-svg');
     const kilavuzG = document.getElementById('kilavuz-cizgiler');
     const cubuklarG = document.getElementById('cubuklar-grubu');
@@ -130,7 +143,7 @@ function initMakroGrafik() {
       btn.addEventListener('click', () => {
         sekmeButonlari.forEach((b) => b.classList.remove('aktif'));
         btn.classList.add('aktif');
-        seciliGosterge = btn.getAttribute('data-gosterge');
+        seciliGosterge = btn.getAttribute('data-gosterge')!;
         seciliIndeks = 0;
         ciz();
       });
@@ -142,12 +155,12 @@ function initMakroGrafik() {
       btn.addEventListener('click', () => {
         vadeButonlari.forEach((b) => b.classList.remove('aktif'));
         btn.classList.add('aktif');
-        seciliVade = btn.getAttribute('data-vade');
+        seciliVade = btn.getAttribute('data-vade') as Vade;
         ciz();
       });
     });
 
-    function sayiFormat(n, ondalik = 1) {
+    function sayiFormat(n: number | null | undefined, ondalik = 1) {
       if (n === null || n === undefined) return '—';
       const s = n.toFixed(ondalik).replace('.', ',');
       return s;
@@ -173,9 +186,9 @@ function initMakroGrafik() {
         vadeAd = '3 Ay Sonra';
       }
 
-      kartVadeEtiket.textContent = `BİST 100 (${vadeAd})`;
-      seritOran.textContent = `Tarihi şokların %${oran}'inde BİST 100 ${vadeAd.toLowerCase()} yükseldi`;
-      seritOrt.textContent = `Ortalama Getiri: ${ort >= 0 ? '+' : ''}%${sayiFormat(ort, 1)}`;
+      kartVadeEtiket!.textContent = `BİST 100 (${vadeAd})`;
+      seritOran!.textContent = `Tarihi şokların %${oran}'inde BİST 100 ${vadeAd.toLowerCase()} yükseldi`;
+      seritOrt!.textContent = `Ortalama Getiri: ${ort >= 0 ? '+' : ''}%${sayiFormat(ort, 1)}`;
 
       // SVG Çizim Parametreleri
       const W = 840;
@@ -200,7 +213,7 @@ function initMakroGrafik() {
       );
 
       // Kılavuz Çizgileri Temizle ve Çiz
-      kilavuzG.innerHTML = `
+      kilavuzG!.innerHTML = `
         <line x1="${PAD_L}" y1="${Y_SIFIR}" x2="${W - PAD_R}" y2="${Y_SIFIR}" stroke="#1b1b1b" stroke-width="1.5" />
         <line x1="${PAD_L}" y1="${Y_SIFIR - MAX_BAR_H}" x2="${W - PAD_R}" y2="${Y_SIFIR - MAX_BAR_H}" stroke="#cfccc2" stroke-width="1" stroke-dasharray="3 3" />
         <line x1="${PAD_L}" y1="${Y_SIFIR + MAX_BAR_H}" x2="${W - PAD_R}" y2="${Y_SIFIR + MAX_BAR_H}" stroke="#cfccc2" stroke-width="1" stroke-dasharray="3 3" />
@@ -217,7 +230,7 @@ function initMakroGrafik() {
 
       items.forEach((it, idx) => {
         const cx = PAD_L + idx * slotWidth + slotWidth / 2;
-        const sokVal = it.diff ?? it.pct;
+        const sokVal = (it.diff ?? it.pct)!;
         const bistVal = it[seciliVade];
 
         // 1. Şok Çubuğu (Daima aşağı / negatif yönde)
@@ -270,13 +283,13 @@ function initMakroGrafik() {
         `;
       });
 
-      cubuklarG.innerHTML = cubuklarHtml;
+      cubuklarG!.innerHTML = cubuklarHtml;
 
       // Event Listener: Hover ve Click
-      const gruplar = cubuklarG.querySelectorAll('.sok-sutun-grup');
+      const gruplar = cubuklarG!.querySelectorAll('.sok-sutun-grup');
       gruplar.forEach((grp) => {
         grp.addEventListener('mouseenter', () => {
-          const idx = parseInt(grp.getAttribute('data-index'), 10);
+          const idx = parseInt(grp.getAttribute('data-index')!, 10);
           seciliIndeks = idx;
           guncelleKart(items[idx], birim);
           vurgulaGrup(gruplar, idx);
@@ -286,7 +299,7 @@ function initMakroGrafik() {
       guncelleKart(items[seciliIndeks], birim);
     }
 
-    function vurgulaGrup(gruplar, targetIdx) {
+    function vurgulaGrup(gruplar: NodeListOf<Element>, targetIdx: number) {
       gruplar.forEach((g, i) => {
         const arka = g.querySelector('.sutun-arka');
         const txt = g.querySelector('.tarih-etiket');
@@ -302,29 +315,29 @@ function initMakroGrafik() {
       });
     }
 
-    function guncelleKart(item, birim) {
+    function guncelleKart(item: Sok | undefined, birim: string) {
       if (!item) return;
-      kartDonem.textContent = item.label;
-      kartOlay.textContent = item.olay;
+      kartDonem!.textContent = item.label;
+      kartOlay!.textContent = item.olay;
 
       const sokVal = item.diff ?? item.pct;
-      kartSok.textContent = `${sayiFormat(sokVal, 2)} ${birim === 'puan' ? 'pt' : '%'}`;
+      kartSok!.textContent = `${sayiFormat(sokVal, 2)} ${birim === 'puan' ? 'pt' : '%'}`;
 
       const bistVal = item[seciliVade];
       if (bistVal !== null && bistVal !== undefined) {
-        kartBist.textContent = `${bistVal >= 0 ? '▲' : '▼'} %${sayiFormat(Math.abs(bistVal), 1)}`;
-        kartBist.className = `metrik-deger ${bistVal >= 0 ? 'metin-yukselis' : 'metin-dusus'}`;
+        kartBist!.textContent = `${bistVal >= 0 ? '▲' : '▼'} %${sayiFormat(Math.abs(bistVal), 1)}`;
+        kartBist!.className = `metrik-deger ${bistVal >= 0 ? 'metin-yukselis' : 'metin-dusus'}`;
       } else {
-        kartBist.textContent = '—';
-        kartBist.className = 'metrik-deger';
+        kartBist!.textContent = '—';
+        kartBist!.className = 'metrik-deger';
       }
 
       if (item.ret3m !== null && item.ret3m !== undefined) {
-        kart3m.textContent = `${item.ret3m >= 0 ? '▲' : '▼'} %${sayiFormat(Math.abs(item.ret3m), 1)}`;
-        kart3m.className = `metrik-deger ${item.ret3m >= 0 ? 'metin-yukselis' : 'metin-dusus'}`;
+        kart3m!.textContent = `${item.ret3m >= 0 ? '▲' : '▼'} %${sayiFormat(Math.abs(item.ret3m), 1)}`;
+        kart3m!.className = `metrik-deger ${item.ret3m >= 0 ? 'metin-yukselis' : 'metin-dusus'}`;
       } else {
-        kart3m.textContent = '—';
-        kart3m.className = 'metrik-deger';
+        kart3m!.textContent = '—';
+        kart3m!.className = 'metrik-deger';
       }
     }
 
