@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-30T03:41:23.520Z",
+  "guncelleme": "2026-12-30T05:41:18.972Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -1126,16 +1126,16 @@
     {
       "id": "altin",
       "ad": "Ons altın (USD)",
-      "deger": 3560.6001,
+      "deger": 3574.8999,
       "ondalik": 2,
       "simge": "altigen",
       "kaynak": {
         "ad": "Piyasa kapanış verisi",
         "url": "https://finfolis.com/yayin-ilkeleri/#piyasa-verisi"
       },
-      "zaman": "2026-12-29T00:00:00+03:00",
+      "zaman": "2026-12-30T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": -0.1,
+      "degisim": 0.3,
       "gecmis": [
         {
           "tarih": "2026-10-01",
@@ -1386,8 +1386,8 @@
           "deger": 3564.2
         },
         {
-          "tarih": "2026-12-29",
-          "deger": 3560.6001
+          "tarih": "2026-12-30",
+          "deger": 3574.8999
         }
       ],
       "onEk": "$"
