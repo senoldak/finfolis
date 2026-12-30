@@ -164,9 +164,9 @@ export default defineConfig({
   // olan graf-N.svg resimleri etkileşimli karta döner (src/lib/graf/yazi-grafik.mjs).
   // Grafik önce gelir: açıklamaya giren sözlük bağlantısı kart dönüşümünü durdurur.
   markdown: { processor: satteri({ hastPlugins: [satteriGraf(), sozlukBagla] }) },
-  // CSP (public/_headers) satır içi stile izin vermez; tüm CSS ayrı dosya olarak yüklenir.
+  // Tüm CSS ayrı dosya olarak yüklenir (önbellekte kalır).
   build: { concurrency: 1, inlineStylesheets: 'never' },
-  // Aynı nedenle betikler de satır içine gömülmez (küçük betikler varsayılan olarak gömülür ve CSP'ye takılır).
+  // Betikler satır içine gömülmez (küçük betikler varsayılan olarak gömülür ve CSP script-src'ye takılır).
   vite: {
     build: { assetsInlineLimit: 0 },
     plugins: [{
