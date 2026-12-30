@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { tabloAyikla, yaz } from './yazar.mjs';
-import { seridiSuz, tabloKaynaktaMi } from './yayin-kurulu.mjs';
+import { birimsizFiyat, seridiSuz, tabloKaynaktaMi } from './yayin-kurulu.mjs';
 
 const KAYNAK = 'Enflasyon yüzde 3,7 oldu. Önceki ay yüzde 3,3 idi. Dolar 49,2 liraya çıktı.';
 const iyiTablo = { baslik: 'Enflasyon', sutunlar: ['Ay', 'Yıllık'], satirlar: [['Eylül', 'yüzde 3,7'], ['Ağustos', 'yüzde 3,3']] };
@@ -76,4 +76,19 @@ test('grafikKaynaktaMi ve seridiSuz: kaynaksız grafik düşer', () => {
   assert.equal(seridiSuz({ baslik: 'b', spot: 's', govde: 'g', grafik: iyi }, aday).grafik, iyi);
   const kotu = grafikAyikla({ ...grafik, satirlar: [{ etiket: 'A', deger: 'yüzde 9,9' }, { etiket: 'B', deger: 'yüzde 3,3' }] });
   assert.equal('grafik' in seridiSuz({ baslik: 'b', spot: 's', govde: 'g', grafik: kotu }, aday), false);
+});
+
+test('birimsizFiyat: para birimi hiçbir yerde yazmayan fiyat tablosu düşer', () => {
+  const t = (sutunlar, satirlar, baslik = 'Piyasa verileri') => ({ baslik, sutunlar, satirlar });
+  const altin = t(['Varlık', 'Değer', 'Değişim'], [['Altın', '121.808,00', '-5.644,00'], ['Nifty', '25.800,60', '+286,30']]);
+  assert.equal(birimsizFiyat(altin), true);
+  assert.equal('tablo' in seridiSuz({ baslik: 'b', spot: 's', govde: 'g', tablo: altin }, { kaynakMetni: '121,808.00 -5,644.00 25,800.60 +286.30' }), false);
+  // Birim başlıkta, sütunda, hücrede ya da ayrı sütunda olabilir; yalnız değişim veren tablo ve endeks fiyat değildir.
+  assert.equal(birimsizFiyat(t(['Varlık', 'Değer'], [['Altın', '3.601']], 'Ons altın (dolar)')), false);
+  assert.equal(birimsizFiyat(t(['Petrol Türü', 'Fiyat (Dolar)', 'Değişim (Yüzde)'], [['Brent', '88,43', '-1,05']])), false);
+  assert.equal(birimsizFiyat(t(['Varlık', 'Fiyat'], [['Bitcoin', '62.802 $']])), false);
+  assert.equal(birimsizFiyat(t(['Gösterge', 'Değer', 'Birim'], [['Brent Petrol Fiyatı', '90,60', 'Dolar']])), false);
+  assert.equal(birimsizFiyat(t(['Metal', 'Değişim (yüzde)'], [['Spot Altın', '-1,1']])), false);
+  assert.equal(birimsizFiyat(t(['Gösterge', 'Değer'], [['Bitcoin varlığı (adet)', '94,68']])), false);
+  assert.equal(birimsizFiyat(t(['Endeks', 'Değer'], [['S&P 500', '7.313,68']])), false);
 });

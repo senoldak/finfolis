@@ -78,6 +78,22 @@ export function tabloKaynaktaMi(tablo, kaynak) {
   return tablo.satirlar.every((satir) => satir.every((hucre) => dogrula(hucre, [kaynak]).tamam));
 }
 
+// Fiyat satırı birimsizse okur rakamı yanlış para biriminde okur (22 Kasım 2026: rupi cinsinden altın "121.808,00" diye
+// çıktı; bot kaynak sayfasındaki fiyat bandını tabloya çevirmişti). Birim başlıkta, sütun adında ya da satırda aranır.
+const FIYAT_SATIRI = /fiyat|altın|gümüş|platin|pal+adyum|bakır|petrol|brent|wti|murban|doğal gaz|bitcoin|ethereum|solana|xrp/;
+const FIYAT_SUTUNU = /fiyat|değer|kapanış|seviye/;
+const ORAN = /değişim|fark|oran|getiri|büyüme|pay\b/;
+const BIRIM = /[%$€£₺¥₹]|yüzde|dolar|avro|euro|sterlin|\btl\b|lira|\byen\b|yuan|rupi|ruble|riyal|dirhem|frank|sent|peni|puan|adet|\busd\b|\beur\b/;
+const kucukTr = (s) => String(s ?? '').toLocaleLowerCase('tr');
+export function birimsizFiyat({ baslik, sutunlar, satirlar }) {
+  if (BIRIM.test(kucukTr(baslik))) return false;
+  const adlar = sutunlar.map(kucukTr);
+  return satirlar.some((satir) => {
+    if (!FIYAT_SATIRI.test(kucukTr(satir[0])) || ORAN.test(kucukTr(satir[0])) || satir.some((h) => BIRIM.test(kucukTr(h)))) return false;
+    return satir.some((h, i) => i > 0 && FIYAT_SUTUNU.test(adlar[i]) && !ORAN.test(adlar[i]) && !BIRIM.test(adlar[i]) && /^[+−-]?\d[\d.,]*$/.test(String(h).trim()));
+  });
+}
+
 // Grafiğin her değeri (satır metni) kaynakta geçmeli; etiketler (ör. ülke adı) kontrol edilmez.
 export function grafikKaynaktaMi(grafik, kaynak) {
   if (!grafik?.satirlar?.length) return false;
@@ -89,7 +105,7 @@ export function seridiSuz(yazi, aday) {
   const { rakamlar, sirada, tablo, grafik, ...kalan } = yazi;
   const iyi = (rakamlar ?? []).filter((r) => r?.deger && dogrula(`${r.etiket}: ${r.deger}`, [kaynak]).tamam).slice(0, 4);
   const sOk = sirada && tarihKaynaktaMi(sirada.tarih, kaynak) && dogrula(sirada.olay, [kaynak]).tamam;
-  const tOk = tablo && tabloKaynaktaMi(tablo, kaynak);
+  const tOk = tablo && tabloKaynaktaMi(tablo, kaynak) && !birimsizFiyat(tablo);
   const gOk = !tOk && grafik && grafikKaynaktaMi(grafik, kaynak);
   return {
     ...kalan,

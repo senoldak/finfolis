@@ -16,7 +16,6 @@ rakamlar:
     deger: "83.919,71"
   - etiket: "Nifty"
     deger: "25.800,60"
-tablo: {"baslik":"Piyasa verileri","sutunlar":["Varlık","Değer","Değişim"],"satirlar":[["Altın","121.808,00","-5.644,00"],["Gümüş","148.325,00","-9.157,00"],["Sensex","83.919,71","+897,96"],["Nifty","25.800,60","+286,30"]]}
 why_matters: "Hindistan'ın değerli metal piyasalarındaki yapısal dönüşümü, küresel arz ve talep dengelerini etkileyerek, ülkenin fiyat belirleme ve risk yönetimi süreçlerinde daha merkezi bir rol üstlenmesini sağlıyor."
 key_points:
   - "Yıllık küresel altın talebi 5.000 tona yaklaştı."
