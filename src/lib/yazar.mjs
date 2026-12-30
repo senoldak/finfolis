@@ -8,7 +8,7 @@ const ACIKLAMA =
 export const YAZAR = {
   ad: 'Şenol Dak',
   unvan: 'Gazeteci',
-  rol: 'Gazeteci · öğretmen · üretken yapay zekâ sistemleri · veri analizi ve araştırma',
+  rol: 'Gazeteci · Öğretmen · Üretken Yapay Zekâ Sistemleri · Veri Analizi ve Araştırma',
   slug: 'senol-dak',
   yol: '/yazar/senol-dak/',
   aciklama: ACIKLAMA,
