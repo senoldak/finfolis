@@ -7,7 +7,7 @@ import MevduatPpfHesaplayici from '../../components/MevduatPpfHesaplayici.astro'
 import YasalUyari from '../../components/YasalUyari.astro';
 import { RESMI, gunYaz, sayiYaz } from '../../lib/resmi';
 import { sayfaSemasi } from '../../lib/seo';
-import { faqPageSemasi } from '../../lib/json-ld.mjs';
+import { jsonLdMetni } from '../../lib/json-ld.mjs';
 
 const baslik = 'Mevduat ve para piyasası fonu: Net getiri hesaplayıcı';
 const aciklama =
@@ -63,16 +63,15 @@ const sssSorulari = [
   },
 ];
 
-const faqSemasi = faqPageSemasi(sssSorulari);
 const jsonLd = sayfaSemasi({
   yol,
   ad: baslik,
   aciklama,
-  ekler: faqSemasi ? [faqSemasi] : [],
 });
 ---
 
-<Base baslik={baslik} aciklama={aciklama} jsonLd={jsonLd}>
+<Base title={baslik} description={aciklama}>
+  <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="hesap-sayfasi">
     <Breadcrumb yol={yol} />
 

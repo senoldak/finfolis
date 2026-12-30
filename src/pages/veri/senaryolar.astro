@@ -7,6 +7,7 @@ import DogrudanYanit from '../../components/DogrudanYanit.astro';
 import YasalUyari from '../../components/YasalUyari.astro';
 import { RESMI, ayAdi, sayiYaz } from '../../lib/resmi';
 import { sayfaSemasi } from '../../lib/seo';
+import { jsonLdMetni } from '../../lib/json-ld.mjs';
 import { KAYNAKLAR, cariOnIkiAy } from '../../lib/hesap/stres-testi.mjs';
 
 const baslik = 'Şok duyarlılığı: Petrol, asgari ücret ve kur';
@@ -26,7 +27,8 @@ const isaretli = (n: number, ondalik = 1) => `${n < 0 ? '−' : ''}${sayiYaz(Mat
 const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama });
 ---
 
-<Base baslik={baslik} aciklama={aciklama} jsonLd={jsonLd}>
+<Base title={baslik} description={aciklama}>
+  <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="senaryo-sayfasi">
     <Breadcrumb yol={yol} />
 

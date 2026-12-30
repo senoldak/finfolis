@@ -9,6 +9,7 @@ import YasalUyari from '../../components/YasalUyari.astro';
 import { RESMI } from '../../lib/resmi';
 import { anomaliFisleriUret } from '../../lib/sinyaller/anomali.mjs';
 import { sayfaSemasi } from '../../lib/seo';
+import { jsonLdMetni } from '../../lib/json-ld.mjs';
 
 const baslik = 'Erken Uyarı Radarı & Anomali Sinyalleri';
 const aciklama = 'TCMB likiditesi, rezervler, kartlı harcamalar ve yabancı portföy akımlarında 12 haftalık ortalamadan ±2σ standart sapma aşımı gösteren objektif anomali fişleri.';
@@ -29,7 +30,8 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base baslik={baslik} aciklama={aciklama} jsonLd={jsonLd}>
+<Base title={baslik} description={aciklama}>
+  <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="sinyaller-sayfasi">
     <Breadcrumb yol={yol} />
 
@@ -48,11 +50,6 @@ const jsonLd = sayfaSemasi({
     <DogrudanYanit
       baslik="Sinyal Radarı Nasıl Çalışır?"
       ozet="Seri normal dağılsaydı gözlemlerin yaklaşık %95'i son 12 haftanın ortalamasından en çok 2 standart sapma uzakta kalırdı. Bu bandın dışına çıkan gözlem, son haftalara göre olağan dışı bir hareketi gösterir. Bir kırılmanın kanıtı değildir; ilgili veri sayfasında ayrıca incelenmesi gereken bir işarettir."
-      maddeler={[
-        'Süreç İçi Filtre: Son 12 haftalık kayan pencere baz alınarak hareketli ortalama ve standart sapma hesaplanır.',
-        'Anomali Eşiği: |Z| ≥ 2.0 olan noktalar sarı anomali fişi, |Z| ≥ 3.0 olan uç değerler kırmızı ekstrem sapma fişi alır.',
-        'Yorumsuz Veri: Sinyaller haber başlığı ya da spekülasyon içermez; doğrudan resmi verinin matematiksel kanıtını sunar.'
-      ]}
     />
 
     <section class="radar-paneli">

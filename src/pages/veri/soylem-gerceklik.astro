@@ -7,6 +7,7 @@ import YasalUyari from '../../components/YasalUyari.astro';
 import { RESMI, ayAdi, sayiYaz } from '../../lib/resmi';
 import { TAHMINLER, TUR_ADLARI, belgeler, tahminKarsilastir } from '../../lib/soylem-gerceklik.mjs';
 import { sayfaSemasi } from '../../lib/seo';
+import { jsonLdMetni } from '../../lib/json-ld.mjs';
 
 const baslik = 'Resmî enflasyon tahminleri ve gerçekleşen TÜFE';
 const aciklama =
@@ -26,7 +27,8 @@ const farkYaz = (f: number) => `${f > 0 ? '+' : f < 0 ? '−' : ''}${sayiYaz(Mat
 const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama });
 ---
 
-<Base baslik={baslik} aciklama={aciklama} jsonLd={jsonLd}>
+<Base title={baslik} description={aciklama}>
+  <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="soylem-sayfasi">
     <Breadcrumb yol={yol} />
 
@@ -83,7 +85,7 @@ const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama });
                       <a href={t.url} rel="noopener">{t.belge}</a>
                       <span class="donem">{t.donem}</span>
                     </td>
-                    <td>{TUR_ADLARI[t.tur]}</td>
+                    <td>{TUR_ADLARI[t.tur as keyof typeof TUR_ADLARI]}</td>
                     <td class="sayi">{yuzde(t.deger)}</td>
                     <td class="sayi">{t.fark === null ? '–' : farkYaz(t.fark)}</td>
                   </tr>
