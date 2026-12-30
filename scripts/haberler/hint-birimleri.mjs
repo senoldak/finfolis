@@ -56,13 +56,16 @@ export function hintSayisi(sayi, birim) {
 // Sayı: Türkçe ya da Hint gruplaması, ardından birim. "crore" büyük/küçük harf; "lak" yazım hatası da yakalanır.
 const DESEN = /(?<![\d.,])(\d{1,3}(?:\.\d{2,3})+(?:,\d+)?|\d+\.\d{1,2}|\d+(?:,\d+)?)\s+(lakh?\s+crore|crore|lakh?)\b/gi;
 
+// Aralığın ilk sayısı birimi ikinciden alır: "5.000 ila 10.000 crore" -> "50 milyar ila 100 milyar".
+const ARALIK = /(?<![\d.,])(\d[\d.,]*)(\s*[-–]\s*|\s+(?:ila|ile|veya|ya da)\s+)(?=\d[\d.,]*\s+(lakh?\s+crore|crore|lakh?)\b)/gi;
+
 // Birimsiz Hint gruplaması: son grup üç, öncekiler iki hane ("1.26.251" -> "126.251"). Tarihe uymaz, yıl dört hanedir.
 const GRUPLAMA = /(?<![\d.,])\d{1,2}(?:\.\d{2})+\.\d{3}(?!\d|\.\d)/g;
 
 /** Metindeki "sayı + Hint birimi" kalıplarını ve Hint gruplamasını çevirir. -> { metin, sayi } */
 export function hintBirimleriniCevir(metin) {
   let sayi = 0;
-  const yeni = String(metin).replace(DESEN, (m, n, birim) => {
+  const yeni = String(metin).replace(ARALIK, '$1 $3$2').replace(DESEN, (m, n, birim) => {
     const t = hintSayisi(n, birim);
     if (!t) return m;
     sayi++;

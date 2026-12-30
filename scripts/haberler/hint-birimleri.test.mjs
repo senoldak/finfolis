@@ -50,3 +50,9 @@ test('hintBirimleriniCevir: Hint gruplaması Türkçe binliğe çevrilir; tarih,
   const ayni = '21.10.2026, 1.265.251, 12.30, 26.251,45 ve 1.26';
   assert.deepEqual(hintBirimleriniCevir(ayni), { metin: ayni, sayi: 0 });
 });
+
+test('hintBirimleriniCevir: aralıkta iki sayı da çevrilir', () => {
+  assert.equal(hintBirimleriniCevir('5.000 ila 10.000 crore rupi').metin, '50 milyar ila 100 milyar rupi');
+  assert.equal(hintBirimleriniCevir('2-3 lakh ve 800–1.200 crore').metin, '200 bin-300 bin ve 8 milyar–12 milyar');
+  assert.equal(hintBirimleriniCevir('2026 yılında 5 crore').metin, '2026 yılında 50 milyon');
+});
