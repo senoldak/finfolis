@@ -47,3 +47,5 @@ public/rasathane/
 
 # impeccable tasarım aracı dosyaları
 .impeccable/
+# gömme önbelleği: Actions önbelleğinde durur (.github/workflows/haberler.yml)
+scripts/haberler/gomme-onbellek.json
