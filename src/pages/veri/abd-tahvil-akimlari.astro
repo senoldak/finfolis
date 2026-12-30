@@ -18,10 +18,12 @@ const { ozet, seri } = {
 };
 
 const son = seri.at(-1)!;
-const son4AyNetMilyar = ozet.son4AyTicNetAlimMilyarUsd;
-const son4AyTcmbFarkMilyar = ozet.son4AyTcmbMenkulFarkMilyarUsd;
+const donem = ozet.alimDonemi;
+const milyar = (milyon: number) => sayiYaz(milyon / 1000, 2);
+const enYuksekAlim = seri.reduce((a, b) => (b.netAkim > a.netAkim ? b : a));
+const enYuksekSatis = seri.reduce((a, b) => (b.netAkim < a.netAkim ? b : a));
 
-const description = `Türkiye'nin aylık ABD tahvili net alım-satım verileri (TIC). Nisan-Ağustos döneminde yapılan toplam $${sayiYaz(son4AyNetMilyar, 2)} milyarlık net alım ve TCMB rezervlerindeki menkul kıymet portföyü ile birebir uyumu. Güncel grafik ve tarihsel tablo.`;
+const description = `Türkiye'nin aylık ABD tahvili net alım-satım verileri (TIC). ${donem.etiket} döneminde net alım ${milyar(donem.ticNetMilyonUsd)} milyar dolar, TCMB’nin menkul kıymet rezervindeki artış ${milyar(donem.tcmbFarkMilyonUsd)} milyar dolar. Güncel grafik ve tarihsel tablo.`;
 
 const yol = [
   { ad: 'Anasayfa', href: '/' },
@@ -65,16 +67,16 @@ const tabloVerisi = [...seri].slice(-24).reverse();
 
     <dl class="veri-rakamlar">
       <div>
-        <dt>Son 4 Ay Net Alım (TIC)</dt>
-        <dd class="vurgulu-sayi">+{sayiYaz(son4AyNetMilyar, 2)} milyar $</dd>
+        <dt>{donem.etiket} Net Alım (TIC)</dt>
+        <dd class="vurgulu-sayi">+{milyar(donem.ticNetMilyonUsd)} milyar $</dd>
         <dd class="veri-degisim">
-          {ozet.son4AyDonem} toplamı
+          Beş aylık toplam
         </dd>
       </div>
       <div>
         <dt>TCMB Portföy Artışı</dt>
-        <dd class="tcmb-artis">+{sayiYaz(son4AyTcmbFarkMilyar || 0, 2)} milyar $</dd>
-        <dd class="veri-tarih">Dış Varlıklar / Menkul Kıymet</dd>
+        <dd class="tcmb-artis">+{milyar(donem.tcmbFarkMilyonUsd)} milyar $</dd>
+        <dd class="veri-tarih">Menkul kıymetler, aynı beş ay</dd>
       </div>
       <div>
         <dt>Toplam ABD Tahvili Stoğu</dt>
@@ -109,7 +111,7 @@ const tabloVerisi = [...seri].slice(-24).reverse();
     <!-- Analiz ve Açıklama Bölümü -->
     <div class="veri-izgara">
       <section class="bolum prose veri-aciklama">
-        <h2 class="bolum-baslik">Bu Rakamlar Nasıl Hesaplanıyor ve TCMB İzi Nasıl Bulunuyor?</h2>
+        <h2 class="bolum-baslik">Bu Rakamlar Nasıl Hesaplanıyor ve TCMB Verisiyle Nasıl Karşılaştırılıyor?</h2>
 
         <h3>1. Verinin Kaynağı: ABD Hazine Bakanlığı TIC Sistemi</h3>
         <p>
@@ -117,31 +119,30 @@ const tabloVerisi = [...seri].slice(-24).reverse();
           Türkiye'nin ülke kodu <code>12807</code> olup, Federal Reserve (FRED) veri tabanındaki <code>FORTREASNET12807</code> serisi Türkiye yerleşiklerinin aylık net ABD tahvili işlemlerini milyon dolar cinsinden gösterir.
         </p>
 
-        <h3>2. Kurumsal Dağılım Açıklanmıyorsa TCMB Olduğu Nereden Biliniyor?</h3>
+        <h3>2. Alımı Kimin Yaptığı Açıklanıyor mu?</h3>
         <p>
-          ABD Hazinesi yasal gizlilik gereği alımı yapanın doğrudan Merkez Bankası mı, ticari bankalar mı yoksa özel portföy yöneticileri mi olduğunu ülke bazında ayrıntılandırmaz.
-          Ancak ekonomistler ve veri analistleri bunu <strong>çapraz bilanço kontrolü</strong> ile kesinleştirir:
+          Hayır. ABD Hazinesi, işlemi yapanın merkez bankası mı, ticari banka mı yoksa portföy yöneticisi mi olduğunu ülke bazında açıklamaz.
+          TCMB'nin rezerv tablosu yalnız bir karşılaştırma sağlar:
         </p>
         <ul>
           <li>
-            <strong>TCMB Menkul Kıymet Rezervi:</strong> TCMB'nin her ay IMF standartlarında yayınladığı <em>Uluslararası Rezervler ve Döviz Likiditesi</em> tablosundaki menkul kıymetler portföyü incelenir.
+            <strong>TIC verisi:</strong> {donem.etiket} döneminde Türkiye'nin net alımı <strong>{sayiYaz(donem.ticNetMilyonUsd, 0)} milyon dolar</strong>.
           </li>
           <li>
-            <strong>Matematiksel Uyum:</strong> Nisan 2026'da TCMB kasasındaki döviz cinsi menkul kıymet stoku <strong>2.810 milyon dolar</strong> seviyesindeyken, Ağustos 2026'da <strong>6.751 milyon dolara</strong> çıkmıştır (Artış: <strong>+$3.941 milyon dolar</strong>).
+            <strong>TCMB verisi:</strong> <em>Uluslararası Rezervler ve Döviz Likiditesi</em> tablosundaki menkul kıymetler {donem.tcmbBasEtiket} sonunda{' '}
+            {sayiYaz(donem.tcmbBasStok, 0)} milyon dolar, {donem.tcmbSonEtiket} sonunda {sayiYaz(donem.tcmbSonStok, 0)} milyon dolar. Artış{' '}
+            <strong>{sayiYaz(donem.tcmbFarkMilyonUsd, 0)} milyon dolar</strong>.
           </li>
           <li>
-            Aynı 4 aylık dönemde ABD Hazine verilerindeki Türkiye net alımı <strong>+$3.957 milyon dolardır</strong>. Aradaki %99,6'lık tam örtüşme, alımların neredeyse tamamının TCMB tarafından rezerv yönetimi kapsamında yapıldığını doğrular.
+            İki tutarın yakınlığı alımlarda TCMB'nin payı olabileceğine işaret eder, ama bunu kanıtlamaz: TCMB tablosu menkul kıymetleri ülkeye göre
+            ayırmaz, TIC verisi de alıcıyı göstermez.
           </li>
         </ul>
 
-        <h3>3. Tarihsel Rekorlar Ne Söylüyor?</h3>
-        <p>
-          Grafikte görülen büyük dalgalanmalar Türkiye'nin makroekonomik ve rezerv yönetimi döngülerini yansıtır:
-        </p>
+        <h3>3. Öne Çıkan Aylar</h3>
         <ul>
-          <li><strong>Ağustos 2025 (+9.467 Milyon $):</strong> Rezerv çeşitlendirme ve yüksek ABD tahvil faizlerinden yararlanma adımlarıyla gerçekleşen rekor alım ayı.</li>
-          <li><strong>Mart 2026 (-13.977 Milyon $):</strong> Vadesi gelen tahvillerin nakde çekilmesi ve rezerv kompozisyonundaki likidite ihtiyacıyla gerçekleşen tarihsel en büyük net itfa/satış dönemi.</li>
-          <li><strong>Nisan-Ağustos 2026 (+3.957 Milyon $):</strong> Rezerv kalitesini güçlendirme ve döviz rezervlerini risksiz faiz getirisi sunan ABD Hazine kağıtlarında nemalandırma sürecinin yeniden başlaması.</li>
+          <li><strong>{enYuksekAlim.etiket}:</strong> {sayiYaz(enYuksekAlim.netAkim, 0)} milyon dolar ile 2018'den bu yana en yüksek aylık net alım.</li>
+          <li><strong>{enYuksekSatis.etiket}:</strong> {sayiYaz(Math.abs(enYuksekSatis.netAkim), 0)} milyon dolar ile 2018'den bu yana en yüksek aylık net satış.</li>
         </ul>
 
         <p>

@@ -152,7 +152,8 @@ const ESANLAM: Record<string, string> = {
   '/veri/revizyonlar/': 'düzeltme',
 };
 const SERI_ADLARI = new Map<string, Set<string>>();
-for (const s of veriKatalogu() as { ad: string; sayfa: string }[]) {
+const katalog = veriKatalogu() as { ad: string; sayfa: string }[];
+for (const s of katalog) {
   if (!SERI_ADLARI.has(s.sayfa)) SERI_ADLARI.set(s.sayfa, new Set());
   SERI_ADLARI.get(s.sayfa)!.add(s.ad);
 }
@@ -614,7 +615,7 @@ const araclar = [
             </li>
             <li data-ek={aramaEki('/veri/seri-gezgini/')}>
               <a href="/veri/seri-gezgini/" class="fihrist-baslik-link">Seri Gezgini</a>
-              <span class="fihrist-ozet">157 zaman serisini ara, dördüne kadarını aynı grafikte karşılaştır, CSV indir</span>
+              <span class="fihrist-ozet">{katalog.length} zaman serisini ara, dördüne kadarını aynı grafikte karşılaştır, CSV indir</span>
             </li>
             <li data-ek={aramaEki('/veri/takvim/')}>
               <a href="/veri/takvim/" class="fihrist-baslik-link">Veri Yayın Takvimi</a>
@@ -695,7 +696,7 @@ const araclar = [
               degisim="1 hafta vadeli repo ihale faizi"
               degisimYon="notr"
               aciklama="Para Politikası Kurulu (PPK) resmi politika faizi kararı"
-              kaynak="TCMB PPK · 23 Ekim 2026"
+              kaynak={faiz.sonKarar ? `TCMB PPK · ${gunYaz(faiz.sonKarar.tarih)}` : 'TCMB PPK'}
               seri={faizSeri}
               seriBicim="yuzde"
             />
@@ -713,7 +714,7 @@ const araclar = [
               degisim={`Aylık artış: ▲ %${sayiYaz(enflasyonSon.aylik, 2)}`}
               degisimYon="dusus"
               aciklama={`Resmi tüketici fiyat endeksi yıllık ve aylık değişim oranları (${ayAdi(enflasyonSon)})`}
-              kaynak="TÜİK · Eylül 2026"
+              kaynak={`TÜİK · ${ayAdi(enflasyonSon)}`}
               seri={tufeSeri}
               seriBicim="yuzde"
             />
@@ -765,7 +766,7 @@ const araclar = [
               degisim="Türkiye geneli konut fiyat artışı"
               degisimYon="notr"
               aciklama={`TCMB Konut Fiyat Endeksi Türkiye geneli yıllık nominal artış (${ayAdi(konutSon)})`}
-              kaynak="TCMB EVDS · Eylül 2026"
+              kaynak={`TCMB EVDS · ${ayAdi(konutSon)}`}
               seri={konutSeri}
               seriBicim="yuzde"
             />

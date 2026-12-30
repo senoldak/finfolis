@@ -46,6 +46,7 @@ const jsonLd = sayfaSemasi({
 
 // Tablo için son 20 işlem günü (yeniden eskiye)
 const tabloVerisi = [...seri].slice(-20).reverse();
+const yon = (n: number) => (n >= 0 ? 'artis' : 'azalis');
 ---
 
 <Base title={`${baslik} · finfolis`} description={description}>
@@ -61,7 +62,7 @@ const tabloVerisi = [...seri].slice(-20).reverse();
     <dl class="veri-rakamlar">
       <div>
         <dt>Güncel Değerleme Kazancı</dt>
-        <dd class="vurgulu-sayi" style={son.kazanc_milyar_usd >= 0 ? 'color: var(--yukselis, #3f7350);' : 'color: var(--dusus, #a3243b);'}>
+        <dd class={`vurgulu-sayi ${yon(son.kazanc_milyar_usd)}`}>
           {son.kazanc_milyar_usd >= 0 ? '+' : ''}${sayiYaz(son.kazanc_milyar_usd, 1)} milyar
         </dd>
         <dd class="veri-degisim">
@@ -81,8 +82,8 @@ const tabloVerisi = [...seri].slice(-20).reverse();
       <div>
         <dt>Ons Altın Değişimi</dt>
         <dd>${sayiYaz(son.ons_fiyat_usd, 0)}</dd>
-        <dd class="veri-degisim" style="color: var(--yukselis, #3f7350);">
-          +${sayiYaz(son.ons_fark_usd, 0)} (${sayiYaz(data.baz_fiyat_usd, 0)}'den)
+        <dd class={`veri-degisim ${yon(son.ons_fark_usd)}`}>
+          {son.ons_fark_usd >= 0 ? '+' : ''}${sayiYaz(son.ons_fark_usd, 0)} (${sayiYaz(data.baz_fiyat_usd, 0)}'den)
         </dd>
       </div>
     </dl>
@@ -147,10 +148,10 @@ const tabloVerisi = [...seri].slice(-20).reverse();
               <tr>
                 <td><strong>{satir.tarih}</strong></td>
                 <td class="sag">${sayiYaz(satir.ons_fiyat_usd, 1)}</td>
-                <td class="sag" style={satir.ons_fark_usd >= 0 ? 'color: var(--yukselis, #3f7350);' : 'color: var(--dusus, #a3243b);'}>
+                <td class={`sag ${yon(satir.ons_fark_usd)}`}>
                   {satir.ons_fark_usd >= 0 ? '+' : ''}${sayiYaz(satir.ons_fark_usd, 1)}
                 </td>
-                <td class="sag" style={satir.kazanc_milyar_usd >= 0 ? 'color: var(--yukselis, #3f7350); font-weight: 700;' : 'color: var(--dusus, #a3243b); font-weight: 700;'}>
+                <td class={`sag kalin ${yon(satir.kazanc_milyar_usd)}`}>
                   {satir.kazanc_milyar_usd >= 0 ? '+' : ''}${sayiYaz(satir.kazanc_milyar_usd, 1)}B
                 </td>
               </tr>
@@ -163,3 +164,17 @@ const tabloVerisi = [...seri].slice(-20).reverse();
     <YasalUyari />
   </div>
 </Base>
+
+<style>
+  .artis {
+    color: var(--yukselis, #3f7350);
+  }
+
+  .azalis {
+    color: var(--dusus, #a3243b);
+  }
+
+  .kalin {
+    font-weight: 700;
+  }
+</style>

@@ -288,7 +288,7 @@ const jsonLd = sayfaSemasi({
                           <tr>
                             <td>{araliYaz(k)}</td>
                             <td class="sag">
-                              <span class="cubuk" style={`--oran:${(k.pay / x.enCok).toFixed(3)}`} aria-hidden="true" />
+                              <svg class="cubuk" width={(96 * k.pay / x.enCok).toFixed(1)} height="10" aria-hidden="true"><rect width="100%" height="100%" /></svg>
                               {yuzde(k.pay)}
                             </td>
                           </tr>
@@ -337,10 +337,8 @@ const jsonLd = sayfaSemasi({
   }
   .cubuk {
     display: inline-block;
-    width: calc(6rem * var(--oran));
-    height: 0.6em;
     margin-right: 0.5rem;
-    background: currentColor;
+    fill: currentColor;
     opacity: 0.35;
     vertical-align: middle;
   }

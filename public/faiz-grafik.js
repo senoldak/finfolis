@@ -165,7 +165,6 @@
             stroke-linecap="round"
             stroke-linejoin="round"
             opacity="${opacity}"
-            style="transition: opacity 0.2s ease, stroke-width 0.2s ease;"
           />
         `;
       }
@@ -246,7 +245,7 @@
 
         ttHtml += `
           <div class="tt-satir ${odakSeri === seri.id ? 'odakli' : ''}">
-            <span class="tt-nokta" style="background:${seri.renk};"></span>
+            <svg class="tt-nokta" width="8" height="8" aria-hidden="true"><rect width="8" height="8" fill="${seri.renk}" /></svg>
             <span class="tt-ad">${seri.ad}</span>
             <span class="tt-deger">${degerStr} <small>(${ikincilStr})</small></span>
           </div>
@@ -270,7 +269,7 @@
       }
 
       const screenX = (x / W) * rect.width;
-      tooltip.style.display = 'block';
+      tooltip.hidden = false;
       if (screenX > rect.width * 0.6) {
         tooltip.style.left = `${screenX - 220}px`;
       } else {
@@ -283,7 +282,7 @@
 
     function gizleImlec() {
       imlecGrubu.style.display = 'none';
-      tooltip.style.display = 'none';
+      tooltip.hidden = true;
       const son = tumSatirlar.at(-1);
       if (son) guncelleLejantRakamlari(son);
     }
@@ -307,7 +306,7 @@
         aktifMod = btn.dataset.mod;
 
         document.querySelectorAll('[data-deger-turu]').forEach((el) => {
-          el.style.display = el.dataset.degerTuru === aktifMod ? 'inline' : 'none';
+          el.hidden = el.dataset.degerTuru !== aktifMod;
         });
 
         cizGrafik();

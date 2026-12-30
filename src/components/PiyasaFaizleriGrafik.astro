@@ -55,11 +55,11 @@ const SERILER = [
             data-seri-id={s.id}
             title={`${s.ad} serisini aç/kapat veya üzerine gelerek odaklan`}
           >
-            <span class="lejant-renk-kutu" style={`background-color: ${s.renk};`}></span>
+            <svg class="lejant-renk-kutu" width="22" height="4" aria-hidden="true"><rect width="22" height="4" fill={s.renk} /></svg>
             <span class="lejant-baslik">{s.ad}</span>
             <span class="lejant-canli-deger">
               <span class="deger-metin" data-deger-turu="aylik">%{sayiYaz(aylikVal ?? 0, 2)}</span>
-              <span class="deger-metin" data-deger-turu="yillik" style="display: none;">%{sayiYaz(yillikVal ?? 0, 2)}</span>
+              <span class="deger-metin" data-deger-turu="yillik" hidden>%{sayiYaz(yillikVal ?? 0, 2)}</span>
             </span>
           </button>
         );
@@ -86,7 +86,7 @@ const SERILER = [
       <g id="egrilerGrubu"></g>
 
       <!-- İmleç Dikey Çizgisi ve Noktalar -->
-      <g id="imlecGrubu" style="display: none;">
+      <g id="imlecGrubu" display="none">
         <line id="imlecCizgi" x1="0" y1="24" x2="0" y2="410" stroke="var(--ink, #1b1b1b)" stroke-width="1" stroke-dasharray="3 3" />
         <g id="imlecNoktalar"></g>
       </g>
@@ -99,12 +99,12 @@ const SERILER = [
         width="804"
         height="386"
         fill="transparent"
-        style="cursor: crosshair;"
+        cursor="crosshair"
       />
     </svg>
 
     <!-- Dinamik Yüzen Bilgi Kartı (HUD / Tooltip) -->
-    <div id="canliTooltip" class="canli-tooltip" style="display: none;">
+    <div id="canliTooltip" class="canli-tooltip" hidden>
       <div class="tooltip-baslik-satir">
         <span class="tooltip-tarih" id="ttTarih">16 Ekim 2026</span>
         <span class="tooltip-mod-etiket" id="ttModEtiket">Aylık basit</span>
@@ -214,8 +214,6 @@ const SERILER = [
   }
 
   .lejant-renk-kutu {
-    width: 22px;
-    height: 4px;
     margin-bottom: 6px;
     display: inline-block;
   }
@@ -259,6 +257,10 @@ const SERILER = [
   }
 
   /* Canlı Tooltip */
+  .canli-tooltip[hidden] {
+    display: none;
+  }
+
   .canli-tooltip {
     position: absolute;
     pointer-events: none;
@@ -314,8 +316,6 @@ const SERILER = [
   }
 
   :global(.tt-nokta) {
-    width: 8px;
-    height: 8px;
     flex-shrink: 0;
   }
 

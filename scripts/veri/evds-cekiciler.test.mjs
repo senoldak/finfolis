@@ -17,15 +17,15 @@ writeFileSync(path.join(kok, 'package.json'), '{"type":"module"}');
 // EVDS sahte yanıtı: istekteki her seri için olağan değerler; YOK listesindeki seriler satırda null gelir (EVDS böyle döner).
 writeFileSync(path.join(kok, 'ag.mjs'), `
 const { bos, yok = [], durum = 200, gecikme = [] } = JSON.parse(process.env.AG);
-const DEGER = { 'TP.REZVARPD.K1': 150000, 'TP.REZVARPD.K2': 45000, 'TP.REZVARPD.K10': 95000, 'TP.DOVVARNC.K15': -16000, 'TP.REZVARPD.K3': 10000, 'TP.AB.A02': 9e9, 'TP.AB.A10': 7e9, 'TP.DK.USD.A.YTL': 51, 'TP.SWAPTEKTAR.TOTALSTOKALIMYONLU': 16000, 'TP.ALTINPIYASA.KAP03': 3600 };
+const DEGER = { 'TP.REZVARPD.K1': 150000, 'TP.REZVARPD.K2': 45000, 'TP.REZVARPD.K10': 95000, 'TP.DOVVARNC.K15': -16000, 'TP.REZVARPD.K3': 9995, 'TP.AB.A02': 9e9, 'TP.AB.A10': 7e9, 'TP.DK.USD.A.YTL': 51, 'TP.SWAPTEKTAR.TOTALSTOKALIMYONLU': 16000, 'TP.ALTINPIYASA.KAP03': 3600 };
 globalThis.fetch = async (adres) => {
   const url = String(adres);
-  if (url.includes('fred')) return new Response(bos ? 'observation_date,X\\n' : 'observation_date,X\\n2026-08-01,100\\n2026-09-01,200\\n2026-10-01,300\\n2026-11-01,400\\n');
+  if (url.includes('fred')) return new Response(bos ? 'observation_date,X\\n' : 'observation_date,X\\n2026-03-01,-50\\n2026-04-01,10\\n2026-05-01,20\\n2026-06-01,30\\n2026-07-01,40\\n2026-08-01,100\\n2026-09-01,200\\n2026-10-01,300\\n2026-11-01,400\\n');
   if (durum !== 200) return new Response('x', { status: durum });
   const seriler = url.match(/series=([^&]+)/)[1].split('-');
   const gunluk = seriler.length > 1;
   const son = url.match(/endDate=(\\d\\d)-(\\d\\d)-(\\d{4})/);
-  const tarihler = (gunluk ? ['24-12-2026', '25-12-2026', '28-12-2026'] : ['2026-8', '2026-9', '2026-10', '2026-11']).filter((t) => gunluk || Number(t.slice(5)) <= Number(son[2]) || son[3] > '2026');
+  const tarihler = (gunluk ? ['24-12-2026', '25-12-2026', '28-12-2026'] : [...(url.includes('TP.REZVARPD.K3&') ? ['2026-3', '2026-4', '2026-5', '2026-6', '2026-7'] : []), '2026-8', '2026-9', '2026-10', '2026-11']).filter((t) => gunluk || Number(t.slice(5)) <= Number(son[2]) || son[3] > '2026');
   const items = bos ? [] : tarihler.map((Tarih, i) => ({ Tarih, ...Object.fromEntries(seriler.map((s) => [s.replaceAll('.', '_'), yok.includes(s) || (gecikme.includes(s) && i === tarihler.length - 1) ? null : String(DEGER[s] + i)])) }));
   return new Response(JSON.stringify({ items }));
 };`);

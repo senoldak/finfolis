@@ -123,9 +123,11 @@ const jsonLd = sayfaSemasi({
                     <span>{c.ad}</span>
                     <span class="katki-sayi">{puan(c.deger)}</span>
                   </div>
-                  <div class="katki-ray" style={`--sifir:${b.cubuk.sifir}%`} aria-hidden="true">
-                    <span class={`katki-cubuk${c.deger < 0 ? ' eksi' : ''}`} style={`left:${c.sol}%;width:${c.genislik}%`} />
-                  </div>
+                  <svg class="katki-ray" width="100%" height="14" aria-hidden="true">
+                    <rect class="katki-zemin" width="100%" height="10" y="2" />
+                    <rect class={`katki-cubuk${c.deger < 0 ? ' eksi' : ''}`} x={`${c.sol}%`} width={`${c.genislik}%`} height="10" y="2" />
+                    <line class="katki-sifir" x1={`${b.cubuk.sifir}%`} x2={`${b.cubuk.sifir}%`} y1="0" y2="14" />
+                  </svg>
                 </li>
               ))}
             </ul>
@@ -280,28 +282,21 @@ const jsonLd = sayfaSemasi({
     white-space: nowrap;
   }
   .katki-ray {
-    position: relative;
-    height: 10px;
-    margin-top: 6px;
-    background: var(--soluk);
+    display: block;
+    margin-top: 4px;
+    overflow: visible;
   }
-  .katki-ray::after {
-    content: '';
-    position: absolute;
-    top: -2px;
-    bottom: -2px;
-    left: var(--sifir);
-    width: 1px;
-    background: var(--ink);
+  .katki-zemin {
+    fill: var(--soluk);
   }
   .katki-cubuk {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    background: var(--toprak);
+    fill: var(--toprak);
   }
   .katki-cubuk.eksi {
-    background: var(--green);
+    fill: var(--green);
+  }
+  .katki-sifir {
+    stroke: var(--ink);
   }
   .katki-toplam th,
   .katki-toplam td {

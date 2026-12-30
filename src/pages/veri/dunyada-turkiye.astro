@@ -1,5 +1,5 @@
 ---
-// Türkiye dünyada kaçıncı?: temel göstergelerde Türkiye'nin 22 ekonomi arasındaki sırası ve paylaşılabilir kare kartlar.
+// Türkiye dünyada kaçıncı?: temel göstergelerde Türkiye'nin 23 ekonomi arasındaki sırası ve paylaşılabilir kare kartlar.
 // Sıra hesabı src/lib/dunyada-turkiye.mjs'tedir; veri src/data/emsal-ulkeler.json (OECD, BIS) ve dunya-faizleri.json (BIS).
 // Kartların PNG'leri scripts/veri/dunyada-turkiye-kartlari.mjs ile üretilir. Yön dili yalnız "en yüksek" ve "en düşük"tür.
 import Base from '../../layouts/Base.astro';
@@ -27,7 +27,6 @@ const kartlar = sonuclar.map((s) => {
     ust: ((enBuyuk - Math.max(d.deger, 0)) / aralik) * 100,
     yuk: Math.max((Math.abs(d.deger) / aralik) * 100, 1.2),
     ipucu: `${d.ad}: ${degerYaz(d.deger, g)}`,
-    solYarim: i < n / 2,
     sira: 1 + s.dizi.filter((x) => x.deger > d.deger).length,
   }));
   const sifir = (enBuyuk / aralik) * 100;
@@ -41,7 +40,7 @@ const kartlar = sonuclar.map((s) => {
 
 const baslik = 'Türkiye dünyada kaçıncı?';
 const trTufe = sonuclar.find((x) => x.k === 'tufe');
-const description = `Türkiye'nin büyüme, enflasyon, işsizlik, faiz ve reel faizde 22 ekonomi arasındaki sırası${trTufe?.uygun ? `; yıllık enflasyonda ${trTufe.n} ekonomi arasında ${trTufe.yon} ${trTufe.yonSira}.` : '.'} Kaynak OECD ve BIS; paylaşılabilir kartlarla.`;
+const description = `Türkiye'nin büyüme, enflasyon, işsizlik, faiz ve reel faizde 23 ekonomi arasındaki sırası${trTufe?.uygun ? `; yıllık enflasyonda ${trTufe.n} ekonomi arasında ${trTufe.yon} ${trTufe.yonSira}.` : '.'} Kaynak OECD ve BIS; paylaşılabilir kartlarla.`;
 const yol = [
   { ad: 'Anasayfa', href: '/' },
   { ad: 'Veriler', href: '/veri/' },
@@ -55,7 +54,7 @@ const jsonLd = sayfaSemasi({
   ekler: [
     {
       '@type': 'Dataset',
-      name: 'Türkiye’nin 22 ekonomi arasındaki sırası',
+      name: 'Türkiye’nin 23 ekonomi arasındaki sırası',
       description: 'OECD ve BIS verilerinden hesaplanan sıralama: GSYH büyümesi, TÜFE, çekirdek TÜFE, işsizlik, politika faizi, reel faiz ve faizin 12 aylık değişiminde Türkiye’nin yeri.',
       url: 'https://finfolis.com/veri/dunyada-turkiye/',
       isAccessibleForFree: true,
@@ -76,7 +75,7 @@ const jsonLd = sayfaSemasi({
     <Breadcrumb yol={yol} />
     <header class="sayfa-bas sayfa-bas-duz">
       <h1>{baslik}</h1>
-      <p>Temel göstergelerde Türkiye’nin 22 ekonomi arasındaki sırası · OECD ve BIS verisi</p>
+      <p>Temel göstergelerde Türkiye’nin 23 ekonomi arasındaki sırası · OECD ve BIS verisi</p>
     </header>
     <p class="veri-notu veri-kaynak">
       <strong>Kaynak:</strong>
@@ -107,17 +106,19 @@ const jsonLd = sayfaSemasi({
                   </p>
                 </div>
               </div>
-              <div class="dt-alan" role="img" aria-label={`${s.n} ekonominin sıralı çubuk grafiği; Türkiye ${s.yon} ${s.yonSira}.`}>
+              <svg class="dt-alan" width="100%" height="132" role="img" aria-label={`${s.n} ekonominin sıralı çubuk grafiği; Türkiye ${s.yon} ${s.yonSira}.`}>
                 {cubuklar.map((c) => (
-                  <span
-                    class:list={['dt-c', { 'dt-tr': c.tr, 'dt-sol': c.solYarim }]}
-                    style={`left:${c.sol.toFixed(3)}%;width:calc(${c.gen.toFixed(3)}% - 3px);top:${c.ust.toFixed(2)}%;height:${c.yuk.toFixed(2)}%`}
+                  <rect
+                    class:list={['dt-c', { 'dt-tr': c.tr }]}
+                    x={`${c.sol.toFixed(3)}%`}
+                    y={`${c.ust.toFixed(2)}%`}
+                    width={`${(c.gen * 0.82).toFixed(3)}%`}
+                    height={`${c.yuk.toFixed(2)}%`}
                     data-ipucu={c.ipucu}
-                    tabindex="0"
                   />
                 ))}
-                {sifir < 99 && sifir > 1 && <span class="dt-sifir" style={`top:${sifir.toFixed(2)}%`} />}
-              </div>
+                {sifir < 99 && sifir > 1 && <line class="dt-sifir" x1="0" x2="100%" y1={`${sifir.toFixed(2)}%`} y2={`${sifir.toFixed(2)}%`} />}
+              </svg>
               <p class="dt-komsu">
                 {s.ustte && <>Bir üstte: {s.ustte.ad} {degerYaz(s.ustte.deger, g)}. </>}
                 {s.altta && <>Bir altta: {s.altta.ad} {degerYaz(s.altta.deger, g)}. </>}
@@ -228,64 +229,23 @@ const jsonLd = sayfaSemasi({
     font-size: 0.85em;
   }
 
-  /* Mini sıralı çubuk: çubuklar kutuya göre yüzdeyle konumlanır; sıfır çizgisi varsa eksi değerler altına iner. */
+  /* Mini sıralı çubuk: konum SVG niteliklerinden gelir (CSP satır içi stile izin vermez). */
   .dt-alan {
-    position: relative;
-    height: 132px;
-    margin-top: 28px;
+    display: block;
+    overflow: visible;
   }
 
   .dt-c {
-    position: absolute;
-    background: var(--boncuk);
-    border-radius: 2px;
+    fill: var(--boncuk);
   }
 
-  .dt-tr {
-    background: var(--ink);
-    z-index: 1;
+  .dt-c.dt-tr {
+    fill: var(--ink);
   }
 
   .dt-sifir {
-    position: absolute;
-    left: 0;
-    right: 0;
-    height: 0;
-    border-top: 1px solid var(--muted);
+    stroke: var(--muted);
     pointer-events: none;
-  }
-
-  .dt-c:hover,
-  .dt-c:focus-visible {
-    background: var(--ink-2);
-    outline: none;
-    z-index: 2;
-  }
-
-  .dt-c::after {
-    content: attr(data-ipucu);
-    position: absolute;
-    bottom: calc(100% + 6px);
-    right: 0;
-    z-index: 3;
-    white-space: nowrap;
-    background: var(--ink);
-    color: var(--paper);
-    font-size: 0.8rem;
-    padding: 4px 8px;
-    border-radius: 3px;
-    opacity: 0;
-    pointer-events: none;
-  }
-
-  .dt-c.dt-sol::after {
-    right: auto;
-    left: 0;
-  }
-
-  .dt-c:hover::after,
-  .dt-c:focus-visible::after {
-    opacity: 1;
   }
 
   .dt-komsu {

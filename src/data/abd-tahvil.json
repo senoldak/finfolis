@@ -5,14 +5,16 @@
   "sonNetAkimMilyonUsd": -953,
   "sonToplamStokMilyonUsd": 8031,
   "sonTcmbMenkulStokMilyonUsd": 9661,
-  "son4AyDonem": "Nisan - Ağustos 2026",
-  "son4AyTicNetAlimMilyonUsd": 3957,
-  "son4AyTicNetAlimMilyarUsd": 3.96,
-  "son4AyTcmbMenkulFarkMilyonUsd": 3941,
-  "son4AyTcmbMenkulFarkMilyarUsd": 3.94,
-  "analiz": {
-    "tahminiKaynak": "TCMB Rezerv Yönetimi",
-    "neden": "Nisan-Ağustos dönemindeki ~$4.0 milyarlık TIC ABD tahvili net alımı ile TCMB uluslararası rezervlerindeki menkul kıymet portföyünün ~$3.94 milyarlık artışı neredeyse birebir örtüşmektedir."
+  "alimDonemi": {
+    "etiket": "Nisan–Ağustos 2026",
+    "ilk": "2026-04",
+    "son": "2026-08",
+    "ticNetMilyonUsd": 3957,
+    "tcmbBasEtiket": "Mart 2026",
+    "tcmbBasStok": 2482,
+    "tcmbSonEtiket": "Ağustos 2026",
+    "tcmbSonStok": 6751,
+    "tcmbFarkMilyonUsd": 4269
   },
   "seri": [
     {

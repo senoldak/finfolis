@@ -243,7 +243,8 @@ const zirveY = yPos(zirveNokta.kazanc_milyar_usd);
         width={innerW}
         height={innerH}
         fill="transparent"
-        style="cursor: crosshair; touch-action: none;"
+        cursor="crosshair"
+        class="etkilesim-yuzeyi"
       />
     </svg>
   </div>
@@ -437,6 +438,10 @@ const zirveY = yPos(zirveNokta.kazanc_milyar_usd);
 </script>
 
 <style>
+  .etkilesim-yuzeyi {
+    touch-action: none;
+  }
+
   .grafik-kapsayici {
     background: var(--paper, #f4f3ee);
     border: 1px solid var(--hair, #cfccc2);

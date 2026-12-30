@@ -123,8 +123,8 @@ const sonNokta = varsayilanSeri.at(-1) ?? {
 
     <div class="canli-kutu canli-kutu-durum">
       <span class="canli-etiket">Durum &amp; Analiz</span>
-      <span class="durum-rozet ozel-rozet" id="tic-canli-rozet">
-        ★ TCMB $4 Mr Alım Dönemi
+      <span class={`durum-rozet ${sonNokta.netAkim >= 0 ? 'pozitif-rozet' : 'negatif-rozet'}`} id="tic-canli-rozet">
+        {sonNokta.netAkim >= 0 ? '▲ Net Tahvil Alımı' : '▼ Net Tahvil Satışı'}
       </span>
     </div>
   </div>
@@ -239,7 +239,7 @@ const sonNokta = varsayilanSeri.at(-1) ?? {
         <span class="renk-kutu negatif-kutu"></span> ▼ Net Satış (#a3243b)
       </span>
       <span class="lejant-oge vurgu-lejant">
-        <span class="renk-kutu vurgu-kutu"></span> Son 4 Ay Alım Dönemi (~$4 Mr)
+        <span class="renk-kutu vurgu-kutu"></span> Nisan–Ağustos 2026: +$4,0 Mr net alım
       </span>
     </div>
     <div class="grafik-kaynak-notu">
@@ -373,7 +373,7 @@ const sonNokta = varsayilanSeri.at(-1) ?? {
 
           katmanVurgu.innerHTML = `
             <rect x="${basX.toFixed(1)}" y="${kutuY.toFixed(1)}" width="${kutuW.toFixed(1)}" height="${kutuH.toFixed(1)}" fill="#ece9df" stroke="#cfccc2" stroke-width="1" rx="2" />
-            <text x="${(basX + kutuW / 2).toFixed(1)}" y="${(kutuY - 8).toFixed(1)}" fill="#c2502b" font-size="10.5" font-weight="700" text-anchor="middle">Son 4 Ay Alım (~$4 Mr)</text>
+            <text x="${(basX + kutuW / 2).toFixed(1)}" y="${(kutuY - 8).toFixed(1)}" fill="#c2502b" font-size="10.5" font-weight="700" text-anchor="middle">Nisan–Ağustos: +$4,0 Mr</text>
           `;
         } else {
           katmanVurgu.innerHTML = '';
@@ -499,7 +499,7 @@ const sonNokta = varsayilanSeri.at(-1) ?? {
           lejantAlani.innerHTML = `
             <span class="lejant-oge"><span class="renk-kutu pozitif-kutu"></span> ▲ Net Alım (#3f7350)</span>
             <span class="lejant-oge"><span class="renk-kutu negatif-kutu"></span> ▼ Net Satış (#a3243b)</span>
-            <span class="lejant-oge vurgu-lejant"><span class="renk-kutu vurgu-kutu"></span> Son 4 Ay Alım Dönemi (~$4 Mr)</span>
+            <span class="lejant-oge vurgu-lejant"><span class="renk-kutu vurgu-kutu"></span> Nisan–Ağustos 2026: +$4,0 Mr net alım</span>
           `;
         }
       }
@@ -548,12 +548,9 @@ const sonNokta = varsayilanSeri.at(-1) ?? {
       }
 
       if (canliRozet) {
-        if (d.donem >= '2026-04' && d.donem <= '2026-08') {
-          canliRozet.className = 'durum-rozet ozel-rozet';
-          canliRozet.textContent = '★ TCMB $4 Mr Alım Dönemi';
-        } else if (d.netAkim >= 4500) {
+        if (d.netAkim >= 4500) {
           canliRozet.className = 'durum-rozet pozitif-rozet';
-          canliRozet.textContent = '▲ Rekor Net Alım';
+          canliRozet.textContent = '▲ Yüksek Net Alım';
         } else if (d.netAkim <= -5000) {
           canliRozet.className = 'durum-rozet negatif-rozet';
           canliRozet.textContent = '▼ Büyük İtfa / Satış';
@@ -845,12 +842,6 @@ const sonNokta = varsayilanSeri.at(-1) ?? {
     background: rgba(163, 36, 59, 0.12);
     color: var(--dusus, #a3243b);
     border: 1px solid rgba(163, 36, 59, 0.3);
-  }
-
-  .ozel-rozet {
-    background: rgba(194, 80, 43, 0.12);
-    color: var(--toprak, #c2502b);
-    border: 1px solid var(--toprak, #c2502b);
   }
 
   .svg-cerceve {

@@ -194,7 +194,8 @@ const sonY = yPos(sonNokta.deger);
         width={W - PAD_LEFT - PAD_RIGHT}
         height={H - PAD_TOP - PAD_BOTTOM}
         fill="transparent"
-        style="cursor: crosshair; touch-action: none;"
+        cursor="crosshair"
+        class="etkilesim-yuzeyi"
       />
     </svg>
   </div>
@@ -348,6 +349,10 @@ const sonY = yPos(sonNokta.deger);
 </script>
 
 <style>
+  .etkilesim-yuzeyi {
+    touch-action: none;
+  }
+
   .grafik-kapsayici {
     background: var(--paper-2);
     border: 1px solid var(--hair);

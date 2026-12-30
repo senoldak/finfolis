@@ -69,8 +69,30 @@ function ayAdiTr(donem) {
   return `${ad} ${yil}`;
 }
 
+// Purchase window shown on the pages. Flows of the window months are compared with the TCMB stock change over the same
+// months, so the baseline is the end of the month before the window.
+export const ALIM_DONEMI = { etiket: 'Nisan–Ağustos 2026', ilk: '2026-04', son: '2026-08' };
+
+export function alimDonemiOzeti(seri, donem = ALIM_DONEMI) {
+  const bas = seri.findIndex((s) => s.donem === donem.ilk);
+  const bit = seri.findIndex((s) => s.donem === donem.son);
+  if (bas < 1 || bit < bas) throw new Error(`Alım dönemi seride yok: ${donem.ilk}/${donem.son}`);
+  const tcmbBasStok = seri[bas - 1].tcmbStok;
+  const tcmbSonStok = seri[bit].tcmbStok;
+  if (tcmbBasStok == null || tcmbSonStok == null) throw new Error(`TCMB stoku eksik: ${donem.ilk}/${donem.son}`);
+  return {
+    ...donem,
+    ticNetMilyonUsd: seri.slice(bas, bit + 1).reduce((t, s) => t + s.netAkim, 0),
+    tcmbBasEtiket: seri[bas - 1].etiket,
+    tcmbBasStok,
+    tcmbSonEtiket: seri[bit].etiket,
+    tcmbSonStok,
+    tcmbFarkMilyonUsd: tcmbSonStok - tcmbBasStok,
+  };
+}
+
 // 3. SVG Grafik Üretici (Finfolis kurumsal renk dili: #f4f3ee zemin, #1b1b1b mürekkep, #3f7350 yükseliş, #a3243b düşüş, #c2502b pişmiş toprak)
-function svgUret(seri) {
+export function svgUret(seri) {
   const sonSeri = seri.slice(-30);
   const W = 960;
   const H = 540;
@@ -110,18 +132,19 @@ function svgUret(seri) {
   let barlarSvg = '';
   let etiketlerSvg = '';
 
-  // Son 4-5 ay vurgusu (Finfolis kâğıt-2 ve pişmiş toprak)
-  const nisanIdx = sonSeri.findIndex((s) => s.donem === '2026-04');
+  // Alım dönemi vurgusu (Finfolis kâğıt-2 ve pişmiş toprak)
+  const nisanIdx = sonSeri.findIndex((s) => s.donem === ALIM_DONEMI.ilk);
+  const agustosIdx = sonSeri.findIndex((s) => s.donem === ALIM_DONEMI.son);
   let vurguKutusuSvg = '';
-  if (nisanIdx !== -1) {
+  if (nisanIdx !== -1 && agustosIdx !== -1) {
     const basX = padL + nisanIdx * barSlotW - 4;
-    const bitX = padL + n * barSlotW + 4;
+    const bitX = padL + (agustosIdx + 1) * barSlotW + 4;
     const kutuW = bitX - basX;
     const kutuY = yToPx(2200);
     const kutuH = yToPx(-1500) - kutuY;
     vurguKutusuSvg = `
       <rect x="${basX}" y="${kutuY}" width="${kutuW}" height="${kutuH}" fill="#ece9df" stroke="#cfccc2" stroke-width="1" rx="4" />
-      <text x="${basX + kutuW / 2}" y="${kutuY - 10}" fill="#c2502b" font-size="11" font-weight="700" font-family="Bricolage Grotesque, system-ui, sans-serif" text-anchor="middle">Son 4 Ay Alım (~$4 Mr)</text>
+      <text x="${basX + kutuW / 2}" y="${kutuY - 10}" fill="#c2502b" font-size="11" font-weight="700" font-family="Bricolage Grotesque, system-ui, sans-serif" text-anchor="middle">Nisan–Ağustos: +$4,0 Mr</text>
     `;
   }
 
@@ -237,13 +260,6 @@ async function main() {
     });
   }
 
-  const nisanAgustos = seri.filter((s) => s.donem >= '2026-04' && s.donem <= '2026-08');
-  const son4AyTicNet = nisanAgustos.reduce((acc, s) => acc + s.netAkim, 0);
-
-  const son4AyTcmbBaslangic = seri.find((s) => s.donem === '2026-04')?.tcmbStok;
-  const son4AyTcmbBitis = seri.find((s) => s.donem === '2026-08')?.tcmbStok;
-  const son4AyTcmbFark = (son4AyTcmbBaslangic && son4AyTcmbBitis) ? (son4AyTcmbBitis - son4AyTcmbBaslangic) : null;
-
   const sonVeri = seri.at(-1);
 
   const ozet = {
@@ -253,15 +269,7 @@ async function main() {
     sonNetAkimMilyonUsd: sonVeri.netAkim,
     sonToplamStokMilyonUsd: sonVeri.stok,
     sonTcmbMenkulStokMilyonUsd: sonVeri.tcmbStok,
-    son4AyDonem: 'Nisan - Ağustos 2026',
-    son4AyTicNetAlimMilyonUsd: son4AyTicNet,
-    son4AyTicNetAlimMilyarUsd: +(son4AyTicNet / 1000).toFixed(2),
-    son4AyTcmbMenkulFarkMilyonUsd: son4AyTcmbFark,
-    son4AyTcmbMenkulFarkMilyarUsd: son4AyTcmbFark ? +(son4AyTcmbFark / 1000).toFixed(2) : null,
-    analiz: {
-      tahminiKaynak: 'TCMB Rezerv Yönetimi',
-      neden: 'Nisan-Ağustos dönemindeki ~$4.0 milyarlık TIC ABD tahvili net alımı ile TCMB uluslararası rezervlerindeki menkul kıymet portföyünün ~$3.94 milyarlık artışı neredeyse birebir örtüşmektedir.',
-    },
+    alimDonemi: alimDonemiOzeti(seri),
     seri,
   };
 
@@ -275,7 +283,9 @@ async function main() {
   console.log(`✓ SVG Grafik kaydedildi: ${HEDEF_SVG}`);
 }
 
-main().catch((err) => {
-  console.error('Hata:', err);
-  process.exit(1);
-});
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch((err) => {
+    console.error('Hata:', err);
+    process.exit(1);
+  });
+}

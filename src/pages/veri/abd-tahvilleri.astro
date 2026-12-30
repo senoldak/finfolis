@@ -17,6 +17,8 @@ const veri = data as TahvilAnalizi;
 const son = veri.sonNokta;
 const onceki = veri.oncekiNokta;
 
+const donem = abdTahvilAkimData.alimDonemi;
+
 const baslik = "Türkiye'nin elindeki ABD tahvilleri";
 const altBaslik = 'ABD Hazinesi TIC Verileri · Kısa ve Uzun Vadeli Portföy Dağılımı';
 
@@ -86,15 +88,15 @@ const sonAylar = [...veri.noktalar].slice(-24).reverse();
       </div>
 
       <div>
-        <dt>Son 4 Ay Net Alım (TIC)</dt>
-        <dd class="vurgulu-sayi vurgulu-alim">+{sayiYaz(abdTahvilAkimData.son4AyTicNetAlimMilyarUsd, 2)} milyar $</dd>
-        <dd class="veri-not">Nisan–Ağustos dönemi toplamı</dd>
+        <dt>{donem.etiket} Net Alım (TIC)</dt>
+        <dd class="vurgulu-sayi vurgulu-alim">+{sayiYaz(donem.ticNetMilyonUsd / 1000, 2)} milyar $</dd>
+        <dd class="veri-not">Beş aylık toplam</dd>
       </div>
 
       <div>
         <dt>TCMB Menkul Portföy Artışı</dt>
-        <dd class="vurgulu-sayi vurgulu-alim">+{sayiYaz(abdTahvilAkimData.son4AyTcmbMenkulFarkMilyarUsd || 0, 2)} milyar $</dd>
-        <dd class="veri-not">TCMB Dış Varlıklar (%99,6 uyum)</dd>
+        <dd class="vurgulu-sayi vurgulu-alim">+{sayiYaz(donem.tcmbFarkMilyonUsd / 1000, 2)} milyar $</dd>
+        <dd class="veri-not">TCMB rezerv tablosu, aynı beş ay</dd>
       </div>
 
       <div>
@@ -134,14 +136,14 @@ const sonAylar = [...veri.noktalar].slice(-24).reverse();
 
       <div class="metin-kartlari">
         <div class="metin-kart vurgu-kart">
-          <h3>Kurumsal Dağılım ve TCMB İzi: $4 Milyarlık Alım Nasıl Hesaplanıyor?</h3>
+          <h3>Alımı Kimin Yaptığı Açıklanıyor mu?</h3>
           <p>
-            ABD Hazine Bakanlığı (TIC) verisinde kurumsal dağılım (TCMB, yerel bankalar, fonlar vb.) gizlilik nedeniyle açıklanmaz. Ancak ekonomistler bunu TCMB bilançosuyla çaprazlayarak doğrular:
+            ABD Hazinesi, işlemi yapanın TCMB mi, banka mı yoksa fon mu olduğunu ülke bazında açıklamaz. TCMB'nin rezerv tablosu yalnız bir karşılaştırma sağlar:
           </p>
           <ul>
-            <li><strong>TIC Net Alımı:</strong> Nisan–Ağustos döneminde Türkiye yerleşikleri ABD tahvillerinde toplam <strong>+${sayiYaz(abdTahvilAkimData.son4AyTicNetAlimMilyonUsd, 0)} milyon $</strong> (+${sayiYaz(abdTahvilAkimData.son4AyTicNetAlimMilyarUsd, 2)} milyar $) net alım gerçekleştirdi.</li>
-            <li><strong>TCMB Rezerv Verisi:</strong> TCMB'nin IMF SDDS standartlarındaki <em>Uluslararası Rezervler ve Döviz Likiditesi</em> tablosunda (EVDS: <code>TP.REZVARPD.K3</code>) yer alan menkul kıymetler stoku, aynı 4 aylık dönemde 2.810 milyon dolardan 6.751 milyon dolara çıkarak tam <strong>+${sayiYaz(abdTahvilAkimData.son4AyTcmbMenkulFarkMilyonUsd || 0, 0)} milyon $</strong> (+${sayiYaz(abdTahvilAkimData.son4AyTcmbMenkulFarkMilyarUsd || 0, 2)} milyar $) artış kaydetti.</li>
-            <li><strong>%99,6 Uyum:</strong> İki bağımsız resmi kurum arasındaki bu matematiksel örtüşme, son aylardaki tahvil alımlarının arkasındaki ana aktörün Merkez Bankası olduğunu kanıtlamaktadır.</li>
+            <li><strong>TIC net alımı:</strong> {donem.etiket} döneminde {sayiYaz(donem.ticNetMilyonUsd, 0)} milyon dolar.</li>
+            <li><strong>TCMB menkul kıymet stoku:</strong> {donem.tcmbBasEtiket} sonunda {sayiYaz(donem.tcmbBasStok, 0)}, {donem.tcmbSonEtiket} sonunda {sayiYaz(donem.tcmbSonStok, 0)} milyon dolar; artış {sayiYaz(donem.tcmbFarkMilyonUsd, 0)} milyon dolar (EVDS: <code>TP.REZVARPD.K3</code>).</li>
+            <li>İki tutarın yakınlığı alımlarda TCMB'nin payı olabileceğine işaret eder, ama bunu kanıtlamaz: TCMB tablosu menkul kıymetleri ülkeye göre ayırmaz.</li>
           </ul>
         </div>
         <div class="metin-kart">
@@ -168,9 +170,9 @@ const sonAylar = [...veri.noktalar].slice(-24).reverse();
         <div class="metin-kart">
           <h3>Bahar-Yaz Dönemi Artışı ve TCMB Altın Rezervi</h3>
           <p>
-            Döviz rezervlerinin toparlanma kaydettiği bahar ve yaz aylarında Türkiye'nin tuttuğu ABD tahvili miktarı
-            <strong>$5,7 milyar</strong> seviyesine ulaşmıştır. Portföyün <strong>%{son.kisaOran}</strong> gibi ezici bir bölümü
-            kısa vadeli Hazine bonolarından (T-Bills) oluşmaktadır.
+            Türkiye'nin tuttuğu ABD tahvili miktarı Ağustos 2026 sonunda <strong>$5,7 milyar</strong> seviyesindeydi. Son veride
+            ({son.tarih.slice(0, 7)}) portföy {formatMilyar(son.toplamUSD)}; <strong>%{son.kisaOran}</strong> kadarı kısa vadeli Hazine
+            bonolarından (T-Bills) oluşuyor.
           </p>
           <p>
             Aynı dönemde TCMB'nin resmi altın rezervleri yaklaşık <strong>517 ton</strong> bandında yatay seyrederken,

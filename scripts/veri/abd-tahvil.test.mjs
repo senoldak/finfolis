@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { alimDonemiOzeti } from './abd-tahvil.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const jsonPath = resolve(__dirname, '../../src/data/abd-tahvil.json');
@@ -14,15 +15,29 @@ test('abd-tahvil.json var ve geçerli şemada', () => {
   const data = JSON.parse(readFileSync(jsonPath, 'utf8'));
 
   assert.ok(data.guncellenme, 'guncellenme tarihi olmalı');
-  assert.equal(data.son4AyDonem, 'Nisan - Ağustos 2026');
-  assert.ok(typeof data.son4AyTicNetAlimMilyarUsd === 'number');
-  assert.ok(data.son4AyTicNetAlimMilyarUsd > 3.5 && data.son4AyTicNetAlimMilyarUsd < 4.5, 'Son 4 ay net alım yaklaşık 4 milyar $ olmalı');
+  assert.deepEqual(data.alimDonemi, alimDonemiOzeti(data.seri), 'dönem özeti seriden türemeli');
 
   assert.ok(Array.isArray(data.seri), 'seri dizisi olmalı');
   assert.ok(data.seri.length >= 20, 'en az 20 aylık veri olmalı');
 
   const son = data.seri.at(-1);
   assert.ok(son.donem >= '2026-08', 'son dönem en az Ağustos 2026 olmalı');
+});
+
+test('alimDonemiOzeti: akım ve TCMB stok farkı aynı ayları kapsar', () => {
+  const ay = (donem, netAkim, tcmbStok) => ({ donem, etiket: donem, netAkim, tcmbStok });
+  const seri = [ay('2026-03', -50, 100), ay('2026-04', 10, 110), ay('2026-05', 20, 135), ay('2026-06', 99, 300)];
+  const o = alimDonemiOzeti(seri, { etiket: 'x', ilk: '2026-04', son: '2026-05' });
+  assert.equal(o.ticNetMilyonUsd, 30);
+  assert.equal(o.tcmbFarkMilyonUsd, 35, 'taban, dönemden önceki ayın sonu');
+  assert.throws(() => alimDonemiOzeti(seri.slice(1), { etiket: 'x', ilk: '2026-04', son: '2026-05' }));
+});
+
+test('tahvil sayfaları alımı TCMB’ye kanıtlanmış gibi yazmaz', () => {
+  for (const f of ['pages/veri/abd-tahvil-akimlari.astro', 'pages/veri/abd-tahvilleri.astro', 'components/AbdTahvilAkimGrafigi.astro']) {
+    const metin = readFileSync(resolve(__dirname, '../../src', f), 'utf8');
+    assert.doesNotMatch(metin, /%99,6|Son 4 Ay|kanıtlamaktadır|kesinleştirir|birebir/, f);
+  }
 });
 
 test('turkiye-abd-tahvil-akimlari.svg var ve geçerli SVG', () => {

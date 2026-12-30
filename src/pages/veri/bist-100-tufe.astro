@@ -120,7 +120,7 @@ const sonNoktalar = [...veri.noktalar].slice(-20).reverse();
           </p>
         </div>
 
-        <h2 class="bolum-baslik" style="margin-top: 32px;">Standart Sapma Bantları Ne Demek?</h2>
+        <h2 class="bolum-baslik">Standart Sapma Bantları Ne Demek?</h2>
         <div class="metin-blok">
           <p>
             İstatistikte normal dağılım kuralına göre verilerin %68,2'si ±1 standart sapma, <strong>%95,4'ü ±2 standart sapma</strong> ve 
@@ -156,8 +156,8 @@ const sonNoktalar = [...veri.noktalar].slice(-20).reverse();
           </tbody>
         </table>
 
-        <div class="metin-blok" style="margin-top: 24px;">
-          <h3 style="font-size: 0.95rem; font-weight: 700; margin-bottom: 8px;">Veri Kaynakları ve Güncelleme</h3>
+        <div class="metin-blok kaynak-blok">
+          <h3>Veri Kaynakları ve Güncelleme</h3>
           <p class="veri-notu">
             <KaynakMetni metin="BİST 100 kapanış verisi Borsa İstanbul (Yahoo Finance verisiyle), enflasyon endeksi TÜİK Tüketici Fiyat Endeksi resmi verileriyle oluşturulmuştur." />
             Her iş günü kapanışından sonra otomatik olarak güncellenir.
@@ -171,6 +171,20 @@ const sonNoktalar = [...veri.noktalar].slice(-20).reverse();
 </Base>
 
 <style>
+  .metin-blok + .bolum-baslik {
+    margin-top: 32px;
+  }
+
+  .kaynak-blok {
+    margin-top: 24px;
+  }
+
+  .kaynak-blok h3 {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    font-weight: 700;
+  }
+
   .font-tablo {
     font-variant-numeric: tabular-nums;
   }
