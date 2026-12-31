@@ -1,0 +1,112 @@
+{
+ "tittel": "İlkbaharda piyasa takas fiyatı bir yıl öncesinin hayli altında kaldı",
+ "under": "Aylık ağırlıklı ortalama PTF, Ocak–Ekim, megavatsaat başına TL",
+ "enhet": "Aylık ağırlıklı ortalama PTF, Ocak–Ekim, megavatsaat başına TL",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "EPDK"
+ },
+ "form": "baand",
+ "serier": [
+  {
+   "navn": "2025 – 2026",
+   "punkter": [
+    {
+     "x": "Oca",
+     "y": 2537.99,
+     "y2": 2929.4
+    },
+    {
+     "x": "Şub",
+     "y": 2506.77,
+     "y2": 2141.92
+    },
+    {
+     "x": "Mar",
+     "y": 2207.18,
+     "y2": 1726.85
+    },
+    {
+     "x": "Nis",
+     "y": 2489.25,
+     "y2": 1068.43
+    },
+    {
+     "x": "May",
+     "y": 2474.98,
+     "y2": 795.7
+    },
+    {
+     "x": "Haz",
+     "y": 2240.61,
+     "y2": 1341.78
+    },
+    {
+     "x": "Tem",
+     "y": 2981.73,
+     "y2": 2753.01
+    },
+    {
+     "x": "Ağu",
+     "y": 2952.26,
+     "y2": 2979.77
+    },
+    {
+     "x": "Eyl",
+     "y": 2765.58,
+     "y2": 2821.8
+    },
+    {
+     "x": "Eki",
+     "y": 2764.54,
+     "y2": 3020.25
+    }
+   ]
+  },
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "Oca",
+     "y": 2537.99
+    },
+    {
+     "x": "Şub",
+     "y": 2506.77
+    },
+    {
+     "x": "Mar",
+     "y": 2207.18
+    },
+    {
+     "x": "Nis",
+     "y": 2489.25
+    },
+    {
+     "x": "May",
+     "y": 2474.98
+    },
+    {
+     "x": "Haz",
+     "y": 2240.61
+    },
+    {
+     "x": "Tem",
+     "y": 2981.73
+    },
+    {
+     "x": "Ağu",
+     "y": 2952.26
+    },
+    {
+     "x": "Eyl",
+     "y": 2765.58
+    },
+    {
+     "x": "Eki",
+     "y": 2764.54
+    }
+   ]
+  }
+ ]
+}

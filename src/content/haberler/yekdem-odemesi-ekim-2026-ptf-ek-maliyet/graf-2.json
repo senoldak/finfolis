@@ -1,0 +1,46 @@
+{
+ "tittel": "YEKDEM üretiminde en büyük pay lisanssız santrallerde",
+ "under": "Ekim 2026 YEKDEM kapsamındaki üretimin kaynaklara göre payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "EPDK"
+ },
+ "form": "tre",
+ "serier": [
+  {
+   "navn": "Pay",
+   "punkter": [
+    {
+     "x": "Lisanssız",
+     "y": 38.43
+    },
+    {
+     "x": "Rüzgâr",
+     "y": 24.48
+    },
+    {
+     "x": "Hidrolik",
+     "y": 12.6
+    },
+    {
+     "x": "Biyokütle",
+     "y": 10.42
+    },
+    {
+     "x": "Jeotermal",
+     "y": 8.72
+    },
+    {
+     "x": "Güneş",
+     "y": 5.35
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Hidrolik"
+  ]
+ }
+}

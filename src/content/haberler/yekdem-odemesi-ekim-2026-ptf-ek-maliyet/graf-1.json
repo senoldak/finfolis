@@ -1,0 +1,56 @@
+{
+ "tittel": "Ekimde piyasa takas fiyatı YEKDEM ortalama fiyatından hızlı yükseldi",
+ "under": "Ekim 2025 ve Ekim 2026, megavatsaat başına TL",
+ "enhet": "Ekim 2025 ve Ekim 2026, megavatsaat başına TL",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "EPDK"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "YEKDEM ortalama fiyatı",
+   "punkter": [
+    {
+     "x": "Ekim 2025",
+     "y": 4037.95
+    },
+    {
+     "x": "Ekim 2026",
+     "y": 4250.27
+    }
+   ]
+  },
+  {
+   "navn": "Ağırlıklı ortalama PTF",
+   "punkter": [
+    {
+     "x": "Ekim 2025",
+     "y": 2764.54
+    },
+    {
+     "x": "Ekim 2026",
+     "y": 3020.25
+    }
+   ]
+  },
+  {
+   "navn": "Ek maliyet",
+   "punkter": [
+    {
+     "x": "Ekim 2025",
+     "y": 321.58
+    },
+    {
+     "x": "Ekim 2026",
+     "y": 326.75
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Ağırlıklı ortalama PTF"
+  ]
+ }
+}

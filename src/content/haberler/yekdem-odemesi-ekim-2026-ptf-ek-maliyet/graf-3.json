@@ -1,0 +1,45 @@
+{
+ "tittel": "Üretim ve fiyat artışı, kullanılan toplama göre değişiyor",
+ "under": "Ocak–Ekim döneminin bir yıl öncesine göre değişimi, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "EPDK"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Üretim",
+   "punkter": [
+    {
+     "x": "Özet tablo",
+     "y": 7.15
+    },
+    {
+     "x": "Aylık toplam",
+     "y": 0.92
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Ortalama fiyat",
+   "punkter": [
+    {
+     "x": "Özet tablo",
+     "y": 7.13
+    },
+    {
+     "x": "Aylık toplam",
+     "y": 13.73
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Aylık toplam"
+  ]
+ }
+}

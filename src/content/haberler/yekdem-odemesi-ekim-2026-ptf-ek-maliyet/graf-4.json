@@ -1,0 +1,62 @@
+{
+ "tittel": "Ek maliyetteki yıllık fark en çok mayısta açıldı",
+ "under": "Ek maliyetin bir yıl önceki aynı aya göre farkı, Ocak–Ekim 2026, megavatsaat başına TL",
+ "enhet": "Ek maliyetin bir yıl önceki aynı aya göre farkı, Ocak–Ekim 2026, megavatsaat başına TL",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "EPDK"
+ },
+ "form": "kuler",
+ "serier": [
+  {
+   "navn": "Yıllık fark",
+   "punkter": [
+    {
+     "x": "Oca",
+     "y": 80.58
+    },
+    {
+     "x": "Şub",
+     "y": 296.51
+    },
+    {
+     "x": "Mar",
+     "y": 353
+    },
+    {
+     "x": "Nis",
+     "y": 576.34
+    },
+    {
+     "x": "May",
+     "y": 808.32
+    },
+    {
+     "x": "Haz",
+     "y": 440.65
+    },
+    {
+     "x": "Tem",
+     "y": 195.67
+    },
+    {
+     "x": "Ağu",
+     "y": 87.12
+    },
+    {
+     "x": "Eyl",
+     "y": 86.55
+    },
+    {
+     "x": "Eki",
+     "y": 5.17
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "May"
+  ]
+ }
+}
