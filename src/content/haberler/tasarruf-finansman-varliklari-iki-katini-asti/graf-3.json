@@ -1,0 +1,46 @@
+{
+ "tittel": "Varlıklar özkaynaktan daha hızlı büyüdü",
+ "under": "Büyüme endeksi; taban dönem 2023 yılının dördüncü çeyreği",
+ "enhet": "Büyüme endeksi; taban dönem 2023 yılının dördüncü çeyreği",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "BBVA Research"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Varlık",
+   "punkter": [
+    {
+     "x": "Eyl 2024",
+     "y": 234
+    },
+    {
+     "x": "Eyl 2025",
+     "y": 824
+    },
+    {
+     "x": "Eyl 2026",
+     "y": 1817
+    }
+   ]
+  },
+  {
+   "navn": "Özkaynak",
+   "punkter": [
+    {
+     "x": "Eyl 2024",
+     "y": 220
+    },
+    {
+     "x": "Eyl 2025",
+     "y": 640
+    },
+    {
+     "x": "Eyl 2026",
+     "y": 1390
+    }
+   ]
+  }
+ ]
+}

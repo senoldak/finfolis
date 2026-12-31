@@ -1,0 +1,37 @@
+{
+ "tittel": "Tasarruf finansman sektörünün varlıkları her gözlemde büyüdü",
+ "under": "Sektörün toplam varlık büyüklüğü, TL, cari fiyatlarla, milyar TL",
+ "enhet": "milyar TL",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "BBVA Research"
+ },
+ "form": "prikksoyle",
+ "serier": [
+  {
+   "navn": "Varlıklar",
+   "punkter": [
+    {
+     "x": "Ara 2023",
+     "y": 29
+    },
+    {
+     "x": "Eyl 2024",
+     "y": 68
+    },
+    {
+     "x": "Eyl 2025",
+     "y": 239
+    },
+    {
+     "x": "Eyl 2026",
+     "y": 527
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "bakgrunn": true,
+  "prikk": 50
+ }
+}

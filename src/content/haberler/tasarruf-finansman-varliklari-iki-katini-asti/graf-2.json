@@ -1,0 +1,46 @@
+{
+ "tittel": "Fiyat artışı ayıklandığında da varlık ve özkaynak büyümesi sürdü",
+ "under": "Yıllık değişim, yüzde; üçüncü çeyrekten üçüncü çeyreğe, enflasyon eylül ayına göre",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "BBVA Research, TCMB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Yıllık değişim",
+   "punkter": [
+    {
+     "x": "Varlık, nominal",
+     "y": 120.5
+    },
+    {
+     "x": "Özkaynak, nominal",
+     "y": 117.2
+    },
+    {
+     "x": "Varlık, reel",
+     "y": 70
+    },
+    {
+     "x": "Özkaynak, reel",
+     "y": 67.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Varlık, reel"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 29.73151089,
+   "tekst": "Tüketici enflasyonu: %29,7"
+  }
+ ]
+}

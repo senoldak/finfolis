@@ -1,0 +1,66 @@
+{
+ "tittel": "Özkaynak tutarı artarken varlıklar içindeki payı geriledi",
+ "under": "Sektör toplamı; tutarlar TL, cari fiyatlarla; oran yüzde",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "BBVA Research"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Özkaynak",
+   "desimaler": 0,
+   "prosent": false,
+   "suffiks": "milyar TL",
+   "utenTegn": true,
+   "punkter": [
+    {
+     "x": "Ara 2023",
+     "y": 10
+    },
+    {
+     "x": "Eyl 2024",
+     "y": 22
+    },
+    {
+     "x": "Eyl 2025",
+     "y": 64
+    },
+    {
+     "x": "Eyl 2026",
+     "y": 139
+    }
+   ]
+  },
+  {
+   "navn": "Payı",
+   "desimaler": 1,
+   "prosent": true,
+   "utenTegn": true,
+   "punkter": [
+    {
+     "x": "Ara 2023",
+     "y": 34.5
+    },
+    {
+     "x": "Eyl 2024",
+     "y": 32.4
+    },
+    {
+     "x": "Eyl 2025",
+     "y": 26.8
+    },
+    {
+     "x": "Eyl 2026",
+     "y": 26.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Eyl 2026"
+  ]
+ }
+}
