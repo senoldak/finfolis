@@ -1,0 +1,47 @@
+{
+ "tittel": "İç borcun vadeye kalan süresi belirgin biçimde kısaldı",
+ "under": "Toplam iç borç stoku, Ağustos ayları, ay, her boncuk 2",
+ "enhet": "",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Strateji ve Bütçe Başkanlığı (SBB)"
+ },
+ "tall": {
+  "verdi": "11,9 puan",
+  "etikett": "fark, düşüş"
+ },
+ "form": "kuler",
+ "serier": [
+  {
+   "navn": "Vadeye kalan süre",
+   "punkter": [
+    {
+     "x": "2022",
+     "y": 42.5
+    },
+    {
+     "x": "2023",
+     "y": 46.1
+    },
+    {
+     "x": "2024",
+     "y": 45.7
+    },
+    {
+     "x": "2025",
+     "y": 35.2
+    },
+    {
+     "x": "2026",
+     "y": 30.6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "prikk": 2,
+  "fremhev": [
+   "2026"
+  ]
+ }
+}

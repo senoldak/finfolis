@@ -1,0 +1,59 @@
+{
+ "tittel": "İç borçta TL payı serinin dibinden sonra kısmen toparlandı",
+ "under": "İç borç stokunda TL cinsi borcun payı, yıl sonu, kendi hesabımız, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Strateji ve Bütçe Başkanlığı (SBB)"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "TL payı",
+   "punkter": [
+    {
+     "x": "2017",
+     "y": 100
+    },
+    {
+     "x": "2018",
+     "y": 99.2
+    },
+    {
+     "x": "2019",
+     "y": 88.5
+    },
+    {
+     "x": "2020",
+     "y": 74.9
+    },
+    {
+     "x": "2021",
+     "y": 70.7
+    },
+    {
+     "x": "2022",
+     "y": 73.1
+    },
+    {
+     "x": "2023",
+     "y": 75.2
+    },
+    {
+     "x": "2024",
+     "y": 81.9
+    },
+    {
+     "x": "2025",
+     "y": 78.6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "2021"
+  ]
+ }
+}

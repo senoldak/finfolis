@@ -1,0 +1,114 @@
+{
+ "tittel": "Bankaların DİBS payı son tarihte öncekilerin altında kaldı",
+ "under": "Sahip sektöre göre pay, yazılı değer, yıl sonları ve Ekim sonu, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Bankalar",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 69.7
+    },
+    {
+     "x": "2023",
+     "y": 75.5
+    },
+    {
+     "x": "Eki 2026",
+     "y": 50.1
+    }
+   ]
+  },
+  {
+   "navn": "Hanehalkı",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 1
+    },
+    {
+     "x": "2023",
+     "y": 1.1
+    },
+    {
+     "x": "Eki 2026",
+     "y": 7.2
+    }
+   ]
+  },
+  {
+   "navn": "Yurt dışı",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 4.2
+    },
+    {
+     "x": "2023",
+     "y": 2.4
+    },
+    {
+     "x": "Eki 2026",
+     "y": 7.6
+    }
+   ]
+  },
+  {
+   "navn": "Yatırım fonları",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 1.2
+    },
+    {
+     "x": "2023",
+     "y": 1.6
+    },
+    {
+     "x": "Eki 2026",
+     "y": 6.6
+    }
+   ]
+  },
+  {
+   "navn": "Merkez Bankası",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 4.8
+    },
+    {
+     "x": "2023",
+     "y": 6
+    },
+    {
+     "x": "Eki 2026",
+     "y": 5.5
+    }
+   ]
+  },
+  {
+   "navn": "Diğer",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 19.1
+    },
+    {
+     "x": "2023",
+     "y": 13.5
+    },
+    {
+     "x": "Eki 2026",
+     "y": 22.9
+    }
+   ]
+  }
+ ]
+}
