@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-31T13:41:09.091Z",
+  "guncelleme": "2026-12-31T15:41:05.419Z",
   "gostergeler": [
     {
       "id": "dolar",
       "ad": "Dolar / TL",
-      "deger": 51.702,
+      "deger": 51.838,
       "ondalik": 2,
       "simge": "lira",
       "onceki": 42.965,
@@ -13,9 +13,9 @@
         "ad": "Avrupa Merkez Bankası referans kuru",
         "url": "https://www.frankfurter.dev/"
       },
-      "zaman": "2026-12-30T00:00:00+03:00",
+      "zaman": "2026-12-31T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 0,
+      "degisim": 0.3,
       "gecmis": [
         {
           "tarih": "2026-10-02",
@@ -268,17 +268,21 @@
         {
           "tarih": "2026-12-30",
           "deger": 51.702
+        },
+        {
+          "tarih": "2026-12-31",
+          "deger": 51.838
         }
       ],
       "renk": "blue",
       "simgeDegeri": 2,
       "simgeEtiket": "2 TL",
-      "anlam": "Doların fiyatı bir yılda yüzde 20 arttı."
+      "anlam": "Doların fiyatı bir yılda yüzde 21 arttı."
     },
     {
       "id": "euro",
       "ad": "Euro / TL",
-      "deger": 54.7889,
+      "deger": 54.8701,
       "ondalik": 2,
       "simge": "lira",
       "onceki": 50.4838,
@@ -287,9 +291,9 @@
         "ad": "Avrupa Merkez Bankası referans kuru",
         "url": "https://www.frankfurter.dev/"
       },
-      "zaman": "2026-12-30T00:00:00+03:00",
+      "zaman": "2026-12-31T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": -0.6,
+      "degisim": 0.1,
       "gecmis": [
         {
           "tarih": "2026-10-02",
@@ -542,6 +546,10 @@
         {
           "tarih": "2026-12-30",
           "deger": 54.7889
+        },
+        {
+          "tarih": "2026-12-31",
+          "deger": 54.8701
         }
       ],
       "renk": "ochre",
@@ -552,7 +560,7 @@
     {
       "id": "yen",
       "ad": "100 Japon yeni / TL",
-      "deger": 31.812,
+      "deger": 31.881,
       "ondalik": 2,
       "simge": "lira",
       "onceki": 27.424,
@@ -561,7 +569,7 @@
         "ad": "Avrupa Merkez Bankası referans kuru",
         "url": "https://www.frankfurter.dev/"
       },
-      "zaman": "2026-12-30T00:00:00+03:00",
+      "zaman": "2026-12-31T00:00:00+03:00",
       "gecerlilik": "kur",
       "degisim": 0.2,
       "gecmis": [
@@ -816,6 +824,10 @@
         {
           "tarih": "2026-12-30",
           "deger": 31.812
+        },
+        {
+          "tarih": "2026-12-31",
+          "deger": 31.881
         }
       ]
     },
@@ -858,7 +870,7 @@
     {
       "id": "bist100",
       "ad": "BIST 100",
-      "deger": 11623.5098,
+      "deger": 11762.3896,
       "ondalik": 2,
       "simge": "fabrika",
       "kaynak": {
@@ -867,7 +879,7 @@
       },
       "zaman": "2026-12-31T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 0.9,
+      "degisim": 2.1,
       "gecmis": [
         {
           "tarih": "2026-10-02",
@@ -1123,14 +1135,14 @@
         },
         {
           "tarih": "2026-12-31",
-          "deger": 11623.5098
+          "deger": 11762.3896
         }
       ]
     },
     {
       "id": "altin",
       "ad": "Ons altın (USD)",
-      "deger": 3564,
+      "deger": 3603.2,
       "ondalik": 2,
       "simge": "altigen",
       "kaynak": {
@@ -1139,7 +1151,7 @@
       },
       "zaman": "2026-12-31T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 0.9,
+      "degisim": 2,
       "gecmis": [
         {
           "tarih": "2026-10-02",
@@ -1391,7 +1403,7 @@
         },
         {
           "tarih": "2026-12-31",
-          "deger": 3564
+          "deger": 3603.2
         }
       ],
       "onEk": "$"
