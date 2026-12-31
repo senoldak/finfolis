@@ -1,0 +1,34 @@
+{
+ "tittel": "İşsizler üç grup içinde açık farkla en küçüğü",
+ "under": "Çalışma çağındaki nüfusun grupları, Kasım 2026, mevsim etkisinden arındırılmış, milyon kişi",
+ "enhet": "milyon kişi",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TÜİK (TCMB EVDS)"
+ },
+ "form": "prisme",
+ "serier": [
+  {
+   "navn": "Kişi sayısı",
+   "punkter": [
+    {
+     "x": "İstihdam",
+     "y": 32.689
+    },
+    {
+     "x": "İşsiz",
+     "y": 3.352
+    },
+    {
+     "x": "İşgücüne dahil olmayan",
+     "y": 31.249
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "İşsiz"
+  ]
+ }
+}
