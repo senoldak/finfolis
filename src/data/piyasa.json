@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-31T15:41:05.419Z",
+  "guncelleme": "2026-12-31T17:41:12.848Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -1142,7 +1142,7 @@
     {
       "id": "altin",
       "ad": "Ons altın (USD)",
-      "deger": 3603.2,
+      "deger": 3593.7,
       "ondalik": 2,
       "simge": "altigen",
       "kaynak": {
@@ -1151,7 +1151,7 @@
       },
       "zaman": "2026-12-31T00:00:00+03:00",
       "gecerlilik": "kur",
-      "degisim": 2,
+      "degisim": 1.7,
       "gecmis": [
         {
           "tarih": "2026-10-02",
@@ -1403,7 +1403,7 @@
         },
         {
           "tarih": "2026-12-31",
-          "deger": 3603.2
+          "deger": 3593.7
         }
       ],
       "onEk": "$"
