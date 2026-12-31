@@ -1,0 +1,47 @@
+{
+ "tittel": "Haneler stablecoin’i mevduattan riskli, öteki dijital varlıklardan az riskli görüyor",
+ "under": "Gelişmiş ekonomiler, ortalama algılanan risk puanı; yüksek puan daha riskli, her boncuk 0,25",
+ "enhet": "",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "BIS"
+ },
+ "form": "kuler",
+ "serier": [
+  {
+   "navn": "Risk puanı",
+   "punkter": [
+    {
+     "x": "Banka mevduatı",
+     "y": 2.314076
+    },
+    {
+     "x": "Altın ve değerli metal",
+     "y": 2.483302
+    },
+    {
+     "x": "Devlet tahvili",
+     "y": 2.742478
+    },
+    {
+     "x": "Stablecoin",
+     "y": 3.474032
+    },
+    {
+     "x": "Hisse senedi",
+     "y": 3.574095
+    },
+    {
+     "x": "Öteki dijital varlıklar",
+     "y": 3.921442
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "prikk": 0.25,
+  "fremhev": [
+   "Stablecoin"
+  ]
+ }
+}

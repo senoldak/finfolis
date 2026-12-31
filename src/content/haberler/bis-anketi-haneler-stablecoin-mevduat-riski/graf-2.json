@@ -1,0 +1,54 @@
+{
+ "tittel": "Stablecoin ile mevduat arasındaki risk farkı gelişmiş ekonomilerde daha geniş",
+ "under": "Stablecoin ile öteki varlığın ortalama risk puanı arasındaki mutlak fark, puan",
+ "enhet": "Stablecoin ile öteki varlığın ortalama risk puanı arasındaki mutlak fark, puan",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "BIS"
+ },
+ "form": "gruppert",
+ "serier": [
+  {
+   "navn": "Gelişmiş",
+   "punkter": [
+    {
+     "x": "Banka mevduatı",
+     "y": 1.16
+    },
+    {
+     "x": "Devlet tahvili",
+     "y": 0.73
+    },
+    {
+     "x": "Hisse senedi",
+     "y": 0.1
+    },
+    {
+     "x": "Öteki dijital varlıklar",
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "navn": "Yükselen",
+   "punkter": [
+    {
+     "x": "Banka mevduatı",
+     "y": 0.67
+    },
+    {
+     "x": "Devlet tahvili",
+     "y": 0.3
+    },
+    {
+     "x": "Hisse senedi",
+     "y": 0.42
+    },
+    {
+     "x": "Öteki dijital varlıklar",
+     "y": 0.57
+    }
+   ]
+  }
+ ]
+}

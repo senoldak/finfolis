@@ -1,0 +1,189 @@
+{
+ "tittel": "İki grupta da stablecoin’in en az bilindiği ülke portföy payında son sırada",
+ "under": "Ülkeler; yatayda ne olduğunu bilenlerin payı, dikeyde portföydeki beyan edilen ortalama pay, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "BIS"
+ },
+ "form": "spredning",
+ "serier": [
+  {
+   "navn": "İki grupta da stablecoin’in en az bilindiği ülke portföy payında son sırada",
+   "punkter": [
+    {
+     "x": 59.34,
+     "y": 6.99,
+     "navn": "Gelişmiş ülke A"
+    },
+    {
+     "x": 52.77,
+     "y": 8.58,
+     "navn": "Gelişmiş ülke B"
+    },
+    {
+     "x": 46.7,
+     "y": 3.75,
+     "navn": "Gelişmiş ülke C"
+    },
+    {
+     "x": 68.74,
+     "y": 8.52,
+     "navn": "Gelişmiş ülke D"
+    },
+    {
+     "x": 47.78,
+     "y": 3.18,
+     "navn": "Gelişmiş ülke E"
+    },
+    {
+     "x": 50.65,
+     "y": 2.57,
+     "navn": "Gelişmiş ülke F"
+    },
+    {
+     "x": 30.43,
+     "y": 2.42,
+     "navn": "Gelişmiş ülke G"
+    },
+    {
+     "x": 56.79,
+     "y": 5.47,
+     "navn": "Gelişmiş ülke H"
+    },
+    {
+     "x": 63.39,
+     "y": 9.55,
+     "navn": "Gelişmiş ülke I"
+    },
+    {
+     "x": 46.35,
+     "y": 1.69,
+     "navn": "Gelişmiş ülke J"
+    },
+    {
+     "x": 25.44,
+     "y": 0.64,
+     "navn": "Gelişmiş: en az bilinen"
+    },
+    {
+     "x": 58.4,
+     "y": 2.32,
+     "navn": "Geride kalan pay"
+    },
+    {
+     "x": 55.13,
+     "y": 7.88,
+     "navn": "Gelişmiş ülke M"
+    },
+    {
+     "x": 42.27,
+     "y": 3.66,
+     "navn": "Gelişmiş ülke N"
+    },
+    {
+     "x": 69.6,
+     "y": 9.1,
+     "navn": "Gelişmiş ülke O"
+    },
+    {
+     "x": 51.9,
+     "y": 6.02,
+     "navn": "Gelişmiş ülke P"
+    },
+    {
+     "x": 58.11,
+     "y": 4.33,
+     "navn": "Yükselen ülke A"
+    },
+    {
+     "x": 55.21,
+     "y": 4.64,
+     "navn": "Yükselen ülke B"
+    },
+    {
+     "x": 61.65,
+     "y": 8.03,
+     "navn": "Yükselen ülke C"
+    },
+    {
+     "x": 62.15,
+     "y": 4.98,
+     "navn": "Yükselen ülke D"
+    },
+    {
+     "x": 66.73,
+     "y": 7,
+     "navn": "Yükselen: en çok bilinen"
+    },
+    {
+     "x": 57.3,
+     "y": 6.18,
+     "navn": "Yükselen ülke F"
+    },
+    {
+     "x": 55.5,
+     "y": 4.17,
+     "navn": "Yükselen ülke G"
+    },
+    {
+     "x": 63.68,
+     "y": 5.88,
+     "navn": "Yükselen ülke H"
+    },
+    {
+     "x": 60.95,
+     "y": 6.33,
+     "navn": "Yükselen ülke I"
+    },
+    {
+     "x": 35.96,
+     "y": 2.35,
+     "navn": "Yükselen: en az bilinen"
+    },
+    {
+     "x": 56.36,
+     "y": 8.76,
+     "navn": "Yükselen ülke K"
+    },
+    {
+     "x": 58.31,
+     "y": 7.48,
+     "navn": "Yükselen ülke L"
+    },
+    {
+     "x": 50.52,
+     "y": 6.85,
+     "navn": "Yükselen ülke M"
+    },
+    {
+     "x": 59.7,
+     "y": 9.23,
+     "navn": "Yükselen: en yüksek pay"
+    },
+    {
+     "x": 51.82,
+     "y": 5.35,
+     "navn": "Yükselen ülke O"
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "akser": [
+   {
+    "navn": "Bilenlerin payı",
+    "desimaler": 2,
+    "prosent": true
+   },
+   {
+    "navn": "Portföy payı",
+    "desimaler": 2,
+    "prosent": true
+   }
+  ],
+  "fremhev": [
+   "Gelişmiş: en az bilinen"
+  ]
+ }
+}

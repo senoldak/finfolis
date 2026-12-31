@@ -1,0 +1,116 @@
+{
+ "tittel": "Yükselen ekonomilerde yanıtlar en çok döviz cinsinden yatırımda toplanıyor",
+ "under": "İnsanların stablecoin tutma nedenine dair tahminler, yanıtların içindeki pay, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "BIS"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Döviz cinsinden yatırım",
+   "punkter": [
+    {
+     "x": "Gelişmiş",
+     "y": 17.20840519330821
+    },
+    {
+     "x": "Yükselen",
+     "y": 20.89832356415958
+    }
+   ]
+  },
+  {
+   "navn": "Dijital varlık alım satımı",
+   "punkter": [
+    {
+     "x": "Gelişmiş",
+     "y": 17.47212112033622
+    },
+    {
+     "x": "Yükselen",
+     "y": 18.92151117452751
+    }
+   ]
+  },
+  {
+   "navn": "Uluslararası ödeme",
+   "punkter": [
+    {
+     "x": "Gelişmiş",
+     "y": 15.12222482590085
+    },
+    {
+     "x": "Yükselen",
+     "y": 15.82397011943284
+    }
+   ]
+  },
+  {
+   "navn": "Daha fazla gizlilik",
+   "punkter": [
+    {
+     "x": "Gelişmiş",
+     "y": 10.90524821191171
+    },
+    {
+     "x": "Yükselen",
+     "y": 10.89729877544451
+    }
+   ]
+  },
+  {
+   "navn": "Düzenlemeleri aşmak",
+   "punkter": [
+    {
+     "x": "Gelişmiş",
+     "y": 10.8621485849858
+    },
+    {
+     "x": "Yükselen",
+     "y": 9.469483469924432
+    }
+   ]
+  },
+  {
+   "navn": "Yurt içi ödeme",
+   "punkter": [
+    {
+     "x": "Gelişmiş",
+     "y": 9.777989347811069
+    },
+    {
+     "x": "Yükselen",
+     "y": 8.956209940388153
+    }
+   ]
+  },
+  {
+   "navn": "Vergiden saklamak",
+   "punkter": [
+    {
+     "x": "Gelişmiş",
+     "y": 9.34184817405534
+    },
+    {
+     "x": "Yükselen",
+     "y": 7.02693352816046
+    }
+   ]
+  },
+  {
+   "navn": "Yakınlara para gönderme",
+   "punkter": [
+    {
+     "x": "Gelişmiş",
+     "y": 9.310014541690801
+    },
+    {
+     "x": "Yükselen",
+     "y": 8.006269427962524
+    }
+   ]
+  }
+ ]
+}

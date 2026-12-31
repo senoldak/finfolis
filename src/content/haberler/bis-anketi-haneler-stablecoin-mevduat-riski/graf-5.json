@@ -1,0 +1,54 @@
+{
+ "tittel": "Yükselen ekonomilerde düzenleme isteyenler yanıtların yarısını aşıyor",
+ "under": "Devletin stablecoin karşısındaki rolüne dair yanıtların payı, yüzde; büyük sayı ve alttaki hücreler yükselen ekonomiler",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "BIS"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Düzenlemeli",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Yükselen ekonomiler",
+     "y": 58.36849975078911
+    }
+   ]
+  },
+  {
+   "navn": "Karşılaştırma",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "Gelişmiş, düzenlemeli",
+     "y": 51.8320848938826
+    },
+    {
+     "x": "Gelişmiş, yasak",
+     "y": 6.866416978776529
+    },
+    {
+     "x": "Gelişmiş, teşvik",
+     "y": 21.0580524344569
+    }
+   ]
+  },
+  {
+   "navn": "Öteki yanıtlar",
+   "rol": "kunye",
+   "punkter": [
+    {
+     "x": "Yasak",
+     "y": 3.78468184083734
+    },
+    {
+     "x": "Teşvik",
+     "y": 26.6223625186908
+    }
+   ]
+  }
+ ]
+}
