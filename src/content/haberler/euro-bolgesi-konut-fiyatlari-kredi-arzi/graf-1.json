@@ -2,7 +2,7 @@
  "tittel": "Portekiz'de konut fiyatları hızla artarken Finlandiya'da geriledi",
  "under": "Konut fiyat endeksinin birikimli değişimi, 2021–2025 dördüncü çeyrekleri arası, yüzde",
  "enhet": "prosent",
- "desimaler": 1,
+ "desimaler": 2,
  "kilde": {
   "navn": "Eurostat"
  },
@@ -13,39 +13,43 @@
    "punkter": [
     {
      "x": "Euro bölgesi",
-     "y": 11.9
+     "y": 11.93
     },
     {
      "x": "Portekiz",
-     "y": 59.2
+     "y": 59.25
     },
     {
      "x": "İspanya",
-     "y": 38.3
+     "y": 38.26
     },
     {
      "x": "İrlanda",
-     "y": 31
+     "y": 31.03
     },
     {
      "x": "Hollanda",
-     "y": 24.5
+     "y": 24.51
     },
     {
      "x": "İtalya",
-     "y": 13.5
+     "y": 13.46
     },
     {
      "x": "Avusturya",
-     "y": 6.9
+     "y": 6.93
     },
     {
      "x": "Almanya",
-     "y": -5.8
+     "y": -5.85
+    },
+    {
+     "x": "Fransa",
+     "y": -0.05
     },
     {
      "x": "Finlandiya",
-     "y": -11.8
+     "y": -11.79
     }
    ]
   }

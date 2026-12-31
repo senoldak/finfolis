@@ -49,7 +49,7 @@ Ayrışma bir yıl sonra göründü. 2022'nin dördüncü çeyreğinde Almanya'd
 
 Benzer bir ayrışma İspanya ile Fransa arasında da yaşandı. 2021'in dördüncü çeyreğinde yıllık artış Fransa'da %6,9, İspanya'da %6,3'tü ve iki ülke birbirine yakın seyrediyordu. Üç yıl sonra, 2024'ün dördüncü çeyreğinde İspanya'da fiyatlar %11,3 artarken Fransa'da bir yıl öncesinin altındaydı.
 
-![Sapma grafik: Portekiz'de konut fiyatları hızla artarken Finlandiya'da geriledi: Birikimli değişim: Euro bölgesi: %11,9, Portekiz: %59,2, İspanya: %38,3, İrlanda: %31,0, Hollanda: %24,5, İtalya: %13,5, Avusturya: %6,9, Almanya: %−5,8, Finlandiya: %−11,8.](./graf-1.svg)
+![Sapma grafik: Portekiz'de konut fiyatları hızla artarken Finlandiya'da geriledi: Birikimli değişim: Euro bölgesi: %11,93, Portekiz: %59,25, İspanya: %38,26, İrlanda: %31,03, Hollanda: %24,51, İtalya: %13,46, Avusturya: %6,93, Almanya: %−5,85, Fransa: %−0,05, Finlandiya: %−11,79.](./graf-1.svg)
 *Konut fiyat endeksinin birikimli değişimi, 2021–2025 dördüncü çeyrekleri arası, yüzde. Kaynak: Eurostat.*
 
 Dört yıl içinde izlenen bu farklı yolları birikimli değişim tek rakamda topluyor: hesapladığımız artış İspanya'da %38,3, İrlanda'da %31,0. Euro bölgesinin tamamında ise %11,9, yani Portekiz'dekinin çok altında.
