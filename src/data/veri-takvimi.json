@@ -1,5 +1,5 @@
 {
-  "alinma": "2026-12-31T09:57:47.635Z",
+  "alinma": "2026-12-31T11:59:25.077Z",
   "kaynaklar": [
     {
       "ad": "TÜİK ulusal veri yayımlama takvimi (Resmi İstatistik Portalı)",
@@ -805,15 +805,6 @@
       "tarih": "2026-12-24",
       "saat": "10:00",
       "kurum": "TÜİK",
-      "baslik": "Küçük ve Orta Büyüklükteki Girişim İstatistikleri",
-      "donem": "2025",
-      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Küçük-ve-Orta-Büyüklükteki-Girişim-İstatistikleri-2025-58014&dil=1",
-      "kaynak": "tuik"
-    },
-    {
-      "tarih": "2026-12-24",
-      "saat": "10:00",
-      "kurum": "TÜİK",
       "baslik": "Yıllık Sanayi ve Hizmet İstatistikleri Yatırım Harcamaları",
       "donem": "2025",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yıllık-Sanayi-ve-Hizmet-İstatistikleri-Yatırım-Harcamaları-2025-58309&dil=1",
@@ -1173,6 +1164,74 @@
       "kaynak": "tuik"
     },
     {
+      "tarih": "2027-01-05",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Reel Efektif Döviz Kuru",
+      "donem": "Aralık 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Doviz+Kurlari/Reel+Efektif+Doviz+Kuruu/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-01-07",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "53. Hafta 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-07",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "53. Hafta 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-07",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "53. Hafta 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-07",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "53. Hafta 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-07",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "53. Hafta 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-08",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Banka Kredileri Eğilim Anketi",
+      "donem": "Ekim - Aralık 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Banka+Kredileri+Egilim+Anketi/",
+      "kaynak": "tcmb-api"
+    },
+    {
       "tarih": "2027-01-08",
       "saat": "10:00",
       "kurum": "TÜİK",
@@ -1189,6 +1248,26 @@
       "donem": "Kasım 2026",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Sanayi-Üretim-Endeksi-Kasım-2026-58193&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-08",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "52. Hafta 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-08",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "52. Hafta 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
     },
     {
       "tarih": "2027-01-11",
@@ -1263,6 +1342,103 @@
       "kaynak": "tuik"
     },
     {
+      "tarih": "2027-01-14",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "1. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-14",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "1. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-14",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "1. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-14",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Aylık)",
+      "donem": "Aralık 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-01-14",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "1. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-14",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "53. Hafta 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-14",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "53. Hafta 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-14",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "1. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-15",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Ödemeler Dengesi İstatistikleri",
+      "donem": "Kasım 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Odemeler+Dengesi+Istatistikleri/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-01-15",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Piyasa Katılımcıları Anketi",
+      "donem": "Ocak 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Piyasa+Katilimcilari+Anketi/",
+      "kaynak": "tcmb-api"
+    },
+    {
       "tarih": "2027-01-15",
       "saat": "10:00",
       "kurum": "TÜİK",
@@ -1299,6 +1475,15 @@
       "kaynak": "tuik"
     },
     {
+      "tarih": "2027-01-19",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Konut Fiyat Endeksi",
+      "donem": "Aralık 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Reel+Sektor+Istatistikleri/Konut+Fiyat+Endeksi/",
+      "kaynak": "tcmb-api"
+    },
+    {
       "tarih": "2027-01-20",
       "saat": "10:00",
       "kurum": "TÜİK",
@@ -1319,11 +1504,108 @@
     {
       "tarih": "2027-01-21",
       "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Hanehalkı Beklenti Anketi",
+      "donem": "Ocak 2027",
+      "url": null,
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-01-21",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Kısa Vadeli Dış Borç İstatistikleri",
+      "donem": "Kasım 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Kisa+Vadeli+Dis+Borc+Istatistiklerii/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-01-21",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Sektörel Enflasyon Beklentileri",
+      "donem": "Ocak 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Sektorel+Enflasyon+Beklentileri/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-01-21",
+      "saat": "10:00",
       "kurum": "TÜİK",
       "baslik": "Tüketici Güven Endeksi",
       "donem": "Ocak 2027",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tüketici-Güven-Endeksi-Ocak-2027-62175&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-21",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "2. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-21",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "2. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-21",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "2. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-21",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "2. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-21",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "1. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-21",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "1. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-21",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "2. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
     },
     {
       "tarih": "2027-01-21",
@@ -1337,11 +1619,56 @@
     {
       "tarih": "2027-01-22",
       "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Finansal Hizmetler İstatistikleri ve Finansal Hizmetler Güven Endeksi",
+      "donem": "Ocak 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Finansal+Hizmetler+Istatistikleri+ve+Finansal+Hizmetler+Guven+Endeksi/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-01-22",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Yatırım Pozisyonu (Aylık)",
+      "donem": "Kasım 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Yatirim+Pozisyonu/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-01-22",
+      "saat": "10:00",
       "kurum": "TÜİK",
       "baslik": "Hanehalkı Yurt İçi Turizm",
       "donem": "III. Çeyrek: Temmuz-Eylül 2026",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hanehalkı-Yurt-İçi-Turizm-III.-Çeyrek:-Temmuz-Eylül-2026-58023&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-22",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Finansal Hesaplar",
+      "donem": "3. Çeyrek 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Finansal+Hesaplar/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-01-25",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "İktisadi Yönelim İstatistikleri ve Reel Kesim Güven Endeksi",
+      "donem": "Ocak 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Iktisadi+Yonelim+Istatistikleri+ve+Reel+Kesim+Guven+Endeksi/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-01-25",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "İmalat Sanayi Kapasite Kullanım Oranı",
+      "donem": "Ocak 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Reel+Sektor+Istatistikleri/Imalat+Sanayi+Kapasite+Kullanim+Orani/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-01-25",
@@ -1351,6 +1678,15 @@
       "donem": "Ocak 2027",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet,-Perakende-Ticaret-ve-İnşaat-Güven-Endeksleri-Ocak-2027-62268&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-26",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Finansal Kesim Dışındaki Firmaların Döviz Varlık ve Yükümlülükleri",
+      "donem": "Kasım 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Finansal+Kesim+Disindaki+Firmalarin+Doviz+Varlik+ve+Yukumlulukleri/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-01-28",
@@ -1372,12 +1708,91 @@
     },
     {
       "tarih": "2027-01-28",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "3. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-28",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "3. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-28",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "3. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-28",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "3. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-28",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "2. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-28",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "2. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-28",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "3. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-01-28",
       "saat": null,
       "kurum": "TCMB",
       "baslik": "PPK toplantı özeti",
       "donem": null,
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim",
       "kaynak": "tcmb-takvim"
+    },
+    {
+      "tarih": "2027-01-29",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Yerel ve Konsolide Bankacılık İstatistikleri (Uluslararası Ödemeler Bankası-BIS İstatistikleri)",
+      "donem": "3. Çeyrek 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Yerel+ve+Konsolide+Bankacilik+Istatistikleri/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-01-29",
@@ -1407,6 +1822,24 @@
       "kaynak": "tuik"
     },
     {
+      "tarih": "2027-01-29",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Aylık Para ve Banka İstatistikleri",
+      "donem": "Aralık 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Aylik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-01-29",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka Dışı Finansal Kuruluşlar İstatistikleri",
+      "donem": "3. Çeyrek 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+Disi+Finansal+Kuruluslar+Istatistikleri/",
+      "kaynak": "tcmb-api"
+    },
+    {
       "tarih": "2027-02-03",
       "saat": "10:00",
       "kurum": "TÜİK",
@@ -1423,6 +1856,103 @@
       "donem": "Ocak 2027",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yurt-İçi-Üretici-Fiyat-Endeksi-Ocak-2027-62260&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-03",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Mevzuat Gereği Yayımlanan Azami Faiz Oranları (Aylık)",
+      "donem": "Aralık 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Mevzuat/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-02-03",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Stok Faiz ve Kar Payı İstatistikleri",
+      "donem": "Aralık 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Stok/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-02-04",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "4. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-04",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "4. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-04",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "4. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-04",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Reel Efektif Döviz Kuru",
+      "donem": "Ocak 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Doviz+Kurlari/Reel+Efektif+Doviz+Kuruu/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-02-04",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "4. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-04",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "3. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-04",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "3. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-04",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "4. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
     },
     {
       "tarih": "2027-02-08",
@@ -1489,12 +2019,100 @@
     },
     {
       "tarih": "2027-02-11",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "5. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-11",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "5. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-11",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "5. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-11",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Aylık)",
+      "donem": "Ocak 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-02-11",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "5. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-11",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "4. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-11",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "4. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-11",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "5. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-11",
       "saat": null,
       "kurum": "TCMB",
       "baslik": "Enflasyon Raporu",
       "donem": null,
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim",
       "kaynak": "tcmb-takvim"
+    },
+    {
+      "tarih": "2027-02-12",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Piyasa Katılımcıları Anketi",
+      "donem": "Şubat 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Piyasa+Katilimcilari+Anketi/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-02-12",
@@ -1513,6 +2131,24 @@
       "donem": "Ocak 2027",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Konut-ve-İş-Yeri-Satış-İstatistikleri-Ocak-2027-62242&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-15",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Ödemeler Dengesi İstatistikleri",
+      "donem": "Aralık 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Odemeler+Dengesi+Istatistikleri/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-02-15",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Ticari Gayrimenkul Fiyat Endeksi",
+      "donem": "4. Çeyrek 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Reel+Sektor+Istatistikleri/TGFE/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-02-15",
@@ -1540,6 +2176,15 @@
       "donem": "Aralık 2026",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ücretli-Çalışan-İstatistikleri-Aralık-2026-57959&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-16",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Konut Fiyat Endeksi",
+      "donem": "Ocak 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Reel+Sektor+Istatistikleri/Konut+Fiyat+Endeksi/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-02-16",
@@ -1596,6 +2241,112 @@
       "kaynak": "tuik"
     },
     {
+      "tarih": "2027-02-18",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "6. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-18",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "6. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-18",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "6. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-18",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "6. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-18",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "5. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-18",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "5. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-18",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "6. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-19",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Finansal Hizmetler İstatistikleri ve Finansal Hizmetler Güven Endeksi",
+      "donem": "Şubat 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Finansal+Hizmetler+Istatistikleri+ve+Finansal+Hizmetler+Guven+Endeksi/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-02-19",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Hanehalkı Beklenti Anketi",
+      "donem": "Şubat 2027",
+      "url": null,
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-02-19",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Kısa Vadeli Dış Borç İstatistikleri",
+      "donem": "Aralık 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Kisa+Vadeli+Dis+Borc+Istatistiklerii/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-02-19",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Sektörel Enflasyon Beklentileri",
+      "donem": "Şubat 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Sektorel+Enflasyon+Beklentileri/",
+      "kaynak": "tcmb-api"
+    },
+    {
       "tarih": "2027-02-19",
       "saat": "10:00",
       "kurum": "TÜİK",
@@ -1621,6 +2372,60 @@
       "donem": "2025",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yurt-Dışında-Kontrol-Edilen-Girişim-İstatistikleri-2025-62438&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-22",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "İktisadi Yönelim İstatistikleri ve Reel Kesim Güven Endeksi",
+      "donem": "Şubat 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Iktisadi+Yonelim+Istatistikleri+ve+Reel+Kesim+Guven+Endeksi/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-02-22",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "İmalat Sanayi Kapasite Kullanım Oranı",
+      "donem": "Şubat 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Reel+Sektor+Istatistikleri/Imalat+Sanayi+Kapasite+Kullanim+Orani/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-02-22",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Türkiye Dış Borç İstatistikleri",
+      "donem": "4. Çeyrek 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Dis+Borc/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-02-22",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Yatırım Pozisyonu (Aylık)",
+      "donem": "Aralık 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Yatirim+Pozisyonu/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-02-22",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Yatırım Pozisyonu (Üç Aylık)",
+      "donem": "4. Çeyrek 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Yatirim+Pozisyonu/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-02-22",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Yurt Dışı Portföy Yatırım İstatistikleri",
+      "donem": "4. Çeyrek 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Yatirim+Pozisyonu/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-02-22",
@@ -1668,6 +2473,15 @@
       "kaynak": "tuik"
     },
     {
+      "tarih": "2027-02-24",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Finansal Kesim Dışındaki Firmaların Döviz Varlık ve Yükümlülükleri",
+      "donem": "Aralık 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Finansal+Kesim+Disindaki+Firmalarin+Doviz+Varlik+ve+Yukumlulukleri/",
+      "kaynak": "tcmb-api"
+    },
+    {
       "tarih": "2027-02-25",
       "saat": "10:00",
       "kurum": "TÜİK",
@@ -1686,6 +2500,76 @@
       "kaynak": "tuik"
     },
     {
+      "tarih": "2027-02-25",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "7. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-25",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "7. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-25",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "7. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-25",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "7. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-25",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "6. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-25",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "6. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-02-25",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "7. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
       "tarih": "2027-02-26",
       "saat": "10:00",
       "kurum": "TÜİK",
@@ -1702,6 +2586,15 @@
       "donem": "Ocak 2027",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet-Üretici-Fiyat-Endeksi-Ocak-2027-62222&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-26",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Aylık Para ve Banka İstatistikleri",
+      "donem": "Ocak 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Aylik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-03-01",
@@ -1740,6 +2633,24 @@
       "kaynak": "tuik"
     },
     {
+      "tarih": "2027-03-03",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Mevzuat Gereği Yayımlanan Azami Faiz Oranları (Aylık)",
+      "donem": "Ocak 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Mevzuat/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-03-03",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Stok Faiz ve Kar Payı İstatistikleri",
+      "donem": "Ocak 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Stok/",
+      "kaynak": "tcmb-api"
+    },
+    {
       "tarih": "2027-03-04",
       "saat": "10:00",
       "kurum": "TÜİK",
@@ -1747,6 +2658,85 @@
       "donem": "2026",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=İstatistiklerle-Kadın-2026-62434&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-04",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "8. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-04",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "8. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-04",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "8. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-04",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Reel Efektif Döviz Kuru",
+      "donem": "Şubat 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Doviz+Kurlari/Reel+Efektif+Doviz+Kuruu/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-03-04",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "8. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-04",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "7. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-04",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "7. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-04",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "8. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
     },
     {
       "tarih": "2027-03-08",
@@ -1830,6 +2820,45 @@
       "kaynak": "tuik"
     },
     {
+      "tarih": "2027-03-17",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Aylık)",
+      "donem": "Şubat 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-03-17",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "9. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-17",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "8. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-17",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "8. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
       "tarih": "2027-03-18",
       "saat": "10:00",
       "kurum": "TÜİK",
@@ -1867,12 +2896,80 @@
     },
     {
       "tarih": "2027-03-18",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "9. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-18",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "9. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-18",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "9. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-18",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "10. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-18",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "9. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-18",
       "saat": null,
       "kurum": "TCMB",
       "baslik": "PPK toplantı kararı",
       "donem": null,
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim",
       "kaynak": "tcmb-takvim"
+    },
+    {
+      "tarih": "2027-03-19",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Ödemeler Dengesi İstatistikleri",
+      "donem": "Ocak 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Odemeler+Dengesi+Istatistikleri/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-03-19",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Piyasa Katılımcıları Anketi",
+      "donem": "Mart 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Piyasa+Katilimcilari+Anketi/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-03-19",
@@ -1902,6 +2999,55 @@
       "kaynak": "tuik"
     },
     {
+      "tarih": "2027-03-19",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "10. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-19",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "10. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-19",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "10. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-19",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "10. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-22",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Finansal Hizmetler İstatistikleri ve Finansal Hizmetler Güven Endeksi",
+      "donem": "Mart 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Finansal+Hizmetler+Istatistikleri+ve+Finansal+Hizmetler+Guven+Endeksi/",
+      "kaynak": "tcmb-api"
+    },
+    {
       "tarih": "2027-03-22",
       "saat": "10:00",
       "kurum": "TÜİK",
@@ -1918,6 +3064,15 @@
       "donem": "Şubat 2027",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yurt-Dışı-Üretici-Fiyat-Endeksi-Şubat-2027-62341&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-23",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Konut Fiyat Endeksi",
+      "donem": "Şubat 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Reel+Sektor+Istatistikleri/Konut+Fiyat+Endeksi/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-03-23",
@@ -1947,6 +3102,35 @@
       "kaynak": "tuik"
     },
     {
+      "tarih": "2027-03-24",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "9. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-24",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "9. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-25",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Kısa Vadeli Dış Borç İstatistikleri",
+      "donem": "Ocak 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Kisa+Vadeli+Dis+Borc+Istatistiklerii/",
+      "kaynak": "tcmb-api"
+    },
+    {
       "tarih": "2027-03-25",
       "saat": "10:00",
       "kurum": "TÜİK",
@@ -1957,12 +3141,109 @@
     },
     {
       "tarih": "2027-03-25",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "11. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-25",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "11. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-25",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "11. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-25",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "11. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-25",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "10. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-25",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "10. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-25",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "11. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-03-25",
       "saat": null,
       "kurum": "TCMB",
       "baslik": "PPK toplantı özeti",
       "donem": null,
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim",
       "kaynak": "tcmb-takvim"
+    },
+    {
+      "tarih": "2027-03-26",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Hanehalkı Beklenti Anketi",
+      "donem": "Mart 2027",
+      "url": null,
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-03-26",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Sektörel Enflasyon Beklentileri",
+      "donem": "Mart 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Sektorel+Enflasyon+Beklentileri/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-03-26",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Yatırım Pozisyonu (Aylık)",
+      "donem": "Ocak 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Yatirim+Pozisyonu/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-03-26",
@@ -1983,6 +3264,24 @@
       "kaynak": "tuik"
     },
     {
+      "tarih": "2027-03-29",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "İktisadi Yönelim İstatistikleri ve Reel Kesim Güven Endeksi",
+      "donem": "Mart 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Iktisadi+Yonelim+Istatistikleri+ve+Reel+Kesim+Guven+Endeksi/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-03-29",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "İmalat Sanayi Kapasite Kullanım Oranı",
+      "donem": "Mart 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Reel+Sektor+Istatistikleri/Imalat+Sanayi+Kapasite+Kullanim+Orani/",
+      "kaynak": "tcmb-api"
+    },
+    {
       "tarih": "2027-03-30",
       "saat": "10:00",
       "kurum": "TÜİK",
@@ -1999,6 +3298,15 @@
       "donem": "2025",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ulaştırma-Sektörü-Nihai-Enerji-Tüketim-İstatistikleri-2025-62196&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-30",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Finansal Kesim Dışındaki Firmaların Döviz Varlık ve Yükümlülükleri",
+      "donem": "Ocak 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Finansal+Kesim+Disindaki+Firmalarin+Doviz+Varlik+ve+Yukumlulukleri/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-03-31",
@@ -2028,6 +3336,94 @@
       "kaynak": "tuik"
     },
     {
+      "tarih": "2027-04-01",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "12. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-01",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "12. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-01",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "12. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-01",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "12. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-01",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "11. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-01",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "11. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-01",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "12. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-02",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Banka Kredileri Eğilim Anketi",
+      "donem": "Ocak - Mart 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Banka+Kredileri+Egilim+Anketi/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-04-02",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Aylık Para ve Banka İstatistikleri",
+      "donem": "Şubat 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Aylik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api"
+    },
+    {
       "tarih": "2027-04-05",
       "saat": "10:00",
       "kurum": "TÜİK",
@@ -2046,6 +3442,33 @@
       "kaynak": "tuik"
     },
     {
+      "tarih": "2027-04-06",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Mevzuat Gereği Yayımlanan Azami Faiz Oranları (Aylık)",
+      "donem": "Şubat 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Mevzuat/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-04-06",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Reel Efektif Döviz Kuru",
+      "donem": "Mart 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Doviz+Kurlari/Reel+Efektif+Doviz+Kuruu/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-04-06",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Stok Faiz ve Kar Payı İstatistikleri",
+      "donem": "Şubat 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Stok/",
+      "kaynak": "tcmb-api"
+    },
+    {
       "tarih": "2027-04-08",
       "saat": "10:00",
       "kurum": "TÜİK",
@@ -2053,6 +3476,85 @@
       "donem": "Mart 2027",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Finansal-Yatırım-Araçlarının-Reel-Getiri-Oranları-Mart-2027-62423&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-08",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "13. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-08",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "13. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-08",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "13. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-08",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Aylık)",
+      "donem": "Mart 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-04-08",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "13. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-08",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "12. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-08",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "12. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-08",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "13. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
     },
     {
       "tarih": "2027-04-09",
@@ -2129,6 +3631,15 @@
     {
       "tarih": "2027-04-15",
       "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Ödemeler Dengesi İstatistikleri",
+      "donem": "Şubat 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Odemeler+Dengesi+Istatistikleri/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-04-15",
+      "saat": "10:00",
       "kurum": "TÜİK",
       "baslik": "Hizmet Üretim Endeksi",
       "donem": "Şubat 2027",
@@ -2152,6 +3663,94 @@
       "donem": "Şubat 2027",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ücretli-Çalışan-İstatistikleri-Şubat-2027-62344&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-15",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "14. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-15",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "14. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-15",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "14. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-15",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "14. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-15",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "13. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-15",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "13. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-15",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "14. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-16",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Konut Fiyat Endeksi",
+      "donem": "Mart 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Reel+Sektor+Istatistikleri/Konut+Fiyat+Endeksi/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-04-16",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Piyasa Katılımcıları Anketi",
+      "donem": "Nisan 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Piyasa+Katilimcilari+Anketi/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-04-16",
@@ -2201,11 +3800,56 @@
     {
       "tarih": "2027-04-21",
       "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Hanehalkı Beklenti Anketi",
+      "donem": "Nisan 2027",
+      "url": null,
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-04-21",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Kısa Vadeli Dış Borç İstatistikleri",
+      "donem": "Şubat 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Kisa+Vadeli+Dis+Borc+Istatistiklerii/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-04-21",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Sektörel Enflasyon Beklentileri",
+      "donem": "Nisan 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Sektorel+Enflasyon+Beklentileri/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-04-21",
+      "saat": "10:00",
       "kurum": "TÜİK",
       "baslik": "İstatistiklerle Çocuk",
       "donem": "2026",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=İstatistiklerle-Çocuk-2026-62389&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-22",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Finansal Hizmetler İstatistikleri ve Finansal Hizmetler Güven Endeksi",
+      "donem": "Nisan 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Finansal+Hizmetler+Istatistikleri+ve+Finansal+Hizmetler+Guven+Endeksi/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-04-22",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Yatırım Pozisyonu (Aylık)",
+      "donem": "Şubat 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Yatirim+Pozisyonu/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-04-22",
@@ -2227,12 +3871,109 @@
     },
     {
       "tarih": "2027-04-22",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "15. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-22",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "15. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-22",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "15. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-22",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "15. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-22",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "14. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-22",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "14. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-22",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "15. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-22",
       "saat": null,
       "kurum": "TCMB",
       "baslik": "PPK toplantı kararı",
       "donem": null,
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim",
       "kaynak": "tcmb-takvim"
+    },
+    {
+      "tarih": "2027-04-26",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "İktisadi Yönelim İstatistikleri ve Reel Kesim Güven Endeksi",
+      "donem": "Nisan 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Iktisadi+Yonelim+Istatistikleri+ve+Reel+Kesim+Guven+Endeksi/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-04-26",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "İmalat Sanayi Kapasite Kullanım Oranı",
+      "donem": "Nisan 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Reel+Sektor+Istatistikleri/Imalat+Sanayi+Kapasite+Kullanim+Orani/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-04-26",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Yatırım Eğilimi İstatistikleri",
+      "donem": "Bahar 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Yatirim+Egilimi+Istatistikleri/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-04-26",
@@ -2244,6 +3985,15 @@
       "kaynak": "tuik"
     },
     {
+      "tarih": "2027-04-27",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Finansal Kesim Dışındaki Firmaların Döviz Varlık ve Yükümlülükleri",
+      "donem": "Şubat 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Finansal+Kesim+Disindaki+Firmalarin+Doviz+Varlik+ve+Yukumlulukleri/",
+      "kaynak": "tcmb-api"
+    },
+    {
       "tarih": "2027-04-28",
       "saat": "10:00",
       "kurum": "TÜİK",
@@ -2251,6 +4001,15 @@
       "donem": "2026",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Aktif-Yaşlanma-Endeksi-2026-66336&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-29",
+      "saat": "10:00",
+      "kurum": "TCMB",
+      "baslik": "Yerel ve Konsolide Bankacılık İstatistikleri (Uluslararası Ödemeler Bankası-BIS İstatistikleri)",
+      "donem": "4. Çeyrek 2026",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Yerel+ve+Konsolide+Bankacilik+Istatistikleri/",
+      "kaynak": "tcmb-api"
     },
     {
       "tarih": "2027-04-29",
@@ -2269,6 +4028,56 @@
       "donem": "Mart 2027",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=İşgücü-İstatistikleri-Mart-2027-62106&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-29",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri",
+      "donem": "16. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-29",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Para ve Banka İstatistikleri",
+      "donem": "16. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Haftalik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-29",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Menkul Kıymet İstatistikleri",
+      "donem": "16. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Menkul+Kiymet+Istatistikleri/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-29",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Uluslararası Rezervler ve Döviz Likiditesi (Haftalık)",
+      "donem": "16. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Uluslararasi+Rezervler+ve+Doviz+Likiditesi/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-29",
+      "saat": "17:00",
+      "kurum": "TCMB",
+      "baslik": "Haftalık Akım Faiz ve Kar Payı İstatistikleri",
+      "donem": "16. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Faiz+Istatistikleri/Haftalik/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
     },
     {
       "tarih": "2027-04-29",
@@ -2305,6 +4114,35 @@
       "donem": "I. Çeyrek: Ocak-Mart 2027",
       "url": "https://data.tuik.gov.tr/Bulten/Index?p=Turizm-İstatistikleri-I.-Çeyrek:-Ocak-Mart-2027-62419&dil=1",
       "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-30",
+      "saat": "14:30",
+      "kurum": "TCMB",
+      "baslik": "Aylık Para ve Banka İstatistikleri",
+      "donem": "Mart 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Aylik+Para+ve+Banka+Istatistikleri/",
+      "kaynak": "tcmb-api"
+    },
+    {
+      "tarih": "2027-04-30",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Katılım Fonları",
+      "donem": "15. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
+    },
+    {
+      "tarih": "2027-04-30",
+      "saat": "15:30",
+      "kurum": "TCMB",
+      "baslik": "Zorunlu Karşılığa Tabi Mevduatlar",
+      "donem": "15. Hafta 2027",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Zorunlu+Karsiliklar/",
+      "kaynak": "tcmb-api",
+      "haftalik": true
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "guncellenme": "2026-12-31T09:57:17.642Z",
+  "guncellenme": "2026-12-31T11:58:54.651Z",
   "kaynak": "TCMB Analitik Bilanço, EVDS & BİST Kıymetli Madenler Piyasası",
   "birim": "milyar USD",
-  "kayit_sayisi": 241,
+  "kayit_sayisi": 242,
   "seri": [
     {
       "tarih": "05-01-2026",
@@ -2654,6 +2654,17 @@
       "net_rezerv_milyar_usd": 29.08,
       "ham_degisim_milyar_usd": 1.12,
       "degisim_altin_arindirilmis_milyar_usd": 1.7
+    },
+    {
+      "tarih": "30-12-2026",
+      "etiket": "30.12",
+      "usd_kuru": 51.5831,
+      "altin_ons_usd": 3530,
+      "altin_fiyat_farki_usd": -80,
+      "altin_degerleme_etkisi_milyar_usd": -1.68,
+      "net_rezerv_milyar_usd": 29.31,
+      "ham_degisim_milyar_usd": 0.23,
+      "degisim_altin_arindirilmis_milyar_usd": 1.9
     }
   ],
   "haftalik_ozet": [
@@ -3221,13 +3232,13 @@
     {
       "haftaKey": "2026-W53",
       "etiket": "53. Hafta (2026)",
-      "tarih_son": "29-12-2026",
-      "toplam_net_degisim_milyar_usd": -0.5,
-      "toplam_ham_degisim_milyar_usd": -1.48,
-      "is_gunu_sayisi": 2,
-      "alis_gunleri": 1,
+      "tarih_son": "30-12-2026",
+      "toplam_net_degisim_milyar_usd": 1.4,
+      "toplam_ham_degisim_milyar_usd": -1.25,
+      "is_gunu_sayisi": 3,
+      "alis_gunleri": 2,
       "satis_gunleri": 1,
-      "kapanis_net_rezerv": 29.08
+      "kapanis_net_rezerv": 29.31
     }
   ],
   "aylik_ozet": [
@@ -3390,14 +3401,14 @@
       "ay": 12,
       "ayKey": "2026-12",
       "etiket": "Aralık 2026",
-      "toplam_net_degisim_milyar_usd": 7.8,
-      "toplam_ham_degisim_milyar_usd": 7.1,
-      "toplam_altin_etkisi_milyar_usd": -0.83,
-      "is_gunu_sayisi": 21,
-      "alis_gunleri": 12,
+      "toplam_net_degisim_milyar_usd": 9.7,
+      "toplam_ham_degisim_milyar_usd": 7.33,
+      "toplam_altin_etkisi_milyar_usd": -2.51,
+      "is_gunu_sayisi": 22,
+      "alis_gunleri": 13,
       "satis_gunleri": 9,
-      "kapanis_net_rezerv": 29.08,
-      "kapanis_usd_kuru": 51.5575
+      "kapanis_net_rezerv": 29.31,
+      "kapanis_usd_kuru": 51.5831
     }
   ]
 }
