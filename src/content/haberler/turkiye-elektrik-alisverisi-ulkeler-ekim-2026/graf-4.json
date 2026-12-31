@@ -1,0 +1,38 @@
+{
+ "tittel": "Yıllık elektrik ticaretinde net yön ihracata döndü",
+ "under": "İhracat eksi ithalat, GWh; eksi değer ithalatın fazla olduğunu gösterir",
+ "enhet": "İhracat eksi ithalat, GWh; eksi değer ithalatın fazla olduğunu gösterir",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "EPDK"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Net ticaret",
+   "punkter": [
+    {
+     "x": "2022",
+     "y": -2704
+    },
+    {
+     "x": "2023",
+     "y": -3786
+    },
+    {
+     "x": "2024",
+     "y": 1005
+    },
+    {
+     "x": "2025",
+     "y": 2075
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2024"
+  ]
+ }
+}

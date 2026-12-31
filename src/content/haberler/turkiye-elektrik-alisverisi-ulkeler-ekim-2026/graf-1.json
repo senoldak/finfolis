@@ -1,0 +1,39 @@
+{
+ "tittel": "İki komşu arasında en büyük akış Bulgaristan'a giden elektrikte",
+ "under": "Bulgaristan ve Yunanistan ile gelen ve giden elektrik, Ekim 2026, MWh, her boncuk 10.000",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "EPDK"
+ },
+ "form": "kuler",
+ "serier": [
+  {
+   "navn": "Elektrik",
+   "punkter": [
+    {
+     "x": "Bulgaristan'dan gelen",
+     "y": 9401.74
+    },
+    {
+     "x": "Yunanistan'dan gelen",
+     "y": 39329.87
+    },
+    {
+     "x": "Yunanistan'a giden",
+     "y": 51144.82
+    },
+    {
+     "x": "Bulgaristan'a giden",
+     "y": 143942.71
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "prikk": 10000,
+  "fremhev": [
+   "Bulgaristan'a giden"
+  ]
+ }
+}

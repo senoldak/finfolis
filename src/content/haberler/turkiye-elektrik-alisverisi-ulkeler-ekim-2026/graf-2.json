@@ -1,0 +1,56 @@
+{
+ "tittel": "Gürcistan'dan gelen elektrik sıfıra inerken Yunanistan'dan gelen arttı",
+ "under": "Ülkelere göre gelen elektrik, MWh",
+ "enhet": "Ülkelere göre gelen elektrik, MWh",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "EPDK"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Bulgaristan",
+   "punkter": [
+    {
+     "x": "Ekim 2025",
+     "y": 8975.92
+    },
+    {
+     "x": "Ekim 2026",
+     "y": 9401.74
+    }
+   ]
+  },
+  {
+   "navn": "Gürcistan",
+   "punkter": [
+    {
+     "x": "Ekim 2025",
+     "y": 199453.16
+    },
+    {
+     "x": "Ekim 2026",
+     "y": 0
+    }
+   ]
+  },
+  {
+   "navn": "Yunanistan",
+   "punkter": [
+    {
+     "x": "Ekim 2025",
+     "y": 15014.89
+    },
+    {
+     "x": "Ekim 2026",
+     "y": 39329.87
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Gürcistan"
+  ]
+ }
+}
