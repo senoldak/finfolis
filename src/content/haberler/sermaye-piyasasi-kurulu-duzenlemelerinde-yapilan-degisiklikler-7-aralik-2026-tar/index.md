@@ -1,6 +1,6 @@
 ---
-title: "Sermaye Piyasası Kurulu Düzenlemelerinde Yapılan Değişiklikler 7 Aralık 2026 Tarihinde Yürürlüğe Giriyor"
-description: "Sermaye Piyasası Kurulu tarafından hazırlanan yeni çerçeve, kapanış müzayede seansının süresini kısaltırken vadeli işlem ve opsiyon sözleşmelerinin işlem saatleri ile uzlaşma fiyatı hesaplamalarında yenilikler getiriyor. Düzenlemeler 7 Aralık 2026 tarihinde hayata geçiyor."
+title: "Hindistan'da SEBI'nin Kapanış Seansı ve Türev Kuralları 7 Aralık'ta Yürürlüğe Giriyor"
+description: "Hindistan'ın piyasa düzenleyicisi SEBI'nin hazırladığı yeni çerçeve, kapanış müzayede seansının süresini kısaltırken vadeli işlem ve opsiyon sözleşmelerinin işlem saatleri ile uzlaşma fiyatı hesaplamalarında yenilikler getiriyor. Düzenlemeler 7 Aralık 2026 tarihinde hayata geçiyor."
 date: 2026-12-06T16:20:19.000Z
 category: "piyasalar"
 tur: "haber"
@@ -17,18 +17,20 @@ rakamlar:
 sirada:
   tarih: "8 Şubat 2027"
   olay: "Gerçekleştirilmemiş limit ve buzdağı emirlerinin kapanış müzayede seansına taşınmasına ilişkin değişiklikler yürürlüğe girecek."
-why_matters: "Yapılan düzenlemeler, hisse senedi ve türev piyasalardaki işlem saatlerini, kapanış fiyatı belirleme yöntemlerini ve sözleşme uzlaşma hesaplamalarını doğrudan değiştirerek piyasa katılımcılarının yeni kurallara göre pozisyon yönetmesini gerektiriyor."
+why_matters: "Düzenlemeler, Hindistan'da hisse senedi ve türev piyasalardaki işlem saatlerini, kapanış fiyatı belirleme yöntemlerini ve sözleşme uzlaşma hesaplamalarını doğrudan değiştirerek piyasa katılımcılarının yeni kurallara göre pozisyon yönetmesini gerektiriyor."
 key_points:
   - "Kapanış Müzayede Seansı 20 dakikadan 10 dakikaya indirildi."
   - "Türev sözleşmelerin uzlaşma fiyatı son 30 dakikalık ağırlıklı ortalama fiyat ile hesaplanacak."
   - "Düzenlemelerin büyük bölümü 7 Aralık 2026 tarihinde yürürlüğe giriyor."
 cover: kapak.png
-coverAlt: "Asya · Sermaye Piyasası Kurulu düzenlemelerinde yapılan değişiklikler 7 Aralık 2026 tarihinde yürürlüğe giriyor"
+coverAlt: "Asya · Hindistan'da SEBI'nin kapanış seansı ve türev kuralları 7 Aralık'ta yürürlüğe giriyor"
 coverSitede: false
+duzeltme: "31.12.2026: Haber, Hindistan'ın piyasa düzenleyicisi SEBI'nin kurallarını Sermaye Piyasası Kurulu adıyla veriyor ve ülkeyi belirtmiyordu. Kurumun adı ve ülke eklendi, başlık düzeltildi. Kurallar Türkiye'deki piyasaları kapsamıyor."
+updated: 2026-12-31T21:05:35+03:00
 ---
 
-Sermaye Piyasası Kurulu tarafından duyurulan yeni çerçeve kapsamında, Kapanış Müzayede Seansı süresi 20 dakikadan 10 dakikaya indirilerek 15:30 ile 15:40 saatleri arasında gerçekleştirilecek şekilde düzenlendi. Buna göre hisse senedi piyasasında normal işlemler 09:15 ile 15:30 saatleri arasında devam ederken, kapanış müzayede seansı da bu süreci takip edecek. Hisse senedi türev araçlarında ise işlemler vade sonu günleri dahil olmak üzere saat 15:45'e kadar sürecek. Endeks türevlerinde ise vadesi dolan kontratlar için işlemler vade sonu gününde saat 15:30'da sona ererken, vadesi dolmayan endeks türevlerinde işlemler saat 15:45'e kadar devam edecek.
+Hindistan Menkul Kıymetler ve Borsa Kurulu (SEBI) tarafından duyurulan yeni çerçeve kapsamında, Kapanış Müzayede Seansı süresi 20 dakikadan 10 dakikaya indirilerek yerel saatle 15:30 ile 15:40 arasında gerçekleştirilecek şekilde düzenlendi. Buna göre hisse senedi piyasasında normal işlemler 09:15 ile 15:30 saatleri arasında devam ederken, kapanış müzayede seansı da bu süreci takip edecek. Hisse senedi türev araçlarında ise işlemler vade sonu günleri dahil olmak üzere saat 15:45'e kadar sürecek. Endeks türevlerinde ise vadesi dolan kontratlar için işlemler vade sonu gününde saat 15:30'da sona ererken, vadesi dolmayan endeks türevlerinde işlemler saat 15:45'e kadar devam edecek.
 
-Sermaye Piyasası Kurulu'na göre yapılan bu düzenlemeler, piyasalarda fiyat keşfinin daha verimli gerçekleşmesini ve nakit ile türev piyasaların düzenli bir şekilde işleyişini sağlamayı amaçlıyor. Yatırımcılar ve işlem yapanlar yeni emir verme pencerelerine, vade bitiş saatlerine ve uzlaşma fiyatı hesaplama yöntemlerine uyum sağlamak durumunda kalacak. Uzun vadeli hisse senedi yatırımcıları için normal işlem seanslarında bir değişiklik öngörülmezken, kapanış müzayede seansında emir verme kuralları ve saatleri yeniden düzenlendi.
+SEBI'ye göre düzenlemeler, piyasalarda fiyat keşfinin daha verimli gerçekleşmesini ve nakit ile türev piyasaların düzenli bir şekilde işleyişini sağlamayı amaçlıyor. Yatırımcılar ve işlem yapanlar yeni emir verme pencerelerine, vade bitiş saatlerine ve uzlaşma fiyatı hesaplama yöntemlerine uyum sağlamak durumunda kalacak. Uzun vadeli hisse senedi yatırımcıları için normal işlem seanslarında bir değişiklik öngörülmezken, kapanış müzayede seansında emir verme kuralları ve saatleri yeniden düzenlendi.
 
 Eski uygulamalardan farklı olarak, vadesi dolan türev sözleşmelerinin nihai uzlaşma fiyatları kapanış müzayede seansındaki fiyatlara bağlanmayacak. Bunun yerine uzlaşma fiyatı, normal seansın son 30 dakikası olan saat 15:00 ile 15:30 arasındaki ağırlıklı ortalama fiyat üzerinden hesaplanacak. Endeks türevlerinde uzlaşma fiyatı dayanak endeksin bu zaman aralığındaki ağırlıklı ortalama değerine dayanırken, hisse türevlerinde ise dayanak hisse senedinin tüm borsalardaki ağırlıklı ortalama fiyatı baz alınacak. Ayrıca borsalar, son 30 dakikalık süre boyunca gösterge niteliğindeki uzlaşma değerlerini katılımcılarla paylaşmaya devam edecek.

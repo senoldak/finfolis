@@ -1,6 +1,6 @@
 ---
 title: "Hunger Pangs Halka Arz İçin Başvurdu"
-description: "Burma Burma restoran zincirinin işletmecisi Hunger Pangs, halka arz için Sermaye Piyasası Kurulu'na taslak izahname sundu. Taslak arz, 1,5 milyar rupiye kadar yeni pay ihracı ve mevcut ortakların 27,9 milyon adede kadar pay satışını içeriyor."
+description: "Burma Burma restoran zincirinin işletmecisi Hunger Pangs, halka arz için Hindistan'ın piyasa düzenleyicisi SEBI'ye taslak izahname sundu. Taslak arz, 1,5 milyar rupiye kadar yeni pay ihracı ve mevcut ortakların 27,9 milyon adede kadar pay satışını içeriyor."
 date: 2026-10-17T07:30:07.000Z
 category: "piyasalar"
 tur: "haber"
@@ -19,6 +19,8 @@ rakamlar:
 cover: kapak.png
 coverAlt: "Asya · Hunger Pangs halka arz için başvurdu"
 coverSitede: false
+duzeltme: "31.12.2026: Özette Sermaye Piyasası Kurulu olarak yazılan kurumun adı, Hindistan'ın piyasa düzenleyicisi SEBI olarak düzeltildi."
+updated: 2026-12-31T21:05:35+03:00
 ---
 
 Burma Burma Restaurant & Tea Room zincirini işleten Hunger Pangs Ltd, Hindistan genelinde restoran ağını genişletmek amacıyla halka arz için ön taslak belgelerini piyasa düzenleyicisi SEBI'ye iletti. Sunulan taslak red herring izahnamesine göre, planlanan ilk halka arz kapsamında 1,5 milyar rupiye kadar yeni pay ihracı ve mevcut hissedarlar tarafından 27,9 milyon adede kadar pay satışı gerçekleştirilecek. Bu pay satışı, kurucular Ankit Virendra Gupta ile Chirag Narendra Chhajer, kurucu grup kuruluşu Bbigplas Poly Pvt Ltd ile yatırımcı hissedarlar Negen Tech Opportunities Angel Fund, Venture Catalysts Angel Growth Fund ve L V Angel Fund tarafından yapılacak. Yeni pay ihracından elde edilecek gelir, Hindistan genelinde yeni Burma Burma restoranları açmak ve genel kurumsal amaçlar için kullanılacak.
