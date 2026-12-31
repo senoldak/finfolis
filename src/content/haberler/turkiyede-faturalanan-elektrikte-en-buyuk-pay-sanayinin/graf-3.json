@@ -1,0 +1,42 @@
+{
+ "tittel": "Tüketim en çok hizmetler grubunda arttı, tarımda ise belirgin biçimde azaldı",
+ "under": "Ekim 2025'ten Ekim 2026'ya faturalanan tüketim miktarındaki değişim, MWh",
+ "enhet": "Ekim 2025'ten Ekim 2026'ya faturalanan tüketim miktarındaki değişim, MWh",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Enerji Piyasası Düzenleme Kurumu"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Tüketim değişimi",
+   "punkter": [
+    {
+     "x": "Hizmetler ve diğer",
+     "y": 376630.11
+    },
+    {
+     "x": "Sanayi",
+     "y": 240177.56
+    },
+    {
+     "x": "Mesken",
+     "y": 177717.82
+    },
+    {
+     "x": "Aydınlatma",
+     "y": -4189.9
+    },
+    {
+     "x": "Tarım",
+     "y": -336901.9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Hizmetler ve diğer"
+  ]
+ }
+}

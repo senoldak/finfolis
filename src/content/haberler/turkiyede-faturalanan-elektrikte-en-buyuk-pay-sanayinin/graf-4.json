@@ -1,0 +1,96 @@
+{
+ "tittel": "Yıllık toplamlarda sanayinin payı gerilerken meskenlerin payı yükseldi",
+ "under": "Tüketici gruplarının yıllık faturalanan tüketimdeki payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "Enerji Piyasası Düzenleme Kurumu"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Sanayi",
+   "punkter": [
+    {
+     "x": "2022",
+     "y": 42.73
+    },
+    {
+     "x": "2023",
+     "y": 42.73
+    },
+    {
+     "x": "2024",
+     "y": 40.82
+    },
+    {
+     "x": "2025",
+     "y": 40.21
+    }
+   ]
+  },
+  {
+   "navn": "Mesken",
+   "punkter": [
+    {
+     "x": "2022",
+     "y": 24.39
+    },
+    {
+     "x": "2023",
+     "y": 25.09
+    },
+    {
+     "x": "2024",
+     "y": 26.91
+    },
+    {
+     "x": "2025",
+     "y": 27.11
+    }
+   ]
+  },
+  {
+   "navn": "Hizmetler ve diğer",
+   "punkter": [
+    {
+     "x": "2022",
+     "y": 25.45
+    },
+    {
+     "x": "2023",
+     "y": 24.99
+    },
+    {
+     "x": "2024",
+     "y": 25.75
+    },
+    {
+     "x": "2025",
+     "y": 25.87
+    }
+   ]
+  },
+  {
+   "navn": "Tarım",
+   "punkter": [
+    {
+     "x": "2022",
+     "y": 5.26
+    },
+    {
+     "x": "2023",
+     "y": 5.09
+    },
+    {
+     "x": "2024",
+     "y": 4.46
+    },
+    {
+     "x": "2025",
+     "y": 4.81
+    }
+   ]
+  }
+ ]
+}

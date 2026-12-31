@@ -1,0 +1,69 @@
+{
+ "tittel": "Sanayi, az sayıda tüketiciyle tüketimin en büyük payını alıyor",
+ "under": "Ekim 2026, tüketici grubunun sayıdaki ve tüketimdeki payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "Enerji Piyasası Düzenleme Kurumu"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Sayıda",
+   "punkter": [
+    {
+     "x": "Sanayi",
+     "y": 0.13
+    },
+    {
+     "x": "Mesken",
+     "y": 83.54
+    },
+    {
+     "x": "Hizmetler",
+     "y": 14.25
+    },
+    {
+     "x": "Tarım",
+     "y": 1.52
+    },
+    {
+     "x": "Aydınlatma",
+     "y": 0.56
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Tüketimde",
+   "punkter": [
+    {
+     "x": "Sanayi",
+     "y": 43.87
+    },
+    {
+     "x": "Mesken",
+     "y": 25.32
+    },
+    {
+     "x": "Hizmetler",
+     "y": 26.64
+    },
+    {
+     "x": "Tarım",
+     "y": 2
+    },
+    {
+     "x": "Aydınlatma",
+     "y": 2.18
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Sanayi"
+  ]
+ }
+}

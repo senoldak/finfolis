@@ -1,0 +1,42 @@
+{
+ "tittel": "Faturalanan elektriği en çok sanayi kullanıyor",
+ "under": "Ekim 2026, tüketici gruplarının faturalanan tüketimdeki payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "Enerji Piyasası Düzenleme Kurumu"
+ },
+ "form": "sylinder",
+ "serier": [
+  {
+   "navn": "Tüketim payı",
+   "punkter": [
+    {
+     "x": "Sanayi",
+     "y": 43.87
+    },
+    {
+     "x": "Hizmetler ve diğer",
+     "y": 26.64
+    },
+    {
+     "x": "Mesken",
+     "y": 25.32
+    },
+    {
+     "x": "Aydınlatma",
+     "y": 2.18
+    },
+    {
+     "x": "Tarım",
+     "y": 2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Sanayi"
+  ]
+ }
+}
