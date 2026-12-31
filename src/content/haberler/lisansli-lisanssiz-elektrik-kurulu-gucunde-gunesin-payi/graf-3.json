@@ -1,0 +1,39 @@
+{
+ "tittel": "Lisanslı güneş yıllık artışta öteki toplamları geride bırakıyor",
+ "under": "Bir önceki yılın ekim ayına göre kurulu güç değişimi, yüzde, her boncuk 2 puan",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "EPDK"
+ },
+ "form": "kuler",
+ "serier": [
+  {
+   "navn": "Yıllık değişim",
+   "punkter": [
+    {
+     "x": "Lisanslı güneş",
+     "y": 33.05
+    },
+    {
+     "x": "Toplam güneş",
+     "y": 13.8
+    },
+    {
+     "x": "Lisanssız toplam",
+     "y": 11.69
+    },
+    {
+     "x": "Lisanslı toplam",
+     "y": 3
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "prikk": 2,
+  "fremhev": [
+   "Lisanslı güneş"
+  ]
+ }
+}

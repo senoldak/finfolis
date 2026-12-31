@@ -1,0 +1,46 @@
+{
+ "tittel": "Güneşin toplam kurulu güçteki payı her yıl sonu yükseldi",
+ "under": "Lisanslı ve lisanssız toplam içinde güneşin payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "EPDK"
+ },
+ "form": "punktflate",
+ "serier": [
+  {
+   "navn": "Güneşin payı",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 8.55
+    },
+    {
+     "x": "2022",
+     "y": 10.69
+    },
+    {
+     "x": "2023",
+     "y": 13.91
+    },
+    {
+     "x": "2024",
+     "y": 17.43
+    },
+    {
+     "x": "2025",
+     "y": 20.95
+    },
+    {
+     "x": "Eki 2026",
+     "y": 22.75
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Güneşin payı"
+  ]
+ }
+}

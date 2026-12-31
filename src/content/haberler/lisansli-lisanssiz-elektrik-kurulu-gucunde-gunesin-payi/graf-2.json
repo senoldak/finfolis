@@ -1,0 +1,70 @@
+{
+ "tittel": "Lisanslı kurulu güçte güneş altı kaynağın gerisinde kalıyor",
+ "under": "Kaynakların lisanslı kurulu güç içindeki payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "EPDK"
+ },
+ "form": "sylinder",
+ "serier": [
+  {
+   "navn": "Lisanslı pay",
+   "punkter": [
+    {
+     "x": "Doğal gaz",
+     "y": 24.19
+    },
+    {
+     "x": "Barajlı hidrolik",
+     "y": 23.48
+    },
+    {
+     "x": "Rüzgâr",
+     "y": 15.07
+    },
+    {
+     "x": "İthal kömür",
+     "y": 10.3
+    },
+    {
+     "x": "Linyit",
+     "y": 10.06
+    },
+    {
+     "x": "Akarsu",
+     "y": 8.26
+    },
+    {
+     "x": "Güneş",
+     "y": 3.29
+    },
+    {
+     "x": "Biyokütle",
+     "y": 2.05
+    },
+    {
+     "x": "Jeotermal",
+     "y": 1.77
+    },
+    {
+     "x": "Taş kömürü",
+     "y": 0.9
+    },
+    {
+     "x": "Asfaltit",
+     "y": 0.4
+    },
+    {
+     "x": "Fuel oil",
+     "y": 0.22
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Güneş"
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "tittel": "Güneşin üretimdeki payı kurulu güçteki payının gerisinde",
+ "under": "Lisanslı ve lisanssız toplamda güneşin payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "EPDK"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Pay",
+   "punkter": [
+    {
+     "x": "Kurulu güç",
+     "y": 20.95
+    },
+    {
+     "x": "Üretim",
+     "y": 10.27
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Üretim"
+  ]
+ }
+}

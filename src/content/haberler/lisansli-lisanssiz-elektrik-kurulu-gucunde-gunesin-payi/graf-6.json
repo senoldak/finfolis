@@ -1,0 +1,43 @@
+{
+ "tittel": "Güneşin payı lisanssız tarafta daha çok puan arttı",
+ "under": "Raporların yayım tarihlerindeki değerlerle kurulu güç payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "EPDK"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Lisanssız",
+   "punkter": [
+    {
+     "x": "Eki 2022",
+     "y": 91.93
+    },
+    {
+     "x": "Eki 2026",
+     "y": 96.85
+    }
+   ]
+  },
+  {
+   "navn": "Lisanslı",
+   "punkter": [
+    {
+     "x": "Eki 2022",
+     "y": 1.49
+    },
+    {
+     "x": "Eki 2026",
+     "y": 3.29
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Lisanssız"
+  ]
+ }
+}

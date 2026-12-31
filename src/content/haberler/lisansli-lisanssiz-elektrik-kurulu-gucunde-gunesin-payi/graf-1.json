@@ -1,0 +1,30 @@
+{
+ "tittel": "Güneşin payı lisanssız tarafta neredeyse tam, lisanslı tarafta küçük",
+ "under": "Ekim raporuna göre ilgili kurulu güç içindeki oran, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "EPDK"
+ },
+ "form": "etikettsoyle",
+ "serier": [
+  {
+   "navn": "Güneşin payı",
+   "punkter": [
+    {
+     "x": "Lisanssız",
+     "y": 96.85
+    },
+    {
+     "x": "Lisanslı",
+     "y": 3.29
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Lisanssız"
+  ]
+ }
+}
