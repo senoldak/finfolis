@@ -1,7 +1,7 @@
 {
-  "alinma": "2026-12-23T07:58:59.671Z",
-  "referansTarih": "2026-12-15",
-  "tufeCogunluk": "2026-10",
+  "alinma": "2026-12-31T00:02:54.731Z",
+  "referansTarih": "2026-12-21",
+  "tufeCogunluk": "2026-11",
   "kaynaklar": [
     {
       "ad": "BIS, merkez bankası politika faizleri (WS_CBPOL)",
@@ -19,13 +19,13 @@
       "banka": "TCMB",
       "faiz": 36,
       "aralik": null,
-      "tarih": "2026-12-04",
+      "tarih": "2026-12-18",
       "sonHareket": {
         "yon": "indirim",
         "bp": 100,
         "tarih": "2026-10-23"
       },
-      "degisim12Ay": -350,
+      "degisim12Ay": -200,
       "faz": "Gevşeme",
       "tufe": {
         "donem": "2026-11",
@@ -42,7 +42,7 @@
         "alt": 4,
         "ust": 4.25
       },
-      "tarih": "2026-12-15",
+      "tarih": "2026-12-21",
       "sonHareket": {
         "yon": "artırım",
         "bp": 25,
@@ -51,10 +51,10 @@
       "degisim12Ay": 50,
       "faz": "Sıkılaştırma",
       "tufe": {
-        "donem": "2026-09",
-        "deger": 3.74
+        "donem": "2026-11",
+        "deger": 3.68
       },
-      "reel": 0.39
+      "reel": 0.45
     },
     {
       "kod": "XM",
@@ -62,7 +62,7 @@
       "banka": "ECB",
       "faiz": 2.5,
       "aralik": null,
-      "tarih": "2026-12-15",
+      "tarih": "2026-12-21",
       "sonHareket": {
         "yon": "artırım",
         "bp": 25,
@@ -71,30 +71,30 @@
       "degisim12Ay": 50,
       "faz": "Sıkılaştırma",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 4.03
+        "donem": "2026-11",
+        "deger": 3.65
       },
-      "reel": -1.53
+      "reel": -1.15
     },
     {
       "kod": "JPN",
       "ad": "Japonya",
       "banka": "Japonya Merkez Bankası",
-      "faiz": 1.25,
+      "faiz": 1.5,
       "aralik": null,
-      "tarih": "2026-12-15",
+      "tarih": "2026-12-21",
       "sonHareket": {
         "yon": "artırım",
         "bp": 25,
-        "tarih": "2026-09-24"
+        "tarih": "2026-12-21"
       },
-      "degisim12Ay": 75,
+      "degisim12Ay": 100,
       "faz": "Sıkılaştırma",
       "tufe": {
-        "donem": "2026-09",
-        "deger": 2.1
+        "donem": "2026-11",
+        "deger": 2.57
       },
-      "reel": -0.85
+      "reel": -1.07
     },
     {
       "kod": "GBR",
@@ -102,19 +102,19 @@
       "banka": "İngiltere Merkez Bankası",
       "faiz": 4,
       "aralik": null,
-      "tarih": "2026-12-14",
+      "tarih": "2026-12-18",
       "sonHareket": {
         "yon": "artırım",
         "bp": 25,
         "tarih": "2026-11-05"
       },
-      "degisim12Ay": 0,
+      "degisim12Ay": 25,
       "faz": "Sıkılaştırma",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 3.65
+        "donem": "2026-11",
+        "deger": 3.58
       },
-      "reel": 0.35
+      "reel": 0.42
     },
     {
       "kod": "CHE",
@@ -122,7 +122,7 @@
       "banka": "İsviçre Ulusal Bankası",
       "faiz": 0,
       "aralik": null,
-      "tarih": "2026-12-15",
+      "tarih": "2026-12-21",
       "sonHareket": {
         "yon": "indirim",
         "bp": 25,
@@ -131,10 +131,10 @@
       "degisim12Ay": 0,
       "faz": "Beklemede",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 1.46
+        "donem": "2026-11",
+        "deger": 1.4
       },
-      "reel": -1.46
+      "reel": -1.4
     },
     {
       "kod": "CAN",
@@ -142,7 +142,7 @@
       "banka": "Kanada Merkez Bankası",
       "faiz": 2.75,
       "aralik": null,
-      "tarih": "2026-12-11",
+      "tarih": "2026-12-18",
       "sonHareket": {
         "yon": "artırım",
         "bp": 25,
@@ -151,10 +151,10 @@
       "degisim12Ay": 50,
       "faz": "Sıkılaştırma",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 3.09
+        "donem": "2026-11",
+        "deger": 2.36
       },
-      "reel": -0.34
+      "reel": 0.39
     },
     {
       "kod": "AUS",
@@ -162,7 +162,7 @@
       "banka": "Avustralya Merkez Bankası",
       "faiz": 4.85,
       "aralik": null,
-      "tarih": "2026-12-10",
+      "tarih": "2026-12-17",
       "sonHareket": {
         "yon": "artırım",
         "bp": 25,
@@ -182,7 +182,7 @@
       "banka": "Yeni Zelanda Merkez Bankası",
       "faiz": 3,
       "aralik": null,
-      "tarih": "2026-12-11",
+      "tarih": "2026-12-18",
       "sonHareket": {
         "yon": "artırım",
         "bp": 25,
@@ -202,7 +202,7 @@
       "banka": "Norveç Merkez Bankası",
       "faiz": 4.5,
       "aralik": null,
-      "tarih": "2026-12-14",
+      "tarih": "2026-12-16",
       "sonHareket": {
         "yon": "artırım",
         "bp": 25,
@@ -211,10 +211,10 @@
       "degisim12Ay": 50,
       "faz": "Sıkılaştırma",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 3.57
+        "donem": "2026-11",
+        "deger": 3.27
       },
-      "reel": 0.93
+      "reel": 1.23
     },
     {
       "kod": "SWE",
@@ -222,7 +222,7 @@
       "banka": "İsveç Merkez Bankası",
       "faiz": 2,
       "aralik": null,
-      "tarih": "2026-12-15",
+      "tarih": "2026-12-21",
       "sonHareket": {
         "yon": "artırım",
         "bp": 25,
@@ -231,10 +231,10 @@
       "degisim12Ay": 25,
       "faz": "Sıkılaştırma",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 0.91
+        "donem": "2026-11",
+        "deger": 1.87
       },
-      "reel": 1.09
+      "reel": 0.13
     },
     {
       "kod": "CZE",
@@ -242,7 +242,7 @@
       "banka": "Çek Ulusal Bankası",
       "faiz": 4,
       "aralik": null,
-      "tarih": "2026-12-14",
+      "tarih": "2026-12-18",
       "sonHareket": {
         "yon": "artırım",
         "bp": 25,
@@ -251,7 +251,7 @@
       "degisim12Ay": 50,
       "faz": "Sıkılaştırma",
       "tufe": {
-        "donem": "2026-10",
+        "donem": "2026-11",
         "deger": 2.39
       },
       "reel": 1.61
@@ -271,10 +271,10 @@
       "degisim12Ay": 75,
       "faz": "Sıkılaştırma",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 2.82
+        "donem": "2026-11",
+        "deger": 2.73
       },
-      "reel": 0.43
+      "reel": 0.52
     },
     {
       "kod": "BRA",
@@ -282,7 +282,7 @@
       "banka": "Brezilya Merkez Bankası",
       "faiz": 13.75,
       "aralik": null,
-      "tarih": "2026-12-15",
+      "tarih": "2026-12-21",
       "sonHareket": {
         "yon": "indirim",
         "bp": 25,
@@ -291,10 +291,10 @@
       "degisim12Ay": -125,
       "faz": "Gevşeme",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 4.63
+        "donem": "2026-11",
+        "deger": 4.82
       },
-      "reel": 9.12
+      "reel": 8.93
     },
     {
       "kod": "MEX",
@@ -302,59 +302,59 @@
       "banka": "Meksika Merkez Bankası",
       "faiz": 6.25,
       "aralik": null,
-      "tarih": "2026-12-15",
+      "tarih": "2026-12-21",
       "sonHareket": {
         "yon": "indirim",
         "bp": 25,
         "tarih": "2026-11-06"
       },
-      "degisim12Ay": -100,
+      "degisim12Ay": -75,
       "faz": "Gevşeme",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 3.75
+        "donem": "2026-11",
+        "deger": 3.88
       },
-      "reel": 2.5
+      "reel": 2.37
     },
     {
       "kod": "CHL",
       "ad": "Şili",
       "banka": "Şili Merkez Bankası",
-      "faiz": 4.5,
+      "faiz": 4.75,
       "aralik": null,
-      "tarih": "2026-12-15",
+      "tarih": "2026-12-21",
       "sonHareket": {
-        "yon": "indirim",
+        "yon": "artırım",
         "bp": 25,
-        "tarih": "2025-12-17"
+        "tarih": "2026-12-16"
       },
-      "degisim12Ay": -25,
-      "faz": "Beklemede",
+      "degisim12Ay": 25,
+      "faz": "Sıkılaştırma",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 4.52
+        "donem": "2026-11",
+        "deger": 4.84
       },
-      "reel": -0.02
+      "reel": -0.09
     },
     {
       "kod": "COL",
       "ad": "Kolombiya",
       "banka": "Kolombiya Merkez Bankası",
-      "faiz": 12.25,
+      "faiz": 12.5,
       "aralik": null,
-      "tarih": "2026-12-14",
+      "tarih": "2026-12-21",
       "sonHareket": {
         "yon": "artırım",
         "bp": 25,
-        "tarih": "2026-10-01"
+        "tarih": "2026-12-21"
       },
-      "degisim12Ay": 300,
+      "degisim12Ay": 325,
       "faz": "Sıkılaştırma",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 6.3
+        "donem": "2026-11",
+        "deger": 6.62
       },
-      "reel": 5.95
+      "reel": 5.88
     },
     {
       "kod": "POL",
@@ -362,7 +362,7 @@
       "banka": "Polonya Ulusal Bankası",
       "faiz": 3.75,
       "aralik": null,
-      "tarih": "2026-12-15",
+      "tarih": "2026-12-21",
       "sonHareket": {
         "yon": "indirim",
         "bp": 25,
@@ -371,10 +371,10 @@
       "degisim12Ay": -25,
       "faz": "Beklemede",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 3.44
+        "donem": "2026-11",
+        "deger": 3.1
       },
-      "reel": 0.31
+      "reel": 0.65
     },
     {
       "kod": "HUN",
@@ -382,7 +382,7 @@
       "banka": "Macaristan Merkez Bankası",
       "faiz": 5.5,
       "aralik": null,
-      "tarih": "2026-12-09",
+      "tarih": "2026-12-16",
       "sonHareket": {
         "yon": "indirim",
         "bp": 25,
@@ -391,10 +391,10 @@
       "degisim12Ay": -100,
       "faz": "Gevşeme",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 1.96
+        "donem": "2026-11",
+        "deger": 2.17
       },
-      "reel": 3.54
+      "reel": 3.33
     },
     {
       "kod": "ZAF",
@@ -402,7 +402,7 @@
       "banka": "Güney Afrika Merkez Bankası",
       "faiz": 7.25,
       "aralik": null,
-      "tarih": "2026-12-11",
+      "tarih": "2026-12-18",
       "sonHareket": {
         "yon": "artırım",
         "bp": 25,
@@ -411,10 +411,10 @@
       "degisim12Ay": 50,
       "faz": "Sıkılaştırma",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 5.22
+        "donem": "2026-11",
+        "deger": 5.42
       },
-      "reel": 2.03
+      "reel": 1.83
     },
     {
       "kod": "IND",
@@ -431,30 +431,30 @@
       "degisim12Ay": 0,
       "faz": "Sıkılaştırma",
       "tufe": {
-        "donem": "2026-09",
-        "deger": 5.54
+        "donem": "2026-10",
+        "deger": 6.08
       },
-      "reel": -0.04
+      "reel": -0.58
     },
     {
       "kod": "IDN",
       "ad": "Endonezya",
       "banka": "Endonezya Merkez Bankası",
-      "faiz": 6,
+      "faiz": 6.25,
       "aralik": null,
-      "tarih": "2026-12-15",
+      "tarih": "2026-12-21",
       "sonHareket": {
         "yon": "artırım",
         "bp": 25,
-        "tarih": "2026-11-18"
+        "tarih": "2026-12-16"
       },
-      "degisim12Ay": 125,
+      "degisim12Ay": 150,
       "faz": "Sıkılaştırma",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 3.23
+        "donem": "2026-11",
+        "deger": 3.01
       },
-      "reel": 2.77
+      "reel": 3.24
     },
     {
       "kod": "CHN",
@@ -462,7 +462,7 @@
       "banka": "Çin Halk Bankası",
       "faiz": 3,
       "aralik": null,
-      "tarih": "2026-12-15",
+      "tarih": "2026-12-19",
       "sonHareket": {
         "yon": "indirim",
         "bp": 10,
@@ -471,10 +471,10 @@
       "degisim12Ay": 0,
       "faz": "Beklemede",
       "tufe": {
-        "donem": "2026-10",
-        "deger": 0.7
+        "donem": "2026-11",
+        "deger": 0.6
       },
-      "reel": 2.3
+      "reel": 2.4
     }
   ],
   "grafik": {
@@ -915,7 +915,7 @@
         6.25,
         7.25,
         4,
-        1.25
+        1.5
       ]
     ]
   },
@@ -927,7 +927,7 @@
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Merkez+Bankasi+Faiz+Oranlari/1+Hafta+Repo"
     },
     "bisOran": 36,
-    "bisTarih": "2026-12-04",
+    "bisTarih": "2026-12-18",
     "uzatildi": false,
     "farkli": false
   }
