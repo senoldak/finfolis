@@ -1,0 +1,38 @@
+{
+ "tittel": "Kısa vadeli döviz varlığının büyük bölümü mevduat ve ihracat alacağı",
+ "under": "Kısa vadeli döviz varlıklarının bileşimi, Eylül 2026 sonu, dolar, milyar dolar",
+ "enhet": "milyar dolar",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "tre",
+ "serier": [
+  {
+   "navn": "Kısa vadeli varlık",
+   "punkter": [
+    {
+     "x": "Mevduat",
+     "y": 77.819
+    },
+    {
+     "x": "İhracat alacağı",
+     "y": 59.099
+    },
+    {
+     "x": "Türev varlık",
+     "y": 15.035
+    },
+    {
+     "x": "Menkul kıymet",
+     "y": 2.207
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Mevduat"
+  ]
+ }
+}

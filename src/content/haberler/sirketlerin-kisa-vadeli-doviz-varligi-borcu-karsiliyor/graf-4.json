@@ -1,0 +1,42 @@
+{
+ "tittel": "Türev yükümlülükleri hızla artarken yurt dışı kredinin yakın vadeli kısmı küçüldü",
+ "under": "Seçilmiş kısa vadeli döviz yükümlülükleri, Eylül 2026'da yıllık değişim, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Yıllık değişim",
+   "punkter": [
+    {
+     "x": "Türev yükümlülüğü",
+     "y": 53.5
+    },
+    {
+     "x": "İthalat borcu",
+     "y": 8.3
+    },
+    {
+     "x": "Toplam",
+     "y": 6.5
+    },
+    {
+     "x": "Yurt içi banka kredisi",
+     "y": -2.4
+    },
+    {
+     "x": "Yurt dışı kredi, yakın vade",
+     "y": -17.1
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Türev yükümlülüğü"
+  ]
+ }
+}
