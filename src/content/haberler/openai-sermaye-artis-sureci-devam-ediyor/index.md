@@ -1,5 +1,5 @@
 ---
-title: "OpenAI'ın sermaye artış süreci devam ediyor"
+title: "OpenAI'ın Sermaye Artış Süreci Devam Ediyor"
 description: "OpenAI, 20 milyar dolarlık sermaye artışı hedefiyle çıktığı yatırım turunu henüz tamamlayamadı. Şirket, Kasım ayı başında bu turun 11 milyar dolarlık kısmını tamamladı."
 date: 2026-12-16T20:25:56.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "OpenAI'ın halka arzı (IPO) planlanıyor."
-tablo: {"baslik":"Kurumsal yapay zeka pazarı payları","sutunlar":["Şirket","Pazar Payı"],"satirlar":[["Anthropic","yüzde 55"],["OpenAI","yüzde 31"]]}
-grafik: {"baslik":"Kurumsal yapay zeka pazar payı","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Anthropic","metin":"55","deger":55},{"etiket":"OpenAI","metin":"31","deger":31}]}
+tablo: {"baslik":"Kurumsal Yapay Zeka Pazarı Payları","sutunlar":["Şirket","Pazar Payı"],"satirlar":[["Anthropic","yüzde 55"],["OpenAI","yüzde 31"]]}
+grafik: {"baslik":"Kurumsal Yapay Zeka Pazar Payı","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Anthropic","metin":"55","deger":55},{"etiket":"OpenAI","metin":"31","deger":31}]}
 why_matters: "OpenAI'ın sermaye artışındaki zorluklar, yapay zekâ sektöründeki yatırımcı tercihlerinin ve rekabetin durumuna dair veriler sunuyor."
 key_points:
   - "OpenAI, 20 milyar dolarlık fonlama turunun 11 milyar dolarını Kasım ayı başında tamamladı."

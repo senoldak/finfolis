@@ -1,5 +1,5 @@
 ---
-title: "Vergi dijitalleştirme projesinin küçük işletmelere maliyeti"
+title: "Vergi Dijitalleştirme Projesinin Küçük İşletmelere Maliyeti"
 description: "HMRC tarafından yürütülen Dijital Vergiye Geçiş uygulaması küçük işletmeler için ek idari yük ve maliyet getiriyor; uygulama kapsamında ciro sınırları kademeli olarak düşürülüyor."
 date: 2026-11-30T16:32:04.000Z
 category: "ekonomi"

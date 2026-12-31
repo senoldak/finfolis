@@ -110,7 +110,7 @@ const SEKTORLER = [
 ] as const;
 const sektorSirali = son ? SEKTORLER.map((x) => ({ ad: x.ad, yillik: son[x.alan] })).sort((a, b) => b.yillik - a.yillik) : [];
 
-const baslik = 'Üretici fiyatları';
+const baslik = 'Üretici Fiyatları';
 const description = son
   ? `${ayAdi(son)} ayında yurt içi üretici fiyatlarında yıllık değişim ${yd(son.yillik)}, aylık değişim ${yd(son.aylik)}. Hizmet ve tarım üretici fiyatları ile tarımsal girdi fiyatları. TÜİK verisi.`
   : 'Yurt içi, hizmet ve tarım ürünleri üretici fiyat endeksleri ile tarımsal girdi fiyat endeksi, TÜİK verisi.';
@@ -154,7 +154,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Üretici fiyatları: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
+<Base title={`Üretici Fiyatları: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -193,7 +193,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Yİ-ÜFE ve TÜFE, yıllık değişim"
+            baslik="Yİ-ÜFE ve TÜFE, Yıllık Değişim"
             ipucu="Yüzde, bir yıl öncesinin aynı ayına göre · Kesikli çizgi TÜFE’dir · Sıfırın altı, fiyatların bir yıl öncesinden düşük olduğunu gösterir"
             kaynak="Kaynak: TÜİK, üretici ve tüketici fiyat endeksleri (TCMB EVDS)."
             siklik="ay"
@@ -205,7 +205,7 @@ const jsonLd = sayfaSemasi({
           />
 
           <ZamanGrafik
-            baslik="ÜFE ile TÜFE arasındaki fark"
+            baslik="ÜFE ile TÜFE Arasındaki Fark"
             ipucu="Yüzde puanı · Sıfırın üstü, üretici fiyatlarının yıllık artışının tüketici fiyatlarınınkinden yüksek olduğunu gösterir"
             kaynak="Kaynak: TÜİK, üretici ve tüketici fiyat endeksleri (TCMB EVDS); fark sayfada hesaplanır."
             siklik="ay"
@@ -218,7 +218,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 ay</h2>
+              <h2 class="bolum-baslik">Son 12 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -250,7 +250,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Yurt içi üretici fiyat endeksi (Yİ-ÜFE), üreticilerin yurt içinde sattığı malların fiyatlarındaki değişimi ölçer;
                 fiyatlara vergi ve taşıma dahil değildir. Hizmet üretici fiyat endeksi, işletmelere satılan hizmetler için aynı
@@ -269,7 +269,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <ZamanGrafik
-            baslik="Sektörlere göre Yİ-ÜFE, yıllık değişim"
+            baslik="Sektörlere Göre Yİ-ÜFE, Yıllık Değişim"
             ipucu="Yüzde, bir yıl öncesinin aynı ayına göre · Grup düğmesiyle seriler arasında geçilir"
             kaynak="Kaynak: TÜİK, yurt içi üretici fiyat endeksi (TCMB EVDS)."
             siklik="ay"
@@ -282,7 +282,7 @@ const jsonLd = sayfaSemasi({
           />
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Sektörlere göre yıllık değişim, {ayAdi(son)}</h2>
+            <h2 class="bolum-baslik">Sektörlere Göre Yıllık Değişim, {ayAdi(son)}</h2>
             <div class="tablo-sarma">
               <table class="cizelge veri-tablo">
                 <thead>
@@ -308,7 +308,7 @@ const jsonLd = sayfaSemasi({
           </section>
 
           <ZamanGrafik
-            baslik="Tarım: ürün ve girdi fiyatları, yıllık değişim"
+            baslik="Tarım: Ürün ve Girdi Fiyatları, Yıllık Değişim"
             ipucu="Yüzde, bir yıl öncesinin aynı ayına göre · Tarımsal girdi bir ay geç yayımlanır"
             kaynak="Kaynak: TÜİK, tarım ürünleri üretici fiyat endeksi ve tarımsal girdi fiyat endeksi (TCMB EVDS)."
             siklik="ay"
@@ -320,7 +320,7 @@ const jsonLd = sayfaSemasi({
           />
 
           <ZamanGrafik
-            baslik="Hizmet üretici fiyatları, yıllık değişim"
+            baslik="Hizmet Üretici Fiyatları, Yıllık Değişim"
             ipucu="Yüzde, bir yıl öncesinin aynı ayına göre · Hizmet üretici fiyat endeksi (ticaret, finans ve sigorta hariç)"
             kaynak="Kaynak: TÜİK, hizmet üretici fiyat endeksi (TCMB EVDS)."
             siklik="ay"

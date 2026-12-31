@@ -1,5 +1,5 @@
 ---
-title: "Dolar 21 ayın zirvesine yakın seyrini sürdürüyor"
+title: "Dolar 21 Ayın Zirvesine Yakın Seyrini Sürdürüyor"
 description: "ABD doları endeksi, yatırımcıların güvenli liman varlıklarına yönelmesiyle 104,88 seviyesine yükseldi."
 date: 2026-12-08T08:50:41.000Z
 category: "ekonomi"

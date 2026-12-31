@@ -1,5 +1,5 @@
 ---
-title: "Blackstone destekli AirTrunk Singapur halka arzını erteledi"
+title: "Blackstone Destekli AirTrunk Singapur Halka Arzını Erteledi"
 description: "Blackstone destekli veri merkezi işletmecisi AirTrunk, yapay zeka hisselerindeki satışlar nedeniyle Singapur gayrimenkul yatırım ortaklığı halka arzını erteledi. Halka arzın yaklaşık 1,5 milyar dolar gelir sağlaması bekleniyordu."
 date: 2026-10-13T11:55:00.000Z
 category: "ekonomi"

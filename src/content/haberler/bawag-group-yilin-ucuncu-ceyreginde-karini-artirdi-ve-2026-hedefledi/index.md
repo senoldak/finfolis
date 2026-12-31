@@ -1,5 +1,5 @@
 ---
-title: "BAWAG Group üçüncü çeyrekte kârını artırdı ve 2026 net kâr hedefini teyit etti"
+title: "BAWAG Group Üçüncü Çeyrekte Kârını Artırdı ve 2026 Net Kâr Hedefini Teyit Etti"
 description: "Avusturya merkezli BAWAG Group, yılın üçüncü çeyreğinde net kârının yüzde 13 artarak 248 milyon avroya yükseldiğini açıkladı ve 2026 net kâr hedefinin 960 milyon avrodan fazla olduğunu teyit etti."
 date: 2026-10-19T06:50:53.000Z
 category: "ekonomi"

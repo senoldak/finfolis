@@ -1,5 +1,5 @@
 ---
-title: "Microsoft Birleşik Krallık Yöneticisi kesintide yapay zekânın rolü olmadığını açıkladı"
+title: "Microsoft Birleşik Krallık Yöneticisi Kesintide Yapay Zekânın Rolü Olmadığını Açıkladı"
 description: "Microsoft Birleşik Krallık Üst Yöneticisi Darren Hardman, geçen ay yaşanan küresel hizmet kesintisinde yapay zekânın payı olmadığını, sorunun dört aylık bir kod hatasından kaynaklandığını belirtti. 12 Kasım 2026 tarihinde başlayan ve en az 74 ülkeyi etkileyen kesintinin şirkete maliyetinin yaklaşık 500 milyon doları bulabileceği ifade ediliyor."
 date: 2026-12-02T16:06:58.000Z
 category: "piyasalar"

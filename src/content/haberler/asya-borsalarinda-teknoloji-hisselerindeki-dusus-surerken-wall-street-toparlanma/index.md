@@ -1,5 +1,5 @@
 ---
-title: "Asya borsalarında teknoloji hisselerindeki düşüş sürerken Wall Street toparlanmaya hazırlanıyor"
+title: "Asya Borsalarında Teknoloji Hisselerindeki Düşüş Sürerken Wall Street Toparlanmaya Hazırlanıyor"
 description: "Asya piyasalarında teknoloji hisseleri kayıplarını derinleştirirken, Wall Street seans açılışında toparlanma sinyali verdi. Güney Kore'nin Kospi endeksi yüzde 3,3 gerileyerek 4.708,5 puana düştü."
 date: 2026-11-23T07:46:10.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 2,1"
   - etiket: "Nasdaq 100 Vadeli"
     deger: "yüzde 2,8"
-grafik: {"baslik":"Asya piyasalarında endeks değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Kospi günlük düşüş","metin":"3,3","deger":3.3},{"etiket":"Kospi aylık düşüş","metin":"15,1","deger":15.1},{"etiket":"Samsung düşüş","metin":"3,1","deger":3.1},{"etiket":"SK Hynix düşüş","metin":"2,8","deger":2.8},{"etiket":"Taiex artış","metin":"2,1","deger":2.1}]}
+grafik: {"baslik":"Asya Piyasalarında Endeks Değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Kospi günlük düşüş","metin":"3,3","deger":3.3},{"etiket":"Kospi aylık düşüş","metin":"15,1","deger":15.1},{"etiket":"Samsung düşüş","metin":"3,1","deger":3.1},{"etiket":"SK Hynix düşüş","metin":"2,8","deger":2.8},{"etiket":"Taiex artış","metin":"2,1","deger":2.1}]}
 why_matters: "Asya borsalarındaki teknoloji satışları ve yapay zekâ ticaretindeki dalgalanmalar, küresel risk iştahını ve Wall Street dahil olmak üzere ana piyasaların yönünü doğrudan etkiliyor."
 key_points:
   - "Güney Kore Kospi endeksi yüzde 3,3 düşerek 4.708,5 puana geriledi."

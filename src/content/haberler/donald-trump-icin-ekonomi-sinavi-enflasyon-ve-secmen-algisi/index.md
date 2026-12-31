@@ -1,5 +1,5 @@
 ---
-title: "Donald Trump için ekonomi sınavı: Enflasyon ve seçmen algısı"
+title: "Donald Trump İçin Ekonomi Sınavı: Enflasyon ve Seçmen Algısı"
 description: "ABD Başkanı Donald Trump, ekonomik büyüme ve düşük işsizlik oranlarına rağmen yüksek fiyatlar nedeniyle seçmenlerin memnuniyetsizliğiyle karşı karşıya. Ülkede tüketici fiyatları son bir yılda yüzde 3,7 oranında artış gösterdi."
 date: 2026-10-27T06:01:11.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 3,7"
   - etiket: "Ücret artışı"
     deger: "yüzde 3"
-grafik: {"baslik":"Yıllık değişim oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Ortalama saatlik kazanç","metin":"3","deger":3},{"etiket":"Tüketici fiyatları","metin":"3,7","deger":3.7}]}
+grafik: {"baslik":"Yıllık Değişim Oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Ortalama saatlik kazanç","metin":"3","deger":3},{"etiket":"Tüketici fiyatları","metin":"3,7","deger":3.7}]}
 why_matters: "Seçmenlerin ekonomiyi genel makro verilerden ziyade günlük harcamaları ve enflasyon üzerinden değerlendirmesi, ABD'deki siyasi dengeleri doğrudan etkiliyor."
 key_points:
   - "Tüketici fiyatları son bir yılda yüzde 3,7 arttı."

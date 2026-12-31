@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların servet dağılımında yaş farkı büyüyor"
+title: "Amerikalıların Servet Dağılımında Yaş Farkı Büyüyor"
 description: "Federal Reserve verilerine göre 75 yaş ve üstü hanelerin net serveti son üç yılda yüzde 38 artarken, 35 yaş altı hanelerin serveti yüzde 23 azaldı. Enflasyona göre düzeltilen bu rakamlar, nesiller arası servet uçurumunu gözler önüne seriyor."
 date: 2026-10-17T10:00:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "504.600 dolar"
   - etiket: "En genç hane medyan serveti (2025)"
     deger: "32.820 dolar"
-grafik: {"baslik":"Yaş gruplarına göre medyan net servet değişimi","simge":"sepet","birimEtiket":"dolar","birim":50000,"satirlar":[{"etiket":"75 yaş ve üstü (2022)","metin":"366.288","deger":366288},{"etiket":"75 yaş ve üstü (2025)","metin":"504.600","deger":504600},{"etiket":"35 yaş altı (2022)","metin":"42.725","deger":42725},{"etiket":"35 yaş altı (2025)","metin":"32.820","deger":32820}]}
+grafik: {"baslik":"Yaş Gruplarına Göre Medyan Net Servet Değişimi","simge":"sepet","birimEtiket":"dolar","birim":50000,"satirlar":[{"etiket":"75 yaş ve üstü (2022)","metin":"366.288","deger":366288},{"etiket":"75 yaş ve üstü (2025)","metin":"504.600","deger":504600},{"etiket":"35 yaş altı (2022)","metin":"42.725","deger":42725},{"etiket":"35 yaş altı (2025)","metin":"32.820","deger":32820}]}
 why_matters: "Yaş grupları arasındaki servet uçurumu, genç nesillerin ekonomik koşullarını ve siyasi eğilimlerini doğrudan etkiliyor."
 key_points:
   - "75 yaş ve üstü hanelerin net serveti yüzde 38 arttı"

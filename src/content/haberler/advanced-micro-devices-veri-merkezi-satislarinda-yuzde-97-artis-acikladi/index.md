@@ -1,5 +1,5 @@
 ---
-title: "Advanced Micro Devices veri merkezi satışlarında yüzde 97 artış açıkladı"
+title: "Advanced Micro Devices Veri Merkezi Satışlarında Yüzde 97 Artış Açıkladı"
 description: "Advanced Micro Devices veri merkezi gelirlerinin yüzde 97 arttığını ve üçüncü çeyrekte toplam 13,4 milyar dolar gelir elde ettiğini açıkladı. Şirket, yapay zekâ çip talebinin etkisiyle tarihindeki en karlı çeyreği geride bıraktı."
 date: 2026-11-21T14:05:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "2026 Nobel ekonomi ödülü Hall ve Woodford'a verildi"
+title: "2026 Nobel Ekonomi Ödülü Hall ve Woodford'a Verildi"
 description: "İki ABD'li iktisatçı, merkez bankaları ve maliye bakanlıklarının ekonomileri istikrara kavuşturmasına yardımcı olan modeller geliştirdikleri için 2026 Nobel ekonomi ödülünü kazandı. Ödülün değeri 1,2 milyon dolar olarak açıklandı."
 date: 2026-10-12T14:20:53.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası faiz kararını 17 Aralık 2026'da açıklayacak"
+title: "İngiltere Merkez Bankası Faiz Kararını 17 Aralık 2026'da Açıklayacak"
 description: "Kasım ayında yüzde 3,6'da sabit kalan enflasyon verileri sonrası, İngiltere Merkez Bankası'nın faiz artışına gidip gitmeyeceği tartışılıyor. Banka, yılın son faiz kararını 17 Aralık 2026 tarihinde verecek."
 date: 2026-12-16T14:09:39.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 3,7"
   - etiket: "Gıda enflasyonu"
     deger: "yüzde 1,5"
-tablo: {"baslik":"Kasım ayı enflasyon verileri ve değişimler","sutunlar":["Gösterge","Değer"],"satirlar":[["TÜFE Enflasyonu","yüzde 3,6"],["Gıda ve içecek enflasyonu","yüzde 1,5"],["Motor yakıtı fiyat değişimi","yüzde -3,7"]]}
+tablo: {"baslik":"Kasım Ayı Enflasyon Verileri ve Değişimler","sutunlar":["Gösterge","Değer"],"satirlar":[["TÜFE Enflasyonu","yüzde 3,6"],["Gıda ve içecek enflasyonu","yüzde 1,5"],["Motor yakıtı fiyat değişimi","yüzde -3,7"]]}
 why_matters: "İngiltere Merkez Bankası'nın faiz kararı, hem yüksek enflasyonla mücadele hem de ekonomideki yavaşlama sinyalleri arasında hassas bir dengeyi temsil ediyor. Bu karar, hanehalkı ve işletmelerin borçlanma maliyetleri üzerinde doğrudan belirleyici bir etkiye sahip."
 cover: kapak.png
 coverAlt: "Kasım enflasyonu %3,6"

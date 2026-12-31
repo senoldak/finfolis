@@ -1,5 +1,5 @@
 ---
-title: "Banking and Payments Federation Ireland konut krizini açıkladı"
+title: "Banking and Payments Federation Ireland Konut Krizini Açıkladı"
 description: "Konut yapım sürelerinin geçmişteki normların iki katına çıktığı belirtiliyor. Ekim ayına kadar olan 12 ayda mülk fiyatları ortalama yüzde 4,4 arttı."
 date: 2026-12-17T05:00:00.000Z
 category: "ekonomi"

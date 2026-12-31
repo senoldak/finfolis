@@ -1,5 +1,5 @@
 ---
-title: "Altın borsa yatırım fonlarına para girişi son iki haftada pozitif oldu"
+title: "Altın Borsa Yatırım Fonlarına Para Girişi Son İki Haftada Pozitif Oldu"
 description: "Dünya Altın Konseyi verilerine göre, altın fiyatlarındaki değişimlerin ardından fiziki destekli altın borsa yatırım fonlarına son iki haftada net para girişi yaşandı. Yatırımcılar özellikle ABD, İngiltere ve Almanya piyasalarında hareketlilik gösterdi."
 date: 2026-12-14T15:20:11.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Binance büyük bir siber saldırıya uğradığını doğruladı ve 2,5 milyar doların üzerinde fon donduruldu"
+title: "Binance Büyük Bir Siber Saldırıya Uğradığını Doğruladı ve 2,5 Milyar Doların Üzerinde Fon Donduruldu"
 description: "Kripto para platformu Binance, büyük bir siber saldırıya uğradığını ve hırsızlığı önlemek amacıyla 2,5 milyar doların üzerinde fonun dondurulduğunu açıkladı. Yaşanan gelişmenin ardından kripto para birimlerinin fiyatlarında düşüş görüldü."
 date: 2026-10-30T01:59:36.000Z
 category: "ekonomi"

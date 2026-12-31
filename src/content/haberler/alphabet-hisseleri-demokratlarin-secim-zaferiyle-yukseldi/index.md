@@ -1,5 +1,5 @@
 ---
-title: "Alphabet hisseleri Demokratların seçim zaferiyle yükseldi"
+title: "Alphabet Hisseleri Demokratların Seçim Zaferiyle Yükseldi"
 description: "ABD ara seçimlerinde Demokratların hem Temsilciler Meclisi hem de Senato'da çoğunluğu kazanmasının ardından Alphabet hisseleri değer kazandı. Şirket hisseleri 5 Kasım 2026 Çarşamba günü yüzde 3,2 artışla 288,93 dolardan günü tamamladı."
 date: 2026-11-05T17:08:13.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2026 sonu"
   olay: "Wyoming'deki veri merkezi projesi için saha çalışmalarının başlaması planlanıyor."
-tablo: {"baslik":"2026 yılı tahvil ihraçları","sutunlar":["Dönem","Tutar (Avro)"],"satirlar":[["Mayıs 2026","9 milyar"],["Son İhraç","6 milyar"]]}
+tablo: {"baslik":"2026 Yılı Tahvil İhraçları","sutunlar":["Dönem","Tutar (Avro)"],"satirlar":[["Mayıs 2026","9 milyar"],["Son İhraç","6 milyar"]]}
 why_matters: "Alphabet'in yüksek yapay zeka altyapı harcamaları ve veri merkezi stratejisi, şirketin finansal sürdürülebilirliği açısından yatırımcılar tarafından takip ediliyor."
 key_points:
   - "Alphabet hisseleri 5 Kasım 2026 Çarşamba günü yüzde 3,2 artışla 288,93 dolardan kapandı."

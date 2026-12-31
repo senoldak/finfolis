@@ -1,5 +1,5 @@
 ---
-title: "ABD finans sektörü ETF'i (XLF) tüm zamanların en yüksek kapanışını gördü"
+title: "ABD Finans Sektörü ETF'i (XLF) Tüm Zamanların En Yüksek Kapanışını Gördü"
 description: "ABD finans sektörü ETF'i (XLF), 4 Kasım 2026 kapanışında $59,20 ile tüm zamanların en yüksek günlük kapanışına ulaştı; önceki rekor $58,56 idi."
 date: 2026-11-03T21:00:00.000Z
 category: "borsa"

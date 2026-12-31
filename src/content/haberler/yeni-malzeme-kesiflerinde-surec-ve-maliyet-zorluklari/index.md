@@ -1,5 +1,5 @@
 ---
-title: "Yeni malzeme keşiflerinde süreç ve maliyet zorlukları"
+title: "Yeni Malzeme Keşiflerinde Süreç ve Maliyet Zorlukları"
 description: "Yeni bir malzemenin keşfi 10 yıl sürebiliyor ve 100 milyon dolara kadar maliyet çıkarabiliyor. Bu durum, yapay zekâ alanındaki teknolojik ilerlemelerin fiziksel ekonomiye yansımasını kısıtlıyor."
 date: 2026-11-18T11:30:00.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "10 kat"
   - etiket: "Bilimsel makale sayısı"
     deger: "583.813"
-tablo: {"baslik":"Malzeme keşif süreçleri","sutunlar":["Yöntem","Süre","Sonuç"],"satirlar":[["Geleneksel (HEA)","22 yıl","3.493 bileşim"],["Otonom laboratuvar","16 hafta","300 bileşim"]]}
-grafik: {"baslik":"Malzeme keşfi hız karşılaştırması","simge":"banka","birimEtiket":"bileşim","birim":200,"satirlar":[{"etiket":"22 yıllık geleneksel araştırma","metin":"3.493","deger":3493},{"etiket":"16 haftalık otonom laboratuvar","metin":"300","deger":300}]}
+tablo: {"baslik":"Malzeme Keşif Süreçleri","sutunlar":["Yöntem","Süre","Sonuç"],"satirlar":[["Geleneksel (HEA)","22 yıl","3.493 bileşim"],["Otonom laboratuvar","16 hafta","300 bileşim"]]}
+grafik: {"baslik":"Malzeme Keşfi Hız Karşılaştırması","simge":"banka","birimEtiket":"bileşim","birim":200,"satirlar":[{"etiket":"22 yıllık geleneksel araştırma","metin":"3.493","deger":3493},{"etiket":"16 haftalık otonom laboratuvar","metin":"300","deger":300}]}
 why_matters: "Yapay zekâ yatırımları trilyon dolarlara ulaşsa da, fiziksel dünyadaki malzeme kısıtları ve keşif süreçlerinin yavaşlığı, bu teknolojinin reel ekonomiye tam entegrasyonunu kısıtlıyor."
 key_points:
   - "Yeni bir malzemenin keşfi 10 yıl sürebiliyor ve 100 milyon dolara mal olabiliyor."

@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hisselerindeki incelemelerin ardından S&P 500 geriledi"
+title: "Nvidia Hisselerindeki İncelemelerin Ardından S&P 500 Geriledi"
 description: "Menkul Kıymetler ve Borsa Komisyonu incelemesi haberiyle S&P 500 endeksi 7.000 puanın altına geriledi. Gelişmenin ardından Nvidia hisseleri ve piyasa genelinde dalgalanma görüldü."
 date: 2026-11-20T19:19:25.000Z
 category: "kripto"

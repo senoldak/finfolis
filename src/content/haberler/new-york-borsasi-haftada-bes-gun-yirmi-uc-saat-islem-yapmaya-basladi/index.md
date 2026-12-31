@@ -1,5 +1,5 @@
 ---
-title: "New York borsası haftada beş gün yirmi üç saat işlem yapmaya başladı"
+title: "New York Borsası Haftada Beş Gün Yirmi Üç Saat İşlem Yapmaya Başladı"
 description: "Nasdaq ve NYSE Arca gibi büyük Amerikan borsaları, günde yirmi üç saat ve haftada beş gün işlem uygulamasına geçti. Bu adım, Londra ve diğer merkezlerin ABD sermayesinin derinliğiyle rekabet etmekte zorlandığı bir dönemde atıldı."
 date: 2026-12-07T12:51:29.000Z
 category: "piyasalar"

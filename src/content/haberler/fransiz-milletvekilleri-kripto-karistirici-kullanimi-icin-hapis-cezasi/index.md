@@ -1,5 +1,5 @@
 ---
-title: "Fransız milletvekilleri kripto karıştırıcı kullanımı için hapis cezası önerdi"
+title: "Fransız Milletvekilleri Kripto Karıştırıcı Kullanımı İçin Hapis Cezası Önerdi"
 description: "Tasarı, gizlilik sağlayan araçlar ve kripto karıştırıcılar kullanan işlemlere beş yıl hapis cezası ve 375.000 euro para cezası öngörüyor."
 date: 2026-12-09T15:25:25.000Z
 category: "kripto"

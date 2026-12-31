@@ -1,5 +1,5 @@
 ---
-title: "Galaxy Digital liderliğindeki yatırımcılar Sky havuzunun likidite sıkışıklığını gidermek için 103 milyon dolarlık SKY token satın aldı"
+title: "Galaxy Digital Liderliğindeki Yatırımcılar Sky Havuzunun Likidite Sıkışıklığını Gidermek İçin 103 Milyon Dolarlık SKY Token Satın Aldı"
 description: "Yatırımcı grubunun yaptığı 103 milyon dolarlık SKY token alımı, Sky Protocol'ün stUSDS borç verme havuzundaki çekim sorunlarının hafifletilmesini sağladı. İşlem, 30 Kasım 2026 tarihinde tamamlandı."
 date: 2026-11-30T22:16:24.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Ağustos 2027"
   olay: "Satın alınan SKY tokenlerin kilidinin açılma süreci ve altı ay boyunca eşit taksitlerle serbest bırakılması"
-grafik: {"baslik":"Sky stUSDS borç ödemesi dağılımı","simge":"lira","birimEtiket":"milyon dolar","birim":5,"satirlar":[{"etiket":"Rune Christensen borç ödemesi","metin":"69,4","deger":69.4},{"etiket":"Sky Frontier Foundation kredi ödemesi","metin":"33,6","deger":33.6}]}
+grafik: {"baslik":"Sky stUSDS Borç Ödemesi Dağılımı","simge":"lira","birimEtiket":"milyon dolar","birim":5,"satirlar":[{"etiket":"Rune Christensen borç ödemesi","metin":"69,4","deger":69.4},{"etiket":"Sky Frontier Foundation kredi ödemesi","metin":"33,6","deger":33.6}]}
 why_matters: "Bu gelişme, merkeziyetsiz finans (DeFi) borçlanmalarındaki yoğunlaşma risklerini ve likidite sıkışıklıklarının kullanıcı işlemlerini nasıl durdurabileceğini gösteriyor."
 key_points:
   - "Galaxy Digital liderliğindeki yatırımcılar 103 milyon dolarlık SKY token satın aldı"

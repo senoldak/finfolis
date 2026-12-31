@@ -1,5 +1,5 @@
 ---
-title: "Restoran iflasları 2026 yılında rekor seviyeye ulaştı"
+title: "Restoran İflasları 2026 Yılında Rekor Seviyeye Ulaştı"
 description: "BankruptcyData verilerine göre 2026'da en az 790 restoran iflas başvurusunda bulundu. Bu sayı önceki yıla göre yüzde 20 artış gösterdi."
 date: 2026-12-30T14:42:56.000Z
 category: "piyasalar"

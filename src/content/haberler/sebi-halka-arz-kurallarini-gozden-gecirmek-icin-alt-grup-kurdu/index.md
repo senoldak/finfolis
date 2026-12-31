@@ -1,5 +1,5 @@
 ---
-title: "Sebi halka arz kurallarını gözden geçirmek için alt grup kurdu"
+title: "Sebi Halka Arz Kurallarını Gözden Geçirmek İçin Alt Grup Kurdu"
 description: "Hindistan piyasa düzenleyicisi Sebi, halka arz ve sermaye artırımı süreçlerini sadeleştirmek amacıyla bir alt grup oluşturdu. Ulusal Menkul Kıymetler Borsası (NSE) yöneticisi Ashishkumar Chauhan başkanlığındaki heyet, uyum yükümlülüklerini azaltmayı hedefliyor."
 date: 2026-11-16T13:09:10.000Z
 category: "piyasalar"

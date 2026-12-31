@@ -1,5 +1,5 @@
 ---
-title: "Reckitt Benckiser Çin'deki olumsuzluklar nedeniyle satış tahminini düşürdü"
+title: "Reckitt Benckiser Çin'deki Olumsuzluklar Nedeniyle Satış Tahminini Düşürdü"
 description: "Ev eşyaları üreticisi, Çin pazarındaki zorlu ticaret koşulları sebebiyle 2026 yılı satış büyümesi beklentisini yüzde 3 ile yüzde 3,5 aralığına çekti. Şirket hisseleri Salı sabahı seansında yüzde 8 değer kaybetti."
 date: 2026-12-22T09:13:50.000Z
 category: "ekonomi"

@@ -47,7 +47,7 @@ const payNoktalari = satirlar.map((s) => [gunAnahtari(s.tarih), disPay(s)]);
 
 const tablo = satirlar.slice(-12).reverse();
 
-const baslik = 'Döviz piyasası';
+const baslik = 'Döviz Piyasası';
 const description = son
   ? `${gunYaz(son.tarih)} günü bankaların döviz işlem hacmi: spot ${milyarYaz(son.spot)}, swap ${milyarYaz(son.swap)}, vadeli ${milyarYaz(son.vadeli)}. TCMB verisi.`
   : 'Bankaların Türk lirası karşılığı spot, swap, vadeli ve efektif döviz işlem hacimleri, TCMB verisi.';
@@ -87,7 +87,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Döviz piyasası: ${son ? gunYaz(son.tarih) : 'işlem hacmi'}`} description={description} noindex={!son}>
+<Base title={`Döviz Piyasası: ${son ? gunYaz(son.tarih) : 'işlem hacmi'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -127,7 +127,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Günlük işlem hacmi"
+            baslik="Günlük İşlem Hacmi"
             ipucu="Milyar ABD doları, haftanın iş günü ortalaması · Grup düğmesiyle işlem türü ve taraf arasında geçilir"
             kaynak="Kaynak: TCMB, bankaların döviz işlem hacimleri (TCMB EVDS)."
             siklik="hafta"
@@ -141,7 +141,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 hafta</h2>
+              <h2 class="bolum-baslik">Son 12 Hafta</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -173,7 +173,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Spot işlem iki iş günü içinde teslim edilen döviz alım satımıdır. Vadeli işlemde kur bugün belirlenir, teslim
                 ileri bir tarihte yapılır. Swap, bugün yapılan bir döviz alım satımının ileri bir tarihte tersine çevrilmesidir;
@@ -188,7 +188,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <ZamanGrafik
-            baslik="Yurt dışı tarafların swap payı"
+            baslik="Yurt Dışı Tarafların Swap Payı"
             ipucu="Yüzde, yurt dışı banka, kuruluş ve müşterilerle yapılan swapın toplam swap hacmi içindeki payı"
             kaynak="Kaynak: TCMB (TCMB EVDS); pay sayfada hesaplanır."
             siklik="hafta"

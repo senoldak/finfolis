@@ -1,5 +1,5 @@
 ---
-title: "Londra Borsasındaki şirket çıkışları milletvekillerinin gündeminde"
+title: "Londra Borsasındaki Şirket Çıkışları Milletvekillerinin Gündeminde"
 description: "Londra Borsasından yaşanan şirket çıkışları ve halka arz sayısındaki düşüş, milletvekillerinin konuyu inceleme altına almasına neden olabilir. İş, İnovasyon, Bilim ve Ticaret Komitesi, borsanın durumuna ilişkin oturumlar düzenlemeyi planlıyor."
 date: 2026-11-30T08:07:14.000Z
 category: "piyasalar"

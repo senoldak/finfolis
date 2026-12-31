@@ -1,5 +1,5 @@
 ---
-title: "Brent petrol fiyatları 90 doların altına geriledi"
+title: "Brent Petrol Fiyatları 90 Doların Altına Geriledi"
 description: "Küresel talep görünümündeki zayıflama ve ABD Merkez Bankasının faiz artırımı beklentileriyle Brent petrolün varil fiyatı 90 dolar sınırının altına indi. 8 Aralık 2026 itibarıyla piyasalarda talep endişeleri, Orta Doğu'daki arz risklerinin önüne geçti."
 date: 2026-12-08T16:30:00.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Keppel Reit, Keppel South Central'in yüzde 51 hissesini satın alıyor"
+title: "Keppel Reit, Keppel South Central'in Yüzde 51 Hissesini Satın Alıyor"
 description: "Keppel Reit, sponsoru Keppel'den 610,9 milyon dolar karşılığında Keppel South Central'in yüzde 51 hissesini satın alma kararı aldı. Satın alma işlemiyle birlikte şirketin Singapur ofis piyasasındaki varlığı yüzde 82'ye yükseliyor."
 date: 2026-10-20T01:03:00.000Z
 category: "ekonomi"

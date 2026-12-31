@@ -1,5 +1,5 @@
 ---
-title: "New York City'de yapay zekâ kaynaklı vergi geliri artışı ve bütçe rezervleri"
+title: "New York City'de Yapay Zekâ Kaynaklı Vergi Geliri Artışı ve Bütçe Rezervleri"
 description: "New York City, yapay zekâ sektöründeki hareketlilikle son iki yılda vergi gelirlerini 12 milyar dolar artırdı. Şehir denetçisi Mark Levine, bu gelirin büyük kısmının harcandığını ve acil durum fonunun kısıtlı kaldığını belirtti."
 date: 2026-12-17T09:13:21.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "28 Aralık 2026"
   olay: "Equifax'in kredi puanı hatası nedeniyle ödeme yapacağı sürecin son başvuru tarihi."
-tablo: {"baslik":"New York City ekonomik göstergeler","sutunlar":["Gösterge","Değer"],"satirlar":[["2024 Vergi Geliri","74,2 milyar dolar"],["2026 Vergi Geliri","86,2 milyar dolar"],["2026 İlk 9 Ay Kar","64,2 milyar dolar"]]}
+tablo: {"baslik":"New York City Ekonomik Göstergeler","sutunlar":["Gösterge","Değer"],"satirlar":[["2024 Vergi Geliri","74,2 milyar dolar"],["2026 Vergi Geliri","86,2 milyar dolar"],["2026 İlk 9 Ay Kar","64,2 milyar dolar"]]}
 why_matters: "Şehrin yapay zekâ odaklı vergi gelirlerindeki artışa rağmen rezervlerin düşük tutulması, sektörde yaşanabilecek bir durgunluk durumunda bütçe dengeleri üzerinde risk oluşturuyor."
 key_points:
   - "New York City'nin vergi gelirleri son iki yılda 12 milyar dolar arttı."

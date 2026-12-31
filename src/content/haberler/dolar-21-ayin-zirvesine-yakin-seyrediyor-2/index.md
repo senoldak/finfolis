@@ -1,5 +1,5 @@
 ---
-title: "Dolar 21 ayın zirvesine yakın seyrediyor"
+title: "Dolar 21 Ayın Zirvesine Yakın Seyrediyor"
 description: "Yatırımcılar Amerikan Merkez Bankasının sıkılaştırma politikalarını sürdüreceğini beklerken avro ve sterlin düşük seviyelerde kaldı. Dolar endeksi 106,65 seviyesine tırmandı."
 date: 2026-12-17T02:21:57.000Z
 category: "piyasalar"

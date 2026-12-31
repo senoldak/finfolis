@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin teknoloji hisselerindeki düşüşün ardından 75.000 dolar civarında seyrediyor"
+title: "Bitcoin Teknoloji Hisselerindeki Düşüşün Ardından 75.000 Dolar Civarında Seyrediyor"
 description: "Önde gelen kripto para birimi, teknoloji hisselerindeki düşüşe rağmen son 24 saatte sadece yüzde 1 civarında değer kaybetti ve 75.000 dolar civarında işlem görüyor. Diğer kripto varlıklar ise daha sert kayıplar yaşadı."
 date: 2026-11-09T17:43:56.000Z
 category: "ekonomi"

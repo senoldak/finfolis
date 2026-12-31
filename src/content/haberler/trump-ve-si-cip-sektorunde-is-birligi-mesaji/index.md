@@ -1,5 +1,5 @@
 ---
-title: "Trump ve Şi'den çip sektöründe iş birliği mesajı"
+title: "Trump ve Şi'den Çip Sektöründe İş Birliği Mesajı"
 description: "ABD Başkanı Donald Trump ve Çin Devlet Başkanı Şi Cinping, Florida'da gerçekleştirdikleri görüşmede çip sektöründe iş birliği yapma konusunda mutabık kaldı. Görüşmede, ABD'nin Çin'e daha fazla çip ihraç etmeye istekli olduğu belirtildi."
 date: 2026-12-16T07:12:40.000Z
 category: "piyasalar"

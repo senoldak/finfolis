@@ -1,5 +1,5 @@
 ---
-title: "Endonezya yetkilileri MSCI ile pazartesi günü görüşecek"
+title: "Endonezya Yetkilileri MSCI ile Pazartesi Günü Görüşecek"
 description: "Endonezyalı yetkililer, ülkenin bağımsız piyasa olarak yeniden sınıflandırılması tehdidinin ardından pazartesi günü MSCI Inc. yöneticileriyle bir araya gelmeyi planlıyor. Konuya yakın kişilere göre bu adım, aylardır süren görüşmelerin ardından sürpriz bir gelişme olarak değerlendirildi."
 date: 2026-10-19T03:41:37.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve şirket gelişmeleri raporu · 19 Aralık, öğle"
+title: "Küresel Piyasalar ve Şirket Gelişmeleri Raporu · 19 Aralık, Öğle"
 description: "Küresel piyasalarda altın talebi ve dijital ödemeler dikkat çekerken, çeşitli sektörlerden şirketler yeni finansal ve hukuki süreçler yaşıyor. Amerikalı yatırımcılar 2025 yılında altın borsa yatırım fonlarına yöneldi."
 date: 2026-12-19T12:00:38.000Z
 category: "ekonomi"

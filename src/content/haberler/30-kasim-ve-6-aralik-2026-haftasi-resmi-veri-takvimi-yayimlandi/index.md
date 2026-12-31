@@ -1,5 +1,5 @@
 ---
-title: "30 Kasım ve 6 Aralık 2026 haftası resmi veri takvimi yayımlandı"
+title: "30 Kasım ve 6 Aralık 2026 Haftası Resmi Veri Takvimi Yayımlandı"
 description: "Türkiye İstatistik Kurumu ve Türkiye Cumhuriyet Merkez Bankası, 30 Kasım ile 6 Aralık 2026 tarihleri arasında yayımlanacak verilerin takvimini paylaştı. Takvimde dış ticaret, büyüme ve enflasyon verileri yer alıyor."
 date: 2026-11-30T05:41:09.557Z
 category: "ekonomi"

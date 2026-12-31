@@ -1,5 +1,5 @@
 ---
-title: "Coinbase, sakladığı Bitcoin varlıklarını kuantum saldırılarına karşı koruyacak"
+title: "Coinbase, Sakladığı Bitcoin Varlıklarını Kuantum Saldırılarına Karşı Koruyacak"
 description: "Kripto para borsası, soğuk cüzdanlarda tuttuğu Bitcoin varlıklarını 19 Ocak 2027 tarihine kadar kuantum bilgisayar saldırılarına karşı dirençli hâle getirmeyi hedefliyor. Şirket, varlıklarının yüzde 85'ini ise 28 Şubat 2027 tarihine kadar bu koruma kapsamına almayı planlıyor."
 date: 2026-12-10T19:46:03.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "14 Aralık 2026"
   olay: "Bitcoin Cash, Litecoin, Dogecoin, Dash ve Zcash cüzdanlarının güncellenmesine başlanacak."
-tablo: {"baslik":"Coinbase varlık koruma takvimi","sutunlar":["Varlık Türü","Hedef Tarih"],"satirlar":[["Bitcoin","19 Ocak 2027"],["Tüm varlıkların yüzde 85'i","28 Şubat 2027"],["Diğer ağlar","6 Ocak 2027"]]}
+tablo: {"baslik":"Coinbase Varlık Koruma Takvimi","sutunlar":["Varlık Türü","Hedef Tarih"],"satirlar":[["Bitcoin","19 Ocak 2027"],["Tüm varlıkların yüzde 85'i","28 Şubat 2027"],["Diğer ağlar","6 Ocak 2027"]]}
 why_matters: "Kuantum bilgisayarların gelecekte mevcut şifreleme yöntemlerini aşabileceği endişesi, kripto para borsalarını varlık güvenliğini artırmak için yeni teknolojilere ve cüzdan yapılarına yönlendiriyor."
 key_points:
   - "19 Ocak 2027: Tüm Bitcoin varlıklarının kuantum dirençli hale getirilmesi hedefleniyor."
@@ -30,11 +30,11 @@ coverAlt: "Küresel · Coinbase, sakladığı Bitcoin varlıklarını kuantum sa
 coverSitede: false
 ---
 
-### Güvenlik yol haritası
+### Güvenlik Yol Haritası
 
 Coinbase, soğuk cüzdanlarında sakladığı Bitcoin varlıklarını kuantum bilgisayar saldırılarına karşı korumak amacıyla bir yol haritası oluşturdu. Şirketin açıklamasına göre, soğuk depolama alanındaki tüm Bitcoin varlıkları 19 Ocak 2027 tarihine kadar kuantum dirençli hâle getirilecek. Borsa, varlıklarının yüzde 85'ini ise 28 Şubat 2027 tarihine kadar bu yeni güvenlik standartlarına uygun hâle getirmeyi planlıyor. Şirket, 2027 yılının sonuna kadar sektördeki diğer protokollerle iş birliği yaparak bu koruma oranını mümkün olan en yüksek seviyeye çıkarmayı hedefliyor.
 
-### Teknik altyapı ve koruma yöntemi
+### Teknik Altyapı ve Koruma Yöntemi
 
 Bitcoin, mevcut durumda özel anahtarların güvenliğini sağlamak için eliptik eğri kriptografisi adı verilen bir matematiksel sistem kullanıyor. Bu sistem, geleneksel bilgisayarların özel anahtarları türetmesini pratik olarak imkânsız kılıyor. Ancak, gelecekte geliştirilebilecek yeterince güçlü kuantum bilgisayarların bu süreci tersine çevirebileceği teorik olarak değerlendiriliyor. Coinbase, bu risklere karşı fonlarını, genel anahtarları kriptografik özetler ile gizli tutan tek kullanımlık cüzdanlara taşıyarak önlem alıyor. Şirket, bu yöntemin tam kuantum kriptografisi kullanmadan güçlü bir koruma sağladığını belirtti.
 

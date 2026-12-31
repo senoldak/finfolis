@@ -1,5 +1,5 @@
 ---
-title: "Alibaba yeni yapay zeka gözlüklerini tanıttı"
+title: "Alibaba Yeni Yapay Zeka Gözlüklerini Tanıttı"
 description: "Alibaba, yapay zeka stratejisi kapsamında yeni Qwen Glasses N1 akıllı gözlük serisini tanıttı. Cihazların başlangıç fiyatı 2.999 yuan olarak açıklandı."
 date: 2026-10-13T10:35:00.000Z
 category: "ekonomi"

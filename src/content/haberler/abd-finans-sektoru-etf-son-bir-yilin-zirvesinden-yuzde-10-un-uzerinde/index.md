@@ -1,5 +1,5 @@
 ---
-title: "ABD finans sektörü ETF'i son bir yılın zirvesinden yüzde 10'un üzerinde geriledi"
+title: "ABD Finans Sektörü ETF'i Son Bir Yılın Zirvesinden Yüzde 10'un Üzerinde Geriledi"
 description: "ABD finans sektörü ETF'i (XLF), son 12 ayın en yüksek kapanışı olan $59,20 seviyesinin yüzde 10,8 altında; son kapanış $52,81."
 date: 2026-12-14T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Altana Wealth kurucusu Lee Robinson sigorta şirketlerine karşı pozisyon aldı"
+title: "Altana Wealth Kurucusu Lee Robinson Sigorta Şirketlerine Karşı Pozisyon Aldı"
 description: "Lee Robinson, hayat sigortası şirketi yatırımlarındaki risklerin 2008 krizi ve dot-com patlamasını hatırlattığını belirtti. Şirketlerin özel sermaye destekli fonlar aracılığıyla özel kredilere yöneldiğini aktardı."
 date: 2026-12-14T10:45:51.000Z
 category: "piyasalar"

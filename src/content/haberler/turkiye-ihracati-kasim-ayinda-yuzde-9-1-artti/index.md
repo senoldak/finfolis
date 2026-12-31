@@ -1,5 +1,5 @@
 ---
-title: "Türkiye'nin ihracatı kasım ayında yüzde 9,1 arttı"
+title: "Türkiye'nin İhracatı Kasım Ayında Yüzde 9,1 Arttı"
 description: "Türkiye İstatistik Kurumu ve Ticaret Bakanlığı verilerine göre kasım ayında ihracat 24,57 milyar dolara ulaşırken, ithalat yüzde 14,6 artışla 34,99 milyar dolar oldu."
 date: 2026-12-31T08:52:17.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "261,36 milyar dolar"
   - etiket: "İhracat Karşılama Oranı"
     deger: "yüzde 70,2"
-tablo: {"baslik":"Kasım ayında en fazla Ticaret yapılan ülkeler","sutunlar":["Ülke","İhracat (Milyar $)","İthalat (Milyar $)"],"satirlar":[["Almanya","1,9","2,28"],["ABD","1,62","1,6"],["İtalya","1,1","1,33"],["Çin","-","4,95"],["Rusya","-","4,11"],["Birleşik Krallık","1,37","-"]]}
+tablo: {"baslik":"Kasım Ayında En Fazla Ticaret Yapılan Ülkeler","sutunlar":["Ülke","İhracat (Milyar $)","İthalat (Milyar $)"],"satirlar":[["Almanya","1,9","2,28"],["ABD","1,62","1,6"],["İtalya","1,1","1,33"],["Çin","-","4,95"],["Rusya","-","4,11"],["Birleşik Krallık","1,37","-"]]}
 why_matters: "Dış ticaret verileri, Türkiye'nin küresel pazarlardaki rekabet gücünü ve döviz dengesini etkileyen en temel ekonomik göstergelerden biridir."
 key_points:
   - "Kasım ayı ihracatı 24,57 milyar dolar, ithalatı 34,99 milyar dolar oldu"

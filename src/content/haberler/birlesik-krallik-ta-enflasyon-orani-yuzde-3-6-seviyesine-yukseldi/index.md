@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Krallık'ta enflasyon oranı yüzde 3,6 seviyesine yükseldi"
+title: "Birleşik Krallık'ta Enflasyon Oranı Yüzde 3,6 Seviyesine Yükseldi"
 description: "Birleşik Krallık'ta tüketici fiyatları, ulaşım ve yakıt maliyetlerindeki artışla Ekim ayında yüzde 3,6'ya çıktı. İngiltere Merkez Bankası, enflasyonun önümüzdeki yıl yüzde 5 civarında zirve yapabileceği uyarısında bulundu."
 date: 2026-11-18T10:52:11.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.pOT1o0c1nwIltwk9.FLHwMYYjPNyLsknDNLNb42xsVFaj55270XLEDQTATKuY5mkQ0KTuyrl3uuFtbWoY76ZciB2PoCGoN0uPv+cVd6jvBsnU73te7aCadpcuIy7JavdRoAO2XevQONLC2wdift4sIVLQVNCnGIGLucd0PAK9nl2TZ4wk6k3TPEjjO34cCvOpFxT5o+qFJw4hDrfhqtPPXRssAO3spdw3+sP889zBad9R"
-tablo: {"baslik":"Bazı kalemlerde aylık enflasyon değişimi","sutunlar":["Kategori","Eylül","Ekim"],"satirlar":[["Tüketici Fiyat Endeksi (TÜFE)","yüzde 3,5","yüzde 3,6"],["Gıda ve Alkolsüz İçecekler","yüzde 1,2","yüzde 0,8"]]}
+tablo: {"baslik":"Bazı Kalemlerde Aylık Enflasyon Değişimi","sutunlar":["Kategori","Eylül","Ekim"],"satirlar":[["Tüketici Fiyat Endeksi (TÜFE)","yüzde 3,5","yüzde 3,6"],["Gıda ve Alkolsüz İçecekler","yüzde 1,2","yüzde 0,8"]]}
 why_matters: "Enflasyondaki yükseliş, hane halkının alım gücünü doğrudan etkilerken, İngiltere Merkez Bankası'nın faiz kararları üzerinden borçlanma maliyetlerini ve genel ekonomik aktiviteyi şekillendiriyor. Gelecek dönemde enerji faturalarında beklenen artış, enflasyon üzerindeki baskının devam edebileceğine işaret ediyor."
 cover: kapak.png
 coverAlt: "Avrupa · Birleşik Krallık'ta enflasyon oranı yüzde 3,6 seviyesine yükseldi"

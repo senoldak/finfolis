@@ -1,5 +1,5 @@
 ---
-title: "Meksika veri merkezi ihracatını artırdı"
+title: "Meksika Veri Merkezi İhracatını Artırdı"
 description: "Ülkenin gayrisafi yurtiçi hasılası yılın üçüncü çeyreğinde yıllıklandırılmış yüzde 1,8 arttı. Enflasyon ise merkez bankasının yüzde 3 hedefinin üzerinde kalmaya devam ediyor."
 date: 2026-12-11T14:00:00.000Z
 category: "ekonomi"

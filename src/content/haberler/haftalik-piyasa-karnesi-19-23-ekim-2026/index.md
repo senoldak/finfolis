@@ -1,5 +1,5 @@
 ---
-title: "Haftalık piyasa karnesi · 19–23 Ekim 2026"
+title: "Haftalık Piyasa Karnesi · 19–23 Ekim 2026"
 description: "Geçen hafta en çok Brent petrol yükseldi (+%3,0), en çok Hang Seng geriledi (−%5,2)."
 date: 2026-10-23T21:41:10.976Z
 category: "piyasalar"

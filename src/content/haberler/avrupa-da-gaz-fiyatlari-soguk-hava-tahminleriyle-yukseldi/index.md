@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'da gaz fiyatları soğuk hava tahminleriyle yükseldi"
+title: "Avrupa'da Gaz Fiyatları Soğuk Hava Tahminleriyle Yükseldi"
 description: "Kuzeybatı Avrupa'da beklenen soğuk hava dalgası ve azalan stoklar gaz fiyatlarının yükselmesine yol açtı. Hollanda'daki vadeli gaz kontratı yüzde 4 artışla 92,50 euro oldu."
 date: 2026-11-23T08:45:13.000Z
 category: "ekonomi"

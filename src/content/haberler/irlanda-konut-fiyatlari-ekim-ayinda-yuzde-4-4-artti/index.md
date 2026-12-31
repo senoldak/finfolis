@@ -1,5 +1,5 @@
 ---
-title: "İrlanda'da konut fiyatları ekim ayında yüzde 4,4 arttı"
+title: "İrlanda'da Konut Fiyatları Ekim Ayında Yüzde 4,4 Arttı"
 description: "Merkezi İstatistik Ofisi verilerine göre, ülkede ekim ayı itibarıyla son 12 ayda medyan konut fiyatı 403.000 euro oldu."
 date: 2026-12-16T11:25:00.000Z
 category: "ekonomi"

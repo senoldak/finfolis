@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'da doğal gaz fiyatları iki aylık diplerde seyrediyor"
+title: "Avrupa'da Doğal Gaz Fiyatları İki Aylık Diplerde Seyrediyor"
 description: "Hollanda merkezli sanal ticaret noktası TTF'de ön ay vadeli doğal gaz fiyatı yüzde 1 artarak megavatsaat başına 83,40 dolara (76,70 euro) yükseldi. Ancak bu artışa rağmen fiyatlar, bölgeye gelen yoğun sıvılaştırılmış doğal gaz akışı nedeniyle haftanın başlarında görülen iki aylık düşük seviyelerin yakınında kalmaya devam ediyor."
 date: 2026-12-10T11:30:00.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 59"
   - etiket: "Geçen Yıl Aynı Dönem"
     deger: "30 euro"
-grafik: {"baslik":"Avrupa gaz depolama doluluk oranı karşılaştırması","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"9 Aralık 2026","metin":"59","deger":59},{"etiket":"Aralık 2025 Başı","metin":"70","deger":70}]}
+grafik: {"baslik":"Avrupa Gaz Depolama Doluluk Oranı Karşılaştırması","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"9 Aralık 2026","metin":"59","deger":59},{"etiket":"Aralık 2025 Başı","metin":"70","deger":70}]}
 why_matters: "Avrupa'da doğal gaz fiyatlarının düşük seyretmesi, kış sezonu öncesinde enerji maliyetleri ve arz güvenliği açısından piyasalar tarafından yakından takip ediliyor."
 key_points:
   - "Avrupa doğal gaz fiyatları megavatsaat başına 83,40 dolar (76,70 euro) seviyesinde işlem gördü."

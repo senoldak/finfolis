@@ -1,5 +1,5 @@
 ---
-title: "Iluka Resources Eneabba rafinerisinde üretime başlayacak"
+title: "Iluka Resources Eneabba Rafinerisinde Üretime Başlayacak"
 description: "Batı Avustralya'da yer alan tesis, federal hükümetin 1,65 milyar dolarlık kredisiyle yıllık 23.000 ton nadir toprak oksiti üretecek."
 date: 2026-12-21T21:59:37.000Z
 category: "ekonomi"
@@ -29,13 +29,13 @@ coverAlt: "Asya · Iluka Resources Eneabba rafinerisinde üretime başlayacak"
 coverSitede: false
 ---
 
-### Tesisin stratejik önemi
+### Tesisin Stratejik Önemi
 
 Batı Avustralya'da bulunan Iluka Resources şirketine ait Eneabba rafinerisi, gelecek yıl ayrıştırılmış nadir toprak elementleri üretimine başlamaya hazırlanıyor. Perth'in yaklaşık 270 kilometre kuzeyinde yer alan tesis, federal hükümetin 1,65 milyar dolarlık kredisiyle destekleniyor. Rafineri, nadir toprak minerallerini ısıtma ve kimyasal işlemlerden geçirerek yüksek saflıkta oksitlere dönüştürecek. Bu süreçte neodim, praseodim, disprosiyum ve terbiyum gibi önemli nadir toprak mıknatıs metalleri işlenecek.
 
 Nadir toprak elementleri, elektrikli araç motorları, rüzgâr türbinleri ve savunma sistemlerinde kullanılan kalıcı mıknatısların üretiminde rol oynuyor. Çin, ayrıştırılmış nadir toprak mıknatıs oksitleri ve mıknatıs üretiminde küresel arzın yüzde 90'ından fazlasını elinde bulunduruyor. Avustralya hükümeti, bu bağımlılığı azaltmak amacıyla kritik mineralleri stratejik varlıklar olarak tanımlıyor. Federal hükümetin güncellenen kritik mineraller stratejisi kapsamında, beş büyük projeye toplamda 3 milyar dolardan fazla kaynak taahhüt edildi.
 
-### Üretim ve istihdam kapasitesi
+### Üretim ve İstihdam Kapasitesi
 
 Tesisin yıllık 23.000 ton nadir toprak oksiti üretmesi planlanıyor. Rafinerinin ilk besleme kaynağı, şirketin mineral kumları işleme faaliyetlerinden kalan 1,2 milyon tonluk stok olacak. İnşaat sürecinde yaklaşık 700 kişinin çalıştığı tesiste, üretim aşamasına geçilmesiyle birlikte 250 sürekli iş yaratılması öngörülüyor. Iluka yetkilileri, tesisin kendi stoklarını ve Avustralya'daki diğer madenlerden gelecek ürünlerle uluslararası kaynakları işleyeceğini belirtiyor.
 

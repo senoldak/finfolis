@@ -1,5 +1,5 @@
 ---
-title: "Yabancıların Türkiye'deki gayrimenkul alımları Türk vatandaşlarının yurt dışındaki alımlarını geçti"
+title: "Yabancıların Türkiye'deki Gayrimenkul Alımları Türk Vatandaşlarının Yurt Dışındaki Alımlarını Geçti"
 description: "Türkiye Cumhuriyet Merkez Bankası verilerine göre, yılın ilk dokuz ayında yabancıların Türkiye'deki gayrimenkul yatırımları, Türk vatandaşlarının yurt dışındaki alımlarından 444 milyon dolar daha fazla gerçekleşti. Geçen yılın aynı döneminde kaydedilen açık, bu yıl 843 milyon dolarlık net bir iyileşmeye dönüştü."
 date: 2026-12-08T06:31:37.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "444 milyon dolar"
   - etiket: "Net iyileşme"
     deger: "843 milyon dolar"
-grafik: {"baslik":"Gayrimenkul yatırımları karşılaştırması (Ocak-Eylül 2026)","simge":"sepet","birimEtiket":"milyar dolar","birim":0.2,"satirlar":[{"etiket":"Yabancıların Türkiye'deki alımları","metin":"2,14","deger":2.14},{"etiket":"Türklerin yurt dışındaki alımları","metin":"1,69","deger":1.69}]}
+grafik: {"baslik":"Gayrimenkul Yatırımları Karşılaştırması (Ocak-Eylül 2026)","simge":"sepet","birimEtiket":"milyar dolar","birim":0.2,"satirlar":[{"etiket":"Yabancıların Türkiye'deki alımları","metin":"2,14","deger":2.14},{"etiket":"Türklerin yurt dışındaki alımları","metin":"1,69","deger":1.69}]}
 why_matters: "Bu gelişme, Türkiye'nin gayrimenkul yatırım dengesinde geçen yıla göre yaşanan iyileşmeyi ve yabancı yatırımcıların Türkiye'deki varlıklara olan ilgisinin yeniden arttığını göstermesi açısından önem taşıyor."
 key_points:
   - "Yabancıların Türkiye'deki gayrimenkul alımları 2,14 milyar dolar oldu."

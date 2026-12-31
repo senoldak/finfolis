@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği'nin Made in EU düzenlemesi görüşmeleri ertelendi"
+title: "Avrupa Birliği'nin Made in EU Düzenlemesi Görüşmeleri Ertelendi"
 description: "Avrupa Birliği üyesi ülkelerin Made in EU kurallarına ilişkin görüşmeleri, taraflar arasındaki fikir ayrılıkları nedeniyle 18 Aralık 2026 tarihinde durduruldu. Türkiye, otomotiv sektörü başta olmak üzere bu düzenlemeye dahil edilmeyi talep ediyor."
 date: 2026-12-18T13:20:22.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "21 Aralık 2026"
   olay: "Büyükelçilerin bir sonraki toplantısı"
-tablo: {"baslik":"Türkiye otomotiv sektörü verileri (2026 ilk 11 ay)","sutunlar":["Gösterge","Değer"],"satirlar":[["AB'ye ihracat","28,4 milyar dolar"],["AB'ye ihracat payı","yüzde 73,6"],["İç pazar satış adedi","977.818"],["Satış değişimi","yüzde 16,9"]]}
+tablo: {"baslik":"Türkiye Otomotiv Sektörü Verileri (2026 İlk 11 Ay)","sutunlar":["Gösterge","Değer"],"satirlar":[["AB'ye ihracat","28,4 milyar dolar"],["AB'ye ihracat payı","yüzde 73,6"],["İç pazar satış adedi","977.818"],["Satış değişimi","yüzde 16,9"]]}
 why_matters: "Türkiye'nin Avrupa ile olan Gümrük Birliği ilişkileri ve otomotiv ihracatının büyük kısmının AB'ye yapılması, bu düzenlemenin Türkiye'nin üretim ve ihracat kapasitesi üzerinde doğrudan etkili olabileceğini gösteriyor."
 cover: kapak.png
 coverAlt: "Küresel · Avrupa Birliği'nin Made in EU düzenlemesi görüşmeleri ertelendi"

@@ -1,5 +1,5 @@
 ---
-title: "Federal Mahkeme, Woodside'ın gaz projesi uzatmasına yapılan itirazları reddetti"
+title: "Federal Mahkeme, Woodside'ın Gaz Projesi Uzatmasına Yapılan İtirazları Reddetti"
 description: "Federal Mahkeme, Woodside şirketinin North West Shelf gaz projesinin ömrünü 40 yıl uzatan çevresel onaya karşı açılan davaları reddetti. Karar, projenin 2070 yılına kadar devam etmesinin önündeki yasal engeli kaldırdı."
 date: 2026-12-10T23:04:28.000Z
 category: "ekonomi"

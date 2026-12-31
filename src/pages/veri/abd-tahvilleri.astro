@@ -64,7 +64,7 @@ const jsonLd = sayfaSemasi({
 const sonAylar = [...veri.noktalar].slice(-24).reverse();
 ---
 
-<Base title={`${baslik}: TIC verileri ve güncel durum`} description={description}>
+<Base title={`${baslik}: TIC Verileri ve Güncel Durum`} description={description}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />

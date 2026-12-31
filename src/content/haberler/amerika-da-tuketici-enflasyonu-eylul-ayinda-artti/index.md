@@ -1,5 +1,5 @@
 ---
-title: "Amerika'da tüketici enflasyonu eylül ayında arttı"
+title: "Amerika'da Tüketici Enflasyonu Eylül Ayında Arttı"
 description: "Amerika'da tüketici fiyatları eylül ayında aylık yüzde 0,6 ve yıllık yüzde 3,7 oranında arttı. Artışta akaryakıt maliyetlerindeki yükseliş etkili oldu."
 date: 2026-10-14T13:44:00.000Z
 category: "ekonomi"

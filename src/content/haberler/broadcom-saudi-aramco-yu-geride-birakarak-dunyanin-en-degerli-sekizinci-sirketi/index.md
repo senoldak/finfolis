@@ -1,5 +1,5 @@
 ---
-title: "Broadcom, Saudi Aramco'yu geride bırakarak dünyanın en değerli sekizinci şirketi oldu"
+title: "Broadcom, Saudi Aramco'yu Geride Bırakarak Dünyanın En Değerli Sekizinci Şirketi Oldu"
 description: "Broadcom, piyasa değerinin yaklaşık 1,75 trilyon dolara ulaşmasıyla Saudi Aramco'yu geçerek dünyanın en değerli sekizinci şirketi oldu. Bu sıralama iki şirket arasında değişkenlik gösteriyor."
 date: 2026-11-19T15:34:01.000Z
 category: "borsa"

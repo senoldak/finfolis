@@ -1,5 +1,5 @@
 ---
-title: "Merkez bankaları yapay zekâ siber saldırılarına karşı nakit uyarısı yaptı"
+title: "Merkez Bankaları Yapay Zekâ Siber Saldırılarına Karşı Nakit Uyarısı Yaptı"
 description: "Finans sektörünü hedef alan siber tehditler artarken yetkililer vatandaşlara nakit bulundurma çağrısı yapıyor. İngiltere'de hane halkları ekim-kasım döneminde milyonlarca sterlin değerinde ek nakit biriktirdi."
 date: 2026-12-19T22:04:59.000Z
 category: "ekonomi"

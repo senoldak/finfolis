@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore hisseleri ABD yükselişi ve güçlü gayri safi yurt içi hasıla ile yüzde 3'ten fazla arttı"
+title: "Güney Kore Hisseleri ABD Yükselişi ve Güçlü Gayri Safi Yurt İçi Hasıla ile Yüzde 3'ten Fazla Arttı"
 description: "Güney Kore piyasalarında hisseler, ABD yapay zeka hisselerindeki yükseliş ve üçüncü çeyrek büyüme verilerinin ardından yüzde 3,09 oranında arttı. Gösterge endeks KOSPI günü 5.638,34 puanda kapattı."
 date: 2026-10-27T07:01:05.000Z
 category: "piyasalar"

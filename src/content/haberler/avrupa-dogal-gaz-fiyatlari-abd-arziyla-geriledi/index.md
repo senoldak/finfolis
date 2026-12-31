@@ -1,5 +1,5 @@
 ---
-title: "Avrupa doğal gaz fiyatları ABD arzıyla geriledi"
+title: "Avrupa Doğal Gaz Fiyatları ABD Arzıyla Geriledi"
 description: "Avrupa'da doğal gaz fiyatları, ABD'den gelen arzın artmasıyla megavatsaat başına 80 avronun altına indi. 7 Aralık 2026 itibarıyla LNG piyasasında navlun oranları ve vadeli kontratlar da geriledi."
 date: 2026-12-07T11:00:59.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "45.267 dolar"
   - etiket: "Sabine-Tokyo navlun"
     deger: "30.000 dolar"
-tablo: {"baslik":"LNG taşıma rotaları ve günlük oranlar","sutunlar":["Rota","Günlük Ücret","Haftalık Değişim"],"satirlar":[["Gladstone–Tokyo","37.500 dolar","-7.200 dolar"],["Sabine–Tokyo","30.000 dolar","-3.800 dolar"],["Sabine–Isle of Grain","12.000 dolar","+200 dolar"]]}
+tablo: {"baslik":"LNG Taşıma Rotaları ve Günlük Oranlar","sutunlar":["Rota","Günlük Ücret","Haftalık Değişim"],"satirlar":[["Gladstone–Tokyo","37.500 dolar","-7.200 dolar"],["Sabine–Tokyo","30.000 dolar","-3.800 dolar"],["Sabine–Isle of Grain","12.000 dolar","+200 dolar"]]}
 why_matters: "ABD'den gelen arzın artması Avrupa'nın kış dönemindeki enerji güvenliğini desteklerken, LNG taşıma maliyetlerindeki düşüş küresel enerji ticaretindeki yavaşlamaya işaret ediyor."
 cover: kapak.png
 coverAlt: "Avrupa gaz fiyatı 80 euro"

@@ -1,5 +1,5 @@
 ---
-title: "Çin, ABD'nin çip kısıtlamalarına karşı nadir toprak ihracatını değerlendiriyor"
+title: "Çin, ABD'nin Çip Kısıtlamalarına Karşı Nadir Toprak İhracatını Değerlendiriyor"
 description: "Çin yönetimi, ABD'nin yarı iletken teknolojilerine yönelik yeni kısıtlamalarına misilleme olarak nadir toprak elementleri ihracatını yasaklamayı gündemine aldı. Söz konusu adımın, 10 Ocak tarihinde sona erecek ticaret ateşkesi öncesinde tedarik zincirlerini etkilemesi bekleniyor."
 date: 2026-12-23T20:00:00.000Z
 category: "piyasalar"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "10 Ocak 2027"
   olay: "ABD-Çin ticaret ateşkesinin sona ermesi"
-tablo: {"baslik":"Çin'in 2024 yılı küresel üretim payı","sutunlar":["Üretim Alanı","Pay"],"satirlar":[["Rafine mıknatıs bağlantılı nadir toprak","yüzde 91"],["Sinterlenmiş kalıcı mıknatıs","yüzde 94"]]}
-grafik: {"baslik":"2024 yılında Çin'in küresel üretim payı","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Rafine mıknatıs üretimi","metin":"91","deger":91},{"etiket":"Sinterlenmiş kalıcı mıknatıs üretimi","metin":"94","deger":94}]}
+tablo: {"baslik":"Çin'in 2024 Yılı Küresel Üretim Payı","sutunlar":["Üretim Alanı","Pay"],"satirlar":[["Rafine mıknatıs bağlantılı nadir toprak","yüzde 91"],["Sinterlenmiş kalıcı mıknatıs","yüzde 94"]]}
+grafik: {"baslik":"2024 Yılında Çin'in Küresel Üretim Payı","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Rafine mıknatıs üretimi","metin":"91","deger":91},{"etiket":"Sinterlenmiş kalıcı mıknatıs üretimi","metin":"94","deger":94}]}
 why_matters: "Çin'in nadir toprak elementleri üzerindeki hakimiyeti, teknoloji ve savunma sanayii için kritik bir tedarik zinciri riski oluşturuyor."
 key_points:
   - "Çin, nadir toprak ihracatını yasaklamayı değerlendiriyor."

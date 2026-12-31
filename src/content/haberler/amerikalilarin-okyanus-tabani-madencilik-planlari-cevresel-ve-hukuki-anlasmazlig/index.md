@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların okyanus tabanı madencilik planları çevresel ve hukuki anlaşmazlığa yol açtı"
+title: "Amerikalıların Okyanus Tabanı Madencilik Planları Çevresel ve Hukuki Anlaşmazlığa Yol Açtı"
 description: "Amerika Birleşik Devletleri yönetimi, federal mahkeme kararına rağmen ilk açık deniz kritik mineraller kiralama ihalesi yaptı. İhalede iki arama sahası için 6 milyon dolar teklif verildi."
 date: 2026-11-28T20:00:00.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "6 milyon dolar"
   - etiket: "İhale Tarihi"
     deger: "19 Kasım"
-grafik: {"baslik":"Okyanus tabanı madencilik ihalesi teklifleri","simge":"lira","birimEtiket":"milyon dolar","birim":0.2,"satirlar":[{"etiket":"Wetstone U.S. Ventures Birinci Saha","metin":"3","deger":3},{"etiket":"Wetstone U.S. Ventures İkinci Saha","metin":"3","deger":3}]}
+grafik: {"baslik":"Okyanus Tabanı Madencilik İhalesi Teklifleri","simge":"lira","birimEtiket":"milyon dolar","birim":0.2,"satirlar":[{"etiket":"Wetstone U.S. Ventures Birinci Saha","metin":"3","deger":3},{"etiket":"Wetstone U.S. Ventures İkinci Saha","metin":"3","deger":3}]}
 why_matters: "Okyanus tabanı madenciliği, kritik minerallerin tedarikini sağlarken deniz ekosistemleri üzerinde henüz tam olarak bilinmeyen çevresel riskler yaratıyor ve uluslararası hukuki ihtilaflara neden oluyor."
 key_points:
   - "Wetstone U.S. Ventures iki arama sahası için 6 milyon dolar teklif verdi."

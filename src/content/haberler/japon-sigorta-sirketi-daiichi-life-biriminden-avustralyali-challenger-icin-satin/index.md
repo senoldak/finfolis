@@ -1,5 +1,5 @@
 ---
-title: "Japon sigorta şirketi Daiichi Life biriminden Avustralyalı Challenger için satın alma teklifi"
+title: "Japon Sigorta Şirketi Daiichi Life Biriminden Avustralyalı Challenger İçin Satın Alma Teklifi"
 description: "Japonya merkezli Daiichi Life sigorta şirketinin birimi, Avustralyalı yatırım yöneticisi Challenger'ın sahip olmadığı hisselerini satın almak için teklif yaptı. Şirket, bu teklifle Challenger'ı 7,94 milyar Avustralya doları değerinde konumlandırıyor."
 date: 2026-10-18T23:14:00.000Z
 category: "ekonomi"

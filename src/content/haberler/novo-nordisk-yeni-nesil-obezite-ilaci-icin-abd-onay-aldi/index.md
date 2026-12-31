@@ -1,5 +1,5 @@
 ---
-title: "Novo Nordisk yeni nesil obezite ilacı için ABD'den onay aldı"
+title: "Novo Nordisk Yeni Nesil Obezite İlacı İçin ABD'den Onay Aldı"
 description: "ABD Gıda ve İlaç Dairesi, haftalık enjeksiyon yöntemiyle uygulanan Glemway isimli ilaca onay verdi. Bu gelişme, şirkete yeni bir büyüme yolu sunuyor."
 date: 2026-12-18T10:45:19.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "İlacın ABD'de piyasaya sürülmesi"
-tablo: {"baslik":"Obezite ilaçlarının aylık bakım maliyetleri","sutunlar":["İlaç","Fiyat (Dolar)"],"satirlar":[["Glemway","299"],["Wegovy","349"],["Zepbound","449"]]}
+tablo: {"baslik":"Obezite İlaçlarının Aylık Bakım Maliyetleri","sutunlar":["İlaç","Fiyat (Dolar)"],"satirlar":[["Glemway","299"],["Wegovy","349"],["Zepbound","449"]]}
 why_matters: "Novo Nordisk'in bu onayı, şirkete yeni bir büyüme yolu sunarken, obezite ilacı pazarında rekabetin devam ettiğini gösteriyor."
 key_points:
   - "Glemway, amilin bazlı kilo verme ilaçları arasında onay alan ilk tedavi oldu"

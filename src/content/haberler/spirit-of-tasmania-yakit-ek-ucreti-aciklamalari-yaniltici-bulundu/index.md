@@ -1,5 +1,5 @@
 ---
-title: "Spirit of Tasmania yakıt ek ücreti açıklamaları yanıltıcı bulundu"
+title: "Spirit of Tasmania Yakıt Ek Ücreti Açıklamaları Yanıltıcı Bulundu"
 description: "Tasmania'nın denetçi geneline göre feribot işletmecisi TT-Line'ın uyguladığı yakıt ek ücreti açıklamaları yanıltıcıydı. Şirket, 2025-26 mali yılında deniz yakıtı ve yağı için 59,7 milyon dolar harcama yaptı."
 date: 2026-11-26T02:49:20.000Z
 category: "ekonomi"

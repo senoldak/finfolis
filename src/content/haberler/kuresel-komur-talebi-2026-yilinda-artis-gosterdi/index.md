@@ -1,5 +1,5 @@
 ---
-title: "Küresel kömür talebi 2026 yılında artış gösterdi"
+title: "Küresel Kömür Talebi 2026 Yılında Artış Gösterdi"
 description: "Uluslararası Enerji Ajansı'nın (IEA) raporuna göre, Hürmüz Boğazı'ndaki krizin doğal gaz fiyatlarını yükseltmesi kömür kullanımını artırdı. 2026 yılında küresel kömür talebi, önceki beklentilerin aksine hafif bir yükseliş kaydetti."
 date: 2026-12-17T22:00:29.000Z
 category: "piyasalar"
@@ -15,8 +15,8 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Küresel kömür üretiminde tekrar artış bekleniyor."
-tablo: {"baslik":"Bölgelere göre kömür talebi görünümü","sutunlar":["Bölge","2026 Durumu"],"satirlar":[["Hindistan","Yüzde 7 artış"],["Çin","Değişmedi"],["Almanya, Japonya, Kore","Artış"]]}
-grafik: {"baslik":"2026 yılında kömür tüketim değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Hindistan","metin":"7","deger":7},{"etiket":"Çin","metin":"0","deger":0}]}
+tablo: {"baslik":"Bölgelere Göre Kömür Talebi Görünümü","sutunlar":["Bölge","2026 Durumu"],"satirlar":[["Hindistan","Yüzde 7 artış"],["Çin","Değişmedi"],["Almanya, Japonya, Kore","Artış"]]}
+grafik: {"baslik":"2026 Yılında Kömür Tüketim Değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Hindistan","metin":"7","deger":7},{"etiket":"Çin","metin":"0","deger":0}]}
 why_matters: "Hürmüz Boğazı'ndaki enerji arzı kesintileri, doğal gaz fiyatlarını yükselterek ülkelerin elektrik üretim tercihlerini ve küresel kömür piyasasını doğrudan etkilemiştir."
 key_points:
   - "Küresel kömür talebi 2026 yılında hafif artış gösterdi."

@@ -1,5 +1,5 @@
 ---
-title: "Google çipi kuantum tehdidine karşı hata oranını azalttı"
+title: "Google Çipi Kuantum Tehdidine Karşı Hata Oranını Azalttı"
 description: "Google, Willow adlı kuantum çipinin özel durum hazırlığında hataları yaklaşık 40 kat azalttığını açıkladı. Bu gelişme, Bitcoin cüzdanlarını gelecekte hedef alabilecek kuantum hesaplamalarındaki donanım engellerinden birini hafifletiyor."
 date: 2026-10-17T02:30:00.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Avrupa hisseleri yükseldi"
+title: "Avrupa Hisseleri Yükseldi"
 description: "New York piyasaları yapay zekâ endişeleriyle gerilerken, petrol fiyatları yükseliş kaydetti. Gelişmeler 22 Aralık 2026 tarihinde yaşandı."
 date: 2026-12-22T17:55:55.000Z
 category: "ekonomi"

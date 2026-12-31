@@ -1,5 +1,5 @@
 ---
-title: "Singtel net kârı varlık elden çıkarma kazançlarının olmaması nedeniyle yüzde 55 düştü"
+title: "Singtel Net Kârı Varlık Elden Çıkarma Kazançlarının Olmaması Nedeniyle Yüzde 55 Düştü"
 description: "Singtel grubunun yılın ilk yarısında net kârı yüzde 55 düşüşle 1,54 milyar dolara geriledi. Temel net kâr ise yüzde 10 artarak 1,49 milyar dolara çıktı."
 date: 2026-11-13T01:10:00.000Z
 category: "ekonomi"

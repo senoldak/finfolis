@@ -1,5 +1,5 @@
 ---
-title: "Fransa'nın bütçe açığı ve borç durumu"
+title: "Fransa'nın Bütçe Açığı ve Borç Durumu"
 description: "Fransa Ulusal Meclisi, 2027 bütçesinin gelir boyutu üzerine görüşmelere başladı. Ülke, 2025 yılında yüzde 5,1 bütçe açığı ve gayri safi yurt içi hasılanın yüzde 115,6'sı oranında borç kaydetti."
 date: 2026-10-13T09:49:15.000Z
 category: "piyasalar"

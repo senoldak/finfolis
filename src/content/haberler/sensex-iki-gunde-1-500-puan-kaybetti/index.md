@@ -1,5 +1,5 @@
 ---
-title: "Sensex iki günde 1.500 puan kaybetti"
+title: "Sensex İki Günde 1.500 Puan Kaybetti"
 description: "BSE Sensex endeksi 17 Aralık 2026 tarihinde iki seans üst üste kayıp yaşadı. Nifty 50 endeksi ise 25.481 seviyesine geriledi."
 date: 2026-12-17T04:16:09.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Costamare üçüncü çeyrek sonuçlarını açıkladı"
+title: "Costamare Üçüncü Çeyrek Sonuçlarını Açıkladı"
 description: "Costamare Inc., 30 Eylül 2026 tarihinde sona eren üçüncü çeyrek ve dokuz aylık döneme ait finansal sonuçlarını duyurdu. Şirket, üçüncü çeyrekte 89,4 milyon dolar düzeltilmiş net kâr elde etti."
 date: 2026-10-29T16:23:02.000Z
 category: "piyasalar"

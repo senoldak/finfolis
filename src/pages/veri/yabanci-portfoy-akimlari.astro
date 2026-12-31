@@ -88,7 +88,7 @@ const yillik = yillar.map((yil) => {
 });
 const tablo = hs.slice(-12).reverse();
 
-const baslik = 'Yabancıların portföy akımları';
+const baslik = 'Yabancıların Portföy Akımları';
 const description = son
   ? `Yurt dışı yerleşikler ${gunYaz(son.tarih)} haftasında hisse senedinde ${milyon(son.hisse)}, DİBS'te ${milyon(son.dibs)} net işlem yaptı. ${buYil} başından beri hisse senedinde ${milyar(yilToplam('hisse'))}. TCMB haftalık ve ödemeler dengesi verisi.`
   : 'Yabancıların hisse senedi ve DİBS alım-satımı: TCMB haftalık ve aylık verisi.';
@@ -123,7 +123,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Yabancıların portföy akımları: ${son ? gunYaz(son.tarih) : 'haftalık veri'}`} description={description} noindex={!son}>
+<Base title={`Yabancıların Portföy Akımları: ${son ? gunYaz(son.tarih) : 'haftalık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -167,7 +167,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Son 52 haftanın net alım-satımı"
+            baslik="Son 52 Haftanın Net Alım-Satımı"
             ipucu="Milyar ABD doları, her hafta için önceki 52 haftanın toplamı · Sıfırın üstü net alım, altı net satış"
             kaynak="Kaynak: TCMB, menkul kıymet istatistikleri (EVDS). 52 haftalık toplam: finfolis hesaplaması."
             siklik="hafta"
@@ -181,7 +181,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 hafta</h2>
+              <h2 class="bolum-baslik">Son 12 Hafta</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -208,7 +208,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 TCMB her perşembe, yurt dışında yerleşik yatırımcıların Türkiye’deki hisse senedi ve borçlanma senedi
                 portföyünü bir önceki cuma itibarıyla yayımlar. Net değişim, hisse fiyatlarının ve kurun etkisi
@@ -222,7 +222,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <ZamanGrafik
-            baslik="Yabancıların elindeki stok"
+            baslik="Yabancıların Elindeki Stok"
             ipucu="Milyar ABD doları, piyasa değeri, haftalık · Serileri açıp kapatmak için adlarına dokunun"
             kaynak="Kaynak: TCMB, menkul kıymet istatistikleri (EVDS)."
             siklik="hafta"
@@ -236,7 +236,7 @@ const jsonLd = sayfaSemasi({
           {aylik && sonAy && (
             <>
               <ZamanGrafik
-                baslik="2006’dan bu yana birikimli net alım"
+                baslik="2006’dan Bu Yana Birikimli Net Alım"
                 ipucu={`Milyar ABD doları, ödemeler dengesi, Ocak 2006 – ${ayAdi(sonAy)} · Sıfırın altı, dönem boyunca net satış`}
                 kaynak="Kaynak: TCMB, ödemeler dengesi ayrıntılı sunum (EVDS). Birikimli toplam: finfolis hesaplaması."
                 siklik="ay"
@@ -249,7 +249,7 @@ const jsonLd = sayfaSemasi({
 
               <div class="veri-izgara">
                 <section class="bolum">
-                  <h2 class="bolum-baslik">Yıllık net alım (ödemeler dengesi)</h2>
+                  <h2 class="bolum-baslik">Yıllık Net Alım (Ödemeler Dengesi)</h2>
                   <div class="tablo-sarma">
                     <table class="cizelge veri-tablo">
                       <thead>
@@ -276,7 +276,7 @@ const jsonLd = sayfaSemasi({
                 </section>
 
                 <section class="bolum prose veri-aciklama">
-                  <h2 class="bolum-baslik">İki seri neden ayrı?</h2>
+                  <h2 class="bolum-baslik">İki Seri Neden Ayrı?</h2>
                   <p>
                     Ödemeler dengesindeki portföy yatırımları aylık yayımlanır ve yaklaşık iki ay gecikmeyle gelir. Kapsamı
                     haftalık seriden farklıdır: hisse senedi kalemi yatırım fonu paylarını içermez, borç senedi kalemi genel

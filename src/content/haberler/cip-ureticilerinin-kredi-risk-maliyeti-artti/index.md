@@ -1,5 +1,5 @@
 ---
-title: "Çip üreticilerinin kredi risk maliyeti arttı"
+title: "Çip Üreticilerinin Kredi Risk Maliyeti Arttı"
 description: "Yapay zeka sektöründeki kredi riskleri, çip üreticilerini sigortalama maliyetini ilk kez büyük bulut bilişim şirketlerinin üzerine çıkardı. Kredi piyasalarındaki bu değişim, sektördeki risk algısının yön değiştirdiğine işaret ediyor."
 date: 2026-11-09T03:51:34.000Z
 category: "borsa"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "168 baz puan"
   - etiket: "Microsoft CDS maliyeti"
     deger: "53 baz puan"
-tablo: {"baslik":"Bazı teknoloji şirketlerinin CDS spread seviyeleri (28 Ekim 2026)","sutunlar":["Şirket","Spread (bps)"],"satirlar":[["Microsoft","53"],["Alphabet","80"],["Amazon","81"],["Intel","104"],["Meta","114"],["AMD","121"],["Nvidia","125"],["Broadcom","168"]]}
-grafik: {"baslik":"Bazı şirketlerin CDS spread değerleri","simge":"banka","birimEtiket":"baz puan","birim":10,"satirlar":[{"etiket":"Microsoft","metin":"53","deger":53},{"etiket":"Alphabet","metin":"80","deger":80},{"etiket":"Intel","metin":"104","deger":104},{"etiket":"Nvidia","metin":"125","deger":125},{"etiket":"Broadcom","metin":"168","deger":168}]}
+tablo: {"baslik":"Bazı Teknoloji Şirketlerinin CDS Spread Seviyeleri (28 Ekim 2026)","sutunlar":["Şirket","Spread (bps)"],"satirlar":[["Microsoft","53"],["Alphabet","80"],["Amazon","81"],["Intel","104"],["Meta","114"],["AMD","121"],["Nvidia","125"],["Broadcom","168"]]}
+grafik: {"baslik":"Bazı Şirketlerin CDS Spread Değerleri","simge":"banka","birimEtiket":"baz puan","birim":10,"satirlar":[{"etiket":"Microsoft","metin":"53","deger":53},{"etiket":"Alphabet","metin":"80","deger":80},{"etiket":"Intel","metin":"104","deger":104},{"etiket":"Nvidia","metin":"125","deger":125},{"etiket":"Broadcom","metin":"168","deger":168}]}
 why_matters: "Kredi piyasaları, hisse senedi fiyatlarına yansımadan önce şirketlerin finansal stresini önceden haber veren bir erken uyarı sistemi işlevi görür. Bu durum, yapay zeka tedarik zincirindeki risk dağılımının yeniden fiyatlandığını göstermektedir."
 key_points:
   - "Çip üreticilerinin CDS maliyetleri ilk kez bulut bilişim şirketlerini geçti."

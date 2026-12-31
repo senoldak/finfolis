@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları ABD enflasyon verisi sonrası geriledi"
+title: "Altın Fiyatları ABD Enflasyon Verisi Sonrası Geriledi"
 description: "ABD'de açıklanan tüketici enflasyonunun beklentilerin üzerinde gerçekleşmesiyle altın fiyatları yaklaşık yüzde 3 değer kaybetti. Verilerin ardından doların güçlenmesi ve tahvil getirilerinin yükselmesi piyasalarda etkili oldu."
 date: 2026-11-10T19:11:39.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Aralık 2026"
   olay: "Fed toplantısı"
-tablo: {"baslik":"Değerli metallerde fiyat değişimleri","sutunlar":["Metal","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Altın","4.028,39","2,7"],["Gümüş","51,30","3,95"],["Platin","1.534,38","2,7"],["Paladyum","1.028,83","1,2"]]}
-grafik: {"baslik":"Değerli metallerde günlük değer kaybı","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Gümüş","metin":"3,95","deger":3.95},{"etiket":"Altın (Spot)","metin":"2,7","deger":2.7},{"etiket":"Platin","metin":"2,7","deger":2.7},{"etiket":"Paladyum","metin":"1,2","deger":1.2}]}
+tablo: {"baslik":"Değerli Metallerde Fiyat Değişimleri","sutunlar":["Metal","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Altın","4.028,39","2,7"],["Gümüş","51,30","3,95"],["Platin","1.534,38","2,7"],["Paladyum","1.028,83","1,2"]]}
+grafik: {"baslik":"Değerli Metallerde Günlük Değer Kaybı","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Gümüş","metin":"3,95","deger":3.95},{"etiket":"Altın (Spot)","metin":"2,7","deger":2.7},{"etiket":"Platin","metin":"2,7","deger":2.7},{"etiket":"Paladyum","metin":"1,2","deger":1.2}]}
 why_matters: "ABD'de enflasyonun beklenenden yüksek çıkması, faiz oranlarının artacağı beklentisini güçlendirerek doları ve tahvil getirilerini yukarı çekmekte, bu da faiz getirisi olmayan altın gibi varlıkların cazibesini etkilemektedir."
 key_points:
   - "Spot altın fiyatı 4.028,39 dolara geriledi."

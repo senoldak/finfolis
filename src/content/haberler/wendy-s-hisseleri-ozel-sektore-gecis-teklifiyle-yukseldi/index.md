@@ -1,5 +1,5 @@
 ---
-title: "Wendy’s hisseleri özel sektöre geçiş teklifiyle yükseldi"
+title: "Wendy’s Hisseleri Özel Sektöre Geçiş Teklifiyle Yükseldi"
 description: "Yatırımcı Nelson Peltz’in ortaklık grubu, burger zinciri Wendy’yi hisse başına 7,35 dolardan özel konuma getirmeyi teklif etti. Bu gelişmenin ardından şirketin hisseleri çarşamba günü açılışta yüzde 15 oranında yükseldi."
 date: 2026-10-28T19:01:05.000Z
 category: "piyasalar"

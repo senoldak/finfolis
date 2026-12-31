@@ -1,5 +1,5 @@
 ---
-title: "Verizon yıllık tahminlerini yükseltti ve Amazon Web Services ile yapay zeka anlaşması imzaladı"
+title: "Verizon Yıllık Tahminlerini Yükseltti ve Amazon Web Services ile Yapay Zeka Anlaşması İmzaladı"
 description: "Verizon, kablosuz abone artışı tahminini yukarı yönlü revize ederken Amazon Web Services ile 2 milyar doların üzerinde bir yapay zeka altyapı anlaşması imzaladı. Şirket, üçüncü çeyrekte aylık faturalı kablosuz abone artışında analist beklentilerini geride bıraktı."
 date: 2026-10-26T11:03:18.000Z
 category: "ekonomi"

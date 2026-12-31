@@ -1,5 +1,5 @@
 ---
-title: "OECD: Küresel ekonomide tamponlar zayıflıyor"
+title: "OECD: Küresel Ekonomide Tamponlar Zayıflıyor"
 description: "Ekonomik İşbirliği ve Kalkınma Örgütü (OECD), küresel ekonominin 2026 yılında yüzde 3,2 büyüyeceğini öngörüyor. Kurum, enerji şoklarına karşı kullanılan ekonomik tamponların zayıfladığı uyarısında bulundu."
 date: 2026-12-04T13:57:27.000Z
 category: "piyasalar"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "yüzde 3,2"
   - etiket: "G20 2026 Enflasyon"
     deger: "yüzde 3,9"
-tablo: {"baslik":"Ülke bazlı büyüme tahminleri","sutunlar":["Ülke","2026","2027","2028"],"satirlar":[["ABD","2,5","2,4","2,2"],["Hindistan","7,5","6,9","7,0"],["Fransa","0,2","0,5","1,1"]]}
+tablo: {"baslik":"Ülke Bazlı Büyüme Tahminleri","sutunlar":["Ülke","2026","2027","2028"],"satirlar":[["ABD","2,5","2,4","2,2"],["Hindistan","7,5","6,9","7,0"],["Fransa","0,2","0,5","1,1"]]}
 why_matters: "Küresel ekonominin enerji şoklarına karşı kullandığı tamponların zayıflaması ve yapay zekâ yatırımlarına bağlı piyasa düzeltme riskleri, hükümetlerin yeni ekonomik şoklara karşı savunmasız kalmasına neden olabilir."
 key_points:
   - "OECD, küresel büyüme tahminini 2026 için yüzde 3,2 olarak açıkladı."

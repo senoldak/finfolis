@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin Core güvenlik kurallarını değiştirdi"
+title: "Bitcoin Core Güvenlik Kurallarını Değiştirdi"
 description: "Bitcoin Core, yapay zekanın kolayca bulabileceği yazılım açıklarını gizlemeyi bırakarak güvenlik politikasını güncelledi. Yapay zeka destekli güvenlik incelemelerinde 390 projede 4.962 potansiyel açık tespit edildi."
 date: 2026-10-23T12:03:53.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları İran savaşı ve diplomasi umutlarıyla geriledi"
+title: "Petrol Fiyatları İran Savaşı ve Diplomasi Umutlarıyla Geriledi"
 description: "Brent petrolün varil fiyatı yüzde 6'dan fazla düşüşle 105,55 dolara geriledi. Gelişme piyasalarda endişeleri hafifletti."
 date: 2026-11-02T17:14:23.000Z
 category: "ekonomi"

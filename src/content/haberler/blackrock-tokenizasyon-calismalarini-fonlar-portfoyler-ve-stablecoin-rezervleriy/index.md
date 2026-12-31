@@ -1,5 +1,5 @@
 ---
-title: "BlackRock tokenizasyon çalışmalarını fonlar, portföyler ve stablecoin rezervleriyle genişletiyor"
+title: "BlackRock Tokenizasyon Çalışmalarını Fonlar, Portföyler ve Stablecoin Rezervleriyle Genişletiyor"
 description: "Dünyanın en büyük varlık yöneticisi BlackRock, geleneksel finansal ürünleri dijital tokenlara dönüştürme adımlarını hızlandırdı. Şirket, Avrupa para piyasası fonlarında 311 milyar dolarlık tokenizasyon gerçekleştirdi."
 date: 2026-10-19T00:38:48.000Z
 category: "kripto"

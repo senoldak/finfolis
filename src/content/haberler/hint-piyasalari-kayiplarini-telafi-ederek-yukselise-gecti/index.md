@@ -1,5 +1,5 @@
 ---
-title: "Hint piyasaları kayıplarını telafi ederek yükselişe geçti"
+title: "Hint Piyasaları Kayıplarını Telafi Ederek Yükselişe Geçti"
 description: "Hint hisse senedi piyasaları dört günlük düşüş serisinin ardından toparlandı. Sensex 200 puanın üzerinde artış kaydetti."
 date: 2026-10-26T04:52:44.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Brent petrolün varil fiyatı 86,06 dolara geriledi"
+title: "Brent Petrolün Varil Fiyatı 86,06 Dolara Geriledi"
 description: "ABD ve İsrail'deki siyasi gelişmelerin Ortadoğu'daki gerilimi azaltabileceği beklentisiyle petrol fiyatları yaklaşık yüzde 5 düştü. Brent petrol böylece ağustos ayından bu yana en düşük seviyesine indi."
 date: 2026-12-11T09:40:16.000Z
 category: "ekonomi"

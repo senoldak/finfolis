@@ -1,5 +1,5 @@
 ---
-title: "HSBC Hindistan hisselerini ağırlığını artırarak overweight seviyesine çıkardı"
+title: "HSBC Hindistan Hisselerini Ağırlığını Artırarak Overweight Seviyesine Çıkardı"
 description: "HSBC, Asya hisse senedi stratejisinde değişikliğe giderek Hindistan'ı overweight seviyesine yükseltirken Çin'i neutral konumuna düşürdü. Banka, bu kararda çok yıllı değerleme sıfırlaması, dayanıklı şirket karları ve güçlü iç kredi büyümesinin etkili olduğunu belirtti."
 date: 2026-11-09T13:40:28.000Z
 category: "piyasalar"

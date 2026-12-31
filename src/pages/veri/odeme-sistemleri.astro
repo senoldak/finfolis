@@ -60,7 +60,7 @@ const amacTablo = amac ? [...amac.amaclar].sort((a, b) => b.tutar - a.tutar) : [
 
 const tablo = satirlar.slice(-12).reverse();
 
-const baslik = 'Ödeme sistemleri';
+const baslik = 'Ödeme Sistemleri';
 const description =
   son && son.fastAdet != null && son.fastTutar != null
     ? `${ayAdi(son)} ayında FAST ile ${sayiYaz(milyon(son.fastAdet), 0)} milyon ödeme yapıldı, toplam ${sayiYaz(trilyon(son.fastTutar), 2)} trilyon TL. Bireysel EFT ve EFT-EMKT, FAST ödemelerinin amaçları. TCMB verisi.`
@@ -102,7 +102,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Ödeme sistemleri: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
+<Base title={`Ödeme Sistemleri: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -143,7 +143,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Aylık ödeme adedi ve tutarı"
+            baslik="Aylık Ödeme Adedi ve Tutarı"
             ipucu="Adet milyon, tutar trilyon TL (cari fiyatlarla) · Grup düğmesiyle geçilir · FAST Aralık 2020’de başladı"
             kaynak="Kaynak: TCMB, ödeme sistemleri istatistikleri (TCMB EVDS)."
             siklik="ay"
@@ -157,7 +157,7 @@ const jsonLd = sayfaSemasi({
 
           {amac && amacTablo.length > 0 && (
             <section class="bolum">
-              <h2 class="bolum-baslik">FAST ödemeleri amaçlarına göre, {ayAdi(amac)}</h2>
+              <h2 class="bolum-baslik">FAST Ödemeleri Amaçlarına Göre, {ayAdi(amac)}</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -192,7 +192,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 ay</h2>
+              <h2 class="bolum-baslik">Son 12 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -221,7 +221,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 FAST, TCMB’nin günün her saatinde çalışan anlık ödeme sistemidir; kişiler ve işletmeler arasındaki küçük ve orta
                 tutarlı ödemeler buradan geçer. Perakende ödeme sistemi, iş saatlerinde çalışan bireysel EFT’dir.
@@ -234,7 +234,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <ZamanGrafik
-            baslik="Ortalama FAST ödemesi"
+            baslik="Ortalama FAST Ödemesi"
             ipucu="TL, aylık tutar / adet (cari fiyatlarla) · Sayfada hesaplanır"
             kaynak="Kaynak: TCMB (TCMB EVDS); ortalama sayfada hesaplanır."
             siklik="ay"

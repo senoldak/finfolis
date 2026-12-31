@@ -1,5 +1,5 @@
 ---
-title: "Team Group üst yöneticisi: Bellek çipi kıtlığı 2027 ortasına kadar sürebilir"
+title: "Team Group Üst Yöneticisi: Bellek Çipi Kıtlığı 2027 Ortasına Kadar Sürebilir"
 description: "Team Group Üst Yöneticisi Gerry Chen, küresel bellek çipi kıtlığının 2027 yılının ikinci çeyreğine kadar şiddetlenebileceğini belirtti. Chen, piyasadaki arz ve talep dengesinin ise en erken 2028 yılının ikinci yarısında sağlanabileceğini öngörüyor."
 date: 2026-11-10T17:09:09.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027 yılının ikinci çeyreği"
   olay: "Bellek çipi kıtlığındaki en şiddetli sürecin sona ermesi bekleniyor."
-tablo: {"baslik":"DDR5 16 gigabit çip fiyat değişimi","sutunlar":["Dönem","Fiyat (Dolar)"],"satirlar":[["Ekim 2025","8,70"],["Eylül 2026","48"]]}
+tablo: {"baslik":"DDR5 16 Gigabit Çip Fiyat Değişimi","sutunlar":["Dönem","Fiyat (Dolar)"],"satirlar":[["Ekim 2025","8,70"],["Eylül 2026","48"]]}
 why_matters: "Bellek çiplerindeki arz sıkıntısı, yapay zeka sunucularından tüketici elektroniğine kadar geniş bir alanda maliyetleri etkiliyor."
 key_points:
   - "Bellek çipi kıtlığının 2027 yılının ikinci çeyreğine kadar sürmesi bekleniyor."

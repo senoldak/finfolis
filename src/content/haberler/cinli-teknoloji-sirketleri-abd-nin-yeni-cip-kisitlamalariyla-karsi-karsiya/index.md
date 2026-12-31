@@ -1,5 +1,5 @@
 ---
-title: "Çinli teknoloji şirketleri ABD'nin yeni çip kısıtlamalarıyla karşı karşıya"
+title: "Çinli Teknoloji Şirketleri ABD'nin Yeni Çip Kısıtlamalarıyla Karşı Karşıya"
 description: "ABD yönetimi, Nvidia CEO'su Jensen Huang'ın istifasının ardından çip erişimine yönelik yeni kurallar getirdi. Çinli teknoloji firmaları, bu kısıtlamaların yapay zekâ geliştirme planlarını etkilemesinden endişe ediyor."
 date: 2026-11-20T01:56:00.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027 sonu"
   olay: "Uzaktan erişimin Çin'in yapay zeka işlem gücündeki tahmini payı"
-tablo: {"baslik":"Alibaba'nın Temmuz-Eylül çeyrek performansı","sutunlar":["Gösterge","Değer"],"satirlar":[["Toplam Gelir","272 milyar yuan"],["AI Hizmetleri Geliri","61 milyar yuan"],["Sermaye Harcamaları","50,5 milyar yuan"]]}
-grafik: {"baslik":"Alibaba'nın çeyrek dönem büyüme oranları","simge":"lira","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Yapay Zeka Hizmetleri Geliri","metin":"53","deger":53},{"etiket":"Toplam Gelir","metin":"10","deger":10},{"etiket":"Sermaye Harcamaları","metin":"60","deger":60}]}
+tablo: {"baslik":"Alibaba'nın Temmuz-Eylül Çeyrek Performansı","sutunlar":["Gösterge","Değer"],"satirlar":[["Toplam Gelir","272 milyar yuan"],["AI Hizmetleri Geliri","61 milyar yuan"],["Sermaye Harcamaları","50,5 milyar yuan"]]}
+grafik: {"baslik":"Alibaba'nın Çeyrek Dönem Büyüme Oranları","simge":"lira","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Yapay Zeka Hizmetleri Geliri","metin":"53","deger":53},{"etiket":"Toplam Gelir","metin":"10","deger":10},{"etiket":"Sermaye Harcamaları","metin":"60","deger":60}]}
 why_matters: "ABD'nin yeni kısıtlamaları, Çinli teknoloji şirketlerinin yapay zekâ modellerini eğitmek için ihtiyaç duyduğu işlem gücüne erişimini zorlaştırarak, küresel teknoloji rekabetinde yeni bir dönemi işaret ediyor."
 key_points:
   - "Alibaba'nın yapay zekâ hizmetleri geliri yüzde 53 arttı."

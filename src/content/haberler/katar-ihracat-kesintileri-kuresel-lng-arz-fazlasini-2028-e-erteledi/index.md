@@ -1,5 +1,5 @@
 ---
-title: "Katar'ın ihracat kesintileri küresel LNG arz fazlasını 2028'e erteledi"
+title: "Katar'ın İhracat Kesintileri Küresel LNG Arz Fazlasını 2028'e Erteledi"
 description: "İran savaşı ve Hürmüz Boğazı'ndaki güvenlik sorunları nedeniyle beklenen LNG bolluğu ötelendi. 2027 yılında piyasaların sıkışık kalması bekleniyor."
 date: 2026-12-23T21:00:00.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Rusya'dan LNG ithalatına yönelik yasak yürürlüğe girecek"
-tablo: {"baslik":"2027 LNG üretim Beklentileri","sutunlar":["Kaynak","Artış Miktarı (Milyon Ton)"],"satirlar":[["Küresel","66"],["ABD","13"]]}
+tablo: {"baslik":"2027 LNG Üretim Beklentileri","sutunlar":["Kaynak","Artış Miktarı (Milyon Ton)"],"satirlar":[["Küresel","66"],["ABD","13"]]}
 why_matters: "Küresel enerji piyasalarında arzın kısıtlı kalması, Avrupa ve Asya arasındaki rekabeti artırarak fiyatlar üzerinde baskı oluşturma potansiyeli taşıyor."
 key_points:
   - "Küresel LNG arz fazlasının 2028 yılına kadar ertelendiği öngörülüyor."
@@ -30,11 +30,11 @@ coverSitede: false
 
 İran savaşı ve Hürmüz Boğazı'ndaki devam eden güvenlik sorunları, küresel sıvılaştırılmış doğal gaz (LNG) piyasasında beklenen arz fazlasını en az 2028 yılına kadar öteledi. Bölgedeki çatışmalar, LNG tankerlerine yönelik tehditlerin artmasıyla birlikte sevkiyatları kısıtlıyor. Hürmüz Boğazı'ndan geçen LNG akışları, savaş öncesi seviyelerin yarısına kadar gerilemiş durumda.
 
-### Katar'ın ihracat kısıtlamaları
+### Katar'ın İhracat Kısıtlamaları
 KatarEnergy, İtalyan enerji şirketi Edison'a yaptığı bildirimde, mücbir sebep halini Mayıs 2027 başına kadar uzattığını duyurdu. Bu karar, Ocak ve Nisan 2027 dönemini kapsayan 13 sevkiyatı etkiliyor. Katar'ın ihracat kapasitesi, hem güvenlik durumu hem de hasar gören üretim tesislerinin onarım süreci nedeniyle kısıtlı kalmaya devam ediyor.
 
-### Avrupa'nın stok durumu ve yasaklar
+### Avrupa'nın Stok Durumu ve Yasaklar
 Avrupa, kış aylarına 2012'den bu yana en düşük doğal gaz stok seviyeleriyle girdi. Bahar aylarında stokların yüzde 20 seviyesine veya altına düşmesi bekleniyor; bu, son yılların en düşük seviyesi. Ayrıca 1 Ocak 2027 itibarıyla Rusya'dan LNG ithalatına getirilecek yasak, bölgenin gelecek yaz döneminde daha fazla LNG alımı yapmasını zorunlu kılıyor. Bu durum, Asya'dan gelecek taleple birleştiğinde, Avrupa ve Asya arasında spot LNG tedariki için rekabetin artabileceğine işaret ediyor.
 
-### Arz beklentileri ve analist görüşleri
+### Arz Beklentileri ve Analist Görüşleri
 Rystad Energy'nin 2027 yılına ilişkin temel senaryosuna göre, küresel LNG üretiminin yaklaşık 66 milyon ton artması bekleniyor. Bu artışta Katar'ın arzındaki toparlanmanın pay sahibi olması öngörülüyor. Ayrıca ABD'nin LNG üretiminin 13 milyon ton artışla yaklaşık 145 milyon tona ulaşması bekleniyor. Ancak Wood Mackenzie analistlerine göre, bu yeni arz kaynaklarına rağmen 2027 yılında bir arz fazlası yaşanması öngörülmüyor. Uzmanlar, piyasada bir arz fazlası oluşabilmesi için Hürmüz Boğazı'nın tamamen yeniden açılması ve üretim tesislerinde herhangi bir aksaklık yaşanmaması gerektiğini belirtiyor.

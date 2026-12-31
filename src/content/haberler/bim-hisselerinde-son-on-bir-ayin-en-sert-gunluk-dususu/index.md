@@ -1,5 +1,5 @@
 ---
-title: "BİM hisselerinde son on bir ayın en sert günlük düşüşü"
+title: "BİM Hisselerinde Son On Bir Ayın En Sert Günlük Düşüşü"
 description: "BİM hisseleri 16 Ekim 2026 tarihinde yüzde 5,1 oranında gerileyerek son on bir ayın en sert günlük düşüşünü kaydetti. Günlük kapanış fiyatı 381,00 TL oldu."
 date: 2026-10-15T21:00:00.000Z
 category: "borsa"
@@ -21,7 +21,7 @@ rakamlar:
 sirada:
   tarih: "16 Ekim 2026"
   olay: "Günlük piyasa kapanış verisi açıklandı"
-grafik: {"baslik":"BİM hisse senedi fiyat değişimleri","simge":"lira","birimEtiket":"TL","birim":25,"satirlar":[{"etiket":"16 Ekim 2026 Kapanışı","metin":"381,00","deger":381},{"etiket":"Önceki Kapanış","metin":"401,50","deger":401.5},{"etiket":"1 Yıl Önceki Kapanış","metin":"269,75","deger":269.75}]}
+grafik: {"baslik":"BİM Hisse Senedi Fiyat Değişimleri","simge":"lira","birimEtiket":"TL","birim":25,"satirlar":[{"etiket":"16 Ekim 2026 Kapanışı","metin":"381,00","deger":381},{"etiket":"Önceki Kapanış","metin":"401,50","deger":401.5},{"etiket":"1 Yıl Önceki Kapanış","metin":"269,75","deger":269.75}]}
 why_matters: "Bu veriler, BİM hisselerinin günlük ve dönemsel piyasa hareketleri ile geçmiş dönem fiyat seviyelerindeki değişimleri göstermektedir."
 key_points:
   - "16 Ekim 2026 kapanış fiyatı 381,00 TL oldu."

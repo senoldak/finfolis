@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'den küresel yapay zekâ anlaşması adımı"
+title: "İngiltere'den Küresel Yapay Zekâ Anlaşması Adımı"
 description: "İngiltere Başbakanı Andy Burnham, ülkenin G20 dönem başkanlığını küresel bir yapay zekâ anlaşması için kullanacağını açıkladı. Hükümet, yerli yapay zekâ altyapısı için milyarlarca sterlinlik fonlar duyurdu."
 date: 2026-11-17T16:27:03.000Z
 category: "piyasalar"

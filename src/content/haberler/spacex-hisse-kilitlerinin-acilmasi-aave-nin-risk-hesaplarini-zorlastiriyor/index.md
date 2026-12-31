@@ -1,5 +1,5 @@
 ---
-title: "SpaceX hisse kilitlerinin açılması Aave'nin risk hesaplarını zorlaştırıyor"
+title: "SpaceX Hisse Kilitlerinin Açılması Aave'nin Risk Hesaplarını Zorlaştırıyor"
 description: "SpaceX'in 194,3 milyar dolarlık hisse kilidi açılırken, Aave'nin tokenlaştırılmış hisse teminatı planları yeni risklerle karşılaşıyor. Risk danışmanı LlamaRisk, hisse senedi oynaklığı ve zincir üstü likidite nedeniyle teminat oranını yüzde 55 olarak öneriyor."
 date: 2026-10-21T09:50:35.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ odaklı satış girişimi Rox 1,3 milyar dolar değerlemeye ulaştı"
+title: "Yapay Zekâ Odaklı Satış Girişimi Rox 1,3 Milyar Dolar Değerlemeye Ulaştı"
 description: "Yapay zekâ odaklı satış girişimi Rox, B serisi yatırım turunda 100 milyon dolar topladı. Şirketin değerlemesi 1,3 milyar dolara ulaştı."
 date: 2026-11-11T12:56:42.000Z
 category: "ekonomi"

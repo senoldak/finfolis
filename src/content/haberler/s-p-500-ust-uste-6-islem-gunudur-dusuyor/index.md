@@ -1,5 +1,5 @@
 ---
-title: "S&P 500 üst üste 6 işlem günüdür düşüyor"
+title: "S&P 500 Üst Üste 6 İşlem Günüdür Düşüyor"
 description: "S&P 500, üst üste 6 işlem günü gerileyerek 7.175,83 puan seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 5,8 düşüş."
 date: 2026-11-18T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları petrol ve enflasyon etkisiyle geriledi"
+title: "Altın Fiyatları Petrol ve Enflasyon Etkisiyle Geriledi"
 description: "Yükselen petrol fiyatları ve kalıcı ABD enflasyonu, altının ons fiyatının 4.000 doların altına düşmesine yol açtı. Piyasalar, yıl sonundan önce bir Federal Rezerv faiz artışı ihtimalini fiyatlıyor."
 date: 2026-10-30T07:04:09.000Z
 category: "ekonomi"

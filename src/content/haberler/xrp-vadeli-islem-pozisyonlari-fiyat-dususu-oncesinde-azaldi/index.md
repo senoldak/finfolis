@@ -1,5 +1,5 @@
 ---
-title: "XRP vadeli işlem pozisyonları fiyat düşüşü öncesinde azaldı"
+title: "XRP Vadeli İşlem Pozisyonları Fiyat Düşüşü Öncesinde Azaldı"
 description: "XRP vadeli işlem piyasasında açık pozisyon miktarı, 3-4 Aralık tarihlerindeki fiyat düşüşünden önce 50,5 milyon token azaldı. Veriler, kaldıraçlı fonların pozisyonlarını daralttığını gösteriyor."
 date: 2026-12-08T03:50:48.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "11 Aralık 2026"
   olay: "CFTC'nin bir sonraki raporunun yayımlanması"
-tablo: {"baslik":"CME ve Coinbase vadeli işlem değişimleri","sutunlar":["Borsa","Kontrat Türü","Değişim Oranı"],"satirlar":[["CME","Standart","yüzde 14,3"],["Coinbase","Nano Aylık","yüzde 21,2"],["Coinbase","Nano Sürekli","yüzde 1,6"]]}
+tablo: {"baslik":"CME ve Coinbase Vadeli İşlem Değişimleri","sutunlar":["Borsa","Kontrat Türü","Değişim Oranı"],"satirlar":[["CME","Standart","yüzde 14,3"],["Coinbase","Nano Aylık","yüzde 21,2"],["Coinbase","Nano Sürekli","yüzde 1,6"]]}
 why_matters: "Bu veriler, piyasadaki kaldıraçlı fonların fiyat düşüşü öncesinde pozisyonlarını nasıl yeniden düzenlediğini ve piyasa riskine karşı aldıkları önlemleri göstermesi açısından önem taşıyor."
 key_points:
   - "XRP vadeli işlem piyasasında açık pozisyonlar 50,5 milyon token azaldı."

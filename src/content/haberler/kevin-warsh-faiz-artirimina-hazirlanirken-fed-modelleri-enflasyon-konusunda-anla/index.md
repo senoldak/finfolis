@@ -1,5 +1,5 @@
 ---
-title: "Kevin Warsh faiz artırımına hazırlanırken Fed modelleri enflasyon konusunda anlaşamıyor"
+title: "Kevin Warsh Faiz Artırımına Hazırlanırken Fed Modelleri Enflasyon Konusunda Anlaşamıyor"
 description: "Fed'in iki günlük toplantısının ardından açıklanacak faiz kararı beklenirken, enflasyonun arz mı yoksa talep kaynaklı olduğu konusunda fikir birliği bulunmuyor. Gösterge faiz aralığının yüzde 4 ila yüzde 4,25 seviyesine getirilmesi bekleniyor."
 date: 2026-12-08T20:19:38.000Z
 category: "ekonomi"

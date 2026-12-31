@@ -1,5 +1,5 @@
 ---
-title: "SEBI, yapay zekâ ve kuantum teknolojileri için hazırlık yapıyor"
+title: "SEBI, Yapay Zekâ ve Kuantum Teknolojileri İçin Hazırlık Yapıyor"
 description: "Hindistan Menkul Kıymetler ve Borsa Kurulu (SEBI), finansal piyasalardaki teknolojik gelişmelere uyum sağlamak amacıyla yeni stratejiler geliştiriyor. Kurul, piyasa katılımcılarının yeni uygulamaları test edebileceği bir yapay zekâ ortamı oluşturmayı planlıyor."
 date: 2026-12-04T14:58:59.000Z
 category: "piyasalar"

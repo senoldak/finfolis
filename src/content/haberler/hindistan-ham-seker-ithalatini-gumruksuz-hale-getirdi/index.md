@@ -1,5 +1,5 @@
 ---
-title: "Hindistan ham şeker ithalatını gümrüksüz hâle getirdi"
+title: "Hindistan Ham Şeker İthalatını Gümrüksüz Hâle Getirdi"
 description: "Hindistan hükümeti, üretimdeki düşüş nedeniyle ham şeker ithalatını Temmuz 2027 sonuna kadar geçerli olacak şekilde gümrük vergisinden muaf tutma kararı aldı."
 date: 2026-12-13T08:57:42.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "29 milyon ton"
   - etiket: "Rafine şeker gümrük vergisi"
     deger: "yüzde 100"
-tablo: {"baslik":"Eyaletlere göre şeker maliyet karşılaştırması (Kental/Rupi)","sutunlar":["Eyalet","İthal ve rafine maliyeti","Yerel fabrika çıkış fiyatı"],"satirlar":[["Maharashtra","4.900","5.000"],["Uttar Pradesh","5.100","5.400 - 5.500"]]}
+tablo: {"baslik":"Eyaletlere Göre Şeker Maliyet Karşılaştırması (Kental/Rupi)","sutunlar":["Eyalet","İthal ve rafine maliyeti","Yerel fabrika çıkış fiyatı"],"satirlar":[["Maharashtra","4.900","5.000"],["Uttar Pradesh","5.100","5.400 - 5.500"]]}
 why_matters: "Dünyanın en büyük şeker tüketicilerinden biri olan Hindistan'ın ithalata açılması, küresel şeker fiyatlarını ve arz dengesini doğrudan etkileme potansiyeli taşıyor."
 key_points:
   - "Ham şeker ithalatında gümrük vergisi 31 Temmuz 2027'ye kadar sıfırlandı."

@@ -1,5 +1,5 @@
 ---
-title: "Amerikan Merkez Bankası aralık ayı tutanaklarını açıkladı"
+title: "Amerikan Merkez Bankası Aralık Ayı Tutanaklarını Açıkladı"
 description: "Federal Açık Piyasa Komitesi 8-9 Aralık 2026 tarihlerindeki toplantısında gösterge faiz oranını yüzde 4 ila yüzde 4,25 aralığına yükseltmişti. Tutanaklar, yetkililerin 2027 yılında yeni faiz artırımlarının gerekebileceğini değerlendirdiğini gösterdi."
 date: 2026-12-31T01:49:31.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "ABD, İran'a yönelik deniz ablukasını ihlal eden gemiye müdahale etti"
+title: "ABD, İran'a Yönelik Deniz Ablukasını İhlal Eden Gemiye Müdahale Etti"
 description: "ABD ordusu, İran'a yönelik deniz ablukasını ihlal etmeye çalışan ticari bir gemiye hava saldırısı düzenledi. Olayda geminin kıç tarafı isabet alırken, bölgedeki gerilim devam ediyor."
 date: 2026-11-09T18:00:53.000Z
 category: "piyasalar"

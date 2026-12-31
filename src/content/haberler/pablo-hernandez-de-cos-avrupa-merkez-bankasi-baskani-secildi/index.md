@@ -1,5 +1,5 @@
 ---
-title: "Pablo Hernández de Cos Avrupa Merkez Bankası Başkanı seçildi"
+title: "Pablo Hernández de Cos Avrupa Merkez Bankası Başkanı Seçildi"
 description: "Avrupa Birliği liderleri, eski İspanya Merkez Bankası Başkanı Pablo Hernández de Cos'un bu göreve getirilmesini resmen onayladı. Hernández de Cos, Şubat 2027'de Christine Lagarde'dan görevi devralarak 8 yıl boyunca kuruma liderlik edecek."
 date: 2026-12-17T07:41:12.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "ABD ve Çin arasındaki tedarik zinciri bağımlılık oranları geriledi"
+title: "ABD ve Çin Arasındaki Tedarik Zinciri Bağımlılık Oranları Geriledi"
 description: "ABD ve Çin arasındaki tedarik zinciri bağımlılık oranları 2017 ile 2023 yılları arasında yüzde 5,6 ile yüzde 23,1 azaldı. Bu düşüş, doğrudan ticaret verilerindeki azalmanın gerisinde kaldı."
 date: 2026-12-21T11:41:54.108Z
 category: "ekonomi"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "yüzde 5,6 - 23,1"
   - etiket: "Analiz dönemi"
     deger: "2000 - 2023"
-grafik: {"baslik":"ABD-Çin bağımlılık oranlarındaki değişim aralığı","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Alt sınır","metin":"5,6","deger":5.6},{"etiket":"Üst sınır","metin":"23,1","deger":23.1}]}
+grafik: {"baslik":"ABD-Çin Bağımlılık Oranlarındaki Değişim Aralığı","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Alt sınır","metin":"5,6","deger":5.6},{"etiket":"Üst sınır","metin":"23,1","deger":23.1}]}
 why_matters: "Küresel tedarik zincirlerindeki gizli bağımlılıkların, doğrudan ticaret verilerinden farklı bir seyir izleyebileceğini göstermesi açısından önem taşıyor."
 key_points:
   - "Bağımlılık oranları 2017-2023 döneminde yüzde 5,6 ile yüzde 23,1 arasında düştü."
@@ -23,11 +23,11 @@ coverAlt: "ABD · ABD ve Çin arasındaki tedarik zinciri bağımlılık oranlar
 coverSitede: false
 ---
 
-### Yeni bir ölçüm yöntemi
+### Yeni Bir Ölçüm Yöntemi
 
 Kun Cai, Zhi Wang, Shang-Jin Wei ve Kunfu Zhu tarafından hazırlanan ve Aralık 2026'da yayımlanan çalışma, küresel tedarik zincirlerinde ülkeler arasındaki bağımlılığı ölçmek için yeni bir kavramsal çerçeve ve muhasebe yöntemi sunuyor. Araştırmacılar, bağımlılığı üretim ağının üç farklı noktasında tanımlıyor: yukarı yönlü üretim, aşağı yönlü pazarlar ve nihai tüketim. Bu yöntem, her bir bağımlılık türünü ticaretle ilgili veya mülkiyetle bağlantılı, doğrudan veya üçüncü ülkeler aracılığıyla gerçekleşen dört bileşene ayırarak inceliyor.
 
-### Ticaret ve mülkiyet bağlantıları
+### Ticaret ve Mülkiyet Bağlantıları
 
 ABD ve Çin arasındaki ekonomik ilişkileri 2000-2023 yılları arasındaki OECD AMNE-ICIO verileriyle analiz eden çalışma, tedarik zinciri bağımlılığının doğrudan ticaret verilerinden farklı bir seyir izlediğini gösteriyor. Araştırmaya göre, 2017 ile 2023 yılları arasında bağımlılık oranları yüzde 5,6 ile yüzde 23,1 arasında geriledi. Ancak bu düşüş, doğrudan ticaret paylarındaki azalmanın oldukça gerisinde kaldı. Bunun temel nedeni, üçüncü ülkeler üzerinden yürütülen ticaretin ve mülkiyet bağlantılı kanalların, incelenen altı farklı yön ve boyut çiftinin tamamında büyüme kaydetmesi olarak belirtiliyor.
 

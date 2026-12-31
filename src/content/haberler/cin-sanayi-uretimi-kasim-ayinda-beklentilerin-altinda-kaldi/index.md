@@ -1,5 +1,5 @@
 ---
-title: "Çin sanayi üretimi kasım ayında beklentilerin altında kaldı"
+title: "Çin Sanayi Üretimi Kasım Ayında Beklentilerin Altında Kaldı"
 description: "Çin'de sanayi üretimi kasım ayında yıllık bazda yüzde 4,6 artış gösterdi. Perakende satışlar ise aynı dönemde yüzde 0,5 büyüdü."
 date: 2026-12-15T18:00:39.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 8,9"
   - etiket: "Sanayi üretimi (11 ay)"
     deger: "yüzde 5,2"
-grafik: {"baslik":"Kasım ayı verileri ve beklentiler","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Sanayi üretimi (Gerçekleşen)","metin":"4,6","deger":4.6},{"etiket":"Sanayi üretimi (Beklenti)","metin":"5,0","deger":5},{"etiket":"Perakende satışlar (Gerçekleşen)","metin":"0,5","deger":0.5},{"etiket":"Perakende satışlar (Beklenti)","metin":"0,8","deger":0.8}]}
+grafik: {"baslik":"Kasım Ayı Verileri ve Beklentiler","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Sanayi üretimi (Gerçekleşen)","metin":"4,6","deger":4.6},{"etiket":"Sanayi üretimi (Beklenti)","metin":"5,0","deger":5},{"etiket":"Perakende satışlar (Gerçekleşen)","metin":"0,5","deger":0.5},{"etiket":"Perakende satışlar (Beklenti)","metin":"0,8","deger":0.8}]}
 why_matters: "Dünyanın en büyük ikinci ekonomisi olan Çin'deki iç talep zayıflığı ve sanayi üretimindeki yavaşlama, küresel ekonomik görünüm açısından yakından takip ediliyor."
 key_points:
   - "Sanayi üretimi kasım ayında yıllık yüzde 4,6 arttı."

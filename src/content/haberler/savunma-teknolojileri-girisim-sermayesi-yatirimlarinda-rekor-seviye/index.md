@@ -1,5 +1,5 @@
 ---
-title: "Savunma teknolojileri girişim sermayesi yatırımlarında rekor seviye"
+title: "Savunma Teknolojileri Girişim Sermayesi Yatırımlarında Rekor Seviye"
 description: "Savunma teknolojileri alanındaki girişim sermayesi yatırımları, 2026 yılının üçüncü çeyreğinde 37,9 milyar dolara ulaşarak rekor kırdı. Uzmanlar, sektördeki hızlı sermaye girişinin 2021 yılındaki piyasa hareketlerini anımsattığına dikkat çekiyor."
 date: 2026-11-21T14:17:33.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "269"
   - etiket: "Çeyreklik artış"
     deger: "yüzde 117,5"
-grafik: {"baslik":"Savunma teknolojileri girişim sermayesi yatırımları (3. Çeyrek 2026)","simge":"banka","birimEtiket":"milyar dolar","birim":20,"satirlar":[{"etiket":"Yatırım miktarı","metin":"37,9","deger":37.9},{"etiket":"Anlaşma sayısı","metin":"269","deger":269}]}
+grafik: {"baslik":"Savunma Teknolojileri Girişim Sermayesi Yatırımları (3. Çeyrek 2026)","simge":"banka","birimEtiket":"milyar dolar","birim":20,"satirlar":[{"etiket":"Yatırım miktarı","metin":"37,9","deger":37.9},{"etiket":"Anlaşma sayısı","metin":"269","deger":269}]}
 why_matters: "Savunma teknolojilerine yönelik sermaye akışındaki bu rekor artış, uzmanlar tarafından piyasada bir balon oluşma riski ve yatırımcıların sektördeki uzmanlık eksikliği bağlamında değerlendiriliyor."
 key_points:
   - "Savunma teknolojileri yatırımları 37,9 milyar dolara ulaştı"

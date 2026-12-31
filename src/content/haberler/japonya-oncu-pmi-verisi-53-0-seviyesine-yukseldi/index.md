@@ -1,5 +1,5 @@
 ---
-title: "Japonya'da öncü PMI verisi 53,0 seviyesine yükseldi"
+title: "Japonya'da Öncü PMI Verisi 53,0 Seviyesine Yükseldi"
 description: "Japonya'nın özel sektör büyümesi Aralık ayında son dört ayın en yüksek seviyesine ulaştı. Buna karşın şirketlerin gelecek yıla dair güveni, Ağustos 2020'den bu yana en düşük noktaya geriledi."
 date: 2026-12-16T00:36:46.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "4 Ocak 2027"
   olay: "İmalat ve hizmet sektörü için nihai PMI verileri açıklanacak"
-tablo: {"baslik":"Sektörel PMI verileri karşılaştırması","sutunlar":["Sektör","Kasım","Aralık"],"satirlar":[["İmalat","53,6","54,8"],["Hizmet","50,9","52,7"]]}
+tablo: {"baslik":"Sektörel PMI Verileri Karşılaştırması","sutunlar":["Sektör","Kasım","Aralık"],"satirlar":[["İmalat","53,6","54,8"],["Hizmet","50,9","52,7"]]}
 why_matters: "Açıklanan PMI verileri, Japonya ekonomisindeki büyümenin sürdüğünü gösterirken, artan maliyetler ve azalan güvenin hane halkı harcamaları ve gelecekteki faiz adımları üzerinde belirleyici olması bekleniyor."
 key_points:
   - "Öncü bileşik çıktı endeksi Aralık ayında 53,0 seviyesine yükseldi."

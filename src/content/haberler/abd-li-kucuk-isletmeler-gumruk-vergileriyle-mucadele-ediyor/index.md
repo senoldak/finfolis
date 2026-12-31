@@ -1,5 +1,5 @@
 ---
-title: "ABD'li küçük işletmeler gümrük vergileriyle mücadele ediyor"
+title: "ABD'li Küçük İşletmeler Gümrük Vergileriyle Mücadele Ediyor"
 description: "ABD'de tatil sezonunda ithal ürünlere bağımlı küçük işletmeler, gümrük vergilerinin maliyetleri üzerindeki etkisini hissediyor. Vergi Politikası Merkezi verilerine göre, ülkedeki ortalama ithalat gümrük vergisi oranı yüzde 9,8'e ulaştı."
 date: 2026-12-05T12:00:26.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Yeni gümrük vergilerinin yürürlüğe girmesi planlanıyor."
-tablo: {"baslik":"Gümrük vergisi oranlarındaki değişim","sutunlar":["Dönem","Ortalama Gümrük Vergisi"],"satirlar":[["Ocak 2025","yüzde 2,1"],["Güncel","yüzde 9,8"]]}
-grafik: {"baslik":"Bazı gümrük vergisi oranlarındaki değişim","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Ortalama ithalat vergisi (Ocak 2025)","metin":"2,1","deger":2.1},{"etiket":"Ortalama ithalat vergisi (Güncel)","metin":"9,8","deger":9.8},{"etiket":"Müzik aletleri vergisi (2024)","metin":"3,3","deger":3.3},{"etiket":"Müzik aletleri vergisi (Güncel)","metin":"13,2","deger":13.2}]}
+tablo: {"baslik":"Gümrük Vergisi Oranlarındaki Değişim","sutunlar":["Dönem","Ortalama Gümrük Vergisi"],"satirlar":[["Ocak 2025","yüzde 2,1"],["Güncel","yüzde 9,8"]]}
+grafik: {"baslik":"Bazı Gümrük Vergisi Oranlarındaki Değişim","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Ortalama ithalat vergisi (Ocak 2025)","metin":"2,1","deger":2.1},{"etiket":"Ortalama ithalat vergisi (Güncel)","metin":"9,8","deger":9.8},{"etiket":"Müzik aletleri vergisi (2024)","metin":"3,3","deger":3.3},{"etiket":"Müzik aletleri vergisi (Güncel)","metin":"13,2","deger":13.2}]}
 why_matters: "Gümrük vergilerindeki artış, küçük işletmelerin maliyetlerini etkilerken, tüketicilerin harcama kapasitesi ve ürün fiyatları üzerinde değişimlere yol açıyor."
 key_points:
   - "Ortalama ithalat gümrük vergisi yüzde 9,8'e yükseldi."

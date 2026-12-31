@@ -1,5 +1,5 @@
 ---
-title: "Türkiye'de tarımsal üretim 2026 yılında artış gösterdi"
+title: "Türkiye'de Tarımsal Üretim 2026 Yılında Artış Gösterdi"
 description: "Türkiye'de meyve ve tahıl üretimi 2026 yılında arttı. Ancak artan girdi maliyetleri ve olumsuz hava koşulları üreticilerin kazancını baskıladı."
 date: 2026-12-29T07:57:07.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Tarımsal sigorta kapsamının genişletilmesi ve don olaylarına karşı sigortalanan ürün sayısının artırılması."
-tablo: {"baslik":"Seçili tarım ürünlerinde 2026 üretim değişimi","sutunlar":["Ürün","Değişim (yüzde)"],"satirlar":[["Buğday","+37,9"],["Arpa","+66,7"],["Mısır","-4,4"],["Patates","-5,5"],["Sebze","-0,3"]]}
-grafik: {"baslik":"Bazı tarım ürünlerinde 2026 üretim miktarları","simge":"sepet","birimEtiket":"milyon ton","birim":2,"satirlar":[{"etiket":"Meyve, içecek ve baharat","metin":"32","deger":32},{"etiket":"Buğday","metin":"24,8","deger":24.8},{"etiket":"Arpa","metin":"10","deger":10},{"etiket":"Mısır","metin":"8,1","deger":8.1},{"etiket":"Patates","metin":"6,1","deger":6.1}]}
+tablo: {"baslik":"Seçili Tarım Ürünlerinde 2026 Üretim Değişimi","sutunlar":["Ürün","Değişim (yüzde)"],"satirlar":[["Buğday","+37,9"],["Arpa","+66,7"],["Mısır","-4,4"],["Patates","-5,5"],["Sebze","-0,3"]]}
+grafik: {"baslik":"Bazı Tarım Ürünlerinde 2026 Üretim Miktarları","simge":"sepet","birimEtiket":"milyon ton","birim":2,"satirlar":[{"etiket":"Meyve, içecek ve baharat","metin":"32","deger":32},{"etiket":"Buğday","metin":"24,8","deger":24.8},{"etiket":"Arpa","metin":"10","deger":10},{"etiket":"Mısır","metin":"8,1","deger":8.1},{"etiket":"Patates","metin":"6,1","deger":6.1}]}
 why_matters: "Tarımsal üretimdeki değişimlerin çiftçi gelirleri ve tüketici fiyatları üzerindeki etkisi, gıda ekonomisi açısından takip ediliyor."
 key_points:
   - "Meyve, içecek ve baharat bitkileri üretimi yüzde 62,9 artışla 32 milyon tona ulaştı."

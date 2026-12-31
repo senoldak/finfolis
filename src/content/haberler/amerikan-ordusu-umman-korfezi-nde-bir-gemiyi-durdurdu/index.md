@@ -1,5 +1,5 @@
 ---
-title: "Amerikan ordusu Umman Körfezi'nde bir gemiyi durdurdu"
+title: "Amerikan Ordusu Umman Körfezi'nde Bir Gemiyi Durdurdu"
 description: "Amerika Birleşik Devletleri ordusu, İran limanları ablukasını ihlal ettiği gerekçesiyle Umman Körfezi'nde bir gemiye ateş açarak geminin hareket kabiliyetini durdurdu."
 date: 2026-11-29T18:00:58.000Z
 category: "piyasalar"

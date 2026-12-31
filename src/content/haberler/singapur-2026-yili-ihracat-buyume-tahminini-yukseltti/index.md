@@ -1,5 +1,5 @@
 ---
-title: "Singapur 2026 yılı ihracat büyüme tahminini yükseltti"
+title: "Singapur 2026 Yılı İhracat Büyüme Tahminini Yükseltti"
 description: "Singapur, yapay zekâ talebinin etkisiyle 2026 yılı ihracat büyüme tahminini yüzde 30 ila yüzde 32 aralığına çıkardı. Ülke ekonomisinin 2026'da yüzde 6 dolayında büyümesi bekleniyor."
 date: 2026-11-24T02:32:17.000Z
 category: "ekonomi"

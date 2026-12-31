@@ -1,5 +1,5 @@
 ---
-title: "Cvs health eczane zincirini sağlık sigortasından ayırıyor"
+title: "Cvs Health Eczane Zincirini Sağlık Sigortasından Ayırıyor"
 description: "CVS Health, eczane zincirini sağlık sigortası ve yan haklar işinden ayırma kararı aldı. Şirket, geçen yıl 400 milyar doların üzerinde gelir elde etmişti."
 date: 2026-11-04T15:20:24.000Z
 category: "ekonomi"

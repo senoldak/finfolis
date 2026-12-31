@@ -1,5 +1,5 @@
 ---
-title: "Rus rafinerileri kapasitelerinin yarısıyla çalışıyor"
+title: "Rus Rafinerileri Kapasitelerinin Yarısıyla Çalışıyor"
 description: "Ukrayna'nın düzenlediği drone saldırıları nedeniyle yaklaşık 10 büyük tesis üretime ara verirken, aralık ayının ilk yarısında günlük işleme miktarı 3,3 milyon varil oldu."
 date: 2026-12-17T20:00:00.000Z
 category: "piyasalar"

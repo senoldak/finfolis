@@ -1,5 +1,5 @@
 ---
-title: "Fed yöneticisi Waller'dan elli baz puanlık faiz artışı çağrısı"
+title: "Fed Yöneticisi Waller'dan Elli Baz Puanlık Faiz Artışı Çağrısı"
 description: "Federal Reserve Yöneticisi Christopher Waller, kalıcı enflasyon nedeniyle Aralık ayında 50 baz puanlık bir faiz artışının gerekebileceğini belirtti. Waller ayrıca tokenileştirilmiş finansın geleneksel bankalara hâlâ ihtiyaç duyduğunu vurguladı."
 date: 2026-11-18T18:16:02.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "8 Aralık 2026"
   olay: "Federal Reserve toplantısı"
-grafik: {"baslik":"Aralık ayı faiz artışı beklentisi","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"25 baz puan","metin":"95","deger":95},{"etiket":"50 baz puan","metin":"5","deger":5}]}
+grafik: {"baslik":"Aralık Ayı Faiz Artışı Beklentisi","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"25 baz puan","metin":"95","deger":95},{"etiket":"50 baz puan","metin":"5","deger":5}]}
 why_matters: "Fed'in enflasyonla mücadele stratejisi, borçlanma maliyetlerini doğrudan etkileyerek hem geleneksel piyasalar hem de dijital varlıklar üzerinde belirleyici bir rol oynuyor."
 key_points:
   - "Waller, Aralık ayı için 50 baz puanlık faiz artışı çağrısında bulundu."
@@ -30,15 +30,15 @@ coverAlt: "Küresel · Fed yöneticisi Waller'dan elli baz puanlık faiz artış
 coverSitede: false
 ---
 
-### Faiz artışında daha agresif bir yol haritası
+### Faiz Artışında Daha Agresif Bir Yol Haritası
 
 Federal Reserve Yöneticisi Christopher Waller, merkez bankasının faiz artışlarında daha kararlı bir tutum sergilemesi gerektiğini savundu. Waller, 8-9 Aralık 2026 tarihlerinde gerçekleştirilecek toplantıda 50 baz puanlık bir faiz artışına gidilmesinin veya ocak ayında yeni bir artış yapılacağının net bir şekilde duyurulmasının gerekli olabileceğini belirtti. Waller, bu yaklaşımın, işletmelerin ve tüketicilerin yüzde 3 civarındaki enflasyonu normal kabul etmelerini önlemek adına kritik olduğunu ifade etti.
 
-### Enflasyon verileri baskıyı artırıyor
+### Enflasyon Verileri Baskıyı Artırıyor
 
 Waller'ın bu değerlendirmeleri, çekirdek tüketici fiyat endeksinin (CPI) üst üste üç ay boyunca yüzde 0,3 oranında artış göstermesiyle şekillendi. Bu artış hızı, yıllık bazda yaklaşık yüzde 3,5'lik bir enflasyona işaret ediyor ve merkez bankasının yüzde 2'lik hedefinin üzerinde kalmaya devam ediyor. Ekim ayında manşet tüketici fiyatları yüzde 0,4, çekirdek enflasyon ise yüzde 0,3 oranında yükselerek ekonomistlerin beklentilerini aştı. Önerilen 50 baz puanlık artış, mevcut yüzde 3,75 ile yüzde 4 aralığındaki gösterge faiz oranını yüzde 4,25 ile yüzde 4,50 aralığına taşıyacak.
 
-### Piyasa beklentileri ve finansal teknoloji
+### Piyasa Beklentileri ve Finansal Teknoloji
 
 Piyasa beklentileri ise Waller'ın öngörüsünden farklı bir yönde seyrediyor. Çarşamba günü açıklanan vadeli işlem verileri, piyasanın aralık ayında 25 baz puanlık bir artışa yüzde 95 ihtimal verdiğini, 50 baz puanlık bir artış beklentisinin ise yaklaşık yüzde 5 seviyesinde kaldığını gösterdi. Waller, enflasyon beklentilerinin zarar görmemesi için zamanlama ve iletişimin önemine vurgu yaparak, merkez bankasının kredibilitesini korumak için daha agresif adımların gerekebileceğini savundu.
 

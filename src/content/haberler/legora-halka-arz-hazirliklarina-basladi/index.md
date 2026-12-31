@@ -1,5 +1,5 @@
 ---
-title: "Legora halka arz hazırlıklarına başladı"
+title: "Legora Halka Arz Hazırlıklarına Başladı"
 description: "Hukuk alanında yapay zekâ çözümleri sunan ve 8,8 milyar dolar değerlemeye ulaşan Legora, halka arz için hazırlık sürecine girdi. Şirket, bu doğrultuda New York merkezli bir hukuk yöneticisi arayışını sürdürüyor."
 date: 2026-12-09T16:16:11.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "200 milyon dolar"
   - etiket: "Halka arz olasılığı"
     deger: "Yüzde 90"
-tablo: {"baslik":"Legora temel finansal verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Değerleme","8,8 milyar dolar"],["Toplam yatırım","1,42 milyar dolar"],["Yıllık düzenli gelir","200 milyon doların üzeri"],["Halka arz olasılığı","Yüzde 90"]]}
+tablo: {"baslik":"Legora Temel Finansal Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Değerleme","8,8 milyar dolar"],["Toplam yatırım","1,42 milyar dolar"],["Yıllık düzenli gelir","200 milyon doların üzeri"],["Halka arz olasılığı","Yüzde 90"]]}
 why_matters: "Hukuk teknolojileri alanında faaliyet gösteren bir girişimin halka arz hazırlığı, sektördeki yapay zekâ entegrasyonunun finansal piyasalardaki karşılığını göstermesi açısından önem taşıyor."
 key_points:
   - "8,8 milyar dolar değerleme"

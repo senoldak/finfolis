@@ -1,5 +1,5 @@
 ---
-title: "Trump yönetimi destekli şirketlerin hisseleri karışık seyrediyor"
+title: "Trump Yönetimi Destekli Şirketlerin Hisseleri Karışık Seyrediyor"
 description: "ABD yönetimi, geleneksel finansman araçlarından uzaklaşarak 49 anlaşmayla 30,7 milyar dolarlık öz sermaye yatırımı duyurdu. Bu hamle yarı iletken, kritik mineraller ve kuantum bilişim sektörlerinde farklı sonuçlar doğurdu."
 date: 2026-12-30T03:00:00.000Z
 category: "ekonomi"

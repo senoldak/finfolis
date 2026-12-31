@@ -1,5 +1,5 @@
 ---
-title: "Hermes üçüncü çeyrek büyümesi yavaşladı"
+title: "Hermes Üçüncü Çeyrek Büyümesi Yavaşladı"
 description: "Birkin çanta üreticisi Hermes'in üçüncü çeyrek gelirleri analistlerin beklentisinin altında kaldı. Hazır giyim satışları yıllar sonra ilk kez geriledi."
 date: 2026-10-22T07:39:37.000Z
 category: "ekonomi"

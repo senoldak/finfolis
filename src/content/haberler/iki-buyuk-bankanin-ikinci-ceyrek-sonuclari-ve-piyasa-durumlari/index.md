@@ -1,5 +1,5 @@
 ---
-title: "İki büyük bankanın ikinci çeyrek sonuçları ve piyasa durumları"
+title: "İki Büyük Bankanın İkinci Çeyrek Sonuçları ve Piyasa Durumları"
 description: "ICICI Bank ve HDFC Bank'ın ikinci çeyrek bilançoları ve piyasa performansları açıklandı. ICICI Bank büyümede öne çıktı."
 date: 2026-10-19T06:56:19.000Z
 category: "piyasalar"

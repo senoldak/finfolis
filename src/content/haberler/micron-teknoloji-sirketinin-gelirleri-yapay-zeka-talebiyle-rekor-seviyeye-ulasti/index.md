@@ -1,5 +1,5 @@
 ---
-title: "Micron teknoloji şirketinin gelirleri yapay zekâ talebiyle rekor seviyeye ulaştı"
+title: "Micron Teknoloji Şirketinin Gelirleri Yapay Zekâ Talebiyle Rekor Seviyeye Ulaştı"
 description: "Micron Technology, 2026 mali yılının dördüncü çeyreğinde gelirini bir önceki yılın aynı dönemine göre yüzde 379 artırarak 54,23 milyar dolara çıkardı. Şirketin DRAM geliri ise ilk kez 100 milyar dolar sınırını aştı."
 date: 2026-11-13T12:23:31.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 87"
   - etiket: "Hisse başına kazanç"
     deger: "33,42 dolar"
-tablo: {"baslik":"Micron finansal göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Dördüncü çeyrek geliri","54,23 milyar dolar"],["Yıllık toplam gelir","133,19 milyar dolar"],["Brüt kâr marjı","yüzde 87"],["Faaliyet kâr marjı","yüzde 80"]]}
+tablo: {"baslik":"Micron Finansal Göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Dördüncü çeyrek geliri","54,23 milyar dolar"],["Yıllık toplam gelir","133,19 milyar dolar"],["Brüt kâr marjı","yüzde 87"],["Faaliyet kâr marjı","yüzde 80"]]}
 why_matters: "Micron'un sonuçları, yapay zekâ altyapısına yönelik donanım talebinin çip üreticilerinin gelirlerini nasıl dönüştürdüğünü ve sektördeki döngüsel hareketleri nasıl etkilediğini göstermesi açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Küresel · Micron teknoloji şirketinin gelirleri yapay zekâ talebiyle rekor seviyeye ulaştı"

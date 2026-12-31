@@ -1,5 +1,5 @@
 ---
-title: "ABD spot Bitcoin borsa yatırım fonlarına üç günde 809 milyon dolar girdi"
+title: "ABD Spot Bitcoin Borsa Yatırım Fonlarına Üç Günde 809 Milyon Dolar Girdi"
 description: "ABD spot Bitcoin borsa yatırım fonları, 7-9 Aralık döneminde toplam 809 milyon dolarlık net giriş kaydetti. Bu tutar, ayın ilk dört gününde gerçekleşen çıkışların yüzde 59'unu karşıladı."
 date: 2026-12-10T18:55:00.000Z
 category: "kripto"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "566 milyon dolar"
   - etiket: "Fidelity'nin payı"
     deger: "yüzde 95"
-tablo: {"baslik":"Fonların üç günlük net girişi (7-9 Aralık)","sutunlar":["Fon","Net Giriş (Milyon Dolar)"],"satirlar":[["Fidelity (FBTC)","769"],["BlackRock (IBIT)","77"],["Diğer Fonlar","-37"]]}
+tablo: {"baslik":"Fonların Üç Günlük Net Girişi (7-9 Aralık)","sutunlar":["Fon","Net Giriş (Milyon Dolar)"],"satirlar":[["Fidelity (FBTC)","769"],["BlackRock (IBIT)","77"],["Diğer Fonlar","-37"]]}
 why_matters: "Bu veriler, kurumsal yatırımcıların Bitcoin ETF'lerine olan ilgisinin ve piyasadaki sermaye hareketlerinin yönünü göstermesi açısından önem taşıyor."
 key_points:
   - "7-9 Aralık döneminde toplam 809 milyon dolar net giriş gerçekleşti."
@@ -25,18 +25,18 @@ coverAlt: "Küresel · ABD spot Bitcoin borsa yatırım fonlarına üç günde 8
 coverSitede: false
 ---
 
-### Üç günlük toparlanma süreci
+### Üç Günlük Toparlanma Süreci
 
 ABD'de işlem gören spot Bitcoin borsa yatırım fonları (ETF), 7 Aralık ile 9 Aralık tarihleri arasında üst üste üç gün süren net girişlerle hareketli bir dönem geçirdi. Bu üç günlük süreçte fonlara toplam 809 milyon dolar tutarında sermaye girişi gerçekleşti. Yalnızca 9 Aralık günü kaydedilen net giriş miktarı ise 177 milyon dolar oldu. Bu toparlanma, Aralık ayının başında piyasalarda gözlenen satış baskısının ardından geldi.
 
-### Fidelity ve BlackRock'ın performansı
+### Fidelity ve BlackRock'ın Performansı
 
 Söz konusu girişlere Fidelity'nin Wise Origin Bitcoin Fonu (FBTC) öncülük etti. Fidelity, üç günlük süreçte 769 milyon dolarlık girişle toplam net girişin yaklaşık yüzde 95'ini tek başına karşıladı. BlackRock'ın iShares Bitcoin Trust (IBIT) fonu ise aynı üç günlük dönemde 197 milyon dolarlık giriş kaydetti; ancak 7 Aralık'taki 120 milyon dolarlık çıkışın ardından, üç günlük net girişi 77 milyon dolar seviyesinde gerçekleşti. Fidelity ve BlackRock dışındaki diğer on fon ise bu süreçte toplam 37 milyon dolarlık net çıkış yaşadı.
 
-### Aralık ayı genel görünümü
+### Aralık Ayı Genel Görünümü
 
 Son üç gündeki 809 milyon dolarlık giriş, ayın başında yaşanan kayıpların bir kısmını telafi etti. 1 Aralık ile 4 Aralık tarihleri arasında fonlardan toplam 1.376 milyon dolarlık net çıkış gerçekleşmişti. Bu üç günlük toparlanma, söz konusu çıkışların yüzde 59'unun geri kazanılmasını sağladı. Buna rağmen, 9 Aralık itibarıyla Aralık ayının genelindeki net çıkış miktarı 566 milyon dolar seviyesinde bulunuyor.
 
-### Kurumsal veriler
+### Kurumsal Veriler
 
 Aralık ayının başından 9 Aralık tarihine kadar olan süreçte Fidelity, 569 milyon dolarlık net girişle grubu lider olarak tamamladı. Aynı dönemde BlackRock ise 1.049 milyon dolar ile ayın en büyük net çıkışını kaydeden kurum oldu.

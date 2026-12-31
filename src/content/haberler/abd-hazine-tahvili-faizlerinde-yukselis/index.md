@@ -1,5 +1,5 @@
 ---
-title: "ABD Hazine tahvili faizlerinde yükseliş"
+title: "ABD Hazine Tahvili Faizlerinde Yükseliş"
 description: "ABD Hazine tahvili ihalelerinde talebin beklentinin altında kalması, borçlanma maliyetlerinde artışa yol açtı. Gösterge niteliğindeki 10 yıllık tahvilin faizi yüzde 5,04 seviyesine çıktı."
 date: 2026-12-28T20:05:57.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 5,445"
   - etiket: "Toplam ihale hacmi"
     deger: "140 milyar dolar"
-tablo: {"baslik":"Tahvil faiz oranları","sutunlar":["Tahvil Türü","Faiz Oranı"],"satirlar":[["10 Yıllık","yüzde 5,04"],["2 Yıllık","yüzde 4,867"],["30 Yıllık","yüzde 5,445"]]}
+tablo: {"baslik":"Tahvil Faiz Oranları","sutunlar":["Tahvil Türü","Faiz Oranı"],"satirlar":[["10 Yıllık","yüzde 5,04"],["2 Yıllık","yüzde 4,867"],["30 Yıllık","yüzde 5,445"]]}
 why_matters: "ABD Hazine tahvili faizlerindeki değişimler, küresel borçlanma maliyetleri üzerinde belirleyici bir etkiye sahip olup piyasalardaki risk iştahını ve borç arzına yönelik beklentileri yansıtmaktadır."
 key_points:
   - "Gösterge niteliğindeki 10 yıllık tahvilin faizi yüzde 5,04 seviyesine yükseldi."

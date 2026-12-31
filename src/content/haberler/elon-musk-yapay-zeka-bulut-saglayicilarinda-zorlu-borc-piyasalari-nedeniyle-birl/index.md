@@ -1,5 +1,5 @@
 ---
-title: "Elon Musk yapay zeka bulut sağlayıcılarında zorlu borç piyasaları nedeniyle birleşmeler bekliyor"
+title: "Elon Musk Yapay Zeka Bulut Sağlayıcılarında Zorlu Borç Piyasaları Nedeniyle Birleşmeler Bekliyor"
 description: "Elon Musk, borç piyasalarındaki sıkı koşulların yapay zeka bulut sağlayıcılarının birçoğunu zorlayacağını belirtti. En büyük beş halka açık sağlayıcının toplam borcu 61 milyar dolara ulaştı."
 date: 2026-10-25T19:36:43.000Z
 category: "borsa"

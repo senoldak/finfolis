@@ -1,5 +1,5 @@
 ---
-title: "Morgan Stanley veri merkezi finansmanı tahminini açıkladı"
+title: "Morgan Stanley Veri Merkezi Finansmanı Tahminini Açıkladı"
 description: "Yatırım bankası, 2026 ile 2028 yılları arasında veri merkezi finansmanının yarısından fazlasının borçla sağlanabileceğini öngörüyor."
 date: 2026-12-17T06:00:01.000Z
 category: "piyasalar"

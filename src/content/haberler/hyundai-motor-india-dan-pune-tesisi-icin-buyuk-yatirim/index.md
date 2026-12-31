@@ -1,5 +1,5 @@
 ---
-title: "Hyundai Motor India'dan Pune tesisi için büyük yatırım"
+title: "Hyundai Motor India'dan Pune Tesisi İçin Büyük Yatırım"
 description: "Hyundai Motor India, Pune'deki fabrikasının kapasitesini artırmak için 1,16 milyar dolar yatırım yapacağını açıkladı. Şirket, bu hamleyle yıllık üretim kapasitesini 2030 yılına kadar yaklaşık yüzde 90 artırmayı hedefliyor."
 date: 2026-10-14T12:28:02.000Z
 category: "ekonomi"

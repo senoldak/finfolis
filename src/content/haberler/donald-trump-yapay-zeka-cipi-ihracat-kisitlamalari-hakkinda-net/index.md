@@ -1,5 +1,5 @@
 ---
-title: "Donald Trump yapay zekâ çipi ihracat kısıtlamaları hakkında net konuşmadı"
+title: "Donald Trump Yapay Zekâ Çipi İhracat Kısıtlamaları Hakkında Net Konuşmadı"
 description: "Amerika Birleşik Devletleri Başkanı Donald Trump, Kongre'den geçen çip ihracat kısıtlaması yasasını imzalayıp imzalamayacağı konusunda net bir açıklama yapmadı. Açıklamanın ardından Asya borsaları ve ABD vadeli endeksleri yükseldi."
 date: 2026-12-23T01:57:00.000Z
 category: "piyasalar"

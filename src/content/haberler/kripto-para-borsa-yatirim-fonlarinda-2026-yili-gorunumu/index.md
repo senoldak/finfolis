@@ -1,5 +1,5 @@
 ---
-title: "Kripto para borsa yatırım fonlarında 2026 yılı görünümü"
+title: "Kripto Para Borsa Yatırım Fonlarında 2026 Yılı Görünümü"
 description: "ABD'de işlem gören Bitcoin ve Ether borsa yatırım fonları, 2026 yılını 9,3 milyar doları aşan net çıkışla tamamlıyor. Sektör genelinde ise yatırımcıların büyük kısmının pozisyonlarını koruduğu gözlemleniyor."
 date: 2026-12-17T13:13:17.000Z
 category: "kripto"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Niche kripto yatırım ürünlerinde daha fazla konsolidasyon bekleniyor."
-tablo: {"baslik":"2026 yılı kripto fon hareketleri","sutunlar":["Fon Türü","Net Giriş/Çıkış (Milyar $)"],"satirlar":[["Bitcoin","-7,5"],["Ether","-1,85"],["Altcoin","+2,5"],["Avrupa Kripto","+1,5"]]}
-grafik: {"baslik":"Altcoin borsa yatırım fonlarına giren net sermaye","simge":"sepet","birimEtiket":"milyon dolar","birim":50,"satirlar":[{"etiket":"Solana","metin":"625","deger":625},{"etiket":"XRP","metin":"585","deger":585},{"etiket":"Hyperliquid","metin":"270","deger":270}]}
+tablo: {"baslik":"2026 Yılı Kripto Fon Hareketleri","sutunlar":["Fon Türü","Net Giriş/Çıkış (Milyar $)"],"satirlar":[["Bitcoin","-7,5"],["Ether","-1,85"],["Altcoin","+2,5"],["Avrupa Kripto","+1,5"]]}
+grafik: {"baslik":"Altcoin Borsa Yatırım Fonlarına Giren Net Sermaye","simge":"sepet","birimEtiket":"milyon dolar","birim":50,"satirlar":[{"etiket":"Solana","metin":"625","deger":625},{"etiket":"XRP","metin":"585","deger":585},{"etiket":"Hyperliquid","metin":"270","deger":270}]}
 why_matters: "Kripto ETF'lerinin yaşadığı bu çıkışlar, yatırımcı iştahının ve piyasa dinamiklerinin değiştiğini gösterirken, altın fonlarının geçmiş tecrübesi sektörün uzun vadeli toparlanma sürecine dair ipuçları sunuyor."
 key_points:
   - "Bitcoin ve Ether fonlarından 9,3 milyar dolar net çıkış gerçekleşti."

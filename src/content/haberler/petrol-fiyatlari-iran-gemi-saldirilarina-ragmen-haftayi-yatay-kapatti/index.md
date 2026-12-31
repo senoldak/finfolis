@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları İran'daki gemi saldırılarına rağmen haftayı yatay kapattı"
+title: "Petrol Fiyatları İran'daki Gemi Saldırılarına Rağmen Haftayı Yatay Kapattı"
 description: "ABD Başkanı Donald Trump'ın İran'a yönelik yakın vadeli askeri müdahale planlarını dışlaması, arz endişelerini hafifletti. Brent petrol haftayı yüzde 0,9 artışla, Batı Teksas türü ham petrol ise yüzde 0,4 düşüşle tamamladı."
 date: 2026-12-25T08:25:30.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 0,9"
   - etiket: "ABD ham petrol stokları"
     deger: "423,3 milyon varil"
-tablo: {"baslik":"Haftalık petrol fiyatı değişimi","sutunlar":["Petrol Türü","Haftalık Değişim (Yüzde)"],"satirlar":[["Brent","0,9"],["Batı Teksas (WTI)","-0,4"]]}
+tablo: {"baslik":"Haftalık Petrol Fiyatı Değişimi","sutunlar":["Petrol Türü","Haftalık Değişim (Yüzde)"],"satirlar":[["Brent","0,9"],["Batı Teksas (WTI)","-0,4"]]}
 why_matters: "Orta Doğu'daki jeopolitik gelişmeler ve Hürmüz Boğazı'ndaki lojistik riskler, küresel petrol arzı ve fiyatları üzerinde etkili olmaya devam ediyor."
 key_points:
   - "Brent petrol haftayı yüzde 0,9 artışla kapattı."

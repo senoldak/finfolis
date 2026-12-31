@@ -1,5 +1,5 @@
 ---
-title: "Mısır'ın ekim ayı buğday ithalatı arttı, mısır ithalatı düştü"
+title: "Mısır'ın Ekim Ayı Buğday İthalatı Arttı, Mısır İthalatı Düştü"
 description: "Mısır'ın buğday ithalatı Ekim ayında bir önceki aya göre yaklaşık üç katına çıkarak 985.425 tona ulaştı. Ülkenin mısır ithalatı ise aynı dönemde yüzde 35 oranında geriledi."
 date: 2026-11-08T22:00:32.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Kasım 2026"
   olay: "Devlet alıcısının piyasaya yeniden dönmesi bekleniyor."
-tablo: {"baslik":"Mısır'ın Ekim ayı buğday tedarikçileri","sutunlar":["Ülke","Miktar (ton)"],"satirlar":[["Rusya","403.245"],["Ukrayna","269.070"],["Romanya","138.253"],["Letonya","107.819"],["Litvanya","30.700"],["Bulgaristan","30.462"],["Moldova","5.877"]]}
+tablo: {"baslik":"Mısır'ın Ekim Ayı Buğday Tedarikçileri","sutunlar":["Ülke","Miktar (ton)"],"satirlar":[["Rusya","403.245"],["Ukrayna","269.070"],["Romanya","138.253"],["Letonya","107.819"],["Litvanya","30.700"],["Bulgaristan","30.462"],["Moldova","5.877"]]}
 why_matters: "Mısır'ın ithalat verileri ve para birimindeki değer kaybı, ülkenin gıda güvenliği ve küresel tahıl ticaretindeki arz-talep dengeleri açısından yakından izleniyor."
 key_points:
   - "Mısır'ın Ekim ayı buğday ithalatı 985.425 metrik tona ulaştı."
@@ -30,14 +30,14 @@ coverAlt: "Küresel · Mısır'ın ekim ayı buğday ithalatı arttı, mısır i
 coverSitede: false
 ---
 
-### İthalatta Rusya ve Ukrayna öne çıktı
+### İthalatta Rusya ve Ukrayna Öne Çıktı
 
 LATT Trading & Shipping verilerine göre Mısır, Ekim 2026'da 985.425 metrik ton buğday ithalatı gerçekleştirdi. Bu miktar, Eylül ayına kıyasla yaklaşık üç katlık bir artışa işaret etse de, geçen yılın aynı dönemine göre yüzde 47 oranında bir düşüşü temsil ediyor. Ekim ayında Rusya, 403.245 metrik tonluk sevkiyatla Mısır'ın en büyük tedarikçisi konumuna geri döndü; bu rakam aylık bazda yüzde 272'lik bir artış anlamına geliyor. Ukrayna'dan gelen buğday miktarı ise Eylül ayına göre neredeyse iki katına çıkarak 269.070 metrik tona ulaştı ve toplam ithalatın yüzde 27'sini oluşturdu. Baltık üzerinden yapılan sevkiyatlar da dikkat çekti; Letonya limanlarından 107.819 metrik ton, Litvanya limanlarından ise 30.700 metrik ton buğday tedarik edildi. Ayrıca Romanya'dan gelen sevkiyatlar yüzde 68 artışla 138.253 metrik tona, Bulgaristan'dan 30.462 metrik tona ve Moldova'dan 5.877 metrik tona ulaştı.
 
-### Fiyatlar ve Piyasa dinamikleri
+### Fiyatlar ve Piyasa Dinamikleri
 
 S&P Global Energy bünyesindeki Platts verilerine göre, 30 Ekim tarihinde Doğu Akdeniz teslimi (CIF) yüzde 12,5 proteinli buğdayın fiyatı, haftalık 11 dolar düşüşle ton başına 307 dolar olarak kaydedildi. Platts'ın "Milling Wheat Marker" göstergesi ise Ekim ayında ortalama 202,59 dolar seviyesinde gerçekleşerek, Eylül ayındaki 211,73 dolarlık ortalamanın altında kaldı. Mısır lirası 56 EGP/dolar seviyesine gerileyerek rekor düşük seviyeyi gördü. Rus buğdayının depo çıkış fiyatları 17.500 ile 18.000 EGP arasında değişirken, devletin özel değirmenlere yaptığı satışlar 16.650 EGP seviyesinde gerçekleşti.
 
-### İthalat verileri ve beklentiler
+### İthalat Verileri ve Beklentiler
 
 Pazarlama yılının ilk dört ayındaki toplam ithalat 2,37 milyon metrik ton olarak gerçekleşti; geçen yılın aynı döneminde bu rakam 5,26 milyon metrik ton seviyesindeydi. Ocak ayından bu yana yapılan toplam ithalat ise 9,2 milyon metrik tona ulaştı. Temmuz ve Ekim ayları arasında kaydedilen tüm sevkiyatlar özel sektör alıcıları tarafından gerçekleştirildi. Piyasa katılımcıları, devlet alıcısının en az beş Fransız ve iki Rumen buğday kargosu alımının ardından Kasım ayında yeniden devreye girmesini bekliyor.

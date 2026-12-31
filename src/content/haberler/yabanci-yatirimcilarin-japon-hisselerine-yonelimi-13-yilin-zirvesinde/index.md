@@ -1,5 +1,5 @@
 ---
-title: "Yabancı yatırımcıların Japon hisselerine yönelimi 13 yılın zirvesinde"
+title: "Yabancı Yatırımcıların Japon Hisselerine Yönelimi 13 Yılın Zirvesinde"
 description: "Yabancı yatırımcılar 2026 yılında Japon hisse senetlerinde 2013'ten bu yana en yüksek alım seviyesine ulaştı. Net alımlar 18 Aralık'a kadar geçen sürede ¥8,015 trilyon oldu."
 date: 2026-12-24T23:54:38.000Z
 category: "piyasalar"

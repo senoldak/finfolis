@@ -1,5 +1,5 @@
 ---
-title: "Kripto paralar ABD seçim sonuçları ve siber saldırıyla geriledi"
+title: "Kripto Paralar ABD Seçim Sonuçları ve Siber Saldırıyla Geriledi"
 description: "ABD ara seçimlerinde Demokratların Kongre'de kontrolü sağlaması ve Binance borsasındaki 6,3 milyar dolarlık siber saldırı kripto piyasalarında düşüşe neden oldu. Bitcoin, seçim sonuçlarının ardından 75.630,57 dolara kadar gerileyerek son yedi haftanın en düşük seviyesini gördü."
 date: 2026-11-04T15:29:23.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "4 Kasım 2026"
   olay: "ABD ara seçim sonuçlarının kesinleşmesiyle kripto mevzuat süreci takip edilecek."
-tablo: {"baslik":"Kripto varlık fiyatları ve değişimler","sutunlar":["Varlık","Fiyat (Dolar)","Durum"],"satirlar":[["Bitcoin","78.070","Yatay"],["Ether","2.292","Yüzde 1 artış"],["BNB","718,21","Yüzde 2,45 artış"],["Solana","96,96","Yüzde 3,53 artış"]]}
+tablo: {"baslik":"Kripto Varlık Fiyatları ve Değişimler","sutunlar":["Varlık","Fiyat (Dolar)","Durum"],"satirlar":[["Bitcoin","78.070","Yatay"],["Ether","2.292","Yüzde 1 artış"],["BNB","718,21","Yüzde 2,45 artış"],["Solana","96,96","Yüzde 3,53 artış"]]}
 why_matters: "ABD'deki siyasi güç dengesinin değişmesi, kripto paraların yasal statüsünü belirleyecek düzenlemelerin seyrini etkileyebilir. Aynı zamanda Binance'e yapılan rekor seviyedeki siber saldırı, dijital varlıkların güvenliği açısından kritik bir sınav niteliği taşıyor."
 key_points:
   - "Binance borsasından 6,3 milyar dolar değerinde kripto varlık çalındı."

@@ -1,5 +1,5 @@
 ---
-title: "Palmer Square ABD piyasasının ilk hibrit CLO satışını gerçekleştirdi"
+title: "Palmer Square ABD Piyasasının İlk Hibrit CLO Satışını Gerçekleştirdi"
 description: "Palmer Square Capital Management, özel kredi ve sendikasyon kredilerini birleştiren 304 milyon dolarlık teminatlı kredi yükümlülüğünü (CLO) yatırımcılara sundu."
 date: 2026-12-18T20:11:55.000Z
 category: "piyasalar"

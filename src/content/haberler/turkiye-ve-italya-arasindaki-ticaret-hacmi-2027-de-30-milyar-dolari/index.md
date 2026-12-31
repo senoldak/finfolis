@@ -1,5 +1,5 @@
 ---
-title: "Türkiye ve İtalya arasındaki ticaret hacmi 2027'de 30 milyar doları aşacak"
+title: "Türkiye ve İtalya Arasındaki Ticaret Hacmi 2027'de 30 Milyar Doları Aşacak"
 description: "İki ülke arasındaki ticaretin 2026 sonu itibarıyla 29,03 milyar dolara ulaşması bekleniyor. Savunma sanayii ve yatırım alanlarındaki iş birliğinin bu hacmi 2027 yılında 30,7 milyar doların üzerine taşıyacağı öngörülüyor."
 date: 2026-12-31T06:55:55.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "13,79 milyar dolar"
   - etiket: "Türkiye'deki İtalyan yatırımı"
     deger: "7,42 milyar dolar"
-grafik: {"baslik":"Türkiye-İtalya ticaret hacmi beklentisi","simge":"sepet","birimEtiket":"milyar dolar","birim":2,"satirlar":[{"etiket":"2026 sonu beklentisi","metin":"29,03","deger":29.03},{"etiket":"2027 beklentisi","metin":"30,7","deger":30.7}]}
+grafik: {"baslik":"Türkiye-İtalya Ticaret Hacmi Beklentisi","simge":"sepet","birimEtiket":"milyar dolar","birim":2,"satirlar":[{"etiket":"2026 sonu beklentisi","metin":"29,03","deger":29.03},{"etiket":"2027 beklentisi","metin":"30,7","deger":30.7}]}
 why_matters: "Türkiye ve İtalya arasındaki ticari ilişkilerin güçlenmesi, savunma sanayii ve yenilenebilir enerji gibi stratejik sektörlerdeki doğrudan yatırımların artması açısından önem taşıyor."
 key_points:
   - "İki ülke arasındaki ticaret hacminin 2027'de 30,7 milyar doları aşması öngörülüyor."

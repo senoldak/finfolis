@@ -1,5 +1,5 @@
 ---
-title: "Pfizer 2027 yılı için gelir beklentisini 58-61 milyar dolar olarak duyurdu"
+title: "Pfizer 2027 Yılı İçin Gelir Beklentisini 58-61 Milyar Dolar Olarak Duyurdu"
 description: "Şirket, patent süresi dolan ilaçlar nedeniyle 5 milyar dolarlık gelir kaybı öngörüyor. 15 Aralık 2026 tarihinde paylaşılan verilere göre, 2027 yılı için hisse başına düzeltilmiş kâr tahmini 2,70 ile 2,90 dolar arasında belirlendi."
 date: 2026-12-15T15:23:46.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "5 milyar dolar"
   - etiket: "2026 Gelir Hedefi"
     deger: "62-64 milyar dolar"
-tablo: {"baslik":"Pfizer 2027 beklentileri ve analist tahminleri","sutunlar":["Gösterge","Pfizer Beklentisi","Analist Tahmini"],"satirlar":[["Gelir (Milyar Dolar)","58 - 61","60,82"],["Hisse Başı Kâr (Dolar)","2,70 - 2,90","2,95"]]}
+tablo: {"baslik":"Pfizer 2027 Beklentileri ve Analist Tahminleri","sutunlar":["Gösterge","Pfizer Beklentisi","Analist Tahmini"],"satirlar":[["Gelir (Milyar Dolar)","58 - 61","60,82"],["Hisse Başı Kâr (Dolar)","2,70 - 2,90","2,95"]]}
 why_matters: "Şirketin patent süresi dolan ilaçlardan kaynaklanan gelir kaybı, ilaç sektöründeki patent bitişlerinin finansal tablolara etkisini somut bir şekilde gösteriyor. Bu durum, Pfizer'in yeni ürün yatırımları ve maliyet azaltma stratejilerinin başarısının önemini artırıyor."
 cover: kapak.png
 coverAlt: "ABD · Pfizer 2027 yılı için gelir beklentisini 58-61 milyar dolar olarak duyurdu"

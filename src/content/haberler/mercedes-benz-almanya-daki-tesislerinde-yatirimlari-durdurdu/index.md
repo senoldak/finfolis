@@ -1,5 +1,5 @@
 ---
-title: "Mercedes-Benz Almanya'daki tesislerinde yatırımları durdurdu"
+title: "Mercedes-Benz Almanya'daki Tesislerinde Yatırımları Durdurdu"
 description: "Mercedes-Benz, Almanya'daki üretim tesislerinde yeni yatırımları geçici olarak askıya aldı. Şirket yönetimi, yüksek işçilik maliyetleri nedeniyle tesis kapatma seçeneğini de değerlendiriyor."
 date: 2026-11-12T19:22:02.000Z
 category: "ekonomi"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "5 kat"
   - etiket: "Tarih"
     deger: "12 Kasım 2026"
-grafik: {"baslik":"Almanya ve Doğu Avrupa arası işçilik maliyeti farkı","simge":"banka","birimEtiket":"kat","birim":0.25,"satirlar":[{"etiket":"Almanya","metin":"5","deger":5},{"etiket":"Doğu Avrupa","metin":"1","deger":1}]}
+grafik: {"baslik":"Almanya ve Doğu Avrupa Arası İşçilik Maliyeti Farkı","simge":"banka","birimEtiket":"kat","birim":0.25,"satirlar":[{"etiket":"Almanya","metin":"5","deger":5},{"etiket":"Doğu Avrupa","metin":"1","deger":1}]}
 why_matters: "Almanya'nın yüksek işçilik maliyetleri ve küresel rekabet baskısı, ülkenin en büyük otomotiv üreticilerini radikal tasarruf tedbirleri alarak fabrika kapatma seçeneğini değerlendirmeye zorluyor."
 cover: kapak.png
 coverAlt: "İşçilik maliyeti farkı 5 kat"

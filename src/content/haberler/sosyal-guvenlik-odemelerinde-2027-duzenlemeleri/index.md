@@ -1,5 +1,5 @@
 ---
-title: "Sosyal Güvenlik ödemelerinde 2027 düzenlemeleri"
+title: "Sosyal Güvenlik Ödemelerinde 2027 Düzenlemeleri"
 description: "2027 yılında Sosyal Güvenlik ödemelerinde yüzde 3,6 oranında yaşam maliyeti ayarlaması yapılacak. Ancak artan Medicare primleri ve değişen vergi kuralları emeklilerin eline geçen net tutarı etkileyebilir."
 date: 2026-11-22T14:30:01.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Yeni Sosyal Güvenlik ödeme artışları ve güncellenmiş vergi sınırları yürürlüğe girecek."
-tablo: {"baslik":"Sosyal Güvenlik ve Medicare verilerinde değişim","sutunlar":["Gösterge","2026","2027"],"satirlar":[["Vergiye tabi kazanç sınırı (dolar)","184.500","192.300"],["Maksimum aylık emeklilik maaşı (dolar)","4.152","4.188"],["Medicare B Bölümü prim (dolar)","202,90","209,40"]]}
+tablo: {"baslik":"Sosyal Güvenlik ve Medicare Verilerinde Değişim","sutunlar":["Gösterge","2026","2027"],"satirlar":[["Vergiye tabi kazanç sınırı (dolar)","184.500","192.300"],["Maksimum aylık emeklilik maaşı (dolar)","4.152","4.188"],["Medicare B Bölümü prim (dolar)","202,90","209,40"]]}
 why_matters: "Bu değişiklikler, 72 milyon Amerikalının alım gücünü ve yüksek gelirli çalışanların vergi yükünü doğrudan etkileyerek hanehalkı bütçelerini yeniden şekillendiriyor."
 key_points:
   - "2027 yılı için Sosyal Güvenlik yaşam maliyeti artışı (COLA) yüzde 3,6 olarak belirlendi."

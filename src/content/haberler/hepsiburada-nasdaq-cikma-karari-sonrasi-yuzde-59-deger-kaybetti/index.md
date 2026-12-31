@@ -1,5 +1,5 @@
 ---
-title: "Hepsiburada Nasdaq'tan çıkma kararı sonrası yüzde 59 değer kaybetti"
+title: "Hepsiburada Nasdaq'tan Çıkma Kararı Sonrası Yüzde 59 Değer Kaybetti"
 description: "Hepsiburada, Nasdaq borsasından ayrılacağını duyurmasının ardından hisselerinde sert düşüş yaşadı. Şirketin Amerikan depo hisseleri 21 Aralık 2026 tarihinde 2,41 dolardan 97 sente geriledi."
 date: 2026-12-23T13:30:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "7 Ocak 2027"
   olay: "Nasdaq'tan çıkış sürecinin yürürlüğe girmesi bekleniyor."
-tablo: {"baslik":"Hepsiburada hisse değişim süreci","sutunlar":["Süreç","Beklenen Tarih"],"satirlar":[["Nasdaq'tan çıkış","7 Ocak 2027"],["Depo hisse programının sonu","7 Nisan 2027"]]}
+tablo: {"baslik":"Hepsiburada Hisse Değişim Süreci","sutunlar":["Süreç","Beklenen Tarih"],"satirlar":[["Nasdaq'tan çıkış","7 Ocak 2027"],["Depo hisse programının sonu","7 Nisan 2027"]]}
 why_matters: "Bu gelişme, yabancı borsalarda listelenen şirketlerin ayrılma kararlarının, özellikle azınlık hissedarların hisselerini nakde çevirme veya koruma süreçlerinde yarattığı operasyonel zorlukları ve piyasa değerindeki ani değişimleri göstermesi açısından önem taşıyor."
 key_points:
   - "Hepsiburada, Nasdaq'tan ayrılma ve SEC kaydını sildirme kararı aldı."
@@ -29,18 +29,18 @@ cover: kapak.png
 coverAlt: "Nasdaq Bileşik son altı ay günlük kapanış grafiği: altı ayda −%1,8, son kapanış 25.028,96"
 ---
 
-### Nasdaq'tan ayrılma süreci başlıyor
+### Nasdaq'tan Ayrılma Süreci Başlıyor
 
 Hepsiburada, Nasdaq'tan ayrılma ve ABD Menkul Kıymetler ve Borsa Komisyonu (SEC) nezdindeki kaydını sildirme kararı aldı. Şirket yönetimi tarafından alınan bu karar, 18 Aralık 2026 tarihinde piyasaların kapanışının ardından kamuoyuna duyuruldu. 21 Aralık 2026 tarihinde Hepsiburada'nın Amerikan depo hisseleri (ADS) gün içinde 2,41 dolarlık kapanış seviyesinden 97 sente gerileyerek yüzde 59 değer kaybetti. Şirket, Nasdaq'tan ayrılma gerekçesi olarak ABD'de listelenmenin getirdiği maliyet ve idari yükümlülükleri gösterdi.
 
-### Takvim ve işlem detayları
+### Takvim ve İşlem Detayları
 
 Şirketin paylaştığı bilgilere göre, Nasdaq'tan borsadan çıkış sürecinin 7 Ocak 2027 civarında yürürlüğe girmesi bekleniyor. Şirketin depo hisse programının sona ermesi ise 7 Nisan 2027 civarında gerçekleşecek. Hepsiburada, ayrılma sonrasında hisselerin herhangi bir borsada listelenmeyeceğini ve borsa dışı işlemlere dair bir güvence vermediklerini belirtti. Temmuz 2021'de Nasdaq'ta işlem görmeye başlayan şirket, o dönemde 12 dolar fiyatla yaklaşık 780 milyon dolarlık bir halka arz gerçekleştirmişti.
 
-### Azınlık hissedarlar için yeni süreç
+### Azınlık Hissedarlar İçin Yeni Süreç
 
 Hepsiburada'nın çoğunluk hissedarı olan Kazakistan merkezli finans teknolojileri şirketi Kaspi.kz, Ocak 2025'te şirketin kontrolünü devraldı ve şu anda hisselerin yüzde 93,5'ine sahip. Şirketin yönetim kurulu, ayrılma kararını onayladı. Bu süreçte, azınlık hissedarlar için hisselerini koruma süreci karmaşık bir hal alıyor. Yatırımcıların, ellerindeki Amerikan depo hisselerini doğrudan Türk hisselerine dönüştürebilmeleri için program sona ermeden önce bunları teslim etmeleri gerekiyor. Bu işlem, Türkiye'deki genel merkezde fiziksel olarak tescilli hisse sertifikalarının toplanmasını gerektiriyor ve yatırımcıların şahsen veya bir temsilci aracılığıyla başvuru yapması şartı bulunuyor.
 
-### Hissedarların karşılaştığı riskler
+### Hissedarların Karşılaştığı Riskler
 
 Şirket, programın sona ermesinden sonra depo hisselerini teslim eden yatırımcılar için uyarılarda bulundu. Depo hisselerini teslim etmeyen veya geç kalan yatırımcılar için hisselerin satışı konusunda bir zorunluluk bulunmuyor. Şirket, bu tür satışların zaman alabileceğini ve elde edilecek tutarın son Nasdaq fiyatından çok daha düşük olabileceğini ifade ediyor. Bu süreç, borsadan çıkış sürecinde azınlık hissedarların karşılaştığı operasyonel ve finansal riskleri barındırıyor.

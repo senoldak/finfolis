@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "Enflasyon çoğu yılda anket beklentisinin üstünde gerçekleşti"
 coverSitede: false
 uretim: yazi-isleri
-title: "Enflasyon çoğu yılda anket beklentisinin üstünde gerçekleşti"
+title: "Enflasyon Çoğu Yılda Anket Beklentisinin Üstünde Gerçekleşti"
 description: "Piyasa Katılımcıları Anketi'nin aralık ayı beklentilerini bir yıl sonraki aralığın yıllık TÜFE'siyle eşledik. Fark Aralık 2015 anketine kadar birkaç puanda kaldı, sonra on puanları aştı."
 category: ekonomi
 why_matters: "TCMB'nin her ay yayımladığı Piyasa Katılımcıları Anketi, finans ve reel kesim uzmanlarının enflasyon beklentisini ölçüyor. Geçmiş verilerle yapılan eşleştirmeler, beklentiyle gerçekleşen rakam arasındaki makasın yıllara göre nasıl açılıp kapandığını ortaya koyuyor."
@@ -22,7 +22,7 @@ Tek bir yılın verisiyle genel bir hükme varılmaz. Farkın büyüklüğü ve 
 
 Bu yirmi iki eşlemenin on altısında gerçekleşen yıllık TÜFE beklentinin üstünde, altısında altında kaldı. Farkları küçükten büyüğe dizdiğimizde ortadaki iki değer 1,6 puan ve 3,15 puan oluyor. On sekiz eşlemede fark artı ya da eksi beş puanın içinde kaldı; dört eşlemede ise on puanı aştı ve bu dördü art arda gelen anketlere ait. Burada sınanan, ankete katılan kişilerin beklentisidir; TCMB'nin kendi tahmini değil. Ayrıca sınama yalnızca sonucu bilinen eşlemeleri kapsıyor, bugünkü anket hakkında bir çıkarım içermiyor.
 
-## Kimin beklentisi, hangi rakam
+## Kimin Beklentisi, Hangi Rakam
 
 Anketin adı Haziran 2021 düzenlemesine kadar Beklenti Anketi idi. TCMB'nin anketteki uygulama değişikliklerini anlatan belgesine göre ad, sonuçların “TCMB'nin kurumsal beklenti ve tahminlerini yansıttığı yönündeki yanlış anlaşılmanın önüne geçilmesi” amacıyla değiştirildi. Dolayısıyla bu analiz bir kurumun tahminini değil, anketi yanıtlayan uzmanların ortak beklentisini gerçekleşen rakamla karşılaştırıyor.
 
@@ -30,7 +30,7 @@ Kullandığımız rakam anketin "uygun ortalama" adını verdiği değer. TCMB'n
 
 Yanıt veren kişi sayısı da yıllar içinde değişti. Aralık 2013 anketinde bu soruya 70 katılımcı yanıt vermişti, Aralık 2021'de 44 katılımcı. Ekim 2023'te katılımcı listesi yenilendi ve sayı, 49'u yeni olmak üzere 72 katılımcıya çıkarıldı. Aralık 2024 anketinde ise soruyu 66 katılımcı yanıtladı.
 
-## Sakin yıllar: farkın birkaç puanda kaldığı dönem
+## Sakin Yıllar: Farkın Birkaç Puanda Kaldığı Dönem
 
 ![Çizgi grafik: Gerçekleşen yıllık enflasyon çoğu yılda bir önceki aralığın beklentisinin üstünde kaldı: Beklenti: 2004 yılında %13,9, 2005 yılında %8,7, 2006 yılında %5,8, 2007 yılında %7,1, 2008 yılında %6,1, 2009 yılında %8,5, 2010 yılında %6,6, 2011 yılında %7,0, 2012 yılında %7,1, 2013 yılında %6,3, 2014 yılında %6,7, 2015 yılında %7,2, 2016 yılında %7,6, 2017 yılında %8,0, 2018 yılında %9,3, 2019 yılında %16,5, 2020 yılında %10,1, 2021 yılında %10,8, 2022 yılında %21,4, 2023 yılında %34,9, 2024 yılında %41,2, 2025 yılında %27,1; Gerçekleşen: 2004 yılında %9,4, 2005 yılında %7,7, 2006 yılında %9,7, 2007 yılında %8,4, 2008 yılında %10,1, 2009 yılında %6,5, 2010 yılında %6,4, 2011 yılında %10,4, 2012 yılında %6,2, 2013 yılında %7,4, 2014 yılında %8,2, 2015 yılında %8,8, 2016 yılında %8,5, 2017 yılında %11,9, 2018 yılında %20,3, 2019 yılında %11,8, 2020 yılında %14,6, 2021 yılında %36,1, 2022 yılında %64,3, 2023 yılında %64,8, 2024 yılında %44,4, 2025 yılında %30,9.](./graf-1.svg)
 *Bir önceki aralık anketindeki bir yıl sonrası TÜFE beklentisi ve aralık ayı yıllık TÜFE, yüzde; hedef yıla göre. Kaynak: TCMB, TÜİK.*
@@ -41,7 +41,7 @@ Bu dönemde farkın yönü de karışık. On üç eşlemenin sekizinde gerçekle
 
 Aynı tablo bir şeyi daha gösteriyor: enflasyonun tek haneli ya da ona yakın seyrettiği yıllarda beklenti ile sonuç arasındaki mesafe de birkaç puanla sınırlı kalmış. Bu dönemde farkın yönü yıldan yıla değişti.
 
-## Aralık 2016 anketinden sonra farklar büyüdü
+## Aralık 2016 Anketinden Sonra Farklar Büyüdü
 
 ![Çubuk grafik: Beklenti ile gerçekleşen arasındaki en geniş fark 2022 yılında oluştu: Fark: 2004 yılında −4,55, 2005 yılında −0,98, 2006 yılında 3,81, 2007 yılında 1,28, 2008 yılında 3,92, 2009 yılında −1,92, 2010 yılında −0,16, 2011 yılında 3,50, 2012 yılında −0,94, 2013 yılında 1,06, 2014 yılında 1,43, 2015 yılında 1,60, 2016 yılında 0,97, 2017 yılında 3,88, 2018 yılında 11,00, 2019 yılında −4,62, 2020 yılında 4,53, 2021 yılında 25,24, 2022 yılında 42,88, 2023 yılında 29,85, 2024 yılında 3,15, 2025 yılında 3,82.](./graf-2.svg)
 *Aralık ayı yıllık TÜFE eksi bir önceki aralık anketindeki beklenti, yüzde puanı; hedef yıla göre. Kaynak: TCMB, TÜİK.*
@@ -54,7 +54,7 @@ Son iki eşlemede fark yeniden tek haneye indi. Aralık 2023 anketinde beklenti 
 
 Girişte verdiğimiz on altıya altı dağılımının zamana göre de bir düzeni var. Beklentinin üstte kaldığı altı eşlemenin beşi 2012 yılı ve öncesindeki anketlere ait.
 
-## Gerçekleşen rakam ve yanıtların aralığı
+## Gerçekleşen Rakam ve Yanıtların Aralığı
 
 Uygun ortalama yanıtların merkezini gösteriyor; bunun yanında en düşük ve en yüksek beklentiyi veren katılımcıların oluşturduğu bir yelpaze de var. Gerçekleşen rakam bu yelpazenin içine mi düştü, yoksa dışına mı taştı?
 
@@ -67,7 +67,7 @@ Merkez ile sonuç arasındaki fark, yanıtların bir kısmının sonuca daha yak
 
 Yelpazenin içinde kalan dört yıl da var. Aralık 2014, Aralık 2015, Aralık 2023 ve Aralık 2024 anketlerinde gerçekleşen rakam en düşük ve en yüksek yanıt arasına düştü. Aralık 2024 anketinde yanıtlar %21 ile %33,77 arasındaydı, Aralık 2025'teki %30,89 bu aralıkta kaldı.
 
-## Ters yöndeki ipucu
+## Ters Yöndeki İpucu
 
 Bir sınamada yalnız tek yöndeki örnekleri toplamak yanıltıcı olur. Bu yüzden beklentinin gerçekleşenden yüksek kaldığı yıllara ayrıca baktık.
 
@@ -77,7 +77,7 @@ Aylık anketlere inince ters yönde bir fark aynı dönemde yeniden görülüyor
 
 Ters örnekler dağılımı değiştirmiyor, ama okumayı inceltiyor. Fark yalnız tek yönde oluşmadı. Aralık 2017 anketinde beklenti, enflasyonun yükseldiği bir sonraki yılın altında kaldı; Aralık 2018 anketinde ise enflasyonun gerilediği bir sonraki yılın üstünde. Bu yazıdaki veri yalnız iki rakamın farkını gösteriyor; yanıt verenlerin beklentilerini neye dayandırdığını göstermiyor.
 
-## Ölçüyü değiştiren ayrıntılar
+## Ölçüyü Değiştiren Ayrıntılar
 
 Sınamanın sonucu birkaç yöntem tercihine duyarlı. Okurun bunları bilmesi gerekiyor, çünkü her biri rakamları bir miktar oynatabilir.
 
@@ -91,7 +91,7 @@ Dördüncüsü ölçünün kendisi. Uygun ortalama, yanıtların merkezini özet
 
 Son olarak açık kalan eşlemeler var. Ekim 2025 ve sonrasındaki anketlerin eşleşeceği yıllık TÜFE rakamları henüz açıklanmadı. Kapanan en son eşleme Eylül 2025 anketi: beklenti %22,25'ti, Eylül 2026'da yıllık TÜFE %29,73 oldu, fark 7,48 puan. O ankette en yüksek yanıt %27,82'ydi, gerçekleşen rakam bunun 1,91 puan üstünde kaldı. Açık eşlemeler için bu yazı bir şey söylemiyor; sınama yalnız sonucu bilinen yıllar için yapılabilir.
 
-## Bulgunun sınırları içinde ne kalıyor
+## Bulgunun Sınırları İçinde Ne Kalıyor
 
 ![Rakam kutusu: Son kapanan aralık eşlemesinde fark birkaç puanda kaldı: Fark: Fark, puan: 3,82; Künye: Aralık 2023 anketi: 3,15, Eylül 2025 anketi: 7,48.](./graf-4.svg)
 *Aralık 2025 yıllık TÜFE eksi Aralık 2024 anketindeki beklenti, yüzde puanı; altta önceki eşlemeler. Kaynak: TCMB, TÜİK.*
@@ -100,7 +100,7 @@ Aralık eşlemelerinden üç temel bulgu öne çıkıyor: Aralık 2016 anketinde
 
 Dağılımın kendisi de önemli bir gösterge. Yirmi iki farkın ortadaki iki değeri 1,6 puan ve 3,15 puan; on sekiz eşlemede fark beş puanın içinde kaldı. On puanı aşan dört fark ise Aralık 2017, Aralık 2020, Aralık 2021 ve Aralık 2022 anketlerine ait. Bu sınama yanıt verenlerin beklentilerini nasıl oluşturduğunu ölçmüyor ve açık eşlemeler ya da bugünkü anket hakkında bir şey söylemiyor; yalnızca sonucu bilinen yılları yan yana koyuyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Beklenti olarak TCMB Piyasa Katılımcıları Anketi'ndeki on iki ay sonrasının yıllık TÜFE beklentisi sorusunun uygun ortalamasını kullandık. 2013 yılından önce anket ayda iki kez yapıldığı için arşiv serisinde aralık ayının ikinci anketini, 2013 yılı ve sonrasında aylık anketin aralık değerini aldık. Eşleme kuralı şu: bir yılın aralık anketindeki beklenti, bir sonraki yılın aralık ayında TÜİK'in açıkladığı yıllık TÜFE değişimiyle eşlendi. Aylık örneklerde (Ekim 2018, Ekim 2021, Eylül 2025) aynı kural, anket ayından bir yıl sonraki aynı ay olarak uygulandı. Gerçekleşen enflasyon olarak 2003 yılı temelli TÜFE genel endeksinin yıllık yüzde değişimini EVDS'den çektik. Fark, gerçekleşen eksi beklenti olarak yüzde puanı cinsinden hesaplandı; artı fark gerçekleşenin beklentinin üstünde kaldığını gösterir. En düşük ve en yüksek yanıt EVDS'nin tanımsal istatistikler grubundan alındı. Duyarlılık için eşlemeyi bir ay öne, kasım ayına kaydırıp iki yakın yılı yeniden hesapladık.
 

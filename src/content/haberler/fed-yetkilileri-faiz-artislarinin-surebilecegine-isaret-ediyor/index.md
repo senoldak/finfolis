@@ -1,5 +1,5 @@
 ---
-title: "Fed yetkilileri faiz artışlarının sürebileceğine işaret ediyor"
+title: "Fed Yetkilileri Faiz Artışlarının Sürebileceğine İşaret Ediyor"
 description: "St. Louis Fed Başkanı Alberto Musalem, enflasyonu düşürmek için bahar aylarına kadar faiz artışlarının devam etmesi gerektiğini belirtti. Minneapolis Fed Başkanı Neel Kashkari ise kripto varlıkların kullanım alanına dair görüşlerini paylaştı."
 date: 2026-12-14T16:30:52.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "26 Ocak 2027"
   olay: "Fed toplantısı"
-grafik: {"baslik":"Kasım ayı enflasyon verileri","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Tüketici fiyat endeksi","metin":"3,7","deger":3.7},{"etiket":"Çekirdek fiyatlar","metin":"2,9","deger":2.9}]}
+grafik: {"baslik":"Kasım Ayı Enflasyon Verileri","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Tüketici fiyat endeksi","metin":"3,7","deger":3.7},{"etiket":"Çekirdek fiyatlar","metin":"2,9","deger":2.9}]}
 why_matters: "Fed yetkililerinin faiz artışlarının devam edeceğine dair açıklamaları, piyasalardaki sıkılaşma beklentilerini etkiliyor ve hem geleneksel finans piyasalarını hem de kripto varlıklar gibi riskli varlık sınıflarını doğrudan etkiliyor."
 key_points:
   - "Fed yetkilileri 2027 yılında iki veya üç faiz artışı daha öngörüyor."

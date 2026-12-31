@@ -1,5 +1,5 @@
 ---
-title: "Rusya'nın Ukrayna enerji altyapısına saldırıları sürerken ateşkes diplomasisi devam ediyor"
+title: "Rusya'nın Ukrayna Enerji Altyapısına Saldırıları Sürerken Ateşkes Diplomasisi Devam Ediyor"
 description: "Rusya, kış ayları yaklaşırken Ukrayna'nın enerji tesislerini hedef almaya devam ediyor. ABD Başkanı Donald Trump, Ukrayna'nın mevcut cephe hattında çatışmaları durdurma önerisini olumlu bir gelişme olarak değerlendirdi."
 date: 2026-12-01T17:00:00.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "30 Kasım 2026"
   olay: "Zelenski'nin hükümet yetkilileriyle kış lojistiği üzerine koordinasyon toplantısı yapması."
-tablo: {"baslik":"Geçtiğimiz hafta gerçekleşen Rusya saldırıları","sutunlar":["Saldırı Türü","Adet"],"satirlar":[["Saldırı dronu","1.960"],["Güdümlü hava bombası","1.600"],["Füze","8"]]}
+tablo: {"baslik":"Geçtiğimiz Hafta Gerçekleşen Rusya Saldırıları","sutunlar":["Saldırı Türü","Adet"],"satirlar":[["Saldırı dronu","1.960"],["Güdümlü hava bombası","1.600"],["Füze","8"]]}
 why_matters: "Rusya'nın enerji altyapısına yönelik saldırıları kış aylarında insani krizi derinleştirme riski taşırken, Washington ve Kiev arasındaki diplomatik uyum arayışı savaşın seyrini değiştirebilir."
 key_points:
   - "Rusya son bir haftada Ukrayna'ya 1.960'tan fazla saldırı dronu fırlattı."

@@ -1,5 +1,5 @@
 ---
-title: "Avrupa hisseleri bankacılık sektöründeki kayıplarla yüzde 1'den fazla geriledi"
+title: "Avrupa Hisseleri Bankacılık Sektöründeki Kayıplarla Yüzde 1'den Fazla Geriledi"
 description: "Avrupa hisseleri, banka hisselerindeki satışlar ve faiz oranlarına yönelik belirsizliklerin etkisiyle üst üste dördüncü işlem gününde de değer kaybetti. Stoxx 600 endeksi yüzde 1,2 düşüşle son üç haftanın en düşük kapanış seviyesine indi."
 date: 2026-12-15T17:57:44.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "Micron Technology kazanç raporunun açıklanması bekleniyor."
-tablo: {"baslik":"Banka ve şirket hisselerindeki değişimler","sutunlar":["Kurum","Değişim (Yüzde)"],"satirlar":[["National Bank of Greece","-8,0"],["Alpha Bank","-8,0"],["Puma","-3,3"],["Bank of Ireland","-2,7"],["AIB","-2,0"],["Ryanair","-1,3"]]}
-grafik: {"baslik":"Avrupa borsalarında günlük değişimler","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Stoxx 600","metin":"1,2","deger":1.2},{"etiket":"FTSE 100","metin":"1,4","deger":1.4},{"etiket":"Dax","metin":"0,9","deger":0.9},{"etiket":"Banka Sektörü","metin":"2,6","deger":2.6},{"etiket":"Enerji Sektörü","metin":"2","deger":2}]}
+tablo: {"baslik":"Banka ve Şirket Hisselerindeki Değişimler","sutunlar":["Kurum","Değişim (Yüzde)"],"satirlar":[["National Bank of Greece","-8,0"],["Alpha Bank","-8,0"],["Puma","-3,3"],["Bank of Ireland","-2,7"],["AIB","-2,0"],["Ryanair","-1,3"]]}
+grafik: {"baslik":"Avrupa Borsalarında Günlük Değişimler","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Stoxx 600","metin":"1,2","deger":1.2},{"etiket":"FTSE 100","metin":"1,4","deger":1.4},{"etiket":"Dax","metin":"0,9","deger":0.9},{"etiket":"Banka Sektörü","metin":"2,6","deger":2.6},{"etiket":"Enerji Sektörü","metin":"2","deger":2}]}
 why_matters: "Avrupa hisselerindeki düşüş ve bankacılık sektöründeki kayıplar, yüksek faiz oranlarının ekonomik büyüme üzerindeki baskısına dair yatırımcı endişelerini yansıtıyor."
 key_points:
   - "Stoxx 600 endeksi yüzde 1,2 düşüşle 634,71 puana geriledi."

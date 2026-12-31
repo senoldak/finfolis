@@ -1,5 +1,5 @@
 ---
-title: "Özel sermaye savunma teknolojilerine milyarlarca dolar aktarıyor"
+title: "Özel Sermaye Savunma Teknolojilerine Milyarlarca Dolar Aktarıyor"
 description: "Artan askeri harcamalar ve jeopolitik gerilimler, savunma teknolojilerine yönelik yatırımları hızlandırıyor. PitchBook verilerine göre, savunma sektöründeki özel sermaye büyüme yatırımları 2024 yılındaki 500 milyon dolardan, 2026 yılının ilk dokuz ayında 4 milyar dolara yükseldi."
 date: 2026-10-26T10:46:33.000Z
 category: "piyasalar"

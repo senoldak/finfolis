@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı çalışanların emeklilik planı eksikliği"
+title: "Amerikalı Çalışanların Emeklilik Planı Eksikliği"
 description: "Kariyerlerinin sonuna yaklaşan Amerikalıların yaklaşık yüzde 40'ı herhangi bir emeklilik hesabına sahip değil. Çalışanların önemli bir kısmı ise yaşam masraflarını karşılamakta zorlandığı için birikimlerini erken çekmek durumunda kalıyor."
 date: 2026-12-06T14:20:48.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.PK3eXSBblwFCnqAN.BpbdU5XwIqJPnH5lNBE7Cd4UcMs+BQqncoh/QMzdzd3QonG8vbBRgovtt7HaF1WUE1eeNKJ5yNANSKSdcVw4kwykJIIVUV4G2jAn50dzz+KIrLvsrtIekNf/+TP57OziWodKZTaMEgsdUwWGYlYWNFAdL7B8Gitw+YbjKfpNc5S+QwtTIjdx1JQCQe1Mv/rKVaX7Txrwgdq9EuE="
-tablo: {"baslik":"Yaş gruplarına göre emeklilik planı olmayan çalışanların oranı","sutunlar":["Yaş Grubu","Emeklilik Planı Olmayanların Oranı"],"satirlar":[["18-34","yüzde 57"],["34-44","yüzde 43"],["45-54","yüzde 41"],["55-65","yüzde 40"]]}
+tablo: {"baslik":"Yaş Gruplarına Göre Emeklilik Planı Olmayan Çalışanların Oranı","sutunlar":["Yaş Grubu","Emeklilik Planı Olmayanların Oranı"],"satirlar":[["18-34","yüzde 57"],["34-44","yüzde 43"],["45-54","yüzde 41"],["55-65","yüzde 40"]]}
 why_matters: "Emeklilik planı eksikliği, çalışanların ilerleyen yaşlarda finansal güvencesizlikle karşılaşmasına ve çalışma hayatını zorunlu olarak uzatmasına neden oluyor. Bu durum, bireylerin yaşam standartlarını koruyamaması riskini beraberinde getiriyor."
 cover: kapak.png
 coverAlt: "ABD · Amerikalı çalışanların emeklilik planı eksikliği"

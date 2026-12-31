@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 45 bin doların üzerinde seyrediyor"
+title: "Bitcoin 45 Bin Doların Üzerinde Seyrediyor"
 description: "Bitcoin, Avrupa Merkez Bankası'nın faiz artırımına ve teknoloji hisselerindeki yükselişe rağmen 17 Aralık 2026 itibarıyla 45.546 dolar seviyesinde işlem görüyor. Kripto para birimi, 16 Aralık'ta kaydedilen 42.500 dolar civarındaki düşük seviyelerden toparlandı."
 date: 2026-12-17T17:35:38.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "18 Aralık 2026"
   olay: "Japonya Merkez Bankası'nın faiz kararı bekleniyor."
-tablo: {"baslik":"ABD teknoloji endeksleri günlük değişim","sutunlar":["Endeks","Değişim (Yüzde)"],"satirlar":[["Nasdaq","3"],["S&P 500","2,2"],["Dow Jones","1,6"]]}
+tablo: {"baslik":"ABD Teknoloji Endeksleri Günlük Değişim","sutunlar":["Endeks","Değişim (Yüzde)"],"satirlar":[["Nasdaq","3"],["S&P 500","2,2"],["Dow Jones","1,6"]]}
 why_matters: "Merkez bankalarının faiz politikalarındaki farklılaşma ve teknoloji hisselerindeki hareketlilik, kripto para piyasaları üzerinde etkili olmaya devam ediyor."
 key_points:
   - "Bitcoin 17 Aralık 2026 itibarıyla 45.546 dolar seviyesine yükseldi."

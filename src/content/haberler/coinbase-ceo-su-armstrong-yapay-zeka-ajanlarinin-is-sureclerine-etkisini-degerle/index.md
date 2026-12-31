@@ -1,5 +1,5 @@
 ---
-title: "Coinbase CEO'su Armstrong yapay zekâ ajanlarının iş süreçlerine etkisini değerlendirdi"
+title: "Coinbase CEO'su Armstrong Yapay Zekâ Ajanlarının İş Süreçlerine Etkisini Değerlendirdi"
 description: "Coinbase CEO'su Brian Armstrong, yapay zekâ ajanlarının çalışanlara orta seviye mühendis yetkinliğinde geniş bir ekip desteği sağlayabileceğini belirtti. Şirket bünyesinde hâlihazırda yaklaşık 1.200 yapay zekâ ajanı görev yapıyor."
 date: 2026-11-22T04:04:33.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Akanda Corp. halka arz izahnamesini yayımladı"
+title: "Akanda Corp. Halka Arz İzahnamesini Yayımladı"
 description: "Akanda Corp., 12.000 adet A Serisi Dönüştürülebilir İmtiyazlı Hisse satışı için izahname yayımladı. İşlem sonucunda 12.000.000 dolar brüt gelir elde edilmesi öngörülüyor."
 date: 2026-12-08T00:14:59.000Z
 category: "borsa"

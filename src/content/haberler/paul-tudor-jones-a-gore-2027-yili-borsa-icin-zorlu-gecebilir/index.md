@@ -1,5 +1,5 @@
 ---
-title: "Paul Tudor Jones'a göre 2027 yılı borsa için zorlu geçebilir"
+title: "Paul Tudor Jones'a Göre 2027 Yılı Borsa İçin Zorlu Geçebilir"
 description: "Paul Tudor Jones, 2027 yılının borsa açısından zorlayıcı olabileceğini belirtti. Jones, bu durumun arkasında büyük teknoloji halka arzları ve büyüyen ABD mali açığının olduğunu ifade etti."
 date: 2026-10-13T19:21:27.000Z
 category: "piyasalar"

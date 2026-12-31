@@ -1,5 +1,5 @@
 ---
-title: "Coca-Cola yıllık kâr beklentisini yükseltti"
+title: "Coca-Cola Yıllık Kâr Beklentisini Yükseltti"
 description: "Coca-Cola, sıfır şekerli içecekler ve prim ürünlere olan talebin güçlü kalmasıyla yıllık kâr beklentisini yukarı yönlü revize etti. Şirketin üçüncü çeyrek geliri 13,38 milyar dolara ulaştı."
 date: 2026-10-27T13:21:14.000Z
 category: "piyasalar"

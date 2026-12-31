@@ -1,5 +1,5 @@
 ---
-title: "Frasers centrepoint trust ikinci yarıda dağıtılan pay başına geliri artırdı"
+title: "Frasers Centrepoint Trust İkinci Yarıda Dağıtılan Pay Başına Geliri Artırdı"
 description: "Frasers Centrepoint Trust'ın ikinci yarıda pay başına dağıtımı yüzde 2,6 artarak rekor seviyeye ulaştı. Yılın tamamında ise dağıtılan pay başına gelir 0,1235 dolar oldu."
 date: 2026-10-22T02:20:00.000Z
 category: "ekonomi"

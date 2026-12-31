@@ -1,5 +1,5 @@
 ---
-title: "Altria ve Japan Tobacco, Imperial Brands için teklifini 38 milyar dolara çıkardı"
+title: "Altria ve Japan Tobacco, Imperial Brands İçin Teklifini 38 Milyar Dolara Çıkardı"
 description: "Altria ve Japan Tobacco, Imperial Brands'i satın almak için sundukları teklifi 38,37 milyar dolara yükseltti. 23 Aralık 2026 tarihinde açıklanan bu yeni teklif, şirketlerin en iyi ve nihai teklifi olarak tanımlandı."
 date: 2026-12-23T17:18:49.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "24 Aralık 2026"
   olay: "Teklif verenlerin resmi taahhüt için son günü"
-tablo: {"baslik":"Imperial Brands için sunulan teklif detayları","sutunlar":["Kalem","Tutar"],"satirlar":[["Nakit ödeme (hisse başına)","40 sterlin"],["Potansiyel temettü (hisse başına)","1,70 sterlin"],["Toplam teklif değeri","38,37 milyar dolar"]]}
+tablo: {"baslik":"Imperial Brands İçin Sunulan Teklif Detayları","sutunlar":["Kalem","Tutar"],"satirlar":[["Nakit ödeme (hisse başına)","40 sterlin"],["Potansiyel temettü (hisse başına)","1,70 sterlin"],["Toplam teklif değeri","38,37 milyar dolar"]]}
 why_matters: "Gelişmiş pazarlarda düşen sigara tüketim oranları karşısında tütün devlerinin güç birliği yapmasını ve küresel pazardaki dengelerin yeniden şekillenmesini simgeliyor."
 cover: kapak.png
 coverAlt: "Asya · Altria ve Japan Tobacco, Imperial Brands için teklifini 38 milyar dolara çıkardı"

@@ -1,5 +1,5 @@
 ---
-title: "OpenAI ve Anthropic yıl sonunda yeni yapay zekâ modellerini duyurdu"
+title: "OpenAI ve Anthropic Yıl Sonunda Yeni Yapay Zekâ Modellerini Duyurdu"
 description: "OpenAI ve Anthropic, 2026 yılını yoğun bir model geliştirme süreciyle kapatıyor. Anthropic, geçen ay 2 trilyon dolar değerlemeye ulaştı."
 date: 2026-12-22T12:54:40.000Z
 category: "piyasalar"

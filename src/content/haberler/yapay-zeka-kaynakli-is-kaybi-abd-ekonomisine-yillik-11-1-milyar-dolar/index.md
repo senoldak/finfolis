@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ kaynaklı iş kaybı ABD ekonomisine yıllık 11,1 milyar dolar mal oluyor"
+title: "Yapay Zekâ Kaynaklı İş Kaybı ABD Ekonomisine Yıllık 11,1 Milyar Dolar Mal Oluyor"
 description: "Yapay zekânın iş gücü piyasasına etkisi nedeniyle giriş seviyesindeki pozisyonların azalması, ABD ekonomisinde yıllık 11,1 milyar dolarlık bir kayba yol açıyor. Bu durum, genç çalışanların iş bulma süreçlerini zorlaştırırken diğer sektörlerde de ek istihdam kayıplarını beraberinde getiriyor."
 date: 2026-12-11T15:52:36.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "79.500"
   - etiket: "İşsizlik oranı (22-27 yaş)"
     deger: "yüzde 5,2"
-tablo: {"baslik":"Yapay zekanın iş gücü piyasasına etkileri","sutunlar":["Kategori","Etki"],"satirlar":[["Genç çalışan kaybı (22-24 yaş)","159.000"],["Hizmet sektörü iş kaybı","79.500"],["Yıllık GSYH kaybı","11,1 milyar dolar"],["Yıllık vergi geliri kaybı","2,5 milyar dolar"]]}
+tablo: {"baslik":"Yapay Zekanın İş Gücü Piyasasına Etkileri","sutunlar":["Kategori","Etki"],"satirlar":[["Genç çalışan kaybı (22-24 yaş)","159.000"],["Hizmet sektörü iş kaybı","79.500"],["Yıllık GSYH kaybı","11,1 milyar dolar"],["Yıllık vergi geliri kaybı","2,5 milyar dolar"]]}
 why_matters: "Genç çalışanların iş piyasasına girişindeki zorluklar, sadece o bireyleri değil, tüketim ve vergi gelirleri üzerinden genel ekonomik büyümeyi de etkiliyor."
 key_points:
   - "159.000 genç çalışan yapay zekâ etkisindeki sektörlerde istihdam edilemedi."

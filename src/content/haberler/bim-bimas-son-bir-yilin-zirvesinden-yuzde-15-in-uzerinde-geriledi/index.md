@@ -1,5 +1,5 @@
 ---
-title: "BİM (BIMAS) son bir yılın zirvesinden yüzde 15'in üzerinde geriledi"
+title: "BİM (BIMAS) Son Bir Yılın Zirvesinden Yüzde 15'in Üzerinde Geriledi"
 description: "BİM (BIMAS), son 12 ayın en yüksek kapanışı olan 434,75 TL seviyesinin yüzde 15,1 altında; son kapanış 369,00 TL."
 date: 2026-10-21T21:00:00.000Z
 category: "borsa"

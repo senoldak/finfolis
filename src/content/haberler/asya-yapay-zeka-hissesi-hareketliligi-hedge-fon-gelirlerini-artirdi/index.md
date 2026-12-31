@@ -1,5 +1,5 @@
 ---
-title: "Asya'da yapay zekâ hissesi hareketliliği hedge fon gelirlerini artırdı"
+title: "Asya'da Yapay Zekâ Hissesi Hareketliliği Hedge Fon Gelirlerini Artırdı"
 description: "Asya'nın yapay zekâ hisse senedi dalgası, Wall Street bankalarının prime broker gelirlerini bu yıl yüzde 70 artırarak 18,8 milyar dolara ulaştırdı. Bu artış bölgeyi Amerika ile neredeyse başa baş konuma getirdi."
 date: 2026-12-23T14:13:10.000Z
 category: "piyasalar"

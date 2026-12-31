@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de konut kredisi ödemelerinde artış beklentisi"
+title: "İngiltere'de Konut Kredisi Ödemelerinde Artış Beklentisi"
 description: "İngiltere'de yaklaşık 1 milyon ev sahibinin konut kredisi ödemelerinin gelecek yıl ayda 200 sterlin artması bekleniyor. Merkez bankası uzmanlarına göre, yüksek ödemelerle karşı karşıya kalan konut kredisi sahipleri harcamalarını kısmak zorunda kalabilir."
 date: 2026-11-26T20:58:40.000Z
 category: "ekonomi"

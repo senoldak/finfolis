@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği karbon vergisi kapsamını genişletiyor"
+title: "Avrupa Birliği Karbon Vergisi Kapsamını Genişletiyor"
 description: "Avrupa Birliği, Sınırda Karbon Düzenleme Mekanizması kapsamına 417 yeni ürün kategorisi daha eklemek üzere geçici bir anlaşmaya vardı. Bu düzenleme ile mekanizma kapsamındaki yıllık ithalat değerinin 111 milyar eurodan 265 milyar euroya çıkması öngörülüyor."
 date: 2026-12-02T11:36:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2028"
   olay: "Karbon sınırda düzenleme mekanizmasının genişletilmiş kapsamının yürürlüğe girmesi"
-tablo: {"baslik":"Karbon sınırda düzenleme mekanizması kapsamındaki ithalat değeri","sutunlar":["Dönem","İthalat Değeri (Euro)"],"satirlar":[["Mevcut","111 milyar"],["Genişleme Sonrası","265 milyar"]]}
+tablo: {"baslik":"Karbon Sınırda Düzenleme Mekanizması Kapsamındaki İthalat Değeri","sutunlar":["Dönem","İthalat Değeri (Euro)"],"satirlar":[["Mevcut","111 milyar"],["Genişleme Sonrası","265 milyar"]]}
 why_matters: "Avrupa Birliği'nin karbon vergisi kapsamını genişletmesi, Türkiye gibi ihracatçı ülkelerin üretim süreçlerinde daha sıkı çevresel standartlara uyum sağlamasını zorunlu kılıyor ve dış ticaret maliyetlerini doğrudan etkiliyor."
 cover: kapak.png
 coverAlt: "Eklenen ürün kategorisi 417"

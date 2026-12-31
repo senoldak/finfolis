@@ -1,5 +1,5 @@
 ---
-title: "Maersk Avrupa piyasa güncellemesini yayımladı"
+title: "Maersk Avrupa Piyasa Güncellemesini Yayımladı"
 description: "Maersk ve Hapag-Lloyd, AE1, AE2 ve AE3 Gemini servislerinin Ümit Burnu yerine Süveyş Kanalı üzerinden seyredeceğini duyurdu. Avrupa hava yollarında ekim ayında talep yıllık bazda yüzde 2,8 arttı."
 date: 2026-12-07T22:00:47.000Z
 category: "piyasalar"

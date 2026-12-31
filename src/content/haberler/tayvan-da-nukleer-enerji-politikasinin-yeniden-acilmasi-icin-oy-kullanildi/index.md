@@ -1,5 +1,5 @@
 ---
-title: "Tayvan'da nükleer enerji politikasının yeniden açılması için oy kullanıldı"
+title: "Tayvan'da Nükleer Enerji Politikasının Yeniden Açılması İçin Oy Kullanıldı"
 description: "Tayvan'daki yerel seçimlerde seçmenlerin çoğunluğu, nükleer enerjiden vazgeçilmesini öngören politikanın terk edilmesi yönünde oy kullandı. Karar, muhalefetteki Milliyetçi Parti tarafından nükleer enerjinin ekonomiyi canlandıracağı gerekçesiyle gündeme getirildi."
 date: 2026-11-29T10:03:13.000Z
 category: "ekonomi"

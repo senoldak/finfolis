@@ -1,5 +1,5 @@
 ---
-title: "Anthropic 3,4 milyar dolarlık doğal gaz jeneratörü anlaşması yaptı"
+title: "Anthropic 3,4 Milyar Dolarlık Doğal Gaz Jeneratörü Anlaşması Yaptı"
 description: "Yapay zeka şirketi Anthropic, planlanan halka arzı öncesinde veri merkezleri için 3,4 milyar dolarlık güç üretim ekipmanı satın aldı. Bu anlaşma, bir yapay zeka şirketi tarafından güç üretim ekipmanına yapılan en büyük doğrudan yatırım oldu."
 date: 2026-11-10T20:33:58.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "900,9 milyar dolar"
   - etiket: "Jeneratör gücü"
     deger: "1,7 gigavat"
-grafik: {"baslik":"Yapay zeka ve enerji yatırımları","simge":"sepet","birimEtiket":"milyar dolar","birim":1,"satirlar":[{"etiket":"Anthropic","metin":"3,4","deger":3.4},{"etiket":"Alphabet","metin":"4,75","deger":4.75},{"etiket":"Meta","metin":"1,6","deger":1.6},{"etiket":"Microsoft","metin":"16","deger":16}]}
+grafik: {"baslik":"Yapay Zeka ve Enerji Yatırımları","simge":"sepet","birimEtiket":"milyar dolar","birim":1,"satirlar":[{"etiket":"Anthropic","metin":"3,4","deger":3.4},{"etiket":"Alphabet","metin":"4,75","deger":4.75},{"etiket":"Meta","metin":"1,6","deger":1.6},{"etiket":"Microsoft","metin":"16","deger":16}]}
 why_matters: "Yapay zeka şirketlerinin artan enerji ihtiyaçları, büyük teknoloji firmalarını doğrudan güç üretim yatırımları yapmaya yönlendiriyor ve bu durum enerji arzı ile altyapı maliyetleri üzerinde etkili oluyor."
 key_points:
   - "Anthropic 3,4 milyar dolarlık doğal gaz jeneratörü anlaşması yaptı"

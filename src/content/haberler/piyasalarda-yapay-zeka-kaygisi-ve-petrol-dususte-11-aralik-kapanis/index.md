@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda yapay zekâ kaygısı ve petrol düşüşte · 11 Aralık, kapanış"
+title: "Piyasalarda Yapay Zekâ Kaygısı ve Petrol Düşüşte · 11 Aralık, Kapanış"
 description: "Küresel hisse senedi piyasaları ve petrol fiyatları, yapay zekâ sektörüne yönelik finansman endişeleriyle geriledi. Yatırımcılar artan faiz beklentileri ve jeopolitik gelişmeler karşısında temkinli bir duruş sergiliyor."
 date: 2026-12-12T04:45:00.000Z
 category: "ekonomi"

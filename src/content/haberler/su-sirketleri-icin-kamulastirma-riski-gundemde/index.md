@@ -1,5 +1,5 @@
 ---
-title: "Su şirketleri için kamulaştırma riski gündemde"
+title: "Su Şirketleri İçin Kamulaştırma Riski Gündemde"
 description: "Hükümet, belirlenen standartları karşılayamayan su şirketlerinin borçlanma yetkilerini sınırlayacak ve kamu mülkiyetine geçişlerini gündeme alacak. 17 Aralık 2026 tarihinde açıklanan 10 yıllık plan, sektördeki uygulamaları değiştirmeyi hedefliyor."
 date: 2026-12-17T08:05:59.000Z
 category: "piyasalar"

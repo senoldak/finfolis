@@ -1,5 +1,5 @@
 ---
-title: "Weil ortakları asırlık hukuk devinin kapatılmasını onayladı"
+title: "Weil Ortakları Asırlık Hukuk Devinin Kapatılmasını Onayladı"
 description: "ABD merkezli hukuk firması Weil, Gotshal and Manges ortakları, 95 yıllık faaliyetin ardından firmanın tasfiyesine karar verdi. Geçtiğimiz yıl 2 milyar dolardan fazla gelir elde eden kurumun kapanış sürecini üç kişilik bir komite yönetecek."
 date: 2026-11-10T21:59:37.000Z
 category: "piyasalar"

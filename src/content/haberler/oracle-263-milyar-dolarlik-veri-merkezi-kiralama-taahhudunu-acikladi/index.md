@@ -1,5 +1,5 @@
 ---
-title: "Oracle 263 milyar dolarlık veri merkezi kiralama taahhüdünü açıkladı"
+title: "Oracle 263 Milyar Dolarlık Veri Merkezi Kiralama Taahhüdünü Açıkladı"
 description: "Şirket, henüz başlamamış olan ve büyük bölümü veri merkezlerine ayrılan kiralama yükümlülüklerini duyurdu. Bu taahhütlerin 2027 ile 2029 mali yılları arasında başlaması öngörülüyor."
 date: 2026-12-15T21:23:16.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "638 milyar dolar"
   - etiket: "Gelir beklentisi"
     deger: "90 milyar dolar"
-tablo: {"baslik":"Oracle Finansal göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Kiralama taahhütleri","263 milyar dolar"],["Kalan performans yükümlülüğü","638 milyar dolar"],["Bulut altyapısı geliri","10 milyar dolar"],["2027 mali yılı gelir beklentisi","90 milyar dolar+"]]}
+tablo: {"baslik":"Oracle Finansal Göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Kiralama taahhütleri","263 milyar dolar"],["Kalan performans yükümlülüğü","638 milyar dolar"],["Bulut altyapısı geliri","10 milyar dolar"],["2027 mali yılı gelir beklentisi","90 milyar dolar+"]]}
 why_matters: "Oracle'ın devasa kiralama taahhütleri, şirketin bulut ve yapay zekâ altyapısına yaptığı uzun vadeli yatırımın boyutunu ve bu süreçteki vade uyumsuzluğu riskini ortaya koyuyor."
 key_points:
   - "Oracle'ın gelecekteki kiralama taahhütleri 263 milyar dolar seviyesinde."

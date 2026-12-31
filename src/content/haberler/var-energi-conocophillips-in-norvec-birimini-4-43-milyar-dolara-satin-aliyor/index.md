@@ -1,5 +1,5 @@
 ---
-title: "Vår Energi, ConocoPhillips'in Norveç birimini 4,43 milyar dolara satın alıyor"
+title: "Vår Energi, ConocoPhillips'in Norveç Birimini 4,43 Milyar Dolara Satın Alıyor"
 description: "Vår Energi, ConocoPhillips'in Norveç'teki varlıklarını 4,43 milyar dolar değerindeki bir anlaşmayla devralmak üzere anlaştı. Bu anlaşmayla ConocoPhillips Norveç kıta sahanlığındaki faaliyetlerini sonlandırıyor."
 date: 2026-11-23T19:30:00.000Z
 category: "piyasalar"

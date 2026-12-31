@@ -1,5 +1,5 @@
 ---
-title: "Amerikalılarda enflasyon artışı ve yaşam maliyeti kaygısı"
+title: "Amerikalılarda Enflasyon Artışı ve Yaşam Maliyeti Kaygısı"
 description: "Amerika Birleşik Devletleri'nde tüketici fiyatları eylül ayında yıllık bazda yüzde 3,7 arttı. Artan enflasyon ve enerji fiyatları hanehalkı bütçelerini zorluyor."
 date: 2026-10-14T16:13:02.000Z
 category: "piyasalar"

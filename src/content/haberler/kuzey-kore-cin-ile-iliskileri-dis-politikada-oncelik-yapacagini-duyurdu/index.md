@@ -1,5 +1,5 @@
 ---
-title: "Kuzey Kore Çin ile ilişkileri dış politikada öncelik yapacağını duyurdu"
+title: "Kuzey Kore Çin ile İlişkileri Dış Politikada Öncelik Yapacağını Duyurdu"
 description: "Kuzey Kore lideri Kim Jong Un ile Çin Devlet Başkanı Xi Jinping Pekin'de bir araya geldi. Tarihi ziyarette iki lider ilişkileri güçlendirme taahhüdünde bulundu."
 date: 2026-12-02T09:18:21.000Z
 category: "piyasalar"

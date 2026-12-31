@@ -1,5 +1,5 @@
 ---
-title: "Avro bölgesinde borçlanma maliyetlerinin artması bankacılık krizi kaygılarını yeniden gündeme getirdi"
+title: "Avro Bölgesinde Borçlanma Maliyetlerinin Artması Bankacılık Krizi Kaygılarını Yeniden Gündeme Getirdi"
 description: "Avro bölgesinde artan devlet borçlanma maliyetleri, özellikle Fransa odaklı olarak egemen borç krizine yönelik endişeleri yeniden tetikledi. Uzmanlar bankaların sermaye tamponlarının daha güçlü olduğunu belirtiyor."
 date: 2026-10-21T06:48:14.000Z
 category: "piyasalar"

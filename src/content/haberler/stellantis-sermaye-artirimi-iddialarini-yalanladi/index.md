@@ -1,5 +1,5 @@
 ---
-title: "Stellantis sermaye artırımı iddialarını yalanladı"
+title: "Stellantis Sermaye Artırımı İddialarını Yalanladı"
 description: "Otomotiv üreticisi, sermaye artırımı yapmayı planlamadığına dair bir açıklama yayımladı. Şirketin ABD borsasındaki hisseleri, açıklamanın ardından gün ortasında yüzde 3 civarında değer kazandı."
 date: 2026-12-17T17:08:07.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Kuzey Amerika'daki tesislerde önemli ölçüde duruş yaşanması bekleniyor."
-tablo: {"baslik":"Stellantis hisselerindeki günlük değişim","sutunlar":["Borsa","Değişim"],"satirlar":[["ABD","yüzde 3"],["Paris ve Milano","yüzde 2"]]}
+tablo: {"baslik":"Stellantis Hisselerindeki Günlük Değişim","sutunlar":["Borsa","Değişim"],"satirlar":[["ABD","yüzde 3"],["Paris ve Milano","yüzde 2"]]}
 why_matters: "Stellantis'in sermaye artırımı iddialarını yalanlaması, şirketin finansal planlarına ve nakit akışı hedeflerine dair yatırımcıların yakından takip ettiği bir gelişme olarak öne çıkıyor."
 key_points:
   - "Stellantis, sermaye artırımı planlamadığını açıkladı."

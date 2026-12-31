@@ -1,5 +1,5 @@
 ---
-title: "Fransa nükleer enerji yatırımları için yeşil ışık yaktı"
+title: "Fransa Nükleer Enerji Yatırımları İçin Yeşil Işık Yaktı"
 description: "Fransa, devlet destekli enerji kuruluşu EDF aracılığıyla nükleer enerji kapasitesini artırmak için 100 milyar avroluk bir yatırım programının ilk aşamasını başlatıyor. Avrupa Birliği tarafından onaylanan finansman planı kapsamında, 2038 yılından itibaren devreye girecek altı yeni nükleer santralin inşası hedefleniyor."
 date: 2026-12-10T18:59:41.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2029"
   olay: "Penly'deki santral için ilk beton dökme işleminin gerçekleştirilmesi planlanıyor."
-grafik: {"baslik":"Nükleer enerji programı aşamaları","simge":"banka","birimEtiket":"reaktör sayısı","birim":0.5,"satirlar":[{"etiket":"Birinci Aşama","metin":"6","deger":6},{"etiket":"İkinci Aşama","metin":"8","deger":8}]}
+grafik: {"baslik":"Nükleer Enerji Programı Aşamaları","simge":"banka","birimEtiket":"reaktör sayısı","birim":0.5,"satirlar":[{"etiket":"Birinci Aşama","metin":"6","deger":6},{"etiket":"İkinci Aşama","metin":"8","deger":8}]}
 why_matters: "Fransa'nın enerji bağımsızlığını artırmayı ve düşük karbonlu elektrik üretimiyle sanayileşmeyi desteklemeyi amaçlayan bu adım, ülkenin son yirmi yıldaki en büyük enerji projesi olma özelliğini taşıyor."
 key_points:
   - "100 milyar avroluk ilk aşama yatırımı"

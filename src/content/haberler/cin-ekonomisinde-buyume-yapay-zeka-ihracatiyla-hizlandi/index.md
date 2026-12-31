@@ -1,5 +1,5 @@
 ---
-title: "Çin ekonomisinde büyüme yapay zeka ihracatıyla hızlandı"
+title: "Çin Ekonomisinde Büyüme Yapay Zeka İhracatıyla Hızlandı"
 description: "Çin ekonomisi, yapay zeka ihracatındaki artışın etkisiyle yılın üçüncü çeyreğinde yüzde 4,5 büyüdü. Büyüme oranı, resmi verilere göre bir önceki döneme kıyasla hızlanma kaydetti."
 date: 2026-10-19T03:17:46.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "VietJet varlıklarına İngiltere mahkemesi kararıyla küresel dondurma kararı getirildi"
+title: "VietJet Varlıklarına İngiltere Mahkemesi Kararıyla Küresel Dondurma Kararı Getirildi"
 description: "Londra merkezli yatırım firması FitzWalter ile yaşayan borç anlaşmazlığı nedeniyle VietJet'in varlıklarına küresel dondurma kararı getirildi. Karar, 251,6 milyon dolara kadar olan varlıkları kapsıyor."
 date: 2026-10-19T08:20:00.000Z
 category: "ekonomi"

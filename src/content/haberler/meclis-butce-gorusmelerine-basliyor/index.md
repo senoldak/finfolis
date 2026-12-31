@@ -1,5 +1,5 @@
 ---
-title: "Meclis bütçe görüşmelerine başlıyor"
+title: "Meclis Bütçe Görüşmelerine Başlıyor"
 description: "Türkiye'de merkezî yönetim bütçe kanunu teklifi için aralıksız 14 günlük görüşme maratonu 7 Aralık 2026 tarihinde başlıyor. Genel Kurul oturumu saat 11.00'de başlayacak."
 date: 2026-12-06T10:04:16.000Z
 category: "ekonomi"

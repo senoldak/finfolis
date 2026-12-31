@@ -1,5 +1,5 @@
 ---
-title: "Gine en büyük üçüncü demir cevheri ihracatçısı konumuna yükseldi"
+title: "Gine En Büyük Üçüncü Demir Cevheri İhracatçısı Konumuna Yükseldi"
 description: "Gine, ekim ayında sevkiyatların 5 milyon tonu aşmasıyla dünyanın en büyük üçüncü demir cevheri ihracatçısı oldu. Ülke, Simandou'daki madencilik faaliyetlerinin başlamasının ardından sevkiyatlarını kademeli olarak artırdı."
 date: 2026-11-18T22:00:57.000Z
 category: "piyasalar"

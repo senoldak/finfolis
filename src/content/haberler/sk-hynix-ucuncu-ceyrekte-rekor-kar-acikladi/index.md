@@ -1,5 +1,5 @@
 ---
-title: "SK Hynix üçüncü çeyrekte rekor kâr açıkladı"
+title: "SK Hynix Üçüncü Çeyrekte Rekor Kâr Açıkladı"
 description: "Güney Koreli çip üreticisi SK Hynix, yapay zeka talebinin etkisiyle üçüncü çeyrekte rekor kâr açıkladı ve yaklaşık 100 trilyon won tutarında hissedar getirisi planladığını duyurdu. Şirketin faaliyet kârı geçen yılın aynı dönemine göre yüzde 632,1 arttı."
 date: 2026-10-28T03:06:38.000Z
 category: "piyasalar"

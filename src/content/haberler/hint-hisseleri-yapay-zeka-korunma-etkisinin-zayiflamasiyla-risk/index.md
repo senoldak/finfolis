@@ -1,5 +1,5 @@
 ---
-title: "Hint hisseleri yapay zekâ korunma etkisinin zayıflamasıyla risk altında"
+title: "Hint Hisseleri Yapay Zekâ Korunma Etkisinin Zayıflamasıyla Risk Altında"
 description: "NSE Nifty 50 Endeksi aralık ayında yüzde 3'ten fazla geriledi. Yıllık kazanım serisinin sürmesi için yıl sonuna kadar yüzde 3'ten fazla yükselmesi gerekiyor."
 date: 2026-12-28T01:50:14.000Z
 category: "piyasalar"

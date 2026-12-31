@@ -1,5 +1,5 @@
 ---
-title: "Trump kredi kartı faiz oranlarını sınırlamak için Demokratlarla çalışacağını söyledi"
+title: "Trump Kredi Kartı Faiz Oranlarını Sınırlamak İçin Demokratlarla Çalışacağını Söyledi"
 description: "Başkan Trump, kredi kartı faiz oranlarını sınırlamak amacıyla göreve gelecek Demokrat Kongre ile çalışacağını belirtti. Medyan kredi kartı faiz oranı yüzde 22,2 seviyesinde bulunuyor."
 date: 2026-11-21T18:27:57.000Z
 category: "ekonomi"

@@ -11,7 +11,7 @@ dizi:
   sira: 1
   toplam: 5
 uretim: yazi-isleri
-title: "Euro bölgesinde hane halkı borcu: zorluk düşük gelirlilerde"
+title: "Euro Bölgesinde Hane Halkı Borcu: Zorluk Düşük Gelirlilerde"
 description: "Avrupa Merkez Bankası'nın Kasım 2026 raporu ve Eurostat verileri, euro bölgesinde ödeme güçlüğünün genele yayılmadığını, düşük gelirli hanelerde yoğunlaştığını gösteriyor."
 category: ekonomi
 why_matters: "Toplam borç göstergeleri sakin görünürken kira, kredi ve fatura gecikmesi gelir gruplarına göre belirgin biçimde ayrışıyor. Aynı anket Türkiye'yi de kapsadığı için iki tablo yan yana okunabiliyor."
@@ -30,7 +30,7 @@ Finansal İstikrar Raporu'nun bir uyarısı da var: toplam göstergelerin çizdi
 ![Fark bandı: Euro bölgesinde gelir grupları arasındaki gecikme farkı daraldı: Düşük gelirli: 2014 yılında %12,6, 2015 yılında %11,9, 2016 yılında %10,4, 2017 yılında %9,5, 2018 yılında %9,2, 2019 yılında %8,0, 2020 yılında %9,9, 2021 yılında %9,7, 2022 yılında %9,0, 2023 yılında %8,6, 2024 yılında %8,4, 2025 yılında %8,2; Diğerleri: 2014 yılında %3,4, 2015 yılında %3,2, 2016 yılında %2,8, 2017 yılında %2,3, 2018 yılında %2,3, 2019 yılında %2,1, 2020 yılında %2,6, 2021 yılında %2,4, 2022 yılında %2,5, 2023 yılında %2,5, 2024 yılında %2,5, 2025 yılında %2,4.](./graf-1.svg)
 *Kira ya da konut kredisi ödemesi geciken hanelerde yaşayanların payı, yüzde. Kaynak: Eurostat.*
 
-## Borç yükü gelire oranla hafifledi
+## Borç Yükü Gelire Oranla Hafifledi
 
 Raporun dayanıklılık tespiti toplam göstergelerden geliyor. Eurostat'a göre euro bölgesinde hane halkının brüt borcu 2010 yılında harcanabilir gelirin %97,3'üne denk geliyordu; oran 2025 yılına kadar 16,4 puan azaldı ve geçici veriyle %80,9'a indi. Düşüşün büyük bölümü yeni sayılır: 2020 yılında oran hâlâ %94 düzeyindeydi.
 
@@ -41,7 +41,7 @@ Kredi verileri de aynı yönde. Takipteki kredi, borçlunun geri ödemesinin ola
 
 Hane halkının kırılganlığını ECB tek bir bileşik göstergeyle de izliyor; bu göstergede artı değerler daha yüksek, eksi değerler daha düşük kırılganlık anlamına geliyor. Gösterge 2009'un ikinci çeyreğinde 0,99'du; 2026'nın ikinci çeyreğinde eksi 0,74'e inmiş durumda. Toplamlara bakıldığında euro bölgesinde hane halkı, bir bütün olarak, borcunu ödemekte zorlanıyor görünmüyor.
 
-## Puan farkı daraldı, kat farkı pek değişmedi
+## Puan Farkı Daraldı, Kat Farkı Pek Değişmedi
 
 Gelir grupları ayrıldığında tablo değişiyor. Eurostat'ın anketinde düşük gelirli sayılanlar, eşdeğer geliri ülkesindeki medyanın yüzde altmışının altında kalan kişiler. Medyan, nüfusu gelire göre ikiye bölen orta noktadır; eşik her ülkede ayrı hesaplanır.
 
@@ -51,7 +51,7 @@ Bu grupta kira ya da kredi ödemesini geciktirenlerin payı 2014'te %12,6'ydı v
 
 Daralma aslında 2019 yılında tamamlanmıştı; fark o yıl 5,9 puandı, yani 2025'teki düzeyden pek uzak değildi. Düşük gelirlilerin gecikme payı 2020'de %9,9'a çıktı, izleyen yıllarda kademeli olarak geriledi ve 2025 yılında, 2019'a göre 0,2 puan yukarıda kaldı. Eldeki veriler 2020'deki artışın nedenini açıklamıyor.
 
-## Faturalar konut ödemesinden daha sık aksıyor
+## Faturalar Konut Ödemesinden Daha Sık Aksıyor
 
 Kira ve kredi, hanenin geciktirebileceği ödemelerin yalnız bir bölümü; aynı anket ısınma, elektrik, gaz ve su faturalarını da soruyor. Euro bölgesinde 2025 yılında fatura gecikmesi yaşayanların payı %7,1'di; kira ya da kredi gecikmesi yaşayanlar ise nüfusun %3,4'ünü oluşturuyordu.
 
@@ -62,7 +62,7 @@ Düşük gelirlilerde fatura gecikmesi %16,5'e ulaşıyor. Bu, eşiğin üzerind
 
 Seyir bakımından da faturalar daha olumsuz bir tablo çiziyor. Fatura gecikmesi 2019 yılından 2025 yılına nüfusun tamamında 1,2 puan yükseldi, düşük gelirlilerde 1,6 puan. Konut ödemesinde aynı yıllar arasındaki artış ise düşük gelirlilerde 0,2 puandı. Yalnız krediye ve kiraya bakan biri, bütçedeki sıkışmanın bir kısmını gözden kaçırır.
 
-## En düşük gelirli kiracılarda gecikme beklentisi arttı
+## En Düşük Gelirli Kiracılarda Gecikme Beklentisi Arttı
 
 Eurostat'ın anketi geriye bakıyor; ECB'nin Tüketici Beklentileri Anketi ise hanelere önümüzdeki üç ayda ödemelerini geciktirmeyi bekleyip beklemediklerini soruyor. Raporun veri ekinde kira ve konut kredisi için en düşük iki gelir grubunun yanıtları yer alıyor; bunlar gerçekleşmiş gecikme değil, beklenti.
 
@@ -75,7 +75,7 @@ Bir yıl içindeki değişim de eşit dağılmadı. 2025'in üçüncü çeyreği
 
 Daha eski bir çeyreği başlangıç alan karşılaştırma ise ters yönü gösteriyor. En düşük gelir grubunun kirada gecikme beklentisi 2024'ün ilk çeyreğinde %11,9'du; sonraki çeyreklerdeki iniş çıkışların ardından pay 1,7 puan azalmış durumda. Beklenti çeyrekten çeyreğe dalgalandığı için, bir yıllık artıştan kalıcı bir yön çıkarmak güç.
 
-## Düşük gelirlilerin kredileri faiz değişimlerine daha açık
+## Düşük Gelirlilerin Kredileri Faiz Değişimlerine Daha Açık
 
 ECB'nin Ekonomi Bülteni'nde 2025 yılında yayımlanan bir incelemeye göre konut kredisi olan düşük gelirli hanelerin ya değişken faizle borçlanmış olması ya da sabit faiz süresinin birkaç yıl içinde dolması daha olası. Şubat 2025 anketinde en düşük gelirli beşte birlik dilimin konut kredilerinde değişken faizlilerin payı %32, en yüksek gelirli dilimde %17 çıktı.
 
@@ -85,7 +85,7 @@ Faizler 2021'in sonundan bu yana yükseldi: euro bölgesinde yeni konut krediler
 
 Finansal İstikrar Raporu, gelir tarafıyla ilgili bir koşula da yer veriyor: işgücü piyasası ya da reel gelirler zayıflarsa geri ödeme gücü yavaş yavaş aşınabilir. ECB'nin veri ekinde reel harcanabilir gelir büyümesi 2026'nın ilk çeyreğinde %0,8, ikinci çeyreğinde %0,05 görünüyor. [İşsizlik oranı](/haber/abd-tarim-disi-istihdam-issizlik-orani-kimleri-saymiyor/) ise Ekim 2025'ten Ekim 2026'ya 0,3 puan yükseldi. Bu iki gösterge raporun koşulunun gerçekleştiğini kanıtlamaz, yalnız hangi verilerin izlendiğini gösterir.
 
-## Türkiye'de konut ödemesinde gecikme azaldı, faturada ayrışma büyüdü
+## Türkiye'de Konut Ödemesinde Gecikme Azaldı, Faturada Ayrışma Büyüdü
 
 Türkiye için de Eurostat aynı anketin uyumlaştırılmış sonuçlarını yayımlıyor. Kira ya da konut kredisini geciktirenlerin payı 2014'te %10,3'tü, 2025'te %4,5'e indi. Euro bölgesiyle aradaki fark da bu sürede 5,3 puandan 1,1 puana geriledi.
 
@@ -98,7 +98,7 @@ Fatura tarafında ise son yıl farklı bir yöne işaret ediyor. Düşük gelirl
 
 Hane bütçesindeki öteki borçlar bu karşılaştırmanın dışında kalıyor. Konut ödemesindeki gecikme ölçüsü yalnız oturulan konutun kirasını ve kredisini kapsıyor; [kredi kartı faizinin nasıl belirlendiği](/haber/kredi-karti-faizi-nasil-belirlenir-referans-oran-dilimler/) ayrı bir konu.
 
-## Gecikme oranı borçluları değil bütün nüfusu sayıyor
+## Gecikme Oranı Borçluları Değil Bütün Nüfusu Sayıyor
 
 Kirası ya da kredisi olmayanlar da gecikme oranının içinde, çünkü Eurostat bu oranı toplam nüfus üzerinden buluyor. Bu yüzden %3,4'lük oran, borçlu hanelerin yüzde kaçının zorlandığını söylemez. Kira ile kredi de tek soruda birleştiği için gecikmenin ne kadarının banka borcundan geldiği bu seriden ayrılamıyor.
 
@@ -106,7 +106,7 @@ Karşılaştırılan ölçülerin tanımları da birbirini tutmuyor. Ankette tek
 
 Gelir grupları da kaynağa göre değişiyor. Eurostat, yoksulluk riski eşiğinin altında kalanları üzerindekilerden ayırıyor; ECB'nin anketi ise eşik yerine gelir dilimlerini kullanıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 ECB'nin Kasım 2026 Finansal İstikrar Raporu'nda hane halkına ayrılan bölümü (s. 26–28) okuduk; beklenti, kırılganlık göstergesi ve reel gelir rakamlarını raporun veri ekinden aldık. Beklenti serisinin 2023'ün üçüncü çeyreğinden başlayan bölümünü kullandık. Veri eki reel gelir büyümesinin hangi döneme göre hesaplandığını belirtmediği için bu rakamı yıllık ya da çeyreklik diye adlandırmadık.
 

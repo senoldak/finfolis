@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong ekonomisinde beklenmedik büyüme beş yılın zirvesine ulaştı"
+title: "Hong Kong Ekonomisinde Beklenmedik Büyüme Beş Yılın Zirvesine Ulaştı"
 description: "Hong Kong ekonomisi yılın üçüncü çeyreğinde yüzde 5,2 büyüyerek son beş yılın en hızlı seviyesine ulaştı. Büyümenin arkasında ihracat artışı ve gelişen yatırımlar yer aldı."
 date: 2026-11-03T10:24:54.000Z
 category: "ekonomi"

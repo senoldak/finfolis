@@ -1,5 +1,5 @@
 ---
-title: "Yaşlanan nüfus kamu borçlarını artırabilir"
+title: "Yaşlanan Nüfus Kamu Borçlarını Artırabilir"
 description: "S&P Global Ratings, yeni politika adımları atılmadığı takdirde 2070 yılına kadar ülkelerin yüzde 75'inden fazlasının spekülatif kredi notu seviyesine gerileyebileceği uyarısında bulundu. Kurum, mevcut eğilimlerin sürmesi halinde medyan net kamu borcunun gayrisafi yurtiçi hasılaya oranının yüzde 186'ya yükselebileceğini hesapladı."
 date: 2026-12-17T19:02:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2029"
   olay: "Simülasyon senaryosuna göre hükümetlerin politika değişikliği yapmaması beklenen dönem."
-tablo: {"baslik":"Ekonomi gruplarına göre 2070 borç projeksiyonları","sutunlar":["Ekonomi Grubu","2070 Borç Oranı"],"satirlar":[["Gelişmekte olan piyasalar","yüzde 211"],["Gelişmiş ekonomiler","yüzde 189"],["Düşük gelirli gelişen ülkeler","yüzde 104"]]}
+tablo: {"baslik":"Ekonomi Gruplarına Göre 2070 Borç Projeksiyonları","sutunlar":["Ekonomi Grubu","2070 Borç Oranı"],"satirlar":[["Gelişmekte olan piyasalar","yüzde 211"],["Gelişmiş ekonomiler","yüzde 189"],["Düşük gelirli gelişen ülkeler","yüzde 104"]]}
 why_matters: "Yaşlanan nüfusun getirdiği artan emeklilik ve sağlık harcamaları, küresel çapta kamu maliyelerini zorlayarak uzun vadeli borç yükü risklerini beraberinde getiriyor."
 key_points:
   - "Ülkelerin yüzde 75'inden fazlası 2070'e kadar spekülatif kredi notu seviyesine gerileyebilir."

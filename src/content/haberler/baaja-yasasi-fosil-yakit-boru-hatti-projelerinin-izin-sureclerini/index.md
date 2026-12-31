@@ -1,5 +1,5 @@
 ---
-title: "Baaja yasası fosil yakıt boru hattı projelerinin izin süreçlerini hızlandırıyor"
+title: "Baaja Yasası Fosil Yakıt Boru Hattı Projelerinin İzin Süreçlerini Hızlandırıyor"
 description: "Donald Trump tarafından imzalanan Bipartisan American Affordability and Jobs Act (Baaja), enerji altyapı projelerinde izin süreçlerini kolaylaştırıyor. Yeni düzenleme, çevresel incelemeleri daraltarak ve yasal itiraz sürelerini kısaltarak boru hattı inşaatlarının önünü açmayı hedefliyor."
 date: 2026-12-14T11:00:19.000Z
 category: "ekonomi"

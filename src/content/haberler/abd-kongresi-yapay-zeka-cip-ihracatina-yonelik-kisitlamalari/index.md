@@ -1,5 +1,5 @@
 ---
-title: "ABD Kongresi yapay zekâ çip ihracatına yönelik kısıtlamaları sıkılaştırdı"
+title: "ABD Kongresi Yapay Zekâ Çip İhracatına Yönelik Kısıtlamaları Sıkılaştırdı"
 description: "ABD Temsilciler Meclisi, Çin'in gelişmiş yapay zekâ çiplerine erişimini sınırlamayı hedefleyen yasa paketini 331-0 oyla kabul etti. Kararın ardından çip üreticilerinin hisselerinde piyasa kapanışı sonrası işlemlerde düşüşler kaydedildi."
 date: 2026-12-22T09:37:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "331-0"
   - etiket: "Çip ihracat yasağı süresi"
     deger: "18 ay"
-tablo: {"baslik":"Bazı çip üreticilerinin hisse değişimleri","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["Nvidia","-3,87"],["AMD","-4,3"],["ASML","-2,96"]]}
+tablo: {"baslik":"Bazı Çip Üreticilerinin Hisse Değişimleri","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["Nvidia","-3,87"],["AMD","-4,3"],["ASML","-2,96"]]}
 why_matters: "Bu düzenleme, küresel çip tedarik zincirini ve teknoloji ticaretini etkileyerek, yapay zekâ çiplerinin üretim ve dağıtım süreçlerinde yeni bir dönemi başlatıyor."
 key_points:
   - "Temsilciler Meclisi, ihracat kısıtlamalarını içeren yasa paketini 331-0 oyla kabul etti."

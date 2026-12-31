@@ -1,5 +1,5 @@
 ---
-title: "Fujairah ham petrol yüklemeleri kapasitenin üzerine çıktı"
+title: "Fujairah Ham Petrol Yüklemeleri Kapasitenin Üzerine Çıktı"
 description: "Kasım 2026 döneminde Fujairah limanındaki ham petrol yüklemeleri 237,2 milyon varile ulaştı ve bu miktar boru hattı kapasitesinin oldukça üzerinde gerçekleşti."
 date: 2026-12-18T22:00:58.000Z
 category: "piyasalar"

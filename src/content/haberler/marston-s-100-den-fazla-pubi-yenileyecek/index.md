@@ -1,5 +1,5 @@
 ---
-title: "Marston's 100'den fazla pub'ı yenileyecek"
+title: "Marston's 100'den Fazla Pub'ı Yenileyecek"
 description: "İngiltere merkezli pub grubu Marston's, artan kâr açıklamasının ardından 100'den fazla pub'ını spor odaklı mekânlara dönüştürmek için yatırım yapacağını duyurdu. Şirketin vergi öncesi kârı yüzde 18,4 artarak 85,4 milyon sterline yükseldi."
 date: 2026-11-24T12:27:36.000Z
 category: "ekonomi"

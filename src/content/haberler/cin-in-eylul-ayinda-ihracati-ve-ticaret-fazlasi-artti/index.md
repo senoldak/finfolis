@@ -1,5 +1,5 @@
 ---
-title: "Çin'in eylül ayında ihracatı ve ticaret fazlası arttı"
+title: "Çin'in Eylül Ayında İhracatı ve Ticaret Fazlası Arttı"
 description: "Çin'in eylül ayında ihracatı yıllık bazda yüzde 36,3 arttı. Ticaret fazlası da 133,53 milyar ABD dolarına yükseldi."
 date: 2026-10-14T06:49:00.000Z
 category: "ekonomi"

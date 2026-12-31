@@ -1,5 +1,5 @@
 ---
-title: "ASML hissesi son 2 yılın en sert günlük yükselişini yaşadı"
+title: "ASML Hissesi Son 2 Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "ASML hissesi, 23 Kasım 2026 günü bir önceki kapanışa göre yüzde 8,9 yükselerek €1.272,20 seviyesinden kapandı."
 date: 2026-11-22T21:00:00.000Z
 category: "borsa"

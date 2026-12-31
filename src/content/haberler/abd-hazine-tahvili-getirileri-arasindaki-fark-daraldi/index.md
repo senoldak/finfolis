@@ -1,5 +1,5 @@
 ---
-title: "ABD Hazine tahvili getirileri arasındaki fark daraldı"
+title: "ABD Hazine Tahvili Getirileri Arasındaki Fark Daraldı"
 description: "ABD'de 10 yıllık tahvil getirisi ile 3 aylık ve 2 yıllık tahviller arasındaki farkın azaldığı gözlemlenirken, 2 ile 5 yıllık vadeler arasında getiri eğrisi yatay bir seyir izledi."
 date: 2026-12-10T23:11:20.000Z
 category: "ekonomi"

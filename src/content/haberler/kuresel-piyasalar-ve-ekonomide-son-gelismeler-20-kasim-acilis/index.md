@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve ekonomide son gelişmeler · 20 Kasım, açılış"
+title: "Küresel Piyasalar ve Ekonomide Son Gelişmeler · 20 Kasım, Açılış"
 description: "Anthropic tarihin en büyük halka arzlarından birini gerçekleştirirken, GTA VI ise yüksek satış beklentileriyle öne çıkıyor. Volkswagen ise maliyet kesintileri nedeniyle sendikalarla sert bir sürece giriyor."
 date: 2026-11-20T09:28:57.000Z
 category: "ekonomi"

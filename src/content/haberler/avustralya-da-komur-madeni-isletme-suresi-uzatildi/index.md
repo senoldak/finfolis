@@ -1,5 +1,5 @@
 ---
-title: "Avustralya'da kömür madeni işletme süresi uzatıldı"
+title: "Avustralya'da Kömür Madeni İşletme Süresi Uzatıldı"
 description: "Avustralya hükümeti, Hunter Vadisi'ndeki kömür madeninin işletme süresini 2040'lı yıllara kadar uzatma kararı aldı. Bu kararla birlikte madenden 430 milyon ton ilave kömür çıkarılması planlanıyor."
 date: 2026-12-03T07:30:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "809 milyon ton CO2"
   - etiket: "Emisyon azaltım hedefi"
     deger: "yüzde 43"
-tablo: {"baslik":"Hunter Vadisi maden sahaları işletme süreleri","sutunlar":["Maden Sahası","Eski Kapanış","Yeni Kapanış"],"satirlar":[["1. Saha","2026","2045"],["2. Saha","2030","2042"]]}
+tablo: {"baslik":"Hunter Vadisi Maden Sahaları İşletme Süreleri","sutunlar":["Maden Sahası","Eski Kapanış","Yeni Kapanış"],"satirlar":[["1. Saha","2026","2045"],["2. Saha","2030","2042"]]}
 why_matters: "Bu karar, Avustralya'nın iklim hedefleri ile ekonomik kalkınma ve enerji ihtiyacı arasındaki denge arayışını yansıtması açısından önem taşıyor."
 key_points:
   - "Maden işletme süresi 2045 yılına kadar uzatıldı."

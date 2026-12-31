@@ -1,5 +1,5 @@
 ---
-title: "Batılı petrol şirketlerinin kârı 200 milyar doları aşacak"
+title: "Batılı Petrol Şirketlerinin Kârı 200 Milyar Doları Aşacak"
 description: "İran ile yaşanan çatışmaların tetiklediği enerji fiyatlarındaki artış, sektörün kazançlarını ikiye katladı. Sekiz büyük petrol şirketinin 2026 yılı toplam kârının 218 milyar dolara ulaşması bekleniyor."
 date: 2026-12-24T07:00:55.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "96 dolar"
   - etiket: "ExxonMobil 2026 Kârı"
     deger: "56,5 milyar dolar"
-tablo: {"baslik":"Petrol şirketlerinin yıllık kâr karşılaştırması (milyar $)","sutunlar":["Şirket","2025 Kârı","2026 Kârı"],"satirlar":[["ExxonMobil","30","56,5"],["Shell","18,5","36,5"],["Chevron","13,5","36,2"],["Equinor","6,4","14,3"],["ConocoPhillips","7,7","14,3"]]}
+tablo: {"baslik":"Petrol Şirketlerinin Yıllık Kâr Karşılaştırması (Milyar $)","sutunlar":["Şirket","2025 Kârı","2026 Kârı"],"satirlar":[["ExxonMobil","30","56,5"],["Shell","18,5","36,5"],["Chevron","13,5","36,2"],["Equinor","6,4","14,3"],["ConocoPhillips","7,7","14,3"]]}
 why_matters: "Enerji fiyatlarındaki dalgalanmaların küresel tedarik zinciri ve jeopolitik gerilimlerle doğrudan ilişkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Sekiz büyük petrol şirketinin 2026 yılı toplam kâr beklentisi 218 milyar dolar."

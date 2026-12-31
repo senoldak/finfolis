@@ -1,5 +1,5 @@
 ---
-title: "İngiltere ekonomisinde yapay zekâ yatırımları tüketimdeki yavaşlamayı dengeliyor"
+title: "İngiltere Ekonomisinde Yapay Zekâ Yatırımları Tüketimdeki Yavaşlamayı Dengeliyor"
 description: "İngiltere ekonomisinin, artan yapay zekâ yatırımlarının yavaşlayan tüketici harcamalarını dengelemesiyle 2027 yılında yüzde 1,3 büyüyeceği tahmin ediliyor. Ekonominin bu yılı ise yüzde 1,5 büyüme ile tamamlaması bekleniyor."
 date: 2026-12-07T00:01:00.000Z
 category: "piyasalar"

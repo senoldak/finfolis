@@ -1,5 +1,5 @@
 ---
-title: "Goldman Sachs: ABD-Çin teknoloji rekabeti veri merkezlerine odaklanıyor"
+title: "Goldman Sachs: ABD-Çin Teknoloji Rekabeti Veri Merkezlerine Odaklanıyor"
 description: "Goldman Sachs, ABD ve Çin arasındaki teknoloji rekabetinin veri merkezi hesaplama gücüne kaydığını belirtiyor. İki ülke arasındaki ticaret ateşkesi 10 Ocak 2027 tarihinde sona eriyor."
 date: 2026-12-06T18:10:02.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Altria ve Japan Tobacco'dan Imperial Brands için yeni teklif"
+title: "Altria ve Japan Tobacco'dan Imperial Brands İçin Yeni Teklif"
 description: "Altria ve Japan Tobacco, İngiliz tütün üreticisi Imperial Brands için dördüncü kez satın alma teklifi sundu. Hisse başına 39,77 sterline yükseltilen teklif, nakit ödeme ve temettüleri içeriyor."
 date: 2026-12-21T09:21:16.000Z
 category: "ekonomi"
@@ -20,7 +20,7 @@ sirada:
   tarih: "24 Aralık 2026"
   olay: "Konsorsiyumun kesin teklif sunması veya süreçten çekilmesi için son tarih."
 tablo: {"baslik":"Teklifin Bileşenleri","sutunlar":["Kalem","Değer"],"satirlar":[["Toplam Teklif","38,1 milyar dolar"],["Hisse Başına Teklif","39,77 sterlin"],["Nakit Ödeme","38,50 sterlin"],["Temettü Payı","1,27 sterlin"]]}
-grafik: {"baslik":"Hisse başına teklif değişimi","simge":"lira","birimEtiket":"sterlin","birim":2,"satirlar":[{"etiket":"Önceki Teklif","metin":"38,00","deger":38},{"etiket":"Yeni Teklif","metin":"39,77","deger":39.77}]}
+grafik: {"baslik":"Hisse Başına Teklif Değişimi","simge":"lira","birimEtiket":"sterlin","birim":2,"satirlar":[{"etiket":"Önceki Teklif","metin":"38,00","deger":38},{"etiket":"Yeni Teklif","metin":"39,77","deger":39.77}]}
 why_matters: "Tütün sektöründeki bu girişim, şirketlerin sigara pazarındaki daralmaya karşı elektronik sigara gibi yeni kategorilere odaklanma stratejilerini ve sektördeki konsolidasyon arayışlarını yansıtıyor."
 key_points:
   - "Hisse başına teklif 39,77 sterline yükseltildi."

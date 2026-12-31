@@ -1,5 +1,5 @@
 ---
-title: "Karadeniz ticaretinde Ukrayna savaşı kaynaklı riskler artıyor"
+title: "Karadeniz Ticaretinde Ukrayna Savaşı Kaynaklı Riskler Artıyor"
 description: "Rusya'nın Odesa yakınlarında üç kargo gemisini vurduğunu açıklaması, bölgedeki ticari faaliyetler üzerindeki baskıyı artırdı. 14 Aralık 2026 itibarıyla yaşanan bu gelişmeler, küresel emtia tedarik zincirleri için endişeleri beraberinde getiriyor."
 date: 2026-12-14T11:00:49.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 9"
   - etiket: "Bütçe açığı tahmini"
     deger: "40 milyar avro"
-grafik: {"baslik":"Rusya'nın yıllık toprak kazanımı (kilometrekare)","simge":"sepet","birimEtiket":"kilometrekare","birim":250,"satirlar":[{"etiket":"2025","metin":"4.232","deger":4232},{"etiket":"2026 (Ocak-Kasım)","metin":"562","deger":562}]}
+grafik: {"baslik":"Rusya'nın Yıllık Toprak Kazanımı (Kilometrekare)","simge":"sepet","birimEtiket":"kilometrekare","birim":250,"satirlar":[{"etiket":"2025","metin":"4.232","deger":4232},{"etiket":"2026 (Ocak-Kasım)","metin":"562","deger":562}]}
 why_matters: "Karadeniz'deki ticari gemilere yönelik saldırılar, küresel emtia tedarik zincirini bozma potansiyeli taşıdığı için yakından izleniyor. Ayrıca savaşın uzaması, enerji fiyatları ve bölgesel ekonomik istikrar üzerinde baskı oluşturmaya devam ediyor."
 key_points:
   - "Rusya'nın 2026 yılındaki toprak kazanımı 562 kilometrekarede kaldı"

@@ -1,5 +1,5 @@
 ---
-title: "ABD tahvil piyasasında 2027 toparlanma beklentisi"
+title: "ABD Tahvil Piyasasında 2027 Toparlanma Beklentisi"
 description: "Wall Street'in büyük bankaları, ABD Hazine tahvil piyasasının 2027 yılında toparlanma sürecine gireceğini öngörüyor. Tahvil getirileri, bu yılın başlarında çok yıllık zirvelere ulaşmıştı."
 date: 2026-12-03T20:44:02.000Z
 category: "piyasalar"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "Gelecek hafta"
   olay: "Fed toplantısı ve faiz kararı"
-tablo: {"baslik":"10 yıllık tahvil getirisi karşılaştırması","sutunlar":["Dönem veya Kurum","Getiri (yüzde)"],"satirlar":[["Güncel","5,09"],["Yılın başındaki zirve","5,36"],["Goldman Sachs 2027 tahmini","4,6"],["JPMorgan ve Morgan Stanley 2027 tahmini","5,0"]]}
-grafik: {"baslik":"10 yıllık tahvil getirisi beklentileri","simge":"banka","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Mevcut Seviye","metin":"5,09","deger":5.09},{"etiket":"JPMorgan/Morgan Stanley (2027 Sonu)","metin":"5,00","deger":5},{"etiket":"Goldman Sachs (2027 Sonu)","metin":"4,60","deger":4.6}]}
+tablo: {"baslik":"10 Yıllık Tahvil Getirisi Karşılaştırması","sutunlar":["Dönem veya Kurum","Getiri (yüzde)"],"satirlar":[["Güncel","5,09"],["Yılın başındaki zirve","5,36"],["Goldman Sachs 2027 tahmini","4,6"],["JPMorgan ve Morgan Stanley 2027 tahmini","5,0"]]}
+grafik: {"baslik":"10 Yıllık Tahvil Getirisi Beklentileri","simge":"banka","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Mevcut Seviye","metin":"5,09","deger":5.09},{"etiket":"JPMorgan/Morgan Stanley (2027 Sonu)","metin":"5,00","deger":5},{"etiket":"Goldman Sachs (2027 Sonu)","metin":"4,60","deger":4.6}]}
 why_matters: "Fed'in faiz artırım döngüsünün sona ermesi ve enflasyonun ılımlılaşması, tahvil piyasasındaki baskının azalması için kritik bir dönüm noktası olarak görülüyor."
 key_points:
   - "10 yıllık tahvil getirisi yüzde 5,09 seviyesinde bulunuyor."

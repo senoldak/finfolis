@@ -1,5 +1,5 @@
 ---
-title: "Kolombiya artan LNG ithalatına yöneliyor"
+title: "Kolombiya Artan LNG İthalatına Yöneliyor"
 description: "Yerli üretimdeki düşüş ve kuraklık riski ülkeyi dış alıma itiyor. Temmuz ayında ithal LNG ülke gaz arzının yüzde 31'ine ulaştı."
 date: 2026-12-29T20:30:00.000Z
 category: "piyasalar"

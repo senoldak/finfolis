@@ -1,5 +1,5 @@
 ---
-title: "Palantir hissesi tüm zamanların en yüksek kapanışını gördü"
+title: "Palantir Hissesi Tüm Zamanların En Yüksek Kapanışını Gördü"
 description: "Palantir hissesi, 30 Aralık 2026 kapanışında $212,92 ile tüm zamanların en yüksek günlük kapanışına ulaştı; önceki rekor $209,05 idi."
 date: 2026-12-29T21:00:00.000Z
 category: "borsa"

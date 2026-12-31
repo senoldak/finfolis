@@ -1,5 +1,5 @@
 ---
-title: "Konteyner gemileri Süveyş Kanalı rotasına geri dönüyor"
+title: "Konteyner Gemileri Süveyş Kanalı Rotasına Geri Dönüyor"
 description: "Kızıldeniz'deki güvenlik endişeleri nedeniyle Afrika'nın güneyine yönelen konteyner gemileri, rotalarını yeniden Süveyş Kanalı'na çevirmeye başladı. Süveyş üzerinden yapılan geçişlerin oranı eylül ayında yüzde 29 seviyesindeyken, 6 Aralık'a kadar olan iki haftalık dönemde yüzde 50'ye ulaştı."
 date: 2026-12-21T11:00:59.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "11 gün"
   - etiket: "Haftalık Cape geçişi"
     deger: "82"
-grafik: {"baslik":"Süveyş Kanalı geçiş oranındaki değişim","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Eylül","metin":"29","deger":29},{"etiket":"Ekim","metin":"37","deger":37},{"etiket":"Kasım","metin":"47","deger":47},{"etiket":"Aralık","metin":"50","deger":50}]}
+grafik: {"baslik":"Süveyş Kanalı Geçiş Oranındaki Değişim","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Eylül","metin":"29","deger":29},{"etiket":"Ekim","metin":"37","deger":37},{"etiket":"Kasım","metin":"47","deger":47},{"etiket":"Aralık","metin":"50","deger":50}]}
 why_matters: "Süveyş Kanalı'na dönüş, küresel tedarik zincirlerinde sefer sürelerini kısaltarak maliyetleri düşürme potansiyeli taşıyor. Bu durum, deniz taşımacılığı kapasitesinin daha verimli kullanılmasına ve lojistik süreçlerin hızlanmasına katkı sağlıyor."
 key_points:
   - "Süveyş rotasının payı eylül ayında yüzde 29 iken aralık başında yüzde 50'ye çıktı"

@@ -1,5 +1,5 @@
 ---
-title: "Almanya ithalat fiyatları Kasım ayında yüzde 0,3 geriledi"
+title: "Almanya İthalat Fiyatları Kasım Ayında Yüzde 0,3 Geriledi"
 description: "Almanya'da ithalat fiyatları Kasım ayında aylık bazda yüzde 0,3 düşüş gösterdi. Enerji fiyatlarındaki gerilemenin etkisiyle yaşanan bu düşüşe rağmen, enerji dışı kalemlerdeki maliyet baskıları devam ediyor."
 date: 2026-12-23T07:00:20.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 68,1"
   - etiket: "Enerji dışı fiyatlar (yıllık)"
     deger: "yüzde 5,9"
-tablo: {"baslik":"Kasım ayı ithalat fiyatlarında aylık değişim","sutunlar":["Kategori","Değişim (yüzde)"],"satirlar":[["Enerji","-2,6"],["Ara malları","-0,4"],["Sermaye malları","+0,6"],["Tüketim malları","+0,3"]]}
+tablo: {"baslik":"Kasım Ayı İthalat Fiyatlarında Aylık Değişim","sutunlar":["Kategori","Değişim (yüzde)"],"satirlar":[["Enerji","-2,6"],["Ara malları","-0,4"],["Sermaye malları","+0,6"],["Tüketim malları","+0,3"]]}
 why_matters: "İthalat fiyatlarındaki seyir, Alman işletmelerinin maliyet yapısını ve nihai tüketici enflasyonunu etkileme potansiyeli nedeniyle yakından izleniyor. Enerji fiyatlarındaki oynaklık, ülkenin enflasyon görünümü üzerinde risk oluşturmaya devam ediyor."
 cover: kapak.png
 coverAlt: "Kasım aylık değişim %-0,3"

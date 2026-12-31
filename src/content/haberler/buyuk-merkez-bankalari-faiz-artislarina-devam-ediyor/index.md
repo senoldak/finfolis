@@ -1,5 +1,5 @@
 ---
-title: "Büyük merkez bankaları faiz artışlarına devam ediyor"
+title: "Büyük Merkez Bankaları Faiz Artışlarına Devam Ediyor"
 description: "Dünyanın önde gelen merkez bankaları yıl sonuna yaklaşırken sıkılaştırma adımlarını sürdürüyor. 10 Aralık 2026 itibarıyla birçok ekonomi faiz artırım döngüsüne devam ederken, 2027 yılı için para politikalarında ayrışma bekleniyor."
 date: 2026-12-10T13:57:56.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "İngiltere Merkez Bankası'nın faiz kararı bekleniyor."
-tablo: {"baslik":"Merkez Bankası faiz oranları","sutunlar":["Banka","Faiz Oranı (Yüzde)"],"satirlar":[["Avustralya","4,85"],["Norveç","4,5"],["Yeni Zelanda","3,0"],["Kanada","2,75"],["İsveç","2,0"],["Japonya","1,5"]]}
+tablo: {"baslik":"Merkez Bankası Faiz Oranları","sutunlar":["Banka","Faiz Oranı (Yüzde)"],"satirlar":[["Avustralya","4,85"],["Norveç","4,5"],["Yeni Zelanda","3,0"],["Kanada","2,75"],["İsveç","2,0"],["Japonya","1,5"]]}
 why_matters: "Merkez bankalarının faiz kararları, küresel piyasalardaki borçlanma maliyetlerini ve ekonomik büyüme beklentilerini etkiliyor."
 key_points:
   - "Fed, çarşamba günü faiz oranlarını çeyrek puan artırdı."

@@ -1,5 +1,5 @@
 ---
-title: "Audi ABD'de ilk otomobil fabrikasını kurmayı planlıyor"
+title: "Audi ABD'de İlk Otomobil Fabrikasını Kurmayı Planlıyor"
 description: "Alman otomobil üreticisi Audi, Amerika Birleşik Devletleri'ndeki ilk fabrika yatırımı için yaklaşık 4 milyar ABD doları harcamayı planlıyor. Georgia eyaletinde kurulması öngörülen tesisin yıllık 200.000 araç kapasitesine ulaşması hedefleniyor."
 date: 2026-10-25T09:15:55.000Z
 category: "ekonomi"

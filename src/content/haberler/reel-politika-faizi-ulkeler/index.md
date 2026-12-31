@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "Faiz–enflasyon farkında Türkiye, Brezilya ve Kolombiya'dan sonra"
 coverSitede: false
 uretim: yazi-isleri
-title: "Faiz–enflasyon farkında Türkiye, Brezilya ve Kolombiya'dan sonra"
+title: "Faiz–enflasyon Farkında Türkiye, Brezilya ve Kolombiya'dan Sonra"
 description: "Ağustos 2026'da on dokuz ekonominin politika faizi ve yıllık enflasyonu yan yana konduğunda en yüksek faiz de en yüksek enflasyon da Türkiye'de; aradaki fark ise listenin üçüncü sırasında."
 category: piyasalar
 why_matters: "Faiz ile enflasyon arasındaki fark, faizlerin fiyat artışlarına göre nerede durduğunu anlamak için kullanılan basit bir ölçü; Türkiye'deki farkı başka ülkelerle karşılaştırmak, tek başına bakıldığında görülmeyen bir bağlam veriyor."
@@ -24,7 +24,7 @@ Sitede daha önce Türkiye kendi geçmişiyle karşılaştırılmıştı. Bu yaz
 
 Türkiye'deki faiz düzeyi tek başına bakıldığında başka örneklerin çok üstünde görünüyor. Enflasyon da o kadar yüksek olduğu için fark, Latin Amerika'daki iki ekonominin gerisinde kalıyor. Yüzde olarak bakıldığında ise tablo bir kez daha değişiyor.
 
-## Listenin üst ve alt ucu
+## Listenin Üst ve Alt Ucu
 
 Sıralamadaki on dokuz ekonominin hepsinde iki veri aynı kaynaktan geliyor. Politika faizi Uluslararası Ödemeler Bankası'nın (BIS) aylık serisinden, yıllık enflasyon Uluslararası Para Fonu'nun (IMF) tüketici fiyat endeksi veri setinden alındı. İkisi de Türkiye Cumhuriyet Merkez Bankası'nın (TCMB) Elektronik Veri Dağıtım Sistemi'nde (EVDS) yayımlanıyor.
 
@@ -41,7 +41,7 @@ Gelişmiş ve gelişmekte olan ekonomiler sıralamada belirgin biçimde ayrış�
 
 Asya'daki üç ekonomi listenin farklı yerlerine dağılıyor. Endonezya 2,56 puan ile altıncı sırada. Çin'de enflasyon %0,8 ile listenin en düşüklerinden; %3'lük faizle fark 2,2 puan. Tayland ise en altta.
 
-## Aynı fark, çok farklı düzeyler
+## Aynı Fark, Çok Farklı Düzeyler
 
 Türkiye ile Kolombiya'nın farkı birbirine yakın: 5,49 ve 5,76 puan. Bu iki sayının arkasındaki düzeyler ise çok farklı. Kolombiya'da %12'lik faiz %6,24'lük enflasyonla karşılaşıyor. Türkiye'de %37'lik faiz %31,51'lik enflasyonla karşılaşıyor.
 
@@ -54,7 +54,7 @@ Enflasyonun düzeyine bakınca Türkiye ile ikinci sıradaki ekonomi arasındaki
 
 Dolayısıyla iki ayrı soru var. Birincisi, faiz enflasyonun kaç puan üstünde? Bu soruda Türkiye üst sıralarda. İkincisi, iki sayı mutlak olarak ne kadar büyük? Bu soruda Türkiye listenin başında. Sıralamayı okurken hangisinin sorulduğunu ayırmak gerekiyor.
 
-## Bir yılda sıra nasıl değişti
+## Bir Yılda Sıra Nasıl Değişti
 
 Ağustos 2025'te aynı hesabı yaptığımızda tablo başkaydı. Türkiye'de politika faizi %43, yıllık enflasyon %32,95'ti; fark 10,05 puan ile on dokuz ekonominin en genişiydi. Brezilya 9,87 puan ile ikinci sıradaydı.
 
@@ -69,7 +69,7 @@ Kolombiya ile Macaristan'daki genişlemeler farklı yollardan geldi. Kolombiya'd
 
 Peru örneği de enflasyon tarafının gücünü gösteriyor. Orada politika faizi yalnız 0,25 puan indi. Fark yine de 3,14 puan daraldı; bunun büyük kısmı yıllık enflasyonun %1,18'den %4,06'ya yükselmesinden geliyor.
 
-## Türkiye'deki daralmanın iki parçası
+## Türkiye'deki Daralmanın İki Parçası
 
 Türkiye'deki 4,56 puanlık daralmayı iki parçaya ayırmak mümkün, çünkü fark iki sayının çıkarılmasından oluşuyor. Bir yanda politika faizi var: Ağustos 2025'teki %43'ten Ağustos 2026'daki %37'ye 6 puan indi. Öbür yanda enflasyon var: %32,95'ten %31,51'e 1,44 puan geriledi.
 
@@ -85,7 +85,7 @@ Aynı ayrıştırma, Türkiye'nin bir yıllık faiz değişimini başka ekonomil
 
 Burada faiz kararlarının gerekçesini ya da etkisini tartışmıyoruz. Her merkez bankası kararını kendi belgesinde açıklıyor. Yalnız iki resmî serinin aynı aydaki farkına ve bu farkın bir yılda nasıl değiştiğine bakıyoruz.
 
-## Yüzde ölçüsüyle başka bir sıra
+## Yüzde Ölçüsüyle Başka Bir Sıra
 
 Puan farkı tek ölçü değil. Aynı iki veriyle başka bir soru da sorulabilir: politika faizi yıllık enflasyonu yüzde olarak ne kadar aşıyor? Bu ölçüye göre sıralama baştan aşağı değişiyor.
 
@@ -98,7 +98,7 @@ Puan farkı tek ölçü değil. Aynı iki veriyle başka bir soru da sorulabilir
 
 Yine de yüzde ölçüsü bir şeyi hatırlatıyor: aynı puan farkı, enflasyonun çok yüksek olduğu bir ekonomide düşük enflasyonlu bir ekonomideki farkla aynı anlamı taşımayabilir. İki ölçü birlikte okunduğunda Türkiye için tablo şöyle: puan farkında üst sıralarda, yüzde aşımda ortada.
 
-## Çıkarmanın gösteremedikleri
+## Çıkarmanın Gösteremedikleri
 
 Hesabın birkaç sınırı var ve sıralamayı okurken akılda tutmak gerekiyor.
 
@@ -112,7 +112,7 @@ Dördüncüsü hangi ayın alındığı. Ağustos 2026, iki serinin de aynı kay
 
 Son olarak politika faizinin ne olduğu ülkeden ülkeye değişiyor. Kimi merkez bankası tek bir oran açıklıyor, kimi bir bant. ABD için BIS bandın orta noktasını kaydediyor. Türkiye'de oran TCMB'nin bir hafta vadeli repo ihale faizi. Piyasada fiilen oluşan faizler politika faizinden farklı olabilir; bu yazı yalnız BIS'in kaydettiği politika faizine bakıyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Politika faizini BIS'in aylık merkez bankası politika faizi serisinden, yıllık enflasyonu IMF'nin tüketici fiyat endeksi serisinden aldık. İki seri de TCMB'nin EVDS sisteminde yayımlanıyor ve her rakam EVDS'den makine sorgusuyla çekildi. Yıllık enflasyon, EVDS'nin yıllık yüzde değişim formülüyle aynı ayın bir önceki yıla göre endeks değişimidir. Her ekonomi için Ağustos 2025 ve Ağustos 2026'da politika faizinden yıllık enflasyonu çıkardık ve sonucu yüzde puanı olarak yazdık. Bir yıllık değişim, iki ayın farkları arasındaki farktır. Yüzde aşım ölçüsünde politika faizinin yıllık enflasyondan yüzde kaç yüksek olduğunu hesapladık. Listeye yalnız iki serinin de iki ay için aynı kaynakta bulunduğu ekonomileri aldık. Türkiye için IMF serisini TÜİK'in kendi endeksinden hesaplanan oranla karşılaştırdık; sıralamada IMF serisini kullandık ki bütün ülkeler aynı kaynaktan gelsin.
 

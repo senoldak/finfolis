@@ -1,5 +1,5 @@
 ---
-title: "Moonpig hisseleri tüketici harcamalarındaki yavaşlama uyarısıyla değer kaybetti"
+title: "Moonpig Hisseleri Tüketici Harcamalarındaki Yavaşlama Uyarısıyla Değer Kaybetti"
 description: "Online hediye perakendecisi Moonpig, İngiliz tüketicilerin harcamalarında daha temkinli davranması ve daha az kart göndermesi nedeniyle hisselerinde düşüş yaşadı. Şirket, Ekim ayı sonuna kadar olan altı aylık dönemde 176 milyon sterlin gelir elde ettiğini açıkladı."
 date: 2026-12-08T10:24:31.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "178,6 milyon sterlin"
   - etiket: "Yıllık sipariş hacmi"
     deger: "36 milyon"
-tablo: {"baslik":"Gelir beklentisi ve gerçekleşen","sutunlar":["Dönem","Tahmin (milyon sterlin)","Gerçekleşen (milyon sterlin)"],"satirlar":[["Ekim 2026 sonu","178,6","176"]]}
+tablo: {"baslik":"Gelir Beklentisi ve Gerçekleşen","sutunlar":["Dönem","Tahmin (milyon sterlin)","Gerçekleşen (milyon sterlin)"],"satirlar":[["Ekim 2026 sonu","178,6","176"]]}
 why_matters: "Tüketici harcamalarındaki yavaşlamanın perakende sektörü üzerindeki etkisini ve yatırımcıların bu tür verilere verdiği tepkiyi göstermesi açısından önem taşıyor."
 key_points:
   - "Şirket hisseleri yüzde 17'den fazla değer kaybederek 218 peniye geriledi."

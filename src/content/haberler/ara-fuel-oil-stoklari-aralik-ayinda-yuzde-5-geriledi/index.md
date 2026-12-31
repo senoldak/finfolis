@@ -1,5 +1,5 @@
 ---
-title: "Ara fuel oil stokları aralık ayında yüzde 5 geriledi"
+title: "Ara Fuel Oil Stokları Aralık Ayında Yüzde 5 Geriledi"
 description: "Amsterdam-Rotterdam-Antwerp bölgesinde bağımsız fuel oil stokları, aralık ayında geçen aya kıyasla yüzde 5 düşüş kaydetti. Insights Global verilerine göre bu dönemde ortalama stoklar 5,89 milyon varil seviyesine indi."
 date: 2026-12-14T11:00:45.000Z
 category: "piyasalar"

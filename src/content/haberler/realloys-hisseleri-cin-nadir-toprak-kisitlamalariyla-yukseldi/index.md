@@ -1,5 +1,5 @@
 ---
-title: "REalloys hisseleri Çin'in nadir toprak kısıtlamalarıyla yükseldi"
+title: "REalloys Hisseleri Çin'in Nadir Toprak Kısıtlamalarıyla Yükseldi"
 description: "REalloys hisseleri 23 Aralık 2026 tarihinde yüzde 21,1 artarak 4,78 dolara ulaştı. Bu yükseliş, Çin'in nadir toprak elementleri ihracatına yönelik olası kısıtlamaları ve ABD-Çin ticaret gerilimleriyle tetiklendi."
 date: 2026-12-24T05:12:25.000Z
 category: "piyasalar"

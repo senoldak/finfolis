@@ -1,5 +1,5 @@
 ---
-title: "Abu Dhabi Yatırım Otoritesi Çin odaklı 1 milyar dolarlık fona liderlik ediyor"
+title: "Abu Dhabi Yatırım Otoritesi Çin Odaklı 1 Milyar Dolarlık Fona Liderlik Ediyor"
 description: "Abu Dhabi Yatırım Otoritesi (Adia), Primavera Capital tarafından kurulan Çin odaklı yatırım aracına ana yatırımcı oldu. 22 Aralık 2026 tarihinde duyurulan 1 milyar dolarlık bu platform, büyük ölçekli varlıklara odaklanacak."
 date: 2026-12-22T09:43:44.000Z
 category: "ekonomi"
@@ -29,10 +29,10 @@ coverSitede: false
 
 Abu Dhabi Yatırım Otoritesi (Adia), Primavera Capital tarafından yönetilen ve Çin odaklı varlıklara yatırım yapan 1 milyar dolarlık bir yatırım aracında ana yatırımcı oldu. 22 Aralık 2026 tarihinde duyurulan bu girişim, Çin piyasasında faaliyet gösteren büyük ölçekli ve sektöründe öncü şirketleri hedefliyor. İşlemde Coller EQT de eş lider yatırımcı olarak yer alıyor. Bu platform, mevcut yatırımcılara likidite sağlama veya varlıkların gelecekteki büyüme süreçlerine dahil olmaya devam etme seçeneği sunuyor.
 
-### Yatırım stratejisi ve Çin vurgusu
+### Yatırım Stratejisi ve Çin Vurgusu
 Adia, bu işlemle Çin pazarındaki yüksek kaliteli varlıklara olan ilgisini sürdürdüğünü belirtti. Adia Özel Sermaye Departmanı İcra Direktörü Hamad Aldhaheri, işlemin kurumun özel sermaye piyasalarında esnek yatırım yapma yeteneğini gösterdiğini söyledi. Primavera Capital ortağı Jiaqi Zheng, Adia ve Coller EQT'nin yatırımının, küresel kurumsal yatırımcıların Çinli işletmelere yönelik ilgisinin sürdüğünü söyledi.
 
-### Portföy çeşitlendirme adımları
+### Portföy Çeşitlendirme Adımları
 Körfez bölgesinin en büyük devlet varlık fonu olan Adia, dünya genelinde hisse senetleri, altyapı, özel sermaye ve gayrimenkul gibi çeşitli varlık sınıflarında faaliyet gösteriyor. Danışmanlık kuruluşu Global SWF verilerine göre, kurumun toplam varlıklarının yaklaşık 1,1 trilyon dolar olduğu tahmin ediliyor. Adia, risk yönetimi kapsamında sektör ve coğrafi çeşitliliği artırmayı hedeflediğini Eylül ayında açıklamıştı.
 
 Adia bu strateji doğrultusunda farklı sektörlerdeki yatırımlarını artırdı. Adia, Kasım ayında Avolon ve I Squared Capital ile Constellation Aviation adlı uçak kiralama altyapı platformunu kurdu; bu girişimle havayolu şirketlerine filo kapasitesi, yatırımcılara da uzun vadeli nakit akışı sağlıyor. Adia'nın o dönem yaptığı açıklamaya göre, Constellation Aviation'ın 1,4 milyar dolar değerinde bir uçak portföyünü devralması bekleniyor.

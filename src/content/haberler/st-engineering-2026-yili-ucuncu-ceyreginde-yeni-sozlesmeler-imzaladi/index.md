@@ -1,5 +1,5 @@
 ---
-title: "ST Engineering 2026 yılı üçüncü çeyreğinde yeni sözleşmeler imzaladı"
+title: "ST Engineering 2026 Yılı Üçüncü Çeyreğinde Yeni Sözleşmeler İmzaladı"
 description: "ST Engineering, 2026 yılının üçüncü çeyreğinde 5,6 milyar dolar değerinde yeni sözleşme kazandı. Şirketin ilk dokuz aydaki toplam sözleşme tutarı 13,2 milyar dolara ulaştı."
 date: 2026-10-27T12:05:00.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "27 Ekim 2026"
   olay: "St engineering'in üçüncü çeyrek sözleşme sonuçlarını açıklaması"
-grafik: {"baslik":"St engineering üçüncü çeyrek sözleşme dağılımı","simge":"banka","birimEtiket":"milyar dolar","birim":0.2,"satirlar":[{"etiket":"Kentsel çözümler ve uydu haberleşmesi","metin":"2,4","deger":2.4},{"etiket":"Savunma ve kamu güvenliği","metin":"1,8","deger":1.8},{"etiket":"Ticari havacılık","metin":"1,4","deger":1.4}]}
+grafik: {"baslik":"St Engineering Üçüncü Çeyrek Sözleşme Dağılımı","simge":"banka","birimEtiket":"milyar dolar","birim":0.2,"satirlar":[{"etiket":"Kentsel çözümler ve uydu haberleşmesi","metin":"2,4","deger":2.4},{"etiket":"Savunma ve kamu güvenliği","metin":"1,8","deger":1.8},{"etiket":"Ticari havacılık","metin":"1,4","deger":1.4}]}
 why_matters: "Şirketin kazandığı yeni sözleşmeler ve dokuz aylık toplam tutar, küresel teknoloji, savunma ve mühendislik grubunun iş hacminin büyüklüğünü ve farklı segmentlerdeki faaliyetlerinin yaygınlığını göstermektedir."
 key_points:
   - "St engineering 2026 yılı üçüncü çeyreğinde 5,6 milyar dolar değerinde yeni sözleşme kazandı."

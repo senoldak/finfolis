@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'nın bilişim yatırımları için en az 500 milyar avroya ihtiyaç duyduğu açıklandı"
+title: "Avrupa'nın Bilişim Yatırımları İçin En Az 500 Milyar Avroya İhtiyaç Duyduğu Açıklandı"
 description: "Avrupa Komisyonu Başkanı Ursula von der Leyen, kıtanın bilişim yatırımları için en az 500 milyar avroya ihtiyaç duyduğunu belirtti. Mevcut fonlar ve programlar bu hedefin gerisinde kalıyor."
 date: 2026-11-13T17:47:30.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "13 Kasım 2026"
   olay: "Diego Almada Lopez tarafından haberin yayımlanması"
-tablo: {"baslik":"Avrupa'nın bilişim ve Çip programları","sutunlar":["Program","Yatırım Tutarı"],"satirlar":[["Bilişim Yatırımı İhtiyacı","500 milyar avro"],["InvestAI","200 milyar avro"],["InvestAI Tesisi","20 milyar avro"],["AI Gigafaktories","30 milyar avro"],["Çip Tasarım Platformu","525 milyon avro"]]}
+tablo: {"baslik":"Avrupa'nın Bilişim ve Çip Programları","sutunlar":["Program","Yatırım Tutarı"],"satirlar":[["Bilişim Yatırımı İhtiyacı","500 milyar avro"],["InvestAI","200 milyar avro"],["InvestAI Tesisi","20 milyar avro"],["AI Gigafaktories","30 milyar avro"],["Çip Tasarım Platformu","525 milyon avro"]]}
 why_matters: "Avrupa'nın yapay zekâ ve çip açıklarını kapatmak için gereken büyük finansman ihtiyacını ve mevcut fonların bu hedefe ulaşmadaki yetersizliğini ortaya koyuyor."
 key_points:
   - "Avrupa'nın bilişim yatırımları için en az 500 milyar avroya ihtiyacı var."

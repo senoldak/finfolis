@@ -1,5 +1,5 @@
 ---
-title: "TeraWulf Kentucky'deki yapay zekâ veri merkezi için borçlanma planlıyor"
+title: "TeraWulf Kentucky'deki Yapay Zekâ Veri Merkezi İçin Borçlanma Planlıyor"
 description: "Şirket, Kentucky'deki Hawesville projesinin ilk aşamaları için 3,5 milyar dolar borç finansmanı arıyor. Proje kapsamında yapay zekâ veri merkezi inşa edilmesi planlanıyor."
 date: 2026-12-04T04:09:11.000Z
 category: "ekonomi"

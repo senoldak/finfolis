@@ -1,5 +1,5 @@
 ---
-title: "Çin ve İran ticaret rotalarını Orta Asya üzerinden yeniden kuruyor"
+title: "Çin ve İran Ticaret Rotalarını Orta Asya Üzerinden Yeniden Kuruyor"
 description: "Deniz yollarındaki savaş kaynaklı aksamalar, Çin ve İran'ı kara ve demir yolu hatlarına yöneltti. Bu durum bölgedeki lojistik altyapıda yoğunluğa ve sınır geçişlerinde tıkanıklıklara yol açıyor."
 date: 2026-12-08T17:00:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Ekim 2026"
   olay: "Bölgede yaşanan gelişmeler ve ticaret rotalarındaki değişimler takip ediliyor"
-tablo: {"baslik":"Orta Asya üzerinden transit yük taşımacılığı (Ocak-Kasım)","sutunlar":["Dönem","Miktar (Ton)"],"satirlar":[["2025","30.126"],["2026","527.214"]]}
+tablo: {"baslik":"Orta Asya Üzerinden Transit Yük Taşımacılığı (Ocak-Kasım)","sutunlar":["Dönem","Miktar (Ton)"],"satirlar":[["2025","30.126"],["2026","527.214"]]}
 why_matters: "Deniz yollarındaki çatışma kaynaklı aksamalar, Orta Asya'daki kara ve demir yolu rotalarının önemini artırarak bölge altyapısında tıkanıklıklara ve jeopolitik yaptırım risklerine yol açıyor."
 key_points:
   - "Çin'den İran'a Kazakistan üzerinden yapılan transit yük taşımacılığı 2026'nın ilk 11 ayında 527.214 tona çıktı."

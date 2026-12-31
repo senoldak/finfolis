@@ -1,5 +1,5 @@
 ---
-title: "Walmart üçüncü çeyrek finansal sonuçlarını açıklayacak"
+title: "Walmart Üçüncü Çeyrek Finansal Sonuçlarını Açıklayacak"
 description: "Perakende devi Walmart, 2026 mali yılının üçüncü çeyreğine ilişkin finansal sonuçlarını 19 Kasım 2026 tarihinde açıklamaya hazırlanıyor. Şirketin, tatil sezonu öncesinde tüketici harcamalarına dair veriler sunması bekleniyor."
 date: 2026-11-19T05:01:01.000Z
 category: "piyasalar"

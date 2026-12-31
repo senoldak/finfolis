@@ -1,5 +1,5 @@
 ---
-title: "Deepseek 250 milyar dolar değerlemeyle halka arzı değerlendiriyor"
+title: "Deepseek 250 Milyar Dolar Değerlemeyle Halka Arzı Değerlendiriyor"
 description: "Çinli yapay zekâ şirketi Deepseek, gelecek yılın ortasında yapmayı planladığı halka arz için hazırlıklarını sürdürüyor. Şirketin hedeflediği değerleme, ekim ayındaki seviyesinin yaklaşık üç katına denk geliyor."
 date: 2026-12-11T16:36:11.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "11 Aralık 2026"
   olay: "Cuma günkü yayın tarihi"
-tablo: {"baslik":"Yapay zeka şirketlerinin halka arz durumu","sutunlar":["Şirket","Değerleme","Fon Toplama"],"satirlar":[["Deepseek","250 milyar dolar","Belirsiz"],["Anthropic","1,5 trilyon dolar","81,3 milyar dolar"]]}
+tablo: {"baslik":"Yapay Zeka Şirketlerinin Halka Arz Durumu","sutunlar":["Şirket","Değerleme","Fon Toplama"],"satirlar":[["Deepseek","250 milyar dolar","Belirsiz"],["Anthropic","1,5 trilyon dolar","81,3 milyar dolar"]]}
 why_matters: "Yapay zekâ sektöründeki yoğun rekabet ve ABD-Çin arasındaki teknoloji kısıtlamaları, şirketlerin halka arz süreçlerini ve piyasa değerlemelerini doğrudan etkileyen unsurlar olarak öne çıkıyor."
 key_points:
   - "Deepseek, 250 milyar dolarlık bir değerleme ile halka arzı değerlendiriyor."

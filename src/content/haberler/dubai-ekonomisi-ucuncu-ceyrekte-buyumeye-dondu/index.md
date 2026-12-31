@@ -1,5 +1,5 @@
 ---
-title: "Dubai ekonomisi üçüncü çeyrekte büyümeye döndü"
+title: "Dubai Ekonomisi Üçüncü Çeyrekte Büyümeye Döndü"
 description: "Dubai ekonomisi, yılın ilk yarısındaki daralmanın ardından üçüncü çeyrekte yüzde 0,5 büyüdü. Reel gayrisafi yurt içi hasıla bu dönemde yaklaşık 239 milyar dirheme ulaştı."
 date: 2026-12-31T03:52:34.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 9,4"
   - etiket: "İnşaat sektörü büyümesi"
     deger: "yüzde 3,9"
-grafik: {"baslik":"Sektörel büyüme oranları (2026 3. çeyrek)","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Elektrik ve su","metin":"13,1","deger":13.1},{"etiket":"Finansal hizmetler","metin":"9,4","deger":9.4},{"etiket":"İnşaat","metin":"3,9","deger":3.9},{"etiket":"Hükümet hizmetleri","metin":"3,0","deger":3},{"etiket":"Taşımacılık ve depolama","metin":"2,5","deger":2.5}]}
+grafik: {"baslik":"Sektörel Büyüme Oranları (2026 3. Çeyrek)","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Elektrik ve su","metin":"13,1","deger":13.1},{"etiket":"Finansal hizmetler","metin":"9,4","deger":9.4},{"etiket":"İnşaat","metin":"3,9","deger":3.9},{"etiket":"Hükümet hizmetleri","metin":"3,0","deger":3},{"etiket":"Taşımacılık ve depolama","metin":"2,5","deger":2.5}]}
 why_matters: "Dubai'nin yılın ilk yarısındaki daralmanın ardından büyüme bölgesine dönmesi, bölgesel ticaret ve turizm üzerindeki baskılara rağmen ekonomik dayanıklılığını ve çeşitliliğini göstermesi açısından önem taşıyor."
 key_points:
   - "Dubai ekonomisi üçüncü çeyrekte yüzde 0,5 büyüdü."

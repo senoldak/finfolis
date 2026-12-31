@@ -1,5 +1,5 @@
 ---
-title: "ABD borç limiti beklentiden önce dolabilir"
+title: "ABD Borç Limiti Beklentiden Önce Dolabilir"
 description: "Amerika Birleşik Devletleri'nin borçlanma limiti, tahmin edilenden daha erken bir tarihte dolma riskiyle karşı karşıya. Bank of America analistleri, limitin Şubat ayında aşılacağını öngörüyor."
 date: 2026-11-09T17:43:40.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "11 Aralık 2026"
   olay: "Federal hükümetin mevcut ödeneklerinin sona ereceği tarih."
-tablo: {"baslik":"2026 mali yılı borç servis verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Net faiz ödemesi","1,05 trilyon dolar"],["Günlük faiz maliyeti","2,9 milyar dolar"],["GSYİH içindeki payı","yüzde 3,2"]]}
+tablo: {"baslik":"2026 Mali Yılı Borç Servis Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Net faiz ödemesi","1,05 trilyon dolar"],["Günlük faiz maliyeti","2,9 milyar dolar"],["GSYİH içindeki payı","yüzde 3,2"]]}
 why_matters: "ABD'nin borçlanma limitine yaklaşması, hükümetin yükümlülüklerini yerine getirememesi riskini gündeme getirerek finansal piyasalarda oynaklığa ve kredi notu değerlendirmelerine etki edebilecek bir süreci tetikleyebilir."
 key_points:
   - "ABD'nin borçlanma limiti 41,1 trilyon dolar seviyesinde bulunuyor."

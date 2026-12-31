@@ -1,5 +1,5 @@
 ---
-title: "Kripto piyasalarında sert düşüş ve yabancı yatırımcı işlemleri · 3 Aralık, öğle"
+title: "Kripto Piyasalarında Sert Düşüş ve Yabancı Yatırımcı İşlemleri · 3 Aralık, Öğle"
 description: "Kripto para piyasaları, teknoloji devlerinin şifreleme güvenliğine dair uyarılarıyla değer kaybederken, yabancı yatırımcıların Türkiye piyasalarındaki işlemleri dikkat çekti."
 date: 2026-12-03T13:10:00.000Z
 category: "ekonomi"

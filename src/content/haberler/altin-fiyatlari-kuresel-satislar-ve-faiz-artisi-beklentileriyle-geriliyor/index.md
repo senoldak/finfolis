@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları küresel satışlar ve faiz artışı beklentileriyle geriliyor"
+title: "Altın Fiyatları Küresel Satışlar ve Faiz Artışı Beklentileriyle Geriliyor"
 description: "Altın fiyatları, yapay zekâ bağlantılı hisse senetlerindeki satışlar ve faiz artışı beklentileriyle 14 ayın en düşük seviyesine geriledi. Spot altın ons başına 3.514,08 dolara düştü."
 date: 2026-11-21T05:23:03.000Z
 category: "piyasalar"

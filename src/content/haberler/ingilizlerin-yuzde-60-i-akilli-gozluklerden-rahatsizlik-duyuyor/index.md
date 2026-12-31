@@ -1,5 +1,5 @@
 ---
-title: "İngilizlerin yüzde 60'ı akıllı gözlüklerden rahatsızlık duyuyor"
+title: "İngilizlerin Yüzde 60'ı Akıllı Gözlüklerden Rahatsızlık Duyuyor"
 description: "Aralık 2026'da yapılan bir araştırma, Britanyalıların çoğunluğunun kamera ve yapay zekâ bağlantılı akıllı gözlüklerden rahatsız olduğunu gösterdi. Halkın sadece yüzde 33'ü bu cihazların komşuları veya yerel esnaf tarafından kullanılmasını uygun buluyor."
 date: 2026-12-25T06:00:45.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Norveç parlamentosu, gizli gözetlemeye olanak tanıyan akıllı gözlüklerin ülke çapında geçici olarak yasaklanması teklifini değerlendirecek."
-tablo: {"baslik":"Cihaz kullanımına yönelik toplumsal yaklaşım","sutunlar":["Durum","Oran"],"satirlar":[["Akıllı gözlüklerden rahatsız olanlar","yüzde 60"],["Siyasetçilerin kullanımını reddedenler","yüzde 66"],["Polis kullanımını destekleyenler","yüzde 54"],["Haksız avantaj endişesi duyanlar","yüzde 44"]]}
+tablo: {"baslik":"Cihaz Kullanımına Yönelik Toplumsal Yaklaşım","sutunlar":["Durum","Oran"],"satirlar":[["Akıllı gözlüklerden rahatsız olanlar","yüzde 60"],["Siyasetçilerin kullanımını reddedenler","yüzde 66"],["Polis kullanımını destekleyenler","yüzde 54"],["Haksız avantaj endişesi duyanlar","yüzde 44"]]}
 why_matters: "Yapay zekâ destekli giyilebilir teknolojilerin yaygınlaşması, mahremiyet sınırları ve yasal düzenlemeler konusunda toplumsal bir tartışma başlatıyor."
 key_points:
   - "Britanya halkının yüzde 60'ı akıllı gözlüklerin yanında kendisini rahatsız hissediyor."

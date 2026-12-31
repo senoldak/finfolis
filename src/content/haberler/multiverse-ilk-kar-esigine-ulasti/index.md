@@ -1,5 +1,5 @@
 ---
-title: "Multiverse ilk kâr eşiğine ulaştı"
+title: "Multiverse İlk Kâr Eşiğine Ulaştı"
 description: "Eski başbakan Sir Tony Blair'in oğlu Euan Blair'in kurduğu eğitim teknolojisi şirketi Multiverse, on yıllık zararın ardından ilk kâr çeyreklerini kaydetti. Şirket, yapay zekâ eğitimine olan talebin artmasıyla gelirini Mart 2026 ile biten yılda yüzde 55 artırdı."
 date: 2026-12-09T12:21:46.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Michael Burry BYD hisselerine yatırım yaptı"
+title: "Michael Burry BYD Hisselerine Yatırım Yaptı"
 description: "Warren Buffett'ın şirketi Berkshire Hathaway'in yaklaşık 7 milyar dolar kâr ederek çıktığı Çinli elektrikli araç üreticisi BYD'ye, ünlü yatırımcı Michael Burry ortak oldu. Burry, şirketin dünyadaki en avantajlı otomobil şirketi olduğunu belirtti."
 date: 2026-12-24T08:39:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 84,7"
   - etiket: "Toplam Araç Satışı"
     deger: "4,12 milyon"
-tablo: {"baslik":"BYD 2026 yılı Satış performansı (ilk 11 ay)","sutunlar":["Pazar","Satış Adedi","Değişim Oranı"],"satirlar":[["Çin Dışı","1,69 milyon","yüzde 84,7 artış"],["Çin İçi","Belirtilmedi","yüzde 25,5 düşüş"],["Toplam","4,12 milyon","yüzde 1,4 düşüş"]]}
+tablo: {"baslik":"BYD 2026 Yılı Satış Performansı (İlk 11 Ay)","sutunlar":["Pazar","Satış Adedi","Değişim Oranı"],"satirlar":[["Çin Dışı","1,69 milyon","yüzde 84,7 artış"],["Çin İçi","Belirtilmedi","yüzde 25,5 düşüş"],["Toplam","4,12 milyon","yüzde 1,4 düşüş"]]}
 why_matters: "Dünyanın en büyük elektrikli araç üreticilerinden biri olan BYD, Warren Buffett gibi uzun vadeli bir yatırımcının çıkışının ardından Michael Burry gibi fırsat odaklı bir yatırımcının radarına girerek stratejik bir el değiştirme sürecinden geçiyor."
 key_points:
   - "Berkshire Hathaway, 230 milyon dolarlık BYD yatırımından yaklaşık 7 milyar dolar kâr elde etti."

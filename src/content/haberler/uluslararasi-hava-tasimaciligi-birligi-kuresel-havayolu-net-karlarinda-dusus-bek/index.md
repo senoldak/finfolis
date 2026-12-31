@@ -1,5 +1,5 @@
 ---
-title: "Uluslararası Hava Taşımacılığı Birliği küresel havayolu net kârlarında düşüş bekliyor"
+title: "Uluslararası Hava Taşımacılığı Birliği Küresel Havayolu Net Kârlarında Düşüş Bekliyor"
 description: "Uluslararası Hava Taşımacılığı Birliği, rekor jet yakıtı maliyetleri nedeniyle küresel havayolu net kârlarının bu yıl ve gelecek yıl düşeceğini açıkladı. Birliğe göre 2027 yılında bilet fiyatlarında artış bekleniyor."
 date: 2026-12-08T16:03:04.000Z
 category: "ekonomi"

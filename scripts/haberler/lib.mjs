@@ -4,7 +4,7 @@ import path from 'node:path';
 import { geminiCagir } from './istemci.mjs';
 import { kapakCiz } from '../kapak/kapak.mjs';
 import { kategoriDuzelt } from './kategori-duzelt.mjs';
-import { araBasliklariDuzenle, cumleDuzeni } from './baslik-duzeni.mjs';
+import { araBasliklariHarfle, baslikHarfleri } from './baslik-harf.mjs';
 import { haberAdresi } from './haber-adresi.mjs';
 import { hintBirimleriniCevir } from './hint-birimleri.mjs';
 import { kalkanNotlari, ozetAlaniTemizle, paragraflaraBol } from './dil-tr.mjs';
@@ -125,8 +125,8 @@ export function hintBirimleriYazida(yazi) {
 export async function yaziYaz(rot, yazi) {
   yazi = hintBirimleriYazida(yazi);
   const taban = path.join(rot, 'src/content/haberler');
-  // "Her Kelimesi Büyük" başlık cümle düzenine iner; özel adlar metinden okunur (bkz. baslik-duzeni.mjs).
-  const baslik = cumleDuzeni(baslikBuyut(yazi.baslik), `${yazi.spot ?? ''}\n${yazi.govde ?? ''}`);
+  // Başlıkta her kelime büyük (TDK; bkz. baslik-harf.mjs).
+  const baslik = baslikHarfleri(baslikBuyut(yazi.baslik));
   // Yeni adres kelime sınırında en çok 60 karakter, sonda bağlaç yok (standartlar/BASLIK-VE-ADRES.md); yayımlanmış
   // adresler değişmez. Derlemede dilim eki adrese de girer, önce kısaltılmış konu gelir.
   const temel = haberAdresi(yazi.baslik) || 'haber';
@@ -168,11 +168,8 @@ export async function yaziYaz(rot, yazi) {
   if (yazi.sirada?.tarih && yazi.sirada?.olay) fm.push('sirada:', `  tarih: ${y(yazi.sirada.tarih)}`, `  olay: ${y(yazi.sirada.olay)}`);
   // Tablo ve grafiğin her satırı yayın kurulunda kaynak metinde doğrulanır (tabloKaynaktaMi, grafikKaynaktaMi).
   // Kaynak gizliyse (kaynaklar boş) sayfa kaynak bağlantısı yerine yalnız tarihi gösterir.
-  // Tablo ve grafik başlığı ara başlıkla aynı kuralla cümle düzenine iner (26 Kasım 2026: 187 tablo, 120 grafik başlığı
-  // "Her Kelimesi Büyük" yazılmıştı); özel adlar gövde ve özetten okunur.
-  const kartBasligi = (o) => (typeof o?.baslik === 'string'
-    ? { ...o, baslik: cumleDuzeni(o.baslik, `${yazi.govde ?? ''}\n${yazi.spot ?? ''}`, { enAz: 3, araBaslik: true }) }
-    : o);
+  // Tablo ve grafik başlığı da aynı kuralla yazılır.
+  const kartBasligi = (o) => (typeof o?.baslik === 'string' ? { ...o, baslik: baslikHarfleri(o.baslik) } : o);
   if (yazi.tablo) fm.push(`tablo: ${JSON.stringify(kartBasligi(yazi.tablo))}`);
   if (yazi.grafik) fm.push(`grafik: ${JSON.stringify(kartBasligi(yazi.grafik))}`);
   // Kısa okur alanları temizlenir; kurtarılamayan alan yazılmaz (ozetAlaniTemizle, 26 Kasım 2026).
@@ -202,16 +199,15 @@ export async function yaziYaz(rot, yazi) {
   }
   fm.push('---');
   // Model gövdeyi tek blok döndürdüyse cümle sınırlarından paragraflara bölünür (sözcüklere dokunulmaz).
-  // Ara başlıklar cümle düzenine iner ("### Her Kelimesi Büyük" → "### Her kelimesi büyük"; özel adlar gövdeden okunur).
+  // Ara başlıklar da başlık kuralıyla yazılır.
   const hamGovde = htmlSok(yazi.govde).trim();
-  const govde = araBasliklariDuzenle(paragraflaraBol(hamGovde), yazi.spot ?? '');
+  const govde = araBasliklariHarfle(paragraflaraBol(hamGovde), 'tr');
   await writeFile(path.join(taban, slug, 'index.md'), `${fm.join('\n')}\n\n${govde}\n`, 'utf8');
   // Kalkan bir şeyi değiştirdiyse günlüğe tek satır (27 Kasım 2026): turda ne kadar devreye girdikleri görülsün.
   const notlar = kalkanNotlari({
     govde: [hamGovde, govde],
     alanlar: { why_matters: [yazi.why_matters, why] },
     maddeler: [yazi.key_points, maddeler],
-    basliklar: [['tablo', yazi.tablo?.baslik, kartBasligi(yazi.tablo)?.baslik], ['grafik', yazi.grafik?.baslik, kartBasligi(yazi.grafik)?.baslik]],
   });
   for (const n of notlar) console.log(`kalkan: ${n} — ${slug}`);
   return slug;

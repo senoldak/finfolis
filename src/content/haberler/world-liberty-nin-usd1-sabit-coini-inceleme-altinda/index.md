@@ -1,5 +1,5 @@
 ---
-title: "World Liberty'nin USD1 sabit coini inceleme altında"
+title: "World Liberty'nin USD1 Sabit Coini İnceleme Altında"
 description: "ABD Para Birimi Denetleme Ofisi, Trump destekli şirketin sabit coinindeki sapmayı incelemeye hazırlanıyor."
 date: 2026-12-02T10:53:15.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Flex LNG en güçlü üçüncü çeyrek sonuçlarını açıkladı"
+title: "Flex LNG En Güçlü Üçüncü Çeyrek Sonuçlarını Açıkladı"
 description: "Flex LNG, 30 Eylül 2026 tarihinde sona eren çeyreğe ait finansal sonuçlarını duyurdu. Şirket, üçüncü çeyrekte 97,4 milyon dolar gemi işletme geliri elde etti."
 date: 2026-11-11T22:00:37.000Z
 category: "piyasalar"

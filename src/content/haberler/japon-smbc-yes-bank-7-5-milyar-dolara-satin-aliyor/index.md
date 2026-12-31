@@ -1,5 +1,5 @@
 ---
-title: "Japon SMBC Yes Bank'ı 7,5 milyar dolara satın alıyor"
+title: "Japon SMBC Yes Bank'ı 7,5 Milyar Dolara Satın Alıyor"
 description: "Japonya'nın ikinci büyük bankası SMBC, Hindistan'ın finans sektöründeki en büyük sınır ötesi yatırımı için Yes Bank'ın kontrolünü ele alıyor. İşlem 30 Aralık 2026 tarihinde duyuruldu."
 date: 2026-12-31T09:13:40.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore artan LNG fiyatları nedeniyle kömüre yöneliyor"
+title: "Güney Kore Artan LNG Fiyatları Nedeniyle Kömüre Yöneliyor"
 description: "Yükselen sıvılaştırılmış doğalgaz fiyatları ülkenin 2040 kömürden çıkış hedefini tehlikeye atarken, elektrik tarifelerinin dondurulması ve kamu şirketlerinin kârlarının düşmesi bu tercihi zorunlu kılıyor. Güney Kore eylül-kasım döneminde LNG ithalatına 9,6 milyar dolar harcadı."
 date: 2026-12-16T01:00:00.000Z
 category: "piyasalar"

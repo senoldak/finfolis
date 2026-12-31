@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji devleri yapay zeka yatırımları için geleneksel iş kollarına güveniyor"
+title: "Teknoloji Devleri Yapay Zeka Yatırımları İçin Geleneksel İş Kollarına Güveniyor"
 description: "Yapay zeka altyapısına milyarlarca dolar harcayan büyük teknoloji şirketleri, bu süreçte temel iş kollarına dayanıyor. Bilanço döneminde açıklanan veriler bu alanlardaki baskıyı gözler önüne serdi."
 date: 2026-10-30T11:00:01.000Z
 category: "piyasalar"

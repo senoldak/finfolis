@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda öne çıkan gelişmeler · 2 Kasım, açılış"
+title: "Piyasalarda Öne Çıkan Gelişmeler · 2 Kasım, Açılış"
 description: "Küresel piyasalarda şirket bilançoları, faiz kararları ve sektörel gelişmeler takip ediliyor. Yatırımcılar farklı varlık sınıfındaki hareketleri değerlendiriyor."
 date: 2026-11-02T07:00:34.000Z
 category: "piyasalar"

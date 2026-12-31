@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankası faiz oranlarını sabit tutmaya hazırlanıyor"
+title: "Avrupa Merkez Bankası Faiz Oranlarını Sabit Tutmaya Hazırlanıyor"
 description: "Avrupa Merkez Bankası'nın faiz oranlarını yüzde 2,5 seviyesinde tutması bekleniyor. Euro bölgesinde eylül ayı enflasyonu yüzde 3,8 olarak açıklandı."
 date: 2026-10-26T08:26:09.000Z
 category: "piyasalar"

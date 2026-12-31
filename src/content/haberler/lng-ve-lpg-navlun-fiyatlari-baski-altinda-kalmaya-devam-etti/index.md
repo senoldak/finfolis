@@ -1,5 +1,5 @@
 ---
-title: "LNG ve LPG navlun fiyatları baskı altında kalmaya devam etti"
+title: "LNG ve LPG Navlun Fiyatları Baskı Altında Kalmaya Devam Etti"
 description: "LNG ve LPG piyasalarında navlun oranları ve günlük kazançlar geriledi. Küresel deniz taşımacılığındaki bu gelişmeler 21 Aralık 2026 tarihinde raporlandı."
 date: 2026-12-21T11:00:57.000Z
 category: "piyasalar"

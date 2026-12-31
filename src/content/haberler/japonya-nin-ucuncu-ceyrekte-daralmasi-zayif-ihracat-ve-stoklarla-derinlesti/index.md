@@ -1,5 +1,5 @@
 ---
-title: "Japonya'nın üçüncü çeyrekte daralması zayıf ihracat ve stoklarla derinleşti"
+title: "Japonya'nın Üçüncü Çeyrekte Daralması Zayıf İhracat ve Stoklarla Derinleşti"
 description: "Japonya ekonomisi temmuz-eylül döneminde yıllıklandırılmış yüzde 0,8 küçüldü. Bu oran, zayıf ihracat ve şirketlerin stoklarını eritmesiyle beklentilerin altında kaldı."
 date: 2026-12-08T00:00:00.000Z
 category: "ekonomi"

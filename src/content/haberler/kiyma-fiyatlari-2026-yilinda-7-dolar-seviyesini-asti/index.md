@@ -1,5 +1,5 @@
 ---
-title: "Kıyma fiyatları 2026 yılında 7 dolar seviyesini aştı"
+title: "Kıyma Fiyatları 2026 Yılında 7 Dolar Seviyesini Aştı"
 description: "Amerika Birleşik Devletleri'nde çiğ kıymanın libre fiyatı 2026 yılında 7 doların üzerine çıkarak rekor seviyeye ulaştı. Uzmanlar, daralan sığır sürüsü nedeniyle fiyatların yüksek kalmaya devam edebileceği uyarısında bulunuyor."
 date: 2026-12-04T08:50:00.000Z
 category: "ekonomi"

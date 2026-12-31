@@ -1,5 +1,5 @@
 ---
-title: "Galaxy Digital şirketi BitGo'ya 100 milyon dolar ödeyecek"
+title: "Galaxy Digital Şirketi BitGo'ya 100 Milyon Dolar Ödeyecek"
 description: "Delaware mahkemesi, Galaxy Digital'in 2022 yılındaki birleşme anlaşmasını haksız yere feshetmesi nedeniyle bu kararı aldı."
 date: 2026-12-22T12:56:57.000Z
 category: "kripto"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "19 Ocak 2027"
   olay: "Şirketlerin mahkeme kararını uygulayan önerilen emirleri sunması için son gün."
-tablo: {"baslik":"Hisse senedi performansı (pazartesi kapanış)","sutunlar":["Şirket","Kapanış Fiyatı","Değişim Oranı"],"satirlar":[["BitGo","3,48 dolar","yüzde -2,2"],["Galaxy Digital","10,41 dolar","yüzde -4,3"]]}
+tablo: {"baslik":"Hisse Senedi Performansı (Pazartesi Kapanış)","sutunlar":["Şirket","Kapanış Fiyatı","Değişim Oranı"],"satirlar":[["BitGo","3,48 dolar","yüzde -2,2"],["Galaxy Digital","10,41 dolar","yüzde -4,3"]]}
 why_matters: "Bu karar, kripto para sektöründeki büyük ölçekli birleşme ve satın alma anlaşmalarında hukuki yükümlülüklerin ve şeffaflığın önemini vurgulamaktadır."
 key_points:
   - "Galaxy Digital, BitGo'ya 100 milyon dolar tazminat ve faiz ödeyecek."

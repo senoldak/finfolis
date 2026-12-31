@@ -1,5 +1,5 @@
 ---
-title: "Wall Street endeksleri Alphabet ve Meta hisselerindeki yükselişle kapandı"
+title: "Wall Street Endeksleri Alphabet ve Meta Hisselerindeki Yükselişle Kapandı"
 description: "S&P 500 ve Nasdaq endeksleri, 21 Aralık 2026 tarihinde dördüncü gün üst üste değer kazandı. Büyük ölçekli teknoloji şirketlerinin hisselerindeki artış piyasaları yukarı taşıdı."
 date: 2026-12-21T21:38:38.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "25.017,28"
   - etiket: "Alphabet artışı"
     deger: "yüzde 2,7"
-tablo: {"baslik":"Endekslerin 21 Aralık 2026 kapanış verileri","sutunlar":["Endeks","Değişim (yüzde)","Kapanış"],"satirlar":[["Dow Jones","0,45","49.799,83"],["S&P 500","0,66","7.349,16"],["Nasdaq","0,52","25.017,28"]]}
+tablo: {"baslik":"Endekslerin 21 Aralık 2026 Kapanış Verileri","sutunlar":["Endeks","Değişim (yüzde)","Kapanış"],"satirlar":[["Dow Jones","0,45","49.799,83"],["S&P 500","0,66","7.349,16"],["Nasdaq","0,52","25.017,28"]]}
 cover: kapak.png
 coverAlt: "Asya · Wall Street endeksleri Alphabet ve Meta hisselerindeki yükselişle kapandı"
 coverSitede: false

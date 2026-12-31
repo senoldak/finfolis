@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore tersanelerinde işçi sıkıntısı yaşanıyor"
+title: "Güney Kore Tersanelerinde İşçi Sıkıntısı Yaşanıyor"
 description: "Dünyanın en büyük ikinci gemi inşa ülkesi olan Güney Kore'de sipariş defterleri en az üç yıl boyunca doluyken, iş gücü son on yılda yüzde 44 azaldı."
 date: 2026-12-08T11:00:43.000Z
 category: "piyasalar"

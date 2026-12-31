@@ -1,5 +1,5 @@
 ---
-title: "ABD'den Çin'in yapay zekâ çiplerine erişimine yeni kısıtlama"
+title: "ABD'den Çin'in Yapay Zekâ Çiplerine Erişimine Yeni Kısıtlama"
 description: "ABD yönetimi, Çin'in gelişmiş yapay zekâ çiplerine erişimini kısıtlayan yeni bir düzenleme yayımladı. Düzenleme, üçüncü ülkelerdeki veri merkezleri üzerinden yapılan sevkiyatları hedef alıyor."
 date: 2026-11-16T16:16:01.000Z
 category: "ekonomi"

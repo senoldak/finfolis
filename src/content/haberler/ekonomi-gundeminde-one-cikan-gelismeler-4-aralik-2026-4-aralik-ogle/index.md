@@ -1,5 +1,5 @@
 ---
-title: "Ekonomi gündeminde öne çıkan gelişmeler: 4 Aralık 2026 · 4 Aralık, öğle"
+title: "Ekonomi Gündeminde Öne Çıkan Gelişmeler: 4 Aralık 2026 · 4 Aralık, Öğle"
 description: "ABD iş gücü verileri ve enflasyon oranları takip edilirken, bütçe dengesinde revizyona gidildi. Bitcoin'in güvenliğine ilişkin sektör temsilcilerinden açıklamalar geldi."
 date: 2026-12-04T13:40:08.000Z
 category: "kripto"

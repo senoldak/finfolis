@@ -1,5 +1,5 @@
 ---
-title: "Nasdaq vadeli endeksi teknoloji hisselerindeki yükselişle değer kazandı"
+title: "Nasdaq Vadeli Endeksi Teknoloji Hisselerindeki Yükselişle Değer Kazandı"
 description: "ABD borsalarında vadeli işlemler, Nvidia ve Anthropic öncülüğündeki çip hisselerinin etkisiyle 16 Aralık 2026 tarihinde yukarı yönlü bir seyir izledi."
 date: 2026-12-16T12:19:23.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "16 Aralık 2026"
   olay: "ABD perakende satışları ve PMI verilerinin açıklanması"
-tablo: {"baslik":"Açılış öncesi şirket hisselerindeki değişim","sutunlar":["Şirket","Hisse Fiyatı","Değişim (Yüzde)"],"satirlar":[["Anthropic","134,20 dolar","yüzde 3,85"],["Micron Technology","768,27 dolar","yüzde 3,36"],["AMD","427,11 dolar","yüzde 2,72"],["Broadcom","356,70 dolar","yüzde 1,93"],["Nvidia","120,74 dolar","yüzde 1,27"]]}
+tablo: {"baslik":"Açılış Öncesi Şirket Hisselerindeki Değişim","sutunlar":["Şirket","Hisse Fiyatı","Değişim (Yüzde)"],"satirlar":[["Anthropic","134,20 dolar","yüzde 3,85"],["Micron Technology","768,27 dolar","yüzde 3,36"],["AMD","427,11 dolar","yüzde 2,72"],["Broadcom","356,70 dolar","yüzde 1,93"],["Nvidia","120,74 dolar","yüzde 1,27"]]}
 why_matters: "Perakende satış ve PMI verileri, ABD ekonomisindeki tüketici talebinin gücünü ve Fed'in 2027 yılındaki faiz kararlarını nasıl şekillendireceğini belirleyecek kritik göstergelerdir."
 key_points:
   - "Nasdaq vadeli endeksi yüzde 1,03 artışla 26.285,25 puana çıktı."

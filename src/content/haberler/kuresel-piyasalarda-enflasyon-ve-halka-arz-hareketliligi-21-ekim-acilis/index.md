@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda enflasyon ve halka arz hareketliliği · 21 Ekim, açılış"
+title: "Küresel Piyasalarda Enflasyon ve Halka Arz Hareketliliği · 21 Ekim, Açılış"
 description: "Dünya genelinde enflasyon verileri ve merkez bankası politikaları piyasaların yönünü etkilerken, önemli şirketlerin halka arz süreçleri de yatırımcıların odağında yer alıyor."
 date: 2026-10-21T07:32:24.000Z
 category: "piyasalar"

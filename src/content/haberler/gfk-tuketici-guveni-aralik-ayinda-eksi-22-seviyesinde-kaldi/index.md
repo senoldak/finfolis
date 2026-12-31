@@ -1,5 +1,5 @@
 ---
-title: "GfK tüketici güveni aralık ayında eksi 22 seviyesinde kaldı"
+title: "GfK Tüketici Güveni Aralık Ayında Eksi 22 Seviyesinde Kaldı"
 description: "Tüketici güveni kasım ayından bu yana değişim göstermezken tüm ölçümler geçen yılın gerisinde kaldı."
 date: 2026-12-18T00:01:00.000Z
 category: "ekonomi"

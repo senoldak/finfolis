@@ -1,5 +1,5 @@
 ---
-title: "Japon kabinesi petrol ithalatçılarının artan taşıma maliyetlerini karşılayan planı onayladı"
+title: "Japon Kabinesi Petrol İthalatçılarının Artan Taşıma Maliyetlerini Karşılayan Planı Onayladı"
 description: "Japonya kabinesi, enerji arz güvenliğini güçlendirmek ve Hürmüz Boğazı dışındaki alternatif rotalardan petrol ithalatı yapanların artan maliyetlerini telafi etmek amacıyla üç tasarıyı onayladı. Sanayi Bakanı Ryosei Akazawa, ülkenin ham petrol ithalatının yüzde 94 oranında Orta Doğu'dan sağlandığını belirtti."
 date: 2026-10-13T04:16:00.000Z
 category: "ekonomi"

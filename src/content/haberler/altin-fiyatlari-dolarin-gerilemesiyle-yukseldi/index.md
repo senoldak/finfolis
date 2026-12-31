@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları doların gerilemesiyle yükseldi"
+title: "Altın Fiyatları Doların Gerilemesiyle Yükseldi"
 description: "Değerli maden bir haftalık dip seviyeden toparlansa da haftalık bazda düşüş yolunda ilerliyor. Spot altın ons başına yüzde 1,2 artışla 3.726,90 dolardan işlem gördü."
 date: 2026-12-12T03:54:46.000Z
 category: "piyasalar"

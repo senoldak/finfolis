@@ -1,5 +1,5 @@
 ---
-title: "ABD'de açık iş sayısı eylül ayında arttı"
+title: "ABD'de Açık İş Sayısı Eylül Ayında Arttı"
 description: "Amerika Birleşik Devletleri'nde açık iş sayısı eylül ayında 7,523 milyona yükselerek beklentilerin üzerinde gerçekleşti. İş gücü piyasasındaki bu hareketlilik, işe alımlardaki artışla birlikte takip ediliyor."
 date: 2026-11-03T16:56:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3,4 milyon"
   - etiket: "İşten çıkarmalar"
     deger: "1,6 milyon"
-tablo: {"baslik":"Eylül ayı iş gücü verileri (milyon)","sutunlar":["Kategori","Eylül","Beklenti"],"satirlar":[["Açık İş Sayısı","7,523","7,100"],["İşe Alımlar","5,402","5,271"],["Toplam Ayrılmalar","5,319","5,175"]]}
+tablo: {"baslik":"Eylül Ayı İş Gücü Verileri (Milyon)","sutunlar":["Kategori","Eylül","Beklenti"],"satirlar":[["Açık İş Sayısı","7,523","7,100"],["İşe Alımlar","5,402","5,271"],["Toplam Ayrılmalar","5,319","5,175"]]}
 why_matters: "Bu veriler, iş gücü piyasasındaki arz ve talep dengesini yansıtması bakımından kritik öneme sahiptir; zira işe alımlardaki değişimler, ekonomik aktivitenin gücüne dair ipuçları sunar ve merkez bankalarının para politikası kararlarında belirleyici rol oynar."
 key_points:
   - "Eylül ayında açık iş sayısı 7,523 milyon olarak açıklandı."

@@ -1,5 +1,5 @@
 ---
-title: "Yenilenebilir enerji ihaleleriyle 2 milyar dolarlık yatırım bekleniyor"
+title: "Yenilenebilir Enerji İhaleleriyle 2 Milyar Dolarlık Yatırım Bekleniyor"
 description: "Rüzgar ve güneş enerjisi YEKA ihaleleriyle yaklaşık 2 milyar dolarlık yatırımın önünün açılması bekleniyor. İhaleler 2-3 Kasım tarihlerinde yapılacak."
 date: 2026-10-21T08:44:22.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2 Kasım 2026"
   olay: "Rüzgar enerjisi YEKA ihalelerinin gerçekleştirilmesi"
-grafik: {"baslik":"YEKA ihale kapasiteleri","simge":"sepet","birimEtiket":"megavat","birim":100,"satirlar":[{"etiket":"Rüzgar Enerjisi","metin":"1.500","deger":1500},{"etiket":"Güneş Enerjisi","metin":"785","deger":785}]}
+grafik: {"baslik":"YEKA İhale Kapasiteleri","simge":"sepet","birimEtiket":"megavat","birim":100,"satirlar":[{"etiket":"Rüzgar Enerjisi","metin":"1.500","deger":1500},{"etiket":"Güneş Enerjisi","metin":"785","deger":785}]}
 why_matters: "Yenilenebilir enerji kapasite artışları, ülkenin enerji ithalatına bağımlılığını azaltmayı ve yerli ekipman üretimini desteklemeyi amaçlıyor."
 key_points:
   - "Rüzgar ve güneş YEKA ihaleleriyle 2 milyar dolar yatırım bekleniyor"

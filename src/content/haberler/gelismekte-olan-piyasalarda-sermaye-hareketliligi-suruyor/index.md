@@ -1,5 +1,5 @@
 ---
-title: "Gelişmekte olan piyasalarda sermaye hareketliliği sürüyor"
+title: "Gelişmekte Olan Piyasalarda Sermaye Hareketliliği Sürüyor"
 description: "Gelişmekte olan piyasa borç fonlarından beş haftada 24,2 milyar dolar çıkış yaşandı. Geçtiğimiz hafta ise fonlara 1,4 milyar dolarlık giriş kaydedildi."
 date: 2026-12-16T17:55:22.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Fed'in olası faiz artış dönemi"
-grafik: {"baslik":"Kasım ayı itibarıyla net sermaye girişi","simge":"sepet","birimEtiket":"milyar dolar","birim":20,"satirlar":[{"etiket":"Kasım 2025","metin":"281","deger":281},{"etiket":"Kasım 2026","metin":"101","deger":101}]}
+grafik: {"baslik":"Kasım Ayı İtibarıyla Net Sermaye Girişi","simge":"sepet","birimEtiket":"milyar dolar","birim":20,"satirlar":[{"etiket":"Kasım 2025","metin":"281","deger":281},{"etiket":"Kasım 2026","metin":"101","deger":101}]}
 why_matters: "Gelişmekte olan piyasalardaki sermaye hareketleri, küresel risk iştahının ve ABD Merkez Bankası'nın para politikalarına yönelik beklentilerin bir göstergesi olarak takip ediliyor."
 key_points:
   - "Gelişmekte olan piyasa borç fonlarından beş haftada 24,2 milyar dolar çıkış yaşandı."

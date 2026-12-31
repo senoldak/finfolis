@@ -1,5 +1,5 @@
 ---
-title: "ABD'li petrol üreticileri 2027 yılında maliyet kontrolüne odaklanacak"
+title: "ABD'li Petrol Üreticileri 2027 Yılında Maliyet Kontrolüne Odaklanacak"
 description: "Permian Havzası'ndaki üreticilerin tek haneli büyüme oranlarını koruması ve yapay zekâ kullanımıyla verimliliği artırması bekleniyor."
 date: 2026-12-21T11:00:29.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "21 Aralık 2026"
   olay: "ABD'li petrol üreticilerinin 2027 stratejilerine dair sektör değerlendirmelerinin takibi"
-tablo: {"baslik":"Petrol fiyatları ve üretim verileri","sutunlar":["Gösterge","2026 Verisi","2027 Beklentisi"],"satirlar":[["Permian Üretimi (Milyon Varil/Gün)","6,799","7,104"],["Sermaye Harcaması (Milyar Dolar)","65","70"]]}
+tablo: {"baslik":"Petrol Fiyatları ve Üretim Verileri","sutunlar":["Gösterge","2026 Verisi","2027 Beklentisi"],"satirlar":[["Permian Üretimi (Milyon Varil/Gün)","6,799","7,104"],["Sermaye Harcaması (Milyar Dolar)","65","70"]]}
 why_matters: "ABD'li üreticilerin yüksek fiyatlara rağmen üretim artışı yerine maliyet disiplinine odaklanması, küresel enerji arzı ve fiyat istikrarı üzerinde belirleyici bir rol oynamaktadır."
 key_points:
   - "Brent petrol fiyatı 7 Nisan 2026'da 144,42 dolarla rekor kırdı."

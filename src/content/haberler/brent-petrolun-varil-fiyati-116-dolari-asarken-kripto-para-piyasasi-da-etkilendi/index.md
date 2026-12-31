@@ -1,5 +1,5 @@
 ---
-title: "Brent petrolün varil fiyatı 116 doları aşarken kripto para piyasası da etkilendi"
+title: "Brent Petrolün Varil Fiyatı 116 Doları Aşarken Kripto Para Piyasası da Etkilendi"
 description: "Brent petrolün varil fiyatının 116 doları aşması ve yüksek enflasyon beklentileri, kripto para piyasalarında temkinli bir havaya yol açtı. Bitcoin 81 bin dolar civarında işlem görürken, faiz indirimi beklentileri de baskı altında kaldı."
 date: 2026-10-23T15:58:41.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "23 Ekim 2026"
   olay: "Vivian Nguyen tarafından piyasa değerlendirmesi yayımlandı"
-grafik: {"baslik":"Kripto para birimlerinin günlük değişim oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Bitcoin","metin":"3,1","deger":3.1},{"etiket":"Ethereum","metin":"3,1","deger":3.1},{"etiket":"Solana","metin":"2,9","deger":2.9}]}
+grafik: {"baslik":"Kripto Para Birimlerinin Günlük Değişim Oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Bitcoin","metin":"3,1","deger":3.1},{"etiket":"Ethereum","metin":"3,1","deger":3.1},{"etiket":"Solana","metin":"2,9","deger":2.9}]}
 why_matters: "Enerji fiyatlarındaki artış ve yüksek enflasyon beklentileri, merkez bankalarının faiz politikalarını etkileyerek Bitcoin gibi riskli varlıkların cazibesini doğrudan baskılıyor."
 key_points:
   - "Brent petrolün varil fiyatı 116 doları aştı"

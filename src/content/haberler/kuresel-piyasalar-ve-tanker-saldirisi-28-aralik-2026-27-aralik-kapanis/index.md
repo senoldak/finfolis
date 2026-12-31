@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve tanker saldırısı (28 Aralık 2026) · 27 Aralık, kapanış"
+title: "Küresel Piyasalar ve Tanker Saldırısı (28 Aralık 2026) · 27 Aralık, Kapanış"
 description: "Suudi Arabistan açıklarında bir tankere mermi isabet etmesiyle deniz güvenliği endişeleri arttı. ABD'de ise çip kısıtlamaları ve merkez bankası beklentileri piyasaları etkiliyor."
 date: 2026-12-28T05:10:08.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "FTSE 100 endeksi tarihinde ilk kez 11.000 puan seviyesine ulaştı"
+title: "FTSE 100 Endeksi Tarihinde İlk Kez 11.000 Puan Seviyesine Ulaştı"
 description: "Londra borsasının ana endeksi olan FTSE 100, 2026 yılında küresel yatırımcıların teknoloji piyasasındaki dalgalanmalardan korunma arayışıyla rekor kırdı. Endeks, yıl genelinde 11.000 puan barajını aşarak tarihinin en yüksek seviyesini gördü."
 date: 2026-12-28T14:56:52.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 69,6"
   - etiket: "Fresnillo Düşüş"
     deger: "yüzde 32,7"
-tablo: {"baslik":"2026 yılında öne çıkan hisse performansları","sutunlar":["Şirket","Değişim Oranı"],"satirlar":[["Computacenter","yüzde 69,6"],["Croda","yüzde 50,0"],["Fresnillo","yüzde -32,7"],["Burberry","yüzde -21,2"]]}
+tablo: {"baslik":"2026 Yılında Öne Çıkan Hisse Performansları","sutunlar":["Şirket","Değişim Oranı"],"satirlar":[["Computacenter","yüzde 69,6"],["Croda","yüzde 50,0"],["Fresnillo","yüzde -32,7"],["Burberry","yüzde -21,2"]]}
 why_matters: "Küresel piyasalardaki jeopolitik riskler ve teknoloji dalgalanmaları, yatırımcıları Londra borsasındaki güvenli liman niteliğindeki hisselere yönlendirerek tarihi bir rekora yol açtı."
 key_points:
   - "FTSE 100, 2026 yılında tarihinde ilk kez 11.000 puan seviyesine ulaştı."

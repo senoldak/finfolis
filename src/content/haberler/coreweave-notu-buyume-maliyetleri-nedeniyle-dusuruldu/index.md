@@ -1,5 +1,5 @@
 ---
-title: "CoreWeave notu büyüme maliyetleri nedeniyle düşürüldü"
+title: "CoreWeave Notu Büyüme Maliyetleri Nedeniyle Düşürüldü"
 description: "Yapay zekâ bulut sağlayıcısı CoreWeave, artan finansman giderleri ve borç yükü gerekçesiyle analistler tarafından nötr notuna düşürüldü. Şirketin 2026 yılı üçüncü çeyrek geliri yıllık bazda yüzde 168 artışla 3,66 milyar dolara ulaştı."
 date: 2026-12-05T13:35:28.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "46,9 milyar dolar"
   - etiket: "Müşteri taahhütleri"
     deger: "133 milyar dolar"
-grafik: {"baslik":"CoreWeave 2026 yılı finansal tahminleri","simge":"banka","birimEtiket":"milyar dolar","birim":2,"satirlar":[{"etiket":"Gelir beklentisi","metin":"13,3","deger":13.3},{"etiket":"Sermaye harcaması","metin":"39","deger":39}]}
+grafik: {"baslik":"CoreWeave 2026 Yılı Finansal Tahminleri","simge":"banka","birimEtiket":"milyar dolar","birim":2,"satirlar":[{"etiket":"Gelir beklentisi","metin":"13,3","deger":13.3},{"etiket":"Sermaye harcaması","metin":"39","deger":39}]}
 why_matters: "Şirketin büyüme hızına rağmen yüksek faiz giderleri ve borçlanma ihtiyacı, yapay zekâ altyapısı yatırımlarının finansal sürdürülebilirliği açısından piyasalarca yakından takip ediliyor."
 key_points:
   - "CoreWeave'in 2026 üçüncü çeyrek geliri yıllık yüzde 168 artışla 3,66 milyar dolar oldu"

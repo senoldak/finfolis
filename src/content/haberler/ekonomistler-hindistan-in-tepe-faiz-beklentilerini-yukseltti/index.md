@@ -1,5 +1,5 @@
 ---
-title: "Ekonomistler Hindistan'ın tepe faiz beklentilerini yükseltti"
+title: "Ekonomistler Hindistan'ın Tepe Faiz Beklentilerini Yükseltti"
 description: "Hindistan Merkez Bankası'nın ardından bazı ekonomistler faiz artırım tahminlerini yukarı yönlü revize etti. BofA Global Research, terminal repo faizi tahminini yüzde 6,50 seviyesine çıkardı."
 date: 2026-12-07T04:43:53.000Z
 category: "ekonomi"

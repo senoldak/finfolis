@@ -1,5 +1,5 @@
 ---
-title: "Nasdaq 100 endeksi yüzde 5'e yakın geriledi"
+title: "Nasdaq 100 Endeksi Yüzde 5'e Yakın Geriledi"
 description: "Yapay zekâ endişeleri ve yeni gümrük vergilerinin etkisiyle ABD borsalarında düşüş yaşandı. Nasdaq 100 endeksi seans sırasında yüzde 5'e yakın gerileyerek ayı piyasası bölgesine girdi."
 date: 2026-11-25T17:43:56.000Z
 category: "piyasalar"

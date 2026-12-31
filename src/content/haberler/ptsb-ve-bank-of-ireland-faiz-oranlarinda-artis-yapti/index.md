@@ -1,5 +1,5 @@
 ---
-title: "Ptsb ve Bank of Ireland faiz oranlarında artış yaptı"
+title: "Ptsb ve Bank of Ireland Faiz Oranlarında Artış Yaptı"
 description: "Ptsb ve Bank of Ireland, sabit faizli konut kredileri ile vadeli mevduat hesaplarında faiz oranlarını artırdı. Ptsb konut kredisi faizlerini ağırlıklı ortalama yüzde 0,3 oranında yükseltti."
 date: 2026-10-22T09:07:07.000Z
 category: "ekonomi"

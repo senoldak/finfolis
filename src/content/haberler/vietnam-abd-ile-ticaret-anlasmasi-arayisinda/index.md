@@ -1,5 +1,5 @@
 ---
-title: "Vietnam ABD ile ticaret anlaşması arayışında"
+title: "Vietnam ABD ile Ticaret Anlaşması Arayışında"
 description: "Vietnam, ABD'nin yeni gümrük vergisi tehditlerine karşı ticaret anlaşmasını hızlandırmak için görüşmeler yürütüyor. Ülke, giyim ve elektronik gibi ihracat sektörlerini korumayı hedefliyor."
 date: 2026-11-26T08:38:00.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.7OPGbjokmH2pveMW.bIeq0Xioj3ayfTmms4Q7ZVx5/nHi4PJxQGtYxFMSBq9KlAtShgk3+0WjH9BCLgNqr81Hndt0tu540+qfMMvz1mrEePgISN/unB3DWZPt78ZPVI5NWfR0OO28aNk3EU5wLpggHRL1otwx+eaX6wVPPsCCOhh5oAa1WufX6Yhwrfhh4tP8iWWmw3+O/2woNACzgC1QuA=="
-tablo: {"baslik":"Gümrük vergisi oranları karşılaştırması","sutunlar":["Kategori","Oran"],"satirlar":[["Mevcut genel vergi","yüzde 12,5"],["Rakip ülkeler (anlaşmalı)","yüzde 18"],["Olası yeni anlaşma","yüzde 20"],["Tehdit edilen vergi","yüzde 35"]]}
+tablo: {"baslik":"Gümrük Vergisi Oranları Karşılaştırması","sutunlar":["Kategori","Oran"],"satirlar":[["Mevcut genel vergi","yüzde 12,5"],["Rakip ülkeler (anlaşmalı)","yüzde 18"],["Olası yeni anlaşma","yüzde 20"],["Tehdit edilen vergi","yüzde 35"]]}
 why_matters: "ABD'nin Vietnam'a yönelik gümrük vergisi tehditleri, küresel tedarik zincirlerinde yer alan önemli üretim merkezlerinden biri olan ülkenin ihracat kapasitesini ve yabancı yatırımcıların kararlarını doğrudan etkileme potansiyeli taşıyor."
 cover: kapak.png
 coverAlt: "Asya · Vietnam ABD ile ticaret anlaşması arayışında"

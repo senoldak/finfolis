@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatları yapay zekâ ve şifreleme endişeleriyle geriledi"
+title: "Bitcoin Fiyatları Yapay Zekâ ve Şifreleme Endişeleriyle Geriledi"
 description: "Yapay zekânın mevcut şifreleme sistemlerini zayıflatabileceğine dair endişeler kripto para piyasalarında hareketliliğe yol açtı. Bitcoin, 3 Aralık'taki uyarıların ardından geçen sürede yüzde 20 değer kaybetti."
 date: 2026-12-07T02:31:00.000Z
 category: "ekonomi"
@@ -14,8 +14,8 @@ rakamlar:
     deger: "1.438,43 dolar"
   - etiket: "Değer kaybı"
     deger: "yüzde 20"
-tablo: {"baslik":"Kripto para fiyatları","sutunlar":["Varlık","Fiyat (Dolar)"],"satirlar":[["Bitcoin","46.272,50"],["Ether","1.438,43"]]}
-grafik: {"baslik":"Kripto para birimlerinde güncel fiyatlar","simge":"lira","birimEtiket":"dolar","birim":2500,"satirlar":[{"etiket":"Bitcoin","metin":"46.272,50","deger":46272.5},{"etiket":"Ether","metin":"1.438,43","deger":1438.43}]}
+tablo: {"baslik":"Kripto Para Fiyatları","sutunlar":["Varlık","Fiyat (Dolar)"],"satirlar":[["Bitcoin","46.272,50"],["Ether","1.438,43"]]}
+grafik: {"baslik":"Kripto Para Birimlerinde Güncel Fiyatlar","simge":"lira","birimEtiket":"dolar","birim":2500,"satirlar":[{"etiket":"Bitcoin","metin":"46.272,50","deger":46272.5},{"etiket":"Ether","metin":"1.438,43","deger":1438.43}]}
 why_matters: "Yapay zekâ teknolojilerinin şifreleme sistemlerine yönelik oluşturabileceği riskler, yatırımcıların dijital varlıklardan güvenli limanlara yönelmesine ve piyasa beklentilerinin yeniden şekillenmesine neden oluyor."
 key_points:
   - "Bitcoin, 3 Aralık'tan bu yana yüzde 20 değer kaybetti"

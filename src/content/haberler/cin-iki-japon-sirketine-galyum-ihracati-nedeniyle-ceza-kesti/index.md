@@ -1,5 +1,5 @@
 ---
-title: "Çin iki Japon şirketine galyum ihracatı nedeniyle ceza kesti"
+title: "Çin İki Japon Şirketine Galyum İhracatı Nedeniyle Ceza Kesti"
 description: "Çin Ticaret Bakanlığı, izinsiz galyum ihracatı yaptıkları gerekçesiyle iki Japon firmasına toplamda yüz milyonlarca yuan tutarında ceza uyguladı. 23 Aralık 2026 tarihinde açıklanan kararda, şirketlerin ülkenin ihracat kontrol önlemlerini ihlal ettiği belirtildi."
 date: 2026-12-23T11:32:28.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "73,55 milyon yuan"
   - etiket: "Karar tarihi"
     deger: "23 Aralık 2026"
-tablo: {"baslik":"Şirketlere uygulanan para cezaları","sutunlar":["Şirket Adı","Ceza Tutarı (Yuan)"],"satirlar":[["Shin-Etsu (Changting) Technology","445 milyon"],["Ganzhou Santoku Rare Earth Industries","73,55 milyon"]]}
+tablo: {"baslik":"Şirketlere Uygulanan Para Cezaları","sutunlar":["Şirket Adı","Ceza Tutarı (Yuan)"],"satirlar":[["Shin-Etsu (Changting) Technology","445 milyon"],["Ganzhou Santoku Rare Earth Industries","73,55 milyon"]]}
 why_matters: "Çin'in galyum ihracatına yönelik denetimleri, çip ve mıknatıs üretimi için kritik olan bu stratejik mineralin küresel tedarik zinciri üzerindeki kontrolünü yansıtıyor."
 key_points:
   - "Çin Ticaret Bakanlığı, iki Japon şirketine izinsiz galyum ihracatı nedeniyle ceza kesti."

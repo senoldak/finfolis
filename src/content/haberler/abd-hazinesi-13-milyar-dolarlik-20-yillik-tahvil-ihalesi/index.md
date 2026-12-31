@@ -1,5 +1,5 @@
 ---
-title: "ABD Hazinesi 13 milyar dolarlık 20 yıllık tahvil ihalesi gerçekleştirdi"
+title: "ABD Hazinesi 13 Milyar Dolarlık 20 Yıllık Tahvil İhalesi Gerçekleştirdi"
 description: "ABD Hazinesi, 22 Aralık 2026 tarihinde düzenlediği 13 milyar dolarlık 20 yıllık tahvil ihalesinde yüzde 5,440 seviyesinde getiri sağladı. İhale, piyasa verilerine göre güçlü bir taleple tamamlandı."
 date: 2026-12-22T18:05:10.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Fed faiz kararı beklentisi"
-tablo: {"baslik":"20 yıllık tahvil ihalesi sonuçları","sutunlar":["Gösterge","Gerçekleşen","Ortalama"],"satirlar":[["Teklif karşılama oranı","2,80","2,64"],["Doğrudan alıcılar","yüzde 32,2","yüzde 24,96"],["Dolaylı alıcılar","yüzde 61,6","yüzde 62,40"],["Aracı kurumlar","yüzde 6,3","yüzde 12,64"]]}
+tablo: {"baslik":"20 Yıllık Tahvil İhalesi Sonuçları","sutunlar":["Gösterge","Gerçekleşen","Ortalama"],"satirlar":[["Teklif karşılama oranı","2,80","2,64"],["Doğrudan alıcılar","yüzde 32,2","yüzde 24,96"],["Dolaylı alıcılar","yüzde 61,6","yüzde 62,40"],["Aracı kurumlar","yüzde 6,3","yüzde 12,64"]]}
 why_matters: "ABD tahvil ihaleleri, piyasadaki borçlanma maliyetlerini ve yatırımcıların Fed'in faiz politikasına yönelik beklentilerini yansıtan bir gösterge olarak takip ediliyor."
 key_points:
   - "20 yıllık tahvil ihalesinde yüksek getiri yüzde 5,440 olarak gerçekleşti."

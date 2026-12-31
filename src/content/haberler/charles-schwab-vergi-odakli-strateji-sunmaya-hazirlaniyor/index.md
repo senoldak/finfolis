@@ -1,5 +1,5 @@
 ---
-title: "Charles Schwab vergi odaklı strateji sunmaya hazırlanıyor"
+title: "Charles Schwab Vergi Odaklı Strateji Sunmaya Hazırlanıyor"
 description: "Charles Schwab, zengin yatırımcıların ilgisini çeken vergi odaklı stratejilerin kendi versiyonunu sunmayı planlıyor. Şirketin üç aylık bilançosunda marj kredi bakiyeleri 187,9 milyar dolara yükseldi."
 date: 2026-10-16T16:21:14.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "OPEC+ 2027 petrol üretimi kararını erteledi"
+title: "OPEC+ 2027 Petrol Üretimi Kararını Erteledi"
 description: "OPEC+, piyasa belirsizliği ve yüksek nakliye maliyetleri nedeniyle 2027 yılı üretim düzeyine ilişkin kararını erteledi. Yeni kararın 6 Haziran 2027 tarihinde veya pazar koşulları elverirse daha erken alınması kararlaştırıldı."
 date: 2026-11-30T06:48:27.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Strategy'nin STRC'si yüz dolara ulaştı"
+title: "Strategy'nin STRC'si Yüz Dolara Ulaştı"
 description: "Strategy'nin tercihli hissesi STRC, aylarca süren düşüşün ardından yeniden yüz dolara yükseldi. Bu gelişme şirketin Bitcoin alımları için yeni bir finansman kaynağı oluşturabilir."
 date: 2026-11-07T18:30:53.000Z
 category: "kripto"

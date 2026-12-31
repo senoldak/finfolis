@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'da doğal gaz fiyatları 2022'den bu yana en yüksek seviyeye ulaştı"
+title: "Avrupa'da Doğal Gaz Fiyatları 2022'den Bu Yana En Yüksek Seviyeye Ulaştı"
 description: "Orta Doğu'daki gelişmeler ve azalan LNG akışı nedeniyle Avrupa'da doğal gaz fiyatları yükseldi. Hollanda Sanal Gaz Noktası'nda (TTF) işlem gören vadeli gaz fiyatı megavatsaat başına 92,30 euroya çıktı."
 date: 2026-10-23T10:30:00.000Z
 category: "piyasalar"

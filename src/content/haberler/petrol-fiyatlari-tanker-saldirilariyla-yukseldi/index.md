@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları tanker saldırılarıyla yükseldi"
+title: "Petrol Fiyatları Tanker Saldırılarıyla Yükseldi"
 description: "Orta Doğu'da tankerlere düzenlenen yeni saldırılar arz endişelerini artırırken petrol fiyatları erken işlemlerde yüzde 2 arttı."
 date: 2026-12-17T01:28:01.000Z
 category: "ekonomi"

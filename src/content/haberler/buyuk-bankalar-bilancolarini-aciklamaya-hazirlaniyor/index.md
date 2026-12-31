@@ -1,5 +1,5 @@
 ---
-title: "Büyük bankalar bilançolarını açıklamaya hazırlanıyor"
+title: "Büyük Bankalar Bilançolarını Açıklamaya Hazırlanıyor"
 description: "Büyük bankaların bilançolarını açıklayacağı haftada opsiyon piyasası önemli hareketler bekliyor. S&P 500 endeksi tüm zamanların en yüksek seviyelerine yakın seyrediyor."
 date: 2026-10-12T13:27:20.000Z
 category: "piyasalar"

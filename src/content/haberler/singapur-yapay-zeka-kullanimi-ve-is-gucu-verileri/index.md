@@ -1,5 +1,5 @@
 ---
-title: "Singapur'da yapay zekâ kullanımı ve iş gücü verileri"
+title: "Singapur'da Yapay Zekâ Kullanımı ve İş Gücü Verileri"
 description: "Singapur İnsan Gücü Bakanlığı verilerine göre, yapay zekâ teknolojisini benimseyen şirketlerin yaklaşık beşte biri yılın üçüncü çeyreğinde işe alım faaliyetlerini azalttı. Ülkede yapay zekâ kullanım oranı 2026 yılının üçüncü çeyreğinde yüzde 26,6'ya ulaştı."
 date: 2026-12-21T07:55:00.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 16,1"
   - etiket: "Giriş seviyesi iş ilanlarındaki düşüş"
     deger: "yüzde 5,4"
-tablo: {"baslik":"Yapay zeka benimseyen firmaların iş gücü stratejileri","sutunlar":["Strateji","Oran (yüzde)"],"satirlar":[["İş tanımlarını yeniden düzenleme","23,5"],["Yeni yapay zeka rolleri oluşturma","17,5"],["Personeli yeni pozisyonlara kaydırma","17,4"],["Sözleşmeli çalışan kullanımını değiştirme","15,6"]]}
+tablo: {"baslik":"Yapay Zeka Benimseyen Firmaların İş Gücü Stratejileri","sutunlar":["Strateji","Oran (yüzde)"],"satirlar":[["İş tanımlarını yeniden düzenleme","23,5"],["Yeni yapay zeka rolleri oluşturma","17,5"],["Personeli yeni pozisyonlara kaydırma","17,4"],["Sözleşmeli çalışan kullanımını değiştirme","15,6"]]}
 why_matters: "Yapay zekâ teknolojisinin iş süreçlerine entegrasyonu, şirketlerin personel stratejilerini ve işe alım ihtiyaçlarını yeniden şekillendirerek istihdam piyasasında değişimlere yol açıyor."
 key_points:
   - "Yapay zekâ kullanım oranı 2026'nın üçüncü çeyreğinde yüzde 26,6'ya ulaştı."

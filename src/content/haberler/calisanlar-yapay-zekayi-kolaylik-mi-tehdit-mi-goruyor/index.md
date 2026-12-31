@@ -11,7 +11,7 @@ dizi:
   sira: 4
   toplam: 6
 uretim: yazi-isleri
-title: "Yapay zekâyı işte kolaylık görenler, tehdit görenlerden fazla"
+title: "Yapay Zekâyı İşte Kolaylık Görenler, Tehdit Görenlerden Fazla"
 description: "BIS'in 31 ekonomide yaptığı ankete göre yapay zekânın işini kolaylaştıracağını düşünenler, işini tehdit edeceğini düşünenlerin 2,1 katı. Kaygı gelire, yaşa ve mesleğe göre değişiyor."
 category: ekonomi
 why_matters: "Aynı kişi yapay zekâyı hem kolaylık hem tehdit görebiliyor. Anket bu iki görüşü ayrı ayrı ölçtüğü için hangi grupta hangisinin ağır bastığı izlenebiliyor."
@@ -27,7 +27,7 @@ Oranların toplamının yüze yaklaşması bir rastlantı. Katılımcılar kolay
 
 Çalışan açısından ankette iki bilgi var: kolaylık beklentisi yaygın, kaygı ise daha az yaygın ama azımsanacak düzeyde değil. Kaygının kimde yoğunlaştığı gelire, yaşa, sektöre ve mesleğe göre değişiyor. Bazı gruplarda iki görüş birlikte güçleniyor, bazılarında biri artarken öteki zayıflıyor.
 
-## Kolaylık bekleyenler, tehdit görenlerin iki katından fazla
+## Kolaylık Bekleyenler, Tehdit Görenlerin İki Katından Fazla
 
 BIS'in yayımladığı yanıt dağılımında her ifade için hiç katılmamaktan tamamen katılmaya uzanan, beş seçenekli bir ölçek bulunuyor. Kısmen ve tamamen katılanları topladığımızda kolaylık bekleyenlerin payını tehdit görenlerinkinin 2,1 katı, aradaki farkı da 34,6 puan olarak hesapladık.
 
@@ -40,7 +40,7 @@ Tehdit ifadesine katılmayanlar %43,8 ile en kalabalık grup, fakat çoğunluk d
 
 Kolaylık sorusunda ortada kalanların payı %20,8; karşı çıkanlar da %13,4 ile küçük bir grup oluşturuyor. Yanıtlayanların görüşü, yapay zekânın işe yarayıp yaramayacağında, işlerini tehdit edip etmeyeceğine göre daha net.
 
-## Yüksek gelirde kaygı azalıyor, eğitimde iki görüş birlikte güçleniyor
+## Yüksek Gelirde Kaygı Azalıyor, Eğitimde İki Görüş Birlikte Güçleniyor
 
 Yazarlar grupları karşılaştırırken yüzde değil, katılma puanı kullanıyor. Artı değer, öteki özellikler hesaba katıldığında o grubun ifadeye daha çok katıldığını, eksi değer daha az katıldığını gösteriyor. Puan farkları neden-sonuç ilişkisi kurmuyor.
 
@@ -55,7 +55,7 @@ Yaşta ise iki görüş birlikte zayıflıyor: elli yaşın üzerindekiler kolay
 
 Kadınlarda kolaylık beklentisi 0,07 puan daha düşük, tehdit algısı 0,04 puan daha yüksek. Finansal okuryazarlığı yüksek olanlarda ise fark neredeyse bütünüyle kaygı tarafında: tehdit ifadesine 0,13 puan, kolaylık ifadesine yalnız 0,02 puan daha az katılıyorlar.
 
-## Finans çalışanında yarar beklentisi de kaygı da güçlü
+## Finans Çalışanında Yarar Beklentisi de Kaygı da Güçlü
 
 Sektörler arasında en yüksek kolaylık puanı bilgi ve iletişimde, ancak bu puanın güven aralığı, yani tahminin belirsizlik payı, finans ve sigortanınkiyle örtüşüyor. Bilgi ve iletişimde çalışanlar kolaylık ifadesine, sektörünü “diğer” olarak belirtenlerden 0,29 puan daha çok katılıyor. Tehdit ifadesinde de katılım 0,18 puan yüksek, yani teknolojiye en yakın çalışanlar kaygıdan uzak değil.
 
@@ -70,7 +70,7 @@ Sanat ve eğlence çalışanları karşılaştırma grubundan yalnız kaygıda a
 
 İmalat ile inşaat arasında da bir ayrım var. İki sektörde de yapay zekânın işi kolaylaştıracağı beklentisi karşılaştırma grubundan yüksek: imalatta 0,20 puan, inşaat ve gayrimenkulde 0,17 puan. İmalatta buna 0,11 puan daha yüksek bir tehdit algısı eşlik ederken inşaat ve gayrimenkulde tehdit tarafında ayırt edilebilir bir fark bulunmuyor. Yarar beklentisi birbirine yakın olan iki sektör kaygıda ayrılıyor.
 
-## Büro çalışanlarında tehdit algısı yöneticilerdekinden yüksek
+## Büro Çalışanlarında Tehdit Algısı Yöneticilerdekinden Yüksek
 
 Kolaylık beklentisindeki en geniş farklar meslekler arasında görülüyor. Karşılaştırma grubunu bu kez kol gücüne dayanan işlerde ve genel işlerde çalışanlar oluşturuyor. Yöneticiler kolaylık ifadesine onlardan 0,59 puan, profesyonel meslek mensupları 0,57 puan daha çok katılıyor.
 
@@ -83,7 +83,7 @@ Zanaatkârlar ve ilgili işlerde çalışanlar ayrı bir yerde duruyor. Kolaylı
 
 Hizmet ve satış çalışanları yöneticilere benzer bir desen gösteriyor, ama kolaylık beklentileri onlarınki kadar güçlü değil. Kolaylık ifadesine karşılaştırma grubundan 0,33 puan daha çok katılıyorlar, tehdit ifadesindeki fark ise sıfırdan ayırt edilemiyor.
 
-## Yazarlar kaygının nedenini rutin işlerde arıyor
+## Yazarlar Kaygının Nedenini Rutin İşlerde Arıyor
 
 Büro çalışanlarındaki yüksek tehdit algısı için makalede olası bir neden veriliyor. Yazarlara göre bu işlerdeki rutin bilgi işleme ve idari görevler, hızla gelişen yapay zekâ teknolojileriyle otomatikleşebilir ya da büyük ölçüde dönüşebilir. İfade ihtiyatlı; anket bu açıklamayı doğrudan sınamıyor.
 
@@ -93,7 +93,7 @@ Makalede bu okumanın iki sınırı da belirtiliyor: yapay zekâya aşinalık ya
 
 Tanım da açık bırakılmış: ankette yapay zekânın hangi türünün kastedildiği belirtilmiyor. Gruplar arasındaki farkların bir kısmı bu yüzden, insanların aynı sözcükten farklı şeyler anlamasından kaynaklanabilir.
 
-## Euro bölgesi anketlerinde yanıt soruya göre değişiyor
+## Euro Bölgesi Anketlerinde Yanıt Soruya Göre Değişiyor
 
 Avrupa Merkez Bankası'nın (ECB) Tüketici Beklentileri Anketi benzer bir konuyu başka bir soruyla ölçüyor. 2025 yılı verisine göre euro bölgesi çalışanlarının yaklaşık %43'ü yapay zekâ ve otomasyon gibi teknolojik gelişmelerden olumlu, %23'ü olumsuz etki bekliyordu; kalan %34 ise etki beklemiyordu.
 
@@ -103,7 +103,7 @@ Soru bir yıllık kişisel sonuçlara çevrildiğinde sıralama değişiyor. ECB
 
 Bu sonuç BIS anketiyle çelişmek zorunda değil. Bir çalışan yapay zekânın günlük görevlerini hafifleteceğini düşünürken bunun gelirine yansımayacağını da düşünebilir. İşin kolaylaşması ile işin güvende olması ayrı sorular ve BIS anketinde ikisinin yanıtı da ayrı.
 
-## Türkiye'de iş için kullanım arttı, AB ortalamasının altında kaldı
+## Türkiye'de İş İçin Kullanım Arttı, AB Ortalamasının Altında Kaldı
 
 Türkiye BIS örnekleminde yer alıyor, ancak makale işe ilişkin soruların ülke sonuçlarını vermiyor. Bu nedenle Türkiye'deki çalışanların yapay zekâyı daha çok kolaylık mı, tehdit mi gördüğü bu rapordan çıkarılamıyor.
 
@@ -118,7 +118,7 @@ Kullanımın yaygınlaşması, kaygının azaldığı anlamına gelmiyor. BIS ve
 
 Raporun hanelere ilişkin bir sonraki konusu, farklı ülkelerde stablecoin'lere nasıl bakıldığı.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 BIS raporunun hane anketine ayrılan makalesinden s. 19 ile s. 22–25 arasını, aynı anketi anlatan ek kutudan s. 17'yi, grafiklerin altındaki veri dosyasıyla birlikte okuduk. Makaledeki görüşler yazarlarına ait, BIS'in kurumsal görüşü değil. Anketin tarihi makale metninde Nisan ve Mayıs 2026, grafik notlarında Mart ve Nisan 2026 olarak geçiyor.
 

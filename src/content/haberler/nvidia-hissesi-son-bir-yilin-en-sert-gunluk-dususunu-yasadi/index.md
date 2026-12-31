@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hissesi son bir yılın en sert günlük düşüşünü yaşadı"
+title: "Nvidia Hissesi Son Bir Yılın En Sert Günlük Düşüşünü Yaşadı"
 description: "Nvidia hissesi, 20 Kasım 2026 günü bir önceki kapanışa göre yüzde 14 gerileyerek $125,53 seviyesinden kapandı."
 date: 2026-11-19T21:00:00.000Z
 category: "borsa"

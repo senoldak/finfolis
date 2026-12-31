@@ -1,5 +1,5 @@
 ---
-title: "Dunesday hafta sonu gişe rekorunu kırdı"
+title: "Dunesday Hafta Sonu Gişe Rekorunu Kırdı"
 description: "Avengers: Doomsday ve Dune: Part Three filmlerinin aynı anda vizyona girmesiyle ABD ve Kanada'da tüm zamanların en yüksek hafta sonu gişe hasılatı elde edildi. 18-20 Aralık 2026 tarihlerini kapsayan dönemde toplam hasılat 460 milyon doları aştı."
 date: 2026-12-21T16:36:50.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "78 milyon dolar"
   - etiket: "Dune Üçlemesi Toplam Hasılat"
     deger: "1,3 milyar dolar"
-tablo: {"baslik":"Yurt içi açılış hasılatı karşılaştırması","sutunlar":["Film","Hasılat (Milyon Dolar)"],"satirlar":[["Avengers: Doomsday","365"],["Dune: Part Three","78"]]}
+tablo: {"baslik":"Yurt İçi Açılış Hasılatı Karşılaştırması","sutunlar":["Film","Hasılat (Milyon Dolar)"],"satirlar":[["Avengers: Doomsday","365"],["Dune: Part Three","78"]]}
 why_matters: "Bu gelişme, büyük bütçeli yapımların aynı anda vizyona girmesinin sinema salonları için rekor seviyede gelir yaratabileceğini ve önceki benzer kültürel etkinliklerin ticari performansını geride bırakabileceğini göstermektedir."
 key_points:
   - "18-20 Aralık 2026 hafta sonunda toplam 460 milyon doları aşan hasılatla rekor kırıldı."

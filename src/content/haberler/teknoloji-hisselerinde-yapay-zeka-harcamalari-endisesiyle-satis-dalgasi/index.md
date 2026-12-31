@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji hisselerinde yapay zeka harcamaları endişesiyle satış dalgası"
+title: "Teknoloji Hisselerinde Yapay Zeka Harcamaları Endişesiyle Satış Dalgası"
 description: "Yapay zeka altyapı yatırımlarının maliyeti ve nakit akışlarına ilişkin endişeler, Wall Street'te teknoloji hisselerinde sert düşüşlere yol açtı. Nasdaq 100 Endeksi'nin ekim ayı düşüşü yüzde 6,7'yi buldu."
 date: 2026-10-31T18:37:22.000Z
 category: "piyasalar"

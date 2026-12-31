@@ -1,5 +1,5 @@
 ---
-title: "Ethereum staking çıkış kuyruğu 2 milyar dolarlık arz baskısı yaratıyor"
+title: "Ethereum Staking Çıkış Kuyruğu 2 Milyar Dolarlık Arz Baskısı Yaratıyor"
 description: "Ethereum ağında staking işlemlerinden çıkış talepleri 30 Kasım'dan bu yana yaklaşık 40 kat arttı. Yaklaşık 2 milyar dolar değerindeki 1,45 milyon ETH, sistemden çıkmak için bekliyor."
 date: 2026-12-15T19:40:16.000Z
 category: "kripto"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "15 Aralık 2026"
   olay: "Validator Queue verilerine göre yeni bir çıkış talebi için yaklaşık 32 günlük bekleme süreci öngörülüyor."
-tablo: {"baslik":"Ethereum staking kuyruğu (15 Aralık 2026)","sutunlar":["İşlem Türü","Miktar (ETH)"],"satirlar":[["Çıkış bekleyen","1.446.795"],["Giriş bekleyen","336.825"]]}
-grafik: {"baslik":"Ethereum Staking kuyruğu (15 Aralık 2026)","simge":"sepet","birimEtiket":"ETH","birim":100000,"satirlar":[{"etiket":"Çıkış Bekleyen","metin":"1.446.795","deger":1446795},{"etiket":"Giriş Bekleyen","metin":"336.825","deger":336825}]}
+tablo: {"baslik":"Ethereum Staking Kuyruğu (15 Aralık 2026)","sutunlar":["İşlem Türü","Miktar (ETH)"],"satirlar":[["Çıkış bekleyen","1.446.795"],["Giriş bekleyen","336.825"]]}
+grafik: {"baslik":"Ethereum Staking Kuyruğu (15 Aralık 2026)","simge":"sepet","birimEtiket":"ETH","birim":100000,"satirlar":[{"etiket":"Çıkış Bekleyen","metin":"1.446.795","deger":1446795},{"etiket":"Giriş Bekleyen","metin":"336.825","deger":336825}]}
 why_matters: "Staking'den çıkan varlıkların piyasaya likidite olarak dönmesi, Ethereum fiyatı üzerindeki satış baskısını artırabileceği için yakından takip ediliyor."
 key_points:
   - "Staking çıkış kuyruğu 30 Kasım'dan bu yana yaklaşık 40 kat arttı."
@@ -32,8 +32,8 @@ coverAlt: "Ethereum son altı ay günlük kapanış grafiği: altı ayda −%22,
 
 Ethereum ağında staking sisteminden çıkış yapmak isteyenlerin oluşturduğu kuyruk, 15 Aralık 2026 itibarıyla 1,45 milyon ETH seviyesine ulaştı. Bu rakam, aynı dönemde sisteme girmek için bekleyen 336.825 ETH'lik miktarın dört katından fazlasını oluşturuyor. 30 Kasım tarihinde 36.598 ETH olan çıkış kuyruğu, 1 Aralık'tan itibaren yükselişe geçerek 7 Aralık itibarıyla 1 milyon ETH sınırını aştı. Bu durum, yaklaşık 2 milyar dolar değerinde bir potansiyel arz fazlası yarattı.
 
-### Piyasa hareketleri ve staking verileri
+### Piyasa Hareketleri ve Staking Verileri
 Bu birikim, kripto para biriminin son dönemde yaşadığı piyasa düşüşüyle aynı zamana denk geldi. Ethereum fiyatı, 15 Aralık 2026 itibarıyla 1.402,86 dolar seviyesinde işlem görüyordu ve son 30 günde yaklaşık yüzde 23 değer kaybetti. Yatırımcıların kilitli varlıklarını geri çekme taleplerinin artması, piyasada satış baskısını yükseltebileceği kaygısını doğuruyor. Ancak bu varlıkların ne kadarının doğrudan borsalara aktarılacağı ve satışa konu olup olmayacağı henüz belirsizliğini koruyor. Yine de ağ üzerindeki toplam staking miktarı yüksek seyretmeye devam ediyor; yaklaşık 44,5 milyon ETH, yani toplam arzın yüzde 36'sı ağda kilitli kalmayı sürdürüyor.
 
-### Çıkış süreçleri ve sınırlamalar
+### Çıkış Süreçleri ve Sınırlamalar
 Ethereum protokolü, ağın güvenliğini korumak ve validator setindeki ani değişimleri engellemek amacıyla staking çıkışlarına günlük sınırlamalar getiriyor. Mevcut kurallara göre ağ, günlük en fazla 57.600 ETH'lik çıkış işlemini işleyebiliyor. Bu sınırlamalar nedeniyle, 15 Aralık 2026 tarihinde çıkış talebinde bulunan bir doğrulayıcının varlıklarına ulaşması için yaklaşık 26 gün 2 saatlik bir bekleme süresi ve ardından 5,7 günlük bir transfer süreci gerekiyor. Toplamda yaklaşık 32 günü bulan bu bekleme süresi, varlıkların piyasaya girişinin zamana yayılarak kademeli olacağını gösteriyor. Öte yandan Lido gibi likit staking platformlarında da hareketlilik arttı; 9 Aralık'ta tek bir cüzdandan 193.509 stETH çekim talebi geldi.

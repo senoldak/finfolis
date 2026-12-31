@@ -1,5 +1,5 @@
 ---
-title: "Imperial Brands 28,8 milyar sterlinlik satın alma teklifini reddetti"
+title: "Imperial Brands 28,8 Milyar Sterlinlik Satın Alma Teklifini Reddetti"
 description: "Marlboro'nun üreticisi Altria ve Japan Tobacco tarafından sunulan hisse başına 38 sterlinlik teklif, şirketin değerini yansıtmadığı gerekçesiyle geri çevrildi."
 date: 2026-12-17T09:19:30.000Z
 category: "ekonomi"

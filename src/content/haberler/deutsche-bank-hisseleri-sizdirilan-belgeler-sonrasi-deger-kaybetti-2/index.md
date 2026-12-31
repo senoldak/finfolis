@@ -1,5 +1,5 @@
 ---
-title: "Deutsche Bank hisseleri sızdırılan belgeler sonrası değer kaybetti"
+title: "Deutsche Bank Hisseleri Sızdırılan Belgeler Sonrası Değer Kaybetti"
 description: "Deutsche Bank hisseleri, bankanın geçmişteki ticari ilişkilerine dair sızdırılan belgelerin ardından yüzde 5 düştü. Haberler, uluslararası bir gazeteci konsorsiyumu tarafından incelenen 15 milyon belgelik veri setine dayanıyor."
 date: 2026-11-17T09:35:00.000Z
 category: "piyasalar"

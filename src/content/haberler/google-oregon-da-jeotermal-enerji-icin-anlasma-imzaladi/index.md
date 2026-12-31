@@ -1,5 +1,5 @@
 ---
-title: "Google, Oregon'da jeotermal enerji için anlaşma imzaladı"
+title: "Google, Oregon'da Jeotermal Enerji İçin Anlaşma İmzaladı"
 description: "Google, Oregon'daki Project Obsidian sahasında kullanılmak üzere Quaise Energy ile 50 megavatlık jeotermal enerji satın alma anlaşması imzaladı. Anlaşma kapsamında enerji teslimatının 2030 yılından itibaren başlaması hedefleniyor."
 date: 2026-11-22T18:00:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2030"
   olay: "Project Obsidian enerji teslimatının başlaması hedefleniyor."
-grafik: {"baslik":"ABD jeotermal enerji verileri","simge":"banka","birimEtiket":"oran ve kapasite","birim":0.2,"satirlar":[{"etiket":"Enerji karışımındaki payı (yüzde)","metin":"0,4","deger":0.4},{"etiket":"Kurulu kapasite (gigavat)","metin":"3,7","deger":3.7}]}
+grafik: {"baslik":"ABD Jeotermal Enerji Verileri","simge":"banka","birimEtiket":"oran ve kapasite","birim":0.2,"satirlar":[{"etiket":"Enerji karışımındaki payı (yüzde)","metin":"0,4","deger":0.4},{"etiket":"Kurulu kapasite (gigavat)","metin":"3,7","deger":3.7}]}
 why_matters: "Yapay zekâ kaynaklı artan enerji talebi, teknoloji şirketlerini jeotermal gibi yeni nesil ve kesintisiz temiz enerji kaynaklarına yönlendiriyor."
 key_points:
   - "Google, 50 megavatlık jeotermal enerji anlaşması imzaladı."

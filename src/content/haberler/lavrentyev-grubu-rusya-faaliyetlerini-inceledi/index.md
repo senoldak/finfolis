@@ -1,5 +1,5 @@
 ---
-title: "Lavrentyev Grubu Rusya faaliyetlerini inceledi"
+title: "Lavrentyev Grubu Rusya Faaliyetlerini İnceledi"
 description: "Kazakistanlı sanayi grubu Lavrentyev, Avusturyalı Raiffeisen Bank International'ın Rusya birimini satın almayı değerlendirdi. Belge ve kaynaklara dayanan gelişme yılın başında gündeme geldi."
 date: 2026-12-17T17:48:40.000Z
 category: "ekonomi"

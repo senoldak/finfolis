@@ -1,5 +1,5 @@
 ---
-title: "OCC, stablecoin ihraççıları için başvuru sürecini başlattı"
+title: "OCC, Stablecoin İhraççıları İçin Başvuru Sürecini Başlattı"
 description: "Para Birimi Denetleme Ofisi (OCC), stablecoin ihraççılarına yönelik başvuru ve muafiyet penceresini açtı. Şirketlerin, GENIUS Yasası kapsamında 18 Ocak 2027 tarihine kadar uyum sağlaması gerekiyor."
 date: 2026-12-14T22:09:44.000Z
 category: "kripto"

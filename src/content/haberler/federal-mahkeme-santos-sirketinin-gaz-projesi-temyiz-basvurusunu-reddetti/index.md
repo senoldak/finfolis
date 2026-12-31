@@ -1,5 +1,5 @@
 ---
-title: "Federal mahkeme Santos şirketinin gaz projesi temyiz başvurusunu reddetti"
+title: "Federal Mahkeme Santos Şirketinin Gaz Projesi Temyiz Başvurusunu Reddetti"
 description: "Federal Mahkeme, Gomeroi halkının 3,6 milyar dolarlık Narrabri Gaz Projesi'ne karşı yaptığı temyiz başvurusunu reddetti. Karar 10 Aralık 2026 tarihinde açıklandı."
 date: 2026-12-10T06:33:46.000Z
 category: "ekonomi"

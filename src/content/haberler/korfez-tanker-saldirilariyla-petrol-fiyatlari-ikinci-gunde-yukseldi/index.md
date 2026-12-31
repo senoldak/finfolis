@@ -1,5 +1,5 @@
 ---
-title: "Körfez'deki tanker saldırılarıyla petrol fiyatları ikinci günde yükseldi"
+title: "Körfez'deki Tanker Saldırılarıyla Petrol Fiyatları İkinci Günde Yükseldi"
 description: "Brent petrolün varil fiyatı 88,02 dolara çıktı. Artış, Körfez bölgesindeki tanker saldırılarının ardından gerçekleşti."
 date: 2026-12-17T05:07:55.000Z
 category: "ekonomi"

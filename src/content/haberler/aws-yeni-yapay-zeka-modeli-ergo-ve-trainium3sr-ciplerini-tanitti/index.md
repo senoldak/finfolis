@@ -1,5 +1,5 @@
 ---
-title: "AWS yeni yapay zekâ modeli Ergo ve Trainium3SR çiplerini tanıttı"
+title: "AWS Yeni Yapay Zekâ Modeli Ergo ve Trainium3SR Çiplerini Tanıttı"
 description: "Amazon Web Services (AWS), yapay zekâ kurulumlarının hızını ve verimliliğini artırmayı hedefleyen yeni teknolojilerini 1 Aralık 2026 tarihinde duyurdu."
 date: 2026-12-01T21:28:19.000Z
 category: "borsa"

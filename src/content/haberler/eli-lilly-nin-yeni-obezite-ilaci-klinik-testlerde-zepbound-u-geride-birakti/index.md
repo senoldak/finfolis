@@ -1,5 +1,5 @@
 ---
-title: "Eli Lilly'nin yeni obezite ilacı klinik testlerde Zepbound'u geride bıraktı"
+title: "Eli Lilly'nin Yeni Obezite İlacı Klinik Testlerde Zepbound'u Geride Bıraktı"
 description: "Eli Lilly, retatrutide adlı yeni nesil obezite ilacının, şirketin mevcut Zepbound enjeksiyonundan daha fazla kilo kaybı sağladığını duyurdu. 7 Aralık 2026'da paylaşılan verilere göre yeni ilaç, 80 haftalık dönemde hastaların vücut ağırlığında ortalama yüzde 25,7 azalma sağladı."
 date: 2026-12-07T11:30:01.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027'nin ilk çeyreği"
   olay: "Eli Lilly'nin obezite ilacı retatrutide için FDA'ya onay başvurusu yapması bekleniyor."
-tablo: {"baslik":"80 haftalık tedavi sonucu kilo kaybı karşılaştırması","sutunlar":["Hasta Grubu","Retatrutide (yüzde)","Zepbound (yüzde)"],"satirlar":[["Genel Ortalama","25,7","20,3"],["Diyabeti Olmayanlar","28,9","23,5"],["Diyabeti Olanlar","22,8","17,3"]]}
+tablo: {"baslik":"80 Haftalık Tedavi Sonucu Kilo Kaybı Karşılaştırması","sutunlar":["Hasta Grubu","Retatrutide (yüzde)","Zepbound (yüzde)"],"satirlar":[["Genel Ortalama","25,7","20,3"],["Diyabeti Olmayanlar","28,9","23,5"],["Diyabeti Olanlar","22,8","17,3"]]}
 why_matters: "Yeni ilaç, mevcut en etkili tedavilerden daha yüksek kilo kaybı sunarak Eli Lilly'nin obezite pazarındaki konumunu güçlendirebilir."
 key_points:
   - "Retatrutide kullanan hastalar 80 haftada ortalama yüzde 25,7 kilo kaybetti."

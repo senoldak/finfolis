@@ -1,5 +1,5 @@
 ---
-title: "Alman ilaç ve kimya üreticisi Merck 2026 yılı kâr beklentisini üçüncü kez yükseltti"
+title: "Alman İlaç ve Kimya Üreticisi Merck 2026 Yılı Kâr Beklentisini Üçüncü Kez Yükseltti"
 description: "Alman ilaç üreticisi Merck, performans artışı, döviz etkileri ve Bio-Techne satın almasıyla 2026 yılı kâr beklentisini bu yıl üçüncü kez yukarı yönlü revize etti. Şirketin üçüncü çeyrek net geliri yüzde 5,8 artarak 5,6 milyar avroya ulaştı."
 date: 2026-11-12T07:48:39.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "12 Kasım 2026"
   olay: "Şirket verilerinin güncellenmesi"
-tablo: {"baslik":"Finansal beklentiler karşılaştırması","sutunlar":["Kalem","Eski Beklenti (Milyar €)","Yeni Beklenti (Milyar €)"],"satirlar":[["EBITDA (Düzeltilmiş)","5,9 - 6,3","6,2 - 6,4"],["Toplam Gelir","21,0 - 21,8","21,5 - 21,9"]]}
+tablo: {"baslik":"Finansal Beklentiler Karşılaştırması","sutunlar":["Kalem","Eski Beklenti (Milyar €)","Yeni Beklenti (Milyar €)"],"satirlar":[["EBITDA (Düzeltilmiş)","5,9 - 6,3","6,2 - 6,4"],["Toplam Gelir","21,0 - 21,8","21,5 - 21,9"]]}
 why_matters: "Merck'in beklentilerini yükseltmesi, yapay zekâ ve biyoteknoloji gibi stratejik sektörlerdeki büyümenin şirketin finansal performansına olan olumlu etkisini göstermektedir."
 key_points:
   - "2026 yılı çekirdek kâr beklentisi 6,2-6,4 milyar avro aralığına yükseltildi."

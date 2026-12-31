@@ -1,5 +1,5 @@
 ---
-title: "BitTorrent yaratıcısı Bram Cohen'den Bitcoin için kuantum dirençli imza önerisi"
+title: "BitTorrent Yaratıcısı Bram Cohen'den Bitcoin İçin Kuantum Dirençli İmza Önerisi"
 description: "BitTorrent'in yaratıcısı Bram Cohen, Bitcoin'de kullanılan kuantum dirençli dijital imzaların boyutunu küçültebilecek bir tasarım önerdi. Cohen, yeni tasarımın imza boyutunu 5.777 bayttan 3.429 bayta düşürebileceğini tahmin ediyor."
 date: 2026-12-08T10:03:06.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3.429 bayt"
   - etiket: "Alternatif boyut"
     deger: "2.561 bayt"
-tablo: {"baslik":"Kuantum dirençli imza boyutları karşılaştırması","sutunlar":["Yöntem","Boyut (bayt)"],"satirlar":[["SHRINCS (Mevcut)","5.777"],["Cohen Önerisi","3.429"],["Alternatif Öneri","2.561"]]}
+tablo: {"baslik":"Kuantum Dirençli İmza Boyutları Karşılaştırması","sutunlar":["Yöntem","Boyut (bayt)"],"satirlar":[["SHRINCS (Mevcut)","5.777"],["Cohen Önerisi","3.429"],["Alternatif Öneri","2.561"]]}
 why_matters: "Kuantum bilgisayarların gelecekte mevcut şifreleme yöntemlerini kırma potansiyeli, Bitcoin ağının güvenliği için bir risk oluşturuyor. Cohen'in önerisi, ağın performansını düşürmeden bu tehdide karşı daha verimli ve küçük boyutlu çözümler sunmayı amaçlıyor."
 key_points:
   - "Cohen, imza boyutunu 5.777 bayttan 3.429 bayta düşürebilecek bir tasarım önerdi."

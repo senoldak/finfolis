@@ -1,5 +1,5 @@
 ---
-title: "Sosyal medya kırpıcıları yılda 120.000 sterlin kazanabiliyor"
+title: "Sosyal Medya Kırpıcıları Yılda 120.000 Sterlin Kazanabiliyor"
 description: "Sosyal medya için kısa videolar hazırlayarak yılda 120.000 sterlin kazanan profesyoneller bulunuyor. Ancak uzmanlar bu alanda çalışanların çoğunun çok az kazandığına ya da hiçbir şey kazanmadığına dikkat çekiyor."
 date: 2026-10-12T23:01:45.000Z
 category: "ekonomi"

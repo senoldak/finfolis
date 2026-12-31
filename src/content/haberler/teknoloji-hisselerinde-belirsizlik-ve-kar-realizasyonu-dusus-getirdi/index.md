@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji hisselerinde belirsizlik ve kâr realizasyonu düşüş getirdi"
+title: "Teknoloji Hisselerinde Belirsizlik ve Kâr Realizasyonu Düşüş Getirdi"
 description: "Küresel piyasalarda teknoloji hisseleri ve çip üreticileri, tedarik kısıtları ve kâr realizasyonlarıyla geriledi. Micron ve Hint bilişim şirketlerinin hisselerinde düşüşler görüldü."
 date: 2026-11-27T05:26:06.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "27 Kasım 2026"
   olay: "Hint bilişim şirketleri hisselerinde erken işlem saatlerinde görülen satış baskısı ve endeks hareketleri"
-tablo: {"baslik":"Bilişim hisselerindeki değişimler","sutunlar":["Şirket","Hisse Değeri","Değişim"],"satirlar":[["TCS","₹ 2.567,70","yüzde -2,75"],["Infosys","₹ 1.155,90","yüzde -2,29"],["Wipro","₹ 192,45","yüzde -2,08"],["HCL Technologies","₹ 1.433,70","yüzde -2,38"]]}
+tablo: {"baslik":"Bilişim Hisselerindeki Değişimler","sutunlar":["Şirket","Hisse Değeri","Değişim"],"satirlar":[["TCS","₹ 2.567,70","yüzde -2,75"],["Infosys","₹ 1.155,90","yüzde -2,29"],["Wipro","₹ 192,45","yüzde -2,08"],["HCL Technologies","₹ 1.433,70","yüzde -2,38"]]}
 why_matters: "Tedarik zincirindeki kısıtlamaların uzun süre devam edeceği beklentisi ve şirketlerin rekor gelirlerine rağmen hisselerde kâr realizasyonu görülmesi, teknoloji sektöründe yatırımcıların temkinli hareket etmesine yol açıyor."
 key_points:
   - "Micron mali 2026 dördüncü çeyreğinde 54,23 milyar dolar gelir açıkladı."

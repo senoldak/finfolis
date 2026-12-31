@@ -1,5 +1,5 @@
 ---
-title: "HomeStart faizleri emeklilerin kredi bakiyesini artırıyor"
+title: "HomeStart Faizleri Emeklilerin Kredi Bakiyesini Artırıyor"
 description: "Güney Avustralya hükümetinin desteklediği kredi programında değişken faiz oranı yüzde 9,14 seviyesine ulaştı. Emekli çiftler borç bakiyelerinin arttığını belirterek programda değişiklik yapılmasını istiyor."
 date: 2026-12-22T19:31:26.000Z
 category: "ekonomi"

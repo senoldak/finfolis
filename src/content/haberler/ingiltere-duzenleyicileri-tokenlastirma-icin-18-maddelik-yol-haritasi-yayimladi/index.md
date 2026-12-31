@@ -1,5 +1,5 @@
 ---
-title: "İngiltere düzenleyicileri tokenlaştırma için 18 maddelik yol haritası yayımladı"
+title: "İngiltere Düzenleyicileri Tokenlaştırma İçin 18 Maddelik Yol Haritası Yayımladı"
 description: "İngiltere Finansal Yürütme Otoritesi ve İngiltere Merkez Bankası, dijital menkul kıymetlerin piyasalara entegrasyonu için yeni bir plan açıkladı. Plan, 2028 yılına kadar tokenlaştırılmış varlıklar için kalıcı bir yasal çerçevenin oluşturulmasını hedefliyor."
 date: 2026-12-07T06:55:51.000Z
 category: "kripto"

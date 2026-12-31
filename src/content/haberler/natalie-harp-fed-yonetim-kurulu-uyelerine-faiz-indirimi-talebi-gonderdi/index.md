@@ -1,5 +1,5 @@
 ---
-title: "Natalie Harp, Fed yönetim kurulu üyelerine faiz indirimi talebi gönderdi"
+title: "Natalie Harp, Fed Yönetim Kurulu Üyelerine Faiz İndirimi Talebi Gönderdi"
 description: "Başkan Donald Trump'ın asistanı Natalie Harp, Fed üyelerine faiz oranlarının düşürülmesini isteyen bir e-posta gönderdi. Bu sıra dışı adım, Fed'in faiz toplantısından günler önce atıldı."
 date: 2026-12-09T03:01:08.000Z
 category: "piyasalar"

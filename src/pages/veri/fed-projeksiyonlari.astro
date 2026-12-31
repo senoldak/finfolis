@@ -68,7 +68,7 @@ const noktaSepleri = sepler.map((s) => ({
   medyan: s.degiskenler.faiz.medyan as (number | null)[],
 }));
 
-const baslik = 'Fed faiz projeksiyonları';
+const baslik = 'Fed Faiz Projeksiyonları';
 const buYilMedyan = faiz.medyan[sutunBuYil];
 const buYilOnceki = faiz.onceki?.[sutunBuYil];
 const buYilFark = fark(buYilMedyan, buYilOnceki);
@@ -100,7 +100,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`${baslik}: nokta grafiği ve medyanlar`} description={description}>
+<Base title={`${baslik}: Nokta Grafiği ve Medyanlar`} description={description}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -150,7 +150,7 @@ const jsonLd = sayfaSemasi({
 
     <div class="veri-izgara">
       <section class="bolum">
-        <h2 class="bolum-baslik">Federal fon oranı medyanı</h2>
+        <h2 class="bolum-baslik">Federal Fon Oranı Medyanı</h2>
         <div class="tablo-kaydir">
           <table class="cizelge veri-tablo">
             <thead>
@@ -188,14 +188,14 @@ const jsonLd = sayfaSemasi({
     </div>
 
     <NoktaGrafik
-      baslik="Nokta grafiği"
+      baslik="Nokta Grafiği"
       ipucu="Her nokta bir katılımcının o yıl sonu için uygun gördüğü federal fon oranıdır"
       kaynak="Kaynak: Federal Reserve, SEP Şekil 2 (katılımcı dağılımı) ve Tablo 1 (medyan)."
       sepler={noktaSepleri}
     />
 
     <section class="bolum">
-      <h2 class="bolum-baslik">Diğer değişkenlerin medyanları</h2>
+      <h2 class="bolum-baslik">Diğer Değişkenlerin Medyanları</h2>
       <div class="tablo-kaydir">
         <table class="cizelge veri-tablo veri-tablo-genis">
           <thead>
@@ -242,7 +242,7 @@ const jsonLd = sayfaSemasi({
     </section>
 
     <section class="bolum">
-      <h2 class="bolum-baslik">Projeksiyonlar gerçekleşenle nasıl örtüştü?</h2>
+      <h2 class="bolum-baslik">Projeksiyonlar Gerçekleşenle Nasıl Örtüştü?</h2>
       <p class="veri-notu">
         Her SEP’in “bu yıl sonu” faiz medyanı ile o yılın son günündeki gerçekleşen federal fon hedef aralığının orta noktası.
         {sonYil} için yıl henüz bitmediğinden gerçekleşen sütunu en son gözlemi gösterir.
@@ -282,7 +282,7 @@ const jsonLd = sayfaSemasi({
       </p>
 
       <ZamanGrafik
-        baslik="Projeksiyon ve gerçekleşen faiz"
+        baslik="Projeksiyon ve Gerçekleşen Faiz"
         ipucu="Yüzde. Koyu çizgi: çeyrek sonunda gerçekleşen orta nokta. Kesikli çizgi: o çeyrekteki SEP’te bu yıl sonu için medyan."
         kaynak="Kaynak: Federal Reserve (SEP Tablo 1), FRED (DFEDTARU, DFEDTARL)."
         siklik="ceyrek"
@@ -304,7 +304,7 @@ const jsonLd = sayfaSemasi({
     </section>
 
     <section class="bolum prose veri-aciklama">
-      <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+      <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
       <p>
         Ekonomik Projeksiyonlar Özeti (SEP, Summary of Economic Projections), Fed’in para politikası kurulu FOMC’un Mart, Haziran, Eylül ve
         Aralık toplantılarında yılda dört kez yayımladığı tablodur. Toplantıya katılan Fed yönetim kurulu üyeleri ile bölge Fed bankası

@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği yaptırımlarına rağmen Rusya petrol ticaretinde boşluklar sürüyor"
+title: "Avrupa Birliği Yaptırımlarına Rağmen Rusya Petrol Ticaretinde Boşluklar Sürüyor"
 description: "Avrupa Birliği merkezli armatörlerin gölge filoya tanker satışı ve ticaret rotalarındaki boşluklar, Rusya'nın petrol ihracatını desteklemeye devam ediyor. Kasım ayında Rusya'dan ihraç edilen petrolün yüzde 18'i AB sahipli tankerlerle taşındı."
 date: 2026-12-20T22:00:54.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3,3 milyon varil"
   - etiket: "AB ham petrol tavan fiyatı"
     deger: "44,10 dolar"
-tablo: {"baslik":"Rusya'nın benzin ithalatında kaynak ülkelerin payı (Temmuz-Kasım 2026)","sutunlar":["Ülke","Pay (yüzde)"],"satirlar":[["Fas","44"],["Türkiye","26"],["Hindistan","22"]]}
+tablo: {"baslik":"Rusya'nın Benzin İthalatında Kaynak Ülkelerin Payı (Temmuz-Kasım 2026)","sutunlar":["Ülke","Pay (yüzde)"],"satirlar":[["Fas","44"],["Türkiye","26"],["Hindistan","22"]]}
 why_matters: "Bu durum, yaptırımların uygulanmasındaki zorlukları ve küresel enerji ticaretindeki karmaşık yapıları ortaya koyarak, enerji piyasalarındaki fiyat tavanı politikalarının etkinliğini sorgulatıyor."
 key_points:
   - "2026 yılında AB merkezli armatörler gölge filoya en az 16 Aframax tanker sattı."

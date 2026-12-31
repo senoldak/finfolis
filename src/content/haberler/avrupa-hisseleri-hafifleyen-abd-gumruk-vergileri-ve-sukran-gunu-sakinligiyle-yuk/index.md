@@ -1,5 +1,5 @@
 ---
-title: "Avrupa hisseleri hafifleyen ABD gümrük vergileri ve Şükran Günü sakinliğiyle yükseldi"
+title: "Avrupa Hisseleri Hafifleyen ABD Gümrük Vergileri ve Şükran Günü Sakinliğiyle Yükseldi"
 description: "Avrupa borsaları, ABD gümrük vergilerinin korkulduğu kadar zarar verici olmamasıyla 26 Kasım'da güçlü bir ralli yaptı. STOXX 600 endeksi sabah işlemlerinde yüzde 1,3 artış kaydetti."
 date: 2026-11-26T11:00:23.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 4,848"
   - etiket: "Fed Faiz Artışı Olasılığı"
     deger: "yüzde 98"
-tablo: {"baslik":"Avrupa borsalarında günlük değişimler","sutunlar":["Borsa Endeksi","Değişim Oranı"],"satirlar":[["STOXX 600","yüzde 1,3"],["DAX","yüzde 1,7"],["CAC 40","yüzde 1,5"],["FTSE 100","yüzde 1,3"],["FTSE MIB","yüzde 2,3"]]}
+tablo: {"baslik":"Avrupa Borsalarında Günlük Değişimler","sutunlar":["Borsa Endeksi","Değişim Oranı"],"satirlar":[["STOXX 600","yüzde 1,3"],["DAX","yüzde 1,7"],["CAC 40","yüzde 1,5"],["FTSE 100","yüzde 1,3"],["FTSE MIB","yüzde 2,3"]]}
 why_matters: "ABD gümrük tarifelerinin beklendiği kadar sert olmaması ve tahvil getirilerindeki düşüş, Avrupa borsalarının nefes almasını sağlayarak küresel piyasalardaki oynaklığı azalttı."
 cover: kapak.png
 coverAlt: "Euro Stoxx 50 son altı ay günlük kapanış grafiği: altı ayda −%2,9, son kapanış 5.894,46"

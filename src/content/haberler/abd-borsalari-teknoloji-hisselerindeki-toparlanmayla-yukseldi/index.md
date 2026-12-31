@@ -1,5 +1,5 @@
 ---
-title: "ABD borsaları teknoloji hisselerindeki toparlanmayla yükseldi"
+title: "ABD Borsaları Teknoloji Hisselerindeki Toparlanmayla Yükseldi"
 description: "ABD borsaları, yapay zekâ odaklı hisselerdeki toparlanma ve petrol fiyatlarındaki gerilemenin etkisiyle 11 Aralık 2026'da yükseldi. Nasdaq endeksi günü yüzde 1,30 artışla tamamladı."
 date: 2026-12-11T13:31:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "11 Aralık 2026"
   olay: "Piyasalar yapay zeka finansman risklerini ve faiz beklentilerini izlemeye devam ediyor."
-tablo: {"baslik":"ABD borsalarında günlük değişim","sutunlar":["Endeks","Değişim (Yüzde)","Kapanış"],"satirlar":[["Nasdaq","1,30","23.636,90"],["S&P 500","0,89","7.108,97"],["Dow Jones","0,62","49.452,58"]]}
+tablo: {"baslik":"ABD Borsalarında Günlük Değişim","sutunlar":["Endeks","Değişim (Yüzde)","Kapanış"],"satirlar":[["Nasdaq","1,30","23.636,90"],["S&P 500","0,89","7.108,97"],["Dow Jones","0,62","49.452,58"]]}
 why_matters: "ABD borsalarındaki bu hareketlilik, yapay zekâ sektöründeki finansman riskleri ve merkez bankasının faiz politikalarına dair belirsizliklerin piyasa üzerindeki etkisini yansıtıyor."
 key_points:
   - "Nasdaq endeksi 23.636,90 seviyesine yükseldi."

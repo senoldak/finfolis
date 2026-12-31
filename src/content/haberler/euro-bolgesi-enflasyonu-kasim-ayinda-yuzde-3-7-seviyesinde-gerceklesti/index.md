@@ -1,5 +1,5 @@
 ---
-title: "Euro Bölgesi enflasyonu kasım ayında yüzde 3,7 seviyesinde gerçekleşti"
+title: "Euro Bölgesi Enflasyonu Kasım Ayında Yüzde 3,7 Seviyesinde Gerçekleşti"
 description: "Euro Bölgesi'nde yıllık enflasyon kasım ayında öncü verilerle uyumlu olarak yüzde 3,7 oldu. Üçüncü çeyrekte ücret artışları ise yüzde 3,4 seviyesine yükseldi."
 date: 2026-12-17T10:00:24.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "ECB politika kararı"
-tablo: {"baslik":"Euro Bölgesi enflasyon ve ücret verileri","sutunlar":["Gösterge","Önceki Dönem","Kasım/3. Çeyrek"],"satirlar":[["Yıllık Enflasyon","yüzde 4,0","yüzde 3,7"],["Yıllık Çekirdek Enflasyon","yüzde 2,6","yüzde 2,4"],["Ücret Artışı","yüzde 3,0","yüzde 3,4"]]}
+tablo: {"baslik":"Euro Bölgesi Enflasyon ve Ücret Verileri","sutunlar":["Gösterge","Önceki Dönem","Kasım/3. Çeyrek"],"satirlar":[["Yıllık Enflasyon","yüzde 4,0","yüzde 3,7"],["Yıllık Çekirdek Enflasyon","yüzde 2,6","yüzde 2,4"],["Ücret Artışı","yüzde 3,0","yüzde 3,4"]]}
 why_matters: "Ücret artışlarının hızlanması, işletmelerin operasyonel maliyetlerini yükselterek enflasyonu yüzde 2 hedefine geri getirme sürecini zorlaştırabilir."
 key_points:
   - "Euro Bölgesi yıllık enflasyonu kasım ayında yüzde 3,7 olarak gerçekleşti."

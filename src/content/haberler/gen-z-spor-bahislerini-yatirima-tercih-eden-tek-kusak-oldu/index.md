@@ -1,5 +1,5 @@
 ---
-title: "Gen Z spor bahislerini yatırıma tercih eden tek kuşak oldu"
+title: "Gen Z Spor Bahislerini Yatırıma Tercih Eden Tek Kuşak Oldu"
 description: "Gen Z üyelerinin yüzde 44'ü spor bahisleri yaparken, yalnızca yüzde 29'u yatırım yapıyor. Harris Poll tarafından gerçekleştirilen araştırma verilerine göre bu eğilim genç Amerikalılar arasında yayılıyor."
 date: 2026-12-02T16:34:02.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.iW0b3tkLtuTE2+Mq.fA7Baip8CIAhDd665+02QOlIHrjCKfUw3SP+nHmtfsD8IKsh9Tl+KamS1mhzDW8mRt6uMW3u213Spn53mN/Gh5qQY/r8LQ+VCZsnY7Lvymktfs4qfq5McgKBMPmMCAT1xGiDudRx7MBRNJW77FcYe/ebD1TOPkbYIqt0+ID2jqkq7n3VKU0OoHyEwu8DGon6h1P8SchBuoD+SlBXZHS6i8s/77RhRxLYGw=="
-tablo: {"baslik":"Kuşaklara göre spor bahisleri ve yatırım oranları","sutunlar":["Kuşak","Spor Bahisleri","Yatırım"],"satirlar":[["Gen Z","yüzde 44","yüzde 29"],["Millennial","yüzde 41","yüzde 41"],["X Kuşağı","yüzde 29","yüzde 34"],["Bebek Boomer","yüzde 10","yüzde 48"]]}
+tablo: {"baslik":"Kuşaklara Göre Spor Bahisleri ve Yatırım Oranları","sutunlar":["Kuşak","Spor Bahisleri","Yatırım"],"satirlar":[["Gen Z","yüzde 44","yüzde 29"],["Millennial","yüzde 41","yüzde 41"],["X Kuşağı","yüzde 29","yüzde 34"],["Bebek Boomer","yüzde 10","yüzde 48"]]}
 why_matters: "Gen Z kuşağının geleneksel yatırımlar yerine spor bahislerine yönelmesi, gençlerin gelecekteki finansal istikrarını ve tasarruf alışkanlıklarını doğrudan etkileyen bir değişim olarak öne çıkıyor."
 cover: kapak.png
 coverAlt: "ABD · Gen Z spor bahislerini yatırıma tercih eden tek kuşak oldu"

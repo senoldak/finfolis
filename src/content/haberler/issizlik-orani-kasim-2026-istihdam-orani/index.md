@@ -6,7 +6,7 @@ cover: ./cover.png
 coverAlt: "İşsizlik oranı Kasım 2026'da istihdam oranıyla birlikte yükseldi"
 coverSitede: false
 uretim: yazi-isleri
-title: "İşsizlik oranı Kasım 2026'da istihdam oranıyla birlikte yükseldi"
+title: "İşsizlik Oranı Kasım 2026'da İstihdam Oranıyla Birlikte Yükseldi"
 description: "Ekimden kasıma işgücü 444 bin kişi büyüdü, istihdam 84 bin kişi arttı. İşsizlik ve istihdam oranlarının paydası farklı olduğu için ikisi aynı ayda yükselebildi."
 category: ekonomi
 why_matters: "İşsizlik oranı tek başına kaç kişinin çalıştığını göstermez. İstihdam ve katılma oranlarıyla birlikte okunduğunda, işsizlikteki artışa istihdamdaki düşüşün mü yoksa işgücündeki büyümenin mi eşlik ettiği görülür."
@@ -18,7 +18,7 @@ key_points:
 
 Mevsim etkisinden arındırılmış verilere göre işsizlik oranı Kasım 2026'da bir önceki aya göre 0,9 puan artarak %9,3'e çıktı, istihdam oranı da 0,1 puan artarak %48,6 oldu. İkisi aynı ayda yükselebiliyor, çünkü paydaları aynı değil: işsizlik oranı işgücüne, istihdam oranı 15 yaş ve üstü nüfusa göre hesaplanıyor. Kasımda çalışanların sayısı arttı, iş arayanların sayısı ise daha hızlı yükseldi; işgücüne katılma oranı da %52,9'dan %53,6'ya çıktı.
 
-## Üç oran, iki ayrı payda
+## Üç Oran, İki Ayrı Payda
 
 Türkiye İstatistik Kurumu (TÜİK) 15 yaş ve üstü nüfusu üç gruba ayırıyor: istihdamda olanlar, işsizler ve işgücüne dahil olmayanlar. İlk iki grubun toplamı işgücünü oluşturuyor.
 
@@ -35,7 +35,7 @@ Oranlar bu gruplardan şöyle hesaplanıyor:
 
 İşgücünün dışındaki biri iş aramaya başladığında işsizlik oranının hem payı hem paydası büyür. İstihdam oranı ise bundan etkilenmez, çünkü o kişi nüfusun içinde zaten sayılıyordu. ABD'de [işsizlik oranının kimleri saymadığı](/haber/abd-tarim-disi-istihdam-issizlik-orani-kimleri-saymiyor/) ayrı bir yazının konusu.
 
-## Kasımda işgücü nüfustan çok daha hızlı büyüdü
+## Kasımda İşgücü Nüfustan Çok Daha Hızlı Büyüdü
 
 Kişi sayıları ekimden kasıma şöyle değişti:
 
@@ -53,7 +53,7 @@ Kişi sayıları ekimden kasıma şöyle değişti:
 
 İşsizlik oranında ise işsiz sayısı işgücüyle karşılaştırılıyor: işsiz sayısı %12,1 artarken işgücü %1,25 genişledi. İşgücündeki net değişimin %81,3'ü işsizlerde, %18,9'u istihdamda görünüyor. Bu rakamlar grupların büyüklüğündeki net değişimi veriyor; tek tek kişilerin hangi gruptan hangisine geçtiğini göstermiyor.
 
-## Kadınlarda iki oran ayrı yöne gitti
+## Kadınlarda İki Oran Ayrı Yöne Gitti
 
 Toplamdaki birlikte yükseliş, kadınlar ve erkekler ayrı ayrı incelendiğinde yalnız erkeklerde görülüyor. Erkeklerde istihdam 91 bin, işsiz sayısı 95 bin kişi arttı; istihdam oranı %65,7'den %66,0'ya, işsizlik oranı %6,9'dan %7,3'e çıktı.
 
@@ -62,13 +62,13 @@ Kadınlarda işgücü 258 bin kişi büyürken istihdam 10.762 bin kişiden 10.7
 ![Eğim grafiği: İşsizlik oranı kadınlarda erkeklerden daha çok yükseldi: Ekim 2026: Kadın: %11,3, Erkek: %6,9; Kasım 2026: Kadın: %13,2, Erkek: %7,3.](./graf-2.svg)
 *İşsizlik oranı, mevsim etkisinden arındırılmış, yüzde. Kaynak: TÜİK (TCMB EVDS).*
 
-## Bir yıl öncesine göre istihdam arttı, istihdam oranı düştü
+## Bir Yıl Öncesine Göre İstihdam Arttı, İstihdam Oranı Düştü
 
 Karşılaştırma ayı değişince sonuç da değişiyor: bir yıllık karşılaştırmada, çalışan sayısındaki artışın istihdam oranını yükseltmeye tek başına yetmediği görülüyor. Kasım 2025'ten Kasım 2026'ya istihdam 194 bin kişi arttı, 15 yaş ve üstü nüfus 705 bin kişi büyüdü; istihdam oranı bu yüzden %48,8'den %48,6'ya geriledi.
 
 Aynı on iki ayda işsizlik oranı %8,5'ten %9,3'e, katılma oranı %53,3'ten %53,6'ya çıktı.
 
-## Kasımda işsizlik ve katılma oranlarındaki artış ortancayı aştı
+## Kasımda İşsizlik ve Katılma Oranlarındaki Artış Ortancayı Aştı
 
 İşgücü, çalışanlarla işsizlerin toplamı olduğu için istihdam oranı, katılma oranı ile işgücündeki çalışan payının çarpımına eşittir. İşsizlik oranı yükselince çalışan payı küçülür; istihdam oranı aynı anda artıyorsa katılma oranının da yükselmiş olması gerekir. Ocak 2005'ten Kasım 2026'ya uzanan aylık seride iki oran ne zaman birlikte yükseldiyse katılma oranı da arttı; bu, söz konusu hesabın sonucu.
 
@@ -83,13 +83,13 @@ Kasım 2026'yı bu aylar arasında ayıran, artışın büyüklüğü: işsizlik
 
 Uzun dönemin iki ucunda işsizlik oranı aynı: Kasım 2005'te de %9,3, Kasım 2026'da da %9,3. Oysa arada katılma oranı %44,2'den %53,6'ya, istihdam oranı %40,1'den %48,6'ya çıktı. Kadınların katılma oranı %21,7'den %36,4'e yükselirken erkeklerle aradaki fark 45,8 puandan 34,7 puana indi. Eski yılların oranları, TÜİK'in istatistiksel ve ekonometrik yöntemlerle 2005 yılına kadar geriye dönük hesapladığı karşılaştırılabilir serilerden geliyor.
 
-## TCMB'nin üçüncü çeyrek hesabı katılmanın etkisini ayrıca gösteriyor
+## TCMB'nin Üçüncü Çeyrek Hesabı Katılmanın Etkisini Ayrıca Gösteriyor
 
 Mevsim etkisinden arındırılmış seriler kasımda işgücünün kaç kişi büyüdüğünü veriyor, iş arayanların neden çoğaldığını açıklamıyor. Türkiye Cumhuriyet Merkez Bankası'nın (TCMB) 12 Kasım 2026 tarihli Enflasyon Raporu ise 2026'nın üçüncü çeyreği için işsizlik oranındaki 0,1 puanlık artışı bileşenlerine ayırıyor.
 
 TCMB'ye göre “İşsizlik oranı üzerinde, nüfus artışının 0,25 puan, istihdam kaybının 0,18 puan artırıcı etkisi olurken işgücüne katılım oranındaki gerilemenin 0,29 puan azaltıcı etkisi olmuştur”. O çeyrekte katılma oranı düşmüş ve işsizlik oranını aşağı çekmişti; kasımda ise katılma oranı yükseldi. Rapor kasım ayını kapsamıyor.
 
-## Bu ne demek?
+## Bu Ne Demek?
 
 Tek başına işsizlik oranı, işgücündeki her yüz kişiden kaçının çalışmadığı hâlde iş aradığını söyler; kaç kişinin çalıştığını ya da kaç kişinin iş aramayı bıraktığını göstermez. İstihdam oranı çalışanların nüfus içindeki payını, katılma oranı ise çalışan ve iş arayanların birlikte nüfusun ne kadarını oluşturduğunu anlatır.
 

@@ -1,5 +1,5 @@
 ---
-title: "Emaar Properties, inşaat birimini borsa kotundan çıkarmayı planlıyor"
+title: "Emaar Properties, İnşaat Birimini Borsa Kotundan Çıkarmayı Planlıyor"
 description: "Emaar Properties, inşaat birimi Emaar Development'ı 3,3 milyar dolarlık bir satın alma teklifiyle borsa kotundan çıkarmayı hedefliyor. Şirket, bu adımla grup yapısını sadeleştirmeyi amaçlıyor."
 date: 2026-11-05T16:46:00.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "5 Kasım 2026"
   olay: "Emaar Properties'in borsa kotundan çıkma planını duyurması ve finansal sonuçların açıklanması."
-tablo: {"baslik":"Emaar şirketlerinin üçüncü çeyrek finansal sonuçları","sutunlar":["Şirket","Kâr (milyar dirhem)","Kâr artışı (yüzde)"],"satirlar":[["Emaar Development","3,5","8"],["Emaar Properties","4,6","5,6"]]}
-grafik: {"baslik":"Üçüncü çeyrek kârı","simge":"banka","birimEtiket":"milyar dirhem","birim":0.25,"satirlar":[{"etiket":"Emaar Development","metin":"3,5","deger":3.5},{"etiket":"Emaar Properties","metin":"4,6","deger":4.6}]}
+tablo: {"baslik":"Emaar Şirketlerinin Üçüncü Çeyrek Finansal Sonuçları","sutunlar":["Şirket","Kâr (milyar dirhem)","Kâr artışı (yüzde)"],"satirlar":[["Emaar Development","3,5","8"],["Emaar Properties","4,6","5,6"]]}
+grafik: {"baslik":"Üçüncü Çeyrek Kârı","simge":"banka","birimEtiket":"milyar dirhem","birim":0.25,"satirlar":[{"etiket":"Emaar Development","metin":"3,5","deger":3.5},{"etiket":"Emaar Properties","metin":"4,6","deger":4.6}]}
 why_matters: "Şirketin borsa kotundan çıkma kararı, grup yapısını sadeleştirerek operasyonel verimliliği artırmayı ve sermaye yönetimini merkezileştirmeyi hedefliyor."
 key_points:
   - "Emaar Properties, Emaar Development'ı borsa kotundan çıkarmak için 3,3 milyar dolarlık teklif sundu."

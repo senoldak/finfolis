@@ -1,5 +1,5 @@
 ---
-title: "IAG yıllık kapasite öngörüsünü düşürdü"
+title: "IAG Yıllık Kapasite Öngörüsünü Düşürdü"
 description: "British Airways ve Aer Lingus'un sahibi IAG, artan yakıt maliyetleri ve bölgesel çatışmalar nedeniyle yıllık kapasite beklentisini aşağı çekti. Şirket, üçüncü çeyrekte 1,73 milyar avro faaliyet kârı açıkladı."
 date: 2026-11-06T07:26:02.000Z
 category: "ekonomi"

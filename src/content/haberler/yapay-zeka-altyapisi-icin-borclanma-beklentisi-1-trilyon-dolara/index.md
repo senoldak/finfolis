@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ altyapısı için borçlanma beklentisi 1 trilyon dolara yaklaşıyor"
+title: "Yapay Zekâ Altyapısı İçin Borçlanma Beklentisi 1 Trilyon Dolara Yaklaşıyor"
 description: "Teknoloji şirketlerinin veri merkezi ve çip yatırımları için borçlanma iştahı sürüyor. Morgan Stanley verilerine göre, yapay zekâ bağlantılı borç işlemlerinin 2027 yılında 940 milyar dolara ulaşması öngörülüyor."
 date: 2026-12-21T19:52:35.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "2027'nin ilk çeyreği"
   olay: "Project North Star kapsamındaki borçların bir kısmının kurumsal yatırımcılara satılması planlanıyor."
-grafik: {"baslik":"Yapay zeka bağlantılı borçlanma hacmi","simge":"sepet","birimEtiket":"milyar dolar","birim":50,"satirlar":[{"etiket":"2026","metin":"670","deger":670},{"etiket":"2027 (Beklenti)","metin":"940","deger":940}]}
+grafik: {"baslik":"Yapay Zeka Bağlantılı Borçlanma Hacmi","simge":"sepet","birimEtiket":"milyar dolar","birim":50,"satirlar":[{"etiket":"2026","metin":"670","deger":670},{"etiket":"2027 (Beklenti)","metin":"940","deger":940}]}
 why_matters: "Yapay zekâ altyapısı için yapılan borçlanma, küresel piyasalarda faiz oranlarını yukarı çekerek şirketlerin sermayeye erişim maliyetlerini etkiliyor."
 key_points:
   - "2027 yılında yapay zekâ bağlantılı borç işlemlerinin 940 milyar dolara ulaşması bekleniyor."

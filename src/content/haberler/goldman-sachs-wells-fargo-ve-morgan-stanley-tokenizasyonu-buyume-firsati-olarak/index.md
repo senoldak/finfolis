@@ -1,5 +1,5 @@
 ---
-title: "Goldman Sachs, Wells Fargo ve Morgan Stanley tokenizasyonu büyüme fırsatı olarak görüyor"
+title: "Goldman Sachs, Wells Fargo ve Morgan Stanley Tokenizasyonu Büyüme Fırsatı Olarak Görüyor"
 description: "Dünyanın en büyük bankaları, tokenizasyon sürecini bir tehdit değil büyüme hamlesi olarak değerlendiriyor. Üçüncü çeyrek bilançolarında yöneticiler yeni ticaret fırsatlarına dikkat çekti."
 date: 2026-10-17T17:00:00.000Z
 category: "kripto"

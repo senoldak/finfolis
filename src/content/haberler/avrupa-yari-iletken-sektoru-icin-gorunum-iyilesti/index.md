@@ -1,5 +1,5 @@
 ---
-title: "Avrupa yarı iletken sektörü için görünüm iyileşti"
+title: "Avrupa Yarı İletken Sektörü İçin Görünüm İyileşti"
 description: "Bank of America, yapay zekâ altyapısına yönelik talebin artmasıyla Avrupa yarı iletken sektörünün notunu yükseltti. Kurum, sektörün gelir büyümesi ve kâr marjlarına ilişkin beklentilerin netleştiğini belirtti."
 date: 2026-12-04T10:22:10.000Z
 category: "borsa"
@@ -14,8 +14,8 @@ rakamlar:
     deger: "yüzde 70"
   - etiket: "Technoprobe AI gelir payı (mevcut)"
     deger: "yüzde 50"
-tablo: {"baslik":"Technoprobe yapay zekâ gelir payı beklentisi","sutunlar":["Dönem","Yapay zekâ gelir payı"],"satirlar":[["Mevcut","yüzde 50"],["2028","yüzde 70"]]}
-grafik: {"baslik":"Technoprobe yapay zekâ gelir payı beklentisi","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Mevcut","metin":"50","deger":50},{"etiket":"2028 Hedefi","metin":"70","deger":70}]}
+tablo: {"baslik":"Technoprobe Yapay Zekâ Gelir Payı Beklentisi","sutunlar":["Dönem","Yapay zekâ gelir payı"],"satirlar":[["Mevcut","yüzde 50"],["2028","yüzde 70"]]}
+grafik: {"baslik":"Technoprobe Yapay Zekâ Gelir Payı Beklentisi","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Mevcut","metin":"50","deger":50},{"etiket":"2028 Hedefi","metin":"70","deger":70}]}
 why_matters: "BofA'nın bu değerlendirmesi, yapay zekâ altyapı yatırımlarının Avrupa'daki çip üreticilerinin finansal beklentilerini nasıl şekillendirdiğini ve sektördeki değerlemelerin nasıl değiştiğini göstermesi açısından önem taşıyor."
 key_points:
   - "BofA, Avrupa yarı iletken sektörünün notunu piyasa ağırlığı seviyesine yükseltti."

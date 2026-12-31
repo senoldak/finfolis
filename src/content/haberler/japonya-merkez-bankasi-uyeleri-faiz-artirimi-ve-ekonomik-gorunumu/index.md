@@ -1,5 +1,5 @@
 ---
-title: "Japonya Merkez Bankası üyeleri faiz artırımı ve ekonomik görünümü değerlendirdi"
+title: "Japonya Merkez Bankası Üyeleri Faiz Artırımı ve Ekonomik Görünümü Değerlendirdi"
 description: "Japonya Merkez Bankası, 17-18 Aralık 2026 tarihlerinde düzenlenen toplantıda ekonomi ve fiyat gelişmeleri üzerine görüşlerini paylaştı. Üyeler, yüzde 2 seviyesindeki enflasyon hedefi doğrultusunda faiz artırımı ve para politikası adımlarını tartıştı."
 date: 2026-12-27T23:50:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "0,25 puan"
   - etiket: "Toplantı tarihi"
     deger: "17-18 Aralık 2026"
-tablo: {"baslik":"Ekonomik göstergeler ve görünüm","sutunlar":["Gösterge","Durum"],"satirlar":[["Enflasyon Hedefi","Yüzde 2"],["Ekonomik Büyüme","Ilımlı"],["Faiz Artırım Önerisi","0,25 puan"]]}
+tablo: {"baslik":"Ekonomik Göstergeler ve Görünüm","sutunlar":["Gösterge","Durum"],"satirlar":[["Enflasyon Hedefi","Yüzde 2"],["Ekonomik Büyüme","Ilımlı"],["Faiz Artırım Önerisi","0,25 puan"]]}
 why_matters: "Japonya Merkez Bankası'nın faiz politikası, küresel finansal koşullar ve Japon Yeni'nin değeri üzerinde doğrudan etkili olduğu için yakından takip ediliyor."
 key_points:
   - "Ekonominin ılımlı büyümesini sürdürmesi bekleniyor"

@@ -1,5 +1,5 @@
 ---
-title: "Avrupa borsalarında yükseliş serisi sürüyor"
+title: "Avrupa Borsalarında Yükseliş Serisi Sürüyor"
 description: "Avrupa hisse senetleri, küresel teknoloji sektöründeki siber saldırı endişelerine rağmen yükselişini korudu. Bölgenin gösterge endeksi STOXX 600, dokuzuncu seansını da artışla tamamladı."
 date: 2026-12-30T11:00:25.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Aralık 2026"
   olay: "ABD Merkez Bankası (Fed) toplantı tutanaklarının açıklanması"
-tablo: {"baslik":"Avrupa ve ABD endekslerinin 2026 performansı","sutunlar":["Endeks","Yıllık Değişim"],"satirlar":[["STOXX 600","Yüzde 11'in üzerinde"],["S&P 500","Yüzde 8"]]}
+tablo: {"baslik":"Avrupa ve ABD Endekslerinin 2026 Performansı","sutunlar":["Endeks","Yıllık Değişim"],"satirlar":[["STOXX 600","Yüzde 11'in üzerinde"],["S&P 500","Yüzde 8"]]}
 why_matters: "Avrupa borsalarının teknoloji dışı sektörlere odaklı yapısı, küresel siber güvenlik endişeleri karşısında piyasalar için bir koruma işlevi gördü."
 key_points:
   - "STOXX 600 endeksi dokuzuncu seansını da artışla tamamladı."

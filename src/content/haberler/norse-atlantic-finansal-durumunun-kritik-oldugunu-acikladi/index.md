@@ -1,5 +1,5 @@
 ---
-title: "Norse Atlantic finansal durumunun kritik olduğunu açıkladı"
+title: "Norse Atlantic Finansal Durumunun Kritik Olduğunu Açıkladı"
 description: "Norse Atlantic finansal durumunun kritik olduğunu duyurarak yeni finansman arayışına girdi. Şirketin hisseleri yüzde 85 değer kaybetti."
 date: 2026-11-26T07:34:22.000Z
 category: "ekonomi"

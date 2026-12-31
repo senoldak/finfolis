@@ -1,5 +1,5 @@
 ---
-title: "Dolar 19 ayın zirvesinden geriledi"
+title: "Dolar 19 Ayın Zirvesinden Geriledi"
 description: "Geçtiğimiz haftaki piyasa dalgalanmasının ardından dolar son dönemdeki yüksek seviyelerinden gevşedi. Yatırımcıların ABD Merkez Bankasının agresif faiz artırımı beklentilerini azaltmasıyla birlikte euro ve Avustralya doları gibi para birimleri sınırlı bir toparlanma kaydetti."
 date: 2026-11-23T01:52:28.000Z
 category: "piyasalar"

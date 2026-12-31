@@ -1,5 +1,5 @@
 ---
-title: "Reliance Industries net kârını yüzde 34 artırdı"
+title: "Reliance Industries Net Kârını Yüzde 34 Artırdı"
 description: "Reliance Industries, Eylül çeyreğinde net kârını 295,5 milyar rupiye yükseltti. Artışta petrol-kimya ve dijital segmentler etkili oldu."
 date: 2026-10-31T00:00:00.000Z
 category: "piyasalar"

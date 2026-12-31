@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arz izahnamesi"
+title: "Anthropic Halka Arz İzahnamesi"
 description: "Yapay zeka şirketi Anthropic, halka arz için ilk izahnamesini bu hafta yayımladı. Şirketin mali verileri ve geleceğine dair bazı sorular ise yanıt bekliyor."
 date: 2026-10-30T12:27:36.000Z
 category: "piyasalar"

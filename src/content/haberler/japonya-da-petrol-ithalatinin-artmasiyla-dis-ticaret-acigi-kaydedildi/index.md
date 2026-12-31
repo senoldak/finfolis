@@ -1,5 +1,5 @@
 ---
-title: "Japonya'da petrol ithalatının artmasıyla dış ticaret açığı kaydedildi"
+title: "Japonya'da Petrol İthalatının Artmasıyla Dış Ticaret Açığı Kaydedildi"
 description: "Japonya'nın ilk mali yarıdaki dış ticaret açığı 2,81 trilyon yen seviyesine ulaştı. Açıklama 21 Ekim 2026 tarihinde hükümet verileriyle yapıldı."
 date: 2026-10-21T06:08:27.000Z
 category: "ekonomi"

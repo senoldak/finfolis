@@ -1,5 +1,5 @@
 ---
-title: "Rusya bütçe açığını kapatmak için vergi artışlarına hazırlanıyor"
+title: "Rusya Bütçe Açığını Kapatmak İçin Vergi Artışlarına Hazırlanıyor"
 description: "Rusya'da bütçe açığı 72 milyar dolara ulaşırken, hükümet madencilik şirketleri ve tasarruf sahiplerine yönelik yeni vergiler planlıyor. Savaş harcamalarının artmasıyla birlikte kamu finansmanı baskı altında kalmaya devam ediyor."
 date: 2026-10-29T22:17:10.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Landsec 1,5 milyar sterlinlik Londra alışveriş merkezi projesini durdurdu"
+title: "Landsec 1,5 Milyar Sterlinlik Londra Alışveriş Merkezi Projesini Durdurdu"
 description: "Gayrimenkul devi Landsec, yerel konsey ile yaşanan sosyal konut anlaşmazlığı nedeniyle Lewisham Alışveriş Merkezi projesini rafa kaldırdı. Projenin değeri 1,5 milyar sterlin olarak açıklandı."
 date: 2026-10-21T09:58:37.000Z
 category: "piyasalar"

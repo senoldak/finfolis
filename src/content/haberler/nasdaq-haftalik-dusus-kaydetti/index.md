@@ -1,5 +1,5 @@
 ---
-title: "Nasdaq haftalık düşüş kaydetti"
+title: "Nasdaq Haftalık Düşüş Kaydetti"
 description: "Yapay zeka hisselerindeki düşüş ve beklentilerin üzerinde gelen enflasyon verileri piyasaları sarstı. Nasdaq geçen hafta yüzde 4,5 oranında geriledi."
 date: 2026-10-17T15:42:34.000Z
 category: "piyasalar"

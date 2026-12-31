@@ -1,5 +1,5 @@
 ---
-title: "Ubisoft hisseleri Tencent ile yapılan borç anlaşmasının ardından yükseldi"
+title: "Ubisoft Hisseleri Tencent ile Yapılan Borç Anlaşmasının Ardından Yükseldi"
 description: "Fransız video oyunu üreticisi Ubisoft'un hisseleri, Tencent ile imzalanan borç yapılandırma anlaşmasının ardından 10 Aralık 2026 tarihinde yaklaşık yüzde 17 değer kazandı. Çinli eğlence devi, şirket ve bağlı ortaklığına 448 milyon avro yatırım yapmayı taahhüt etti."
 date: 2026-12-10T08:38:57.000Z
 category: "ekonomi"

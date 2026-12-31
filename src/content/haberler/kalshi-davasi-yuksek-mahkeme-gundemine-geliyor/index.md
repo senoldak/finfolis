@@ -1,5 +1,5 @@
 ---
-title: "Kalshi davası Yüksek Mahkeme gündemine geliyor"
+title: "Kalshi Davası Yüksek Mahkeme Gündemine Geliyor"
 description: "40 milyar dolarlık spor bahisleri piyasasını yöneten Kalshi ile New Jersey eyaleti arasındaki anlaşmazlık Yüksek Mahkeme'ye taşınıyor. Yargıçlar, 8 Ocak 2026 tarihinde davanın mahkeme gündemine alınıp alınmayacağını görüşmek üzere bir konferans düzenleyecek."
 date: 2026-12-20T17:00:00.000Z
 category: "ekonomi"

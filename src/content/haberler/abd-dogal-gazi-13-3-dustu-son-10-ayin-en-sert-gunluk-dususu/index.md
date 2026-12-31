@@ -1,5 +1,5 @@
 ---
-title: "ABD doğal gazı %13,3 düştü, son 10 ayın en sert günlük düşüşü"
+title: "ABD Doğal Gazı %13,3 Düştü, Son 10 Ayın En Sert Günlük Düşüşü"
 description: "ABD doğal gazı, 28 Aralık 2026 günü bir önceki kapanışa göre yüzde 13,3 gerileyerek $2,987 seviyesinden kapandı."
 date: 2026-12-27T21:00:00.000Z
 category: "piyasalar"

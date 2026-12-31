@@ -1,5 +1,5 @@
 ---
-title: "Fujairah petrol ürünleri stokları 2026 yılını düşüşle kapattı"
+title: "Fujairah Petrol Ürünleri Stokları 2026 Yılını Düşüşle Kapattı"
 description: "Birleşik Arap Emirlikleri'nin Fujairah limanındaki petrol ürünleri stokları, 28 Aralık ile sona eren haftada yüzde 0,4 azaldı. Toplam envanter 11,015 milyon varile gerileyerek 2026 yılını rekor yıllık düşüşle tamamladı."
 date: 2026-12-30T22:00:39.000Z
 category: "piyasalar"

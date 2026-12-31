@@ -1,5 +1,5 @@
 ---
-title: "Fransa nükleer enerji programını genişletiyor"
+title: "Fransa Nükleer Enerji Programını Genişletiyor"
 description: "Cumhurbaşkanı Emmanuel Macron, ülkenin enerji bağımsızlığını artırmak amacıyla sekiz yeni nükleer reaktör için dört farklı bölge belirlediklerini duyurdu. 8 Aralık 2026 tarihinde açıklanan bu kararla birlikte Fransa'nın toplam nükleer reaktör programı 14 üniteye ulaştı."
 date: 2026-12-09T07:34:30.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "2030"
   olay: "Ek sekiz reaktör için nihai yatırım kararı hedefi ve üçüncü aşama kararı"
-tablo: {"baslik":"Yeni nükleer reaktör bölgeleri","sutunlar":["Bölge","Reaktör Sayısı"],"satirlar":[["Chinon","2"],["Nogent-sur-Seine","2"],["Le Blayais","2"],["Creys-Mépieu","2"]]}
+tablo: {"baslik":"Yeni Nükleer Reaktör Bölgeleri","sutunlar":["Bölge","Reaktör Sayısı"],"satirlar":[["Chinon","2"],["Nogent-sur-Seine","2"],["Le Blayais","2"],["Creys-Mépieu","2"]]}
 why_matters: "Fransa'nın nükleer enerji programını genişletmesi, ülkenin ithal enerjiye bağımlılığını azaltmayı, enerji maliyetlerini düşürmeyi ve 2035 yılına kadar fosil yakıt tüketimini yarı yarıya indirmeyi amaçlıyor."
 key_points:
   - "Fransa sekiz yeni nükleer reaktör için dört bölge seçti"

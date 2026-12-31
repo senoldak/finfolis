@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı şirketlerin Çin yapımı yapay zekâ modellerine bağımlılığı artıyor"
+title: "Amerikalı Şirketlerin Çin Yapımı Yapay Zekâ Modellerine Bağımlılığı Artıyor"
 description: "ABD Temsilciler Meclisi tarafından hazırlanan bir rapor, Amerikan firmalarının maliyet avantajı nedeniyle Çin menşeli yapay zekâ modellerine yöneldiğini ortaya koydu. Rapora göre, Çin yapımı sistemlerin küresel iş yükündeki payı bir yılda yüzde 1'den yüzde 30'a yükseldi."
 date: 2026-11-29T03:05:39.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "80.000"
   - etiket: "Raporun sayfa sayısı"
     deger: "50"
-tablo: {"baslik":"Yapay zeka modellerinin küresel iş yükü değişimi","sutunlar":["Dönem","Çin Gelişimi Açık Ağırlıklı Modellerin Payı"],"satirlar":[["2024 Sonu","yüzde 1"],["2025 Sonu","yüzde 30"]]}
+tablo: {"baslik":"Yapay Zeka Modellerinin Küresel İş Yükü Değişimi","sutunlar":["Dönem","Çin Gelişimi Açık Ağırlıklı Modellerin Payı"],"satirlar":[["2024 Sonu","yüzde 1"],["2025 Sonu","yüzde 30"]]}
 why_matters: "Amerikan şirketlerinin kritik operasyonlarında Çin teknolojisine bağımlı hale gelmesi, hem ekonomik rekabet hem de ulusal güvenlik açısından Washington'da stratejik bir endişe kaynağı oluşturuyor."
 key_points:
   - "Çin yapımı yapay zekâ modellerinin küresel iş yükü payı 2025 sonunda yüzde 30'a ulaştı."

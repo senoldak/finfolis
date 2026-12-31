@@ -1,5 +1,5 @@
 ---
-title: "Küresel merkez bankalarının para politikalarında ayrışma"
+title: "Küresel Merkez Bankalarının Para Politikalarında Ayrışma"
 description: "Dünya genelindeki büyük merkez bankaları 2026 yılında benzer bir seyir izledi; 2027 yılına girerken politikalar farklılaşıyor. Bazı kurumlar faiz artışlarına devam ederken, bazıları bekleme sürecini tercih ediyor."
 date: 2026-12-18T11:32:26.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Mart 2027"
   olay: "Avrupa Merkez Bankası'nın yeni başkanı Pablo Hernandez de Cos'un ilk toplantısı"
-tablo: {"baslik":"G-10 ülkelerinde merkez bankası faiz oranları","sutunlar":["Ülke","Faiz Oranı"],"satirlar":[["Avustralya","yüzde 4,85"],["İngiltere","yüzde 4,0"],["Yeni Zelanda","yüzde 3,0"],["Kanada","yüzde 2,75"],["Avrupa Bölgesi","yüzde 2,75"],["İsveç","yüzde 2,0"],["Japonya","yüzde 1,5"]]}
+tablo: {"baslik":"G-10 Ülkelerinde Merkez Bankası Faiz Oranları","sutunlar":["Ülke","Faiz Oranı"],"satirlar":[["Avustralya","yüzde 4,85"],["İngiltere","yüzde 4,0"],["Yeni Zelanda","yüzde 3,0"],["Kanada","yüzde 2,75"],["Avrupa Bölgesi","yüzde 2,75"],["İsveç","yüzde 2,0"],["Japonya","yüzde 1,5"]]}
 why_matters: "Küresel merkez bankalarının farklılaşan faiz politikaları, ülkelerin enflasyonla mücadele süreçlerini ve ekonomik büyüme beklentilerini etkiliyor."
 key_points:
   - "Japonya Merkez Bankası faizleri yüzde 1,5'e çıkararak 31 yılın zirvesine taşıdı."

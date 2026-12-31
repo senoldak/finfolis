@@ -1,5 +1,5 @@
 ---
-title: "Goldman Sachs petrol fiyatı tahminlerini yükseltti"
+title: "Goldman Sachs Petrol Fiyatı Tahminlerini Yükseltti"
 description: "Goldman Sachs Group Inc., arz riskleri nedeniyle yıl sonu ve 2027 yılı petrol fiyatı tahminlerini artırdı. Brent petrolün Aralık ayında varil başına 105 dolar olması bekleniyor."
 date: 2026-11-02T04:05:30.000Z
 category: "piyasalar"

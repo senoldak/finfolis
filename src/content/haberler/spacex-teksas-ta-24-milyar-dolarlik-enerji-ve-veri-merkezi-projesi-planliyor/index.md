@@ -1,5 +1,5 @@
 ---
-title: "SpaceX, Teksas'ta 24 milyar dolarlık enerji ve veri merkezi projesi planlıyor"
+title: "SpaceX, Teksas'ta 24 Milyar Dolarlık Enerji ve Veri Merkezi Projesi Planlıyor"
 description: "SpaceX, Teksas'ın Starbase bölgesinde yaklaşık 24 milyar dolar değerinde bir doğal gaz santrali ve veri merkezi kurmayı planlıyor. Şirket, proje için vergi indirimi talebinde bulundu."
 date: 2026-11-09T19:58:13.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Starbase Şehir Komisyonu'nun vergi indirimi ve ekonomik kalkınma anlaşmasını görüşeceği toplantı"
-grafik: {"baslik":"Şirket performansı (3. çeyrek)","simge":"lira","birimEtiket":"artış oranı","birim":10,"satirlar":[{"etiket":"Toplam Gelir","metin":"yüzde 161","deger":161},{"etiket":"Yapay Zeka Geliri","metin":"9 kat","deger":9}]}
+grafik: {"baslik":"Şirket Performansı (3. Çeyrek)","simge":"lira","birimEtiket":"artış oranı","birim":10,"satirlar":[{"etiket":"Toplam Gelir","metin":"yüzde 161","deger":161},{"etiket":"Yapay Zeka Geliri","metin":"9 kat","deger":9}]}
 why_matters: "SpaceX'in kendi enerji altyapısını kurma girişimi, şirketin operasyonel bağımsızlığını artırma ve enerji şebekesindeki darboğazları aşma stratejisini yansıtıyor."
 key_points:
   - "24 milyar dolarlık yatırım planı"
@@ -28,11 +28,11 @@ coverAlt: "Asya · SpaceX, Teksas'ta 24 milyar dolarlık enerji ve veri merkezi 
 coverSitede: false
 ---
 
-### Stratejik yatırım ve altyapı
+### Stratejik Yatırım ve Altyapı
 
 SpaceX, Teksas'ın Starbase bölgesinde yaklaşık 24 milyar dolarlık bir yatırım için hazırlık yapıyor. Kamuoyuna açıklanan resmi bir toplantı duyurusuna göre, şirket bölgede doğal gazla çalışan bir elektrik santrali ve süper bilgisayar tesisi kurmayı hedefliyor. Projenin ilk aşamaları için öngörülen 24 milyar dolarlık yatırımın, birden fazla aşamada tamamlanması ve gelecekte genişletilmesi planlanıyor. SpaceX, söz konusu tesisleri kendisi inşa etmeyi, mülkiyetini elinde tutmayı ve işletmeyi amaçlıyor. Kendi elektrik santralini inşa etmenin, şirkete Teksas'ın ana elektrik şebekesine bağlanmak için gereken yıllar süren bekleme sürecini atlama imkanı sağlayabileceği değerlendiriliyor. Bu yatırım, Rio Grande Vadisi'ndeki en büyük özel sektör projelerinden biri olma potansiyeli taşıyor.
 
-### Vergi indirimi ve siyasi ortam
+### Vergi İndirimi ve Siyasi Ortam
 
 Şirket, proje için bir emlak vergisi indirimi başvurusunda bulundu. Starbase Şehir Komisyonu, bu vergi indirimi talebini ve ilgili ekonomik kalkınma anlaşmasını 9 Aralık 2026 tarihinde yapılacak halka açık bir toplantıda değerlendirecek. Bu başvuru, veri merkezlerine yönelik toplumsal muhalefetin arttığı bir dönemde gerçekleşiyor. Verilere göre, yerel seçimlerdeki 41 oylamadan 40'ında seçmenler veri merkezi projelerine karşı oy kullandı. Ayrıca, ara seçimlerin ardından ABD Kongresi ve Teksas valilik ofisinde kontrolün Demokratlara geçtiği bir siyasi atmosfer söz konusu.
 

@@ -1,5 +1,5 @@
 ---
-title: "St. Louis Fed Başkanı Musalem'den faiz artışı değerlendirmesi"
+title: "St. Louis Fed Başkanı Musalem'den Faiz Artışı Değerlendirmesi"
 description: "St. Louis Fed Başkanı Alberto Musalem, enflasyonu düşürmek amacıyla önümüzdeki aylarda dört faiz artışına ihtiyaç duyulabileceğini belirtti. Mevcut faiz oranları yüzde 3,75 ile yüzde 4 aralığında bulunuyor."
 date: 2026-11-17T13:40:54.000Z
 category: "piyasalar"

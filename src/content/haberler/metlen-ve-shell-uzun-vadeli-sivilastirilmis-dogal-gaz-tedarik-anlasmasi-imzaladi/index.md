@@ -1,5 +1,5 @@
 ---
-title: "Metlen ve Shell uzun vadeli sıvılaştırılmış doğal gaz tedarik anlaşması imzaladı"
+title: "Metlen ve Shell Uzun Vadeli Sıvılaştırılmış Doğal Gaz Tedarik Anlaşması İmzaladı"
 description: "Metlen ve Shell Global LNG Limited, yılda altı kargo LNG tedarikini kapsayan bağlayıcı bir anlaşma imzaladı. Anlaşma 2027 yılında başlayacak ve beş yıl sürecek."
 date: 2026-11-02T11:00:37.000Z
 category: "piyasalar"

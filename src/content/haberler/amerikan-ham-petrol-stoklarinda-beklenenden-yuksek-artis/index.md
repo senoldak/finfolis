@@ -1,5 +1,5 @@
 ---
-title: "Amerikan ham petrol stoklarında beklenenden yüksek artış"
+title: "Amerikan Ham Petrol Stoklarında Beklenenden Yüksek Artış"
 description: "Amerikan Petrol Enstitüsü (API) verilerine göre, ham petrol stokları 9 Aralık 2026 haftasında 2,231 milyon varil artış gösterdi. Bu veri, piyasa analistlerinin 1,5 milyon varillik beklentisinin üzerinde gerçekleşti."
 date: 2026-12-09T11:00:25.000Z
 category: "piyasalar"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "14-18 Aralık 2026"
   olay: "IMO Deniz Güvenliği Komitesi (MSC 112) toplantısı"
-tablo: {"baslik":"Ham Petrol stok değişimleri","sutunlar":["Dönem","Değişim (Milyon Varil)"],"satirlar":[["Beklenti","1,500"],["Gerçekleşen","2,231"],["Önceki Hafta","-1,191"]]}
-grafik: {"baslik":"Ham petrol stok değişimi (milyon varil)","simge":"sepet","birimEtiket":"milyon varil","birim":0.2,"satirlar":[{"etiket":"Beklenen artış","metin":"1,500","deger":1.5},{"etiket":"Gerçekleşen artış","metin":"2,231","deger":2.231}]}
+tablo: {"baslik":"Ham Petrol Stok Değişimleri","sutunlar":["Dönem","Değişim (Milyon Varil)"],"satirlar":[["Beklenti","1,500"],["Gerçekleşen","2,231"],["Önceki Hafta","-1,191"]]}
+grafik: {"baslik":"Ham Petrol Stok Değişimi (Milyon Varil)","simge":"sepet","birimEtiket":"milyon varil","birim":0.2,"satirlar":[{"etiket":"Beklenen artış","metin":"1,500","deger":1.5},{"etiket":"Gerçekleşen artış","metin":"2,231","deger":2.231}]}
 why_matters: "Beklenenden yüksek stok artışı, arz fazlası endişesi yaratarak ham petrol fiyatları üzerinde kısa vadeli baskı oluşturabilir."
 key_points:
   - "Ham petrol stokları 2,231 milyon varil artış gösterdi."

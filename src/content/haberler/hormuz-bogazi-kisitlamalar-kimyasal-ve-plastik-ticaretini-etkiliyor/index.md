@@ -1,5 +1,5 @@
 ---
-title: "Hormüz Boğazı'ndaki kısıtlamalar kimyasal ve plastik ticaretini etkiliyor"
+title: "Hormüz Boğazı'ndaki Kısıtlamalar Kimyasal ve Plastik Ticaretini Etkiliyor"
 description: "Orta Doğu'daki çatışmalar nedeniyle Hormüz Boğazı'ndan yapılan sevkiyatların aksaması, kimyasal ve plastik ürünlerinin tedarikini kısıtlıyor. Bu durumun küresel piyasalarda fiyatlar üzerinde baskı oluşturması bekleniyor."
 date: 2026-12-29T11:00:57.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "31 Mart 2026"
   olay: "ICIS, çatışmaların bu tarihe kadar süreceğini varsayıyor."
-tablo: {"baslik":"Orta Doğu'nun ihracat ve tedarik payları","sutunlar":["Gösterge","Oran"],"satirlar":[["Polietilen kapasitesi (Hormüz bağımlılığı)","yüzde 84"],["Asya nafta ithalatı (Orta Doğu payı)","yüzde 80"]]}
-grafik: {"baslik":"2025 yılı Orta Doğu ihracat hacmi","simge":"sepet","birimEtiket":"milyon ton","birim":1,"satirlar":[{"etiket":"Metanol","metin":"14","deger":14},{"etiket":"Polietilen","metin":"12,5","deger":12.5},{"etiket":"Etilen Glikol","metin":"6,5","deger":6.5}]}
+tablo: {"baslik":"Orta Doğu'nun İhracat ve Tedarik Payları","sutunlar":["Gösterge","Oran"],"satirlar":[["Polietilen kapasitesi (Hormüz bağımlılığı)","yüzde 84"],["Asya nafta ithalatı (Orta Doğu payı)","yüzde 80"]]}
+grafik: {"baslik":"2025 Yılı Orta Doğu İhracat Hacmi","simge":"sepet","birimEtiket":"milyon ton","birim":1,"satirlar":[{"etiket":"Metanol","metin":"14","deger":14},{"etiket":"Polietilen","metin":"12,5","deger":12.5},{"etiket":"Etilen Glikol","metin":"6,5","deger":6.5}]}
 why_matters: "Hormüz Boğazı'ndaki kısıtlamalar, küresel kimyasal ve plastik tedarikini daraltarak hammadde erişimini zorlaştırıyor ve enerji fiyatlarında dalgalanmalara yol açıyor."
 key_points:
   - "Orta Doğu'daki polietilen üretim kapasitesinin yüzde 84'ü Hormüz Boğazı'na bağımlı."

@@ -1,5 +1,5 @@
 ---
-title: "Larry Ellison ve Bernard Arnault 2026 yılında 169 milyar dolar kaybetti"
+title: "Larry Ellison ve Bernard Arnault 2026 Yılında 169 Milyar Dolar Kaybetti"
 description: "Oracle kurucu ortağı Larry Ellison ve LVMH'nin üst yöneticisi Bernard Arnault, hisse senetlerindeki düşüşle 2026 başından bu yana toplam 169 milyar dolar servet kaybı yaşadı. Ellison'ın serveti 84 milyar dolar, Arnault'nun serveti ise 85 milyar dolar geriledi."
 date: 2026-12-29T16:50:10.000Z
 category: "ekonomi"

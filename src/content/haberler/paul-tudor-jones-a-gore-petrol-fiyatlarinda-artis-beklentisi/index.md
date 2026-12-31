@@ -1,5 +1,5 @@
 ---
-title: "Paul Tudor Jones'a göre petrol fiyatlarında artış beklentisi"
+title: "Paul Tudor Jones'a Göre Petrol Fiyatlarında Artış Beklentisi"
 description: "Yatırımcı Paul Tudor Jones, ABD-İran çatışması nedeniyle petrol fiyatlarının 20 ila 25 dolar daha yükselebileceğini belirtti. Jones, olası bir ralli durumunda hisse senedi piyasasının bundan olumsuz etkileneceğini ifade etti."
 date: 2026-10-13T15:52:09.000Z
 category: "piyasalar"

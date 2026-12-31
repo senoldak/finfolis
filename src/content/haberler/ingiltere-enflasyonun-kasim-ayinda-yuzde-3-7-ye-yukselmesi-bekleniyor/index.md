@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de enflasyonun kasım ayında yüzde 3,7'ye yükselmesi bekleniyor"
+title: "İngiltere'de Enflasyonun Kasım Ayında Yüzde 3,7'ye Yükselmesi Bekleniyor"
 description: "İngiltere'de tüketici fiyatları, enerji maliyetlerindeki artışın etkisiyle beşinci ayda da yükseliş eğilimini sürdürüyor. Ekonomistler, kasım ayı enflasyonunun bir önceki aya göre artarak yüzde 3,7 seviyesine çıkacağını öngörüyor."
 date: 2026-12-15T15:36:42.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 4"
   - etiket: "Enerji tavan fiyat artışı"
     deger: "yüzde 26"
-tablo: {"baslik":"İngiltere enflasyon oranları","sutunlar":["Dönem","Enflasyon Oranı"],"satirlar":[["Haziran","yüzde 2,6"],["Ekim","yüzde 3,6"],["Kasım (Beklenti)","yüzde 3,7"]]}
+tablo: {"baslik":"İngiltere Enflasyon Oranları","sutunlar":["Dönem","Enflasyon Oranı"],"satirlar":[["Haziran","yüzde 2,6"],["Ekim","yüzde 3,6"],["Kasım (Beklenti)","yüzde 3,7"]]}
 why_matters: "Enflasyondaki yükseliş, hane halkı bütçeleri üzerindeki baskıyı artırırken, İngiltere Merkez Bankası'nın faiz kararları üzerinde belirleyici bir rol oynuyor."
 key_points:
   - "Kasım ayı enflasyon beklentisi yüzde 3,7"

@@ -1,5 +1,5 @@
 ---
-title: "NutryFarm hissedarları icra kurulu başkanının görevden alınmasını istiyor"
+title: "NutryFarm Hissedarları İcra Kurulu Başkanının Görevden Alınmasını İstiyor"
 description: "NutryFarm hissedarları, şirketin veri merkezleri ve yapay zeka alanına yöneldiği dönemde İcra Kurulu Başkanı Niu Liming'in görevden alınmasını talep etti. Hissedarlar, şirketin hisse işlemlerinin yeniden başlamasını sağlamaya çalışıyor."
 date: 2026-10-12T04:15:00.000Z
 category: "ekonomi"

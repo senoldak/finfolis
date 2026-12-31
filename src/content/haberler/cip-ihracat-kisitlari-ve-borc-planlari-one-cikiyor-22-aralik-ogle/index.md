@@ -1,5 +1,5 @@
 ---
-title: "Çip ihracat kısıtları ve borç planları öne çıkıyor · 22 Aralık, öğle"
+title: "Çip İhracat Kısıtları ve Borç Planları Öne Çıkıyor · 22 Aralık, Öğle"
 description: "ABD hisse senedi vadelileri çip ihracat kontrollerine yönelik endişelerle geriledi. Küresel piyasalarda borç yapılandırma planları ve emtia fiyatlarındaki hareketlilik takip ediliyor."
 date: 2026-12-22T13:30:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "6 Ocak 2027"
   olay: "New World Development olağanüstü genel kurul toplantısı"
-tablo: {"baslik":"Toptan elektrik fiyat değişimleri","sutunlar":["Dönem","Değişim"],"satirlar":[["Kasım (Aylık)","yüzde 46,7"],["Yıllık","yüzde 142,2"],["Ağustos 2022 Zirvesine Göre","yüzde 23,3 düşük"]]}
+tablo: {"baslik":"Toptan Elektrik Fiyat Değişimleri","sutunlar":["Dönem","Değişim"],"satirlar":[["Kasım (Aylık)","yüzde 46,7"],["Yıllık","yüzde 142,2"],["Ağustos 2022 Zirvesine Göre","yüzde 23,3 düşük"]]}
 why_matters: "Çip ihracat kısıtlamaları teknoloji sektörü hisselerini baskılarken, enerji maliyetlerindeki artış ve borç yapılandırma süreçleri küresel piyasalarda finansal istikrarın seyrini belirliyor."
 key_points:
   - "Toptan elektrik fiyatları kasım ayında aylık yüzde 46,7 arttı."

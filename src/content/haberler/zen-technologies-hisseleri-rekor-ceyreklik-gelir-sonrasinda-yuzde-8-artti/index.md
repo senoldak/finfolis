@@ -1,5 +1,5 @@
 ---
-title: "Zen Technologies hisseleri rekor çeyreklik gelir sonrasında yüzde 8 arttı"
+title: "Zen Technologies Hisseleri Rekor Çeyreklik Gelir Sonrasında Yüzde 8 Arttı"
 description: "Zen Technologies, Q2 FY27 döneminde en yüksek konsolide çeyreklik gelirini açıkladı. Şirketin hisseleri bu gelişmeyle birlikte artış kaydetti."
 date: 2026-11-02T11:36:23.000Z
 category: "piyasalar"

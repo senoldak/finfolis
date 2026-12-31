@@ -1,5 +1,5 @@
 ---
-title: "Hindistan Merkez Bankası yabancı yatırımları kolaylaştırmak için dört yeni adım açıkladı"
+title: "Hindistan Merkez Bankası Yabancı Yatırımları Kolaylaştırmak İçin Dört Yeni Adım Açıkladı"
 description: "Para Politikası Kurulu'nun politika faizini 50 baz puan artırma kararının ardından, Hindistan Merkez Bankası Başkanı Sanjay Malhotra yabancı yatırım süreçlerini kolaylaştıracak dört yeni tedbir duyurdu. Açıklanan bu adımlar, ülkenin borç piyasasına erişimi artırmayı amaçlıyor."
 date: 2026-12-04T06:55:54.000Z
 category: "piyasalar"

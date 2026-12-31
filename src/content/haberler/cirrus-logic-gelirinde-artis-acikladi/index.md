@@ -1,5 +1,5 @@
 ---
-title: "Cirrus Logic gelirinde artış açıkladı"
+title: "Cirrus Logic Gelirinde Artış Açıkladı"
 description: "Apple çip tedarikçisi Cirrus Logic, mali ikinci çeyrekte gelirini yüzde 22 artırarak 559,5 milyon dolara çıkardı. Şirket ayrıca 500 milyon dolarlık hisse geri alım programını onayladı."
 date: 2026-12-05T22:52:40.000Z
 category: "borsa"

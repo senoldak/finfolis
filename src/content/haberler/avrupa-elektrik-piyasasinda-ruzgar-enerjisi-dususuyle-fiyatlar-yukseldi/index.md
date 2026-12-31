@@ -1,5 +1,5 @@
 ---
-title: "Avrupa elektrik piyasasında rüzgar enerjisi düşüşüyle fiyatlar yükseldi"
+title: "Avrupa Elektrik Piyasasında Rüzgar Enerjisi Düşüşüyle Fiyatlar Yükseldi"
 description: "Avrupa'da rüzgar enerjisi üretimindeki düşüş, elektrik fiyatlarının akşam saatlerinde megavat-saat başına 600 avronun üzerine çıkmasına neden oldu. Piyasalardaki bu hareketlilik, yenilenebilir enerji üretiminin zayıfladığı dönemlerde elektrik arzının ne kadar hassaslaşabileceğini gösteriyor."
 date: 2026-11-09T08:57:27.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "345,64 avro"
   - etiket: "Birleşik Krallık arz açığı tahmini"
     deger: "1,4 gigavat"
-grafik: {"baslik":"Pazartesi günü elektrik fiyatları (megavat-saat başına)","simge":"sepet","birimEtiket":"avro","birim":20,"satirlar":[{"etiket":"Fransa","metin":"334,12","deger":334.12},{"etiket":"Almanya","metin":"345,64","deger":345.64}]}
+grafik: {"baslik":"Pazartesi Günü Elektrik Fiyatları (Megavat-Saat Başına)","simge":"sepet","birimEtiket":"avro","birim":20,"satirlar":[{"etiket":"Fransa","metin":"334,12","deger":334.12},{"etiket":"Almanya","metin":"345,64","deger":345.64}]}
 why_matters: "Rüzgar ve güneş gibi yenilenebilir kaynakların üretimindeki düşüş, fosil yakıtlı santrallere olan bağımlılığı artırarak elektrik fiyatlarında sert yükselişlere ve piyasa genelinde arz sıkışıklığına yol açabiliyor."
 key_points:
   - "Avrupa'da elektrik fiyatları akşam saatlerinde 600 avronun üzerine çıktı."

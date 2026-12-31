@@ -1,5 +1,5 @@
 ---
-title: "Karpowership Venezuela'ya ilk yüzer enerji santralini gönderdi"
+title: "Karpowership Venezuela'ya İlk Yüzer Enerji Santralini Gönderdi"
 description: "Türk enerji şirketi Karpowership, Venezuela'nın elektrik altyapısını desteklemek amacıyla 80 megavat kapasiteli ilk yüzer santralini bölgeye ulaştırdı. Karadeniz Powership Filiz Sultan isimli gemi, 29 Aralık 2026 tarihinde Zulia eyaletine vardı."
 date: 2026-12-30T10:18:18.000Z
 category: "ekonomi"

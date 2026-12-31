@@ -1,5 +1,5 @@
 ---
-title: "Bumble hisseleri özel şirket olma görüşmeleriyle yükseldi"
+title: "Bumble Hisseleri Özel Şirket Olma Görüşmeleriyle Yükseldi"
 description: "Çöpçatanlık uygulaması Bumble, 1 milyar dolar değerlemeyle özel şirket olmaya hazırlanıyor. Bu gelişmenin ardından şirketin hisseleri değer kazandı."
 date: 2026-10-12T18:43:18.000Z
 category: "piyasalar"

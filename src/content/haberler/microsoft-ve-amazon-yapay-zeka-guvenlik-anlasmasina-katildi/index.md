@@ -1,5 +1,5 @@
 ---
-title: "Microsoft ve Amazon yapay zekâ güvenlik anlaşmasına katıldı"
+title: "Microsoft ve Amazon Yapay Zekâ Güvenlik Anlaşmasına Katıldı"
 description: "Başkan Donald Trump'ın yeşil ışık yakmasının ardından her iki şirket, eylül ayında altı teknoloji şirketinin imzaladığı gönüllü sürece dahil oldu."
 date: 2026-12-17T03:28:01.000Z
 category: "piyasalar"

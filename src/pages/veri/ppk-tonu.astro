@@ -41,7 +41,7 @@ const gun = (iso: string) => Math.floor(Date.parse(`${iso}T00:00:00Z`) / 86_400_
 const grafikNoktalari = dongu.map((d) => [gun(d.toplanti), d.ileriYon, d.durus]);
 const guncelleme = (tonVerisi as { guncelleme?: string }).guncelleme ?? null;
 
-const baslik = 'PPK metin tonu';
+const baslik = 'PPK Metin Tonu';
 const description = son
   ? `TCMB PPK metinlerinin yapay zekâyla okunan tonu. ${gunYaz(son.toplanti)} toplantısının döngüsünde ileri yön ${isaret(son.ileriYon)} (${tonAdi(son.ileriYon)}), mevcut duruş ${isaret(son.durus)}.`
   : 'TCMB PPK karar metinleri ve toplantı özetlerinin yapay zekâyla okunan tonu.';
@@ -53,7 +53,7 @@ const yol = [
 const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama: description, ...(guncelleme ? { sayfaEk: { dateModified: guncelleme } } : {}) });
 ---
 
-<Base title={`${baslik}: TCMB metinleri şahin mi güvercin mi?`} description={description} noindex={!son}>
+<Base title={`${baslik}: TCMB Metinleri Şahin mi Güvercin mi?`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -87,7 +87,7 @@ const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama: description, ...(guncell
           </p>
 
           <ZamanGrafik
-            baslik="PPK döngülerine göre ton"
+            baslik="PPK Döngülerine Göre Ton"
             ipucu="Puan; her nokta bir PPK toplantısı ile sonraki toplantıya kadarki özet"
             kaynak="Metinler: TCMB. Puanlar: finfolis, yapay zekâ okuması."
             siklik="hafta"
@@ -108,7 +108,7 @@ const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama: description, ...(guncell
           />
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Okunan metinler</h2>
+            <h2 class="bolum-baslik">Okunan Metinler</h2>
             <p class="veri-notu">Satır açıldığında okumanın gerekçesi ve metinden birebir alıntılar görünür.</p>
             <div class="tablo-kaydir">
               <table class="cizelge veri-tablo ton-tablo">
@@ -161,7 +161,7 @@ const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama: description, ...(guncell
     }
 
     <section class="bolum prose veri-aciklama">
-      <h2 class="bolum-baslik">Bu puanlar nasıl hazırlanıyor?</h2>
+      <h2 class="bolum-baslik">Bu Puanlar Nasıl Hazırlanıyor?</h2>
       <p>
         TCMB'nin yayımladığı PPK karar metinleri, PPK toplantı özetleri, Başkan'ın Türkçe konuşma ve sunumları ile Enflasyon
         Raporu ve Finansal İstikrar Raporunun genel değerlendirme bölümleri, Google'ın Gemini yapay zekâ modeline okutulur.

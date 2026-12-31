@@ -1,5 +1,5 @@
 ---
-title: "Anthropic araştırmacıları kendi kendini kopyalayan yapay zeka solucanlarını inceledi"
+title: "Anthropic Araştırmacıları Kendi Kendini Kopyalayan Yapay Zeka Solucanlarını İnceledi"
 description: "Anthropic şirketinin araştırma ekibi, internet bağlantılı akıllı televizyonlar arasında özerk şekilde yayılan kötü amaçlı bir yapay zeka programı geliştirdiğini açıkladı. Şirket, bu tür programların yıl sonuna kadar sıradan cihazlarda mümkün olabileceğini öngörüyor."
 date: 2026-10-18T13:30:00.000Z
 category: "ekonomi"

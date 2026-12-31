@@ -1,5 +1,5 @@
 ---
-title: "Chicago Fed Başkanı Goolsbee enflasyonun bazı alanlarda kötüleştiğini belirtti"
+title: "Chicago Fed Başkanı Goolsbee Enflasyonun Bazı Alanlarda Kötüleştiğini Belirtti"
 description: "Chicago Fed Başkanı Austan Goolsbee, enflasyonun bazı kritik alanlarda kötüleşme eğiliminde olduğunu ifade etti. Fed, bu hafta faiz oranlarını yüzde 4-4,25 aralığına yükseltmişti."
 date: 2026-12-11T16:23:44.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "26 Ocak 2027"
   olay: "Fed faiz toplantısı"
-tablo: {"baslik":"Bazı kalemlerde yıllık fiyat değişimleri","sutunlar":["Kalem","Değişim Oranı"],"satirlar":[["Bilgisayar yazılımı ve aksesuarları","yüzde 25,4"],["Elektronik ürünler","yüzde 15"]]}
+tablo: {"baslik":"Bazı Kalemlerde Yıllık Fiyat Değişimleri","sutunlar":["Kalem","Değişim Oranı"],"satirlar":[["Bilgisayar yazılımı ve aksesuarları","yüzde 25,4"],["Elektronik ürünler","yüzde 15"]]}
 why_matters: "Fed yetkililerinin enflasyonun seyrine dair endişeleri, gelecek dönemdeki faiz politikalarına ilişkin beklentileri şekillendiriyor."
 key_points:
   - "Bilgisayar yazılımı ve aksesuarları maliyetleri son 12 ayda yüzde 25,4 arttı."

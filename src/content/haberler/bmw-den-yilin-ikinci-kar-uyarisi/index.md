@@ -1,5 +1,5 @@
 ---
-title: "BMW'den yılın ikinci kar uyarısı"
+title: "BMW'den Yılın İkinci Kar Uyarısı"
 description: "Alman otomobil üreticisi BMW, Çinli rakiplerinin rekabeti ve yeniden yapılandırma maliyetleri nedeniyle bu yılki kar marjını düşürerek ikinci kez kar uyarısında bulundu. Şirket, üçüncü çeyrek vergi öncesi kârının 2,1 milyar euroya gerilediğini açıkladı."
 date: 2026-11-04T11:58:19.000Z
 category: "ekonomi"

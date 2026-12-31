@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları üç haftanın en düşük seviyesine geriledi"
+title: "Altın Fiyatları Üç Haftanın En Düşük Seviyesine Geriledi"
 description: "Altın fiyatları, ABD Merkez Bankası'nın faiz artırım beklentileriyle 22 Aralık 2026'da yaklaşık üç haftanın en düşük seviyesine indi. Yatırımcılar, enflasyon verilerine dair ipuçları için çarşamba açıklanacak ABD kişisel tüketim harcamaları verisini bekliyor."
 date: 2026-12-22T02:20:56.000Z
 category: "piyasalar"

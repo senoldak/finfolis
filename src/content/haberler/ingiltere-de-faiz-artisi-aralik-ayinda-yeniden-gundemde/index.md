@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de faiz artışı aralık ayında yeniden gündemde"
+title: "İngiltere'de Faiz Artışı Aralık Ayında Yeniden Gündemde"
 description: "İngiltere Merkez Bankası yetkilileri, Orta Doğu'daki gelişmelerin ardından faiz oranlarında yeni bir artış ihtimalini değerlendiriyor. Enflasyonun 2027'de yüzde 5 seviyesine yaklaşması bekleniyor."
 date: 2026-12-02T17:00:00.000Z
 category: "piyasalar"

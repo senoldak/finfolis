@@ -1,5 +1,5 @@
 ---
-title: "Uluslararası Denizcilik Örgütü net sıfır çerçevesi için olağanüstü oturum düzenlemeyecek"
+title: "Uluslararası Denizcilik Örgütü Net Sıfır Çerçevesi İçin Olağanüstü Oturum Düzenlemeyecek"
 description: "Uluslararası Denizcilik Örgütü üye devletleri net sıfır çerçevesini onaylamak üzere olağanüstü bir oturum gerçekleştirmeme kararı aldı. Karar 2 Aralık 2026 tarihinde duyuruldu."
 date: 2026-12-01T22:00:57.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "4 Aralık 2026"
   olay: "Deniz Çevresini Koruma Komitesi'nin 85. oturumunun uzatılan tartışmalarının tamamlanması"
-tablo: {"baslik":"Ekim ayı ortalama yakıt maliyetleri","sutunlar":["Yakıt Türü","Maliyet (Gigajoule Başına)"],"satirlar":[["0,5 Yüzde Kükürt Yakıt Yağı","22,78 dolar"],["B24 Biyoyakıt Karışımları","27 dolar"],["LNG","28,48 dolar"],["100 Yüzde Sürdürülebilir Metanol","48,47 dolar"]]}
+tablo: {"baslik":"Ekim Ayı Ortalama Yakıt Maliyetleri","sutunlar":["Yakıt Türü","Maliyet (Gigajoule Başına)"],"satirlar":[["0,5 Yüzde Kükürt Yakıt Yağı","22,78 dolar"],["B24 Biyoyakıt Karışımları","27 dolar"],["LNG","28,48 dolar"],["100 Yüzde Sürdürülebilir Metanol","48,47 dolar"]]}
 why_matters: "Net-Sıfır Çerçevesi'ndeki gecikmeler, denizcilik sektörünün düşük karbonlu yakıt geçişini ve uzun vadeli yatırım kararlarını doğrudan etkiliyor."
 key_points:
   - "Uluslararası Denizcilik Örgütü olağanüstü oturum düzenlememe kararı aldı."

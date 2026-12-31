@@ -1,5 +1,5 @@
 ---
-title: "Dycom çeyreklik gelirini ve birikmiş iş hacmini açıkladı"
+title: "Dycom Çeyreklik Gelirini ve Birikmiş İş Hacmini Açıkladı"
 description: "Dycom, mali 2027 üçüncü çeyreğinde 2,056 milyar dolar rekor gelir açıkladı. Birikmiş iş hacmi ise 12,911 milyar dolara ulaştı."
 date: 2026-11-25T13:37:04.000Z
 category: "borsa"

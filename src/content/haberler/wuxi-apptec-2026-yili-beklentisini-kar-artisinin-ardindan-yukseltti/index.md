@@ -1,5 +1,5 @@
 ---
-title: "WuXi AppTec 2026 yılı beklentisini kâr artışının ardından yükseltti"
+title: "WuXi AppTec 2026 Yılı Beklentisini Kâr Artışının Ardından Yükseltti"
 description: "WuXi AppTec, 2026 yılının ilk dokuz ayında net kârının yüzde 62,4 artmasının ardından yıllık gelir beklentisini yukarı yönlü revize etti. Şirket, ilaç geliştirme ve üretim hizmetlerine yönelik güçlü talebin bu artışta etkili olduğunu bildirdi."
 date: 2026-10-26T13:04:15.000Z
 category: "ekonomi"

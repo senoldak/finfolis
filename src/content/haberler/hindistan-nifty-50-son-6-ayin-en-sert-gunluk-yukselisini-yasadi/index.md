@@ -1,5 +1,5 @@
 ---
-title: "Hindistan Nifty 50 son 6 ayın en sert günlük yükselişini yaşadı"
+title: "Hindistan Nifty 50 Son 6 Ayın En Sert Günlük Yükselişini Yaşadı"
 description: "Hindistan Nifty 50, 5 Kasım 2026 günü bir önceki kapanışa göre yüzde 2,4 yükselerek 24.536,60 puan seviyesinden kapandı."
 date: 2026-11-04T21:00:00.000Z
 category: "borsa"

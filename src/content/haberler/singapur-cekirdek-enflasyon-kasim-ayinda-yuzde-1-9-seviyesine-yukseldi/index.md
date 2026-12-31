@@ -1,5 +1,5 @@
 ---
-title: "Singapur'da çekirdek enflasyon kasım ayında yüzde 1,9 seviyesine yükseldi"
+title: "Singapur'da Çekirdek Enflasyon Kasım Ayında Yüzde 1,9 Seviyesine Yükseldi"
 description: "Ülkede çekirdek enflasyon ekim ayındaki yüzde 1,5 seviyesinden yüzde 1,9'a yükseldi. Genel enflasyon ise aynı dönemde yüzde 1,9'dan yüzde 2,3'e çıktı."
 date: 2026-12-23T05:25:22.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "23 Aralık 2026"
   olay: "Singapur İstatistik Kurumu kasım ayı enflasyon verilerini yayımladı."
-tablo: {"baslik":"Singapur'da yıllık enflasyon değişimleri (Kasım 2026)","sutunlar":["Kategori","Ekim (Yüzde)","Kasım (Yüzde)"],"satirlar":[["Çekirdek Enflasyon","1,5","1,9"],["Genel Enflasyon","1,9","2,3"],["Özel Ulaşım","6,7","8,9"],["Gıda","2,3","2,4"],["Hizmet","1,1","1,6"]]}
+tablo: {"baslik":"Singapur'da Yıllık Enflasyon Değişimleri (Kasım 2026)","sutunlar":["Kategori","Ekim (Yüzde)","Kasım (Yüzde)"],"satirlar":[["Çekirdek Enflasyon","1,5","1,9"],["Genel Enflasyon","1,9","2,3"],["Özel Ulaşım","6,7","8,9"],["Gıda","2,3","2,4"],["Hizmet","1,1","1,6"]]}
 why_matters: "Çekirdek enflasyon, özel ulaşım ve konaklama gibi değişken kalemleri dışarıda bırakarak hanehalkının temel harcama eğilimlerini daha net bir şekilde ortaya koymaktadır."
 key_points:
   - "Singapur'da çekirdek enflasyon kasım ayında yüzde 1,9'a yükseldi."

@@ -1,5 +1,5 @@
 ---
-title: "Tuan Sing Jurong'daki Westgate Tower'ı 600 milyon dolara satın alıyor"
+title: "Tuan Sing Jurong'daki Westgate Tower'ı 600 Milyon Dolara Satın Alıyor"
 description: "Tuan Sing, kira gelirini artırmak ve portföyünü genişletmek amacıyla Jurong East'teki Westgate Tower'ı 600 milyon dolara satın almak üzere anlaşma imzaladı. Anlaşılan mülk değeri, 1 Ekim tarihindeki 640 milyon dolarlık bağımsız değerlemenin yüzde 6,25 altında bulunuyor."
 date: 2026-10-23T12:58:00.000Z
 category: "ekonomi"

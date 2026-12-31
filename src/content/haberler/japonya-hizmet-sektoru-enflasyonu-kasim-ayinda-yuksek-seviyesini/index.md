@@ -1,5 +1,5 @@
 ---
-title: "Japonya hizmet sektörü enflasyonu Kasım ayında yüksek seviyesini korudu"
+title: "Japonya Hizmet Sektörü Enflasyonu Kasım Ayında Yüksek Seviyesini Korudu"
 description: "Japonya'da şirketlerin birbirine sunduğu hizmetlerin fiyatlarını takip eden endeks, Kasım ayında yıllık bazda yüzde 3,7 artış gösterdi. Ekim ayında bu oran yüzde 4,2 seviyesindeydi."
 date: 2026-12-24T00:23:56.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Mart 2027 sonu"
   olay: "Politika faizinin yüzde 1,75 seviyesine yükselmesi bekleniyor"
-tablo: {"baslik":"Japonya'da hizmet enflasyonu ve faiz beklentileri","sutunlar":["Gösterge","Oran"],"satirlar":[["Hizmet enflasyonu (Kasım)","%3,7"],["Hizmet enflasyonu (Ekim)","%4,2"],["Mevcut politika faizi","%1,5"],["Beklenen faiz (Mart sonu)","%1,75"]]}
+tablo: {"baslik":"Japonya'da Hizmet Enflasyonu ve Faiz Beklentileri","sutunlar":["Gösterge","Oran"],"satirlar":[["Hizmet enflasyonu (Kasım)","%3,7"],["Hizmet enflasyonu (Ekim)","%4,2"],["Mevcut politika faizi","%1,5"],["Beklenen faiz (Mart sonu)","%1,75"]]}
 why_matters: "Hizmet sektöründeki fiyat artışları, Japonya Merkez Bankası'nın faiz politikası kararlarını doğrudan etkileyen kritik bir gösterge olarak izleniyor."
 key_points:
   - "Kasım ayı hizmet enflasyonu yüzde 3,7 oldu"
@@ -32,10 +32,10 @@ coverSitede: false
 
 Japonya Merkez Bankası tarafından açıklanan verilere göre, şirketlerin birbirlerine sundukları hizmetler için uyguladıkları fiyatları takip eden hizmet üretici fiyat endeksi, Kasım ayında bir önceki yılın aynı dönemine göre yüzde 3,7 artış kaydetti. Ekim ayında yüzde 4,2 seviyesinde gerçekleşen bu artış, 36 yılın en hızlı yükselişiydi. Kasım ayındaki veriler, hizmet sektöründeki fiyat baskısının devam ettiğini ortaya koyuyor.
 
-### Hizmet fiyatlarında maliyet baskısı sürüyor
+### Hizmet Fiyatlarında Maliyet Baskısı Sürüyor
 Endeksteki bu yükselişin temelinde, şirketlerin karşı karşıya kaldığı maliyet artışları yer alıyor. Özellikle deniz yolu taşımacılığı, kiralama hizmetleri ve otel ücretlerindeki artışlar, fiyatların yukarı yönlü hareket etmesinde etkili oldu. Bunun yanı sıra, şirketlerin nakliye ve iş gücü maliyetlerindeki yükseliş, fiyatlama davranışlarını etkileyen ana unsurlardandır. Ayrıca, enerji fiyatlarının yüksek seyretmesi ve zayıf yenin ithalat maliyetlerini artırması, Japonya ekonomisindeki enflasyonist baskıları destekleyen diğer faktörlerdir. Japonya Merkez Bankası, şirketlerin bu artan maliyetleri hizmet fiyatlarına ne ölçüde yansıttığını yakından takip ediyor.
 
-### Merkez Bankası'nın faiz politikası
+### Merkez Bankası'nın Faiz Politikası
 Enflasyonist baskılar karşısında Japonya Merkez Bankası, bu yıl politika faizini Aralık ayı da dahil olmak üzere toplam üç kez artırdı. Banka Başkanı Kazuo Ueda, faiz oranlarını ekonomiye nötr kabul edilen seviyelere çıkarma hazırlıklarını sürdürüyor. Mevcut durumda yüzde 1,5 ile 31 yılın en yüksek seviyesinde bulunan politika faizi, bankanın ekonomi üzerindeki denge arayışını yansıtıyor.
 
 Öte yandan, piyasa beklentileri de şekillenmeye devam ediyor. Anket çalışmasına göre ekonomistler, Japonya Merkez Bankası'nın politika faizini Mart ayı sonuna kadar yüzde 1,75 seviyesine, 2028 yılından önce ise yüzde 2 seviyesine yükselteceğini öngörüyor.

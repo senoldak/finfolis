@@ -1,5 +1,5 @@
 ---
-title: "Nippon Life AMC hisseleri düştü"
+title: "Nippon Life AMC Hisseleri Düştü"
 description: "Nippon Life India Asset Management hisseleri Cuma günü yüzde 9 değer kaybetti. Şirket, eylül çeyreği kârındaki düşüş ve düzenleyici gelişmelerin ardından beş günlük kaybını yüzde 19'a taşıdı."
 date: 2026-10-23T05:31:46.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Japon Omron Onlogic'i satın alıyor"
+title: "Japon Omron Onlogic'i Satın Alıyor"
 description: "Japon üretici Omron, Amerika merkezli endüstriyel bilgisayar firması Onlogic'i 675 milyon dolar karşılığında satın alacağını açıkladı."
 date: 2026-10-13T07:00:00.000Z
 category: "ekonomi"

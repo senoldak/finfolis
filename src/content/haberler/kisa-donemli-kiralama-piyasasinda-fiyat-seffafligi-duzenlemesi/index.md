@@ -1,5 +1,5 @@
 ---
-title: "Kısa dönemli kiralama piyasasında fiyat şeffaflığı düzenlemesi"
+title: "Kısa Dönemli Kiralama Piyasasında Fiyat Şeffaflığı Düzenlemesi"
 description: "Kaliforniya'da yürürlüğe giren fiyat şeffaflığı yasası, kısa dönemli kiralama piyasasında tüketicilerin fiyat duyarlılığını artırdı. Düzenleme sonrası günlük ortalama kiralama ücretlerinde yüzde 4,8 oranında artış gözlemlendi."
 date: 2026-11-09T05:41:15.021Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Hyundai ve Kia 80 milyon dolarlık uzlaşmaya vardı"
+title: "Hyundai ve Kia 80 Milyon Dolarlık Uzlaşmaya Vardı"
 description: "Hyundai ve Kia, alev alma riski bulunan araçları geri çağırmakta geç kaldıkları ve garanti taleplerini haksız yere reddettikleri iddiaları üzerine 51 başsavcılıkla uzlaştı. Şirketler, 80 milyon dolar ödemeyi kabul etti."
 date: 2026-12-29T21:16:49.000Z
 category: "ekonomi"

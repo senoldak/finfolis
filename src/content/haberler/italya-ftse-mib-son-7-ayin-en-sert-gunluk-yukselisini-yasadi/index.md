@@ -1,5 +1,5 @@
 ---
-title: "İtalya FTSE MIB son 7 ayın en sert günlük yükselişini yaşadı"
+title: "İtalya FTSE MIB Son 7 Ayın En Sert Günlük Yükselişini Yaşadı"
 description: "İtalya FTSE MIB, 9 Kasım 2026 günü bir önceki kapanışa göre yüzde 2,7 yükselerek 51.399,88 puan seviyesinden kapandı."
 date: 2026-11-08T21:00:00.000Z
 category: "borsa"

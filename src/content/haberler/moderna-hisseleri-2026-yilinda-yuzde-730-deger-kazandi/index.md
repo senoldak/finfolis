@@ -1,5 +1,5 @@
 ---
-title: "Moderna hisseleri 2026 yılında yüzde 730 değer kazandı"
+title: "Moderna Hisseleri 2026 Yılında Yüzde 730 Değer Kazandı"
 description: "Kanser tedavisi çalışmalarındaki olumlu sonuçlarla öne çıkan Moderna, S&P 500 endeksinin 2026 yılındaki en yüksek getirili hissesi oldu. Şirket hisseleri yıl genelinde yüzde 730'un üzerinde artış kaydetti."
 date: 2026-12-23T07:54:16.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 177"
   - etiket: "Zımni oynaklık"
     deger: "yüzde 84,5"
-tablo: {"baslik":"Yılın öne çıkan hisselerinde yıl içi performans","sutunlar":["Şirket","Yıl içi yükseliş"],"satirlar":[["SanDisk","yüzde 860"],["Micron","yüzde 300"],["Dell","yüzde 240"]]}
+tablo: {"baslik":"Yılın Öne Çıkan Hisselerinde Yıl İçi Performans","sutunlar":["Şirket","Yıl içi yükseliş"],"satirlar":[["SanDisk","yüzde 860"],["Micron","yüzde 300"],["Dell","yüzde 240"]]}
 why_matters: "Moderna'nın performansı, piyasada yapay zekâ odaklı hisselerin hakimiyetinin dışında, biyoteknoloji ve klinik araştırma sonuçlarının hisse değerleri üzerindeki etkisini göstermesi açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Yıllık getiri %730"

@@ -1,5 +1,5 @@
 ---
-title: "Nvidia yeni yapay zekâ modellerini duyurdu"
+title: "Nvidia Yeni Yapay Zekâ Modellerini Duyurdu"
 description: "Şirket, kodlama ve ajanlar için geliştirilen en yeni modeli Nemotron 4'ü tanıttı. Duyuru, 1 Aralık 2026'da yapıldı."
 date: 2026-12-01T10:00:01.000Z
 category: "piyasalar"

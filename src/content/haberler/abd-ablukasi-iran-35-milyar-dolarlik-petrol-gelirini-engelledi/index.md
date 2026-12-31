@@ -1,5 +1,5 @@
 ---
-title: "ABD ablukası İran'ın 35 milyar dolarlık petrol gelirini engelledi"
+title: "ABD Ablukası İran'ın 35 Milyar Dolarlık Petrol Gelirini Engelledi"
 description: "ABD Merkez Komutanlığı, uygulanan deniz ablukası nedeniyle İran'ın 35 milyar dolardan fazla petrol gelirinden mahrum kaldığını açıkladı. Bu sürecin Amerikan ailelerine hane başı maliyetinin ise 2.340 dolar olduğu belirtiliyor."
 date: 2026-12-10T19:21:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "48 milyar dolar"
   - etiket: "Emeklilik borcu"
     deger: "3 milyar dolar"
-tablo: {"baslik":"İran'ın petrol geliri beklentisi","sutunlar":["Dönem","Gelir (Milyar Dolar)"],"satirlar":[["2025 (Gerçekleşen)","48"],["2027 (Beklenen)","0"]]}
+tablo: {"baslik":"İran'ın Petrol Geliri Beklentisi","sutunlar":["Dönem","Gelir (Milyar Dolar)"],"satirlar":[["2025 (Gerçekleşen)","48"],["2027 (Beklenen)","0"]]}
 why_matters: "ABD'nin uyguladığı yaptırımlar ve deniz ablukası, küresel enerji piyasalarını ve İran ekonomisini doğrudan etkileyerek Amerikan haneleri üzerinde maliyet baskısı oluşturuyor."
 key_points:
   - "İran'ın abluka nedeniyle kaybettiği petrol geliri 35 milyar doları aştı."

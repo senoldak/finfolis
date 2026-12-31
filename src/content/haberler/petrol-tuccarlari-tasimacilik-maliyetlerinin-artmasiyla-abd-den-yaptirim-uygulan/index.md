@@ -1,5 +1,5 @@
 ---
-title: "Petrol tüccarları taşımacılık maliyetlerinin artmasıyla ABD'den yaptırım uygulanan tankerlerin serbest bırakılmasını istiyor"
+title: "Petrol Tüccarları Taşımacılık Maliyetlerinin Artmasıyla ABD'den Yaptırım Uygulanan Tankerlerin Serbest Bırakılmasını İstiyor"
 description: "Dünyanın en büyük petrol tüccarları, artan navlun maliyetleri ve gemi sıkıntısı nedeniyle Washington'dan yaptırım uygulanan tankerlerin yeniden hizmete alınmasına izin verilmesini talep ediyor. Görüşmeler yaklaşık 50 gemiyi kapsıyor."
 date: 2026-11-06T20:30:00.000Z
 category: "piyasalar"

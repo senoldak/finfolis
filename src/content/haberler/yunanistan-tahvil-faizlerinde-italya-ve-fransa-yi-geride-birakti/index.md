@@ -1,5 +1,5 @@
 ---
-title: "Yunanistan tahvil faizlerinde İtalya ve Fransa'yı geride bıraktı"
+title: "Yunanistan Tahvil Faizlerinde İtalya ve Fransa'yı Geride Bıraktı"
 description: "Yunanistan'ın 10 yıllık tahvil faizleri İtalya ve Fransa'nın altına geriledi. Ülke, 14 yıl önce borçlanmakta zorlanırken artık İtalya ve Fransa'dan daha düşük faizle borçlanıyor."
 date: 2026-11-26T05:43:32.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Yunan borcunun yüzde 129 seviyesine düşmesi bekleniyor"
-tablo: {"baslik":"Ülkelere göre 10 yıllık tahvil faizleri","sutunlar":["Ülke","Tahvil Faizi"],"satirlar":[["Yunanistan","yüzde 4,15"],["İtalya","yüzde 4,37"],["Fransa","yüzde 4,73"]]}
+tablo: {"baslik":"Ülkelere Göre 10 Yıllık Tahvil Faizleri","sutunlar":["Ülke","Tahvil Faizi"],"satirlar":[["Yunanistan","yüzde 4,15"],["İtalya","yüzde 4,37"],["Fransa","yüzde 4,73"]]}
 why_matters: "Yıllar önce borç krizinin merkezinde yer alan Yunanistan'ın Fransa ve İtalya'dan daha uygun maliyetle borçlanabilmesi, ülkenin kamu maliyesindeki büyük dönüşümün ve yatırımcı güveninin somut göstergesidir."
 key_points:
   - "Yunanistan'ın 10 yıllık tahvil faizi yüzde 4,15'e geriledi."

@@ -1,5 +1,5 @@
 ---
-title: "İngiltere tokenlaştırılmış menkul kıymetler için 2028'i hedefliyor"
+title: "İngiltere Tokenlaştırılmış Menkul Kıymetler İçin 2028'i Hedefliyor"
 description: "İngiltere'deki finansal düzenleyiciler, tokenlaştırılmış varlıkların piyasalarda kullanımı için 18 maddelik bir yol haritası açıkladı. Bu plan kapsamında 2028 yılına kadar kalıcı bir düzenleme rejimine geçilmesi hedefleniyor."
 date: 2026-12-07T13:08:00.000Z
 category: "kripto"

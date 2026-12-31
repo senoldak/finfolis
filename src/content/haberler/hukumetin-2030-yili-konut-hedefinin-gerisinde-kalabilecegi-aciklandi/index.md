@@ -1,5 +1,5 @@
 ---
-title: "Hükümetin 2030 yılı konut hedefinin gerisinde kalabileceği açıklandı"
+title: "Hükümetin 2030 Yılı Konut Hedefinin Gerisinde Kalabileceği Açıklandı"
 description: "Danışmanlık firması Deloitte'un raporuna göre hükümet, 2030 yılına kadar 300.000 yeni konut sunma hedefinin 120.000'den fazla konut gerisinde kalabilir. Raporda bu durumun temel nedeni olarak planlama izinlerinin geride kalması gösterildi."
 date: 2026-11-11T06:00:01.000Z
 category: "ekonomi"

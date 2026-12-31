@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de kartlı harcamalar enflasyonun gerisinde kaldı"
+title: "İngiltere'de Kartlı Harcamalar Enflasyonun Gerisinde Kaldı"
 description: "İngiltere'de kartlı harcamalar Kasım ayında yıllık bazda yüzde 2,6 arttı. Bu artış, yüzde 3,6 seviyesindeki enflasyonun altında kalarak hanehalkı harcamalarındaki baskıyı ortaya koydu."
 date: 2026-12-08T00:07:45.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 3,7"
   - etiket: "Dijital içerik harcama artışı"
     deger: "yüzde 14"
-tablo: {"baslik":"Kasım ayı perakende satış verileri","sutunlar":["Kategori","Değişim (yüzde)"],"satirlar":[["Toplam perakende satış","0,6"],["Gıda satışları","2,6"],["Gıda dışı satışlar","-1,1"]]}
-grafik: {"baslik":"Kasım ayı harcama ve satış değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Kartlı harcamalar","metin":"2,6","deger":2.6},{"etiket":"Enflasyon","metin":"3,6","deger":3.6},{"etiket":"Temel ihtiyaç harcamaları","metin":"3,7","deger":3.7},{"etiket":"Temel olmayan harcamalar","metin":"2,2","deger":2.2},{"etiket":"Toplam perakende satışlar","metin":"0,6","deger":0.6}]}
+tablo: {"baslik":"Kasım Ayı Perakende Satış Verileri","sutunlar":["Kategori","Değişim (yüzde)"],"satirlar":[["Toplam perakende satış","0,6"],["Gıda satışları","2,6"],["Gıda dışı satışlar","-1,1"]]}
+grafik: {"baslik":"Kasım Ayı Harcama ve Satış Değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Kartlı harcamalar","metin":"2,6","deger":2.6},{"etiket":"Enflasyon","metin":"3,6","deger":3.6},{"etiket":"Temel ihtiyaç harcamaları","metin":"3,7","deger":3.7},{"etiket":"Temel olmayan harcamalar","metin":"2,2","deger":2.2},{"etiket":"Toplam perakende satışlar","metin":"0,6","deger":0.6}]}
 why_matters: "Tüketim harcamalarının enflasyonun altında kalması, hanehalkı üzerindeki yaşam maliyeti baskısının devam ettiğini ve ekonomik talebin zayıfladığını gösteriyor."
 key_points:
   - "Kartlı harcamalar Kasım ayında yüzde 2,6 artışla yüzde 3,6'lık enflasyonun altında kaldı."

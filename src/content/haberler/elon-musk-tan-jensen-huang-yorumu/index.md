@@ -1,5 +1,5 @@
 ---
-title: "Elon Musk'tan Jensen Huang yorumu"
+title: "Elon Musk'tan Jensen Huang Yorumu"
 description: "Elon Musk, Nvidia yöneticisi Jensen Huang'ın yerinin doldurulamayacağını belirtti. Jensen Huang, 12 Kasım 2026 tarihinde Nvidia üst yöneticiliğinden ayrıldı."
 date: 2026-11-19T00:05:25.000Z
 category: "borsa"

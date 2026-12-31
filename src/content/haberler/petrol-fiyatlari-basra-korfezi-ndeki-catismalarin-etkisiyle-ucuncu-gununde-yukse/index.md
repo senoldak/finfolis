@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Basra Körfezi'ndeki çatışmaların etkisiyle üçüncü gününde yükseldi"
+title: "Petrol Fiyatları Basra Körfezi'ndeki Çatışmaların Etkisiyle Üçüncü Gününde Yükseldi"
 description: "Amerika Birleşik Devletleri ve İran arasında Hürmüz Boğazı çevresindeki çatışmaların şiddetlenmesiyle petrol fiyatları artış kaydetti. Brent petrolün varil fiyatı 96 dolar seviyesine yaklaşırken, Batı Teksas türü ham petrol 87 doların üzerinde işlem gördü."
 date: 2026-12-03T01:08:00.000Z
 category: "piyasalar"

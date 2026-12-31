@@ -1,5 +1,5 @@
 ---
-title: "Küresel hisse senedi fonları beş haftanın en yüksek girişini gördü"
+title: "Küresel Hisse Senedi Fonları Beş Haftanın En Yüksek Girişini Gördü"
 description: "Yatırımcılar, şirket kârlarına yönelik olumlu beklentilerle küresel hisse senedi fonlarına 23 Aralık ile biten haftada 54,39 milyar dolar net yatırım yaptı. Bu rakam, 18 Kasım'dan bu yana kaydedilen en büyük haftalık giriş oldu."
 date: 2026-12-28T08:05:53.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "7,34 milyar dolar"
   - etiket: "Para piyasası fonu çıkışı"
     deger: "46,53 milyar dolar"
-tablo: {"baslik":"Bölgesel hisse senedi fonlarına haftalık girişler","sutunlar":["Bölge","Net Giriş (Milyar Dolar)"],"satirlar":[["ABD","34,45"],["Avrupa","8,55"],["Asya","1,07"]]}
+tablo: {"baslik":"Bölgesel Hisse Senedi Fonlarına Haftalık Girişler","sutunlar":["Bölge","Net Giriş (Milyar Dolar)"],"satirlar":[["ABD","34,45"],["Avrupa","8,55"],["Asya","1,07"]]}
 why_matters: "Küresel hisse senedi fonlarına yönelik bu güçlü talep, yatırımcıların piyasalardaki risklere rağmen şirketlerin kârlılığına olan güvenini ve genel piyasa rallisine katılım isteğini yansıtıyor."
 key_points:
   - "Küresel hisse senedi fonlarına 54,39 milyar dolar net giriş yapıldı"

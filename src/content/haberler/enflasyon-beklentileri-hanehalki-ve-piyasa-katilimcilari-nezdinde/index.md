@@ -1,5 +1,5 @@
 ---
-title: "Enflasyon beklentileri hanehalkı ve piyasa katılımcıları nezdinde arttı"
+title: "Enflasyon Beklentileri Hanehalkı ve Piyasa Katılımcıları Nezdinde Arttı"
 description: "Merkez Bankası'nın Aralık ayı anketine göre, gelecek 12 aya ilişkin yıllık enflasyon beklentisi piyasa katılımcılarında yüzde 24,11'e, hanehalkında yüzde 43,37'ye yükseldi. Şirketlerin enflasyon beklentisi ise yüzde 31,50'ye geriledi."
 date: 2026-12-23T07:41:09.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 31,50"
   - etiket: "Dolar/TL beklentisi"
     deger: "61,67 TL"
-tablo: {"baslik":"Sektörel enflasyon beklentileri (12 ay sonrası)","sutunlar":["Grup","Beklenti (Yüzde)"],"satirlar":[["Piyasa katılımcıları","24,11"],["Hanehalkı","43,37"],["Şirketler","31,50"]]}
+tablo: {"baslik":"Sektörel Enflasyon Beklentileri (12 Ay Sonrası)","sutunlar":["Grup","Beklenti (Yüzde)"],"satirlar":[["Piyasa katılımcıları","24,11"],["Hanehalkı","43,37"],["Şirketler","31,50"]]}
 why_matters: "Enflasyon beklentileri, ekonomi politikalarının etkinliği ve gelecekteki fiyatlama davranışları hakkında önemli bir gösterge olarak takip ediliyor."
 key_points:
   - "Piyasa katılımcılarının 12 aylık enflasyon beklentisi yüzde 24,11 oldu."

@@ -1,5 +1,5 @@
 ---
-title: "Namibya petrol projelerinde kritik karar süreci yıl sonunda başlıyor"
+title: "Namibya Petrol Projelerinde Kritik Karar Süreci Yıl Sonunda Başlıyor"
 description: "Namibya'nın petrol geleceğini belirleyecek iki önemli gelişme Ocak 2027 sonuna kadar netleşecek. Ülkenin petrol üretim potansiyelinin 2030'lu yıllarda günlük 400.000 varili aşması bekleniyor."
 date: 2026-12-17T00:00:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "29 Ocak 2027"
   olay: "ReconAfrica'nın keşif lisans süresinin sona ermesi"
-tablo: {"baslik":"Namibya ekonomik göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Gelir tahmini","5,3 milyar dolar"],["Kamu borcu","10,6 milyar dolar"],["Borç/GSYH oranı","yüzde 65,2"],["Ekonomi büyüklüğü","15 milyar dolar"]]}
+tablo: {"baslik":"Namibya Ekonomik Göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Gelir tahmini","5,3 milyar dolar"],["Kamu borcu","10,6 milyar dolar"],["Borç/GSYH oranı","yüzde 65,2"],["Ekonomi büyüklüğü","15 milyar dolar"]]}
 why_matters: "Namibya'nın petrol üretimine başlaması, ülke ekonomisini önemli ölçüde büyütebilecek ve yeni istihdam alanları yaratabilecek bir potansiyel taşıyor."
 cover: kapak.png
 coverAlt: "Küresel · Namibya petrol projelerinde kritik karar süreci yıl sonunda başlıyor"

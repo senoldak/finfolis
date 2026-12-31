@@ -1,5 +1,5 @@
 ---
-title: "OpenAI yapay zekânın insan zekâsını aşma sınırını belirlemek istiyor"
+title: "OpenAI Yapay Zekânın İnsan Zekâsını Aşma Sınırını Belirlemek İstiyor"
 description: "OpenAI, yapay zekâ modellerinin insan zekâsını ne kadar aşabileceğine dair sınırlar getirilmesini önerdi. Şirket, eylül ayında en gelişmiş modellerinin eğitim ve test çalışmalarını durdurduğunu açıkladı."
 date: 2026-12-01T22:36:03.000Z
 category: "borsa"

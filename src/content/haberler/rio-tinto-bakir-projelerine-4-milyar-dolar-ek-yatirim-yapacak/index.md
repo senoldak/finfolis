@@ -1,5 +1,5 @@
 ---
-title: "Rio Tinto bakır projelerine 4 milyar dolar ek yatırım yapacak"
+title: "Rio Tinto Bakır Projelerine 4 Milyar Dolar Ek Yatırım Yapacak"
 description: "Şirket, yapay zekâ sektöründeki temkinli havaya rağmen veri merkezlerinden gelen talebi karşılamak için bakır üretimine odaklanıyor. Rio Tinto, 2030 yılına kadar yıllık 1 milyon metrik ton bakır üretimi hedefliyor."
 date: 2026-12-14T11:57:02.000Z
 category: "piyasalar"

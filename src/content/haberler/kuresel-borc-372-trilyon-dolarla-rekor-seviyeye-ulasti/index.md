@@ -1,5 +1,5 @@
 ---
-title: "Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı"
+title: "Küresel Borç 372 Trilyon Dolarla Rekor Seviyeye Ulaştı"
 description: "Uluslararası Finans Enstitüsü (IIF), 2026 yılının üçüncü çeyreğinde dünya genelindeki toplam borcun hükümet ve şirketlerin artan harcama ihtiyaçları nedeniyle zirve yaptığını açıkladı."
 date: 2026-12-09T07:38:16.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "10 trilyon dolar"
   - etiket: "Yapay Zeka Tahvilleri"
     deger: "540 milyar dolar"
-tablo: {"baslik":"Türkiye'de borçların GSYH'ye oranı karşılaştırması","sutunlar":["Sektör","Geçen Yıl (%)","Bu Yıl (%)"],"satirlar":[["Hükümet","27,2","25,6"],["Finansal Olmayan Şirketler","38,8","38,5"],["Finansal Sektör","18,4","17,9"],["Haneler","10,3","10,7"]]}
+tablo: {"baslik":"Türkiye'de Borçların GSYH'ye Oranı Karşılaştırması","sutunlar":["Sektör","Geçen Yıl (%)","Bu Yıl (%)"],"satirlar":[["Hükümet","27,2","25,6"],["Finansal Olmayan Şirketler","38,8","38,5"],["Finansal Sektör","18,4","17,9"],["Haneler","10,3","10,7"]]}
 why_matters: "Küresel borcun rekor seviyeye ulaşması ve 2027'de 10 trilyon dolarlık borcun vadesinin dolacak olması, yüksek faiz ortamında hükümetler ve şirketler için finansman risklerini artırıyor."
 key_points:
   - "Küresel toplam borç 2026'nın üçüncü çeyreğinde 372 trilyon dolara ulaştı."

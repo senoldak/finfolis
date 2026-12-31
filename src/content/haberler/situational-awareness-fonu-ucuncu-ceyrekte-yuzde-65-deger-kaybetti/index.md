@@ -1,5 +1,5 @@
 ---
-title: "Situational Awareness fonu üçüncü çeyrekte yüzde 65 değer kaybetti"
+title: "Situational Awareness Fonu Üçüncü Çeyrekte Yüzde 65 Değer Kaybetti"
 description: "Leopold Aschenbrenner tarafından yönetilen yapay zekâ odaklı fon, Temmuz ayında teknoloji hisselerindeki düşüşten olumsuz etkilendi. Fon, yılın ilk yarısındaki yüzde 439'luk kazancının ardından üçüncü çeyrekte değer kaybetti."
 date: 2026-12-08T08:04:49.000Z
 category: "borsa"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "18 Kasım 2026"
   olay: "Anthropic şirketinin halka arzı gerçekleşti."
-tablo: {"baslik":"Fonun halka açık varlık değişimi","sutunlar":["Dönem","Varlık Değeri (Milyar Dolar)"],"satirlar":[["2. Çeyrek Sonu","20,24"],["3. Çeyrek Sonu","1,58"]]}
-grafik: {"baslik":"Fonun raporlanan varlık değeri (milyar dolar)","simge":"banka","birimEtiket":"milyar dolar","birim":2,"satirlar":[{"etiket":"2. Çeyrek Sonu","metin":"20,24","deger":20.24},{"etiket":"3. Çeyrek Sonu","metin":"1,58","deger":1.58}]}
+tablo: {"baslik":"Fonun Halka Açık Varlık Değişimi","sutunlar":["Dönem","Varlık Değeri (Milyar Dolar)"],"satirlar":[["2. Çeyrek Sonu","20,24"],["3. Çeyrek Sonu","1,58"]]}
+grafik: {"baslik":"Fonun Raporlanan Varlık Değeri (Milyar Dolar)","simge":"banka","birimEtiket":"milyar dolar","birim":2,"satirlar":[{"etiket":"2. Çeyrek Sonu","metin":"20,24","deger":20.24},{"etiket":"3. Çeyrek Sonu","metin":"1,58","deger":1.58}]}
 why_matters: "Yapay zekâ odaklı bir fonun yaşadığı bu sert değer kaybı, yüksek kaldıraçlı stratejilerin piyasa dalgalanmalarına karşı kırılganlığını ve risk yönetiminin önemini ortaya koyuyor."
 key_points:
   - "Situational Awareness fonu 2026'nın üçüncü çeyreğinde yüzde 65 değer kaybetti."

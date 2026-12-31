@@ -1,5 +1,5 @@
 ---
-title: "Foxconn satışlarında yapay zekâ altyapısı etkisiyle yüzde 49 artış"
+title: "Foxconn Satışlarında Yapay Zekâ Altyapısı Etkisiyle Yüzde 49 Artış"
 description: "Hon Hai Precision Industry, bilinen adıyla Foxconn, yıllık bazda aylık satışlarını yüzde 49 artırdı. Şirketin büyümesinde küresel yapay zekâ altyapısına yönelik güçlü talep etkili oldu."
 date: 2026-12-05T08:23:03.000Z
 category: "borsa"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.gACguaZWRD0eQE2g.3gLgjzvawR+rxPlV1kwusGvoxBWm3csaZa/HCAxQyQeLZq7KTB8gB/2bNiBW0M4HAsDpLGhQd4zdT5D8xjvB2RXlzSge9ws2nitmCHFwp9Ld8pk+bPYEj3lU/2cWlJ5sY4O8CBKVVZluXbJn4UaxXw3YLPahTeWtKPJag1HKGTj+kJ1LWTKP8w=="
-tablo: {"baslik":"H200 birimi ortalama kiralama fiyatı beklentileri (Ocak 2027)","sutunlar":["Tarih","Olasılık"],"satirlar":[["1 Şubat 2027","Yüzde 11,5"],["1 Şubat 2027","Yüzde 14,5"],["1 Şubat 2027","Yüzde 23,5"],["1 Şubat 2027","Yüzde 36,5"],["1 Şubat 2027","Yüzde 56,5"],["1 Şubat 2027","Yüzde 72,5"]]}
+tablo: {"baslik":"H200 Birimi Ortalama Kiralama Fiyatı Beklentileri (Ocak 2027)","sutunlar":["Tarih","Olasılık"],"satirlar":[["1 Şubat 2027","Yüzde 11,5"],["1 Şubat 2027","Yüzde 14,5"],["1 Şubat 2027","Yüzde 23,5"],["1 Şubat 2027","Yüzde 36,5"],["1 Şubat 2027","Yüzde 56,5"],["1 Şubat 2027","Yüzde 72,5"]]}
 why_matters: "Yapay zekâ altyapısına yönelik talep, hem donanım üreticilerinin gelirlerini hem de bu teknolojilerin kiralama maliyetlerini doğrudan etkileyen bir gösterge olarak izleniyor."
 cover: kapak.png
 coverAlt: "Küresel · Foxconn satışlarında yapay zekâ altyapısı etkisiyle yüzde 49 artış"

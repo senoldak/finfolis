@@ -1,5 +1,5 @@
 ---
-title: "Ambarella NXP ile özel satış görüşmelerine başladı"
+title: "Ambarella NXP ile Özel Satış Görüşmelerine Başladı"
 description: "Kamera ve araçlar için yapay zeka işlemcileri üreten Ambarella, NXP Semiconductors ile özel satış görüşmelerine girdi. Görüşmelerin ardından Ambarella hisseleri 30 Ekim 2026 tarihinde yüzde 2 ile yüzde 3,6 arasında geriledi."
 date: 2026-10-31T04:13:58.000Z
 category: "borsa"

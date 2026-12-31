@@ -1,5 +1,5 @@
 ---
-title: "Ham petrol piyasasında seçim sonrası hareketlilik"
+title: "Ham Petrol Piyasasında Seçim Sonrası Hareketlilik"
 description: "ABD seçimlerinin ardından ham petrol fiyatlarında 2020'den bu yana en sert satış dalgası görüldü. Brent petrol, 30 Ekim ile 4 Kasım arasında yüzde 16,6 değer kaybetti."
 date: 2026-11-11T22:00:53.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "35"
   - etiket: "Ekim navlun ortalaması"
     deger: "36,60 dolar"
-tablo: {"baslik":"Ham petrol akışındaki değişim (milyon varil/gün)","sutunlar":["Dönem","Miktar"],"satirlar":[["Eylül 2026","17,1"],["Ekim 2026","16,6"]]}
-grafik: {"baslik":"Ham petrol akışındaki değişim","simge":"sepet","birimEtiket":"milyon varil/gün","birim":1,"satirlar":[{"etiket":"Eylül","metin":"17,1","deger":17.1},{"etiket":"Ekim","metin":"16,6","deger":16.6}]}
+tablo: {"baslik":"Ham Petrol Akışındaki Değişim (Milyon Varil/Gün)","sutunlar":["Dönem","Miktar"],"satirlar":[["Eylül 2026","17,1"],["Ekim 2026","16,6"]]}
+grafik: {"baslik":"Ham Petrol Akışındaki Değişim","simge":"sepet","birimEtiket":"milyon varil/gün","birim":1,"satirlar":[{"etiket":"Eylül","metin":"17,1","deger":17.1},{"etiket":"Ekim","metin":"16,6","deger":16.6}]}
 why_matters: "Savaş risk priminin fiyatlardan çıkması ve ABD seçim sonuçlarının piyasa algısını değiştirmesi, petrol fiyatlarında kısa vadeli hareketliliği artırıyor."
 key_points:
   - "Brent petrol 30 Ekim-4 Kasım arası yüzde 16,6 değer kaybetti."

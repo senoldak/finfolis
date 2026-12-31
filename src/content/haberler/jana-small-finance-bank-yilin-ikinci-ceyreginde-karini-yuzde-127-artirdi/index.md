@@ -1,5 +1,5 @@
 ---
-title: "Jana Small Finance Bank yılın ikinci çeyreğinde kârını yüzde 127 artırdı"
+title: "Jana Small Finance Bank Yılın İkinci Çeyreğinde Kârını Yüzde 127 Artırdı"
 description: "Jana Small Finance Bank, yılın ikinci çeyreğinde net kârını yüzde 127 artırarak 1,7 milyar rupiye çıkardı. Banka, bu gelişmenin ardından yıllık büyüme beklentisini yukarı yönlü revize etti."
 date: 2026-10-23T16:00:28.000Z
 category: "piyasalar"

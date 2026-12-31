@@ -1,5 +1,5 @@
 ---
-title: "Nvidia Megaspeed soruşturması kapsamında mahkeme celbi aldı"
+title: "Nvidia Megaspeed Soruşturması Kapsamında Mahkeme Celbi Aldı"
 description: "Nvidia, Megaspeed ile ilişkisi nedeniyle ABD'de büyük jüri tarafından sorgulanırken Tayvan'daki bir müşterisi aracılığıyla ihracat kurallarını ihlal etmiş olabileceği uyarısında bulundu."
 date: 2026-12-10T10:35:51.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Nscale şirketinin veri merkezi projesi için gerekli finansmanı kapatmayı beklediği ilk çeyrek dönemi başlıyor."
-tablo: {"baslik":"Şirket finansal verileri ve proje durumları","sutunlar":["Şirket / Olay","Tutar","Durum"],"satirlar":[["Megaspeed Çip Sevkiyatı","7,5 milyar dolar","Soruşturma Altında"],["Nscale Veri Merkezi Projesi","45 milyar dolar","Askıya Alındı"],["Nvidia Nscale Yatırımı","1 milyar dolar","Tamamlandı"],["Web Summit Geliri","110 milyon dolar","Rekor Seviye"]]}
+tablo: {"baslik":"Şirket Finansal Verileri ve Proje Durumları","sutunlar":["Şirket / Olay","Tutar","Durum"],"satirlar":[["Megaspeed Çip Sevkiyatı","7,5 milyar dolar","Soruşturma Altında"],["Nscale Veri Merkezi Projesi","45 milyar dolar","Askıya Alındı"],["Nvidia Nscale Yatırımı","1 milyar dolar","Tamamlandı"],["Web Summit Geliri","110 milyon dolar","Rekor Seviye"]]}
 why_matters: "Dünyanın en büyük çip üreticilerinden Nvidia'nın ihracat kısıtlamalarını ihlal ettiği şüphesi ve finansal destek sağladığı projelerin durması, yapay zekâ ekosistemindeki büyümenin sürdürülebilirliği açısından kritik önem taşıyor."
 key_points:
   - "Megaspeed'in 7,5 milyar dolarlık çipi yasa dışı yollarla Çin'e yönlendirdiğinden şüpheleniliyor."

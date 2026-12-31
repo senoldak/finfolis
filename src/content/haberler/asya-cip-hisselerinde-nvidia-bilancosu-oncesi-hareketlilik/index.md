@@ -1,5 +1,5 @@
 ---
-title: "Asya çip hisselerinde Nvidia bilançosu öncesi hareketlilik"
+title: "Asya Çip Hisselerinde Nvidia Bilançosu Öncesi Hareketlilik"
 description: "Asya borsalarında işlem gören çip üreticisi şirketlerin hisseleri, Nvidia'nın üçüncü çeyrek finansal sonuçlarının açıklanması öncesinde değer kaybetti. Bölgesel piyasalardaki genel satış eğilimi de bu dönemde öne çıktı."
 date: 2026-11-16T04:42:07.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Kasım 2026"
   olay: "Nvidia'nın üçüncü çeyrek finansal sonuçlarının açıklanması."
-tablo: {"baslik":"Asya çip üreticilerinde günlük hisse değişimi","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["Advantest","-10,4"],["Lasertec","-10,7"],["Tokyo Electron","-5,7"],["Samsung Electronics","-5,8"],["SK Hynix","-4,2"],["TSMC","-3,8"]]}
+tablo: {"baslik":"Asya Çip Üreticilerinde Günlük Hisse Değişimi","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["Advantest","-10,4"],["Lasertec","-10,7"],["Tokyo Electron","-5,7"],["Samsung Electronics","-5,8"],["SK Hynix","-4,2"],["TSMC","-3,8"]]}
 why_matters: "Nvidia'nın finansal sonuçları, yapay zekâ sektöründeki harcama trendlerinin devam edip etmediğini göstermesi açısından piyasalar tarafından izleniyor."
 key_points:
   - "Asya çip hisseleri, Nvidia'nın üçüncü çeyrek sonuçları öncesinde değer kaybetti."

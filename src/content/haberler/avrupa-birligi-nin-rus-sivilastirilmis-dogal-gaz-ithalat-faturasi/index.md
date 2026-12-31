@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği'nin Rus sıvılaştırılmış doğal gaz ithalat faturası"
+title: "Avrupa Birliği'nin Rus Sıvılaştırılmış Doğal Gaz İthalat Faturası"
 description: "Avrupa Birliği, Rusya'dan sıvılaştırılmış doğal gaz ithalatına yönelik tam yasaktan bir ay önce 11,2 milyar dolar ödedi. Ocak-kasım dönemini kapsayan bu tutar, önceki yılın tamamını geride bıraktı."
 date: 2026-12-02T10:25:00.000Z
 category: "piyasalar"

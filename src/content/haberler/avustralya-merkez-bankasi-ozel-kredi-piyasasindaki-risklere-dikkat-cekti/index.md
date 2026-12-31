@@ -1,5 +1,5 @@
 ---
-title: "Avustralya Merkez Bankası özel kredi piyasasındaki risklere dikkat çekti"
+title: "Avustralya Merkez Bankası Özel Kredi Piyasasındaki Risklere Dikkat Çekti"
 description: "Avustralya Merkez Bankası, bankacılık sistemi dışındaki özel kredi piyasasının büyümesinin ekonomide riskleri artırabileceği konusunda uyardı. Haziran ve Temmuz 2026 döneminde elde edilen belgeler, merkez bankasının sektördeki belirsizliklere ve varlık kalitesine dair endişelerini ortaya koydu."
 date: 2026-12-05T18:00:00.000Z
 category: "ekonomi"

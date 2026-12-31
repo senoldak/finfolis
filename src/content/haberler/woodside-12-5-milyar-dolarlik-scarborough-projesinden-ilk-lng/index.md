@@ -1,5 +1,5 @@
 ---
-title: "Woodside, 12,5 milyar dolarlık Scarborough projesinden ilk LNG sevkiyatını yaptı"
+title: "Woodside, 12,5 Milyar Dolarlık Scarborough Projesinden İlk LNG Sevkiyatını Yaptı"
 description: "Avustralyalı enerji şirketi Woodside, Batı Avustralya'daki Scarborough projesinden ilk sıvılaştırılmış doğal gaz (LNG) sevkiyatını Japonya'ya gerçekleştirdi. 12,5 milyar dolar değerindeki tesis, yıllık 8 milyon ton kapasiteye sahip."
 date: 2026-12-23T07:35:00.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "QatarEnergy'nin LNG ihracatındaki mücbir sebep halinin devam etmesi bekleniyor."
-tablo: {"baslik":"Scarborough projesi ortaklık yapısı","sutunlar":["Ortak","Pay Oranı"],"satirlar":[["Woodside","Yüzde 74,9"],["JERA","Yüzde 10"],["LNG Japan","Yüzde 10"]]}
-grafik: {"baslik":"Scarborough projesi ortaklık payları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Woodside","metin":"74,9","deger":74.9},{"etiket":"JERA","metin":"10","deger":10},{"etiket":"LNG Japan","metin":"10","deger":10}]}
+tablo: {"baslik":"Scarborough Projesi Ortaklık Yapısı","sutunlar":["Ortak","Pay Oranı"],"satirlar":[["Woodside","Yüzde 74,9"],["JERA","Yüzde 10"],["LNG Japan","Yüzde 10"]]}
+grafik: {"baslik":"Scarborough Projesi Ortaklık Payları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Woodside","metin":"74,9","deger":74.9},{"etiket":"JERA","metin":"10","deger":10},{"etiket":"LNG Japan","metin":"10","deger":10}]}
 why_matters: "Asya pazarında enerji arzı kesintileri yaşanırken, yeni bir LNG kaynağının devreye girmesi küresel enerji piyasası dengeleri açısından önem taşıyor."
 key_points:
   - "Scarborough projesinin toplam yatırım bedeli 12,5 milyar dolar olarak açıklandı."

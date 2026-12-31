@@ -1,5 +1,5 @@
 ---
-title: "Moonpig hisseleri deneyim birimindeki satış düşüşü uyarısıyla değer kaybetti"
+title: "Moonpig Hisseleri Deneyim Birimindeki Satış Düşüşü Uyarısıyla Değer Kaybetti"
 description: "Tebrik kartı grubu Moonpig, deneyim odaklı iş kolundaki satışların beklentilerin altında kalması nedeniyle borsada değer kaybı yaşadı. Şirket, 31 Ekim 2026 tarihinde sona eren ilk altı aylık dönemde kârını yüzde 14,4 artırarak 30,5 milyon sterline çıkardı."
 date: 2026-12-08T08:56:40.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 18"
   - etiket: "Sipariş değeri artışı"
     deger: "yüzde 6"
-tablo: {"baslik":"İş kolları ilk yarı satış değişimi","sutunlar":["İş Kolu","Değişim"],"satirlar":[["Tebrik kartı","+yüzde 6,1"],["Deneyim","-yüzde 7,3"]]}
+tablo: {"baslik":"İş Kolları İlk Yarı Satış Değişimi","sutunlar":["İş Kolu","Değişim"],"satirlar":[["Tebrik kartı","+yüzde 6,1"],["Deneyim","-yüzde 7,3"]]}
 why_matters: "Şirketin deneyim birimindeki satış düşüşü, tüketicilerin harcama alışkanlıklarındaki değişim ve piyasadaki rekabetçi ortamın finansal sonuçlar üzerindeki etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Vergi öncesi kâr yüzde 14,4 artışla 30,5 milyon sterline ulaştı."
@@ -27,15 +27,15 @@ coverAlt: "Vergi öncesi kâr artışı %14,4"
 coverSitede: false
 ---
 
-### Finansal performans ve ilk yarı sonuçları
+### Finansal Performans ve İlk Yarı Sonuçları
 
 Moonpig, 31 Ekim 2026 tarihinde sona eren mali yılının ilk altı aylık dönemine ilişkin finansal sonuçlarını paylaştı. Şirket, bu dönemde vergi öncesi kârını yüzde 14,4 artırarak 30,5 milyon sterline yükseltti. Aynı dönemde grubun toplam satışları yüzde 4,4 arttı.
 
-### Deneyim biriminde satış düşüşü
+### Deneyim Biriminde Satış Düşüşü
 
 Şirket hisseleri, deneyim odaklı iş kolundaki satışların beklentilerin altında kalmasıyla 8 Aralık'ta borsada değer kaybetti. Gün içinde hisseler yüzde 18 değer kaybetti. Şirket yönetimi, deneyim birimindeki satışların geçen yıla göre daha düşük seyretmesini, piyasadaki düşük talep ve artan promosyon faaliyetlerine bağladı. Verilere göre, şirketin deneyim bölümündeki satışlar yüzde 7,3 düştü.
 
-### Temel faaliyetlerde büyüme ve stratejik adımlar
+### Temel Faaliyetlerde Büyüme ve Stratejik Adımlar
 
 Grubun ana faaliyet alanı olan tebrik kartı işinde ise büyüme eğilimi devam etti. Moonpig kart işinde gelirler ilk yarıda yüzde 6,1 arttı. Şirket, Moonpig ve Greetz markalarının toplamında sipariş değerlerinin yüzde 6 yükseldiğini belirtti. Bu artışta müşterilerin daha büyük kartlar, daha yüksek fiyatlı hediyeler ve premium takip edilebilir teslimat seçeneklerini tercih etmesi etkili oldu.
 

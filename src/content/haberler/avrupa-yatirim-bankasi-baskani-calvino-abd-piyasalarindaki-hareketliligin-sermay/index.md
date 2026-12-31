@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Yatırım Bankası Başkanı Calvino ABD piyasalarındaki hareketliliğin sermayeyi Avrupa'ya yönlendirdiğini belirtti"
+title: "Avrupa Yatırım Bankası Başkanı Calvino ABD Piyasalarındaki Hareketliliğin Sermayeyi Avrupa'ya Yönlendirdiğini Belirtti"
 description: "Avrupa Yatırım Bankası Başkanı Nadia Calvino, ABD piyasalarında yaşanan çalkantının yatırımcıları güvenli liman arayışına ittiğini ve bu durumun Avrupa'ya sermaye akışını desteklediğini ifade etti. Calvino, bu eğilimin devam etmesini beklediğini kaydetti."
 date: 2026-11-09T22:10:13.000Z
 category: "piyasalar"

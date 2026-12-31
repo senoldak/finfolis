@@ -1,5 +1,5 @@
 ---
-title: "Alüminyum fiyatları arz artışı beklentisiyle 18 ayın en düşük seviyesine indi"
+title: "Alüminyum Fiyatları Arz Artışı Beklentisiyle 18 Ayın En Düşük Seviyesine İndi"
 description: "Alüminyum fiyatları, piyasadaki arz sıkıntısının sona ereceği beklentisiyle ton başına 2.511 dolara geriledi. Bu seviye, Haziran 2025'ten bu yana görülen en düşük fiyat."
 date: 2026-12-30T18:45:51.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "Yüzde 15"
   - etiket: "Bakır fiyatı"
     deger: "12.021 dolar"
-tablo: {"baslik":"Baz metallerde fiyat değişimi","sutunlar":["Metal","Değişim"],"satirlar":[["Alüminyum","-%1,5"],["Bakır","+%1"]]}
+tablo: {"baslik":"Baz Metallerde Fiyat Değişimi","sutunlar":["Metal","Değişim"],"satirlar":[["Alüminyum","-%1,5"],["Bakır","+%1"]]}
 why_matters: "Alüminyumdaki arz fazlası beklentisi, endüstriyel metallerdeki fiyatlama dinamiklerinin değiştiğini ve küresel tedarik zincirindeki sıkışıklığın hafiflediğini göstermesi açısından önem taşıyor."
 key_points:
   - "Alüminyum fiyatları 18 ayın en düşük seviyesi olan 2.511 dolara geriledi."

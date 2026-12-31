@@ -1,5 +1,5 @@
 ---
-title: "Unilever McCormick ile 44,8 milyar dolarlık anlaşma imzaladı"
+title: "Unilever McCormick ile 44,8 Milyar Dolarlık Anlaşma İmzaladı"
 description: "Şirket gıda işinden büyük ölçüde ayrılırken güzellik ve kişisel bakım ürünlerine odaklanıyor. Anlaşmanın 2027'nin ortasında tamamlanması öngörülüyor."
 date: 2026-12-17T19:32:26.000Z
 category: "ekonomi"

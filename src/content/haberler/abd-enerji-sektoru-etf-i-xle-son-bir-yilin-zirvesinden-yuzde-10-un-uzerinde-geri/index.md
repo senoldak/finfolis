@@ -1,5 +1,5 @@
 ---
-title: "ABD enerji sektörü ETF'i (XLE) son bir yılın zirvesinden yüzde 10'un üzerinde geriledi"
+title: "ABD Enerji Sektörü ETF'i (XLE) Son Bir Yılın Zirvesinden Yüzde 10'un Üzerinde Geriledi"
 description: "ABD enerji sektörü ETF'i (XLE), son 12 ayın en yüksek kapanışı olan $70,02 seviyesinin yüzde 12 altında; son kapanış $61,63."
 date: 2026-11-04T21:00:00.000Z
 category: "borsa"

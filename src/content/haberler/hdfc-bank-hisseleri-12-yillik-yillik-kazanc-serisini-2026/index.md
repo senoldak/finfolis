@@ -1,5 +1,5 @@
 ---
-title: "HDFC Bank hisseleri 12 yıllık yıllık kazanç serisini 2026'da sonlandırıyor"
+title: "HDFC Bank Hisseleri 12 Yıllık Yıllık Kazanç Serisini 2026'da Sonlandırıyor"
 description: "Hindistan'ın en büyük özel sektör bankası olan HDFC Bank, yıl genelinde yüzde 13,5 değer kaybetti. Kasım ayındaki yüzde 26'lık toparlanmaya rağmen hisseler, 12 yıllık yükseliş serisini bitirme yolunda ilerliyor."
 date: 2026-12-28T09:47:25.000Z
 category: "piyasalar"

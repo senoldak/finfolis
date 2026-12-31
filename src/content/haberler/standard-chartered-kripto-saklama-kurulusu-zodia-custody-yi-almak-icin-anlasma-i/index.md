@@ -1,5 +1,5 @@
 ---
-title: "Standard Chartered kripto saklama kuruluşu Zodia Custody'yi almak için anlaşma imzaladı"
+title: "Standard Chartered Kripto Saklama Kuruluşu Zodia Custody'yi Almak İçin Anlaşma İmzaladı"
 description: "İngiliz bankası Standard Chartered, dijital varlık saklama kuruluşu Zodia Custody'yi satın almak üzere anlaşma imzaladı. Anlaşmayla birlikte Zodia Custody'nin hizmetleri Standard Chartered'ın bünyesine entegre edilecek."
 date: 2026-10-21T17:28:34.000Z
 category: "kripto"

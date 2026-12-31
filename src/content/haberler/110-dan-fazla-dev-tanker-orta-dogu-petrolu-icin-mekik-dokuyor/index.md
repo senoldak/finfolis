@@ -1,5 +1,5 @@
 ---
-title: "110'dan fazla dev tanker Orta Doğu petrolü için mekik dokuyor"
+title: "110'dan Fazla Dev Tanker Orta Doğu Petrolü İçin Mekik Dokuyor"
 description: "Orta Doğu'daki çatışmaların deniz taşımacılığı üzerindeki etkileri devam ederken, bölgedeki petrol sevkiyatı için kullanılan tankerlerin operasyonel süreçlerinde değişiklikler gözleniyor. Son üç ayda yaklaşık 110 adet dev ham petrol tankeri (VLCC), Hürmüz Boğazı üzerinden mekik seferleri gerçekleştirdi."
 date: 2026-12-15T11:00:59.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Her Cuma"
   olay: "Clarksons Research tarafından Shipping Intelligence Network üzerinden haftalık piyasa gelişmeleri raporu yayınlanıyor."
-grafik: {"baslik":"Orta Doğu enerji akışlarının çatışma öncesine oranı","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Ham petrol ihracatı","metin":"90","deger":90},{"etiket":"Petrol ürünleri","metin":"60","deger":60},{"etiket":"LPG ve LNG","metin":"50","deger":50}]}
+grafik: {"baslik":"Orta Doğu Enerji Akışlarının Çatışma Öncesine Oranı","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Ham petrol ihracatı","metin":"90","deger":90},{"etiket":"Petrol ürünleri","metin":"60","deger":60},{"etiket":"LPG ve LNG","metin":"50","deger":50}]}
 why_matters: "Orta Doğu'daki çatışmaların deniz yoluyla enerji sevkiyatını zorlaştırması, küresel petrol akışının lojistik maliyetlerini ve rotalarını doğrudan etkiliyor."
 key_points:
   - "Çatışmaların başından bu yana 189 gemi saldırıya uğradı veya hasar gördü."

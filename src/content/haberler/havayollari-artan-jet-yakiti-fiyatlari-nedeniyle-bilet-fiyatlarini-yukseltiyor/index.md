@@ -1,5 +1,5 @@
 ---
-title: "Havayolları artan jet yakıtı fiyatları nedeniyle bilet fiyatlarını yükseltiyor"
+title: "Havayolları Artan Jet Yakıtı Fiyatları Nedeniyle Bilet Fiyatlarını Yükseltiyor"
 description: "Artan jet yakıtı fiyatları havayollarını bilet fiyatlarını artırmaya yöneltti. Uçak biletleri yıllık bazda yüzde 22,4 oranında zamlandı."
 date: 2026-10-27T18:11:13.000Z
 category: "ekonomi"

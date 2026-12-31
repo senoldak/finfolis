@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda günün öne çıkan gelişmeleri · 21 Aralık, öğle"
+title: "Küresel Piyasalarda Günün Öne Çıkan Gelişmeleri · 21 Aralık, Öğle"
 description: "Küresel piyasalarda çip ihracat kontrolü, emtia fiyatlarındaki hareketlilik ve kripto varlık hamleleri takip ediliyor. ABD Senatosu yeni bir tasarıyı onaylarken, çeşitli ülkelerden ekonomik veriler ve düzenlemeler duyuruldu."
 date: 2026-12-21T13:28:07.000Z
 category: "piyasalar"

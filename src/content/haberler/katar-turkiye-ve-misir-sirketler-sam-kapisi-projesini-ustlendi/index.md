@@ -1,5 +1,5 @@
 ---
-title: "Katar, Türkiye ve Mısır'dan şirketler Şam Kapısı projesini üstlendi"
+title: "Katar, Türkiye ve Mısır'dan Şirketler Şam Kapısı Projesini Üstlendi"
 description: "Katar, Türkiye ve Mısır'dan şirketlerin oluşturduğu konsorsiyum, Suriye'de 26 milyar dolar değerindeki Şam Kapısı projesini 10 yıl içinde inşa edecek."
 date: 2026-12-26T09:57:17.000Z
 category: "ekonomi"

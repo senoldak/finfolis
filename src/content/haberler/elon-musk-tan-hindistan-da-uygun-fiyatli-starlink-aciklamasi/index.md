@@ -1,5 +1,5 @@
 ---
-title: "Elon Musk'tan Hindistan'da uygun fiyatlı Starlink açıklaması"
+title: "Elon Musk'tan Hindistan'da Uygun Fiyatlı Starlink Açıklaması"
 description: "Elon Musk, Starlink'in uydu internet hizmetini Hindistan'da uygun fiyatla sunacağını belirtti. Şirket, bu açıklamayı Jio Platforms'un halka arzı öncesinde yaptı."
 date: 2026-10-11T08:05:00.000Z
 category: "ekonomi"

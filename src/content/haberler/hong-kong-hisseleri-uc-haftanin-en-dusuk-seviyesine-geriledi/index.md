@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong hisseleri üç haftanın en düşük seviyesine geriledi"
+title: "Hong Kong Hisseleri Üç Haftanın En Düşük Seviyesine Geriledi"
 description: "Hang Seng Endeksi 15 Aralık 2026 tarihinde yüzde 1,2 düşüş kaydetti. Çin ekonomisindeki zayıf seyir ve yapay zekâ altyapısına yönelik endişeler piyasaları etkiledi."
 date: 2026-12-15T03:30:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Dolar 22 ayın zirvesine yakın seyrediyor"
+title: "Dolar 22 Ayın Zirvesine Yakın Seyrediyor"
 description: "ABD doları, 2026 yılını son on yılın en güçlü performansıyla kapatmaya hazırlanıyor. Yatırımcılar, ABD Merkez Bankası'nın (Fed) son toplantı tutanaklarını beklerken para birimi 22 ayın en yüksek seviyesine yakın işlem görüyor."
 date: 2026-12-30T11:00:23.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Fed'in bir sonraki politika toplantısı"
-tablo: {"baslik":"Başlıca para birimlerinin 2026 yılındaki tahmini değer değişimi","sutunlar":["Para Birimi","Yıllık Değişim (Yüzde)"],"satirlar":[["Euro","-9,5"],["Yeni Zelanda Doları","-6,5"],["Sterlin","-5"],["Yen","-4"]]}
+tablo: {"baslik":"Başlıca Para Birimlerinin 2026 Yılındaki Tahmini Değer Değişimi","sutunlar":["Para Birimi","Yıllık Değişim (Yüzde)"],"satirlar":[["Euro","-9,5"],["Yeni Zelanda Doları","-6,5"],["Sterlin","-5"],["Yen","-4"]]}
 why_matters: "ABD Merkez Bankası'nın faiz politikaları ve tahvil getirilerindeki değişimler, doların küresel piyasalardaki değerini ve diğer para birimlerinin performansını etkiliyor."
 key_points:
   - "Dolar endeksi 106 seviyesinde, yıllık yüzde 9'a yakın artış rotasında."

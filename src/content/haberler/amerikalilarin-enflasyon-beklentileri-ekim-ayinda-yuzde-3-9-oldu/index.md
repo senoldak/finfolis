@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların enflasyon beklentileri ekim ayında yüzde 3,9 oldu"
+title: "Amerikalıların Enflasyon Beklentileri Ekim Ayında Yüzde 3,9 Oldu"
 description: "New York Fed'in Tüketici Beklentileri Anketi'ne göre Amerikalıların gelecek bir yıla ilişkin medyan enflasyon beklentisi ekim 2026'da yüzde 3,9 seviyesinde sabit kaldı. Beklentiler eylül ayı ile aynı düzeyde seyrederken 2023'ün en yüksek seviyelerinde kalmaya devam etti."
 date: 2026-11-09T18:16:00.000Z
 category: "piyasalar"

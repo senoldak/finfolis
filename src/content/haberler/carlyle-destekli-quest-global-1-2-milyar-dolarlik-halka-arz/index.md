@@ -1,5 +1,5 @@
 ---
-title: "Carlyle destekli Quest Global 1,2 milyar dolarlık halka arz için başvurdu"
+title: "Carlyle Destekli Quest Global 1,2 Milyar Dolarlık Halka Arz İçin Başvurdu"
 description: "Mühendislik hizmetleri şirketi Quest Global, 1,2 milyar dolar büyüklüğünde halka arz gerçekleştirmek için piyasa düzenleyicisine başvuru yaptı. Şirket, bu adımla borçlarını ödemeyi ve yeni satın almalar yapmayı hedefliyor."
 date: 2026-12-24T18:44:27.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "21,58 milyar dolar"
   - etiket: "Çalışan sayısı"
     deger: "23.000+"
-tablo: {"baslik":"Halka arzın bileşenleri","sutunlar":["Bileşen","Tutar (Milyar Rupi)"],"satirlar":[["Yeni hisse ihracı","48,00"],["Mevcut hisse satışı","59,66"],["Toplam hedef","107,66"]]}
+tablo: {"baslik":"Halka Arzın Bileşenleri","sutunlar":["Bileşen","Tutar (Milyar Rupi)"],"satirlar":[["Yeni hisse ihracı","48,00"],["Mevcut hisse satışı","59,66"],["Toplam hedef","107,66"]]}
 why_matters: "Hindistan piyasasında halka arzların üst üste üçüncü yıl rekor kırması, sermaye piyasalarına olan ilginin devam ettiğini gösteriyor. Quest Global'in başvurusu, bu hareketli dönemin önemli bir parçası olarak öne çıkıyor."
 key_points:
   - "Quest Global, 1,2 milyar dolar (107,66 milyar rupi) büyüklüğünde halka arz için başvurdu."

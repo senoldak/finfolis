@@ -1,5 +1,5 @@
 ---
-title: "Afrika biyolojik çeşitliliğini ekonomik güce dönüştürmeyi hedefliyor"
+title: "Afrika Biyolojik Çeşitliliğini Ekonomik Güce Dönüştürmeyi Hedefliyor"
 description: "Afrika ülkeleri, biyolojik çeşitliliği yeşil sanayi ve istihdam için bir ekonomik büyüme motoruna dönüştürmeyi planlıyor. Kıtanın film ve görsel-işitsel sektörü ise yıllık tahmini 5 milyar dolar gelir üretiyor."
 date: 2026-12-17T11:14:40.000Z
 category: "ekonomi"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "5 milyar dolar"
   - etiket: "Potansiyel pazar değeri"
     deger: "20 milyar dolar"
-tablo: {"baslik":"Afrika film ve görsel-işitsel sektörü verileri","sutunlar":["Kategori","Değer (Dolar)"],"satirlar":[["Yıllık mevcut gelir","5 milyar"],["Potansiyel pazar değeri","20 milyar"]]}
+tablo: {"baslik":"Afrika Film ve Görsel-İşitsel Sektörü Verileri","sutunlar":["Kategori","Değer (Dolar)"],"satirlar":[["Yıllık mevcut gelir","5 milyar"],["Potansiyel pazar değeri","20 milyar"]]}
 why_matters: "Afrika'nın doğal kaynaklarını ekonomik değere dönüştürme çabası ve Sudan'daki savaş ekonomisinin yarattığı değişimler, kıtanın ekonomik geleceği açısından kritik bir dönüşümü temsil ediyor."
 key_points:
   - "Afrika film ve görsel-işitsel sektörü yıllık 5 milyar dolar gelir sağlıyor."

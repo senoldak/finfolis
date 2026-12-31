@@ -1,5 +1,5 @@
 ---
-title: "Donald Trump, Nvidia üst yöneticisi Jensen Huang'a af çıkarabileceğini ancak bunun gerekli olmayacağını belirtti"
+title: "Donald Trump, Nvidia Üst Yöneticisi Jensen Huang'a Af Çıkarabileceğini Ancak Bunun Gerekli Olmayacağını Belirtti"
 description: "Amerika Birleşik Devletleri Başkanı Donald Trump, Nvidia kurucusu ve üst yöneticisi Jensen Huang için af seçeneğini açık bıraktığını söyledi. Açıklama, Huang'ın ulusal güvenlik endişeleri ve ihracat kontrolleri nedeniyle Kongre'de sorgulanmasından günler önce geldi."
 date: 2026-11-25T04:14:42.000Z
 category: "borsa"

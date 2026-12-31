@@ -1,5 +1,5 @@
 ---
-title: "Fed faiz oylaması sıklığını azaltmayı planlıyor"
+title: "Fed Faiz Oylaması Sıklığını Azaltmayı Planlıyor"
 description: "Federal Reserve, önümüzdeki iki yıl içinde faiz oylaması sayısını azaltma kararı aldı. Bu durum, tüketicilerin borçlanma maliyetlerinde düşüş beklemek için daha uzun süre bekleyebileceği anlamına geliyor."
 date: 2026-11-02T19:21:15.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Trump'ın Rusya ile dizel anlaşması ABD talebinin iki haftasından azını karşılıyor"
+title: "Trump'ın Rusya ile Dizel Anlaşması ABD Talebinin İki Haftasından Azını Karşılıyor"
 description: "Başkan Donald Trump'ın Rusya ile yaptığı dizel anlaşması küresel piyasaya 4,8 milyon metrik ton sağlayacak. Bu miktar ABD'nin yaklaşık 10 günlük iç talebine denk geliyor."
 date: 2026-10-13T16:53:43.000Z
 category: "piyasalar"

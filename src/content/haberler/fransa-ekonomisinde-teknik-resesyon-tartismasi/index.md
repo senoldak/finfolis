@@ -1,5 +1,5 @@
 ---
-title: "Fransa ekonomisinde teknik resesyon tartışması"
+title: "Fransa Ekonomisinde Teknik Resesyon Tartışması"
 description: "Fransa'da 2026 yılının üçüncü çeyreğinde gayri safi yurt içi hasıla yüzde −0,1 oranında gerçekleşti. Fransa İktisat Derneği İş Çevrimleri Tarihlendirme Komitesi, elde edilen kanıtların bu aşamada bir resesyona işaret etmediğini belirtti."
 date: 2026-11-01T19:30:39.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Uluslararası Denizcilik Örgütü net sıfır çerçevesinin kabulünü erteledi"
+title: "Uluslararası Denizcilik Örgütü Net Sıfır Çerçevesinin Kabulünü Erteledi"
 description: "Uluslararası Denizcilik Örgütü, Net Sıfır Çerçevesi'nin kabulünü en az 2027 yılına erteledi. Karar, Londra'da düzenlenen komite toplantısında oy birliğine varılamaması nedeniyle alındı."
 date: 2026-12-04T22:00:45.000Z
 category: "piyasalar"

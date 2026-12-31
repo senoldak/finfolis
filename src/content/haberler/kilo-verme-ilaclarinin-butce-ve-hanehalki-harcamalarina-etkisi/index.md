@@ -1,5 +1,5 @@
 ---
-title: "Kilo verme ilaçlarının bütçe ve hanehalkı harcamalarına etkisi"
+title: "Kilo Verme İlaçlarının Bütçe ve Hanehalkı Harcamalarına Etkisi"
 description: "Oxford Economics, GLP-1 grubu kilo verme ilaçlarının 2034 yılına kadar federal bütçe açığına 18 milyar dolar ekleyebileceğini öngörüyor. Araştırmalar, bu ilaçları kullanan hanelerin gıda harcamalarının yıllık 500 dolar azalacağını öngörüyor."
 date: 2026-11-26T12:18:36.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "GLP-1 kullanıcı sayısının 40 milyona ulaşması ve giyim harcamalarında 8 milyar dolarlık artış beklentisi."
-grafik: {"baslik":"GLP-1 ilaçlarının bütçe ve harcama tahminleri","simge":"sepet","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"2034 bütçe açığı etkisi","metin":"18","deger":18},{"etiket":"2026-2034 kümülatif maliyet","metin":"107","deger":107},{"etiket":"2027 giyim harcaması artışı","metin":"8","deger":8}]}
+grafik: {"baslik":"GLP-1 İlaçlarının Bütçe ve Harcama Tahminleri","simge":"sepet","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"2034 bütçe açığı etkisi","metin":"18","deger":18},{"etiket":"2026-2034 kümülatif maliyet","metin":"107","deger":107},{"etiket":"2027 giyim harcaması artışı","metin":"8","deger":8}]}
 why_matters: "GLP-1 grubu ilaçların yaygınlaşması, hem federal bütçe dengeleri hem de hanehalkı tüketim alışkanlıkları üzerinde kayda değer ekonomik değişimler yaratıyor."
 key_points:
   - "2034 yılına kadar bütçe açığına 18 milyar dolar eklenmesi öngörülüyor."

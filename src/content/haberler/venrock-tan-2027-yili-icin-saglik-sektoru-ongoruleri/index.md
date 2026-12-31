@@ -1,5 +1,5 @@
 ---
-title: "Venrock'tan 2027 yılı için sağlık sektörü öngörüleri"
+title: "Venrock'tan 2027 Yılı İçin Sağlık Sektörü Öngörüleri"
 description: "Venrock ortakları, 2027 yılında sağlık sektöründe yapay zekâ kullanımı ve ilaç maliyetleri gibi alanlarda beklenen değişimleri paylaştı. Uzmanlar, sektördeki idari ve operasyonel süreçlerin yeni teknolojilerle şekilleneceğini öngörüyor."
 date: 2026-12-04T13:30:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Eyaletlerin Medicaid topluluk katılımı kurallarını uygulamaya başlaması"
-tablo: {"baslik":"Sağlık sektörüne dair bazı 2027 öngörüleri","sutunlar":["Gösterge","Beklenti"],"satirlar":[["UnitedHealth hissesi","Tüm zamanların en yükseği"],["MA büyümesi","Durgunluk"],["GLP-1 ilaç fiyatı","100 doların altı"]]}
+tablo: {"baslik":"Sağlık Sektörüne Dair Bazı 2027 Öngörüleri","sutunlar":["Gösterge","Beklenti"],"satirlar":[["UnitedHealth hissesi","Tüm zamanların en yükseği"],["MA büyümesi","Durgunluk"],["GLP-1 ilaç fiyatı","100 doların altı"]]}
 why_matters: "Sağlık sektöründeki bu öngörüler, ilaç maliyetleri ve yapay zekâ entegrasyonu gibi konuların önümüzdeki dönemde hastalar ve sağlık kuruluşları için belirleyici olacağını gösteriyor."
 key_points:
   - "UnitedHealth hisseleri 2026 baharından bu yana yüzde 64 değer kazandı."

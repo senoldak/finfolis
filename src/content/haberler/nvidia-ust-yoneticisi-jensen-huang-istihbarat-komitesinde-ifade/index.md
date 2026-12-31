@@ -1,5 +1,5 @@
 ---
-title: "Nvidia üst yöneticisi Jensen Huang istihbarat komitesinde ifade verecek"
+title: "Nvidia Üst Yöneticisi Jensen Huang İstihbarat Komitesinde İfade Verecek"
 description: "Jensen Huang, Washington DC'de gizli bir oturumda soruları yanıtlayacak. Bu duruşma, Huang'ın son bir hafta içinde çıktığı dördüncü hükümet komitesi olacak."
 date: 2026-12-10T11:33:20.000Z
 category: "ekonomi"

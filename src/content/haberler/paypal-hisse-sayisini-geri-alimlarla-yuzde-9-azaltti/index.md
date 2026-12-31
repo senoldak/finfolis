@@ -1,5 +1,5 @@
 ---
-title: "PayPal hisse sayısını geri alımlarla yüzde 9 azalttı"
+title: "PayPal Hisse Sayısını Geri Alımlarla Yüzde 9 Azalttı"
 description: "Ödeme şirketi PayPal, hisse başına kazançları desteklemek amacıyla piyasadaki hisse sayısını dokuz ayda yaklaşık yüzde 9 oranında düşürdü. Şirket, bu dönemde kendi hisselerini geri alarak toplam hisse adedini 837 milyona çekti."
 date: 2026-11-07T13:37:54.000Z
 category: "borsa"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.wIG63kjWDvyKUFJ7.Ez1lHMXlFKM2i+T4gUN2ESsbe8RXyaI7BejlNd5NShgIP9haB256vdEyHej8AUXCGR+OzxROVbBaISmOn041Ckc/FjNpdRmm/Rk6TIg+MPbuFjtmP76QYSUIdXVqKbZIwOf8xZ4OHJgL/cOSEmHa"
-tablo: {"baslik":"PayPal hisse adedi değişimi","sutunlar":["Dönem","Hisse Adedi (Milyon)"],"satirlar":[["2025 sonu","920"],["30 Eylül 2026","837"]]}
+tablo: {"baslik":"PayPal Hisse Adedi Değişimi","sutunlar":["Dönem","Hisse Adedi (Milyon)"],"satirlar":[["2025 sonu","920"],["30 Eylül 2026","837"]]}
 why_matters: "Şirketlerin hisse geri alım programları, dolaşımdaki hisse sayısını azaltarak hisse başına düşen kârın matematiksel olarak artmasına katkı sağlar; bu durum genellikle gelir büyümesinin yavaşladığı dönemlerde kârlılığı desteklemek için kullanılır."
 cover: kapak.png
 coverAlt: "Küresel · PayPal hisse sayısını geri alımlarla yüzde 9 azalttı"

@@ -1,5 +1,5 @@
 ---
-title: "Ubisoft, Tencent ile 448 milyon avroluk yatırım anlaşması imzaladı"
+title: "Ubisoft, Tencent ile 448 Milyon Avroluk Yatırım Anlaşması İmzaladı"
 description: "Assassin's Creed serisinin yapımcısı Ubisoft, finansal performansını iyileştirme çalışmaları kapsamında Tencent'ten 448 milyon avroluk yatırım alacağını duyurdu. 9 Aralık 2026 tarihinde açıklanan anlaşma, şirketin borç vadelerini yönetmesine ve oyun projelerini desteklemesine olanak tanıyacak."
 date: 2026-12-09T18:37:23.000Z
 category: "ekonomi"
@@ -30,10 +30,10 @@ coverSitede: false
 
 Oyun dünyasının önemli isimlerinden Ubisoft, Tencent ile bağlayıcı bir yatırım anlaşmasına imza attı. Şirket, bu finansman kaynağını, Assassin's Creed ve Far Cry gibi popüler oyun serilerini yöneten yan kuruluşu Vantage Studios'un çalışmalarını desteklemek ve genel oyun geliştirme süreçlerini güçlendirmek için kullanmayı planlıyor. Ubisoft yönetimi, bu adımın şirketin likiditesini artıracağını ve yaklaşan borç ödemelerinin karşılanmasına yardımcı olacağını belirtti.
 
-### Finansal performansı güçlendirme hedefi
+### Finansal Performansı Güçlendirme Hedefi
 
 Ubisoft Finans Direktörü Frederick Duguet, yatırımın şirketin finansal performansını iyileştirme ve yeniden yapılandırma sürecine katkı sağlayacağını ifade etti. Duguet, yatırımın tamamlanmasının ardından Ubisoft'un Vantage Studios üzerindeki özel kontrolünü korumaya devam edeceğini ve stüdyonun grup bünyesinde konsolide edilmeye devam edileceğini vurguladı. Şirket, bu sermaye girişiyle birlikte daha esnek bir finansal yapıya kavuşmayı hedefliyor.
 
-### Üç aşamalı yatırım planı
+### Üç Aşamalı Yatırım Planı
 
 Anlaşma üç aşamalı bir yapıdan oluşuyor. İlk aşamada, 175 milyon avro değerinde sermaye artırımı yoluyla Vantage Studios'ta yeni hisseler ihraç edilecek. Bu işlemle Tencent, Vantage Studios'ta yüzde 29,56 oranında pay sahibi olacak; şirketin mevcut durumda ise yüzde 26,32 oranında ekonomik çıkarı bulunuyor. İkinci aşamada, yine 175 milyon avro tutarında dönüştürülebilir tahvil ihracı gerçekleştirilecek; bu tahvillerin tamamen dönüştürülmesi durumunda Tencent'in payı yüzde 32,53'e yükselebilecek. Üçüncü aşamada ise Ubisoft Entertainment, 98 milyon avro tutarında dönüştürülebilir tahvil ihraç edecek. Yatırımın tamamlanması için gerekli düzenleyici inceleme süreçlerinin önümüzdeki aylarda sonuçlanması bekleniyor.

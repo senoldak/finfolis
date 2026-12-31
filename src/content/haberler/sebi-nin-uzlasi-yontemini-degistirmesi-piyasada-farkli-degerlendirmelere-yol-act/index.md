@@ -1,5 +1,5 @@
 ---
-title: "Sebi'nin uzlaşı yöntemini değiştirmesi piyasada farklı değerlendirmelere yol açtı"
+title: "Sebi'nin Uzlaşı Yöntemini Değiştirmesi Piyasada Farklı Değerlendirmelere Yol Açtı"
 description: "Sermaye piyasası kuruluşu Sebi'nin 30 dakikalık hacme ağırlıklı ortalama fiyat yöntemine geri dönmesi aracı kurumlarca olumlu karşılanırken, bazı uzmanlar zamanlama konusunda soru işaretleri dile getirdi. Düzenleyici kurum, kararın ardından bir yıl boyunca piyasayı izleyeceğini bildirdi."
 date: 2026-10-16T17:01:25.000Z
 category: "piyasalar"

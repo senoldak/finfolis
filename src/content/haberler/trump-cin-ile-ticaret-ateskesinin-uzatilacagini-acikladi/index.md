@@ -1,5 +1,5 @@
 ---
-title: "Trump, Çin ile ticaret ateşkesinin uzatılacağını açıkladı"
+title: "Trump, Çin ile Ticaret Ateşkesinin Uzatılacağını Açıkladı"
 description: "ABD Başkanı Donald Trump, Pekin ile yürütülen ticaret ateşkesinin uzatılacağını duyurdu. Mevcut anlaşma 10 Ocak tarihinde sona eriyordu."
 date: 2026-12-10T15:45:00.000Z
 category: "ekonomi"

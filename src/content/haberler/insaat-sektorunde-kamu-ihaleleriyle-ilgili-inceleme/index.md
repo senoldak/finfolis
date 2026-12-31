@@ -1,5 +1,5 @@
 ---
-title: "İnşaat sektöründe kamu ihaleleriyle ilgili inceleme"
+title: "İnşaat Sektöründe Kamu İhaleleriyle İlgili İnceleme"
 description: "Birleşik Krallık rekabet kurumu, 13 inşaat firmasının 1.100'den fazla kamu ihalesinde fiyatları manipüle ettiğine dair henüz kesinleşmemiş bulgulara ulaştı. Kurum, bu durumun okul ve hastane gibi projelerde kamu kaynaklarının zarara uğramasına yol açmış olabileceğini belirtti."
 date: 2026-12-18T13:27:31.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "18 Aralık 2026"
   olay: "Rekabet kurumu, 13 inşaat firmasının kamu ihalelerinde fiyat manipülasyonu yaptığına dair ön bulguları yayımladı."
-tablo: {"baslik":"İnşaat kartelinden etkilendiği belirtilen büyük projeler","sutunlar":["Proje","Tutar"],"satirlar":[["St Mary's Hastanesi","2,9 milyon sterlin"],["Bedfordshire konutları","3,5 milyon sterlin"]]}
+tablo: {"baslik":"İnşaat Kartelinden Etkilendiği Belirtilen Büyük Projeler","sutunlar":["Proje","Tutar"],"satirlar":[["St Mary's Hastanesi","2,9 milyon sterlin"],["Bedfordshire konutları","3,5 milyon sterlin"]]}
 why_matters: "Kurum, bu tür yasa dışı faaliyetlerin vergi gelirlerinin şirketlere haksız aktarılmasına ve kamu hizmetlerinin kalitesinin düşmesine yol açabileceğini belirtiyor."
 key_points:
   - "13 inşaat firması 1.100'den fazla kamu ihalesinde fiyat manipülasyonu yapmakla suçlanıyor."

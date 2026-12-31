@@ -1,5 +1,5 @@
 ---
-title: "Nvidia yönetim kurulu Jensen Huang'ın geri dönmeyeceğini açıkladı"
+title: "Nvidia Yönetim Kurulu Jensen Huang'ın Geri Dönmeyeceğini Açıkladı"
 description: "Nvidia'nın geçici üst yöneticisi Colette Kress, kurucu ortak Jensen Huang'ın ayrılığının ardından ilk bilançoda yatırımcılara güven vermeye çalıştı. Yeni yönetim kurulu başkanı Harvey Jones ise Huang'ın yeniden göreve getirilmeyeceğini belirtti."
 date: 2026-11-18T05:22:04.000Z
 category: "ekonomi"

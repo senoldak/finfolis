@@ -1,5 +1,5 @@
 ---
-title: "Danfoss Alfagomma'yı satın aldı"
+title: "Danfoss Alfagomma'yı Satın Aldı"
 description: "Danimarkalı endüstri grubu Danfoss, İtalyan hortum ve bağlantı parçaları üreticisi Alfagomma'yı bünyesine kattı. Satın almanın ardından 10.000'den fazla çalışanı olan yeni bir iş birimi kurulacak."
 date: 2026-12-07T11:13:55.000Z
 category: "ekonomi"

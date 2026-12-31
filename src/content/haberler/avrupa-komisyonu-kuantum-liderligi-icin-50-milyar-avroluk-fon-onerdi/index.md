@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Komisyonu kuantum liderliği için 50 milyar avroluk fon önerdi"
+title: "Avrupa Komisyonu Kuantum Liderliği İçin 50 Milyar Avroluk Fon Önerdi"
 description: "Avrupa Komisyonu, bölgenin kuantum teknolojilerindeki sanayi kapasitesini artırmak amacıyla 50 milyar avro büyüklüğünde bir teknoloji fonu teklif etti. Taslak Kuantum Yasası ile AB şirketlerine kamu alımlarında öncelik tanınması hedefleniyor."
 date: 2026-11-28T09:04:57.000Z
 category: "borsa"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.is7HBqyuqicio+aX.NcI5EaPI/nCddNiI+P5J1KVv70d9BZMhkMBepkOE3qszQOg2/gxe1qdi85BNE3KYMsyyFm6vzCKgKyD0Krr0ptHikdQJR8GzSPpFgGg9Pp2EnMtBcJ7vyDDAGPFETtl8ADT58HkiYYxz9ntabKMptQkZ3v/5v2mt"
-tablo: {"baslik":"Kuantum teknolojileri yatırımları karşılaştırması","sutunlar":["Bölge","Özel Yatırım (Milyar Avro)","Kamu Yatırımı (Milyar Avro)"],"satirlar":[["Avrupa","1,1","8,6"],["ABD","7","5,3"],["Çin","Belirtilmemiş","13,6"]]}
+tablo: {"baslik":"Kuantum Teknolojileri Yatırımları Karşılaştırması","sutunlar":["Bölge","Özel Yatırım (Milyar Avro)","Kamu Yatırımı (Milyar Avro)"],"satirlar":[["Avrupa","1,1","8,6"],["ABD","7","5,3"],["Çin","Belirtilmemiş","13,6"]]}
 why_matters: "Avrupa'nın teknoloji alanındaki dışa bağımlılığını azaltmayı ve kuantum araştırmalarını ticarileştirerek küresel rekabette konumunu güçlendirmeyi amaçlıyor."
 cover: kapak.png
 coverAlt: "Küresel · Avrupa Komisyonu kuantum liderliği için 50 milyar avroluk fon önerdi"

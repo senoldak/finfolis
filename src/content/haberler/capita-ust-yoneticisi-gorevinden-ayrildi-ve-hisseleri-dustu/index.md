@@ -1,5 +1,5 @@
 ---
-title: "Capita üst yöneticisi görevinden ayrıldı ve hisseleri düştü"
+title: "Capita Üst Yöneticisi Görevinden Ayrıldı ve Hisseleri Düştü"
 description: "Emekli memur maaşı ödemelerindeki aksaklıkların ardından Capita üst yöneticisi görevinden ayrıldı ve şirketin hisseleri yüzde 67 geriledi."
 date: 2026-11-23T10:01:00.000Z
 category: "ekonomi"

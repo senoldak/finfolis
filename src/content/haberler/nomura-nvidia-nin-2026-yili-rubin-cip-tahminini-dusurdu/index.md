@@ -1,5 +1,5 @@
 ---
-title: "Nomura, Nvidia'nın 2026 yılı Rubin çip tahminini düşürdü"
+title: "Nomura, Nvidia'nın 2026 Yılı Rubin Çip Tahminini Düşürdü"
 description: "Nomura, bileşen darboğazları nedeniyle Nvidia'nın 2026 yılı Rubin çip tahminini yüzde 19 düşürdü. Kuruluş, SpaceX talebi sayesinde 2027 görünümünü ise yükseltti."
 date: 2026-11-29T01:50:54.000Z
 category: "borsa"

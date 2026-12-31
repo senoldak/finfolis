@@ -1,5 +1,5 @@
 ---
-title: "Avustralya konut piyasası 500 milyar dolar değer kaybetti"
+title: "Avustralya Konut Piyasası 500 Milyar Dolar Değer Kaybetti"
 description: "Avustralya'da konut piyasasının toplam değeri, Kasım 2026'ya kadar geçen bir yıllık dönemde 500 milyar dolar azaldı. Ülke genelinde konut değerleri aynı dönemde yüzde 5,8 geriledi."
 date: 2026-12-15T13:00:41.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Ekonomistlerin beklentisine göre konut piyasasında durgun koşulların devam etmesi ve fiyatlarda düşüşün sürmesi bekleniyor."
-tablo: {"baslik":"Konut değerlerinde yıllık değişim","sutunlar":["Bölge","Değişim (yüzde)"],"satirlar":[["Avustralya (Genel)","-5,8"],["Sydney","-11,7"],["Darwin","+7,8"]]}
+tablo: {"baslik":"Konut Değerlerinde Yıllık Değişim","sutunlar":["Bölge","Değişim (yüzde)"],"satirlar":[["Avustralya (Genel)","-5,8"],["Sydney","-11,7"],["Darwin","+7,8"]]}
 why_matters: "Konut piyasası, Avustralya'daki hanehalkı servetinin yüzde 55,8'ini oluşturduğu için bu değer kaybı, tüketici harcamalarını ve genel ekonomik büyümeyi etkileme potansiyeli taşıyor."
 key_points:
   - "Konut piyasasının toplam değeri 12,2 trilyon dolardan 11,7 trilyon dolara geriledi."

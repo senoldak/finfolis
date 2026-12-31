@@ -11,7 +11,7 @@ dizi:
   sira: 4
   toplam: 6
 uretim: yazi-isleri
-title: "Bireysel kredilerde takipteki alacak oranındaki artış hızlandı"
+title: "Bireysel Kredilerde Takipteki Alacak Oranındaki Artış Hızlandı"
 description: "TCMB'nin Kasım 2026 Finansal İstikrar Raporu'na göre bireysel kredilerde geri ödemesi uzun süre geciken borçların payı 2025 yıl sonundan bu yana 1,5 puan artarak %5,5'e çıktı. Oran ihtiyaç kredisi ile kredi kartında daha yüksek."
 category: "ekonomi"
 why_matters: "Oran, hanelerin kredi ve kart borcunun ne kadarının uzun süredir ödenmediğini gösteriyor. Hangi kredi türünde ve ne zaman arttığı, tek bir ortalamanın gizlediği farkları ortaya çıkarıyor."
@@ -30,7 +30,7 @@ Bireysel kredilerdeki yükseliş bütün kredi türlerine eşit dağılmıyor. O
 ![Çubuk grafik: Bireysel kredilerde takipteki alacak oranı ortalamasının üzerinde, ticaride altında: Ortalamaya uzaklık: Bireysel (üzerinde): 2,3, Ticari (altında): 0,7.](./graf-1.svg)
 *Takipteki alacak oranının kendi uzun dönem ortalamasına uzaklığı, Kasım 2026, puan. Kaynak: TCMB.*
 
-## Artışın büyük bölümü mayıstan sonra geldi
+## Artışın Büyük Bölümü Mayıstan Sonra Geldi
 
 TCMB'nin altı ayda bir çıkan raporlarından Mayıs 2025 tarihli olanında bireysel kredilerdeki takipteki alacak oranı %3,7, Mayıs 2026 tarihli olanında %4,3'tü. Bir yıl boyunca küçük adımlarla yükselen seri, sonraki raporda daha büyük bir adım attı.
 
@@ -41,7 +41,7 @@ Hesabımıza göre Mayıs 2026 ile Kasım 2026 arasındaki artış 1,2 puan. 202
 
 Bankacılık sektörünün toplam oranı bireysel kredilerdekinden daha sakin ilerledi. Rapora göre bütün krediler birlikte alındığında Mart 2026'da %2,65 olan oran, Eylül 2026'da %3,09 oldu; TCMB bu 0,44 puanlık artışı ılımlı buluyor. Ticari kredilerde oranın uzun dönem ortalaması olan %3,3'ün altında kalması, toplam oranın bireysel kredilerdeki oran kadar yükselmemesiyle uyumlu.
 
-## Ortalamanın üzerine çıkış yeni değil
+## Ortalamanın Üzerine Çıkış Yeni Değil
 
 Kasım 2026 raporu, 2010–2025 dönemini esas alarak bireysel kredilerin uzun dönem ortalamasını %3,2 olarak veriyor. Güncel oran bu düzeyin 2,3 puan üzerinde, hesabımıza göre 1,7 katı. Rapor, oranın ortalama üzerindeki seyrini sürdürdüğünü yazıyor, yani ortalama ilk kez bu rapor döneminde aşılmış değil.
 
@@ -49,7 +49,7 @@ Mayıs 2025 raporu da bireysel oranı kendi tarihsel ortalamasının bir miktar 
 
 Uzun dönem ortalaması bir sınır ya da hedef anlamı taşımıyor. Geçmişteki yüksek ve düşük yılları tek rakamda topladığı için, oranın alışılmış düzeyine göre nerede durduğunu söylüyor.
 
-## İhtiyaç kredisi ve kart yükseldi, taşıt ile konut geride kaldı
+## İhtiyaç Kredisi ve Kart Yükseldi, Taşıt ile Konut Geride Kaldı
 
 Kasım 2026'da oran ihtiyaç kredilerinde %6,6, bireysel kredi kartlarında %5,9 oldu; TCMB iki oranın da tarihsel ortalamalarının üzerinde seyretmeye devam ettiğini yazıyor. Taşıt kredilerinde oran artsa da %1,3 ile kendi ortalamasının altında kaldı. Konut kredileri için rapor metni rakam vermiyor, oranın yatay ve düşük olduğunu belirtiyor.
 
@@ -62,7 +62,7 @@ Kartta ara gözlem de var: Mayıs 2026'da %4,6 olan oran, kasıma kadar 1,3 puan
 
 Daha geriye gidildiğinde artışta kart öne geçiyor. Mayıs 2024 raporunda kartta oran %1,8, ihtiyaç kredisinde %3'tü. O tarihten bu yana kart 4,1 puan, ihtiyaç kredisi 3,6 puan arttı; aradaki mesafe daralsa da ihtiyaç kredisi hâlâ daha yüksek. Kasım 2024 raporunda %2,7 ve %3,4 düzeyinde olan iki oran da TCMB'nin o gün kullandığı tarihsel ortalamaların altındaydı; bugün ikisi de ortalamasının üzerinde. O raporun ortalaması 2012–2019 dönemini kapsadığı için bu geçiş yalnız kabaca izlenebiliyor, ama oranlardaki artış ortalamanın nasıl seçildiğinden bağımsız. Kart borcuna uygulanan faizin nasıl belirlendiği [referans oran ve dilimler yazısında](/haber/kredi-karti-faizi-nasil-belirlenir-referans-oran-dilimler/) anlatılıyor.
 
-## Kredili mevduat hesabının payı büyüdü
+## Kredili Mevduat Hesabının Payı Büyüdü
 
 TCMB'nin ihtiyaç kredisi başlığı, kredili mevduat hesabını (KMH) da içeriyor. Rapor KMH'yi öteki ihtiyaç kredilerinden ayırdığında iki farklı geçmiş ortaya çıkıyor.
 
@@ -75,7 +75,7 @@ KMH dışındaki ihtiyaç kredilerinde böyle bir geri dönüş yok. Hem Aralık
 
 Katkı hesabı başka bir değişimi gösteriyor. KMH, ihtiyaç kredilerinin toplam oranına Aralık 2023'te 0,3 puan, Eylül 2026'da 2 puan katkı yaptı. Hesabımıza göre toplam içindeki payı %10'dan %31'e yükseldi. Yaklaşık üç yıllık bu dönemde KMH'deki oran ile öteki ihtiyaç kredilerindeki oran puan olarak hemen hemen eşit arttığı için, payın bu kadar büyümesi KMH'nin ihtiyaç kredileri içindeki ağırlığının da arttığını düşündürüyor. Oranın büyük bölümü ise hâlâ KMH dışındaki kredilerden geliyor.
 
-## Gecikmenin önceki aşamasında da aynı iki kredi önde
+## Gecikmenin Önceki Aşamasında da Aynı İki Kredi Önde
 
 Takipteki alacak oranı gecikmenin geç aşamasını ölçüyor, ondan önce yakın izleme var. TCMB'nin tanımına göre gecikmesi 30 günü aşan ama takibe geçecek kadar uzamamış krediler ile bankanın başka nedenlerle izlemeye aldığı krediler burada toplanıyor.
 
@@ -86,7 +86,7 @@ Eylül 2026'da ihtiyaç kredilerinin %15'i, bireysel kredi kartı borcunun %16's
 
 Yakın izlemedeki bir kredinin takibe geçeceği söylenemez; borçlu gecikmeyi kapatabilir ya da borcunu yapılandırabilir. Rapor, takipteki ve yakın izlemedeki kredilerin toplam payını bütün krediler için de hesaplıyor. Mart 2026'da %11,5 olan bu pay, Eylül 2026'da 1,4 puan artışla %12,9'a çıktı.
 
-## Neden arttı: TCMB iki etkene işaret ediyor
+## Neden Arttı: TCMB İki Etkene İşaret Ediyor
 
 Kurum açıklamasını, bir yıldaki TGA değişimini önceki yılın kredi hacmine oranlayan ayrı bir gösterge üzerinden yapıyor. Bu göstergenin Mayıs 2026'dan sonraki yükselişinde iki etkenin payı olabileceğini değerlendiriyor: sıkı finansal koşulların hanelerin borç ödeme gücü üzerindeki baskısı ve daha önce artan ödeme gecikmelerinin zamanla takibe yansıması. Kurumun olasılık diliyle yaptığı bu değerlendirmede iki etkenin payına ilişkin bir rakam verilmiyor. Finansal koşulların bir parçası olan politika faizi ve fonlama maliyeti [ekim ayındaki faiz kararında](/haber/tcmb-faiz-karari-ekim-2026-fonlama-maliyeti/) ele alınıyor.
 
@@ -94,7 +94,7 @@ Rapor, yapılandırmaların artışı sınırladığını da kaydediyor: “Yap�
 
 Raporun yayımlanmasından sonra yeni bir yapılandırma imkânı geldi. Bankacılık Düzenleme ve Denetleme Kurumu'nun (BDDK) 17 Aralık 2026 tarihli açıklamasına göre ödemesi 30 günden fazla gecikmiş ihtiyaç kredileri, KMH dahil, en çok 48 ay vadeyle yapılandırılabiliyor. Düzenleme kart borçlarını da kapsıyor ve başvuru için karar tarihinden itibaren 3 ay tanıyor. Aynı süre ve vade kurumun 30 Ocak 2026 tarihli açıklamasında da vardı. Rapordaki veriler kasım başına kadar uzandığı için bu adımın orana etkisini içermiyor.
 
-## Takipteki tutar daha yavaş büyüyor, oran yine de yükseliyor
+## Takipteki Tutar Daha Yavaş Büyüyor, Oran Yine de Yükseliyor
 
 Oranın yanında tutara bakıldığında tablo değişiyor. Rapora göre bireysel kredilerde takipteki borç tutarı Eylül 2026'da yıllık %82 büyüdü ve bu hız 2025'te görülenden düşük. Bütün kredilerde büyüme %81, yani iki grup tutar artışında neredeyse aynı yerde. Rakamlar nominal, yani enflasyondan arındırılmış değil.
 
@@ -102,7 +102,7 @@ Oranın yanında tutara bakıldığında tablo değişiyor. Rapora göre bireyse
 
 Oran borcu sayıyor, borçluyu saymıyor; kaç kişinin ödemesinin aksadığı ya da bu kişilerin gelir düzeyi bu rakamlardan çıkmıyor. Dizinin sonraki bölümü, TCMB'nin faiz iletişiminin ticari kredi faizlerine yansıyıp yansımadığını ele alıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Bu bölüm Kasım 2026 raporunun basılı sayfalarından s. 42, s. 43, s. 46 ve s. 48'e dayanıyor. Bireysel, ihtiyaç, kart ve taşıt kredisi oranlarında son gözlem 6 Kasım 2026; yakın izleme, KMH ayrımı ve tutar büyümesi Eylül 2026'ya ait.
 

@@ -1,5 +1,5 @@
 ---
-title: "Fujairah yakıt yağı stokları aralık ayında yüzde 50 arttı"
+title: "Fujairah Yakıt Yağı Stokları Aralık Ayında Yüzde 50 Arttı"
 description: "Fujairah Petrol Sanayi Bölgesi verilerine göre, bölgedeki yakıt yağı stokları kasım ayına kıyasla aralık ayında belirgin bir artış gösterdi. Stok seviyeleri, temmuz ayından bu yana en yüksek düzeye ulaştı."
 date: 2026-12-18T11:00:41.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "648.000 varil"
   - etiket: "Toplam stok"
     deger: "7,28 milyon varil"
-tablo: {"baslik":"Aralık ayı yakıt yağı ticaret payları","sutunlar":["Ülke","İthalat Payı","İhracat Payı"],"satirlar":[["Suudi Arabistan","yüzde 34","-"],["İran","yüzde 33","-"],["Gürcistan","yüzde 21","-"],["Pakistan","-","yüzde 18"],["Singapur","-","yüzde 17"],["Çin","-","yüzde 16"]]}
+tablo: {"baslik":"Aralık Ayı Yakıt Yağı Ticaret Payları","sutunlar":["Ülke","İthalat Payı","İhracat Payı"],"satirlar":[["Suudi Arabistan","yüzde 34","-"],["İran","yüzde 33","-"],["Gürcistan","yüzde 21","-"],["Pakistan","-","yüzde 18"],["Singapur","-","yüzde 17"],["Çin","-","yüzde 16"]]}
 why_matters: "Fujairah, küresel deniz yakıtı piyasası için kritik bir merkezdir; stoklardaki artış ve ihracat dengesindeki değişim, bölgedeki arz-talep dinamiklerinin ve ticaret rotalarının yeniden şekillendiğini göstermektedir."
 cover: kapak.png
 coverAlt: "Stok artış oranı %50"

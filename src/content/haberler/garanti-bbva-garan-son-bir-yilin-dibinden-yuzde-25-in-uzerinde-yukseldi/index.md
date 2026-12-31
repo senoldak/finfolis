@@ -1,5 +1,5 @@
 ---
-title: "Garanti BBVA (GARAN) son bir yılın dibinden yüzde 25'in üzerinde yükseldi"
+title: "Garanti BBVA (GARAN) Son Bir Yılın Dibinden Yüzde 25'in Üzerinde Yükseldi"
 description: "Garanti BBVA (GARAN), son 12 ayın en düşük kapanışı olan 120,00 TL seviyesinin yüzde 27,6 üzerinde; son kapanış 153,10 TL."
 date: 2026-11-08T21:00:00.000Z
 category: "borsa"

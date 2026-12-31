@@ -1,5 +1,5 @@
 ---
-title: "Copeland ve Dixell soğutma sistemleri de siber saldırıya uğradı"
+title: "Copeland ve Dixell Soğutma Sistemleri de Siber Saldırıya Uğradı"
 description: "Fransız siber güvenlik ajansına göre, süpermarketleri hedef alan siber saldırıdan Copeland ve Dixell marka soğutma sistemleri de etkilendi. Saldırganlar yüzlerce marketteki dolapların sıcaklığını 50 dereceye çıkardı."
 date: 2026-10-13T16:06:55.000Z
 category: "ekonomi"

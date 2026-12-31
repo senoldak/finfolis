@@ -1,5 +1,5 @@
 ---
-title: "Samsung Electro-Mechanics yeni yapay zekâ çipi rakibiyle karşılaşıyor"
+title: "Samsung Electro-Mechanics Yeni Yapay Zekâ Çipi Rakibiyle Karşılaşıyor"
 description: "Broadcom ve Toppan ortaklığı Singapur'da cam altlık deneme hattı kurmaya hazırlanıyor. Gelişme, 14 Aralık 2026 tarihinde duyuruldu."
 date: 2026-12-14T10:15:00.000Z
 category: "ekonomi"

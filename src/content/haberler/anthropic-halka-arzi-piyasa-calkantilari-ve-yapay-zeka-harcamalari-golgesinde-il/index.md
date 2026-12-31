@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arzı piyasa çalkantıları ve yapay zeka harcamaları gölgesinde ilerliyor"
+title: "Anthropic Halka Arzı Piyasa Çalkantıları ve Yapay Zeka Harcamaları Gölgesinde İlerliyor"
 description: "Yapay zeka şirketi Anthropic, Nasdaq halka arzı öncesinde piyasalardaki artan maliyet ve harcama endişeleriyle karşı karşıya kaldı. Şirket, yılın ilk yarısında 80 milyar dolar net zarar açıkladı."
 date: 2026-10-31T11:00:01.000Z
 category: "piyasalar"

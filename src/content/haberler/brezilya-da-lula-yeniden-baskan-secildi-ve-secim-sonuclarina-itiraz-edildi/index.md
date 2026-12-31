@@ -1,5 +1,5 @@
 ---
-title: "Brezilya'da Lula yeniden başkan seçildi ve seçim sonuçlarına itiraz edildi"
+title: "Brezilya'da Lula Yeniden Başkan Seçildi ve Seçim Sonuçlarına İtiraz Edildi"
 description: "Brezilya Devlet Başkanı Luiz Inácio Lula da Silva yüzde 51,8 oy alarak yeniden başkan seçildi. Rakibi Flávio Bolsonaro ise seçim sonuçlarının iptal edilmesini istedi."
 date: 2026-10-26T04:09:07.000Z
 category: "ekonomi"

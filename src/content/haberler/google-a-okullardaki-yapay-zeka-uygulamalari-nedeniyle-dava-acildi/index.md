@@ -1,5 +1,5 @@
 ---
-title: "Google'a okullardaki yapay zekâ uygulamaları nedeniyle dava açıldı"
+title: "Google'a Okullardaki Yapay Zekâ Uygulamaları Nedeniyle Dava Açıldı"
 description: "Sekiz eyaletteki veliler, Google'ın okullarda yapay zekâ kullanımını zorunlu kıldığı iddiasıyla toplu dava açtı. Şirket ise bu araçların arama motoruyla bütünleşik olduğunu ve ayrıştırılamadığını belirtiyor."
 date: 2026-12-03T00:00:07.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "Gelecek yılın başı"
   olay: "Google'ın arama motoru ve yapay zeka araçlarına ilişkin değişiklikleri uygulamaya koyması."
-tablo: {"baslik":"Eğitim teknolojileri pazar verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["2024 teknoloji harcaması","30 milyar dolar"],["Chromebook pazar payı","yüzde 60"],["Chromebook pazar büyüklüğü","14 milyar dolar"]]}
+tablo: {"baslik":"Eğitim Teknolojileri Pazar Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["2024 teknoloji harcaması","30 milyar dolar"],["Chromebook pazar payı","yüzde 60"],["Chromebook pazar büyüklüğü","14 milyar dolar"]]}
 why_matters: "Okullarda kullanılan dijital araçların veri güvenliği ve öğrencilerin öğrenme süreçleri üzerindeki etkisi, teknoloji şirketleri ile eğitim kurumları arasında tartışma konusu haline geldi."
 key_points:
   - "Google'ın eğitim paketini 150 milyondan fazla öğrenci ve eğitimci kullanıyor."

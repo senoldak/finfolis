@@ -1,5 +1,5 @@
 ---
-title: "Rakuten Securities veri sızıntısı nedeniyle 2,7 milyon müşterisine ödeme yapacak"
+title: "Rakuten Securities Veri Sızıntısı Nedeniyle 2,7 Milyon Müşterisine Ödeme Yapacak"
 description: "Japon aracı kurum, Kasım ayında yaşanan veri sızıntısından etkilenen müşterilerine kişi başı 2.000 yen ödeme yapacak. Şirket, bu ödemenin bir özür niteliği taşıdığını belirtti."
 date: 2026-12-12T08:15:00.000Z
 category: "ekonomi"
@@ -24,13 +24,13 @@ coverAlt: "Asya · Rakuten Securities veri sızıntısı nedeniyle 2,7 milyon m�
 coverSitede: false
 ---
 
-### Sızıntının detayları ve alınan önlemler
+### Sızıntının Detayları ve Alınan Önlemler
 
 Japonya merkezli çevrim içi aracı kurum Rakuten Securities, 11 Aralık 2026'da yaptığı açıklamada, veri sızıntısından etkilenen 2,7 milyon müşterisine ödeme yapacağını duyurdu. Kurum, yaşanan olayın ardından müşterilerine kişi başı 2.000 yen tutarında bir ödeme gerçekleştirecek. Şirket yönetimi, bu ödemenin bir özür niteliği taşıdığını ifade ederken, bireysel kayıpların oluşması durumunda ek tazminatların da değerlendirileceğini belirtti.
 
 Şirket, 17 Kasım 2026'da üçüncü tarafların sistemlerine yetkisiz erişim sağlandığını açıkladı. Söz konusu sızıntıda müşterilerin isimleri, doğum tarihleri, adresleri ve giriş kimlik bilgileri gibi verilerin yanı sıra bazı durumlarda yıllık gelir ve varlık kayıtlarının da ele geçirildiği tespit edildi. Şirket, şifrelerin ele geçirildiğine dair kanıt bulunmadığını belirtti. Veri sızıntısının, yazılım testleri sırasında gerçekleştiği açıklandı. Rakuten Securities, web sitelerinin yayına alınmadan önce kontrol edildiği test ortamını geçici olarak kapattığını ve bundan sonraki süreçte yalnızca maskelenmiş veya sahte verilerin kullanılacağını duyurdu.
 
-### Finansal etkiler ve sektörel bağlam
+### Finansal Etkiler ve Sektörel Bağlam
 
 Rakuten Securities Başkanı Yuji Kusunoki, ödemenin müşterilerin zararlarını telafi etmek veya sorumluluklarını yerine getirmek için yeterli olmadığını söyledi. Bu gelişmenin ardından, çatı şirket Rakuten Bank'ın 5,4 milyar yene kadar bir maliyet yüküyle karşılaşması bekleniyor. Şirket yönetimi, olayla ilgili araştırmaların sürdüğünü ve bulgular ışığında disiplin süreçlerinin değerlendirileceğini ifade etti.
 

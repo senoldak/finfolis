@@ -1,5 +1,5 @@
 ---
-title: "Büyük Britanya bu kış Avrupa'nın en yüksek enerji maliyetleriyle karşı karşıya"
+title: "Büyük Britanya Bu Kış Avrupa'nın En Yüksek Enerji Maliyetleriyle Karşı Karşıya"
 description: "Resmi tahminler, ülkenin enerji talebini ithalata yüksek fiyatlar ödeyerek karşılayacağını gösteriyor. Britanya bu kış Avrupa'nın en yüksek enerji maliyetlerinden bazılarını ödemeye hazırlanıyor."
 date: 2026-10-23T05:00:03.000Z
 category: "ekonomi"

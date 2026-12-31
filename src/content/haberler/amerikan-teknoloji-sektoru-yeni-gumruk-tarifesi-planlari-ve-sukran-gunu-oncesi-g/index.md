@@ -1,5 +1,5 @@
 ---
-title: "Amerikan teknoloji sektörü yeni gümrük tarifesi planları ve şükran günü öncesi geriledi"
+title: "Amerikan Teknoloji Sektörü Yeni Gümrük Tarifesi Planları ve Şükran Günü Öncesi Geriledi"
 description: "Amerika Birleşik Devletleri teknoloji hisselerindeki düşüş, yeni gümrük tarifesi planları ve Şükran Günü tatili öncesinde derinleşti. Nasdaq endeksi, gün içi işlemler sırasında en fazla yüzde 4,7 geriledi."
 date: 2026-11-26T06:00:46.000Z
 category: "piyasalar"

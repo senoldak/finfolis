@@ -1,5 +1,5 @@
 ---
-title: "Vietnam'da veri merkezi yatırımı başladı"
+title: "Vietnam'da Veri Merkezi Yatırımı Başladı"
 description: "Singapurlu Sembcorp ve yerel ortak BB Holding, Ho Chi Minh şehrinde 480 milyon dolarlık bir veri merkezi projesinin temelini attı. Proje, Vietnam'ın bölgedeki veri merkezi kapasitesini artırma hedefleri doğrultusunda hayata geçiriliyor."
 date: 2026-12-04T14:05:45.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1,04 milyar dolar"
   - etiket: "Toplam kapasite hedefi"
     deger: "90 megavat"
-tablo: {"baslik":"Vietnam veri merkezi pazarı büyüklük tahmini","sutunlar":["Yıl","Tahmini Büyüklük (Milyar Dolar)"],"satirlar":[["2025","1,04"],["2031","3,18"]]}
+tablo: {"baslik":"Vietnam Veri Merkezi Pazarı Büyüklük Tahmini","sutunlar":["Yıl","Tahmini Büyüklük (Milyar Dolar)"],"satirlar":[["2025","1,04"],["2031","3,18"]]}
 why_matters: "Bölgedeki dijital altyapı rekabeti artarken, Vietnam'ın yabancı yatırımlarla kapasitesini artırma çabası, ülkenin teknoloji ekosistemindeki konumunu güçlendirmeyi hedefliyor."
 key_points:
   - "Proje 480 milyon dolarlık yatırımla hayata geçiyor"

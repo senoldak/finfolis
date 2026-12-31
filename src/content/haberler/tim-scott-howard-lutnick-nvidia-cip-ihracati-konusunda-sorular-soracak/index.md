@@ -1,5 +1,5 @@
 ---
-title: "Tim Scott, Howard Lutnick'e Nvidia çip ihracatı konusunda sorular soracak"
+title: "Tim Scott, Howard Lutnick'e Nvidia Çip İhracatı Konusunda Sorular Soracak"
 description: "Senato Bankacılık Komitesi Başkanı Tim Scott, Ticaret Bakanı Howard Lutnick'i 17 Aralık 2026 tarihinde düzenlenecek oturumda sorgulayacak. Oturumun ana gündem maddesi, gelişmiş Nvidia çiplerinin Çin'e ulaşmasının engellenmesinde geç kalınıp kalınmadığı olacak."
 date: 2026-12-17T10:00:01.000Z
 category: "piyasalar"

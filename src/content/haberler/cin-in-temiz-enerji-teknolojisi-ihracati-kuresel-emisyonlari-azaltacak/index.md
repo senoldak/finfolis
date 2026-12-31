@@ -1,5 +1,5 @@
 ---
-title: "Çin'in temiz enerji teknolojisi ihracatı küresel emisyonları azaltacak"
+title: "Çin'in Temiz Enerji Teknolojisi İhracatı Küresel Emisyonları Azaltacak"
 description: "Çin'in rekor düzeydeki temiz enerji teknolojisi ihracatının, küresel karbon dioksit emisyonlarının yüzde 24'ünü önleyeceği öngörülüyor. Perşembe günü yayımlanan bir rapora göre bu ihracat, yıllık yaklaşık 450 milyon metrik ton emisyonun önüne geçecek."
 date: 2026-10-29T15:35:14.000Z
 category: "ekonomi"

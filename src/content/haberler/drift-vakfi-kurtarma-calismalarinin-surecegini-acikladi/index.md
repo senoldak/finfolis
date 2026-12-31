@@ -1,5 +1,5 @@
 ---
-title: "Drift Vakfı kurtarma çalışmalarının süreceğini açıkladı"
+title: "Drift Vakfı Kurtarma Çalışmalarının Süreceğini Açıkladı"
 description: "Drift Vakfı, Velocity'nin kapanma kararına rağmen Nisan ayındaki siber saldırıda çalınan fonları kurtarma çabalarının devam edeceğini bildirdi. Kurtarma havuzundan yapılan ödemeler 14 Aralık'tan bu yana hızlandı."
 date: 2026-12-16T20:20:56.000Z
 category: "kripto"

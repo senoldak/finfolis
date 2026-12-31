@@ -1,5 +1,5 @@
 ---
-title: "Lee Jae-myung, yapay zekâ yarışında hızın önemine dikkat çekti"
+title: "Lee Jae-Myung, Yapay Zekâ Yarışında Hızın Önemine Dikkat Çekti"
 description: "Ulsan'da inşa edilen veri merkezini ziyaret eden Lee Jae-myung, küresel yapay zekâ yarışında hızın hayati olduğunu belirtti. Projenin 2029 yılına kadar 7 trilyon wonluk bir maliyete ulaşması öngörülüyor."
 date: 2026-11-21T05:34:00.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027 yılının ikinci yarısı"
   olay: "Veri merkezinin operasyonlarına başlaması planlanıyor."
-tablo: {"baslik":"Ulsan veri merkezi kapasite planı","sutunlar":["Dönem","Kapasite (megavat)"],"satirlar":[["Başlangıç (2029)","103"],["Gelecek planı","900"]]}
-grafik: {"baslik":"Veri merkezi kapasite planı","simge":"banka","birimEtiket":"megavat","birim":50,"satirlar":[{"etiket":"Başlangıç (2029)","metin":"103","deger":103},{"etiket":"Gelecek planı","metin":"900","deger":900}]}
+tablo: {"baslik":"Ulsan Veri Merkezi Kapasite Planı","sutunlar":["Dönem","Kapasite (megavat)"],"satirlar":[["Başlangıç (2029)","103"],["Gelecek planı","900"]]}
+grafik: {"baslik":"Veri Merkezi Kapasite Planı","simge":"banka","birimEtiket":"megavat","birim":50,"satirlar":[{"etiket":"Başlangıç (2029)","metin":"103","deger":103},{"etiket":"Gelecek planı","metin":"900","deger":900}]}
 why_matters: "Veri merkezleri, yapay zekâ teknolojilerinin temelini oluşturduğu için bu yatırımlar çip talebini ve bölgesel ekonomik kalkınmayı etkiliyor."
 key_points:
   - "Projenin 2029 yılına kadar tahmini maliyeti 7 trilyon won (5,2 milyar dolar)."

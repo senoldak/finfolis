@@ -1,5 +1,5 @@
 ---
-title: "ABD'nin yapay zekâ altyapısı Çinli modellerin yayılmasını destekliyor"
+title: "ABD'nin Yapay Zekâ Altyapısı Çinli Modellerin Yayılmasını Destekliyor"
 description: "ABD merkezli veri merkezleri ve çip teknolojileri, Çinli yapay zekâ modellerinin küresel çapta kullanımına olanak tanıyor. Bu durum, ABD'nin yapay zekâ alanındaki stratejik hedefleriyle çelişen bir tablo oluşturuyor."
 date: 2026-11-21T10:00:00.000Z
 category: "ekonomi"

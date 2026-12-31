@@ -1,5 +1,5 @@
 ---
-title: "IMF'den artan borçlanma maliyetleri ve siber riskler uyarısı"
+title: "IMF'den Artan Borçlanma Maliyetleri ve Siber Riskler Uyarısı"
 description: "Uluslararası Para Fonu, artan devlet borçlanma maliyetleri ve siber saldırı riskleri konusunda uyardı. Küresel kamu borcunun küresel gayri safi yurt içi hasılanın yüzde 100'ünü aşması bekleniyor."
 date: 2026-10-14T06:33:22.000Z
 category: "ekonomi"

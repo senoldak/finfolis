@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların Black Friday harcamalarında artan gıda fiyatları etkili oluyor"
+title: "Amerikalıların Black Friday Harcamalarında Artan Gıda Fiyatları Etkili Oluyor"
 description: "Artan gıda fiyatları ve yaşam maliyetleri, Black Friday alışverişi yapacak Amerikalıların bütçelerini kısmasına neden oluyor. Araştırma şirketine göre harcamalarını kıranların yüzde 68'i bu duruma yükselen gıda masraflarını gerekçe gösteriyor."
 date: 2026-11-27T19:37:28.000Z
 category: "ekonomi"

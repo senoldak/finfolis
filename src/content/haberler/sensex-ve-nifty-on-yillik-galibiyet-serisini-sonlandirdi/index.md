@@ -1,5 +1,5 @@
 ---
-title: "Sensex ve Nifty on yıllık galibiyet serisini sonlandırdı"
+title: "Sensex ve Nifty On Yıllık Galibiyet Serisini Sonlandırdı"
 description: "Hindistan borsa endeksleri 2026 yılını yüzde 3 ila 4 oranında düşüşle tamamladı. Yılın son seansında ise toparlanma görüldü."
 date: 2026-12-31T12:58:01.000Z
 category: "piyasalar"

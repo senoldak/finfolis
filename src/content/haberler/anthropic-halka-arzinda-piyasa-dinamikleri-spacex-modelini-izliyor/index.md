@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arzında piyasa dinamikleri SpaceX modelini izliyor"
+title: "Anthropic Halka Arzında Piyasa Dinamikleri SpaceX Modelini İzliyor"
 description: "Yapay zeka şirketi Anthropic, 64,4 milyar dolara kadar sermaye artırmayı hedeflediği halka arzına hazırlanıyor. Şirketin borsa girişinde, endeks sağlayıcılarının kuralları gereği SpaceX'tekine benzer bir pasif fon hareketliliği bekleniyor."
 date: 2026-11-12T05:35:33.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "19 milyar dolar"
   - etiket: "Özel satış hedefi"
     deger: "26 milyar dolar"
-tablo: {"baslik":"Büyük ölçekli halka arzların karşılaştırması","sutunlar":["Şirket","Değerleme","Halka Arz Geliri"],"satirlar":[["SpaceX","1,75 trilyon dolar","75 milyar dolar"],["Anthropic","1,4 trilyon dolar","64,4 milyar dolar"]]}
-grafik: {"baslik":"Halka arz ve özel satış hedefleri","simge":"lira","birimEtiket":"milyar dolar","birim":5,"satirlar":[{"etiket":"Halka arz hedefi","metin":"64,4","deger":64.4},{"etiket":"Özel satış hedefi","metin":"26","deger":26}]}
+tablo: {"baslik":"Büyük Ölçekli Halka Arzların Karşılaştırması","sutunlar":["Şirket","Değerleme","Halka Arz Geliri"],"satirlar":[["SpaceX","1,75 trilyon dolar","75 milyar dolar"],["Anthropic","1,4 trilyon dolar","64,4 milyar dolar"]]}
+grafik: {"baslik":"Halka Arz ve Özel Satış Hedefleri","simge":"lira","birimEtiket":"milyar dolar","birim":5,"satirlar":[{"etiket":"Halka arz hedefi","metin":"64,4","deger":64.4},{"etiket":"Özel satış hedefi","metin":"26","deger":26}]}
 why_matters: "Büyük ölçekli teknoloji şirketlerinin halka arzlarında endeks kurallarının güncellenmesi ve pasif fon girişlerinin artması, piyasa dinamiklerini ve hisse fiyat oluşumlarını doğrudan etkiliyor."
 key_points:
   - "64,4 milyar dolara kadar sermaye artışı hedefleniyor"

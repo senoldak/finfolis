@@ -1,5 +1,5 @@
 ---
-title: "Volkswagen yaklaşık 7.500 kişiyi işten çıkarmayı planlıyor"
+title: "Volkswagen Yaklaşık 7.500 Kişiyi İşten Çıkarmayı Planlıyor"
 description: "Alman otomobil üreticisi, 2026 yılı gelir tahminini 315 milyar avrodan 310 milyar avroya düşürürken üretim dışı birimlerde kadro kısıtlamasına gideceğini açıkladı."
 date: 2026-12-09T07:36:12.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "Everllence hisse satışının tamamlanması bekleniyor"
-tablo: {"baslik":"Volkswagen 2026 yılı beklenti revizyonları","sutunlar":["Gösterge","Eski Tahmin","Yeni Tahmin"],"satirlar":[["Yıllık Gelir","315 milyar avro","310 milyar avro"],["Faaliyet Kâr Marjı (Özel kalemler hariç)","yüzde 4","yüzde 3,5"]]}
+tablo: {"baslik":"Volkswagen 2026 Yılı Beklenti Revizyonları","sutunlar":["Gösterge","Eski Tahmin","Yeni Tahmin"],"satirlar":[["Yıllık Gelir","315 milyar avro","310 milyar avro"],["Faaliyet Kâr Marjı (Özel kalemler hariç)","yüzde 4","yüzde 3,5"]]}
 why_matters: "Avrupa'da elektrikli araçlara geçişin beklenenden hızlı olması, geleneksel üreticilerin kâr marjlarını baskılayarak büyük ölçekli yeniden yapılandırma ve işten çıkarma süreçlerini tetikliyor."
 key_points:
   - "7.500 pozisyonun azaltılması planlanıyor"

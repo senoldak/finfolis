@@ -1,5 +1,5 @@
 ---
-title: "Haftalık piyasa karnesi · 14–18 Aralık 2026"
+title: "Haftalık Piyasa Karnesi · 14–18 Aralık 2026"
 description: "Geçen hafta en çok Brent petrol yükseldi (+%5,8), en çok Bitcoin geriledi (−%4,6)."
 date: 2026-12-19T03:41:15.322Z
 category: "piyasalar"

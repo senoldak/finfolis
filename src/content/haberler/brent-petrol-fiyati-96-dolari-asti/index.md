@@ -1,5 +1,5 @@
 ---
-title: "Brent petrol fiyatı 96 doları aştı"
+title: "Brent Petrol Fiyatı 96 Doları Aştı"
 description: "İran'ın Hürmüz Boğazı'nda iki tankerinde daha mayına çarptığını bildirmesinin ardından Brent petrol varil fiyatı 96 doların üzerine çıktı. Gelişmeler piyasalara yansıdı."
 date: 2026-12-02T16:12:47.000Z
 category: "piyasalar"

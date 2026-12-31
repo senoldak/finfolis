@@ -1,5 +1,5 @@
 ---
-title: "Brezilya Bovespa son 6 yılın en sert günlük düşüşünü yaşadı"
+title: "Brezilya Bovespa Son 6 Yılın En Sert Günlük Düşüşünü Yaşadı"
 description: "Brezilya Bovespa, 26 Ekim 2026 günü bir önceki kapanışa göre yüzde 13,9 gerileyerek 176.608,23 puan seviyesinden kapandı."
 date: 2026-10-25T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Amerikan petrolü 109 doları aştı"
+title: "Amerikan Petrolü 109 Doları Aştı"
 description: "Orta Doğu'daki gerginlikler ve vade sonuna yaklaşan sözleşmelerin etkisiyle petrol fiyatları yükseldi. Amerikan ham petrolü varil başına 109,08 dolar seviyesinden işlem gördü."
 date: 2026-10-20T11:19:45.000Z
 category: "piyasalar"

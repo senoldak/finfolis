@@ -50,7 +50,7 @@ const gruplarCeyrek = [
 
 const tablo = ceyrekler.slice(-8).reverse();
 
-const baslik = 'Dış borç';
+const baslik = 'Dış Borç';
 const description =
   sonCeyrek && sonAy
     ? `Brüt dış borç stoku ${ceyrekAdi(sonCeyrek)} sonunda ${milyar(sonCeyrek.brut)}, net dış borç ${milyar(sonCeyrek.net)}. ${ayAdi(sonAy)} itibarıyla kalan vadeye göre kısa vadeli dış borç ${milyar(sonAy.kalanVade)}, resmi rezerv ${milyar(sonAy.rezerv)}. TCMB verisi.`
@@ -109,7 +109,7 @@ const cevirmeGruplari = [
 const cevirmeNoktalari = cevirmeSatir.map((s) => [ayAnahtari(s), s.banka, s.diger, s.bankaTahvil, s.digerTahvil]);
 ---
 
-<Base title={`Dış borç: ${sonCeyrek ? ceyrekAdi(sonCeyrek) : 'TCMB verisi'}`} description={description} noindex={!(sonAy && sonCeyrek)}>
+<Base title={`Dış Borç: ${sonCeyrek ? ceyrekAdi(sonCeyrek) : 'TCMB verisi'}`} description={description} noindex={!(sonAy && sonCeyrek)}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -147,7 +147,7 @@ const cevirmeNoktalari = cevirmeSatir.map((s) => [ayAnahtari(s), s.banka, s.dige
           </p>
 
           <ZamanGrafik
-            baslik="Kısa vadeli dış borç ve resmi rezerv"
+            baslik="Kısa Vadeli Dış Borç ve Resmi Rezerv"
             ipucu="Milyar ABD doları, aylık · Serileri açıp kapatmak için adlarına dokunun"
             kaynak="Kaynak: TCMB, kısa vadeli dış borç ve uluslararası rezervler (EVDS)."
             siklik="ay"
@@ -160,7 +160,7 @@ const cevirmeNoktalari = cevirmeSatir.map((s) => [ayAnahtari(s), s.banka, s.dige
 
           <div class="veri-izgara">
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Kalan vadeye göre kısa vadeli dış borç, önümüzdeki 12 ay içinde vadesi dolacak dış borcu gösterir. Başlangıçta
                 uzun vadeli olup vadesine bir yıldan az kalmış borçların bu döneme düşen kısmı da buna dahildir. Orijinal
@@ -174,7 +174,7 @@ const cevirmeNoktalari = cevirmeSatir.map((s) => [ayAnahtari(s), s.banka, s.dige
             </section>
 
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 8 çeyrek</h2>
+              <h2 class="bolum-baslik">Son 8 Çeyrek</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -200,7 +200,7 @@ const cevirmeNoktalari = cevirmeSatir.map((s) => [ayAnahtari(s), s.banka, s.dige
           </div>
 
           <ZamanGrafik
-            baslik="Rezervin kısa vadeli borcu karşılama oranı"
+            baslik="Rezervin Kısa Vadeli Borcu Karşılama Oranı"
             ipucu="Yüzde, aylık · %100 rezervin kalan vadeli kısa vadeli borca eşit olduğu düzeydir"
             kaynak="Kaynak: TCMB (EVDS). Oran: finfolis hesaplaması, resmi rezerv ÷ kalan vadeye göre kısa vadeli dış borç."
             siklik="ay"
@@ -212,7 +212,7 @@ const cevirmeNoktalari = cevirmeSatir.map((s) => [ayAnahtari(s), s.banka, s.dige
           />
 
           <ZamanGrafik
-            baslik="Brüt ve net dış borç stoku"
+            baslik="Brüt ve Net Dış Borç Stoku"
             ipucu="Milyar ABD doları, üç aylık, dönem sonu"
             kaynak="Kaynak: TCMB, dış borç istatistikleri (EVDS)."
             siklik="ceyrek"
@@ -224,7 +224,7 @@ const cevirmeNoktalari = cevirmeSatir.map((s) => [ayAnahtari(s), s.banka, s.dige
           />
           {cevirme && sonCevirme && (
             <section class="bolum" id="cevirme">
-              <h2 class="bolum-baslik">Dış borç çevirme oranı</h2>
+              <h2 class="bolum-baslik">Dış Borç Çevirme Oranı</h2>
               <dl class="veri-rakamlar">
                 <div>
                   <dt>Bankalar</dt>
@@ -238,7 +238,7 @@ const cevirmeNoktalari = cevirmeSatir.map((s) => [ayAnahtari(s), s.banka, s.dige
                 </div>
               </dl>
               <ZamanGrafik
-                baslik="Dış borç çevirme oranı"
+                baslik="Dış Borç Çevirme Oranı"
                 ipucu="Yüzde · 100’ün üstü, kullanılan yeni dış borcun geri ödenenden fazla olduğunu gösterir · Grup düğmesiyle tahvil hariç ve dahil arasında geçilir"
                 kaynak="Kaynak: TCMB, ödemeler dengesi istatistikleri (TCMB EVDS)."
                 siklik="ay"

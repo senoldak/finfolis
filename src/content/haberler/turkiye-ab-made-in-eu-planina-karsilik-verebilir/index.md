@@ -1,5 +1,5 @@
 ---
-title: "Türkiye AB'nin \"Made in EU\" planına karşılık verebilir"
+title: "Türkiye AB'nin \"Made in EU\" Planına Karşılık Verebilir"
 description: "DEİK Başkanı Nail Olpak, 30 Aralık 2026 tarihinde yaptığı açıklamada mütekabiliyet esasına dayanan adımlar atılabileceğini belirtti."
 date: 2026-12-30T08:44:03.000Z
 category: "ekonomi"

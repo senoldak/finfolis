@@ -1,5 +1,5 @@
 ---
-title: "Polonya Maliye Bakanlığı euroya geçişin ekonomiyi sarsabileceğini bildirdi"
+title: "Polonya Maliye Bakanlığı Euroya Geçişin Ekonomiyi Sarsabileceğini Bildirdi"
 description: "Bakanlık raporuna göre, Polonya ekonomisi ile euro bölgesi arasındaki gelişmişlik farkları risk yaratabilir. Avrupa Komisyonu'nun Kasım ayı tahminine göre, ülkenin 2026 ile 2028 yılları arasında kişi başına düşen reel gayrisafi yurt içi hasıla büyümesinde en yüksek orana ulaşması öngörülüyor."
 date: 2026-12-16T11:38:52.000Z
 category: "ekonomi"

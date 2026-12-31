@@ -1,5 +1,5 @@
 ---
-title: "Imperial Brands Altria ve Japan Tobacco teklifini reddetti"
+title: "Imperial Brands Altria ve Japan Tobacco Teklifini Reddetti"
 description: "İngiliz sigara üreticisi Imperial Brands, şirketi düşük değerde bulduğu için ortak teklifi geri çevirdi. Potansiyel alıcıların kesin teklif sunmak veya vazgeçmek için 24 Aralık tarihine kadar süresi bulunuyor."
 date: 2026-12-16T07:18:35.000Z
 category: "ekonomi"

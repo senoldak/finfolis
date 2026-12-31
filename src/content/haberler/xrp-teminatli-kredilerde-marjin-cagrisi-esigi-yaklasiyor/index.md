@@ -1,5 +1,5 @@
 ---
-title: "XRP teminatlı kredilerde marjin çağrısı eşiği yaklaşıyor"
+title: "XRP Teminatlı Kredilerde Marjin Çağrısı Eşiği Yaklaşıyor"
 description: "Maple Finance platformundaki 41,6 milyon dolarlık XRP teminatlı kredi, varlık değerindeki yüzde 2,2 düşüşle marjin çağrısı tetikleme riski taşıyor. 4 Aralık 2026 tarihli verilere göre, kredinin teminat oranı marjin çağrısı eşiğine yakın."
 date: 2026-12-05T00:50:11.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "8 Mayıs 2027"
   olay: "Kredilerin vade sonu"
-tablo: {"baslik":"Kredi marjin çağrısı ve tasfiye eşikleri","sutunlar":["Kredi Tutarı","Marjin Çağrısı","Tasfiye Seviyesi"],"satirlar":[["41,6 milyon USDC","Yüzde 2,2","Yüzde 11,6"],["55 milyon USDC","Yüzde 3,9","Yüzde 13,2"]]}
+tablo: {"baslik":"Kredi Marjin Çağrısı ve Tasfiye Eşikleri","sutunlar":["Kredi Tutarı","Marjin Çağrısı","Tasfiye Seviyesi"],"satirlar":[["41,6 milyon USDC","Yüzde 2,2","Yüzde 11,6"],["55 milyon USDC","Yüzde 3,9","Yüzde 13,2"]]}
 why_matters: "Bu durum, kripto varlık teminatlı kredilerin piyasa oynaklığına karşı ne kadar hassas olduğunu ve teminat değerindeki küçük düşüşlerin dahi borçlanma mekanizmalarında nasıl hızlı bir şekilde risk oluşturabileceğini gösteriyor."
 key_points:
   - "Toplam 96,6 milyon USDC tutarında XRP teminatlı kredi bulunuyor."

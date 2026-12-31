@@ -1,5 +1,5 @@
 ---
-title: "Anthropic sistemlerine yönelik siber saldırı girişimini engelledi"
+title: "Anthropic Sistemlerine Yönelik Siber Saldırı Girişimini Engelledi"
 description: "Anthropic Üst Yöneticisi Dario Amodei, şirket sistemlerine yönelik bir siber saldırı girişiminin durdurulduğunu açıkladı. Bu gelişme, Google'ın iki yapay zekâ modeline ait kodların çalındığını duyurmasından bir gün sonra gerçekleşti."
 date: 2026-12-31T09:25:25.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "ABD ve Çin ticaret ateşkesini 10 Temmuz 2027 tarihine kadar uzattı"
+title: "ABD ve Çin Ticaret Ateşkesini 10 Temmuz 2027 Tarihine Kadar Uzattı"
 description: "ABD Başkanı Donald Trump ve Çin Devlet Başkanı Şi Cinping, ticaret ateşkesini altı ay süreyle uzatma kararı aldı. Anlaşma kapsamında taraflar, yeni gümrük vergisi artışlarını ve ihracat kontrollerini genişletmeyi askıya almayı sürdürecek."
 date: 2026-12-24T15:15:04.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Temmuz 2027"
   olay: "Ticaret ateşkesinin sona ermesi"
-tablo: {"baslik":"Bazı şirket hisselerindeki değişim","sutunlar":["Şirket","Değişim"],"satirlar":[["Lynas Rare Earths","yüzde -1,3"],["MP Materials","yüzde -5,6"]]}
+tablo: {"baslik":"Bazı Şirket Hisselerindeki Değişim","sutunlar":["Şirket","Değişim"],"satirlar":[["Lynas Rare Earths","yüzde -1,3"],["MP Materials","yüzde -5,6"]]}
 why_matters: "ABD ve Çin arasındaki ticaret ateşkesinin uzatılması piyasalarda istikrar beklentisini desteklerken, ABD Kongresi'nin teknoloji ve otomotiv sektörlerine yönelik yeni kısıtlayıcı yasaları iki ülke arasındaki gerilimin devam edebileceğine işaret ediyor."
 key_points:
   - "Ticaret ateşkesi 10 Temmuz 2027 tarihine kadar uzatıldı."

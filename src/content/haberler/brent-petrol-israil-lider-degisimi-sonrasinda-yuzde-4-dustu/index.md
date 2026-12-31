@@ -1,5 +1,5 @@
 ---
-title: "Brent petrol İsrail'deki lider değişimi sonrasında yüzde 4 düştü"
+title: "Brent Petrol İsrail'deki Lider Değişimi Sonrasında Yüzde 4 Düştü"
 description: "İsrail'de hükümet değişimi ve ABD Temsilciler Meclisi'nin kararı sonrasında petrol fiyatları geriledi. Brent petrol 11 Aralık 2026 tarihinde varil başına 86,58 dolara kadar indi."
 date: 2026-12-11T08:17:32.000Z
 category: "ekonomi"

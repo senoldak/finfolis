@@ -1,5 +1,5 @@
 ---
-title: "Çin’in 2026 termal kömür ithalatı kış stoklarına bağlı"
+title: "Çin’in 2026 Termal Kömür İthalatı Kış Stoklarına Bağlı"
 description: "Çin’in 2026 yılı termal kömür ithalatı için 295 milyon tonluk bir merkez senaryo öngörülüyor. Yıl sonu hedefine ulaşılması, kış aylarındaki stok yenileme hızına bağlı görünüyor."
 date: 2026-11-09T22:00:58.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "24,72 milyon ton"
   - etiket: "Stok karşılama süresi"
     deger: "35 gün"
-tablo: {"baslik":"2026 Termal kömür ithalat senaryoları","sutunlar":["Senaryo","Miktar (Milyon Ton)"],"satirlar":[["Alt sınır","285"],["Merkez senaryo","295"],["Üst sınır","310"]]}
+tablo: {"baslik":"2026 Termal Kömür İthalat Senaryoları","sutunlar":["Senaryo","Miktar (Milyon Ton)"],"satirlar":[["Alt sınır","285"],["Merkez senaryo","295"],["Üst sınır","310"]]}
 why_matters: "Çin’in kömür ithalatı, küresel kuru yük piyasaları ve Panamax tipi gemi talebi üzerinde doğrudan etkili olduğu için yakından izleniyor."
 key_points:
   - "2026 termal kömür ithalatı için 295 milyon tonluk merkez senaryo öngörülüyor."

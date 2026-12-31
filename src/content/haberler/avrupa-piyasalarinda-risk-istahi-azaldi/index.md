@@ -1,5 +1,5 @@
 ---
-title: "Avrupa piyasalarında risk iştahı azaldı"
+title: "Avrupa Piyasalarında Risk İştahı Azaldı"
 description: "Avrupa seansında hisseler baskı altında kalırken altın değer kazandı. Dolar ise haftanın son işlem gününde geriledi."
 date: 2026-12-11T08:33:23.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 4,87"
   - etiket: "Altın"
     deger: "3.710 dolar"
-tablo: {"baslik":"Piyasalarda güncel oranlar","sutunlar":["Gösterge","Değişim"],"satirlar":[["Almanya DAX","-yüzde 2,2"],["Fransa CAC 40","-yüzde 1,7"],["S&P 500 vadeli","-yüzde 0,8"],["Nasdaq vadeli","-yüzde 1,2"],["ABD 10 yıllık tahvil getirisi","-5,5 baz puan"],["Altın","+yüzde 0,8"]]}
+tablo: {"baslik":"Piyasalarda Güncel Oranlar","sutunlar":["Gösterge","Değişim"],"satirlar":[["Almanya DAX","-yüzde 2,2"],["Fransa CAC 40","-yüzde 1,7"],["S&P 500 vadeli","-yüzde 0,8"],["Nasdaq vadeli","-yüzde 1,2"],["ABD 10 yıllık tahvil getirisi","-5,5 baz puan"],["Altın","+yüzde 0,8"]]}
 why_matters: "Risk iştahının azalması ve güvenli liman arayışı, tahvil, döviz ve kıymetli maden piyasalarındaki fiyatlamaları doğrudan etkiliyor."
 key_points:
   - "Almanya DAX endeksi yüzde 2,2, Fransa CAC 40 endeksi yüzde 1,7 geriledi."

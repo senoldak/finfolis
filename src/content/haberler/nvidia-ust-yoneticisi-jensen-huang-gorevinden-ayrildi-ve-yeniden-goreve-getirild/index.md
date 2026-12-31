@@ -1,5 +1,5 @@
 ---
-title: "Nvidia üst yöneticisi Jensen Huang görevinden ayrıldı ve yeniden göreve getirildi"
+title: "Nvidia Üst Yöneticisi Jensen Huang Görevinden Ayrıldı ve Yeniden Göreve Getirildi"
 description: "Nvidia üst yöneticisi Jensen Huang, kurul toplantısı öncesinde istifa ettiğini açıkladıktan sonra kurul tarafından yeniden görevine iade edildi. Gelişmeler, 3 Aralık 2026 tarihinde kamuoyuna yansıdı."
 date: 2026-12-03T17:22:45.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Tahmin piyasalarında Jensen Huang'ın görevden ayrılma olasılığının izleneceği tarih."
-tablo: {"baslik":"Jensen Huang görevden ayrılma olasılıkları","sutunlar":["Dönem","Olasılık"],"satirlar":[["1 Ocak 2027","yüzde 6,2"],["1 Nisan 2027","yüzde 18,5"],["1 Temmuz 2027","yüzde 23"],["1 Ocak 2028","yüzde 33"]]}
+tablo: {"baslik":"Jensen Huang Görevden Ayrılma Olasılıkları","sutunlar":["Dönem","Olasılık"],"satirlar":[["1 Ocak 2027","yüzde 6,2"],["1 Nisan 2027","yüzde 18,5"],["1 Temmuz 2027","yüzde 23"],["1 Ocak 2028","yüzde 33"]]}
 why_matters: "Şirket yönetimindeki bu belirsizlik ve yasal inceleme çağrıları, Nvidia'nın kurumsal yönetişim süreçlerinin sorgulanmasına ve piyasalarda liderlik değişikliği beklentilerinin oluşmasına neden oluyor."
 key_points:
   - "Jensen Huang istifa etti ve kurul tarafından yeniden göreve getirildi."

@@ -1,5 +1,5 @@
 ---
-title: "Cholamandalam Investment net kârını yüzde 41 artırdı"
+title: "Cholamandalam Investment Net Kârını Yüzde 41 Artırdı"
 description: "Cholamandalam Investment and Finance, ikinci çeyrekte net kârını yüzde 41 artırarak 16,3 milyar rupiye yükseltti. Şirket yönetimi ayrıca 50 milyar rupiye kadar sermaye artırımı planlıyor."
 date: 2026-10-28T16:04:42.000Z
 category: "piyasalar"

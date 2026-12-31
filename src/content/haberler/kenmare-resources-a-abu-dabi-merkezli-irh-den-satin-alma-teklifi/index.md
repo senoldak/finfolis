@@ -1,5 +1,5 @@
 ---
-title: "Kenmare Resources'a Abu Dabi merkezli IRH'den satın alma teklifi"
+title: "Kenmare Resources'a Abu Dabi Merkezli IRH'den Satın Alma Teklifi"
 description: "Titanyum ve zirkon üreticisi Kenmare Resources, Abu Dabi merkezli International Resources Holdings (IRH) ile olası bir nakit satın alma teklifinin finansal şartlarında prensipte anlaştı. Şirket yönetimi, hisse başına 380 peni değerindeki bu teklifi hissedarlarına önerme eğiliminde olduğunu bildirdi."
 date: 2026-11-23T07:59:06.000Z
 category: "ekonomi"

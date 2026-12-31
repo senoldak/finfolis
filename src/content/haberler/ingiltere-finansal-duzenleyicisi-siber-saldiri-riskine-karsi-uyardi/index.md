@@ -1,5 +1,5 @@
 ---
-title: "İngiltere finansal düzenleyicisi siber saldırı riskine karşı uyardı"
+title: "İngiltere Finansal Düzenleyicisi Siber Saldırı Riskine Karşı Uyardı"
 description: "İngiltere Finansal Yürütme Kurumu (FCA) üst yöneticisi Nikhil Rathi, siber saldırı tehdidinin 1939 yılındaki savaş hazırlıklarıyla benzerlik gösterdiğini belirtti. Rathi, kamu kurumları ve bankaların savunma sistemlerini güçlendirme konusunda yavaş kaldığını belirtti."
 date: 2026-12-01T17:00:06.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Küresel akıllı telefon sevkiyatlarında son 14 yılın en kötü üçüncü çeyreği"
+title: "Küresel Akıllı Telefon Sevkiyatlarında Son 14 Yılın En Kötü Üçüncü Çeyreği"
 description: "Küresel akıllı telefon sevkiyatları, artan bellek çipi maliyetleri ve arz sıkıntıları nedeniyle yıllık bazda yüzde 20 geriledi. Bu düşüş, 2012 yılından bu yana en düşük üçüncü çeyrek seviyesi olarak kayda geçti."
 date: 2026-10-12T14:25:00.000Z
 category: "ekonomi"

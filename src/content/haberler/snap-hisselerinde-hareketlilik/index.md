@@ -1,5 +1,5 @@
 ---
-title: "Snap hisselerinde hareketlilik"
+title: "Snap Hisselerinde Hareketlilik"
 description: "Sosyal medya şirketi Snap Inc. hisseleri bu ay yaklaşık yüzde 20 değer kazanırken opsiyon piyasasında hareketlilik yaşandı. Cboe LiveVol verilerine göre pazartesi günü işlem hacmi aylık ortalamanın dört katını aştı."
 date: 2026-10-12T18:43:44.000Z
 category: "piyasalar"

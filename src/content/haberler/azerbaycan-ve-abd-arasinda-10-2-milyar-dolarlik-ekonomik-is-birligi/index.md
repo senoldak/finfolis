@@ -1,5 +1,5 @@
 ---
-title: "Azerbaycan ve ABD arasında 10,2 milyar dolarlık ekonomik iş birliği anlaşması"
+title: "Azerbaycan ve ABD Arasında 10,2 Milyar Dolarlık Ekonomik İş Birliği Anlaşması"
 description: "Azerbaycan, enerji ve teknoloji alanlarını kapsayan 10,2 milyar dolarlık ticari anlaşmalara imza attı. Ülke ayrıca Orta Asya ile Avrupa'yı birbirine bağlamayı hedefleyen Trump Rotası adlı transit projesine dahil oldu."
 date: 2026-12-17T11:08:38.000Z
 category: "ekonomi"

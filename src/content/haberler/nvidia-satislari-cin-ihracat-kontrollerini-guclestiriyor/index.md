@@ -1,5 +1,5 @@
 ---
-title: "Nvidia satışları Çin ihracat kontrollerini güçleştiriyor"
+title: "Nvidia Satışları Çin İhracat Kontrollerini Güçleştiriyor"
 description: "Nvidia'nın Çin'den elde ettiği gelir, ekim 2026'da sona eren çeyrekte artış kaydetti. Bu durum, ABD'nin ihracat kontrolü çabalarını zorlaştırıyor."
 date: 2026-12-05T17:07:50.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "879.868"
   - etiket: "Tencent için onaylanan çip"
     deger: "150.000"
-tablo: {"baslik":"Çin'e Onaylanan H200 çip dağılımı (Mayıs 2026)","sutunlar":["Şirket","Onaylanan Çip Adedi"],"satirlar":[["Tencent","150.000"],["Alibaba","75.000"],["Baidu","43.000"],["BYD","4.000"]]}
+tablo: {"baslik":"Çin'e Onaylanan H200 Çip Dağılımı (Mayıs 2026)","sutunlar":["Şirket","Onaylanan Çip Adedi"],"satirlar":[["Tencent","150.000"],["Alibaba","75.000"],["Baidu","43.000"],["BYD","4.000"]]}
 why_matters: "Gelişmiş çip ihracatındaki denetimler ve aracı firmalara yönelik soru işaretleri, küresel yarı iletken tedarik zincirini ve teknoloji ticaretini doğrudan etkiliyor."
 key_points:
   - "Nvidia'nın Çin geliri ekim 2026'da sona eren çeyrekte 11,05 milyar dolara ulaştı."

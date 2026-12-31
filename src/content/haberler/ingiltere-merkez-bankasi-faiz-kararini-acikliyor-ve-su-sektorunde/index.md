@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası faiz kararını açıklıyor ve su sektöründe yeni düzenleme"
+title: "İngiltere Merkez Bankası Faiz Kararını Açıklıyor ve Su Sektöründe Yeni Düzenleme"
 description: "İngiltere Merkez Bankası faiz kararını açıklayacak. Hükümet ise performans standartlarını karşılayamayan su şirketlerinin mülkiyet yapısını değiştirmeyi planlıyor."
 date: 2026-12-17T07:32:40.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "Bank of England ve Avrupa Merkez Bankası faiz kararları"
-tablo: {"baslik":"Ekonomik göstergeler ve beklentiler","sutunlar":["Gösterge","Değer"],"satirlar":[["Mevcut Faiz Oranı","yüzde 4"],["Beklenen Faiz Oranı","yüzde 4,25"],["Kasım Enflasyonu","yüzde 3,6"]]}
+tablo: {"baslik":"Ekonomik Göstergeler ve Beklentiler","sutunlar":["Gösterge","Değer"],"satirlar":[["Mevcut Faiz Oranı","yüzde 4"],["Beklenen Faiz Oranı","yüzde 4,25"],["Kasım Enflasyonu","yüzde 3,6"]]}
 why_matters: "İngiltere Merkez Bankası'nın faiz kararı borçlanma maliyetlerini belirlerken, su sektöründeki mülkiyet değişikliği kamu hizmetlerinin işleyişinde yeni bir dönemi işaret ediyor."
 key_points:
   - "Para piyasaları, BoE'nin faiz oranlarını yüzde 4,25'e yükseltme ihtimalini yüzde 75 olarak fiyatlıyor."

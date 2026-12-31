@@ -1,5 +1,5 @@
 ---
-title: "Morgan stanley üçüncü çeyrek sonuçlarını açıkladı"
+title: "Morgan Stanley Üçüncü Çeyrek Sonuçlarını Açıkladı"
 description: "Morgan Stanley, hisse senedi işlemlerindeki güçlü performansın etkisiyle üçüncü çeyrekte beklentileri aştı. Şirketin kârı 4,91 milyar dolara yükseldi."
 date: 2026-10-14T11:58:05.000Z
 category: "piyasalar"

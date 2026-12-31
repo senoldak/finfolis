@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de konut fiyatları kasım ayında üç yılın en düşük seviyesine geriledi"
+title: "İngiltere'de Konut Fiyatları Kasım Ayında Üç Yılın En Düşük Seviyesine Geriledi"
 description: "Royal Institution of Chartered Surveyors verilerine göre, kasım ayında konut fiyatlarında düşüş bildiren profesyonellerin net dengesi yüzde 41 oldu. Piyasalardaki bu zayıflama, ekim ayındaki yüzde 37'lik oranın üzerine çıktı."
 date: 2026-12-10T00:01:00.000Z
 category: "ekonomi"

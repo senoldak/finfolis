@@ -1,5 +1,5 @@
 ---
-title: "Xrp balinaları arzın yüzde 68,5 oranını kontrol ediyor"
+title: "Xrp Balinaları Arzın Yüzde 68,5 Oranını Kontrol Ediyor"
 description: "En büyük Xrp sahipleri, 10 milyon veya daha fazla token tutan cüzdanlarla arzın yüzde 68,5'ini elinde bulunduruyor. Bu oran, Kasım 2022'den bu yana görülen en yüksek seviye."
 date: 2026-10-26T22:55:29.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Altın ve gümüş fiyatları Amerikan Merkez Bankası kararı öncesinde yatay seyrediyor"
+title: "Altın ve Gümüş Fiyatları Amerikan Merkez Bankası Kararı Öncesinde Yatay Seyrediyor"
 description: "Yatırımcılar yılın son faiz kararını beklerken, altın ve gümüş fiyatları yatay bir seyir izledi. Kişisel Tüketim Harcamaları fiyat endeksi ekim ayında yıllık yüzde 3,8 enflasyon kaydetti."
 date: 2026-12-09T12:16:23.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Amerikan Merkez Bankası yılın son faiz kararını açıklayacak."
-grafik: {"baslik":"Fed faiz artışı beklentileri","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Çeyrek puanlık artış","metin":"94","deger":94},{"etiket":"50 baz puanlık artış","metin":"6","deger":6}]}
+grafik: {"baslik":"Fed Faiz Artışı Beklentileri","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Çeyrek puanlık artış","metin":"94","deger":94},{"etiket":"50 baz puanlık artış","metin":"6","deger":6}]}
 why_matters: "Amerikan Merkez Bankası'nın faiz kararı, faiz getirmeyen değerli metallere olan talebi etkileyerek 2027 yılına girerken altın ve gümüş fiyatlarının yönünü belirleyebilir."
 key_points:
   - "Ekim ayında yıllık enflasyon yüzde 3,8 olarak kaydedildi."

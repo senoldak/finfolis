@@ -1,5 +1,5 @@
 ---
-title: "Asya borsaları yapay zekâ iyimserliğiyle yükselişe geçti"
+title: "Asya Borsaları Yapay Zekâ İyimserliğiyle Yükselişe Geçti"
 description: "ABD çip üreticilerindeki değer artışının yapay zekâ sektörüne olan güveni tazelemesiyle Asya piyasaları yükseldi. Bölgedeki teknoloji hisseleri endeksleri yukarı taşıdı."
 date: 2026-12-17T00:53:03.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "Micron Technology şirketinin kazanç raporunun açıklanması"
-grafik: {"baslik":"Asya piyasalarında günlük değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Kospi Endeksi","metin":"2,1","deger":2.1},{"etiket":"MSCI Asya Pasifik","metin":"0,6","deger":0.6}]}
+grafik: {"baslik":"Asya Piyasalarında Günlük Değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Kospi Endeksi","metin":"2,1","deger":2.1},{"etiket":"MSCI Asya Pasifik","metin":"0,6","deger":0.6}]}
 why_matters: "Piyasalardaki yapay zekâ odaklı hareketlilik, küresel yatırımcıların teknoloji sektörüne olan güvenini ve ekonomik belirsizlikler karşısındaki risk iştahını yansıtması açısından önem taşıyor."
 key_points:
   - "Kospi Endeksi yüzde 2,1 oranında yükseldi."

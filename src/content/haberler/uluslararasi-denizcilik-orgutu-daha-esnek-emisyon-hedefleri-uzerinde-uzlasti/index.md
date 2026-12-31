@@ -1,5 +1,5 @@
 ---
-title: "Uluslararası Denizcilik Örgütü daha esnek emisyon hedefleri üzerinde uzlaştı"
+title: "Uluslararası Denizcilik Örgütü Daha Esnek Emisyon Hedefleri Üzerinde Uzlaştı"
 description: "Uluslararası Denizcilik Örgütü üye ülkeleri, küresel denizcilik sektörü için hazırlanan Sıfır Karbon Çerçevesi kapsamında başlangıç hedeflerini yumuşatan uzlaşı önerisini 4 Aralık 2026 tarihinde kabul etti. Düzenlemenin yürürlüğe giriş tarihi olarak 2029 yılı öngörülüyor."
 date: 2026-12-06T22:00:58.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Hindistan tahvilleri artan petrol fiyatlarıyla kazanımlarını geri verdi"
+title: "Hindistan Tahvilleri Artan Petrol Fiyatlarıyla Kazanımlarını Geri Verdi"
 description: "Artan ham petrol fiyatlarının enflasyon endişelerini tetiklemesiyle Hindistan devlet tahvilleri günü düşüşle tamamladı. Gösterge 10 yıllık tahvil faizi yüzde 7,3920 seviyesinden kapandı."
 date: 2026-10-19T12:30:45.000Z
 category: "piyasalar"

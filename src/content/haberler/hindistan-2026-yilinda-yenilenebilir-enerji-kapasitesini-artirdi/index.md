@@ -1,5 +1,5 @@
 ---
-title: "Hindistan 2026 yılında yenilenebilir enerji kapasitesini artırdı"
+title: "Hindistan 2026 Yılında Yenilenebilir Enerji Kapasitesini Artırdı"
 description: "Hindistan, 2026'nın Ocak ve Kasım ayları arasında 51,69 gigavat yenilenebilir enerji kapasitesi ekledi. Bu artışta güneş enerjisi yatırımları belirleyici oldu."
 date: 2026-12-28T18:30:00.000Z
 category: "piyasalar"

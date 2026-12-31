@@ -1,5 +1,5 @@
 ---
-title: "Ford Otosan (FROTO) son 10 ayın en sert günlük düşüşünü yaşadı"
+title: "Ford Otosan (FROTO) Son 10 Ayın En Sert Günlük Düşüşünü Yaşadı"
 description: "Ford Otosan (FROTO), 30 Ekim 2026 günü bir önceki kapanışa göre yüzde 5,4 gerileyerek 65,45 TL seviyesinden kapandı."
 date: 2026-10-29T21:00:00.000Z
 category: "borsa"

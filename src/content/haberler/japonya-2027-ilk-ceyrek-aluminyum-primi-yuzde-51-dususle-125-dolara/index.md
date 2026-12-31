@@ -1,5 +1,5 @@
 ---
-title: "Japonya'nın 2027 ilk çeyrek alüminyum primi yüzde 51 düşüşle 125 dolara indi"
+title: "Japonya'nın 2027 İlk Çeyrek Alüminyum Primi Yüzde 51 Düşüşle 125 Dolara İndi"
 description: "Japonya'ya ithal edilen birincil alüminyum için belirlenen prim, 2026'nın son çeyreğindeki 255 dolardan 125 dolara geriledi. Bu düşüş, bölgedeki arzın artması ve alım iştahının zayıflamasıyla gerçekleşti."
 date: 2026-12-30T11:00:37.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "233.400 ton"
   - etiket: "Spot Prim Düşüşü"
     deger: "Yüzde 57,81"
-tablo: {"baslik":"Japonya alüminyum primlerindeki değişim","sutunlar":["Dönem","Prim (Dolar/ton)"],"satirlar":[["2026 4. Çeyrek","255"],["2027 1. Çeyrek","125"]]}
+tablo: {"baslik":"Japonya Alüminyum Primlerindeki Değişim","sutunlar":["Dönem","Prim (Dolar/ton)"],"satirlar":[["2026 4. Çeyrek","255"],["2027 1. Çeyrek","125"]]}
 why_matters: "Alüminyum primlerindeki bu düşüş, Asya'daki arz fazlası ve zayıf talep koşullarının sanayi metalleri üzerindeki baskısını yansıtıyor."
 cover: kapak.png
 coverAlt: "Küresel · Japonya'nın 2027 ilk çeyrek alüminyum primi yüzde 51 düşüşle 125 dolara indi"

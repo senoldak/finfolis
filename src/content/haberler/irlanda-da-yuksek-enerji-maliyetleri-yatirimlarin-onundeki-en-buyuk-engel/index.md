@@ -1,5 +1,5 @@
 ---
-title: "İrlanda'da yüksek enerji maliyetleri yatırımların önündeki en büyük engel"
+title: "İrlanda'da Yüksek Enerji Maliyetleri Yatırımların Önündeki En Büyük Engel"
 description: "Avrupa Yatırım Bankası'nın yıllık yatırım anketine göre, İrlanda'daki şirketlerin yüzde 87'si enerji maliyetlerini en büyük engel olarak gösterdi. Araştırmanın sonuçları 8 Aralık 2026 tarihinde yayımlandı."
 date: 2026-12-08T11:40:01.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 86"
   - etiket: "AB Personel Ortalaması"
     deger: "yüzde 79"
-tablo: {"baslik":"İrlanda ve Avrupa Birliği Yatırım engelleri karşılaştırması","sutunlar":["Engel Türü","İrlanda","Avrupa Birliği Ortalaması"],"satirlar":[["Yüksek Enerji Maliyeti","yüzde 87","yüzde 77"],["Nitelikli Personel Eksikliği","yüzde 86","yüzde 79"],["Gümrük ve Tarife Değişiklikleri","yüzde 80","yüzde 51"],["Lojistik ve Taşımacılık Aksamaları","yüzde 65","yüzde 45"]]}
+tablo: {"baslik":"İrlanda ve Avrupa Birliği Yatırım Engelleri Karşılaştırması","sutunlar":["Engel Türü","İrlanda","Avrupa Birliği Ortalaması"],"satirlar":[["Yüksek Enerji Maliyeti","yüzde 87","yüzde 77"],["Nitelikli Personel Eksikliği","yüzde 86","yüzde 79"],["Gümrük ve Tarife Değişiklikleri","yüzde 80","yüzde 51"],["Lojistik ve Taşımacılık Aksamaları","yüzde 65","yüzde 45"]]}
 why_matters: "Yüksek enerji maliyetleri ve nitelikli personel eksikliği, İrlanda'daki şirketlerin yatırım yapmasını zorlaştırarak ülke ekonomisinin büyümesini ve rekabet gücünü etkiliyor."
 key_points:
   - "İrlanda'daki şirketlerin yüzde 87'si enerji maliyetlerini en büyük engel olarak gösterdi."

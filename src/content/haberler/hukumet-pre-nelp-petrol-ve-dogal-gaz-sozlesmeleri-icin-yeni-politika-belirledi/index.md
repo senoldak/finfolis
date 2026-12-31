@@ -1,5 +1,5 @@
 ---
-title: "Hükümet, pre-NELP petrol ve doğal gaz sözleşmeleri için yeni politika belirledi"
+title: "Hükümet, Pre-NELP Petrol ve Doğal Gaz Sözleşmeleri İçin Yeni Politika Belirledi"
 description: "Hükümet, pre-NELP kapsamındaki yedi petrol ve doğal gaz sahası için sözleşme uzatma politikasını güncelledi. Yeni düzenlemeyle birlikte devletin kâr payı oranları artırıldı."
 date: 2026-11-22T06:16:04.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "Yüzde 10"
   - etiket: "Başvuru süresi"
     deger: "2 yıl"
-tablo: {"baslik":"Uzatılmış dönemlerde devletin kâr payı artış oranları","sutunlar":["Dönem","Artış (Yüzde Puan)"],"satirlar":[["İlk 10 yıl","10"],["Sonraki 10 yıl","5"],["Takip eden 10 yıl","2,5"]]}
+tablo: {"baslik":"Uzatılmış Dönemlerde Devletin Kâr Payı Artış Oranları","sutunlar":["Dönem","Artış (Yüzde Puan)"],"satirlar":[["İlk 10 yıl","10"],["Sonraki 10 yıl","5"],["Takip eden 10 yıl","2,5"]]}
 why_matters: "Bu düzenleme, enerji sahalarının ekonomik ömrünü uzatmayı ve bu süreçte devletin elde edeceği kâr payını artırmayı amaçlayan bir politika değişikliğini temsil ediyor."
 key_points:
   - "Yedi petrol ve doğal gaz sahası için yeni sözleşme uzatma kuralları belirlendi."

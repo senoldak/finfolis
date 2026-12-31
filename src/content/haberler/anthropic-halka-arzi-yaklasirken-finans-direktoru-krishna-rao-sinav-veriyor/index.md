@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arzı yaklaşırken finans direktörü Krishna Rao sınav veriyor"
+title: "Anthropic Halka Arzı Yaklaşırken Finans Direktörü Krishna Rao Sınav Veriyor"
 description: "Yapay zeka şirketi Anthropic'in halka arz hazırlıkları sürerken, finans direktörü Krishna Rao gelir artışının sürdürülebilir karlılığa dönüşüp dönüşmeyeceği sorusuyla karşı karşıya kalıyor."
 date: 2026-10-27T12:12:49.000Z
 category: "ekonomi"

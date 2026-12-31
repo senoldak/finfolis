@@ -1,5 +1,5 @@
 ---
-title: "Ödeme şirketlerinin hisselerinde düşüş görüldü"
+title: "Ödeme Şirketlerinin Hisselerinde Düşüş Görüldü"
 description: "Pine Labs, Paytm ve One MobiKwik hisseleri, Birleşik Ödeme Arayüzü işlemlerine yönelik ücret düzenlemesinde gecikme yaşanabileceği haberleriyle geriledi."
 date: 2026-11-19T12:28:16.000Z
 category: "piyasalar"

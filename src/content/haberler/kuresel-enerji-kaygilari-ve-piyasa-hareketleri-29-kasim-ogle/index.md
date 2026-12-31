@@ -1,5 +1,5 @@
 ---
-title: "Küresel Enerji kaygıları ve piyasa hareketleri · 29 Kasım, öğle"
+title: "Küresel Enerji Kaygıları ve Piyasa Hareketleri · 29 Kasım, Öğle"
 description: "Avrupa'da enerji fiyatlarına yönelik riskler sürerken finansal piyasalarda hareketlilik yaşanıyor. Büyük yatırımcılar portföylerinde düzenlemelere gidiyor."
 date: 2026-11-29T12:50:54.000Z
 category: "ekonomi"

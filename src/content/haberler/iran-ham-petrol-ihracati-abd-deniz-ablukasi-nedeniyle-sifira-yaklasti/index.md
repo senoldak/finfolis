@@ -1,5 +1,5 @@
 ---
-title: "İran'ın ham petrol ihracatı ABD deniz ablukası nedeniyle sıfıra yaklaştı"
+title: "İran'ın Ham Petrol İhracatı ABD Deniz Ablukası Nedeniyle Sıfıra Yaklaştı"
 description: "İran'ın ham petrol ihracatı, yaklaşık yarım yıldır süren ABD deniz ablukası nedeniyle hemen hemen tamamen durdu. Ağırlıklı olarak petrol ürünlerinden oluşan ihracatın değeri aylık en fazla 300 milyon dolara geriledi."
 date: 2026-12-28T11:00:43.000Z
 category: "piyasalar"

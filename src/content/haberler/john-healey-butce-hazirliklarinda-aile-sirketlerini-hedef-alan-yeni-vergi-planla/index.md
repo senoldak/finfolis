@@ -1,5 +1,5 @@
 ---
-title: "John Healey bütçe hazırlıklarında aile şirketlerini hedef alan yeni vergi planları üzerinde çalışıyor"
+title: "John Healey Bütçe Hazırlıklarında Aile Şirketlerini Hedef Alan Yeni Vergi Planları Üzerinde Çalışıyor"
 description: "Hazine, aile şirketlerinin çocuklara devredilmesinde gelir vergisi uygulanması yönündeki planları değerlendiriyor. Bu hamlenin vergi faturasını neredeyse iki katına çıkarabileceği belirtiliyor."
 date: 2026-10-19T07:25:12.000Z
 category: "piyasalar"

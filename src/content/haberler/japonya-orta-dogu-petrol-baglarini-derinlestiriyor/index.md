@@ -1,5 +1,5 @@
 ---
-title: "Japonya Orta Doğu petrol bağlarını derinleştiriyor"
+title: "Japonya Orta Doğu Petrol Bağlarını Derinleştiriyor"
 description: "Japonya, İran savaşının ardından stratejik petrol rezervlerini artırma ve uzun vadeli tedarik anlaşmalarını yenileme kararı aldı. Ülke, maliyet ve rafineri uyumluluğu nedeniyle Orta Doğu ham petrolüne yöneliyor."
 date: 2026-12-10T09:15:55.000Z
 category: "ekonomi"

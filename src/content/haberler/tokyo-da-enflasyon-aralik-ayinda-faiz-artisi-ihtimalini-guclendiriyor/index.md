@@ -1,5 +1,5 @@
 ---
-title: "Tokyo'da enflasyon aralık ayında faiz artışı ihtimalini güçlendiriyor"
+title: "Tokyo'da Enflasyon Aralık Ayında Faiz Artışı İhtimalini Güçlendiriyor"
 description: "Tokyo'da kasım ayında tüketici enflasyonu yüzde 2,9'a yükseldi. Bu gelişme, Japonya Merkez Bankasının aralık ayında faiz artırabileceği beklentilerini destekliyor."
 date: 2026-11-27T02:10:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Çin'in petrol talebi 2030 öncesinde zirve yapacak"
+title: "Çin'in Petrol Talebi 2030 Öncesinde Zirve Yapacak"
 description: "Çin'de petrol tüketiminin, ulaşımda elektrifikasyonun hızlanması ve ekonomik yapıdaki değişimlerle 2030 yılından önce yıllık 700 milyon ton seviyesinde zirveye ulaşması bekleniyor. Bu öngörü, ülkenin enerji görünümüne ilişkin hazırlanan güncel raporda yer aldı."
 date: 2026-12-08T11:00:31.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2030"
   olay: "15. Beş Yıllık Plan döneminin sonu ve petrol tüketiminde zirve beklentisi"
-tablo: {"baslik":"Petrokimya hammaddesi talep projeksiyonu","sutunlar":["Dönem","Talep (milyon ton/yıl)"],"satirlar":[["Mevcut","200"],["2045 Projeksiyonu","300"]]}
-grafik: {"baslik":"Petrokimya hammaddesi talebi beklentisi","simge":"sepet","birimEtiket":"milyon ton/yıl","birim":20,"satirlar":[{"etiket":"Güncel","metin":"200","deger":200},{"etiket":"2045 Tahmini","metin":"300","deger":300}]}
+tablo: {"baslik":"Petrokimya Hammaddesi Talep Projeksiyonu","sutunlar":["Dönem","Talep (milyon ton/yıl)"],"satirlar":[["Mevcut","200"],["2045 Projeksiyonu","300"]]}
+grafik: {"baslik":"Petrokimya Hammaddesi Talebi Beklentisi","simge":"sepet","birimEtiket":"milyon ton/yıl","birim":20,"satirlar":[{"etiket":"Güncel","metin":"200","deger":200},{"etiket":"2045 Tahmini","metin":"300","deger":300}]}
 why_matters: "Çin'in dünyanın en büyük enerji tüketicilerinden biri olması nedeniyle, ülkedeki talep değişimleri ve enerji kaynaklarındaki dönüşüm, küresel enerji piyasaları üzerinde etkili oluyor."
 key_points:
   - "Çin'in petrol talebi 2030 öncesinde yıllık 700 milyon ton ile zirve yapacak."

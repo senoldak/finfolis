@@ -1,5 +1,5 @@
 ---
-title: "Hargreaves Lansdown sahipleri siber saldırı öncesi temettü çekti"
+title: "Hargreaves Lansdown Sahipleri Siber Saldırı Öncesi Temettü Çekti"
 description: "Yatırım platformunun özel sermaye sahipleri veri ihlalinden önce temettü ödemeleri aldı. Şirketin iki milyondan fazla müşterisi bulunuyor."
 date: 2026-12-11T14:35:23.000Z
 category: "piyasalar"

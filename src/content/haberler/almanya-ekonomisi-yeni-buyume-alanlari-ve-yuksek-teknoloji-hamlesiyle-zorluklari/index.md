@@ -1,5 +1,5 @@
 ---
-title: "Almanya ekonomisi yeni büyüme alanları ve yüksek teknoloji hamlesiyle zorlukları aşmaya çalışıyor"
+title: "Almanya Ekonomisi Yeni Büyüme Alanları ve Yüksek Teknoloji Hamlesiyle Zorlukları Aşmaya Çalışıyor"
 description: "Almanya ekonomisi, artan maliyetler ve Çin rekabeti gibi yapısal sorunlarla mücadele ederken hükümet yüksek teknoloji ajandasını devreye soktu. Federal İstatistik Ofisi Destatis'e göre geçen yıl gayri safi yurt içi hasıla yüzde 0,2 oranında sınırlı bir artış gösterdi."
 date: 2026-10-22T09:10:00.000Z
 category: "ekonomi"

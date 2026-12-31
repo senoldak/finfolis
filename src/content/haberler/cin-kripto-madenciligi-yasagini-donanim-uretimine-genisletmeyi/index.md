@@ -1,5 +1,5 @@
 ---
-title: "Çin kripto madenciliği yasağını donanım üretimine genişletmeyi planlıyor"
+title: "Çin Kripto Madenciliği Yasağını Donanım Üretimine Genişletmeyi Planlıyor"
 description: "Çin Ulusal Kalkınma ve Reform Komisyonu, kripto madenciliği yasağının kapsamını madencilik ekipmanı üretimi ve havuz işletmeciliğini içerecek şekilde genişletmeyi önerdi. Teklif için kamuoyu görüşü 21 Ocak 2027 tarihine kadar alınacak."
 date: 2026-12-23T09:00:17.000Z
 category: "kripto"
@@ -25,18 +25,18 @@ coverAlt: "Küresel hashrate payı %11,7"
 coverSitede: false
 ---
 
-### Genişletilmiş yasak kapsamı
+### Genişletilmiş Yasak Kapsamı
 
 Çin Ulusal Kalkınma ve Reform Komisyonu (NDRC), kripto para madenciliği yasağını genişletmeyi önerdi. 23 Aralık 2026'da yayımlanan taslak, madencilik faaliyetlerinin tanımını genişletiyor. Yeni düzenleme, madencilik işlemini ve bu işlemin arkasındaki tüm ekosistemi hedef alıyor. Taslağa göre, madencilik ekipmanlarının üretimi, ithalatı, transferi, satışı, kullanımı, depolanması, onarımı ve modifikasyonu yasak kapsamına alınıyor. Ayrıca madencilik havuzu işletmeciliği ve madencilik yazılımlarının çalıştırılması da artık madencilik faaliyeti olarak tanımlanacak.
 
-### Geçmişten günümüze kısıtlamalar
+### Geçmişten Günümüze Kısıtlamalar
 
 Çin, kripto varlıklara yönelik kısıtlamaları 2021 yılından bu yana uyguluyor. Ülke, 2021 yılında kripto para ticaretine yasak getirmiş ve aynı dönemde ülke çapında bir madencilik kısıtlaması başlatmıştı. Bu adımların temel gerekçesi olarak finansal riskler ve enerji tüketimi gösterilmişti. Şubat 2026'da yayımlanan direktifle, madencilik ekipmanı üreticilerinin yurt içinde makine satışı yapması veya ilgili hizmetleri sağlaması engellendi.
 
-### Küresel madencilikteki konumu
+### Küresel Madencilikteki Konumu
 
 Tüm kısıtlamalara rağmen, Çin küresel kripto madenciliği piyasasındaki varlığını sürdürüyor. Hashrate Index tarafından paylaşılan dördüncü çeyrek verilerine göre, Çin halen Amerika Birleşik Devletleri ve Rusya'nın ardından dünyanın en büyük üçüncü Bitcoin madencilik merkezi konumunda. Ülke, ağı güvence altına alan toplam işlem gücünün, yani küresel Bitcoin hashrate'inin yüzde 11,7'sini oluşturuyor.
 
-### Kamuoyu görüşü süreci
+### Kamuoyu Görüşü Süreci
 
 NDRC, bu yeni önerinin kripto varlıklarla ilişkili riskleri daha etkin bir şekilde önlemeyi ve yönetmeyi amaçladığını ifade ediyor. Kurum, söz konusu taslak düzenleme için 21 Ocak 2027 tarihine kadar kamuoyu görüşü alacak. Bu süreç, düzenlemenin yürürlüğe girmesinden önceki aşamalardan birini oluşturuyor.

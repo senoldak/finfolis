@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arzı Kaliforniya vergi gelirini artırdı"
+title: "Anthropic Halka Arzı Kaliforniya Vergi Gelirini Artırdı"
 description: "Yapay zekâ şirketinin Kasım ayındaki halka arzı, eyalet bütçesine 1 milyar ABD doları kazandırdı. Bu gelir, 3 Aralık 2026 tarihinde Yasama Analist Ofisi tarafından açıklandı."
 date: 2026-12-04T00:50:00.000Z
 category: "ekonomi"

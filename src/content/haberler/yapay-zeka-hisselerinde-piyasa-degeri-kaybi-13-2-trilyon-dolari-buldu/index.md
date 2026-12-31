@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka hisselerinde piyasa değeri kaybı 13,2 trilyon doları buldu"
+title: "Yapay Zeka Hisselerinde Piyasa Değeri Kaybı 13,2 Trilyon Doları Buldu"
 description: "Yapay zeka teknolojilerine odaklanan şirketler, 2026 yılındaki zirve seviyelerinden bu yana toplam 13,2 trilyon dolarlık piyasa değeri kaybetti. Satış dalgası, özellikle ABD ara seçimlerinin ardından sektördeki düzenleme endişeleriyle hız kazandı."
 date: 2026-11-07T20:36:00.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 70"
   - etiket: "Bellek hisseleri düşüşü"
     deger: "yüzde 60"
-tablo: {"baslik":"Bazı büyük şirketlerin piyasa değeri kayıpları","sutunlar":["Şirket","Değer Kaybı"],"satirlar":[["Alphabet","1,62 trilyon dolar"],["Nvidia","1,49 trilyon dolar"],["Meta","501 milyar dolar"]]}
+tablo: {"baslik":"Bazı Büyük Şirketlerin Piyasa Değeri Kayıpları","sutunlar":["Şirket","Değer Kaybı"],"satirlar":[["Alphabet","1,62 trilyon dolar"],["Nvidia","1,49 trilyon dolar"],["Meta","501 milyar dolar"]]}
 why_matters: "Yapay zeka altyapısına yapılan devasa sermaye harcamalarının geri dönüşüne dair şüpheler ve olası düzenleme riskleri, piyasaların bu sektöre bakışını yeniden şekillendiriyor."
 key_points:
   - "Yapay zeka hisseleri 2026 zirvesinden bu yana 13,2 trilyon dolar değer kaybetti."

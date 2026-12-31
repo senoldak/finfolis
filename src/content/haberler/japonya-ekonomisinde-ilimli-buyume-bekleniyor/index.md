@@ -1,5 +1,5 @@
 ---
-title: "Japonya ekonomisinde ılımlı büyüme bekleniyor"
+title: "Japonya Ekonomisinde Ilımlı Büyüme Bekleniyor"
 description: "Japonya Merkez Bankası, ekonominin ılımlı büyümesini sürdürmesini bekliyor. Tüketici fiyat endeksindeki yıllık artış oranının yüzde 2 seviyesinin üzerine çıkması öngörülüyor."
 date: 2026-11-02T05:00:00.000Z
 category: "ekonomi"

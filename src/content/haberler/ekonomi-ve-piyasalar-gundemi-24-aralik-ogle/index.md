@@ -1,5 +1,5 @@
 ---
-title: "Ekonomi ve piyasalar gündemi · 24 Aralık, öğle"
+title: "Ekonomi ve Piyasalar Gündemi · 24 Aralık, Öğle"
 description: "Avrupa Merkez Bankası faiz artırımlarına ara vermeye hazırlanırken, küresel piyasalarda kurumsal devralma teklifleri ve merkez bankası verileri izleniyor. Çeşitli ülkelerden ekonomi ve finans gelişmeleri gündemde yer alıyor."
 date: 2026-12-24T12:32:00.000Z
 category: "ekonomi"

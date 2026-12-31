@@ -1,5 +1,5 @@
 ---
-title: "Bank of England faiz artırımına hazırlanıyor"
+title: "Bank of England Faiz Artırımına Hazırlanıyor"
 description: "Bank of England'ın kasım ayındaki toplantısında faiz artırması bekleniyor. Bu gelişme Maliye Bakanı John Healey'nin bütçesini gölgede bırakabilir."
 date: 2026-10-21T10:20:49.000Z
 category: "piyasalar"

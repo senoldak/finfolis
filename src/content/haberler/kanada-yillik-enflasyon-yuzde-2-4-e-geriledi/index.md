@@ -1,5 +1,5 @@
 ---
-title: "Kanada'da yıllık enflasyon yüzde 2,4'e geriledi"
+title: "Kanada'da Yıllık Enflasyon Yüzde 2,4'e Geriledi"
 description: "Kanada'da yıllık enflasyon, benzin fiyatlarındaki düşüşün etkisiyle Kasım ayında yüzde 2,4'e geriledi. Bu veri, Kanada Merkez Bankası'nın faiz artışlarına ara verebileceği beklentilerini güçlendirdi."
 date: 2026-12-15T13:43:57.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "27 Ocak 2027"
   olay: "Kanada Merkez Bankası faiz toplantısı"
-tablo: {"baslik":"Tüketici fiyatlarında değişim","sutunlar":["Gösterge","Ekim","Kasım"],"satirlar":[["Yıllık Enflasyon","3,1","2,4"],["Benzin Hariç Fiyatlar","2,2","2,0"]]}
-grafik: {"baslik":"Kanada yıllık enflasyon değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Ekim 2026","metin":"3,1","deger":3.1},{"etiket":"Kasım 2026","metin":"2,4","deger":2.4}]}
+tablo: {"baslik":"Tüketici Fiyatlarında Değişim","sutunlar":["Gösterge","Ekim","Kasım"],"satirlar":[["Yıllık Enflasyon","3,1","2,4"],["Benzin Hariç Fiyatlar","2,2","2,0"]]}
+grafik: {"baslik":"Kanada Yıllık Enflasyon Değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Ekim 2026","metin":"3,1","deger":3.1},{"etiket":"Kasım 2026","metin":"2,4","deger":2.4}]}
 why_matters: "Enflasyondaki yavaşlama, Kanada Merkez Bankası'nın faiz artış döngüsünü durdurabileceği beklentisini güçlendirerek para politikası üzerinde etkili oluyor."
 key_points:
   - "Yıllık enflasyon yüzde 2,4'e geriledi."

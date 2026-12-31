@@ -1,5 +1,5 @@
 ---
-title: "Stellantis dokuz Kuzey Amerika fabrikasında üretimi durduruyor"
+title: "Stellantis Dokuz Kuzey Amerika Fabrikasında Üretimi Durduruyor"
 description: "Otomotiv üreticisi, stokları azaltmak ve maliyetleri düşürmek amacıyla dokuz montaj tesisindeki faaliyetlerine bir ile sekiz hafta süreyle ara verecek. Duyuru, 14 Aralık 2026 tarihinde yapıldı."
 date: 2026-12-14T15:30:36.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Hindistan gemi inşa potansiyelini endüstriyel ölçeğe taşıma yollarını inceliyor"
+title: "Hindistan Gemi İnşa Potansiyelini Endüstriyel Ölçeğe Taşıma Yollarını İnceliyor"
 description: "FICCI ve EY ortaklığında hazırlanan raporda, Hindistan'ın gemi inşa ve onarım kapasitesini artırmak için atılması gereken adımlar ele alındı. Rapor, talep yaratma ile üretim kapasitesinin uyumlu hale getirilmesi gerektiğine dikkat çekiyor."
 date: 2026-11-22T22:00:42.000Z
 category: "piyasalar"

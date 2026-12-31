@@ -1,5 +1,5 @@
 ---
-title: "İngiltere borsalarında küresel satış dalgasıyla düşüş"
+title: "İngiltere Borsalarında Küresel Satış Dalgasıyla Düşüş"
 description: "İngiltere borsaları, küresel piyasalardaki satış dalgasının etkisiyle geriledi. FTSE 100 endeksi yüzde 1,0 değer kaybederek beş ayın en düşük seviyesine indi."
 date: 2026-11-21T05:12:07.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 0,7"
   - etiket: "Hükümet borçlanması"
     deger: "17 milyar sterlin"
-tablo: {"baslik":"İngiltere borsa endekslerinde günlük değişim","sutunlar":["Endeks","Değişim (yüzde)","Kapanış Puanı"],"satirlar":[["FTSE 100","-1,0","10.346,34"],["FTSE 250","-2,2","23.651,73"]]}
-grafik: {"baslik":"Borsa endekslerindeki değişim","simge":"banka","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"FTSE 100","metin":"1,0","deger":1},{"etiket":"FTSE 250","metin":"2,2","deger":2.2}]}
+tablo: {"baslik":"İngiltere Borsa Endekslerinde Günlük Değişim","sutunlar":["Endeks","Değişim (yüzde)","Kapanış Puanı"],"satirlar":[["FTSE 100","-1,0","10.346,34"],["FTSE 250","-2,2","23.651,73"]]}
+grafik: {"baslik":"Borsa Endekslerindeki Değişim","simge":"banka","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"FTSE 100","metin":"1,0","deger":1},{"etiket":"FTSE 250","metin":"2,2","deger":2.2}]}
 why_matters: "Küresel piyasalardaki satış dalgası, yapay zekâ değerlemeleri ve ABD faiz beklentileri gibi temel ekonomik göstergelerin İngiltere borsasındaki bankacılık ve madencilik gibi ana sektörleri nasıl etkilediğini göstermesi açısından önemlidir."
 key_points:
   - "FTSE 100 endeksi yüzde 1,0 düşüşle 10.346,34 puana geriledi."

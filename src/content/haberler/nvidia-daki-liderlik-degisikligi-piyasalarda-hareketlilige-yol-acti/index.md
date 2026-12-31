@@ -1,5 +1,5 @@
 ---
-title: "Nvidia'daki liderlik değişikliği piyasalarda hareketliliğe yol açtı"
+title: "Nvidia'daki Liderlik Değişikliği Piyasalarda Hareketliliğe Yol Açtı"
 description: "Nvidia'da Jensen Huang'ın istifasıyla başlayan süreç, yatırımcıların diğer çip üreticilerine yönelmesine neden oldu. 12 Kasım 2026 itibarıyla Nvidia hisseleri haftalık bazda yüzde 11 düşüş gösterdi."
 date: 2026-11-13T03:59:40.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Kasım"
   olay: "Nvidia bilanço açıklaması"
-tablo: {"baslik":"Haftalık hisse senedi değişimleri","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["AMD","30"],["Broadcom","24"],["Infineon","14"],["Texas Instruments","13"],["Analog Devices","12"],["TSMC","11"],["Nvidia","-11"]]}
+tablo: {"baslik":"Haftalık Hisse Senedi Değişimleri","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["AMD","30"],["Broadcom","24"],["Infineon","14"],["Texas Instruments","13"],["Analog Devices","12"],["TSMC","11"],["Nvidia","-11"]]}
 why_matters: "Nvidia'nın liderlik krizi, yapay zekâ çip tedarik zincirinde dengeleri değiştirebilir ve yatırımcıların sektördeki diğer oyunculara olan ilgisini artırarak piyasa dinamiklerini yeniden şekillendirebilir."
 key_points:
   - "Nvidia hisseleri 12 Kasım 2026 haftasında yüzde 11 değer kaybetti."

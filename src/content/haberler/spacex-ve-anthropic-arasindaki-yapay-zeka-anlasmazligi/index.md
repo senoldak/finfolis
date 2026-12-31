@@ -1,5 +1,5 @@
 ---
-title: "SpaceX ve Anthropic arasındaki yapay zekâ anlaşmazlığı"
+title: "SpaceX ve Anthropic Arasındaki Yapay Zekâ Anlaşmazlığı"
 description: "SpaceX'in Grok sistemini eğitmek için Anthropic modellerini kullandığına dair haberlerin ardından Elon Musk, erişimi kendisinin kestiğini açıkladı. Şirketler arasındaki veri mülkiyeti tartışması, iki kurum arasındaki iş birliği sürecini gündeme getirdi."
 date: 2026-12-30T19:43:26.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Hanwha Ocean 10 adet LNG gemisi için 3,2222 trilyon wonluk sipariş aldı"
+title: "Hanwha Ocean 10 Adet LNG Gemisi İçin 3,2222 Trilyon Wonluk Sipariş Aldı"
 description: "Şirket tarihinin en büyük ticari gemi inşa sözleşmesi olan bu anlaşma, kısmi iptal hakkı içeriyor. Siparişin toplam değeri, Hanwha Ocean'ın geçen yılki yıllık gelirinin yüzde 25,2'sine denk geliyor."
 date: 2026-12-17T22:00:41.000Z
 category: "piyasalar"

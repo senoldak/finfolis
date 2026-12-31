@@ -1,5 +1,5 @@
 ---
-title: "Singapur bankalarının hisseleri ekim sonundan bu yana düşüşte"
+title: "Singapur Bankalarının Hisseleri Ekim Sonundan Bu Yana Düşüşte"
 description: "OCBC, DBS ve UOB bankalarının hisseleri 11 Aralık 2026 tarihinde geriledi. Bu düşüş, ABD Merkez Bankasının 9 Aralık tarihinde faiz oranlarını artırmasının ardından hızlandı."
 date: 2026-12-11T13:20:00.000Z
 category: "ekonomi"

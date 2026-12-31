@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların borç ödemelerinde büyük artış"
+title: "Amerikalıların Borç Ödemelerinde Büyük Artış"
 description: "Federal Reserve tarafından yayımlanan ankete göre, 2025 yılı sonuna kadar olan üç yıllık dönemde kredi ödemelerini aksatan ailelerin oranı yüzde 20'ye yükseldi. Bu oran 2010 yılından bu yana görülen en yüksek seviye oldu."
 date: 2026-10-09T19:18:24.000Z
 category: "ekonomi"

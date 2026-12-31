@@ -1,5 +1,5 @@
 ---
-title: "Rusya'nın Ust-Luga limanındaki tesiste insansız hava aracı saldırısıyla yangın çıktı"
+title: "Rusya'nın Ust-Luga Limanındaki Tesiste İnsansız Hava Aracı Saldırısıyla Yangın Çıktı"
 description: "Rusya'nın Baltık Denizi kıyısındaki Ust-Luga limanında insansız hava aracı saldırısı sonucu yangın çıktı. Ukrayna ordusu saldırıyı teyit etti."
 date: 2026-11-12T11:00:47.000Z
 category: "piyasalar"

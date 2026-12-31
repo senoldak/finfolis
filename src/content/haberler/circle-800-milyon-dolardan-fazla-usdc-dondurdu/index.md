@@ -1,5 +1,5 @@
 ---
-title: "Circle 800 milyon dolardan fazla USDC dondurdu"
+title: "Circle 800 Milyon Dolardan Fazla USDC Dondurdu"
 description: "Binance borsasında yaşanan yaklaşık 6,3 milyar dolarlık güvenlik ihlalinin ardından Circle, 800 milyon dolardan fazla USDC varlığını dondurdu. Olay sonrasında stablecoin ihraççısı şirketlerin toplamda 2,5 milyar doların üzerinde fonu ablukaya aldığı bildirildi."
 date: 2026-10-30T17:58:19.000Z
 category: "kripto"

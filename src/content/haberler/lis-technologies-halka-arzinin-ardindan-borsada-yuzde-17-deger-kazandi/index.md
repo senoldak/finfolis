@@ -1,5 +1,5 @@
 ---
-title: "LIS Technologies halka arzının ardından borsada yüzde 17 değer kazandı"
+title: "LIS Technologies Halka Arzının Ardından Borsada Yüzde 17 Değer Kazandı"
 description: "Lazerle uranyum zenginleştirme teknolojisi geliştiren şirket, 17 Aralık 2026 tarihinde gerçekleşen ilk işlem gününde 18,6 milyon dolar fon topladı. Hisseler, 6 dolarlık halka arz fiyatının ardından günü 7,03 dolardan kapattı."
 date: 2026-12-17T17:00:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Önümüzdeki aylar"
   olay: "Lazerle uranyum zenginleştirme deneylerinin ilk sonuçlarının açıklanması."
-grafik: {"baslik":"Halka arz fiyatı ve ilk gün kapanışı","simge":"lira","birimEtiket":"Dolar","birim":0.5,"satirlar":[{"etiket":"Halka Arz Fiyatı","metin":"6,00","deger":6},{"etiket":"İlk Gün Kapanışı","metin":"7,03","deger":7.03}]}
+grafik: {"baslik":"Halka Arz Fiyatı ve İlk Gün Kapanışı","simge":"lira","birimEtiket":"Dolar","birim":0.5,"satirlar":[{"etiket":"Halka Arz Fiyatı","metin":"6,00","deger":6},{"etiket":"İlk Gün Kapanışı","metin":"7,03","deger":7.03}]}
 why_matters: "Nükleer yakıt tedarikinde Rusya'nın baskın olduğu bir piyasada, lazer tabanlı yeni bir zenginleştirme teknolojisinin ticarileşme çabası, enerji arz güvenliği açısından kritik bir gelişme olarak izleniyor."
 key_points:
   - "Halka arzdan 18,6 milyon dolar fon toplandı."

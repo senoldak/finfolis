@@ -1,5 +1,5 @@
 ---
-title: "İran'da doğal gaz üretimi artarken tasarruf çağrısı yapıldı"
+title: "İran'da Doğal Gaz Üretimi Artarken Tasarruf Çağrısı Yapıldı"
 description: "İran'da günlük doğal gaz üretimi 730 milyon metreküpe yükselirken, yetkililer kış mevsimi nedeniyle hane halkından ısınma konusunda tasarruf yapmalarını istedi. Üretim verileri 9 Aralık 2026 tarihli raporlara yansıdı."
 date: 2026-12-09T15:30:00.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Enerji sıkıntısı nedeniyle kamu kurumları ve devlet daireleri tatil edildi."
-tablo: {"baslik":"İran'da günlük doğal gaz üretimi","sutunlar":["Gün","Üretim (milyon metreküp)"],"satirlar":[["Pazar","709"],["Pazartesi","715"],["Salı","730"]]}
-grafik: {"baslik":"Günlük doğal Gaz üretimi","simge":"sepet","birimEtiket":"milyon metreküp","birim":50,"satirlar":[{"etiket":"Pazar","metin":"709","deger":709},{"etiket":"Pazartesi","metin":"715","deger":715},{"etiket":"Salı","metin":"730","deger":730}]}
+tablo: {"baslik":"İran'da Günlük Doğal Gaz Üretimi","sutunlar":["Gün","Üretim (milyon metreküp)"],"satirlar":[["Pazar","709"],["Pazartesi","715"],["Salı","730"]]}
+grafik: {"baslik":"Günlük Doğal Gaz Üretimi","simge":"sepet","birimEtiket":"milyon metreküp","birim":50,"satirlar":[{"etiket":"Pazar","metin":"709","deger":709},{"etiket":"Pazartesi","metin":"715","deger":715},{"etiket":"Salı","metin":"730","deger":730}]}
 why_matters: "Doğal gaz arzındaki sıkıntılar, kış aylarında ısınma ve elektrik üretimi gibi temel hizmetlerin aksamasına yol açarak ülke genelinde enerji güvenliği risklerini artırıyor."
 key_points:
   - "Günlük doğal gaz üretimi 730 milyon metreküpe ulaştı."
@@ -31,15 +31,15 @@ coverAlt: "Küresel · İran'da doğal gaz üretimi artarken tasarruf çağrıs�
 coverSitede: false
 ---
 
-### Üretim artış eğilimi
+### Üretim Artış Eğilimi
 
 İran'da doğal gaz üretimi, kış mevsiminin getirdiği talep artışıyla birlikte hafta içinde yükseliş eğilimi gösterdi. Ulusal İran Gaz Şirketi verilerine dayanan analizlere göre, günlük doğal gaz üretimi 6 Aralık 2026'da 709 milyon metreküp seviyesindeyken, 7 Aralık 2026'da 715 milyon metreküpe, 8 Aralık 2026'da ise 730 milyon metreküpe ulaştı. Bu artış, ülkenin enerji altyapısını güçlendirme çalışmalarının bir parçası.
 
-### Enerji arzında kısıtlamalar
+### Enerji Arzında Kısıtlamalar
 
 Üretimdeki artışa rağmen, ülke genelinde yaşanan doğal gaz arzı sıkıntıları günlük yaşamı etkilemeye devam ediyor. Enerji yetersizliği ve mevsimsel hastalıkların artışı nedeniyle, 9 Aralık 2026 Çarşamba günü kamu kurumları ve devlet daireleri için tatil ilan edildi. Yetkililer, hane halkına ısınma konusunda tasarruf yapmaları yönünde çağrıda bulunuyor.
 
-### Arz açığı ve altyapı çalışmaları
+### Arz Açığı ve Altyapı Çalışmaları
 
 İranlı yetkililerin paylaştığı verilere göre, mevcut durumda günlük 250 ila 300 milyon metreküp arasında doğal gaz açığı yaşanıyor. Kışın en soğuk günlerinde bu açığın günlük 430 milyon metreküpe kadar çıkabileceği öngörülüyor. Bu açığı dengelemek amacıyla 350 milyon dolar değerinde 10 stratejik petrol ve gaz projesi devreye alındı. Bu projelerin günlük gaz üretim kapasitesine 32 milyon metreküp katkı sağlaması hedefleniyor.
 

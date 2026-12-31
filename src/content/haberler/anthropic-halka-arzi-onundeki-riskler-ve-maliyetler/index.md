@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arzı önündeki riskler ve maliyetler"
+title: "Anthropic Halka Arzı Önündeki Riskler ve Maliyetler"
 description: "Yapay zeka alanında hızla büyüyen Anthropic, 1 trilyon dolar değerlemeyle rekor bir halka arz hazırlığı yaparken artan maliyetler ve azalan fiyatlar gibi zorluklarla karşı karşıya bulunuyor. Şirketin izahnamesine göre, rekabetin kızışması ve yüksek çip kiralama borçları endişe yaratıyor."
 date: 2026-10-28T02:17:09.000Z
 category: "ekonomi"

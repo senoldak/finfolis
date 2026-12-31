@@ -43,12 +43,12 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`${adSade} nedir?`} description={aciklama}>
+<Base title={`${adSade} Nedir?`} description={aciklama}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container">
     <Breadcrumb yol={yol} />
     <header class="sayfa-bas sayfa-bas-duz">
-      <h1>{terim.terim} nedir?</h1>
+      <h1>{terim.terim} Nedir?</h1>
       <p>Finans sözlüğü</p>
     </header>
     <article class="prose sozluk-tanim">
@@ -57,7 +57,7 @@ const jsonLd = sayfaSemasi({
     {
       ilgili.length > 0 && (
         <section class="bolum">
-          <h2 class="bolum-baslik">İlgili terimler</h2>
+          <h2 class="bolum-baslik">İlgili Terimler</h2>
           <ul class="dizin-liste">
             {ilgili.map((t) => (
               <li>

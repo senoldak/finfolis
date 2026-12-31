@@ -1,5 +1,5 @@
 ---
-title: "AMD hissesi son bir yılın zirvesinden yüzde 30'un üzerinde geriledi"
+title: "AMD Hissesi Son Bir Yılın Zirvesinden Yüzde 30'un Üzerinde Geriledi"
 description: "AMD hissesi, son 12 ayın en yüksek kapanışı olan $649,42 seviyesinin yüzde 30,9 altında; son kapanış $449,04."
 date: 2026-11-05T21:00:00.000Z
 category: "borsa"

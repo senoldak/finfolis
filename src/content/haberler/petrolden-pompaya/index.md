@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "Brent Mart 2026'da %45,5 arttı, TÜFE'de motorin %14,39 yükseldi"
 coverSitede: false
 uretim: yazi-isleri
-title: "Brent Mart 2026'da %45,5 arttı, TÜFE'de motorin %14,39 yükseldi"
+title: "Brent Mart 2026'da %45,5 Arttı, TÜFE'de Motorin %14,39 Yükseldi"
 description: "Petrol fiyatından pompaya, oradan enerji ve ulaştırma kalemlerine uzanan zinciri yalnız TCMB belgelerinin kurduğu bağlarla izledik. Bağın kurulmadığı yerde yalnız aynı dönemde ne görüldüğünü yazdık."
 category: ekonomi
 why_matters: "Petrol fiyatı dünya piyasasında belirlenir, ama yansıması akaryakıt, ısınma ve toplu taşıma kalemlerinde görülür; bu kalemlerin aynı dönemde ne kadar değiştiği, aile bütçesindeki farklı harcamaların farklı hızlarla hareket ettiğini gösterir."
@@ -22,7 +22,7 @@ Mart 2026'da Brent petrolün aylık ortalama fiyatı varil başına 103,13 dolar
 
 Zinciri halka halka kurduk, ama tek bir kuralla: iki halka arasındaki bağı yalnız Türkiye Cumhuriyet Merkez Bankası (TCMB) kendi Enflasyon Raporu'nda ya da Para Politikası Kurulu (PPK) metninde kurmuşsa, o bağı kurumun cümlesine atfederek aktardık. Bağın kurulmadığı yerde yalnız aynı dönemde ne görüldüğünü yazdık. Akaryakıttaki aylık değişim, enerji grubunda, ulaştırma hizmetlerinde ve genel endekste aynı büyüklükte görülmüyor; kalemler farklı aylarda ve farklı ölçüde hareket ediyor.
 
-## Zincirin ilk halkası: varilden pompaya
+## Zincirin İlk Halkası: Varilden Pompaya
 
 Brent petrol, uluslararası fiyatlamada referans alınan ham petrol türlerinden biri. Fiyatı ABD doları ile ve varil başına verilir. Pompadaki fiyat ise litre başına ve Türk lirası ile belirlenir. İki fiyat arasında birim, para birimi, rafinaj, taşıma ve vergi gibi aşamalar var; bu yazı bu aşamaları tek tek hesaplamıyor, yalnız iki ucun aynı aylardaki değişimine bakıyor. Bu yazıdaki Brent rakamları ABD Enerji Bilgi İdaresi'nin (EIA) yayımladığı günlük spot fiyatın, St. Louis Fed'in FRED veri tabanındaki aylık ortalamaları.
 
@@ -37,13 +37,13 @@ TCMB, Mayıs 2026'da yayımladığı Enflasyon Raporu'nda bu dönem için ilk ha
 
 Bir önceki ay da bir karşılaştırma noktası veriyor. Şubat 2026'da Brent'in aylık ortalaması %6,4 arttı; aynı ay motorin %4,77, benzin %4,84, enerji grubu %1,98 yükseldi. Mart'taki hareket, büyüklük olarak bunun birkaç katı.
 
-## Eşel mobil: TCMB'nin tanımıyla
+## Eşel Mobil: TCMB'nin Tanımıyla
 
 Akaryakıt fiyatlarıyla ilgili bir vergi mekanizması da Mart 2026'dan itibaren devredeydi. TCMB'nin Mayıs 2026 Raporu'na göre akaryakıtta eşel mobil mekanizması 5 Mart 2026'da yürürlüğe girdi. TCMB'nin Ağustos 2026 Raporu'ndaki tanıma göre bu uygulama “uluslararası petrol fiyatlarındaki artışların belirli bir kısmını maktu özel tüketim vergisi (ÖTV) üzerinden” karşılıyor. Aynı Rapor'a göre rafineri fiyatındaki artışın ÖTV üzerinden karşılanma oranı, uygulamanın başlangıcında %75'ti.
 
 Yazıda mekanizmanın pompa fiyatlarına etkisini kendimiz hesaplamıyoruz ve tek tek aylardaki pompa artışlarını bu mekanizmaya bağlamıyoruz. Mekanizmayı, aylık rakamların okunduğu dönemin bir olgusu olarak, TCMB'nin tanımı ve tarihiyle aktarıyoruz.
 
-## İkinci halka: pompadan enerji kalemine
+## İkinci Halka: Pompadan Enerji Kalemine
 
 TÜFE'deki enerji grubu yalnız akaryakıtı değil, elektriği, doğal gazı, tüp gazı ve katı yakıtları da kapsıyor. Mart 2026'da motorin %14,39 artarken enerji grubu %4,75 arttı.
 
@@ -56,7 +56,7 @@ Ağustos için bağı PPK toplantı özeti kuruyor: “uluslararası petrol fiya
 ![Küçük çoklu grafik: Aylık değişim Brent ve motorinde en geniş, genel TÜFE'de en dar: Brent: Şub 2026: %6,441, Mar 2026: %45,479, Nis 2026: %13,730, May 2026: %−8,654, Haz 2026: %−20,291, Tem 2026: %−1,920, Ağu 2026: %8,739, Eyl 2026: %25,340; Motorin: Şub 2026: %4,768, Mar 2026: %14,390, Nis 2026: %12,048, May 2026: %−7,697, Haz 2026: %−4,404, Tem 2026: %7,157, Ağu 2026: %14,074, Eyl 2026: %12,934; Benzin: Şub 2026: %4,837, Mar 2026: %7,950, Nis 2026: %3,082, May 2026: %2,707, Haz 2026: %−2,451, Tem 2026: %2,379, Ağu 2026: %9,143, Eyl 2026: %11,547; Enerji: Şub 2026: %1,977, Mar 2026: %4,746, Nis 2026: %14,397, May 2026: %−0,174, Haz 2026: %−0,908, Tem 2026: %2,310, Ağu 2026: %5,454, Eyl 2026: %6,253; Ulaştırma hizmetleri: Şub 2026: %1,427, Mar 2026: %6,074, Nis 2026: %6,176, May 2026: %5,612, Haz 2026: %0,581, Tem 2026: %3,405, Ağu 2026: %4,983, Eyl 2026: %0,247; Genel TÜFE: Şub 2026: %2,964, Mar 2026: %1,939, Nis 2026: %4,182, May 2026: %1,715, Haz 2026: %0,987, Tem 2026: %1,785, Ağu 2026: %1,844, Eyl 2026: %1,840.](./graf-2.svg)
 *Bir önceki aya göre değişim, yüzde; Brent dolar cinsinden. Kaynak: EIA (FRED), TÜİK.*
 
-## Üçüncü halka: ulaştırma hizmetleri
+## Üçüncü Halka: Ulaştırma Hizmetleri
 
 Ulaştırma ana harcama grubu TÜFE'de üç parçadan oluşuyor: araç satın alımı, kişisel ulaşım araçlarının kullanımı (yakıt, bakım, parça) ve yolcu taşıma hizmetleri. Ulaştırma hizmetleri göstergesi bunlardan yalnız hizmet kısmını izliyor. Bu yüzden yıllık rakamlarda ulaştırma ana grubu ile ulaştırma hizmetleri ayrı değerler veriyor.
 
@@ -64,13 +64,13 @@ Akaryakıt yalnız kendi aracını kullananların bütçesine girmiyor. Otobüs,
 
 Ulaştırma hizmetleri göstergesi Mart 2026'da %6,07, Nisan 2026'da %6,18, Mayıs 2026'da %5,61 arttı. Mayıs ayında motorin gerilerken ulaştırma hizmetleri artmaya devam etti. Haziran 2026'da Brent'in aylık ortalaması %20,3 geriledi; ulaştırma hizmetleri o ay %0,58, Temmuz 2026'da %3,41, Ağustos 2026'da %4,98 arttı. Bu aylık sıralamayı tek tek bir neden-sonuç zinciri olarak okumuyoruz; TCMB'nin cümlesi bağın yönünü kuruyor, hangi ayda ne kadar görüleceğini değil.
 
-## Son halka: genel TÜFE
+## Son Halka: Genel TÜFE
 
 Zincirin son halkası genel tüketici fiyatları. TCMB'nin Mayıs 2026 Raporu'ndaki model çalışmasına göre ham petrol fiyatlarında yaklaşık %11'lik bir aylık artış, tüketici enflasyonunu aynı ayda ağırlıklı olarak akaryakıt fiyatları üzerinden yaklaşık 0,2 puan artırıyor. Bu, Ocak 2018–Şubat 2026 dönemi verisiyle tahmin edilmiş bir ortalama tepki; belirli bir ayın sonucu değil.
 
 Genel TÜFE'nin aylık artışı Mart 2026'da %1,94, Nisan 2026'da %4,18, Mayıs 2026'da %1,71 oldu. Ağustos 2026'da enerji grubu %5,45 artarken genel TÜFE %1,84 arttı; Eylül 2026'da da genel TÜFE'nin aylık artışı %1,84 oldu. Akaryakıttaki iki haneli aylık artışlar, genel endekste çok daha küçük bir değişim olarak görülüyor; genel endeks, akaryakıtın yanında gıdadan kiraya yüzlerce kalemi kapsıyor. Nisan'daki artışın içinde elektrik ve gaz kalemindeki yükseliş de var. Genel TÜFE'deki aylık değişimi Brent'e bağlamak, TCMB'nin kendi hesabının ötesine geçmek olur; biz bunu yapmadık.
 
-## Zincirin zayıf yerleri
+## Zincirin Zayıf Yerleri
 
 Önce dalgalanmanın büyüklüğüne bakmak işe yarıyor. Şubat–Eylül 2026 arasındaki sekiz ayda Brent'in aylık değişimi %-20,3 ile %45,5 arasında oynadı. Motorinin aylık değişimi %-7,7 ile %14,39, enerji grubununki %-0,91 ile %14,4, genel TÜFE'ninki %0,99 ile %4,18 arasında kaldı. Elektrik, gaz ve diğer yakıtlar alt grubu ise aynı sekiz ayda %-0,63 ile %23,35 arasında hareket etti. Zincirin her halkasında dalgalanma daralıyor; ama bu daralma aynı ayın rakamları arasında birebir bir oran kurmaya yetmiyor.
 
@@ -87,7 +87,7 @@ Zinciri halka halka kurmak, bazı yerlerde rakamların aynı yönde gitmediğini
 ![Tablo: Eylül 2026'da akaryakıt hızla yükselirken ulaştırma hizmetleri yatay kaldı: Yıllık: Brent: %67,907, Motorin: %67,222, Benzin: %47,853, Enerji: %46,116, Ulaşım hizmeti: %43,783, TÜFE: %29,732; Aylık: Brent: %25,340, Motorin: %12,934, Benzin: %11,547, Enerji: %6,253, Ulaşım hizmeti: %0,247, TÜFE: %1,840.](./graf-4.svg)
 *Eylül 2026, yıllık ve aylık değişim, yüzde; Brent dolar cinsinden. Kaynak: EIA (FRED), TÜİK.*
 
-## Rakamların ölçmediği
+## Rakamların Ölçmediği
 
 Okumanın birkaç ölçüm sınırı var. Brent fiyatı dolar cinsinden, TÜFE kalemleri lira cinsinden. İkisi arasındaki kur etkisini bu yazıda hesaba katmadık; bu yüzden dolar cinsinden Brent değişimi ile lira cinsinden pompa fiyatı değişimi birebir karşılaştırılamaz.
 
@@ -97,7 +97,7 @@ Temmuz 2026 bunun bir örneği. Brent'in aylık ortalaması %1,9 geriledi, ama m
 
 Son olarak TCMB'nin model hesabı bir tahmindir. %11'lik petrol artışının 0,2 puanlık etkisi geçmiş verinin ortalama ilişkisidir ve her dönemde aynı büyüklükte gerçekleşmek zorunda değildir. Petrol fiyatının bundan sonraki seyrine dair bir öngörüde bulunmuyoruz.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Brent fiyatı için FRED'deki DCOILBRENTEU serisini (Europe Brent Spot Price FOB, kaynak EIA) aldık ve FRED'in aylık ortalama seçeneğiyle aylık değerleri çektik. Aylık ve yıllık yüzde değişimleri bu ortalamalardan kendimiz hesapladık. TÜFE kalemlerinin aylık ve yıllık değişimlerini TCMB'nin Elektronik Veri Dağıtım Sistemi'nden (EVDS), TÜİK'in 2025 yılı temelli TÜFE serilerinden çektik: motorin, benzin, enerji, elektrik ve gaz, ulaştırma hizmetleri, ulaştırma ana grubu ve genel endeks. Zincirin halkaları arasındaki bağları yalnız TCMB'nin Mayıs 2026 ve Ağustos 2026 Enflasyon Raporları ile Eylül 2026 PPK toplantı özetinden kısa alıntıyla ya da kuruma atfederek kurduk. Bu belgelerin bağ kurmadığı aylarda ve kalemlerde rakamları yalnız yan yana verdik. Model tepkisi rakamları TCMB'nin kendi hesabıdır.
 

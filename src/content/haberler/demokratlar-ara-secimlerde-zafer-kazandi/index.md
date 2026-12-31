@@ -1,5 +1,5 @@
 ---
-title: "Demokratlar ara seçimlerde zafer kazandı"
+title: "Demokratlar Ara Seçimlerde Zafer Kazandı"
 description: "ABD ara seçimlerinde Demokratlar Kongre'de kritik koltukları kazandı. Başkan Donald Trump'ın yasama ajandasının kısıtlanması bekleniyor."
 date: 2026-11-04T05:53:30.000Z
 category: "piyasalar"

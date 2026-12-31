@@ -1,5 +1,5 @@
 ---
-title: "Rusya'nın deniz yoluyla ham petrol ihracatı beş yılın zirvesine çıktı"
+title: "Rusya'nın Deniz Yoluyla Ham Petrol İhracatı Beş Yılın Zirvesine Çıktı"
 description: "Rusya'nın ham petrol sevkiyatı 2026 yılının ilk 11 ayında yüzde 10,0 artarak günlük 3,54 milyon varile ulaştı. Küresel deniz yoluyla ham petrol ticareti ise aynı dönemde yüzde 6,4 daraldı."
 date: 2026-12-20T22:00:59.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 27,4"
   - etiket: "Rusya'nın Küresel Payı"
     deger: "yüzde 8,5"
-tablo: {"baslik":"Bölgelere göre ham petrol ihracat değişimi (Ocak-Kasım 2026)","sutunlar":["Bölge","Miktar (Milyon bpd)","Yıllık Değişim"],"satirlar":[["Basra Körfezi","12,88","-yüzde 27,4"],["Güney Amerika","5,54","+yüzde 30,5"],["ABD","4,03","+yüzde 6,6"],["Rusya","3,54","+yüzde 10,0"],["Batı Afrika","3,09","-yüzde 11,4"],["Kuzey Afrika","2,84","+yüzde 13,1"]]}
+tablo: {"baslik":"Bölgelere Göre Ham Petrol İhracat Değişimi (Ocak-Kasım 2026)","sutunlar":["Bölge","Miktar (Milyon bpd)","Yıllık Değişim"],"satirlar":[["Basra Körfezi","12,88","-yüzde 27,4"],["Güney Amerika","5,54","+yüzde 30,5"],["ABD","4,03","+yüzde 6,6"],["Rusya","3,54","+yüzde 10,0"],["Batı Afrika","3,09","-yüzde 11,4"],["Kuzey Afrika","2,84","+yüzde 13,1"]]}
 why_matters: "Basra Körfezi'ndeki savaşın küresel enerji arzını kısıtladığı bir dönemde, Rusya'nın pazar payını artırarak küresel ticaret akışlarını yeniden şekillendirdiğini gösteriyor."
 cover: kapak.png
 coverAlt: "Küresel · Rusya'nın deniz yoluyla ham petrol ihracatı beş yılın zirvesine çıktı"

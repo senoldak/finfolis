@@ -1,5 +1,5 @@
 ---
-title: "Yabancı yatırımcılar Asya borsalarından 50 milyar dolar çekti"
+title: "Yabancı Yatırımcılar Asya Borsalarından 50 Milyar Dolar Çekti"
 description: "Yapay zeka yatırımlarının kârlılığına dair endişelerle yabancı yatırımcılar ekim ayında Asya hisse senedi piyasalarından yaklaşık 50 milyar dolarlık çıkış yaptı. Bu rakam, bölge piyasalarında son dört ayın en büyük aylık sermaye çıkışı olarak kaydedildi."
 date: 2026-11-11T08:16:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "11 Kasım 2026"
   olay: "HSBC'nin Hindistan piyasası için görünümünü 'overweight' seviyesine yükseltmesi"
-tablo: {"baslik":"Ekim ayı endeks ve piyasa karşılaştırması","sutunlar":["Gösterge","Değişim Oranı"],"satirlar":[["MSCI Asya Pasifik (Japonya hariç)","yüzde -6,91"],["MSCI Tüm Dünya Endeksi","yüzde -1,69"]]}
+tablo: {"baslik":"Ekim Ayı Endeks ve Piyasa Karşılaştırması","sutunlar":["Gösterge","Değişim Oranı"],"satirlar":[["MSCI Asya Pasifik (Japonya hariç)","yüzde -6,91"],["MSCI Tüm Dünya Endeksi","yüzde -1,69"]]}
 why_matters: "Yapay zeka yatırımlarının kârlılığına dair şüpheler, küresel sermayenin gelişmekte olan Asya piyasalarından gelişmiş piyasalara ve güvenli limanlara çekilmesine neden oluyor."
 key_points:
   - "Asya piyasalarından ekim ayında 49,77 milyar dolar net çıkış yaşandı."

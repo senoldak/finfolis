@@ -1,5 +1,5 @@
 ---
-title: "PKF Littlejohn ve PKF O'Connor Davies 700 milyon dolarlık birleşme kararı aldı"
+title: "PKF Littlejohn ve PKF O'Connor Davies 700 Milyon Dolarlık Birleşme Kararı Aldı"
 description: "İngiliz muhasebe firması PKF Littlejohn, ABD merkezli ortağıyla birleşerek 700 milyon dolarlık bir danışmanlık şirketi kuracak. 16 Aralık 2026 tarihinde duyurulan anlaşma, iki firmanın sınır ötesi hizmet kapasitesini artırmayı hedefliyor."
 date: 2026-12-16T10:31:21.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "27,2 milyon sterlin"
   - etiket: "Çalışan sayısı"
     deger: "2.000+"
-tablo: {"baslik":"PKF Littlejohn 2025 mali yılı finansal sonuçları","sutunlar":["Gösterge","Değer"],"satirlar":[["Gelir","95,9 milyon sterlin"],["Vergi öncesi kâr","27,2 milyon sterlin"]]}
+tablo: {"baslik":"PKF Littlejohn 2025 Mali Yılı Finansal Sonuçları","sutunlar":["Gösterge","Değer"],"satirlar":[["Gelir","95,9 milyon sterlin"],["Vergi öncesi kâr","27,2 milyon sterlin"]]}
 why_matters: "Bu birleşme, ABD ve İngiltere arasındaki ticari ilişkilerin derinleşmesiyle birlikte, çok uluslu şirketlere hizmet veren danışmanlık sektöründe sınır ötesi kapasite artışına işaret ediyor."
 key_points:
   - "Birleşme ile 700 milyon dolarlık danışmanlık şirketi kuruluyor"

@@ -1,5 +1,5 @@
 ---
-title: "Japonya merkez bankası hisse senedi fonu satış hızını artırıyor"
+title: "Japonya Merkez Bankası Hisse Senedi Fonu Satış Hızını Artırıyor"
 description: "Japonya merkez bankası hisse senedi fonu satışlarını yaklaşık 2,6 kat hızlandırma kararı aldı. Bu adımla fonların elden çıkarılma süresinin 112 yıldan 43 yıla düşmesi öngörülüyor."
 date: 2026-11-01T15:30:12.000Z
 category: "borsa"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Yıllık ETF satışlarının defter değerine göre yaklaşık 860 milyar yene çıkarılması."
-tablo: {"baslik":"Japonya merkez bankası ETF satış hızları","sutunlar":["Ölçü","Mevcut hız","Ocak 2027'den itibaren"],"satirlar":[["Yıllık ETF satışları, defter değeri","Yaklaşık 330 milyar yen","Yaklaşık 860 milyar yen"],["Satışların piyasa işlem değerine oranı","Yaklaşık yüzde 0,05","Yaklaşık yüzde 0,1"],["Eylül sonu varlıkların elden çıkış süresi","Yaklaşık 112 yıl","Yaklaşık 43 yıl"]]}
-grafik: {"baslik":"Japonya merkez bankası ETF satış süreleri","simge":"banka","birimEtiket":"yıl","birim":10,"satirlar":[{"etiket":"Mevcut hız","metin":"112","deger":112},{"etiket":"Ocak 2027'den itibaren","metin":"43","deger":43}]}
+tablo: {"baslik":"Japonya Merkez Bankası ETF Satış Hızları","sutunlar":["Ölçü","Mevcut hız","Ocak 2027'den itibaren"],"satirlar":[["Yıllık ETF satışları, defter değeri","Yaklaşık 330 milyar yen","Yaklaşık 860 milyar yen"],["Satışların piyasa işlem değerine oranı","Yaklaşık yüzde 0,05","Yaklaşık yüzde 0,1"],["Eylül sonu varlıkların elden çıkış süresi","Yaklaşık 112 yıl","Yaklaşık 43 yıl"]]}
+grafik: {"baslik":"Japonya Merkez Bankası ETF Satış Süreleri","simge":"banka","birimEtiket":"yıl","birim":10,"satirlar":[{"etiket":"Mevcut hız","metin":"112","deger":112},{"etiket":"Ocak 2027'den itibaren","metin":"43","deger":43}]}
 why_matters: "Merkez bankasının on yıllar süren varlık birikimini piyasayı sarsmadan tasfiye etme çabası, yen fonlaması kullanan yatırımcılar üzerinden küresel piyasaları ve Bitcoin gibi riskli varlıkları etkileyebilir."
 key_points:
   - "Yıllık ETF satışları defter değerine göre yaklaşık 330 milyar yenden 860 milyar yene çıkıyor."

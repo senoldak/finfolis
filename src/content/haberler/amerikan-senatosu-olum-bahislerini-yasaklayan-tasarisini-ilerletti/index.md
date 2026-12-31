@@ -1,5 +1,5 @@
 ---
-title: "Amerikan Senatosu ölüm bahislerini yasaklayan tasarısını ilerletti"
+title: "Amerikan Senatosu Ölüm Bahislerini Yasaklayan Tasarısını İlerletti"
 description: "Amerika Birleşik Devletleri Senatosu, savaş, terör ve suikast gibi olaylara dayalı tahmin piyasası sözleşmelerini yasaklamayı öngören tasarıyı onayladı. Tasarı, Temsilciler Meclisine gönderildi."
 date: 2026-11-20T15:55:22.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Samsung hisseleri yapay zekâ endişeleriyle 2000'den bu yana en kötü çeyreğinde"
+title: "Samsung Hisseleri Yapay Zekâ Endişeleriyle 2000'den Bu Yana En Kötü Çeyreğinde"
 description: "Samsung Electronics hisseleri, yapay zekâ teknolojilerine yönelik azalan iyimserlik nedeniyle son 26 yılın en kötü çeyreğini geride bırakmaya hazırlanıyor. Şirket hisselerindeki üç aylık değer kaybı yüzde 34 seviyesine ulaştı."
 date: 2026-12-30T03:30:18.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 25"
   - etiket: "Kospi yıllık artış"
     deger: "yüzde 20+"
-tablo: {"baslik":"Piyasa performans göstergeleri","sutunlar":["Gösterge","Dönem","Değişim"],"satirlar":[["Samsung Hisseleri","Son 3 ay","yüzde 34 düşüş"],["Kospi Endeksi","Son 3 ay","yüzde 25 düşüş"],["Kospi Endeksi","Yıllık","yüzde 20+ artış"]]}
+tablo: {"baslik":"Piyasa Performans Göstergeleri","sutunlar":["Gösterge","Dönem","Değişim"],"satirlar":[["Samsung Hisseleri","Son 3 ay","yüzde 34 düşüş"],["Kospi Endeksi","Son 3 ay","yüzde 25 düşüş"],["Kospi Endeksi","Yıllık","yüzde 20+ artış"]]}
 why_matters: "Yapay zekâ sektöründeki büyümenin sürdürülebilirliğine dair şüpheler, teknoloji devlerinin hisse performanslarını ve genel piyasa endekslerini doğrudan etkiliyor."
 key_points:
   - "Samsung hisseleri son üç ayda yüzde 34 değer kaybetti"

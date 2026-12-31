@@ -1,5 +1,5 @@
 ---
-title: "Amerikan doları son 19 ayın en yüksek seviyesine ulaştı"
+title: "Amerikan Doları Son 19 Ayın En Yüksek Seviyesine Ulaştı"
 description: "Amerikan doları, Federal Reserve Yöneticisi Christopher Waller'ın açıklamaları ve ekonomik verilerin ardından 18 Kasım'da son 19 ayın en yüksek seviyesine çıktı. Dolar endeksi yüzde 0,3 artışla 103,87 seviyesine yükseldi."
 date: 2026-11-18T20:04:00.000Z
 category: "piyasalar"

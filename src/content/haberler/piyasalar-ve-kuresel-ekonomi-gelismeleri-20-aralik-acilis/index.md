@@ -1,5 +1,5 @@
 ---
-title: "Piyasalar ve küresel ekonomi gelişmeleri · 20 Aralık, açılış"
+title: "Piyasalar ve Küresel Ekonomi Gelişmeleri · 20 Aralık, Açılış"
 description: "Micron rekor gelir açıklarken hisseleri büyüme öngörüsüyle geriledi. Tata Motors Gujarat'ta yeni tesis için yatırım planlıyor."
 date: 2026-12-20T05:52:28.000Z
 category: "piyasalar"

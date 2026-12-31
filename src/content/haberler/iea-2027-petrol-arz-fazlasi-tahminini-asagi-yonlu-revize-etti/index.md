@@ -1,5 +1,5 @@
 ---
-title: "IEA 2027 petrol arz fazlası tahminini aşağı yönlü revize etti"
+title: "IEA 2027 Petrol Arz Fazlası Tahminini Aşağı Yönlü Revize Etti"
 description: "Uluslararası Enerji Ajansı, arzda yaşanan düşüş nedeniyle 2027 yılı için öngördüğü günlük 3,8 milyon varillik petrol fazlası tahminini 2,5 milyon varile çekti. Ajans, küresel petrol arzının Kasım ayında günlük 103,1 milyon varile gerilediğini açıkladı."
 date: 2026-12-11T13:30:00.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "1 milyon varil"
   - etiket: "Körfez İhracat Seviyesi"
     deger: "17,8 milyon varil"
-tablo: {"baslik":"2027 yılı günlük petrol arz fazlası Beklentileri","sutunlar":["Kurum","Milyon Varil"],"satirlar":[["IEA (Yeni Tahmin)","2,5"],["IEA (Önceki Tahmin)","3,8"],["Goldman Sachs","2,0"],["Rystad Energy","5,0"]]}
-grafik: {"baslik":"2027 petrol arz fazlası tahmini (günlük)","simge":"sepet","birimEtiket":"milyon varil","birim":0.2,"satirlar":[{"etiket":"Eski Tahmin","metin":"3,8","deger":3.8},{"etiket":"Yeni Tahmin","metin":"2,5","deger":2.5}]}
+tablo: {"baslik":"2027 Yılı Günlük Petrol Arz Fazlası Beklentileri","sutunlar":["Kurum","Milyon Varil"],"satirlar":[["IEA (Yeni Tahmin)","2,5"],["IEA (Önceki Tahmin)","3,8"],["Goldman Sachs","2,0"],["Rystad Energy","5,0"]]}
+grafik: {"baslik":"2027 Petrol Arz Fazlası Tahmini (Günlük)","simge":"sepet","birimEtiket":"milyon varil","birim":0.2,"satirlar":[{"etiket":"Eski Tahmin","metin":"3,8","deger":3.8},{"etiket":"Yeni Tahmin","metin":"2,5","deger":2.5}]}
 why_matters: "Petrol arzındaki değişimler, küresel enerji fiyatlarını ve ülkelerin enerji güvenliği politikalarını doğrudan etkilediği için yakından takip ediliyor."
 key_points:
   - "IEA, 2027 yılı için arz fazlası tahminini günlük 3,8 milyon varilden 2,5 milyon varile indirdi."
@@ -30,7 +30,7 @@ coverSitede: false
 
 Uluslararası Enerji Ajansı (IEA), 11 Aralık 2026 tarihinde yayımladığı aylık petrol piyasası raporunda, 2027 yılına ilişkin arz fazlası beklentilerini güncelledi. Ajans, daha önce günlük 3,8 milyon varil olarak öngördüğü arz fazlasını, arzda yaşanan düşüşleri gerekçe göstererek 2,5 milyon varil seviyesine indirdi. Küresel petrol arzı, Kasım ayında bir önceki aya göre günlük 2,3 milyon varil azalarak 103,1 milyon varil seviyesine geriledi. Bu düşüş, Ekim ayındaki artışın neredeyse tamamını geri çevirdi.
 
-### Arzda düşüşün nedenleri
+### Arzda Düşüşün Nedenleri
 Ajans, Orta Doğu ve Rusya'daki enerji altyapısına yönelik saldırıların artmasının arz üzerinde baskı oluşturduğunu belirtti. Özellikle Orta Doğu'daki üretimin düşmesi, toplam gerilemenin yarısından fazlasını oluşturdu. Körfez petrol ihracatı günlük yaklaşık 1 milyon varil azalarak 17,8 milyon varile indi; bu rakam savaş öncesi seviyelerin yüzde 28 altında. IEA, saldırıların hızının ve kapsamının, 2027 yılında üretimin eski seviyelerine dönmesine dair beklentileri azalttığını kaydetti.
 
 ### Stokların Etkisi

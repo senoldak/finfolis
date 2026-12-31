@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore KOSPI endeksinde yedi günlük düşüş"
+title: "Güney Kore KOSPI Endeksinde Yedi Günlük Düşüş"
 description: "Güney Kore KOSPI endeksi üst üste yedi işlem günüdür geriliyor. Endeks 15 Ekim 2026 tarihinde 5.554,22 puan seviyesinden kapandı."
 date: 2026-10-14T21:00:00.000Z
 category: "borsa"

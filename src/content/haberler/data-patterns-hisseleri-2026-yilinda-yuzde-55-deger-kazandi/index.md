@@ -1,5 +1,5 @@
 ---
-title: "Data Patterns hisseleri 2026 yılında yüzde 55 değer kazandı"
+title: "Data Patterns Hisseleri 2026 Yılında Yüzde 55 Değer Kazandı"
 description: "Data Patterns hisseleri 2026 yılında yüzde 54,48 oranında yükseldi. Şirket, ikinci çeyrekte zayıf gelir ve net kâr açıklamasına rağmen yılın ikinci yarısı için iyimserliğini koruyor."
 date: 2026-11-10T07:20:04.000Z
 category: "piyasalar"

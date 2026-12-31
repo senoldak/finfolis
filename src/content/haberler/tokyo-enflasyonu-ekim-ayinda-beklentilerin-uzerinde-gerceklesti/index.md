@@ -1,5 +1,5 @@
 ---
-title: "Tokyo enflasyonu ekim ayında beklentilerin üzerinde gerçekleşti"
+title: "Tokyo Enflasyonu Ekim Ayında Beklentilerin Üzerinde Gerçekleşti"
 description: "Tokyo'da tüketici fiyat endeksi ekim ayında yıllık bazda yüzde 2,8 seviyesinde gerçekleşti. Bu oran, piyasa beklentisi olan yüzde 2,7'nin üzerinde kaldı."
 date: 2026-10-29T23:30:57.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.q+5MuUv9+dQecabH.rhWeB7snpaG9kTbFO3lEvXBcIKgqGq57NBRQiTh6UldTlbCX+3G2uXX1XB/W2rn1U1hlncWSpcPmgq3rtLtOfny9m2uOOeZ5Lt+9CIpyurYgFf7V9yiistWaxjuYdeqFJuvDdeD8rT+NJN65AblYoF2Isg=="
-tablo: {"baslik":"Tokyo ekim ayı enflasyon verileri","sutunlar":["Gösterge","Gerçekleşen","Beklenen"],"satirlar":[["Manşet TÜFE","yüzde 2,8","yüzde 2,7"],["Çekirdek TÜFE","yüzde 2,6","yüzde 2,6"],["Gıda ve Enerji Hariç","yüzde 2,4","yüzde 2,7"]]}
+tablo: {"baslik":"Tokyo Ekim Ayı Enflasyon Verileri","sutunlar":["Gösterge","Gerçekleşen","Beklenen"],"satirlar":[["Manşet TÜFE","yüzde 2,8","yüzde 2,7"],["Çekirdek TÜFE","yüzde 2,6","yüzde 2,6"],["Gıda ve Enerji Hariç","yüzde 2,4","yüzde 2,7"]]}
 why_matters: "Tokyo'dan gelen bu veriler, Japonya genelindeki ekonomik eğilimlerin öncü göstergesi olması ve Japonya Merkez Bankası'nın aralık ayındaki olası faiz kararı üzerinde etkili olabilecek bir bağlam sunması nedeniyle önem taşıyor."
 cover: kapak.png
 coverAlt: "Küresel · Tokyo enflasyonu ekim ayında beklentilerin üzerinde gerçekleşti"

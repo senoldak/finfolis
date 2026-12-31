@@ -1,5 +1,5 @@
 ---
-title: "Umman yapay zekâ veri merkezleri için Hürmüz Boğazı dışında enerji sunuyor"
+title: "Umman Yapay Zekâ Veri Merkezleri İçin Hürmüz Boğazı Dışında Enerji Sunuyor"
 description: "Umman, petrol dışı gelirlerini artırmak amacıyla yapay zekâ veri merkezlerine yönelik 5,8 milyar doları aşan projeler geliştiriyor. Ülke, Hürmüz Boğazı'nın dışında yer alan konumu ve yenilenebilir enerji potansiyeliyle yatırımcıları çekmeyi hedefliyor."
 date: 2026-12-16T20:00:00.000Z
 category: "piyasalar"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "1 Şubat 2027"
   olay: "Veri merkezi enerji projeleri için ifade alma süreci sona erecek"
-tablo: {"baslik":"2026 ilk dokuz ay gelir değişimleri","sutunlar":["Gelir Kalemi","Artış Oranı"],"satirlar":[["Net Gaz","yüzde 61"],["Net Petrol","yüzde 7"],["Toplam Gelir","yüzde 16"]]}
-grafik: {"baslik":"Umman'ın yapay zeka kapasite hedefleri","simge":"banka","birimEtiket":"gigavat","birim":0.1,"satirlar":[{"etiket":"Toplam Hedef","metin":"1,65","deger":1.65},{"etiket":"Dijital Üçgen Programı","metin":"0,50","deger":0.5}]}
+tablo: {"baslik":"2026 İlk Dokuz Ay Gelir Değişimleri","sutunlar":["Gelir Kalemi","Artış Oranı"],"satirlar":[["Net Gaz","yüzde 61"],["Net Petrol","yüzde 7"],["Toplam Gelir","yüzde 16"]]}
+grafik: {"baslik":"Umman'ın Yapay Zeka Kapasite Hedefleri","simge":"banka","birimEtiket":"gigavat","birim":0.1,"satirlar":[{"etiket":"Toplam Hedef","metin":"1,65","deger":1.65},{"etiket":"Dijital Üçgen Programı","metin":"0,50","deger":0.5}]}
 why_matters: "Umman, jeopolitik risklerin bulunduğu Hürmüz Boğazı'nın dışında bir teknoloji merkezi kurarak, petrol gelirlerine bağımlı ekonomisini çeşitlendirmeyi ve küresel yapay zekâ yatırımlarından pay almayı hedefliyor."
 key_points:
   - "Toplam yapay zekâ projesi değeri 5,8 milyar doları aştı."
@@ -29,11 +29,11 @@ coverAlt: "Küresel · Umman yapay zekâ veri merkezleri için Hürmüz Boğazı
 coverSitede: false
 ---
 
-### Yatırım ve stratejik hedefler
+### Yatırım ve Stratejik Hedefler
 
 Umman, yapay zekâ veri merkezleri için Hürmüz Boğazı'nın dışında kalan bölgelerde enerji imkânları sunarak yatırımcıları cezbetmeye çalışıyor. Omantel tarafından 14 Aralık 2026'da duyurulan 1,5 milyar dolarlık Salalah veri merkezi projesi, ülkenin toplam yapay zekâ kapasitesi hedefini 1,65 gigavata çıkardı. Toplam değeri 5,8 milyar doları aşan bu projeler, Umman'ın petrol dışı sektörlere odaklanma stratejisinin bir parçası olarak öne çıkıyor. Ülke, sınırlı şebeke kapasitesi ve artan doğal gaz talebi nedeniyle veri merkezleri için özel yenilenebilir enerji çözümlerine yöneliyor. Salalah'ın Umman Denizi kıyısında, stratejik öneme sahip Hürmüz Boğazı'nın dışında yer alması, bölgedeki jeopolitik risklere karşı bir alternatif olarak değerlendiriliyor. Hükümetin 2040 vizyonu kapsamında, 2017 yılında yüzde 61 olan petrol dışı sektörlerin gayrisafi yurt içi hasıla içindeki payının 2040 yılına kadar yüzde 91,6'ya çıkarılması hedefleniyor.
 
-### Enerji arzı ve altyapı zorlukları
+### Enerji Arzı ve Altyapı Zorlukları
 
 Umman'ın bu hedeflere ulaşması, veri merkezlerinin ihtiyaç duyduğu yüksek enerji talebini karşılamasına bağlı. Umman Elektrik İletim Şirketi'nin (OETC) haziran ayı tahminlerine göre, Dhofar bölgesindeki gündüz zirve talebinin 2025'teki 839 megavat seviyesinden 2028'de 1308 megavata çıkması bekleniyor. Mevcut şebeke kapasitesinin büyük veri merkezlerini beslemekte zorlanması nedeniyle, hükümet yenilenebilir enerji, batarya depolama ve hidrojenle çalışan sistemleri içeren özel enerji modellerini teşvik ediyor. Bu kapsamda, Hydrom tarafından yürütülen yeşil enerji ihaleleri, şubat 2027'ye kadar başvuruları kabul etmeye devam edecek.
 

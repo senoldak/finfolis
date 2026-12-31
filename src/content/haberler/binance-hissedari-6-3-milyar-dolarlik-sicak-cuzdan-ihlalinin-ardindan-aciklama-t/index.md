@@ -1,5 +1,5 @@
 ---
-title: "Binance hissedarı 6,3 milyar dolarlık sıcak cüzdan ihlalinin ardından açıklama talep ediyor"
+title: "Binance Hissedarı 6,3 Milyar Dolarlık Sıcak Cüzdan İhlalinin Ardından Açıklama Talep Ediyor"
 description: "Binance hissedarı, sıcak cüzdanlarda meydana gelen 6,3 milyar dolarlık büyük hırsızlığın ardından borsanın açıklama yapmasını, sorumluluk üstlenmesini ve güvenliği sıkılaştırmasını istiyor. Olay, 29 Ekim 2026 tarihinde gerçekleşti."
 date: 2026-11-04T05:14:58.000Z
 category: "kripto"

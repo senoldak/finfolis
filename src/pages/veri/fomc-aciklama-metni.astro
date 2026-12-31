@@ -73,7 +73,7 @@ if (sonTutanak && oncekiTutanak) {
 }
 const bekleyenTutanak = son && sonTutanak && son.karar.tarih > sonTutanak.toplantiTarihi ? son.karar.tarih : null;
 
-const baslik = 'FOMC açıklama metni farkı';
+const baslik = 'FOMC Açıklama Metni Farkı';
 const description = hazir
   ? `Fed’in Federal Açık Piyasa Komitesi (FOMC) faiz kararı açıklamaları, bir öncekiyle cümle cümle karşılaştırılır: eklenen, silinen ve değişen cümleler. ${gunYaz(kararlar[0].tarih)} – ${gunYaz(son!.karar.tarih)} arası ${kararlar.length} açıklama.`
   : 'Fed FOMC faiz kararı açıklamalarının cümle düzeyinde karşılaştırması.';
@@ -106,7 +106,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`${baslik}: Fed kararları cümle cümle karşılaştırma`} description={description} noindex={!hazir}>
+<Base title={`${baslik}: Fed Kararları Cümle Cümle Karşılaştırma`} description={description} noindex={!hazir}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa fomc-sayfa">
     <Breadcrumb yol={yol} />
@@ -123,7 +123,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Son açıklama: {gunYaz(son.karar.tarih)}</h2>
+            <h2 class="bolum-baslik">Son Açıklama: {gunYaz(son.karar.tarih)}</h2>
             <p class="veri-notu fomc-aciklama">
               {gunYaz(son.karar.tarih)} tarihli açıklama, {gunYaz(son.onceki!.tarih)} tarihli metinle karşılaştırıldı.
               <ins class="fomc-ornek">Eklenen</ins>, <del class="fomc-ornek">silinen</del> ve değişen sözcükler işaretlidir; aynı kalan cümleler soluk gösterilir.
@@ -161,7 +161,7 @@ const jsonLd = sayfaSemasi({
           {
             tutanakBolumu && sonTutanak && oncekiTutanak && (
               <section class="bolum">
-                <h2 class="bolum-baslik">Son tutanak</h2>
+                <h2 class="bolum-baslik">Son Tutanak</h2>
                 <p class="veri-notu fomc-aciklama">
                   {sonTutanak.toplantiAraligi} toplantısının tutanağı ({gunYaz(sonTutanak.tarih)} tarihli yayın), {oncekiTutanak.toplantiAraligi} toplantısının tutanağıyla karşılaştırıldı. Katılımcı listesi ve dipnotlar alınmaz.
                 </p>
@@ -192,7 +192,7 @@ const jsonLd = sayfaSemasi({
                   </p>
                 )}
                 <details class="fomc-tutanaklar">
-                  <summary>Tüm tutanaklar ({tutanaklar.length})</summary>
+                  <summary>Tüm Tutanaklar ({tutanaklar.length})</summary>
                   <ul>
                     {[...tutanaklar].reverse().map((t) => (
                       <li>
@@ -206,7 +206,7 @@ const jsonLd = sayfaSemasi({
           }
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Açıklama arşivi</h2>
+            <h2 class="bolum-baslik">Açıklama Arşivi</h2>
             <p class="veri-notu fomc-aciklama">
               {gunYaz(kararlar[0].tarih)} tarihinden bugüne her açıklama bir öncekiyle karşılaştırıldı. Bir satıra dokununca o açıklamanın farkı açılır. Karşı oy bulunan toplantılar işaretlidir.
             </p>
@@ -258,7 +258,7 @@ const jsonLd = sayfaSemasi({
           </section>
 
           <section class="bolum prose veri-aciklama">
-            <h2 class="bolum-baslik">Bu sayfa nasıl hazırlanıyor</h2>
+            <h2 class="bolum-baslik">Bu Sayfa Nasıl Hazırlanıyor</h2>
             <p>
               Açıklama ve tutanak metinleri Federal Reserve’in <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" rel="noopener">FOMC toplantı takvimi</a> sayfasındaki bağlantılardan alınır;
               yalnız federalreserve.gov kullanılır. Metin Fed sayfasındaki halinden çıkarılır, İngilizce kalır ve çevrilmez. Açıklamadaki oy listesi ile muhalefet cümlesi sayfada ayrıca gösterilir, karşılaştırmaya girmez;

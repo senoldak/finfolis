@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatı 58.300 dolar seviyesine geriledi"
+title: "Bitcoin Fiyatı 58.300 Dolar Seviyesine Geriledi"
 description: "Bitcoin fiyatı, teknoloji ve yapay zekâ hisselerindeki düşüşün etkisiyle 58.300 dolar seviyesine geriledi. Kripto varlık son 24 saatte yaklaşık yüzde 6,2 değer kaybetti."
 date: 2026-11-20T21:08:02.000Z
 category: "kripto"

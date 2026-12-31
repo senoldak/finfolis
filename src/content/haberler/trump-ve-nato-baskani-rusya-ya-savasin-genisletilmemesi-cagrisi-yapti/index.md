@@ -1,5 +1,5 @@
 ---
-title: "Trump ve NATO başkanı Rusya'ya savaşın genişletilmemesi çağrısı yaptı"
+title: "Trump ve NATO Başkanı Rusya'ya Savaşın Genişletilmemesi Çağrısı Yaptı"
 description: "Amerika Birleşik Devletleri Başkanı Donald Trump ve NATO Genel Sekreteri Mark Rutte, Rusya'nın Ukrayna savaşını genişletmemesini istedi. Görüşme, enerji altyapısına yönelik saldırıların yoğunlaştığı bir dönemde yapıldı."
 date: 2026-11-26T16:12:47.000Z
 category: "piyasalar"

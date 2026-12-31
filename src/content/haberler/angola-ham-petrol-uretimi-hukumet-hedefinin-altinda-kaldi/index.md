@@ -1,5 +1,5 @@
 ---
-title: "Angola'nın ham petrol üretimi hükümet hedefinin altında kaldı"
+title: "Angola'nın Ham Petrol Üretimi Hükümet Hedefinin Altında Kaldı"
 description: "Angola'da kasım ayı ham petrol üretimi günlük 978.645 varile geriledi. Ülkenin üretim rakamları, hükümetin 2027 yılı için belirlediği günlük 1 milyon varillik hedefin altında kaldı."
 date: 2026-12-18T15:30:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Hükümetin günlük 1 milyon varil üretim hedefi yılı"
-grafik: {"baslik":"Angola aylık Petrol üretimi (varil)","simge":"sepet","birimEtiket":"varil","birim":100000,"satirlar":[{"etiket":"Kasım 2025","metin":"1.060.000","deger":1060000},{"etiket":"Ekim 2026","metin":"1.034.000","deger":1034000},{"etiket":"Kasım 2026","metin":"978.645","deger":978645}]}
+grafik: {"baslik":"Angola Aylık Petrol Üretimi (Varil)","simge":"sepet","birimEtiket":"varil","birim":100000,"satirlar":[{"etiket":"Kasım 2025","metin":"1.060.000","deger":1060000},{"etiket":"Ekim 2026","metin":"1.034.000","deger":1034000},{"etiket":"Kasım 2026","metin":"978.645","deger":978645}]}
 why_matters: "Angola'nın OPEC sonrası üretim artırma çabalarının sonuç verip vermediğini ve ülkenin 2027 bütçe hedeflerine ulaşma kapasitesini göstermesi açısından önem taşıyor."
 key_points:
   - "Kasım ayı ham petrol üretimi günlük 978.645 varil olarak gerçekleşti."

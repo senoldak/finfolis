@@ -1,5 +1,5 @@
 ---
-title: "Netflix satış büyümesinin dördüncü çeyrekte yavaşlaması bekleniyor"
+title: "Netflix Satış Büyümesinin Dördüncü Çeyrekte Yavaşlaması Bekleniyor"
 description: "Netflix, üçüncü çeyrekte 12,9 milyar dolar satış bildirdi ve dördüncü çeyrek için büyüme oranının yavaşlayacağını öngördü. Bu durum, çevrimiçi TV ağının performansına yönelik endişeleri artırdı."
 date: 2026-10-21T06:31:29.000Z
 category: "ekonomi"

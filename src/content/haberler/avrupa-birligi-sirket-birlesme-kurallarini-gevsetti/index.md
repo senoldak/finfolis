@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği şirket birleşme kurallarını gevşetti"
+title: "Avrupa Birliği Şirket Birleşme Kurallarını Gevşetti"
 description: "Avrupa Komisyonu, Avrupalı şirketlerin ABD'li ve Çinli rakipleriyle rekabet edebilmesi amacıyla 20 yıllık birleşme kurallarını güncelledi. 7 Aralık 2026 tarihinde duyurulan yeni düzenlemeyle, şirketlerin birleşme başvurularında sürdürülebilirlik ve dayanıklılık gibi kriterler ilk kez dikkate alınacak."
 date: 2026-12-07T10:59:05.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Dorian LPG rekor kâr açıkladı"
+title: "Dorian LPG Rekor Kâr Açıkladı"
 description: "Dorian LPG, piyasa koşullarının etkisi ve gemi satışlarından elde ettiği gelirlerle 30 Eylül 2026'da sona eren üç aylık dönemde rekor kâr bildirdi. Şirket, bu dönemde 213,9 milyon dolar net kâr elde ettiğini duyurdu."
 date: 2026-11-05T22:00:57.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "24 Kasım 2026"
   olay: "Nakit temettü ödemesi"
-tablo: {"baslik":"Finansal sonuçların yıllık karşılaştırması (30 Eylül dönemi)","sutunlar":["Gösterge","2025 (milyon $)","2026 (milyon $)"],"satirlar":[["Net Kâr","55,4","213,9"],["Düzeltilmiş Net Kâr","55,8","148,5"],["Gelir","124,1","221,3"]]}
+tablo: {"baslik":"Finansal Sonuçların Yıllık Karşılaştırması (30 Eylül Dönemi)","sutunlar":["Gösterge","2025 (milyon $)","2026 (milyon $)"],"satirlar":[["Net Kâr","55,4","213,9"],["Düzeltilmiş Net Kâr","55,8","148,5"],["Gelir","124,1","221,3"]]}
 why_matters: "Şirketin performansı, küresel LPG taşımacılığı piyasasındaki navlun oranlarının ve gemi satış piyasasının güncel durumuna dair bir gösterge niteliği taşıyor."
 cover: kapak.png
 coverAlt: "Küresel · Dorian LPG rekor kâr açıkladı"

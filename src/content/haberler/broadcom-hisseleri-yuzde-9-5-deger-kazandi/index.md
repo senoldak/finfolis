@@ -1,5 +1,5 @@
 ---
-title: "Broadcom hisseleri yüzde 9,5 değer kazandı"
+title: "Broadcom Hisseleri Yüzde 9,5 Değer Kazandı"
 description: "Broadcom hisseleri, şirketin yeni bulut bilişim girişimlerini duyurmasının ardından yükselişe geçti. Hisse fiyatı yüzde 9,5 artışla 321 dolara ulaştı."
 date: 2026-11-09T18:03:05.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 53"
   - etiket: "Yapay zeka kaynaklı genişleme"
     deger: "yüzde 34"
-tablo: {"baslik":"Sanal makine kullanımı ve yapay zeka etkisi","sutunlar":["Gösterge","Oran"],"satirlar":[["Üretim uygulamalarında sanal makine payı","yüzde 53"],["Sanal makine kullanımını artıranların yapay zeka gerekçesi","yüzde 34"]]}
+tablo: {"baslik":"Sanal Makine Kullanımı ve Yapay Zeka Etkisi","sutunlar":["Gösterge","Oran"],"satirlar":[["Üretim uygulamalarında sanal makine payı","yüzde 53"],["Sanal makine kullanımını artıranların yapay zeka gerekçesi","yüzde 34"]]}
 why_matters: "Broadcom'un bulut altyapısı ve yapay zeka iş yüklerine yönelik attığı adımlar, işletmelerin teknoloji yönetimi süreçlerini etkileyebilecek gelişmeler arasında yer alıyor."
 key_points:
   - "Hisse fiyatı yüzde 9,5 artışla 321 dolara ulaştı"

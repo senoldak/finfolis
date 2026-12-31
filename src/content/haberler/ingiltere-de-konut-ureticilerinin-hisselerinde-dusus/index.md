@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de konut üreticilerinin hisselerinde düşüş"
+title: "İngiltere'de Konut Üreticilerinin Hisselerinde Düşüş"
 description: "İngiltere'deki önde gelen konut üreticilerinin piyasa değeri, hükümetin konut hamlesinin yatırımcıları tatmin etmemesi nedeniyle 1 milyar sterlin azaldı. Sektördeki hisselerde yaşanan bu gerileme, yeni konut programının beklentilerin altında kalmasından kaynaklandı."
 date: 2026-10-28T17:16:47.000Z
 category: "piyasalar"

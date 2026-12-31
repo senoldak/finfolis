@@ -1,5 +1,5 @@
 ---
-title: "Hürmüz Boğazı'nda Katar sıvılaştırılmış doğalgaz taşıtı hasar gördü"
+title: "Hürmüz Boğazı'nda Katar Sıvılaştırılmış Doğalgaz Taşıtı Hasar Gördü"
 description: "Katar Gaz Nakliye Şirketi, Bu Samra adlı taşıtın kimliği belirsiz cisimler nedeniyle zarar gördüğünü açıkladı. Ay başından bu yana Hürmüz Boğazı'nda toplam 16 geminin vurulduğu bildirildi."
 date: 2026-12-29T07:30:00.000Z
 category: "piyasalar"

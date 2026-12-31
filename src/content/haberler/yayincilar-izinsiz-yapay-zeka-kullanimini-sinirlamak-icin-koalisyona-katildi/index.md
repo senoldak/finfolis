@@ -1,5 +1,5 @@
 ---
-title: "Yayıncılar izinsiz yapay zeka kullanımını sınırlamak için koalisyona katıldı"
+title: "Yayıncılar İzinsiz Yapay Zeka Kullanımını Sınırlamak İçin Koalisyona Katıldı"
 description: "Yayıncılar, yapay zeka şirketlerinin içeriklerini izinsiz kullanmasını önlemek amacıyla kurulan bir koalisyona katıldı. Koalisyon, üye sayısını 80'in üzerine çıkardı."
 date: 2026-10-12T23:05:59.000Z
 category: "ekonomi"

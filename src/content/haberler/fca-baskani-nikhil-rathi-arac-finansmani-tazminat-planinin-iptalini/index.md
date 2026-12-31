@@ -1,5 +1,5 @@
 ---
-title: "FCA Başkanı Nikhil Rathi araç finansmanı tazminat planının iptalini savundu"
+title: "FCA Başkanı Nikhil Rathi Araç Finansmanı Tazminat Planının İptalini Savundu"
 description: "İngiltere'nin finansal düzenleyici kurumu FCA, 9,1 milyar sterlinlik araç finansmanı tazminat programını veri hataları nedeniyle sonlandırdı. Kurumun üst yöneticisi Nikhil Rathi, parlamentoda verdiği ifadede hataların sorumluluğunu üstlendiğini belirtti."
 date: 2026-12-16T16:41:28.000Z
 category: "piyasalar"

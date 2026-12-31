@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Trump'ın İran açıklaması sonrası 10 haftanın en düşüğüne geriledi"
+title: "Petrol Fiyatları Trump'ın İran Açıklaması Sonrası 10 Haftanın En Düşüğüne Geriledi"
 description: "Eski ABD Başkanı Donald Trump'ın İran'a yönelik askeri adımların yenilenmeyeceğine dair açıklamalarının ardından petrol fiyatları 10 haftanın en düşük seviyesine indi. Bu gelişme, piyasalardaki jeopolitik risk algısında düşüşe yol açtı."
 date: 2026-11-09T17:23:23.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "Ham petrol fiyatlarının tüm zamanların en yüksek seviyesine ulaşma beklentisi için izlenen tarih."
-tablo: {"baslik":"Petrol fiyatlarında güncel aralıklar","sutunlar":["Petrol Türü","Fiyat Aralığı (Dolar)"],"satirlar":[["Brent ham petrol","96,67 - 97,57"],["WTI","89,87 - 90,45"]]}
+tablo: {"baslik":"Petrol Fiyatlarında Güncel Aralıklar","sutunlar":["Petrol Türü","Fiyat Aralığı (Dolar)"],"satirlar":[["Brent ham petrol","96,67 - 97,57"],["WTI","89,87 - 90,45"]]}
 why_matters: "Petrol fiyatlarındaki bu hareketlilik, jeopolitik risk algısının değişmesiyle doğrudan bağlantılı olup küresel arz ve talep dengeleri üzerinde belirleyici bir etkiye sahiptir."
 key_points:
   - "Petrol fiyatları 10 haftanın en düşük seviyesine geriledi."

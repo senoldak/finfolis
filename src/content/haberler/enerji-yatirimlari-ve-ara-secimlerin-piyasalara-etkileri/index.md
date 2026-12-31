@@ -1,5 +1,5 @@
 ---
-title: "Enerji yatırımları ve ara seçimlerin piyasalara etkileri"
+title: "Enerji Yatırımları ve Ara Seçimlerin Piyasalara Etkileri"
 description: "Ara seçimlerin enerji hisseleri üzerinde kısa vadede büyük değişimler yaratması beklenmiyor ancak uzun vadeli yatırımlar için bazı ipuçları barındırıyor. Marathon Petroleum, hisse başına 26,59 dolar kazanç açıkladı."
 date: 2026-11-03T20:36:08.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "5 Kasım 2026"
   olay: "İtalya'dan canlı yayın"
-tablo: {"baslik":"Marathon Petroleum finansal sonuçları","sutunlar":["Dönem","Hisse Başına Kazanç","FAVÖK"],"satirlar":[["Geçen Yıl","3,01 dolar","3,2 milyar dolar"],["Bu Yıl","26,59 dolar","11,7 milyar dolar"]]}
+tablo: {"baslik":"Marathon Petroleum Finansal Sonuçları","sutunlar":["Dönem","Hisse Başına Kazanç","FAVÖK"],"satirlar":[["Geçen Yıl","3,01 dolar","3,2 milyar dolar"],["Bu Yıl","26,59 dolar","11,7 milyar dolar"]]}
 why_matters: "Ara seçim sonuçları ve küresel jeopolitik riskler, enerji arzını, veri merkezi yatırımlarını ve petrol fiyatı tahminlerini doğrudan etkiliyor."
 key_points:
   - "Marathon Petroleum hisse başına 26,59 dolar kazanç ve 11,7 milyar dolar FAVÖK açıkladı."

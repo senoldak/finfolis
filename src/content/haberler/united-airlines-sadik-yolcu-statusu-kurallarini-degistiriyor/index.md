@@ -1,5 +1,5 @@
 ---
-title: "United Airlines sadık yolcu statüsü kurallarını değiştiriyor"
+title: "United Airlines Sadık Yolcu Statüsü Kurallarını Değiştiriyor"
 description: "United Airlines, 2027 yılı için en üst düzey sık uçan yolcu statüsüne ulaşmayı daha zor hale getiriyor ve uçuş segmenti kriterini kaldırıyor. Şirket, üyelerin statü kazanması için artık yalnızca bilet ve kredi kartı harcamalarından biriken puanların dikkate alınacağını duyurdu."
 date: 2026-10-13T21:02:43.000Z
 category: "piyasalar"

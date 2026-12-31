@@ -1,5 +1,5 @@
 ---
-title: "Küresel konut fiyatları reel olarak 16 çeyrektir geriliyor"
+title: "Küresel Konut Fiyatları Reel Olarak 16 Çeyrektir Geriliyor"
 description: "Uluslararası Ödemeler Bankası (BIS) verilerine göre, dünya genelinde reel konut fiyatları 2026 yılının ikinci çeyreğinde yıllık bazda yüzde 1,5 düştü."
 date: 2026-12-27T14:58:07.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 61"
   - etiket: "Çin reel fiyat düşüşü"
     deger: "yüzde 26"
-tablo: {"baslik":"2010-2025 dönemi konut piyasası karşılaştırması","sutunlar":["Bölge","Nominal Fiyat Değişimi","Kira Artışı"],"satirlar":[["Avrupa Birliği","yüzde 61","yüzde 29,2"],["İtalya","yüzde -2","yüzde 18"]]}
+tablo: {"baslik":"2010-2025 Dönemi Konut Piyasası Karşılaştırması","sutunlar":["Bölge","Nominal Fiyat Değişimi","Kira Artışı"],"satirlar":[["Avrupa Birliği","yüzde 61","yüzde 29,2"],["İtalya","yüzde -2","yüzde 18"]]}
 why_matters: "Yüksek faiz oranları ve enflasyon, küresel konut piyasasında 2008 krizinden bu yana görülen en uzun süreli reel değer kaybına yol açarak hanehalkı servetini ve satın alma gücünü baskılıyor. İtalya gibi ülkelerde ise konut fiyatlarının genel Avrupa eğiliminin aksine uzun vadeli nominal düşüş göstermesi, bölgesel piyasa ayrışmalarını derinleştiriyor."
 cover: kapak.png
 coverAlt: "Küresel reel fiyat değişimi %-1,5"

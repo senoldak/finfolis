@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin sahipleri rekor kâğıt zararla karşı karşıya"
+title: "Bitcoin Sahipleri Rekor Kâğıt Zararla Karşı Karşıya"
 description: "Blokzincir analiz firması Glassnode'a göre Bitcoin sahipleri, 5 Aralık 2026 tarihinde 177 milyar dolar net gerçekleşmemiş zararla tarihin en büyük kâğıt zararını yaşadı. Kripto para birimi, uzun vadeli fiyat eğiliminin göstergesi olan 200 haftalık üstel hareketli ortalamasının yüzde 31'den fazla altında işlem görüyor."
 date: 2026-12-08T16:17:19.000Z
 category: "kripto"

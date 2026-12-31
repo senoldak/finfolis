@@ -1,5 +1,5 @@
 ---
-title: "Japonya Merkez Bankası'ndan aralık ayında faiz artışı bekleniyor"
+title: "Japonya Merkez Bankası'ndan Aralık Ayında Faiz Artışı Bekleniyor"
 description: "Japonya Merkez Bankası'nın aralık ayında politika faizini yüzde 1,5 seviyesine çıkarması bekleniyor. Banka, art arda yapılacak faiz artışlarından veya ocak ayındaki olası bir sıkılaşmadan kaçınıyor."
 date: 2026-12-07T07:51:58.000Z
 category: "ekonomi"

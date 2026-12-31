@@ -1,5 +1,5 @@
 ---
-title: "ABD'de işten çıkarma duyuruları kasım ayında arttı"
+title: "ABD'de İşten Çıkarma Duyuruları Kasım Ayında Arttı"
 description: "ABD'li işverenler kasım ayında 75.321 kişilik işten çıkarma planı açıkladı. Bu sayı, bir önceki aya göre yüzde 71 artışa işaret ediyor."
 date: 2026-12-05T02:17:18.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "692.510"
   - etiket: "Yıllık işe alım planı artışı"
     deger: "%36"
-tablo: {"baslik":"Kasım ayı işten çıkarma nedenleri","sutunlar":["Neden","Sayı","Pay"],"satirlar":[["Piyasa ve ekonomik koşullar","25.107","%33"],["Yapay zeka ve otomasyon","20.992","%28"]]}
+tablo: {"baslik":"Kasım Ayı İşten Çıkarma Nedenleri","sutunlar":["Neden","Sayı","Pay"],"satirlar":[["Piyasa ve ekonomik koşullar","25.107","%33"],["Yapay zeka ve otomasyon","20.992","%28"]]}
 why_matters: "Şirketlerin işten çıkarma duyuruları, kurumsal niyetleri ve istihdam piyasasındaki değişim eğilimlerini yansıtan bir gösterge olarak takip ediliyor."
 cover: kapak.png
 coverAlt: "Kasım ayı işten çıkarma 75.321"

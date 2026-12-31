@@ -11,7 +11,7 @@ dizi:
   sira: 1
   toplam: 5
 uretim: yazi-isleri
-title: "İşverenler tarımda artış, kasiyerlikte azalış bekliyor: 2027–2032"
+title: "İşverenler Tarımda Artış, Kasiyerlikte Azalış Bekliyor: 2027–2032"
 description: "Dünya Ekonomik Forumu'nun raporuna göre işverenler 2027–2032 arasında 217 milyon yeni iş yaratılmasını, 128 milyon işin kalkmasını bekliyor. Yüzdede emniyet ve otomasyon uzmanları, sayıda tarım ve inşaat işçileri önde."
 category: ekonomi
 why_matters: "En hızlı büyüyen meslek ile en çok yeni iş açan meslek aynı değil; raporun iki listesi yan yana gelince beklentinin hangi işlere dayandığı görülüyor."
@@ -27,7 +27,7 @@ Yüzdeye bakınca sıralama değişiyor: artan işlerde başı emniyet yönetimi
 
 Aralık 2026 tarihli rapor, işverenlerin önlerindeki yıllar için ne beklediğini topluyor; bu nedenle iş artışına ve iş kaybına ilişkin rakamlar beklentidir, gerçekleşmiş istihdam değildir. Toplamın büyümesi her mesleğin büyüdüğünü göstermiyor; hızla büyüyen bir meslek de mutlaka çok sayıda insana iş açmıyor.
 
-## Net artışın arkasında daha büyük bir hareket var
+## Net Artışın Arkasında Daha Büyük Bir Hareket Var
 
 Rapora göre yaratılan işlerden kalkanlar çıkarıldığında geriye 89 milyonluk net artış kalıyor; bu da raporun veri setindeki bugünkü istihdamın %6'sı kadar.
 
@@ -40,7 +40,7 @@ Yaratılan ve kalkan işler birlikte ele alındığında, veri setindeki istihda
 
 Meslek listeleri de net değişime göre kurulu: bir meslek için verilen artış ya da azalış, o meslekte açılması beklenen işlerle kalkması beklenen işlerin farkını gösteriyor.
 
-## Yüzdede öne çıkanlar emniyet, otomasyon ve veri işleri
+## Yüzdede Öne Çıkanlar Emniyet, Otomasyon ve Veri İşleri
 
 Raporun ilk listesi, rolleri bugünkü iş gücüne göre net büyüme oranıyla sıralıyor. En üstte %44 ile emniyet yönetimi uzmanları, hemen ardında %43 ile süreç otomasyonu uzmanları bulunuyor; yapay zekâ ve makine öğrenmesi uzmanları da beklenen %38'lik artışla bu ikisini izliyor.
 
@@ -55,7 +55,7 @@ Sıralamanın öteki ucunda, beklenen net değişimin %-30 olduğu posta çalı�
 
 Teknolojiyle ilgili her rolün büyümesi de beklenmiyor: veri analistleri ve veri bilimcilerde %25 artış öngörülürken net değişim beklentisi web geliştiricilerinde %-22, yazılım test uzmanlarında %-16. Teknoloji işleri aynı listede hem büyüyen hem küçülen uçta yer alıyor.
 
-## Sayıca en büyük artış tarım işçilerinde bekleniyor
+## Sayıca En Büyük Artış Tarım İşçilerinde Bekleniyor
 
 İkinci liste oranı bırakıp iş sayısına bakıyor ve sıralama baştan kuruluyor. İlk sırada 12 milyon net artışla tarım işçileri var; onları 10 milyonla inşaat işçileri izliyor. Yüzde listesinde emniyet ve otomasyon uzmanlarının tuttuğu yeri burada tarım ve inşaat işleri alıyor.
 
@@ -70,7 +70,7 @@ Hemşireliğin yanında başka bakım meslekleri de listeye giriyor. Sosyal hizm
 
 İki listeyi ayıran şey, mesleklerin bugünkü büyüklüğü. Az çalışanı olan bir rol yüksek bir oranla büyüse bile toplama az iş ekler; kalabalık bir meslekte ise düşük bir oran milyonlarca işe karşılık gelebilir.
 
-## En çok iş kaybeden on beş rolde kaybın üçte birinden fazlası kasiyerlikte
+## En Çok İş Kaybeden On Beş Rolde Kaybın Üçte Birinden Fazlası Kasiyerlikte
 
 Net kaybı en büyük on beş rolde toplam 31 milyon işin ortadan kalkması bekleniyor; bunun 11 milyonu kasiyerliğe ait. Hesapladık: tek bir meslek, bu gruptaki kaybın %35,5'ini oluşturuyor.
 
@@ -83,17 +83,17 @@ Artan tarafta ilk üç rolün payı bunun epey altında, %37. İşverenlerin bek
 
 Kayıp toplamı girişteki 128 milyonla karıştırılabilir; oysa o rakam, bütün rollerde ortadan kalkması beklenen işlerin brüt sayısı. Buradaki 31 milyon ise yalnız on beş roldeki net kayıp; bir rolde açılan yeni işler kalkanlardan düşüldükten sonra kalan fark.
 
-## Hemşirelik iki ölçüde de büyüyor, kasiyerlik ikisinde de küçülüyor
+## Hemşirelik İki Ölçüde de Büyüyor, Kasiyerlik İkisinde de Küçülüyor
 
 Oran ve sayı listelerinin ikisinde birden görünen roller, beklentinin hem hızını hem büyüklüğünü gösteriyor. Artan taraftaki örnek hemşirelik: %33'lük büyüme beklentisi 8 milyon net iş ediyor. Meslek hem hızlı büyüyen hem de çok sayıda yeni iş eklemesi beklenen roller arasında.
 
 Azalan tarafta ise malzeme kayıt ve stok görevlilerinde beklenen net değişim %-25, bunun iş sayısındaki karşılığı 5 milyonluk kayıp. Kasiyerlerde azalma oranı daha küçük (%-16), kaybolması beklenen iş sayısı ise daha yüksek. Daha küçük bir oranın daha çok iş kaybına karşılık gelmesi, kasiyerliğin bugün daha kalabalık bir meslek olduğuna işaret ediyor.
 
-## Rapora göre en büyük iş kayıplarında ilk etken yapay zekâ
+## Rapora Göre En Büyük İş Kayıplarında İlk Etken Yapay Zekâ
 
 Rapor, işverenlerin rollerdeki değişimi neye bağladığını da aktarıyor. Beklenen en büyük iş kayıplarında tek başına en büyük etken, üretken yapay zekâ ile etmen yapay zekâ; bu etkeni dijital altyapının genişlemesi, ardından fiziksel otomasyon ve robotikteki ilerlemeler izliyor.
 
-## Rakamlar dünyadaki bütün işleri kapsamıyor
+## Rakamlar Dünyadaki Bütün İşleri Kapsamıyor
 
 Anket verisi tahminen 1,48 milyar çalışanı, yani dünya istihdamının yaklaşık %48'ini kapsıyor. Geri kalan çalışanların bulunduğu işlerde ne beklendiğini bu rakamlardan çıkarmak mümkün değil.
 
@@ -103,7 +103,7 @@ Raporun kendisi de bu sınırı çiziyor: sonuçların dünya istihdamının tam
 
 Ortadan kalkan bir işte çalışan kişinin yeni açılan bir işe geçip geçemeyeceği de net artıştan okunamıyor. İşverenlerin hangi becerileri temel saydığı ve hangilerini bulmakta zorlandığı, dizinin sonraki bölümünün sorusu.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Bu bölüm, Dünya Ekonomik Forumu'nun Aralık 2026'da yayımladığı İşlerin Geleceği Raporu 2027'nin üç sayfasındaki rakamlara dayanıyor: oran listesi (s. 22), iş sayısı listeleri (s. 25), toplam beklenti ile kapsam bilgisi (s. 27). Meslek adlarını İngilizceden biz çevirdik; emniyet yönetimi uzmanları, raporda security management specialists adıyla geçen rolün karşılığı.
 

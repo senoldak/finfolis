@@ -1,5 +1,5 @@
 ---
-title: "ABD küçük şirketler ETF'i (IWM) son 9 ayın en sert günlük yükselişini yaşadı"
+title: "ABD Küçük Şirketler ETF'i (IWM) Son 9 Ayın En Sert Günlük Yükselişini Yaşadı"
 description: "ABD küçük şirketler ETF'i (IWM), 23 Kasım 2026 günü bir önceki kapanışa göre yüzde 3,6 yükselerek $265,74 seviyesinden kapandı."
 date: 2026-11-22T21:00:00.000Z
 category: "borsa"

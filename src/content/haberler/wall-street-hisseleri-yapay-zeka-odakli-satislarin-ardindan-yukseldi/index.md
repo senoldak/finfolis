@@ -1,5 +1,5 @@
 ---
-title: "Wall Street hisseleri yapay zeka odaklı satışların ardından yükseldi"
+title: "Wall Street Hisseleri Yapay Zeka Odaklı Satışların Ardından Yükseldi"
 description: "Wall Street hisseleri, yapay zeka sektörüne yönelik düzenleme endişelerinin tetiklediği düşüşün ardından cuma günü çoğunlukla yükselişe geçti. S&P 500 endeksi yüzde 0,71 oranında değer kazandı."
 date: 2026-11-07T04:04:36.000Z
 category: "piyasalar"

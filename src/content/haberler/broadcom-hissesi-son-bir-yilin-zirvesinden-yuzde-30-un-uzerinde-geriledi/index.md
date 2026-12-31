@@ -1,5 +1,5 @@
 ---
-title: "Broadcom hissesi son bir yılın zirvesinden yüzde 30'un üzerinde geriledi"
+title: "Broadcom Hissesi Son Bir Yılın Zirvesinden Yüzde 30'un Üzerinde Geriledi"
 description: "Broadcom hissesi 16 Ekim 2026 tarihinde 328,75 dolar seviyesinden kapandı. Son bir yılın en yüksek seviyesinden yüzde 31,7 oranında gerileme kaydedildi."
 date: 2026-10-15T21:00:00.000Z
 category: "borsa"

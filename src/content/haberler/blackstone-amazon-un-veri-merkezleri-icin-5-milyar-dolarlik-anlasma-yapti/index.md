@@ -1,5 +1,5 @@
 ---
-title: "Blackstone Amazon'un veri merkezleri için 5 milyar dolarlık anlaşma yaptı"
+title: "Blackstone Amazon'un Veri Merkezleri İçin 5 Milyar Dolarlık Anlaşma Yaptı"
 description: "Blackstone Digital Infrastructure Trust, Amazon Web Services ile iki ortak girişimde çoğunluk hissesi satın almak üzere yaklaşık 5 milyar dolar değerinde bir anlaşma imzaladı."
 date: 2026-11-16T13:04:02.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "Anlaşmanın 2026 yılının dördüncü çeyreğinde tamamlanması bekleniyor."
-tablo: {"baslik":"Ortak girişim pay dağılımı","sutunlar":["Kurum","Pay Oranı"],"satirlar":[["Blackstone Digital Infrastructure Trust","yüzde 75,1"],["Amazon Web Services (AWS)","yüzde 24,9"]]}
+tablo: {"baslik":"Ortak Girişim Pay Dağılımı","sutunlar":["Kurum","Pay Oranı"],"satirlar":[["Blackstone Digital Infrastructure Trust","yüzde 75,1"],["Amazon Web Services (AWS)","yüzde 24,9"]]}
 why_matters: "Bu anlaşma, dünyanın en büyük varlık yöneticilerinden birinin yapay zekâ ve bulut bilişim altyapısına yönelik devasa yatırım stratejisinin ilk somut adımını temsil ediyor."
 key_points:
   - "Anlaşmanın toplam değeri yaklaşık 5 milyar dolar olarak belirlendi."

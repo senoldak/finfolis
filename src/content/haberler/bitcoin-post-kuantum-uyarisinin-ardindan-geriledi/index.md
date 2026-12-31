@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin post-kuantum uyarısının ardından geriledi"
+title: "Bitcoin Post-Kuantum Uyarısının Ardından Geriledi"
 description: "Ulusal Güvenlik Ajansının (NSA) kuantum korumalı kriptografiye geçiş uyarısı ve sektör yetkililerinin açıklamalarının ardından Bitcoin gecelik işlemlerde yüzde 15 düştü. Kripto para birimi 51.000 doların altına inerek Ağustos 2024'ten bu yana en düşük seviyesini gördü."
 date: 2026-12-03T13:19:41.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore borsasında yapay zeka odaklı düşüş derinleşti"
+title: "Güney Kore Borsasında Yapay Zeka Odaklı Düşüş Derinleşti"
 description: "Güney Kore'nin gösterge endeksi KOSPI, yapay zeka hisselerindeki satış dalgasıyla yüzde 5 değer kaybetti. Çip üreticileri SK Hynix ve Samsung hisseleri sert düşüş yaşadı."
 date: 2026-10-20T04:08:50.000Z
 category: "piyasalar"

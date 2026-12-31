@@ -1,5 +1,5 @@
 ---
-title: "New World Development 3,17 milyar dolarlık bedelli sermaye artırımı planlıyor"
+title: "New World Development 3,17 Milyar Dolarlık Bedelli Sermaye Artırımı Planlıyor"
 description: "Hong Kong merkezli gayrimenkul geliştirme şirketi New World Development, borçlarını azaltmak ve likiditesini güçlendirmek amacıyla yaklaşık 3,17 milyar dolarlık bedelli sermaye artırımına gitmeyi planlıyor. Şirket, bu adımla net borçluluk oranını önemli ölçüde düşürmeyi hedefliyor."
 date: 2026-11-15T13:33:16.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "18,7 milyar Hong Kong doları"
   - etiket: "Toplam borç azaltma hedefi"
     deger: "40-50 milyar Hong Kong doları"
-tablo: {"baslik":"Sermaye artırımı sonrası borçluluk göstergeleri","sutunlar":["Gösterge","Önceki","Sonraki"],"satirlar":[["Net borç / Özkaynak oranı","Yüzde 68,3","Yüzde 48,3"]]}
+tablo: {"baslik":"Sermaye Artırımı Sonrası Borçluluk Göstergeleri","sutunlar":["Gösterge","Önceki","Sonraki"],"satirlar":[["Net borç / Özkaynak oranı","Yüzde 68,3","Yüzde 48,3"]]}
 why_matters: "Şirketin bu adımı, gayrimenkul sektöründeki zorlu piyasa koşullarında borç yükünü yönetmek ve finansal yapısını güçlendirmek için attığı önemli bir adım olarak değerlendiriliyor."
 key_points:
   - "Şirket, 3,17 milyar dolarlık bedelli sermaye artırımı planlıyor."

@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'da doğalgaz fiyatları yükseldi"
+title: "Avrupa'da Doğalgaz Fiyatları Yükseldi"
 description: "Avrupa'da doğalgaz fiyatları bu yıl üç katına çıkarken depolama seviyeleri rekor düşük düzeyde seyrediyor. Analistler kış faturaları ve arz durumu konusunda uyarılarda bulunuyor."
 date: 2026-10-27T07:43:20.000Z
 category: "ekonomi"

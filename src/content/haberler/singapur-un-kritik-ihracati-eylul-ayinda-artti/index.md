@@ -1,5 +1,5 @@
 ---
-title: "Singapur'un kritik ihracatı eylül ayında arttı"
+title: "Singapur'un Kritik İhracatı Eylül Ayında Arttı"
 description: "Singapur'un petrol dışı yerli ihracatı eylül ayında yıllık bazda yüzde 68,4 arttı. Bu artış beklentileri aştı."
 date: 2026-10-16T01:09:09.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Poundland'in iflası perakende tedarikçileri arasında endişeye yol açtı"
+title: "Poundland'in İflası Perakende Tedarikçileri Arasında Endişeye Yol Açtı"
 description: "İngiltere merkezli indirimli ürün perakendecisi Poundland'in geçen ay iflas etmesi, tedarikçilerin ödeme koşullarını gözden geçirmesine neden oldu. Şirket iflas ettiğinde tedarikçilerine yaklaşık 65 milyon sterlin borcu bulunuyordu."
 date: 2026-12-02T17:11:11.000Z
 category: "piyasalar"

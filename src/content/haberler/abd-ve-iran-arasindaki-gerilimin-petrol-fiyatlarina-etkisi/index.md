@@ -1,5 +1,5 @@
 ---
-title: "ABD ve İran arasındaki gerilimin petrol fiyatlarına etkisi"
+title: "ABD ve İran Arasındaki Gerilimin Petrol Fiyatlarına Etkisi"
 description: "ABD ile İran arasında yeniden başlayabilecek askeri hareketliliğin petrol fiyatlarını 100 doların üzerine taşıyabileceği öngörülüyor. Enerji analizi kuruluşu Rapidan Energy Group, bu ihtimali yüzde 80 olarak değerlendiriyor."
 date: 2026-11-06T05:27:24.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "100 dolar"
   - etiket: "Batı Teksas petrolü"
     deger: "91 dolar"
-tablo: {"baslik":"Ham petrol fiyatlarında mevcut durum","sutunlar":["Petrol Türü","Fiyat (Dolar)"],"satirlar":[["Brent","100"],["Batı Teksas (WTI)","91"]]}
+tablo: {"baslik":"Ham Petrol Fiyatlarında Mevcut Durum","sutunlar":["Petrol Türü","Fiyat (Dolar)"],"satirlar":[["Brent","100"],["Batı Teksas (WTI)","91"]]}
 why_matters: "ABD-İran gerilimi, küresel enerji maliyetlerini etkileyerek enflasyon ve yaşam maliyeti üzerinde baskı oluşturma potansiyeli taşıyor."
 key_points:
   - "Askeri çatışma ihtimali yüzde 80 olarak öngörülüyor."

@@ -1,5 +1,5 @@
 ---
-title: "Senato savunma tasarısı tahmin piyasaları ve dijital doları hedefliyor"
+title: "Senato Savunma Tasarısı Tahmin Piyasaları ve Dijital Doları Hedefliyor"
 description: "ABD Senatosu tarafından yayımlanan savunma tasarısı metninde, askeri ve istihbarat personelinin içeriden öğrenenlerin ticareti kısıtlanırken dijital dolar yasağının süresi uzatılıyor. Tasarı ayrıca kuantum güvenliği ve blokzinciri pilot uygulamasına yönelik tarihler belirliyor."
 date: 2026-12-09T18:21:30.000Z
 category: "kripto"

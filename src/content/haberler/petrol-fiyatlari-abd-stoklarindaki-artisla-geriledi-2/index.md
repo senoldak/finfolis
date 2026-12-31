@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları ABD stoklarındaki artışla geriledi"
+title: "Petrol Fiyatları ABD Stoklarındaki Artışla Geriledi"
 description: "ABD ham petrol ve yakıt stoklarının beklentilerin üzerinde artış göstermesiyle petrol fiyatlarında düşüş yaşandı. 10 Aralık 2026 itibarıyla Brent petrolün varil fiyatı 89,82 dolara geriledi."
 date: 2026-12-09T18:47:33.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Aralık 2026"
   olay: "ABD Merkez Bankası'nın (Fed) faiz kararını açıklaması bekleniyor."
-tablo: {"baslik":"Stok artış beklentisi ve gerçekleşen","sutunlar":["Stok Türü","Beklenen (Milyon Varil)","Gerçekleşen (Milyon Varil)"],"satirlar":[["Ham Petrol","1,3","2,4"],["Distilat","1,9","5,9"]]}
+tablo: {"baslik":"Stok Artış Beklentisi ve Gerçekleşen","sutunlar":["Stok Türü","Beklenen (Milyon Varil)","Gerçekleşen (Milyon Varil)"],"satirlar":[["Ham Petrol","1,3","2,4"],["Distilat","1,9","5,9"]]}
 why_matters: "ABD'deki stok verileri, dünyanın en büyük üreticisindeki arz durumunu göstererek küresel petrol fiyatları üzerinde doğrudan etkili oluyor. Jeopolitik gerilimler ve merkez bankası kararlarıyla birlikte bu veriler piyasa dengelerini şekillendiriyor."
 key_points:
   - "Brent petrolün varil fiyatı 89,82 dolara geriledi."

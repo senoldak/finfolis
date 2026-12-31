@@ -1,5 +1,5 @@
 ---
-title: "ABD enerji sektörü ETF'i (XLE) son 27 yılın en yüksek seviyesinde"
+title: "ABD Enerji Sektörü ETF'i (XLE) Son 27 Yılın En Yüksek Seviyesinde"
 description: "ABD enerji sektörü ETF'i (XLE), 30 Ekim 2026 kapanışında $70,02 ile son 27 yılın en yüksek seviyesinde."
 date: 2026-10-29T21:00:00.000Z
 category: "borsa"

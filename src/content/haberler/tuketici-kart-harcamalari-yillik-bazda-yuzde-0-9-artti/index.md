@@ -1,5 +1,5 @@
 ---
-title: "Tüketici kart harcamaları yıllık bazda yüzde 0,9 arttı"
+title: "Tüketici Kart Harcamaları Yıllık Bazda Yüzde 0,9 Arttı"
 description: "İngiltere'de tüketiciler, yaşam maliyeti krizi karşısında harcamalarında temkinli bir tutum sergiledi. Barclays verilerine göre, 2026 yılında kartlı ödemeler bir önceki yıla kıyasla yüzde 0,9 arttı."
 date: 2026-12-31T00:01:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 4,1"
   - etiket: "Maraton günü pub işlemleri"
     deger: "yüzde 35,5"
-grafik: {"baslik":"Yıllara göre kartlı harcama artış oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"2024","metin":"1,6","deger":1.6},{"etiket":"2025","metin":"0,7","deger":0.7},{"etiket":"2026","metin":"0,9","deger":0.9}]}
+grafik: {"baslik":"Yıllara Göre Kartlı Harcama Artış Oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"2024","metin":"1,6","deger":1.6},{"etiket":"2025","metin":"0,7","deger":0.7},{"etiket":"2026","metin":"0,9","deger":0.9}]}
 why_matters: "Tüketici harcamalarındaki bu eğilim, yaşam maliyeti krizinin hane halkı bütçeleri üzerindeki etkisini ve tüketicilerin harcama tercihlerindeki değişimi anlamak açısından önem taşıyor."
 key_points:
   - "2026 tüketici kart harcamaları yıllık yüzde 0,9 arttı."

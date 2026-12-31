@@ -1,5 +1,5 @@
 ---
-title: "Aarti Drugs hisseleri zayıf piyasa eğilimine rağmen yükseldi"
+title: "Aarti Drugs Hisseleri Zayıf Piyasa Eğilimine Rağmen Yükseldi"
 description: "Aarti Drugs hisseleri, zayıf piyasa eğilimine rağmen pazartesi günü yüzde 10,88'den fazla değer kazandı. Şirket, Eylül çeyreğinde konsolide net kârının yüzde 83 arttığını açıkladı."
 date: 2026-11-09T08:52:02.000Z
 category: "piyasalar"

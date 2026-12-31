@@ -1,5 +1,5 @@
 ---
-title: "Kripto piyasasında rekor"
+title: "Kripto Piyasasında Rekor"
 description: "Tek bir günde en büyük 100 kripto varlığın 21 tanesi en düşük seviyelerini gördü. Bu durum, 2022 yılındaki ayı piyasasının en kötü gününü geride bıraktı."
 date: 2026-12-05T23:01:51.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Jardine Matheson 2026 yılı hisse başına kazanç tahminini yükseltti"
+title: "Jardine Matheson 2026 Yılı Hisse Başına Kazanç Tahminini Yükseltti"
 description: "Jardine Matheson, portföy performansının iyileşmesiyle 2026 yılı hisse başına kazanç tahminini 5,50 dolar ile 5,65 dolar aralığına yükseltti. Şirket ayrıca Gammon Construction şirketindeki yüzde 50 hisseyi satın aldı."
 date: 2026-10-13T04:00:00.000Z
 category: "ekonomi"

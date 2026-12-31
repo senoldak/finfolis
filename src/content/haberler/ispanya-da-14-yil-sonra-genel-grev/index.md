@@ -1,5 +1,5 @@
 ---
-title: "İspanya'da 14 yıl sonra genel grev"
+title: "İspanya'da 14 Yıl Sonra Genel Grev"
 description: "İspanya'da artan konut ve yaşam maliyetlerini protesto eden çalışanlar, ülkede 14 yıl aradan sonra ilk kez düzenlenen genel greve katıldı. 29 Kasım 2026 tarihinde yapılacak seçimler öncesinde gerçekleşen grev, ulaşım ve iş hayatında aksamalara yol açtı."
 date: 2026-11-11T14:06:27.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "29 Kasım 2026"
   olay: "Genel seçimler yapılacak"
-tablo: {"baslik":"Seçim anketleri (9 Kasım 2026)","sutunlar":["Parti","Oy Oranı"],"satirlar":[["Halk Partisi","yüzde 31,9"],["Sosyalist İşçi Partisi","yüzde 29,9"],["Vox","yüzde 18"]]}
+tablo: {"baslik":"Seçim Anketleri (9 Kasım 2026)","sutunlar":["Parti","Oy Oranı"],"satirlar":[["Halk Partisi","yüzde 31,9"],["Sosyalist İşçi Partisi","yüzde 29,9"],["Vox","yüzde 18"]]}
 why_matters: "Konut krizi ve yaşam maliyetleri, 29 Kasım 2026 tarihinde yapılacak seçimler öncesinde İspanya'nın gündeminde yer alıyor."
 key_points:
   - "İspanya'da 14 yıl aradan sonra ilk genel grev düzenlendi."

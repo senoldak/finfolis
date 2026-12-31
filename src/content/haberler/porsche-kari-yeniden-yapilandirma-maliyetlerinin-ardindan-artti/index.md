@@ -1,5 +1,5 @@
 ---
-title: "Porsche kârı yeniden yapılandırma maliyetlerinin ardından arttı"
+title: "Porsche Kârı Yeniden Yapılandırma Maliyetlerinin Ardından Arttı"
 description: "Volkswagen'in spor otomobil üreticisi Porsche, yılın ilk dokuz ayında 1,74 milyar euro faaliyet kârı açıkladı. CEO Michael Leiters'in küçülme ve Çin'den çekilme planı sonuç vermeye başladı."
 date: 2026-10-27T07:51:33.000Z
 category: "ekonomi"

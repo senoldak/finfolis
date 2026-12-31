@@ -1,5 +1,5 @@
 ---
-title: "Ledger Bitcoin Taproot açığını rastgelelik hatasına bağladı"
+title: "Ledger Bitcoin Taproot Açığını Rastgelelik Hatasına Bağladı"
 description: "Donanım cüzdan üreticisi Ledger, işletim sistemindeki rastgele sayı üreten bir fonksiyondaki hata nedeniyle sekiz uygulamanın etkilendiğini açıkladı. 15 Aralık 2026 tarihinde yayımlanan teknik rapora göre gizli kurtarma ifadeleri bu durumdan etkilenmedi."
 date: 2026-12-15T15:54:09.000Z
 category: "kripto"

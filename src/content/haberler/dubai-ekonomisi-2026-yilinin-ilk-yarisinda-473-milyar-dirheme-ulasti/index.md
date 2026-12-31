@@ -1,5 +1,5 @@
 ---
-title: "Dubai ekonomisi 2026 yılının ilk yarısında 473 milyar dirheme ulaştı"
+title: "Dubai Ekonomisi 2026 Yılının İlk Yarısında 473 Milyar Dirheme Ulaştı"
 description: "Dubai'nin ekonomisi, 2026 yılının ilk yarısında geçen yılın aynı dönemine göre yüzde 2,3 gerileyerek 473 milyar dirhem oldu. Yavaşlamada, bölgesel seyahat ve ticareti aksatan İran savaşının etkili olduğu belirtildi."
 date: 2026-10-18T04:19:49.000Z
 category: "ekonomi"

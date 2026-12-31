@@ -1,5 +1,5 @@
 ---
-title: "Asya'da teknoloji hisseleri düştü ve yatırımcılar yapay zekâ harcamalarından endişe duydu"
+title: "Asya'da Teknoloji Hisseleri Düştü ve Yatırımcılar Yapay Zekâ Harcamalarından Endişe Duydu"
 description: "Yapay zekâ harcamalarının yeterli getirisi olmayacağı endişesiyle Asya'da teknoloji hisseleri düşerken tahviller yükseldi. Google'ın çatı şirketi Alphabet'in hisseleri Wall Street'te yüzde 12,6 geriledi."
 date: 2026-10-30T03:12:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Türkiye'nin 'Made in EU' düzenlemesi kapsamındaki otomotiv sektörü endişeleri"
+title: "Türkiye'nin 'Made in EU' Düzenlemesi Kapsamındaki Otomotiv Sektörü Endişeleri"
 description: "Ticaret Bakanı Ömer Bolat, Türkiye'nin Avrupa Birliği'nin 'Made in EU' çerçevesine tam dahil edilmemesinin otomotiv sektöründe istihdam ve yatırım riskleri oluşturabileceğini belirtti. Bolat, bu durumun 2035 yılına kadar ihracat ve istihdam üzerinde olumsuz etkiler yaratabileceği uyarısında bulundu."
 date: 2026-11-20T07:12:42.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "6 milyar avro"
   - etiket: "2025 araç üretimi"
     deger: "1,45 milyon"
-tablo: {"baslik":"Otomotiv sektöründe risk senaryoları","sutunlar":["Kategori","2030 Tahmini","2035 Tahmini"],"satirlar":[["İhracat düşüşü","yüzde 53","yüzde 68"]]}
-grafik: {"baslik":"Türkiye'nin AB'ye otomotiv ihracatında beklenen düşüş","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"2030 yılına kadar","metin":"53","deger":53},{"etiket":"2035 yılına kadar","metin":"68","deger":68}]}
+tablo: {"baslik":"Otomotiv Sektöründe Risk Senaryoları","sutunlar":["Kategori","2030 Tahmini","2035 Tahmini"],"satirlar":[["İhracat düşüşü","yüzde 53","yüzde 68"]]}
+grafik: {"baslik":"Türkiye'nin AB'ye Otomotiv İhracatında Beklenen Düşüş","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"2030 yılına kadar","metin":"53","deger":53},{"etiket":"2035 yılına kadar","metin":"68","deger":68}]}
 why_matters: "Türkiye ve Avrupa Birliği arasındaki entegre otomotiv üretim ağının korunması, hem Türkiye'nin ihracat kapasitesi hem de Avrupa'daki üretim maliyetleri açısından önem taşıyor."
 key_points:
   - "2035'e kadar 330.000 kişilik istihdam riski"

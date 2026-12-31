@@ -1,5 +1,5 @@
 ---
-title: "Nvidia Hukuk Müşaviri Teter'in Kongre ifadesi yayımlandı"
+title: "Nvidia Hukuk Müşaviri Teter'in Kongre İfadesi Yayımlandı"
 description: "Nvidia Genel Hukuk Müşaviri Tim Teter, şirketin eski bir iş ortağı olan Megaspeed ve bu şirketin eski yöneticisi Alice Huang ile ilgili Kongre'ye ifade verdi. İfadeler, şirketin ihracat kontrollerine uyum süreçlerini ve üst düzey yönetim uygulamalarını kapsıyor."
 date: 2026-12-07T21:40:34.000Z
 category: "borsa"

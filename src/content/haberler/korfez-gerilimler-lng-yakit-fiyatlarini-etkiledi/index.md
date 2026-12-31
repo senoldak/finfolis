@@ -1,5 +1,5 @@
 ---
-title: "Körfez'deki gerilimler LNG yakıt fiyatlarını etkiledi"
+title: "Körfez'deki Gerilimler LNG Yakıt Fiyatlarını Etkiledi"
 description: "Körfez bölgesindeki jeopolitik gelişmeler, 2026 yılında LNG yakıt fiyatlarında dalgalanmalara yol açtı. Yılın sonuna doğru fiyatlar, Kasım ayındaki zirve seviyelerinden geriledi."
 date: 2026-12-21T22:00:51.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "16 Aralık 2026"
   olay: "Avrupa'daki doğal gaz depolama tesislerinin doluluk oranı yüzde 56 olarak kaydedildi."
-tablo: {"baslik":"LNG fiyatlarındaki Mart ayı değişimleri","sutunlar":["Tarih Aralığı","ARA Değişim (Dolar)","Singapur Değişim (Dolar)"],"satirlar":[["2-4 Mart","386","262"],["18-20 Mart","177","153"]]}
-grafik: {"baslik":"LNG yakıt fiyatlarında yılın zirve seviyeleri","simge":"sepet","birimEtiket":"dolar/ton","birim":100,"satirlar":[{"etiket":"ARA","metin":"1.873","deger":1873},{"etiket":"Singapur","metin":"1.914","deger":1914}]}
+tablo: {"baslik":"LNG Fiyatlarındaki Mart Ayı Değişimleri","sutunlar":["Tarih Aralığı","ARA Değişim (Dolar)","Singapur Değişim (Dolar)"],"satirlar":[["2-4 Mart","386","262"],["18-20 Mart","177","153"]]}
+grafik: {"baslik":"LNG Yakıt Fiyatlarında Yılın Zirve Seviyeleri","simge":"sepet","birimEtiket":"dolar/ton","birim":100,"satirlar":[{"etiket":"ARA","metin":"1.873","deger":1873},{"etiket":"Singapur","metin":"1.914","deger":1914}]}
 why_matters: "Körfez bölgesindeki jeopolitik gerilimler, LNG arzını ve denizcilik yakıt maliyetlerini doğrudan etkileyerek piyasalarda fiyat dalgalanmalarına neden olmaktadır."
 key_points:
   - "ARA bölgesinde LNG yakıt fiyatı yıl başında 645 dolar iken 18 Aralık'ta 1.279 dolara ulaştı."

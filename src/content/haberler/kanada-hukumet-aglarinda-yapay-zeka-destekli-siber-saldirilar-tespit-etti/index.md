@@ -1,5 +1,5 @@
 ---
-title: "Kanada hükümet ağlarında yapay zekâ destekli siber saldırılar tespit etti"
+title: "Kanada Hükümet Ağlarında Yapay Zekâ Destekli Siber Saldırılar Tespit Etti"
 description: "Kanadalı yetkililer, hükümet ağlarında yetkisiz faaliyetler tespit edildiğini ve veri hırsızlığının doğrulandığını 1 Aralık 2026 tarihinde duyurdu."
 date: 2026-12-01T19:36:03.000Z
 category: "ekonomi"

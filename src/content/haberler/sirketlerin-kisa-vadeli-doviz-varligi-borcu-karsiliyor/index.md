@@ -11,7 +11,7 @@ dizi:
   sira: 3
   toplam: 5
 uretim: yazi-isleri
-title: "Şirketlerin kısa vadeli döviz varlığı borcunun biraz üzerinde"
+title: "Şirketlerin Kısa Vadeli Döviz Varlığı Borcunun Biraz Üzerinde"
 description: "TCMB serilerine göre şirketlerin kısa vadeli döviz varlıkları Eylül 2026'da aynı vadedeki döviz borcunun %109'u kadardı. BBVA Research de aynı oranı veriyor."
 category: ekonomi
 why_matters: "%109'luk oran ihracat alacağı ve türev sözleşmeleri de içeriyor, yurt içi bankaların uzun vadeli döviz kredilerinde yaklaşan taksitleri ise kapsamıyor."
@@ -25,7 +25,7 @@ Finansal kesim dışındaki şirketlerin elindeki kısa vadeli döviz varlıklar
 
 Bu cevabın üç sınırı var. Payın içinde ihracat alacağı ve türev sözleşmeler de bulunuyor, yurt içi bankalardan alınmış uzun vadeli döviz kredilerinin yakında ödenecek taksitleri paydaya girmiyor; bütün vadeler toplandığında ise şirketler net borçlu.
 
-## Bir yılda varlık ve borç aynı hızda büyüdü
+## Bir Yılda Varlık ve Borç Aynı Hızda Büyüdü
 
 Kısa vadeli varlık, TCMB tablosunda dört kalemin toplamı: döviz mevduatı, menkul kıymetler, ihracat alacakları ve kısa vadeli türev varlıklar. Karşısındaki yükümlülük tarafında nakdi krediler, ithalat borçları ve türev yükümlülükleri yer alıyor. Uzun vadeli olup vadesine bir yıldan az kalan bazı borçlar da bu tarafa ekleniyor.
 
@@ -40,7 +40,7 @@ Bu oran bütün şirketlerin toplam rakamlarından hesaplanıyor. Varlığı tut
 
 TCMB, bu döviz varlık ve borç tablosunu yayımlama amacını reel sektörün taşıdığı kur riskine ilişkin göstergeler sağlamak olarak tanımlıyor. Finansal kesim dışındaki firmaların hem yurt içi finansal kesimle hem de yurt dışında yerleşik kişilerle işlemlerinden doğan döviz varlık ve borçları aynı tabloda toplanıyor.
 
-## Oran 2022'nin sonundaki düzeyinden uzakta
+## Oran 2022'nin Sonundaki Düzeyinden Uzakta
 
 Eylül 2026'daki %109, 2018–2024 yıl sonlarının altında, 2025'in sonundaki düzeyin ise biraz üzerinde bir değer. 2018'in sonunda %136,2 olan karşılama oranı 2020'nin sonunda %179,3'e yükseldi, 2022'nin sonunda da %185'e ulaştı. Ardından yön değişti: 2023'ün sonunda %171,7, 2024'ün sonunda ise %112,4 ölçüldü.
 
@@ -48,7 +48,7 @@ En sert hareket 2024'te görülüyor. O yıl kısa vadeli varlıklar 157,6 milya
 
 Sonrasında oran dar bir aralıkta kaldı. 2025'in sonunda %107,9, Mart 2026'da %107,5 ve Haziran 2026'da %102,5 oldu, eylülde yeniden yükseldi. Haziran sonunda fazla 3,7 milyar dolara kadar inmişti.
 
-## Mevduat ve ihracat alacağı tek başına borcun ne kadarını karşılıyor
+## Mevduat ve İhracat Alacağı Tek Başına Borcun Ne Kadarını Karşılıyor
 
 Dört varlık kalemi aynı nitelikte değil. Mevduat bankadaki döviz, ihracat alacağı ise satışı yapılmış ama parası henüz tahsil edilmemiş tutar. Eylül 2026'da mevduat 77,8 milyar dolarla kısa vadeli varlıkların %50,5'ini, ihracat alacakları 59,1 milyar dolarla %38,3'ünü oluşturuyordu. Kalan kısım kısa vadeli türev varlıklar (%9,8) ile menkul kıymetlerden (%1,4) oluşuyor.
 
@@ -66,7 +66,7 @@ Dar ölçünün tarihçesi de benzer bir çizgi izliyor. 2022'nin sonunda %166,7
 ![Çizgi grafik: Yalnız mevduat ve alacak sayıldığında varlık borcun altında kalıyor: Tüm varlıklar: 2018 yılında %136,2, 2019 yılında %144,5, 2020 yılında %179,3, 2021 yılında %168,4, 2022 yılında %185,0, 2023 yılında %171,7, 2024 yılında %112,4, 2025 yılında %107,9, Eyl 2026: %109,0; Mevduat ve alacak: 2018 yılında %125,2, 2019 yılında %133,4, 2020 yılında %162,5, 2021 yılında %152,5, 2022 yılında %166,7, 2023 yılında %155,9, 2024 yılında %102,1, 2025 yılında %97,1, Eyl 2026: %96,8.](./graf-3.svg)
 *Kısa vadeli döviz yükümlülüğünü karşılama oranı, dönem sonu, yüzde. Kaynak: TCMB.*
 
-## Haziran sonrasında mevduat ve ihracat alacakları arttı
+## Haziran Sonrasında Mevduat ve İhracat Alacakları Arttı
 
 Haziran ile Eylül 2026 arası için raporun açıklaması, bütün vadeleri kapsayan net döviz pozisyonuna ilişkin. BBVA Research'e göre şirketlerin döviz mevduatı ve ihracat alacaklarındaki artış bu aralıkta net döviz pozisyonunu destekledi. TCMB serilerinde mevduatın 74,6 milyar dolardan 77,8 milyar dolara, ihracat alacaklarının da 54,3 milyar dolardan 59,1 milyar dolara çıktığı görülüyor. Aynı aralıkta kısa vadeli yükümlülükler 145,5 milyar dolardan 141,5 milyar dolara indi.
 
@@ -77,7 +77,7 @@ En hızlı büyüyen büyük kalem türevler. Kısa vadeli türev yükümlülük
 ![Sapma grafik: Türev yükümlülükleri hızla artarken yurt dışı kredinin yakın vadeli kısmı küçüldü: Yıllık değişim: Türev yükümlülüğü: %53,5, İthalat borcu: %8,3, Toplam: %6,5, Yurt içi banka kredisi: %−2,4, Yurt dışı kredi, yakın vade: %−17,1.](./graf-4.svg)
 *Seçilmiş kısa vadeli döviz yükümlülükleri, Eylül 2026'da yıllık değişim, yüzde. Kaynak: TCMB.*
 
-## Uzun vadeli yurt içi krediler bu oranın dışında
+## Uzun Vadeli Yurt İçi Krediler Bu Oranın Dışında
 
 Oranın paydasında gözden kaçması kolay bir ayrım var. TCMB, yurt dışından sağlanan kredilerde vadesine bir yıldan az kalan kısmı da kısa vadeli sayıyor. Yurt içi bankaların kredileri ise yalnız sözleşmedeki ilk vadeye göre ayrılıyor. Kurumun [metaveri belgesindeki](https://tcmb.gov.tr/wps/wcm/connect/c6142295-1f81-4927-90d1-df0eee01f3f5/Metaveri.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-c6142295-1f81-4927-90d1-df0eee01f3f5-mrkKjXz) tanım şöyle: “Kısa Vade: Orijinal vadesi 1 yıla kadar (365 gün dahil) olan kredileri içermektedir.”
 
@@ -85,7 +85,7 @@ Bunun sonucu şu: ilk vadesi bir yılı aşan bir döviz kredisinin önümüzdek
 
 Varlık tarafında da bir not var. TCMB'nin tablo dipnotuna göre yurt dışı bankalardaki mevduat verisi Haziran 2026 itibarıyla güncel. Eylül ve ekim rakamlarındaki mevduat toplamını bu kayıtla birlikte okumak gerekiyor.
 
-## Bütün vadeler toplandığında şirketler net borçlu
+## Bütün Vadeler Toplandığında Şirketler Net Borçlu
 
 Kısa vadedeki fazla, toplam döviz pozisyonunun yanında küçük kalıyor. Eylül 2026'da bütün vadelerdeki döviz varlıkları 194,1 milyar dolar, yükümlülükler 404,4 milyar dolardı ve net pozisyon -210,3 milyar dolar oldu. Bir yılda varlıklar %10,1, yükümlülükler %12,9 büyüdü.
 
@@ -95,7 +95,7 @@ Rapor açığın büyüklüğünü ihracatla da ölçüyor. BBVA Research'ün he
 
 BBVA Research'ün değerlendirmesi iki yönlü. Rapora göre döviz borçlanmasında vadenin uzaması borcu yenileme riskini hafifletiyor, buna karşılık kısa vadeli döviz likiditesi tamponunun sınırlı olması bir kırılganlık olarak kalıyor. TCMB serilerinden okuduğumuz da şu: kısa vadede geniş ölçü yüzün üzerinde, dar ölçü altında. Borcun yapısıyla ilgili sıradaki konu, Türkiye'nin kamu borcunun son yıllarda nasıl değiştiği.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 BBVA Research'ün Aralık 2026 tarihli, İngilizce üç aylık Türkiye borç raporunun şirket borcuyla ilgili 20. sayfasını, 22. sayfasını ve 23. sayfasını okuduk. Yayıncı, raporun konusu olan kredi piyasasında faaliyet gösteren bir bankanın da içinde yer aldığı BBVA grubunun araştırma birimidir.
 

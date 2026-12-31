@@ -1,5 +1,5 @@
 ---
-title: "Avustralya konut piyasasında 1980'lerden bu yana en sert düşüş"
+title: "Avustralya Konut Piyasasında 1980'lerden Bu Yana En Sert Düşüş"
 description: "Avustralya konut piyasası, en az 40 yılın en derin daralma dönemini yaşıyor. Ülke genelinde konut değerleri zirve noktasından yüzde 8,5 geriledi."
 date: 2026-12-01T09:37:24.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 12"
   - etiket: "Tahmini bütçe kaybı"
     deger: "16 milyar Avustralya doları"
-grafik: {"baslik":"Kasım ayı konut fiyatlarındaki yıllık değişim","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Ulusal ortalama","metin":"5,8","deger":5.8},{"etiket":"Sydney","metin":"12","deger":12},{"etiket":"Melbourne","metin":"9","deger":9}]}
+grafik: {"baslik":"Kasım Ayı Konut Fiyatlarındaki Yıllık Değişim","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Ulusal ortalama","metin":"5,8","deger":5.8},{"etiket":"Sydney","metin":"12","deger":12},{"etiket":"Melbourne","metin":"9","deger":9}]}
 why_matters: "Konut piyasasındaki daralma, hanehalkı tüketimini azaltarak genel ekonomiyi etkileme ve eyalet hükümetlerinin vergi gelirlerini düşürerek bütçeleri zorlama riski taşıyor."
 key_points:
   - "Konut değerleri zirve noktasından yüzde 8,5 geriledi"

@@ -1,5 +1,5 @@
 ---
-title: "Avustralya Merkez Bankası faizi sabit tuttu, küresel piyasalar yapay zekâ gelişmelerini izliyor · 7 Aralık, kapanış"
+title: "Avustralya Merkez Bankası Faizi Sabit Tuttu, Küresel Piyasalar Yapay Zekâ Gelişmelerini İzliyor · 7 Aralık, Kapanış"
 description: "Avustralya Merkez Bankası faiz oranını yüzde 4,85 seviyesinde sabit tuttu. Küresel piyasalarda yapay zekâ harcama tahminlerindeki revizyonlar ve merkez bankası kararları takip ediliyor."
 date: 2026-12-08T05:11:45.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Amazon yapay zekâ destekli uygulama setini tanıttı"
+title: "Amazon Yapay Zekâ Destekli Uygulama Setini Tanıttı"
 description: "Amazon, Microsoft'un ofis programlarına rakip olarak yapay zekâ destekli yeni uygulama setini 30 Kasım 2026'da duyurdu."
 date: 2026-11-30T08:01:01.000Z
 category: "piyasalar"

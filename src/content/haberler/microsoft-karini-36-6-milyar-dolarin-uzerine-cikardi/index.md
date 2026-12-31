@@ -1,5 +1,5 @@
 ---
-title: "Microsoft kârını 36,6 milyar doların üzerine çıkardı"
+title: "Microsoft Kârını 36,6 Milyar Doların Üzerine Çıkardı"
 description: "Teknoloji devi Microsoft, Eylül ayı sonuyla biten üç aylık dönemde kârını 36,6 milyar doların üzerine çıkardığını duyurdu. Şirket, yapay zekaya milyarlarca dolar yatırım yaparken binlerce çalışanını işten çıkarmayı planlıyor."
 date: 2026-10-29T01:27:40.000Z
 category: "ekonomi"

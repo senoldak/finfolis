@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de haftalık siber saldırı sayısı 100'ü aştı"
+title: "İngiltere'de Haftalık Siber Saldırı Sayısı 100'ü Aştı"
 description: "İngiltere'de kişisel verileri hedef alan siber saldırıların sayısı haftalık 100'ün üzerine çıktı. Veri koruma kurumu, 2026 yılının ilk dokuz ayında toplam 3.270 saldırı bildirildiğini açıkladı."
 date: 2026-12-18T08:22:11.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Krallık'ta konut kredisi anlaşmaları rekor hızla piyasadan kalkıyor"
+title: "Birleşik Krallık'ta Konut Kredisi Anlaşmaları Rekor Hızla Piyasadan Kalkıyor"
 description: "Birleşik Krallık'ta ortalama bir konut kredisi anlaşması eylül ayında 13 günde bir kaldırıldı. Bu durum, Orta Doğu'daki savaşın ekonomik etkileriyle bağlantılı olarak piyasadaki hareketliliği gözler önüne seriyor."
 date: 2026-10-19T11:07:13.000Z
 category: "ekonomi"

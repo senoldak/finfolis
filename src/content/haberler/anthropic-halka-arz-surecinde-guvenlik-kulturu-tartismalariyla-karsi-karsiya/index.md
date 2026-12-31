@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arz sürecinde güvenlik kültürü tartışmalarıyla karşı karşıya"
+title: "Anthropic Halka Arz Sürecinde Güvenlik Kültürü Tartışmalarıyla Karşı Karşıya"
 description: "Yapay zekâ şirketi Anthropic, halka arzını gerçekleştirirken güvenlik odaklı kökleri ile büyüme hedefleri arasında kültür çatışmaları yaşıyor. Şirket, ilk işlem gününde piyasa değeriyle dikkat çekerken yapay zekâ güvenliği camiasıyla da fikir ayrılıkları yaşadı."
 date: 2026-11-28T15:00:00.000Z
 category: "ekonomi"

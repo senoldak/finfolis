@@ -1,5 +1,5 @@
 ---
-title: "Pfizer 2027 yılı için satış ve kâr beklentilerini düşürdü"
+title: "Pfizer 2027 Yılı İçin Satış ve Kâr Beklentilerini Düşürdü"
 description: "Şirket, patent koruması sona eren ilaçların yarattığı gelir kaybı nedeniyle 2027 yılında satışlarında yüzde 5'ten fazla düşüş öngörüyor. 15 Aralık 2026 tarihli açıklamaya göre, 2027 yılı için hedeflenen gelir aralığı piyasa beklentilerinin altında kaldı."
 date: 2026-12-15T14:47:38.000Z
 category: "ekonomi"

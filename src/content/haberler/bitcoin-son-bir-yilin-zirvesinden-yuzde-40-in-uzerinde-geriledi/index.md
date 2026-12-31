@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin son bir yılın zirvesinden yüzde 40'ın üzerinde geriledi"
+title: "Bitcoin Son Bir Yılın Zirvesinden Yüzde 40'ın Üzerinde Geriledi"
 description: "Bitcoin, son 12 ayın en yüksek kapanışı olan $96.929,33 seviyesinin yüzde 55,6 altında; son kapanış $43.018,34."
 date: 2026-12-04T21:00:00.000Z
 category: "kripto"

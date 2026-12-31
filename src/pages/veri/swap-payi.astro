@@ -14,7 +14,7 @@ const son = seri.at(-1)!;
 const nisan24 = seri.find((s) => s.tarih === '2024-4' || s.tarih === '2024-04') || seri[35];
 
 const baslik = 'TCMB Rezervlerinde Swap Payı (%)';
-const altBaslik = 'Merkez Bankası resmi rezervlerinin ne kadarı emanet ve takas kaynaklı?';
+const altBaslik = 'Merkez Bankası Resmi Rezervlerinin Ne Kadarı Emanet ve Takas Kaynaklı?';
 
 const description = `TCMB resmi rezervlerinde swap payı son veride %${sayiYaz(son.swap_payi_toplam_yuzde, 1)}. Nisan 2024'te %${sayiYaz(nisan24.swap_payi_toplam_yuzde, 1)} olan oran, swapların tasfiyesi ve öz rezerv birikimiyle geriledi. Güncel tarihsel grafik ve tablo.`;
 

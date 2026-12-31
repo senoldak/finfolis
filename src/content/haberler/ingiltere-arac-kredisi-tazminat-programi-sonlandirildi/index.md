@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de araç kredisi tazminat programı sonlandırıldı"
+title: "İngiltere'de Araç Kredisi Tazminat Programı Sonlandırıldı"
 description: "İngiltere'nin finansal denetim kurumu, hatalı araç kredisi satışlarına yönelik tazminat programını iptal ettiğini duyurdu. Yaklaşık 12,1 milyon sözleşmeyi kapsayan düzenleme yerine, şikâyetlerin normal süreçlerle yönetilmesi bekleniyor."
 date: 2026-12-15T11:03:50.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "16 Şubat"
   olay: "Mahkeme duruşmasının başlaması planlanıyordu"
-tablo: {"baslik":"Araç kredisi tazminat programı verileri","sutunlar":["Kategori","Değer"],"satirlar":[["Kapsanan sözleşme sayısı","12,1 milyon"],["Ödeme başına ortalama tazminat","829 sterlin"],["Sektör için öngörülen maliyet","9,1 milyar sterlin"]]}
+tablo: {"baslik":"Araç Kredisi Tazminat Programı Verileri","sutunlar":["Kategori","Değer"],"satirlar":[["Kapsanan sözleşme sayısı","12,1 milyon"],["Ödeme başına ortalama tazminat","829 sterlin"],["Sektör için öngörülen maliyet","9,1 milyar sterlin"]]}
 why_matters: "Bu karar, milyonlarca sürücünün tazminat sürecini değiştirerek, sürecin merkezi bir program yerine bireysel şikâyet yönetimi kuralları üzerinden ilerlemesine yol açıyor."
 key_points:
   - "FCA, 12,1 milyon sözleşmeyi kapsayan tazminat programını sonlandırdı."

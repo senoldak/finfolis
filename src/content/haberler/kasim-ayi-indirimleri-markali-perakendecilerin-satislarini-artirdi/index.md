@@ -1,5 +1,5 @@
 ---
-title: "Kasım ayı indirimleri markalı perakendecilerin satışlarını artırdı"
+title: "Kasım Ayı İndirimleri Markalı Perakendecilerin Satışlarını Artırdı"
 description: "Birleşmiş Markalar Derneği verilerine göre kasım ayında markalı perakendecilerin satışları artış gösterdi, ancak toplam harcamalar ekim ayına kıyasla geriledi."
 date: 2026-12-15T07:30:15.000Z
 category: "ekonomi"

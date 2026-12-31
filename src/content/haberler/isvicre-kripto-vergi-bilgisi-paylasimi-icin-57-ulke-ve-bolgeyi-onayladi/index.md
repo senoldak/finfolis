@@ -1,5 +1,5 @@
 ---
-title: "İsviçre kripto vergi bilgisi paylaşımı için 57 ülke ve bölgeyi onayladı"
+title: "İsviçre Kripto Vergi Bilgisi Paylaşımı İçin 57 Ülke ve Bölgeyi Onayladı"
 description: "İsviçre Federal Konseyi, 2028 yılından itibaren kripto varlık kullanıcılarına ait verilerin otomatik olarak paylaşılacağı 57 ülke ve bölgeyi onayladı. Karar, ülkenin uzun süredir uyguladığı banka verisi değişimini dijital varlıklara genişletiyor."
 date: 2026-11-25T18:40:05.000Z
 category: "kripto"

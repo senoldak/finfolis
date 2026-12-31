@@ -1,5 +1,5 @@
 ---
-title: "Tempo stablecoin piyasa değeri 1 milyar doları aştı"
+title: "Tempo Stablecoin Piyasa Değeri 1 Milyar Doları Aştı"
 description: "Ağ, haziran ayındaki seviyesinin yaklaşık 30 katına ulaştı. Veriler 10 Aralık 2026 tarihinde açıklandı."
 date: 2026-12-10T10:30:33.000Z
 category: "kripto"

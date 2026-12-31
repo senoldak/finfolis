@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka patlamasının Amerika'nın cari açığına etkisi"
+title: "Yapay Zeka Patlamasının Amerika'nın Cari Açığına Etkisi"
 description: "Yapay zeka patlamasına rağmen Amerika Birleşik Devletleri cari açığı büyük ölçüde değişmedi. Yapay zeka ile ilgili ithalat 2025 yılında yüzde 23 ile zirve yaptı."
 date: 2026-10-14T11:00:00.000Z
 category: "ekonomi"

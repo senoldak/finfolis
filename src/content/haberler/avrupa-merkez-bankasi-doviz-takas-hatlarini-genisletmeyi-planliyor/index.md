@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankası döviz takas hatlarını genişletmeyi planlıyor"
+title: "Avrupa Merkez Bankası Döviz Takas Hatlarını Genişletmeyi Planlıyor"
 description: "Avrupa Merkez Bankası (ECB), dış finansal şoklara karşı koruma sağlamak amacıyla döviz takas hatlarını daha erişilebilir hale getirmeyi planlıyor. Başkan Christine Lagarde, bu adımların avronun küresel konumunu güçlendirmeyi hedeflediğini belirtti."
 date: 2026-11-22T18:00:52.000Z
 category: "piyasalar"

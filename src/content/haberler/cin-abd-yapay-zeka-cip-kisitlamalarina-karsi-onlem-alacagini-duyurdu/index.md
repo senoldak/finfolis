@@ -1,5 +1,5 @@
 ---
-title: "Çin, ABD'nin yapay zekâ çip kısıtlamalarına karşı önlem alacağını duyurdu"
+title: "Çin, ABD'nin Yapay Zekâ Çip Kısıtlamalarına Karşı Önlem Alacağını Duyurdu"
 description: "ABD Senatosu, gelişmiş yapay zekâ çiplerinin Çin'e ihracatını kısıtlamayı hedefleyen yasa tasarısını pazar günü kabul etti. Tasarının Temsilciler Meclisi'nde pazartesi günü oylanması bekleniyor."
 date: 2026-12-21T11:21:05.000Z
 category: "ekonomi"

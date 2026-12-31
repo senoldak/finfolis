@@ -1,5 +1,5 @@
 ---
-title: "İngiltere bankaları siber güvenlik hazırlıklarını gözden geçiriyor"
+title: "İngiltere Bankaları Siber Güvenlik Hazırlıklarını Gözden Geçiriyor"
 description: "Küresel teknoloji şirketlerinin internet güvenliği standartlarının yenilenmesi çağrısı, İngiltere bankacılık sektöründe hareketliliğe yol açtı. Bankalar, siber güvenlik altyapılarını güçlendirmek için çalışmalarını sürdürüyor."
 date: 2026-12-03T14:35:12.000Z
 category: "piyasalar"

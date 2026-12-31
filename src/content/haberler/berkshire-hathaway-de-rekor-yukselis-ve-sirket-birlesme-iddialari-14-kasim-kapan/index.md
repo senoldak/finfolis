@@ -1,5 +1,5 @@
 ---
-title: "Berkshire Hathaway'de rekor yükseliş ve şirket birleşme iddiaları · 14 Kasım, kapanış"
+title: "Berkshire Hathaway'de Rekor Yükseliş ve Şirket Birleşme İddiaları · 14 Kasım, Kapanış"
 description: "Berkshire Hathaway hisseleri dördüncü çeyrekte değer kazanarak rekor seviyelere ulaştı. Piyasalarda ayrıca Elon Musk'ın SpaceX ve Tesla'yı birleştirme önerisi takip ediliyor."
 date: 2026-11-15T05:29:42.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "SpaceX ve Tesla birleşme duyurusu için tahmin piyasalarındaki beklenti tarihi."
-tablo: {"baslik":"Berkshire Hathaway ve S&P 500 performans karşılaştırması","sutunlar":["Gösterge","Berkshire B Hisseleri","S&P 500"],"satirlar":[["Haftalık Değişim","yüzde 3,9","yüzde 2,5"],["Dördüncü Çeyrek Değişim","yüzde 19,1","yüzde -1,2"]]}
+tablo: {"baslik":"Berkshire Hathaway ve S&P 500 Performans Karşılaştırması","sutunlar":["Gösterge","Berkshire B Hisseleri","S&P 500"],"satirlar":[["Haftalık Değişim","yüzde 3,9","yüzde 2,5"],["Dördüncü Çeyrek Değişim","yüzde 19,1","yüzde -1,2"]]}
 why_matters: "Berkshire Hathaway'in piyasa genelinden ayrışan performansı ve büyük şirketlere yönelik birleşme spekülasyonları, yatırımcıların mevcut piyasa koşullarındaki tercihlerini ve beklentilerini yansıtıyor."
 key_points:
   - "Berkshire Hathaway hisseleri dördüncü çeyrekte yüzde 19,1 değer kazandı."

@@ -1,5 +1,5 @@
 ---
-title: "Milyarderler Kaliforniya'daki servet vergisi teklifini engellemek için yaklaşık 400 milyon dolar harcadı"
+title: "Milyarderler Kaliforniya'daki Servet Vergisi Teklifini Engellemek İçin Yaklaşık 400 Milyon Dolar Harcadı"
 description: "Kaliforniya'da milyarderlerin servetine vergi getirmeyi hedefleyen teklif reddedildi. Zenginlerin gelir vergilerini artırmaya yönelik diğer üç düzenleme ise kabul edildi."
 date: 2026-11-13T16:09:59.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "200"
   - etiket: "Washington gelir vergisi"
     deger: "yüzde 9,9"
-tablo: {"baslik":"Eyalet bazlı vergi düzenlemeleri","sutunlar":["Eyalet","Düzenleme","Oran"],"satirlar":[["Washington","Gelir Vergisi","Yüzde 9,9"],["Colorado","Gelir Vergisi Sınırı","Yüzde 4,4"],["Kaliforniya","Servet Vergisi","Yüzde 5"]]}
+tablo: {"baslik":"Eyalet Bazlı Vergi Düzenlemeleri","sutunlar":["Eyalet","Düzenleme","Oran"],"satirlar":[["Washington","Gelir Vergisi","Yüzde 9,9"],["Colorado","Gelir Vergisi Sınırı","Yüzde 4,4"],["Kaliforniya","Servet Vergisi","Yüzde 5"]]}
 why_matters: "Zenginlerin vergilendirilmesine yönelik stratejilerin sandıktaki başarısı, servet vergisi ile gelir vergisi yaklaşımları arasındaki farkı ve seçmen eğilimlerini ortaya koyması açısından önem taşıyor."
 key_points:
   - "Kaliforniya'da 40 numaralı teklif reddedildi."

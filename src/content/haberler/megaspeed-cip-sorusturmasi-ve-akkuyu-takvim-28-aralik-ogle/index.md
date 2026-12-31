@@ -1,5 +1,5 @@
 ---
-title: "Megaspeed'e çip soruşturması ve Akkuyu'da takvim · 28 Aralık, öğle"
+title: "Megaspeed'e Çip Soruşturması ve Akkuyu'da Takvim · 28 Aralık, Öğle"
 description: "Singapur'da Megaspeed firmasına çip kaçakçılığı suçlamasıyla dava açıldı. Akkuyu Nükleer Güç Santrali'nde ise ilk elektrik üretimi için 2027 baharı hedefleniyor."
 date: 2026-12-28T13:00:02.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Comcast üçüncü çeyrekte analist beklentilerini aştı"
+title: "Comcast Üçüncü Çeyrekte Analist Beklentilerini Aştı"
 description: "Comcast, medya birimindeki gelir artışının desteğiyle üçüncü çeyrekte analist beklentilerini geride bıraktı. Şirketin yayın hizmeti Peacock ikinci çeyrek üst üste kârlılığa ulaştı."
 date: 2026-10-22T12:17:59.000Z
 category: "piyasalar"

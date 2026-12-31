@@ -1,5 +1,5 @@
 ---
-title: "AMC, tokenleştirilmiş hisseler için SEC'den düzenleme talep etti"
+title: "AMC, Tokenleştirilmiş Hisseler İçin SEC'den Düzenleme Talep Etti"
 description: "Sinema zinciri AMC, şirket hisselerine dayalı tokenların listelenmesi için yazılı onay zorunluluğu getirilmesini istedi. Şirket yönetimi, bu talebi 2 Aralık 2026 tarihinde ABD Menkul Kıymetler ve Borsa Komisyonu'na (SEC) iletti."
 date: 2026-12-02T17:20:12.000Z
 category: "ekonomi"

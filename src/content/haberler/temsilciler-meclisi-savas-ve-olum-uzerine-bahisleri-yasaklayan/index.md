@@ -1,5 +1,5 @@
 ---
-title: "Temsilciler Meclisi savaş ve ölüm üzerine bahisleri yasaklayan tasarıyı onayladı"
+title: "Temsilciler Meclisi Savaş ve Ölüm Üzerine Bahisleri Yasaklayan Tasarıyı Onayladı"
 description: "ABD Temsilciler Meclisi, savaş, terör ve ölüm gibi olaylar üzerine bahis oynatılmasını yasaklayan yasa tasarısını kabul etti. Tasarı, imzalanması için Başkan Donald Trump'a gönderildi."
 date: 2026-12-21T20:32:29.000Z
 category: "piyasalar"

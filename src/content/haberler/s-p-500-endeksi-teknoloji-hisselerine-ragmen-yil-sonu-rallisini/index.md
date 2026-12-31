@@ -1,5 +1,5 @@
 ---
-title: "S&P 500 endeksi teknoloji hisselerine rağmen yıl sonu rallisini sürdürüyor"
+title: "S&P 500 Endeksi Teknoloji Hisselerine Rağmen Yıl Sonu Rallisini Sürdürüyor"
 description: "S&P 500 endeksi, teknoloji hisselerindeki düşüşlere rağmen yılbaşından bu yana yüzde 6,9 değer kazandı. Eşit ağırlıklı endeks ise aynı dönemde yüzde 12 artış gösterdi."
 date: 2026-12-23T11:03:18.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "23 Aralık 2026"
   olay: "Kasım ayı Kişisel Tüketim Harcamaları (PCE) fiyat endeksi açıklanacak"
-tablo: {"baslik":"Muhteşem Yedili hisse performansları (YTD)","sutunlar":["Hisse","Değişim (Yüzde)"],"satirlar":[["Alphabet","-7,37"],["Amazon","18,2"],["Apple","25,63"],["Microsoft","-5,11"],["Nvidia","-27,65"],["Meta","10,9"],["Tesla","-12,8"]]}
+tablo: {"baslik":"Muhteşem Yedili Hisse Performansları (YTD)","sutunlar":["Hisse","Değişim (Yüzde)"],"satirlar":[["Alphabet","-7,37"],["Amazon","18,2"],["Apple","25,63"],["Microsoft","-5,11"],["Nvidia","-27,65"],["Meta","10,9"],["Tesla","-12,8"]]}
 why_matters: "S&P 500'ün performansı, teknoloji sektöründeki yoğunlaşmanın ve yapay zekâ yatırımlarının piyasa genelindeki risk dağılımı üzerindeki etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "S&P 500 endeksi yılbaşından bu yana yüzde 6,9 yükseldi"

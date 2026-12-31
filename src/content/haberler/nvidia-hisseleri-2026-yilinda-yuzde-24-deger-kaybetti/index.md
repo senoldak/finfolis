@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hisseleri 2026 yılında yüzde 24 değer kaybetti"
+title: "Nvidia Hisseleri 2026 Yılında Yüzde 24 Değer Kaybetti"
 description: "Yapay zekâ çipi üreticisi Nvidia'nın hisseleri, 29 Aralık 2026 itibarıyla yıllık bazda yüzde 24 düşerek üç yıllık yükseliş serisini kaybetme riskiyle karşı karşıya kaldı."
 date: 2026-12-29T16:19:27.000Z
 category: "piyasalar"

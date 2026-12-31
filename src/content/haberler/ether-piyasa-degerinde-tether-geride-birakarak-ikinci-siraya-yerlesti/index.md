@@ -1,5 +1,5 @@
 ---
-title: "Ether piyasa değerinde Tether'i geride bırakarak ikinci sıraya yerleşti"
+title: "Ether Piyasa Değerinde Tether'i Geride Bırakarak İkinci Sıraya Yerleşti"
 description: "Piyasa değerine göre dünyanın en büyük ikinci kripto varlığı konumuna yükselen Ether, 175 milyar dolarlık büyüklüğe ulaştı. Bitcoin ise 45 bin dolar seviyesinin altına geriledi."
 date: 2026-12-18T07:24:15.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "49,2 milyon dolar"
   - etiket: "BTC ETF Çıkışı"
     deger: "89,4 milyon dolar"
-tablo: {"baslik":"Kripto varlıkların piyasa değerleri","sutunlar":["Varlık","Piyasa Değeri (Milyar Dolar)"],"satirlar":[["Ether","175"],["Tether","171,5"]]}
+tablo: {"baslik":"Kripto Varlıkların Piyasa Değerleri","sutunlar":["Varlık","Piyasa Değeri (Milyar Dolar)"],"satirlar":[["Ether","175"],["Tether","171,5"]]}
 why_matters: "Ether'in piyasa değerindeki değişim, yatırımcı duyarlılığındaki farklılaşmayı ve kripto varlık piyasalarındaki sermaye akışlarının yönünü göstermesi açısından önem taşıyor."
 key_points:
   - "Ether piyasa değeri 175 milyar dolara ulaştı."

@@ -1,5 +1,5 @@
 ---
-title: "Çin teknoloji hisselerinde satış dalgası ve piyasalardaki gelişmeler"
+title: "Çin Teknoloji Hisselerinde Satış Dalgası ve Piyasalardaki Gelişmeler"
 description: "Çin teknoloji hisseleri, yapay zeka yatırımlarının kârlılığa dönüşüp dönüşmeyeceğine dair endişelerle değer kaybediyor. STAR 50 Index temmuz ayındaki zirvesinden yüzde 40'tan fazla düştü."
 date: 2026-10-29T02:14:14.000Z
 category: "piyasalar"

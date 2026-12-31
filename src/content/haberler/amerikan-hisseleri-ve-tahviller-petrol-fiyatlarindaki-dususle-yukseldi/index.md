@@ -1,5 +1,5 @@
 ---
-title: "Amerikan hisseleri ve tahviller petrol fiyatlarındaki düşüşle yükseldi"
+title: "Amerikan Hisseleri ve Tahviller Petrol Fiyatlarındaki Düşüşle Yükseldi"
 description: "11 Aralık'ta petrol fiyatlarındaki düşüşle birlikte ABD hisse senedi endeksleri çoğunlukla yükselirken tahviller değer kazandı. Ancak haftalık bazda endeksler yapay zekâ yatırımlarının değerine ilişkin endişelerle kayıp yaşadı."
 date: 2026-12-11T23:32:06.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Stripe, stablecoin operasyonlarını Bridge National Trust Bank bünyesine taşıyor"
+title: "Stripe, Stablecoin Operasyonlarını Bridge National Trust Bank Bünyesine Taşıyor"
 description: "ABD Para Birimi Denetleme Ofisi, 18 Aralık 2026 tarihli kararıyla Stripe'ın stablecoin rezervlerini ve yükümlülüklerini bankaya devretmesine onay verdi. Bu düzenleme ile stablecoin ihraççısı Bridge Building Inc. yerine Bridge National Trust Bank sorumlu hale gelecek."
 date: 2026-12-22T23:50:41.000Z
 category: "kripto"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "18 Ocak 2027"
   olay: "GENIUS Act ve ilgili düzenlemelerin yürürlüğe girmesi"
-tablo: {"baslik":"Stablecoin ihraç sürecindeki değişim","sutunlar":["Süreç","Sorumlu Kurum"],"satirlar":[["Transfer öncesi","Bridge Building Inc."],["Transfer sonrası","Bridge National Trust Bank"]]}
+tablo: {"baslik":"Stablecoin İhraç Sürecindeki Değişim","sutunlar":["Süreç","Sorumlu Kurum"],"satirlar":[["Transfer öncesi","Bridge Building Inc."],["Transfer sonrası","Bridge National Trust Bank"]]}
 why_matters: "Bu gelişme, stablecoin ihraçlarının geleneksel bankacılık denetimine girmesi ve varlıkların yasal bir banka çatısı altında güvence altına alınması açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Küresel · Stripe, stablecoin operasyonlarını Bridge National Trust Bank bünyesine taşıyor"

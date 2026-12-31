@@ -1,5 +1,5 @@
 ---
-title: "Endonezya Nvidia çiplerini yeniden ihraç etmediğini açıkladı"
+title: "Endonezya Nvidia Çiplerini Yeniden İhraç Etmediğini Açıkladı"
 description: "Endonezya Ekonomi Bakanı Airlangga Hartarto, ülkedeki Nvidia çiplerinin sadece yerel veri merkezi operasyonları için kullanıldığını belirtti. Açıklama, 30 Aralık 2026 tarihinde yapıldı."
 date: 2026-12-30T09:58:41.000Z
 category: "ekonomi"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "800 megavat"
   - etiket: "Planlanan kapasite"
     deger: "1,3 gigavat"
-tablo: {"baslik":"Endonezya veri merkezi kapasitesi","sutunlar":["Kategori","Kapasite"],"satirlar":[["Mevcut","800 megavat"],["Planlanan","1,3 gigavat"]]}
+tablo: {"baslik":"Endonezya Veri Merkezi Kapasitesi","sutunlar":["Kategori","Kapasite"],"satirlar":[["Mevcut","800 megavat"],["Planlanan","1,3 gigavat"]]}
 why_matters: "ABD'nin gelişmiş çip ihracatına yönelik kısıtlamaları, Endonezya gibi ülkelerin veri merkezi yatırımlarını ve teknoloji tedarik zincirindeki rollerini doğrudan etkiliyor."
 key_points:
   - "Endonezya, Nvidia çiplerinin yeniden ihraç edilmediğini açıkladı."

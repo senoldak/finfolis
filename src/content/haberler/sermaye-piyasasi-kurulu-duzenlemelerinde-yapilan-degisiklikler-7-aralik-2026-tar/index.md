@@ -1,5 +1,5 @@
 ---
-title: "Sermaye Piyasası Kurulu düzenlemelerinde yapılan değişiklikler 7 Aralık 2026 tarihinde yürürlüğe giriyor"
+title: "Sermaye Piyasası Kurulu Düzenlemelerinde Yapılan Değişiklikler 7 Aralık 2026 Tarihinde Yürürlüğe Giriyor"
 description: "Sermaye Piyasası Kurulu tarafından hazırlanan yeni çerçeve, kapanış müzayede seansının süresini kısaltırken vadeli işlem ve opsiyon sözleşmelerinin işlem saatleri ile uzlaşma fiyatı hesaplamalarında yenilikler getiriyor. Düzenlemeler 7 Aralık 2026 tarihinde hayata geçiyor."
 date: 2026-12-06T16:20:19.000Z
 category: "piyasalar"

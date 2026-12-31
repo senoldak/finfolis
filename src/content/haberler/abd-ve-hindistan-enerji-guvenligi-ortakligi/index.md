@@ -1,5 +1,5 @@
 ---
-title: "ABD ve Hindistan'dan Enerji güvenliği Ortaklığı"
+title: "ABD ve Hindistan'dan Enerji Güvenliği Ortaklığı"
 description: "ABD ve Hindistan, Çin'in nadir toprak elementleri üzerindeki hakimiyetini dengelemek amacıyla yeni bir enerji güvenlik ortaklığı başlattı. Hindistan, bu kapsamda beş yıl içinde 500 milyar dolara kadar Amerikan malı satın almayı planlıyor."
 date: 2026-12-21T16:00:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Aralık"
   olay: "Hindistan-ABD Enerji Güvenlik Ortaklığı (ESP) başlatıldı."
-tablo: {"baslik":"Çin'in nadir toprak piyasasındaki hakimiyeti","sutunlar":["Sektör","Çin'in Payı"],"satirlar":[["Madencilik","yüzde 60"],["İşleme","yüzde 90"]]}
+tablo: {"baslik":"Çin'in Nadir Toprak Piyasasındaki Hakimiyeti","sutunlar":["Sektör","Çin'in Payı"],"satirlar":[["Madencilik","yüzde 60"],["İşleme","yüzde 90"]]}
 why_matters: "Bu anlaşma, kritik minerallerin tedarik zincirinde Çin'e olan bağımlılığı azaltarak küresel enerji güvenliğini ve teknolojik tedarik hatlarını yeniden şekillendirmeyi amaçlıyor."
 key_points:
   - "Hindistan, 5 yıl içinde 500 milyar dolara kadar Amerikan malı almayı planlıyor."

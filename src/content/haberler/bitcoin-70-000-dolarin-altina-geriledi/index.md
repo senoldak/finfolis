@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 70.000 doların altına geriledi"
+title: "Bitcoin 70.000 Doların Altına Geriledi"
 description: "Bitcoin fiyatı 70.000 dolar seviyesinin altına düşerken, kaldıraçlı işlemlerde 622 milyon dolarlık tasfiye gerçekleşti. Düşüşle birlikte piyasada 110.000'den fazla yatırımcı etkilendi."
 date: 2026-11-13T03:46:31.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "2 milyar dolar"
   - etiket: "Etkilenen yatırımcı"
     deger: "110.000"
-grafik: {"baslik":"Varlık bazında tasfiye miktarları","simge":"banka","birimEtiket":"milyon dolar","birim":50,"satirlar":[{"etiket":"Bitcoin","metin":"622","deger":622},{"etiket":"Ethereum","metin":"120","deger":120},{"etiket":"Solana","metin":"23","deger":23}]}
+grafik: {"baslik":"Varlık Bazında Tasfiye Miktarları","simge":"banka","birimEtiket":"milyon dolar","birim":50,"satirlar":[{"etiket":"Bitcoin","metin":"622","deger":622},{"etiket":"Ethereum","metin":"120","deger":120},{"etiket":"Solana","metin":"23","deger":23}]}
 why_matters: "Piyasadaki kaldıraçlı pozisyonların tasfiyesi, yatırımcıların risk iştahındaki değişimi ve kurumsal fon çıkışlarının piyasa üzerindeki etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Bitcoin 13 Kasım 2026'da 68.943 dolara geriledi."

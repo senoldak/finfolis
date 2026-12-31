@@ -1,5 +1,5 @@
 ---
-title: "Vistry hisseleri konut piyasasındaki durgunluk nedeniyle yüzde 75 değer kaybetti"
+title: "Vistry Hisseleri Konut Piyasasındaki Durgunluk Nedeniyle Yüzde 75 Değer Kaybetti"
 description: "İngiltere'nin en büyük konut üreticilerinden Vistry, konut piyasasındaki zayıflama ve acil nakit ihtiyacı nedeniyle bir günde yüzde 75 değer kaybetti. Şirket, borçlarını azaltmak için gelecek yıl yeni hisse satışı yapmayı planladığını duyurdu."
 date: 2026-11-30T14:57:09.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Nisan 2027"
   olay: "Your First Home programının başlangıcı"
-tablo: {"baslik":"Konut sektörü hisselerindeki günlük düşüş","sutunlar":["Şirket","Değer Kaybı"],"satirlar":[["Vistry","yüzde 75"],["Barratt Redrow","yüzde 3"],["Taylor Wimpey","yüzde 3"],["Persimmon","yüzde 3"]]}
+tablo: {"baslik":"Konut Sektörü Hisselerindeki Günlük Düşüş","sutunlar":["Şirket","Değer Kaybı"],"satirlar":[["Vistry","yüzde 75"],["Barratt Redrow","yüzde 3"],["Taylor Wimpey","yüzde 3"],["Persimmon","yüzde 3"]]}
 why_matters: "Vistry'nin yaşadığı değer kaybı ve konut piyasasındaki daralma, sektördeki diğer büyük şirketleri ve İngiliz yatırımcıların emeklilik ile tasarruflarını da olumsuz etkiliyor."
 key_points:
   - "Vistry hisseleri bir günde yüzde 75 değer kaybetti"

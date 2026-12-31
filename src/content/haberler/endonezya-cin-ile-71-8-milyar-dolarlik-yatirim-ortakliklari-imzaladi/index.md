@@ -1,5 +1,5 @@
 ---
-title: "Endonezya Çin ile 71,8 milyar dolarlık yatırım ortaklıkları imzaladı"
+title: "Endonezya Çin ile 71,8 Milyar Dolarlık Yatırım Ortaklıkları İmzaladı"
 description: "Endonezya ve Çin, Çin'de düzenlenen zirvede toplam 71,8 milyar dolar değerinde dört stratejik yatırım ortaklığı imzaladı. Bu tutar, ülkenin geçen yıl aldığı doğrudan yabancı yatırımı aşıyor."
 date: 2026-11-19T07:15:32.000Z
 category: "ekonomi"

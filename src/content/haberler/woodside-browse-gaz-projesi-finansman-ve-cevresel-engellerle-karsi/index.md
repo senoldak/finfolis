@@ -1,5 +1,5 @@
 ---
-title: "Woodside'ın Browse gaz projesi finansman ve çevresel engellerle karşı karşıya"
+title: "Woodside'ın Browse Gaz Projesi Finansman ve Çevresel Engellerle Karşı Karşıya"
 description: "Avustralya'nın en büyük işlenmemiş gaz kaynağı olan Browse projesi, yerel bankaların fosil yakıt finansmanını kısıtlaması nedeniyle finansman arayışında zorluklarla karşılaşıyor. Proje, deniz ekosistemine verebileceği olası zararlar nedeniyle de çevresel onay süreçlerinde tartışılıyor."
 date: 2026-12-19T16:00:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "11,4 milyon ton"
   - etiket: "Ek GSYH katkısı"
     deger: "141 milyar Avustralya doları"
-tablo: {"baslik":"Browse projesinin beklenen ekonomik etkileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Ek GSYH katkısı","141 milyar Avustralya doları"],["Vergi ve telif geliri","56 milyar Avustralya doları"]]}
+tablo: {"baslik":"Browse Projesinin Beklenen Ekonomik Etkileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Ek GSYH katkısı","141 milyar Avustralya doları"],["Vergi ve telif geliri","56 milyar Avustralya doları"]]}
 why_matters: "Proje, Avustralya'nın enerji güvenliği hedefleri ile çevresel koruma standartları arasındaki dengeyi yansıtması açısından önem taşıyor. Finansman arayışları, büyük bankaların fosil yakıt projelerine yönelik değişen tutumlarını da ortaya koyuyor."
 key_points:
   - "Browse havzasında 15,9 trilyon fit küp gaz kaynağı bulunuyor."

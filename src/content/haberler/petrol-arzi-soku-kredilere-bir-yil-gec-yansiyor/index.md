@@ -11,7 +11,7 @@ dizi:
   sira: 4
   toplam: 5
 uretim: yazi-isleri
-title: "ECB: Petrol arzı şoku kredilere yaklaşık bir yıl geç yansıyor"
+title: "ECB: Petrol Arzı Şoku Kredilere Yaklaşık Bir Yıl Geç Yansıyor"
 description: "Avrupa Merkez Bankası'nın Kasım 2026 raporuna göre petrol arzındaki aksama bankaların kredi kalitesine yaklaşık bir yıl sonra yansımaya başlıyor; ulaştırma şirketlerinde iz daha erken görülüyor."
 category: "ekonomi"
 why_matters: "Petrol fiyatı birkaç haftada değişirken takipteki kredi oranı aylar sonra tepki veriyor. ECB, euro bölgesi bankalarındaki etkinin yaklaşık bir yıl sonra ortaya çıkmaya başladığını belirtiyor."
@@ -27,7 +27,7 @@ Bir yıl, etkinin başladığı nokta; göstergelerin her biri kendi hızında t
 
 Brent petrolün varil fiyatı Şubat 2026'dan Nisan 2026'ya %65,5 arttı. ECB'nin doğrudan denetlediği bankalarda takipteki kredilerin payı ise 2026'nın ilk çeyreğinde %2,18, ikinci çeyreğinde %2,17 oldu. Petrol fiyatı hızla yükselirken kredi kalitesi göstergesi neredeyse yerinde durdu. Rapordaki takvim, bu sakinliğin petrol arzı şoklarının olağan seyriyle uyumlu olduğunu düşündürüyor.
 
-## Neden gecikiyor: Maliyet önce şirketin kâr marjından geçiyor
+## Neden Gecikiyor: Maliyet Önce Şirketin Kâr Marjından Geçiyor
 
 Rapora göre petrol arzındaki aksama şirketlere ek maliyet getiriyor. Bu maliyeti müşterisine yansıtamayan şirketin kâr marjı daralıyor, marjı daralan şirketler arasında borcunu ödeyemeyenler çoğalıyor. Bankanın bilançosundaki takipteki krediler bu zincirin son halkasında artıyor.
 
@@ -35,7 +35,7 @@ Zincirin ilk halkası, maliyetin fiyata yansıtılamaması koşuluna bağlı. Ek
 
 Ölçümün kendisi de zaman istiyor. ECB'nin tanımına göre bir banka kredisi, borçlu kararlaştırılan taksiti ya da faizi belirli bir süreden uzun geciktirdiğinde takipteki kredi sayılıyor. Şirketin nakdi bugün sıkışsa bile kredi, bu ölçüte göre istatistiğe ancak o süre dolunca giriyor.
 
-## Ulaştırmada iki, ticarette dört çeyrek sonra artış ölçülüyor
+## Ulaştırmada İki, Ticarette Dört Çeyrek Sonra Artış Ölçülüyor
 
 Şirketler tarafını ECB, beklenen temerrüt sıklığı (EDF) ile izliyor; rapor bunu, temerrüt olasılığını yaklaşık olarak ölçen ve piyasa verilerine dayanan bir gösterge diye tanımlıyor. Bu sayede gösterge, ödenmeyen taksidin kayda geçmesini beklemiyor.
 
@@ -46,7 +46,7 @@ Bu toplamın içinde sektörler birbirinden ayrılıyor: ulaştırmada artış i
 ![Boncuk grafik: Petrol arzı şoku temerrüt göstergesini en çok ulaştırmada yükseltiyor: Artış: Tüm şirketler: 0,04, Ticaret: 0,12, Ulaştırma: 0,20.](./graf-1.svg)
 *Beklenen temerrüt sıklığında artış, puan; tüm şirketler ve ticarette dört, ulaştırmada iki çeyrek sonra. Kaynak: European Central Bank.*
 
-## Takipteki kredi oranına toplam etki üç yılda birikiyor
+## Takipteki Kredi Oranına Toplam Etki Üç Yılda Birikiyor
 
 Banka tarafındaki hesap daha uzun bir pencereye bakıyor; ECB burada euro bölgesindeki 130 bankanın 2007'nin ilk çeyreğinden 2026'nın ilk çeyreğine uzanan verisini kullanmış. Rapora göre bir standart sapmalık şok, bankaların ortalama takipteki kredi oranını üç yıl sonunda toplam 0,64 puan yükseltiyor; oran 2026 yılı başında %2,81 düzeyindeydi.
 
@@ -57,7 +57,7 @@ Hesaplanan etki bir model sonucu: geçmiş şokların ortalama izini anlatıyor,
 ![Rakam kutusu: Petrol arzı şokunun takipteki kredi oranına etkisi yıllar içinde birikiyor: Toplam etki: Üç yıl sonunda: 0,64.](./graf-2.svg)
 *Bir standart sapmalık şokun üç yıl sonundaki toplam etkisi; model sonucu. Kaynak: European Central Bank.*
 
-## Yeni krediler yaklaşık iki yıl sonra azalıyor
+## Yeni Krediler Yaklaşık İki Yıl Sonra Azalıyor
 
 Şok yalnız eski kredilerin geri ödenmesini etkilemiyor; ECB'nin ayrı bir modeline göre petrol arzındaki daralma, finansal olmayan şirketlere verilen yeni kredileri de yaklaşık iki yıl sonra azaltıyor. Tepkinin istatistiksel olarak anlamlı hâle gelmesi yaklaşık 15 ay alıyor; daha önceki hareketler olağan dalgalanmadan ayırt edilemiyor. Raporda etkinin büyüklüğü de yer alıyor: petrol arzındaki %0,5'lik bir daralma, hafifletici önlem alınmadığı varsayımıyla yeni kredileri %0,3 azaltıyor.
 
@@ -65,7 +65,7 @@ Hesaplanan etki bir model sonucu: geçmiş şokların ortalama izini anlatıyor,
 
 Danimarka örneği ile euro bölgesi modeli farklı soruları yanıtlıyor: ilki enerji yoğun şirketleri ötekilerle karşılaştırıyor, ikincisi bütün şirketlere giden yeni krediye bakıyor. Çalışma belgesinde görüşlerin yazarlara ait olduğu da belirtiliyor.
 
-## 2026'daki kesinti modeldeki şoktan başka bir ölçekte
+## 2026'daki Kesinti Modeldeki Şoktan Başka Bir Ölçekte
 
 Raporun hesapları olağan büyüklükte bir şoku tarif ediyor. Kutunun yazılma nedeni olan gelişme ise Hürmüz Boğazı'nın Mart 2026'dan itibaren ticari trafiğe fiilen kapanması; ECB'ye göre küresel petrol arzının yaklaşık %20'si bundan etkilendi.
 
@@ -80,7 +80,7 @@ Kasım 2026'da fiyat bir ayda %22,8 geriledi, buna rağmen Şubat 2026 düzeyini
 ![Dönemli çizgi grafik: Brent petrolün aylık ortalaması yıl içinde iki kez yükseldi: Brent: Kas 2025: 63,80, Ara 2025: 62,54, Oca 2026: 66,60, Şub 2026: 70,89, Mar 2026: 103,13, Nis 2026: 117,29, May 2026: 107,14, Haz 2026: 85,40, Tem 2026: 83,76, Ağu 2026: 91,08, Eyl 2026: 114,16, Eki 2026: 123,93, Kas 2026: 95,66.](./graf-3.svg)
 *Varil başına ABD doları; gölge: Hürmüz Boğazı'nın Mart 2026'dan itibaren ticari trafiğe fiilen kapalı olduğu dönem. Kaynak: U.S. Energy Information Administration (FRED).*
 
-## KOBİ kredilerinde oran bir yılda düştü, son çeyrekte arttı
+## KOBİ Kredilerinde Oran Bir Yılda Düştü, Son Çeyrekte Arttı
 
 ECB'nin bankacılık denetim istatistikleri, aksamanın başlamasından sonraki ilk tam çeyreği içeriyor. Toplam takipteki kredi oranı 2025'in ikinci çeyreğinde %2,22 idi, bir yıl sonra 0,05 puan daha düşüktü; şirket kredilerinde oran aynı sürede %3,50'den %3,44'e indi.
 
@@ -93,7 +93,7 @@ Bu tablo ECB'nin takvimiyle çelişmiyor, onu doğrulamaya da yetmiyor. Etkinin 
 ![Sütun grafik: Takipteki kredi oranı bir yılda üç grupta da geriledi: Yıllık değişim: Toplam: −0,05, Şirketler: −0,06, KOBİ: −0,13.](./graf-4.svg)
 *2025'in ikinci çeyreğinden 2026'nın ikinci çeyreğine değişim, puan; ECB'nin doğrudan denetlediği bankalar. Kaynak: European Central Bank.*
 
-## Türkiye'de enerji ithalatı büyürken takipteki alacak oranı da arttı
+## Türkiye'de Enerji İthalatı Büyürken Takipteki Alacak Oranı da Arttı
 
 Euro bölgesi bankaları için yapılan ECB hesabı, Türkiye için bir gecikme süresi vermiyor. Petroldeki değişimin Türkiye'de izlenebildiği resmî serilerden biri enerji ithalatı. Türkiye Cumhuriyet Merkez Bankası'nın (TCMB) veri sistemindeki aylık seriyi topladığımızda, enerji ithalatının Mart–Ekim 2025'te 39,1 milyar dolar, Mart–Ekim 2026'da 51,6 milyar dolar olduğunu hesapladık; artış %31,8.
 
@@ -106,7 +106,7 @@ Kredi tarafında TCMB'nin Finansal İstikrar Raporu, tahsili gecikmiş alacaklar
 
 Euro bölgesi için yazılan bir yıllık takvimin Türkiye'de de geçerli olup olmadığı, eldeki verilerle sınanamıyor. Euro bölgesindeki bankaların böyle bir şoku ne ölçüde karşılayabildiği ise gecikme süresinden ayrı bir soru.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Kasım 2026 tarihli ECB Finansal İstikrar Raporu'ndaki 5. kutuyu okuduk (s. 69–71, dipnotlar dahil). Süreler ve model sonuçları ECB'nin. Denetim verisindeki farkları, Brent'teki yüzde değişimleri, Türkiye'nin enerji ithalatındaki sekiz aylık toplamları ve bu serideki yıllık artışları ise biz hesapladık.
 

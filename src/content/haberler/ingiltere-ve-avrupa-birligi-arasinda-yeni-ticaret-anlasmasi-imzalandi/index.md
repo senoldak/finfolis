@@ -1,5 +1,5 @@
 ---
-title: "İngiltere ve Avrupa Birliği arasında yeni ticaret anlaşması imzalandı"
+title: "İngiltere ve Avrupa Birliği Arasında Yeni Ticaret Anlaşması İmzalandı"
 description: "İngiltere ile Avrupa Birliği arasında gıda, tarım, emisyon ticareti ve gençlik programını kapsayan yeni bir ticaret anlaşması yapıldı. Anlaşmanın gayrisafi yurtiçi hasılaya yüzde 0,5 oranında katkı sağlaması bekleniyor."
 date: 2026-11-20T13:19:30.000Z
 category: "ekonomi"

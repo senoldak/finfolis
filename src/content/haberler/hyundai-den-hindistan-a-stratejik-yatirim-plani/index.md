@@ -1,5 +1,5 @@
 ---
-title: "Hyundai'den Hindistan'a stratejik yatırım planı"
+title: "Hyundai'den Hindistan'a Stratejik Yatırım Planı"
 description: "Güney Koreli otomobil üreticisi Hyundai, Hindistan'da 2026 ile 2032 yılları arasında 15,5 milyar dolar yatırım yapmayı planlıyor. Şirket, Hindistan pazarını büyüme merkezi olarak görüyor."
 date: 2026-10-14T02:04:47.000Z
 category: "piyasalar"

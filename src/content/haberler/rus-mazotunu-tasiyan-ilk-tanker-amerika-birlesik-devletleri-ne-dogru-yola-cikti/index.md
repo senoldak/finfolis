@@ -1,5 +1,5 @@
 ---
-title: "Rus mazotunu taşıyan ilk tanker Amerika Birleşik Devletleri'ne doğru yola çıktı"
+title: "Rus Mazotunu Taşıyan İlk Tanker Amerika Birleşik Devletleri'ne Doğru Yola Çıktı"
 description: "Amerika Birleşik Devletleri ve Rusya arasında yapılan anlaşmanın ardından yaklaşık 300.000 varil mazot taşıyan ilk tanker yola çıktı. Bu sevkiyat, eski Başkan Joe Biden'ın 2022 yılında ilan ettiği yasaktan bu yana Rus petrol veya petrol ürünlerinin ilk Amerika Birleşik Devletleri ithalatı olacak."
 date: 2026-10-23T10:33:41.000Z
 category: "ekonomi"

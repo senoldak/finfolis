@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin piyasasında hareketlilik"
+title: "Bitcoin Piyasasında Hareketlilik"
 description: "Bitcoin, 5 Kasım 2026 tarihindeki sert düşüşün ardından seyrini koruyor. Dijital varlık borsası Binance'in 29 Ekim 2026 tarihinde yaşadığı hırsızlık olayı piyasaları etkiledi."
 date: 2026-11-07T03:45:00.000Z
 category: "ekonomi"

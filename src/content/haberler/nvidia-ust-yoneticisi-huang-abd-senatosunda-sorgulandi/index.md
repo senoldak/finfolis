@@ -1,5 +1,5 @@
 ---
-title: "Nvidia üst yöneticisi Huang ABD Senatosunda sorgulandı"
+title: "Nvidia Üst Yöneticisi Huang ABD Senatosunda Sorgulandı"
 description: "Nvidia üst yöneticisi Jensen Huang, şirket çiplerinin Çin'e gitmesi nedeniyle 3 Aralık 2026 tarihinde sert bir Senato oturumunda eleştirildi. Oturumda ulusal güvenlik ve çip sevkiyatı konuları ele alındı."
 date: 2026-12-03T18:36:44.000Z
 category: "ekonomi"

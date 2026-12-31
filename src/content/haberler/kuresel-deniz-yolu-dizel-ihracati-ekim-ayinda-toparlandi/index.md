@@ -1,5 +1,5 @@
 ---
-title: "Küresel deniz yolu dizel ihracatı ekim ayında toparlandı"
+title: "Küresel Deniz Yolu Dizel İhracatı Ekim Ayında Toparlandı"
 description: "Orta Doğu ve Rusya'daki aksaklıklar nedeniyle mart-eylül döneminde geçen yıla göre yüzde 11 düşük seyreden küresel dizel akışı, ekim ve kasım aylarında artış gösterdi."
 date: 2026-12-21T11:00:41.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları haftalık düşüşe yöneldi"
+title: "Altın Fiyatları Haftalık Düşüşe Yöneldi"
 description: "Altın fiyatları cuma günü hafif yükselmesine rağmen hafta genelinde düşüş yolunda ilerliyor. Bu hareket, yüksek petrol fiyatlarının enflasyon endişelerini artırması ve ABD faizlerinin daha uzun süre yüksek kalacağı beklentilerini güçlendirmesiyle gerçekleşti."
 date: 2026-11-13T01:31:36.000Z
 category: "piyasalar"

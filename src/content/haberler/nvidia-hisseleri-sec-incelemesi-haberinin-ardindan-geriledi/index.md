@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hisseleri SEC incelemesi haberinin ardından geriledi"
+title: "Nvidia Hisseleri SEC İncelemesi Haberinin Ardından Geriledi"
 description: "Nvidia hisseleri, Amerika Birleşik Devletleri Menkul Kıymetler ve Borsa Komisyonu inceleme haberleriyle yaklaşık yüzde 13 değer kaybetti. Şirket hisseleri 52 haftanın en düşük seviyesine geriledi."
 date: 2026-11-20T20:36:54.000Z
 category: "borsa"

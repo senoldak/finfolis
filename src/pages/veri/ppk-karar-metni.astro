@@ -70,7 +70,7 @@ if (sonOzet && oncekiOzet) {
 }
 const bekleyenOzet = son && sonOzet && son.karar.tarih > (sonOzet.toplantiTarihi ?? sonOzet.tarih) ? son.karar.tarih : null;
 
-const baslik = 'PPK karar metni farkı';
+const baslik = 'PPK Karar Metni Farkı';
 const description = hazir
   ? `TCMB Para Politikası Kurulu kararlarının metni, bir öncekiyle cümle cümle karşılaştırılır: eklenen, silinen ve değişen cümleler. ${gunYaz(kararlar[0].tarih)} – ${gunYaz(son!.karar.tarih)} arası ${kararlar.length} karar.`
   : 'TCMB Para Politikası Kurulu karar metinlerinin cümle düzeyinde karşılaştırması.';
@@ -103,7 +103,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`${baslik}: TCMB kararları cümle cümle karşılaştırma`} description={description} noindex={!hazir}>
+<Base title={`${baslik}: TCMB Kararları Cümle Cümle Karşılaştırma`} description={description} noindex={!hazir}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa ppk-sayfa">
     <Breadcrumb yol={yol} />
@@ -120,7 +120,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Son karar: {gunYaz(son.karar.tarih)}</h2>
+            <h2 class="bolum-baslik">Son Karar: {gunYaz(son.karar.tarih)}</h2>
             <p class="veri-notu ppk-aciklama">
               {gunYaz(son.karar.tarih)} tarihli karar metni, {gunYaz(son.onceki?.tarih)} tarihli metinle karşılaştırıldı.
               <ins class="ppk-ornek">Eklenen</ins>, <del class="ppk-ornek">silinen</del> ve değişen sözcükler işaretlidir; aynı kalan cümleler soluk gösterilir.
@@ -148,7 +148,7 @@ const jsonLd = sayfaSemasi({
           {
             ozetBolumu && sonOzet && oncekiOzet && (
               <section class="bolum">
-                <h2 class="bolum-baslik">Son toplantı özeti</h2>
+                <h2 class="bolum-baslik">Son Toplantı Özeti</h2>
                 <p class="veri-notu ppk-aciklama">
                   {gunYaz(sonOzet.toplantiTarihi ?? sonOzet.tarih)} toplantısının özeti ({gunYaz(sonOzet.tarih)} tarihli duyuru), {gunYaz(oncekiOzet.toplantiTarihi ?? oncekiOzet.tarih)} toplantısının özetiyle karşılaştırıldı.
                 </p>
@@ -183,7 +183,7 @@ const jsonLd = sayfaSemasi({
           }
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Karar arşivi</h2>
+            <h2 class="bolum-baslik">Karar Arşivi</h2>
             <p class="veri-notu ppk-aciklama">
               Haziran 2023’ten bugüne her karar bir öncekiyle karşılaştırıldı. Bir satıra dokununca o kararın farkı açılır.
             </p>
@@ -226,7 +226,7 @@ const jsonLd = sayfaSemasi({
           </section>
 
           <section class="bolum prose veri-aciklama">
-            <h2 class="bolum-baslik">Bu sayfa nasıl hazırlanıyor</h2>
+            <h2 class="bolum-baslik">Bu Sayfa Nasıl Hazırlanıyor</h2>
             <p>
               Karar metinleri ve toplantı özetleri TCMB’nin <a href="https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Basin" rel="noopener">basın duyuruları</a> sayfasından alınır;
               başlıkları “Faiz Oranlarına İlişkin Basın Duyurusu” ve “Para Politikası Kurulu Toplantı Özeti” olan duyurular toplanır. Metin, TCMB sayfasındaki halinden çıkarılır; sayfada başka bir kaynak kullanılmaz.

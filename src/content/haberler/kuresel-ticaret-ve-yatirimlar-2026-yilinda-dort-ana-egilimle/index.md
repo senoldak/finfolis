@@ -1,5 +1,5 @@
 ---
-title: "Küresel ticaret ve yatırımlar 2026 yılında dört ana eğilimle şekillendi"
+title: "Küresel Ticaret ve Yatırımlar 2026 Yılında Dört Ana Eğilimle Şekillendi"
 description: "Dünya genelinde ticaret politikaları ve tedarik zincirleri önemli sınavlardan geçerken yapay zekâ yatırımları hacmi artırdı. 2026 yılı boyunca küresel ticaret tarifeler ve çatışmaların gölgesinde kaldı."
 date: 2026-12-30T11:00:21.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Custodia Bank'ın doğrudan Fed ödeme sistemine erişim talebi reddedildi"
+title: "Custodia Bank'ın Doğrudan Fed Ödeme Sistemine Erişim Talebi Reddedildi"
 description: "ABD Yüksek Mahkemesi, kripto odaklı Custodia Bank'ın Federal Rezerv ödeme sistemine doğrudan erişim sağlamak için yaptığı temyiz başvurusunu görüşmeyi reddetti. Bu karar, Federal Rezerv'in hesap başvurularını reddedebileceğine dair alt mahkeme hükmünün geçerli kalması anlamına geliyor."
 date: 2026-11-16T22:54:57.000Z
 category: "kripto"

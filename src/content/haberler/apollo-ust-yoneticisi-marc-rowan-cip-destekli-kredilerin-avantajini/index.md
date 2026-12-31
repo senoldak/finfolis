@@ -1,5 +1,5 @@
 ---
-title: "Apollo üst yöneticisi Marc Rowan çip destekli kredilerin avantajını açıkladı"
+title: "Apollo Üst Yöneticisi Marc Rowan Çip Destekli Kredilerin Avantajını Açıkladı"
 description: "SpaceX'in Nvidia grafik işlem birimlerine karşı yapılan borç vermenin geleneksel tahvillerden daha iyi getiri ve güvenlik sağladığı belirtildi. Kasım 2026'da SpaceX finansman talebini artırdı."
 date: 2026-12-09T15:17:28.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "John Healey 23 milyon hanenin gaz faturalarındaki sabit ücretleri kaldırıyor"
+title: "John Healey 23 Milyon Hanenin Gaz Faturalarındaki Sabit Ücretleri Kaldırıyor"
 description: "Hazine bakanı John Healey, 23 milyon hanenin gaz faturalarındaki sabit günlük ücretleri kaldırarak hane başına ortalama 45 sterlin tasarruf sağlayacaklarını açıkladı. Kararın Ofgem'den isteneceğini belirten bakan, uygulamanın 2027 yılında veya hemen sonrasında hayata geçirileceğini duyurdu."
 date: 2026-10-28T07:32:30.000Z
 category: "ekonomi"

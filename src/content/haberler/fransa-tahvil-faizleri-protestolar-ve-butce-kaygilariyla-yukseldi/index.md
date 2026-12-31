@@ -1,5 +1,5 @@
 ---
-title: "Fransa tahvil faizleri protestolar ve bütçe kaygılarıyla yükseldi"
+title: "Fransa Tahvil Faizleri Protestolar ve Bütçe Kaygılarıyla Yükseldi"
 description: "Fransa'da hafta sonu yaşanan şiddetli protestolar ve bütçe açığı endişeleri devlet tahvili faizlerinin artmasına yol açtı. Fransa'nın 10 yıllık tahvil faizi 7 baz puan arttı."
 date: 2026-10-19T09:30:00.000Z
 category: "piyasalar"

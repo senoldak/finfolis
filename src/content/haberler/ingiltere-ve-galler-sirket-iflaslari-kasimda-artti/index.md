@@ -1,5 +1,5 @@
 ---
-title: "İngiltere ve Galler'de şirket iflasları kasımda arttı"
+title: "İngiltere ve Galler'de Şirket İflasları Kasımda Arttı"
 description: "Kayıtlı şirket iflasları kasım ayında yüzde 10 artış gösterdi. İngiltere ve Galler genelinde toplam iflas sayısı 1.929 seviyesine ulaştı."
 date: 2026-12-18T11:11:48.000Z
 category: "ekonomi"

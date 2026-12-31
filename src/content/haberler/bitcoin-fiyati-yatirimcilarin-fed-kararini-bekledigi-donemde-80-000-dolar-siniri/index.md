@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatı yatırımcıların Fed kararını beklediği dönemde 80.000 dolar sınırında seyrediyor"
+title: "Bitcoin Fiyatı Yatırımcıların Fed Kararını Beklediği Dönemde 80.000 Dolar Sınırında Seyrediyor"
 description: "Bitcoin fiyatı, yatırımcıların ABD Merkez Bankasının bu hafta alacağı faiz kararına odaklanmasıyla 80.000 dolar civarında hareket ediyor. Spot Bitcoin borsa yatırım fonlarında 22 Ekim 2026 tarihinde yaklaşık 635 milyon dolar çıkış kaydedildi."
 date: 2026-10-26T17:43:18.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "SPK üç aracı kurumun faaliyetlerini geçici olarak durdurdu"
+title: "SPK Üç Aracı Kurumun Faaliyetlerini Geçici Olarak Durdurdu"
 description: "SPK'nın 2026/72 sayılı bülteniyle Alnus, Bulls ve Pusula Yatırım Menkul Değerler'in sermaye piyasası faaliyetleri 21 Ekim 2026 saat 00:01 itibarıyla geçici olarak durduruldu. Bültende HSBC Yatırım'a idari para cezası ve Fiba Yatırım'ın borçlanma aracı ihracı onayı da yer aldı."
 date: 2026-10-20T21:10:00.000Z
 category: "borsa"
@@ -22,7 +22,7 @@ coverAlt: "SPK üç aracı kurumun faaliyetlerini geçici olarak durdurdu"
 
 Sermaye Piyasası Kurulu (SPK), 20 Ekim 2026 tarihli 2026/72 sayılı bülteninde üç aracı kurumun sermaye piyasası faaliyetlerinin geçici olarak durdurulmasına karar verdi. Kararlar 21 Ekim 2026 saat 00:01 itibarıyla geçerli.
 
-## Faaliyeti durdurulan kurumlar
+## Faaliyeti Durdurulan Kurumlar
 
 Bültene göre faaliyetleri geçici olarak durdurulan kurumlar şunlar:
 
@@ -32,11 +32,11 @@ Bültene göre faaliyetleri geçici olarak durdurulan kurumlar şunlar:
 
 Üç karar için de aynı hükümler gösterildi: 6362 sayılı Sermaye Piyasası Kanunu'nun 97'nci maddesinin birinci fıkrası, III-39.1 sayılı Yatırım Kuruluşlarının Kuruluş ve Faaliyet Esasları Hakkında Tebliğ'in 67'nci maddesinin birinci fıkrasının (b) bendi ve Seri: V, No: 34 sayılı Aracı Kurumların Sermayelerine ve Sermaye Yeterliliğine İlişkin Esaslar Tebliği'nin 28'inci maddesinin ikinci fıkrası. Bülten, kararların gerekçesine bu hükümlerin ötesinde bir açıklama eklemiyor.
 
-## HSBC Yatırım'a idari para cezası
+## HSBC Yatırım'a İdari Para Cezası
 
 SPK, HSBC Yatırım Menkul Değerler A.Ş. hakkında yaptığı inceleme sonucunda 354.803,96 TL idari para cezası uyguladı. Bültene göre cezaya, nakit ve kıymetlerin zamanaşımının tespiti konusunda yeterli araştırmanın yapılmaması ve bu konuda işin gerektirdiği mesleki dikkat ve özenin gösterilmemesi neden oldu. Aykırılık, III-39.1 sayılı Tebliğ'in 24'üncü maddesinin birinci fıkrasının (b) bendine dayandırıldı.
 
-## Diğer kararlar
+## Diğer Kararlar
 
 - **Borçlanma aracı onayı:** Fiba Yatırım Menkul Değerler A.Ş.'nin 1 milyar TL nominal tavanlı, tahsisli ya da nitelikli yatırımcıya satılacak tahvil ve finansman bonosu ihracı onaylandı.
 - **Değerleme listesinden çıkarma:** Metas Gayrimenkul Değerleme ve Danışmanlık A.Ş., SPK'nın Sermaye Piyasasında Gayrimenkul Değerleme ile Yetkili Kuruluşlar Listesi'nden çıkarıldı.

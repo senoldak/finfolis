@@ -1,5 +1,5 @@
 ---
-title: "Enflasyon raporunun ardından yapay zeka hisselerinde düşüş"
+title: "Enflasyon Raporunun Ardından Yapay Zeka Hisselerinde Düşüş"
 description: "ABD'de açıklanan yüksek enflasyon verisinin ardından büyük yapay zeka hisseleri geriledi. Bu düşüşle birlikte yaklaşık 80 milyar dolar piyasa değeri silindi."
 date: 2026-10-14T20:21:00.000Z
 category: "ekonomi"

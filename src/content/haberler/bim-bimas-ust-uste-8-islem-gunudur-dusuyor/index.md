@@ -1,5 +1,5 @@
 ---
-title: "BİM (BIMAS) üst üste 8 işlem günüdür düşüyor"
+title: "BİM (BIMAS) Üst Üste 8 İşlem Günüdür Düşüyor"
 description: "BİM (BIMAS), üst üste 8 işlem günü gerileyerek 359,75 TL seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 9 düşüş."
 date: 2026-11-24T21:00:00.000Z
 category: "borsa"

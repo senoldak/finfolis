@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore'de 3.500 şirkete kripto varlık alım izni planlanıyor"
+title: "Güney Kore'de 3.500 Şirkete Kripto Varlık Alım İzni Planlanıyor"
 description: "Güney Kore Finansal Hizmetler Komisyonu, yaklaşık 3.500 şirketin Bitcoin ve diğer kripto varlıkları yatırım amacıyla satın almasına olanak tanıyan düzenlemeleri yayımlamaya hazırlanıyor. Söz konusu kılavuzun, ülkenin dijital varlık çerçevesini belirleyen yasa taslağı ile birlikte açıklanması bekleniyor."
 date: 2026-11-18T14:05:41.000Z
 category: "kripto"

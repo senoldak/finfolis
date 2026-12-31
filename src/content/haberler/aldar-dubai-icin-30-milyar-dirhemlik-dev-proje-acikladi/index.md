@@ -1,5 +1,5 @@
 ---
-title: "Aldar Dubai için 30 milyar dirhemlik dev proje açıkladı"
+title: "Aldar Dubai İçin 30 Milyar Dirhemlik Dev Proje Açıkladı"
 description: "Abu Dahi merkezli şirket, Nad Al Şeba karşısında yaklaşık 4 milyon metrekarelik alanda yaklaşık 12.000 konutluk yeni bir karma kullanım projesi hayata geçireceğini duyurdu. Projenin değeri 30 milyar dirhemin (8,2 milyar dolar) üzerinde bulunuyor."
 date: 2026-12-14T12:25:07.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "KBC üçüncü çeyrek kârı tahminlerle uyumlu geldi"
+title: "KBC Üçüncü Çeyrek Kârı Tahminlerle Uyumlu Geldi"
 description: "Belçikalı banka ve sigorta grubu KBC, üçüncü çeyrekte 1,14 milyar euro net kâr açıkladı. Şirket, kârının piyasa beklentileriyle aynı seviyede gerçekleştiğini bildirdi."
 date: 2026-11-12T07:25:29.000Z
 category: "ekonomi"

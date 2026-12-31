@@ -1,5 +1,5 @@
 ---
-title: "Broadcom hissesi son bir yılın dibinden yüzde 25'in üzerinde yükseldi"
+title: "Broadcom Hissesi Son Bir Yılın Dibinden Yüzde 25'in Üzerinde Yükseldi"
 description: "Broadcom hissesi, son 12 ayın en düşük kapanışı olan $291,53 seviyesinin yüzde 33,5 üzerinde; son kapanış $389,05."
 date: 2026-12-16T21:00:00.000Z
 category: "borsa"

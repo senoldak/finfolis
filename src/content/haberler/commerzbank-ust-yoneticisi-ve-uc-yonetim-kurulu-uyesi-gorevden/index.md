@@ -1,5 +1,5 @@
 ---
-title: "Commerzbank üst yöneticisi ve üç yönetim kurulu üyesi görevden ayrılıyor"
+title: "Commerzbank Üst Yöneticisi ve Üç Yönetim Kurulu Üyesi Görevden Ayrılıyor"
 description: "İtalyan bankası UniCredit'in satın alma süreci kapsamında yönetim kademesinde değişiklik yaşanacak. Karar, Almanya'nın ikinci büyük özel bankasında yönetim değişikliğine zemin hazırlıyor."
 date: 2026-12-22T09:44:20.000Z
 category: "ekonomi"

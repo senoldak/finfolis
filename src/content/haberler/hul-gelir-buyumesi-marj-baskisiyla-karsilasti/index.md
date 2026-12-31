@@ -1,5 +1,5 @@
 ---
-title: "HUL gelir büyümesi marj baskısıyla karşılaştı"
+title: "HUL Gelir Büyümesi Marj Baskısıyla Karşılaştı"
 description: "Hindustan Unilever Ltd şirketinin gelir büyümesi 14 çeyreğin en yüksek seviyesine ulaşırken artan hammadde fiyatları marjları baskıladı. Şirket konsolide brüt marjının yüzde 47,6 seviyesine gerilediğini açıkladı."
 date: 2026-10-29T08:43:12.000Z
 category: "piyasalar"

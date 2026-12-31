@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arz edildi ve yapay zekâ güvenliğini ön planda tutacağını açıkladı"
+title: "Anthropic Halka Arz Edildi ve Yapay Zekâ Güvenliğini Ön Planda Tutacağını Açıkladı"
 description: "Anthropic, Nasdaq borsasında işlem görmeye başlarken halka arz fiyatını hisse başına 83 dolar olarak belirledi ve işlemden 81,3 milyar dolar elde etti. Şirketin üst yöneticisi Dario Amodei, güvenlik taahhütlerinin süreceğini bildirdi."
 date: 2026-11-19T17:11:41.000Z
 category: "borsa"

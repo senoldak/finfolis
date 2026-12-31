@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği Rus petrolü ithalatını 2027 sonuna kadar bitirmeyi hedefliyor"
+title: "Avrupa Birliği Rus Petrolü İthalatını 2027 Sonuna Kadar Bitirmeyi Hedefliyor"
 description: "Avrupa Birliği Enerji ve Konut Komiseri Dan Jorgensen, Rusya'dan petrol ithalatının tamamen durdurulması konusundaki kararlılıklarını yineledi. Birlik, 2021 yılında yüzde 26 olan Rus petrolü ithalat payını 2025 itibarıyla yüzde 2 seviyesine indirdi."
 date: 2026-12-17T22:00:43.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 2"
   - etiket: "Hedef tarih"
     deger: "2027 sonu"
-tablo: {"baslik":"AB'nin Rusya'dan petrol ithalat payı","sutunlar":["Yıl","Pay (yüzde)"],"satirlar":[["2021","26"],["2025","2"]]}
+tablo: {"baslik":"AB'nin Rusya'dan Petrol İthalat Payı","sutunlar":["Yıl","Pay (yüzde)"],"satirlar":[["2021","26"],["2025","2"]]}
 why_matters: "Enerji arz güvenliği ve tedarik çeşitliliği, Avrupa Birliği'nin Rusya'ya olan enerji bağımlılığını azaltma stratejisinin temelini oluşturuyor."
 cover: kapak.png
 coverAlt: "Rus petrolü payı (2021) %26"

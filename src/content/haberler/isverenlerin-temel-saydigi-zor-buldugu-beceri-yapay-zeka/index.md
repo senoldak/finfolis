@@ -11,7 +11,7 @@ dizi:
   sira: 2
   toplam: 5
 uretim: yazi-isleri
-title: "İşverenlerin hem temel saydığı hem zor bulduğu beceri yapay zekâ"
+title: "İşverenlerin Hem Temel Saydığı Hem Zor Bulduğu Beceri Yapay Zekâ"
 description: "Dünya Ekonomik Forumu raporunda yapay zekâ becerileri hem temel sayılanların hem işe alımda zor bulunanların başında. İş birliği gibi yaygın aranan becerileri zor bulan işveren ise az."
 category: "ekonomi"
 why_matters: "Bir becerinin çok işveren tarafından temel sayılması, o beceriye sahip çalışan bulmanın da zor olduğunu göstermiyor. Rapordaki iki oran birlikte okununca bu ayrım görülüyor."
@@ -27,7 +27,7 @@ Oranlar, Dünya Ekonomik Forumu'nun (WEF) 3 Aralık 2026 tarihli İşlerin Gelec
 
 İş arayan ya da mesleğini değiştirmeyi düşünen biri için temel sayılma ve zor bulunma oranları iki farklı şey söylüyor. İlki bir becerinin iş yerlerinde ne kadar yaygın beklendiğini, ikincisi o beceriye sahip çalışan bulmanın kaç işverene zor geldiğini anlatıyor. Raporun iki listesini yan yana koyduğumuzda, yaygın aranmanın tek başına kıtlık göstergesi olmadığı görülüyor.
 
-## Yapay zekâ iki listenin de başında
+## Yapay Zekâ İki Listenin de Başında
 
 Forum, ankete katılan işverenlere ortak becerilerden oluşan bir liste sundu. Temel beceri sorusu şuydu: Çalışanların 2027'de kurumdaki büyüyen, yerini koruyan ve yeni ortaya çıkan işleri yapabilmesi için bu becerilerden hangileri bugün temel? Yapay zekâ okuryazarlığı ilk sırayı aldı; yapay zekâ, otomasyon ve veri uygulamaları %52 ile onu izledi.
 
@@ -38,7 +38,7 @@ Yapay zekânın öteki becerilerle arasındaki mesafe iki listede aynı değil. 
 ![Dağılım grafik: Yapay zekâ becerileri hem temel sayılmada hem zor bulunmada önde: Temel sayan: Yapay zekâ okuryazarlığı: %53, Yapay zekâ uygulamaları: %52, Çeviklik ve dayanıklılık: %46, Analitik düşünme: %45, Yaratıcı düşünme: %42, Liderlik: %39, Merak ve öğrenme: %39, İş birliği: %39, Teknoloji okuryazarlığı: %33, Müşteri hizmeti: %31, Siber güvenlik: %27, Otonom sistemler: %11, Programlama: %13, Finansal okuryazarlık: %20; Zor bulan: Yapay zekâ okuryazarlığı: %33, Yapay zekâ uygulamaları: %33, Çeviklik ve dayanıklılık: %18, Analitik düşünme: %21, Yaratıcı düşünme: %23, Liderlik: %21, Merak ve öğrenme: %15, İş birliği: %8, Teknoloji okuryazarlığı: %16, Müşteri hizmeti: %6, Siber güvenlik: %22, Otonom sistemler: %13, Programlama: %11, Finansal okuryazarlık: %4.](./graf-1.svg)
 *Yatay: beceriyi temel sayan, dikey: işe alımda zor bulan işveren payı, 2027. Kaynak: World Economic Forum.*
 
-## Aynı oranda temel sayılan üç beceri işe alımda ayrışıyor
+## Aynı Oranda Temel Sayılan Üç Beceri İşe Alımda Ayrışıyor
 
 Liderlik ve sosyal etki, merak ve yaşam boyu öğrenme, iş birliği: üçü de temel beceri listesinde aynı oranda, %39'da duruyor. Yalnız bu listeye bakan biri işverenlerin üçüne de aynı gözle baktığını düşünebilir.
 
@@ -51,7 +51,7 @@ Müşteri hizmeti ve hizmet odaklılık, iş birliğine benziyor. İşverenlerin
 
 Düşünme becerileri ise yapay zekâya daha yakın bir yerde. Yaratıcı düşünmeyi işverenlerin %42'si temel sayıyor, %23'ü zor buluyor. Analitik ve sistemli düşünme zor bulunanlar arasında liderlikle aynı oranda. Rapor buradan, işe alım güçlüğünün teknik becerilerle sınırlı kalmadığı sonucunu çıkarıyor: en hızlı büyüyen bilişsel becerilerin ve liderlik becerilerinin birkaçı, işe alımda en zor bulunanlar arasında da yer alıyor.
 
-## Siber güvenliği daha az işveren temel sayıyor, ama iki oran birbirine yakın
+## Siber Güvenliği Daha Az İşveren Temel Sayıyor, Ama İki Oran Birbirine Yakın
 
 Siber güvenlik ve ağları temel sayan işverenlerin oranı %27 ile iş birliğinin gerisinde. İşe alımda ise sıra tersine dönüyor: siber güvenliği zor bulanların oranı %22 ile iş birliğindekinin üzerinde, yaratıcı düşünmedekinin hemen altında.
 
@@ -61,7 +61,7 @@ Otonom sistemlerin uygulanması ve tasarımı, karşılaştırdığımız beceri
 
 Listenin alt ucunda bedensel çalışmaya dayanan beceriler var. İnşa etme ve kurulum ile malzeme taşıma ve işleme, işverenlerin %6'sı için temel beceri; ikisini zor bulanların oranı da düşük. Enerji ve altyapı hizmetlerinin yönetimi, %7'lik temel sayılma oranıyla bu iki becerinin hemen üzerinde.
 
-## Programlamayı temel sayanların oranı geriledi
+## Programlamayı Temel Sayanların Oranı Geriledi
 
 Raporun 2025 yılındaki önceki baskısında işverenlerin %17'si programlamayı temel beceri sayıyordu; yeni baskıda oran 4 puan düşerek %13'e indi.
 
@@ -70,7 +70,7 @@ Raporun 2025 yılındaki önceki baskısında işverenlerin %17'si programlamay�
 
 Programlama, işe alımda en zor bulunan beceriler arasında da yer almıyor: onu zor bulan işverenlerin oranı %11 ile siber güvenlikteki oranın altında. Yapay zekâ becerileri iki listede de ilk sıradayken programlama ikisinde de geride kalıyor. Okuduğumuz bölüm, programlamayı temel sayanların oranındaki düşüşün nedenini açıklamıyor.
 
-## Telekomünikasyonda yapay zekâ talebi de güçlüğü de ortalamanın üzerinde
+## Telekomünikasyonda Yapay Zekâ Talebi de Güçlüğü de Ortalamanın Üzerinde
 
 Dünya geneli için verilen oranlar sektörler arasındaki farkı örtüyor. Telekomünikasyonda işverenlerin %74'ü yapay zekâ, otomasyon ve veri uygulamalarını temel beceri sayıyor; aynı beceriyi zor bulanların oranı da %54.
 
@@ -83,7 +83,7 @@ Madencilik ve metallerde ağırlık başka bir beceriye kayıyor. Bu sektörde y
 
 Bölgeler arasında da fark var. Yapay zekâ, otomasyon ve veri uygulamalarını zor bulanların oranı Orta Asya merkezli işverenlerde %48, Latin Amerika ve Karayipler'de %44, Sahra Altı Afrika'da %41. Üç bölgede de oran dünya genelindeki %33'ün üzerinde.
 
-## İşverenler yapay zekâ becerilerinin 2032'ye kadar önem kazanmasını bekliyor
+## İşverenler Yapay Zekâ Becerilerinin 2032'ye Kadar Önem Kazanmasını Bekliyor
 
 Raporun üçüncü ölçüsü 2027–2032 dönemine ilişkin beklentiler. Rapora göre işverenlerin %82'si yapay zekâ okuryazarlığının bu dönemde önem kazanacağını düşünüyor; azalma bekleyenler %5. Forum, artış bekleyenlerin payından azalış bekleyenlerinkini çıkararak net bir değer yayımlıyor.
 
@@ -98,7 +98,7 @@ Programlamada işverenler daha bölünmüş durumda: %36'sı artış, %24'ü aza
 
 Genel beklenti de değişim yönünde. Rapora göre 2027–2032 döneminde temel becerilerin %40'ının değişmesi bekleniyor. Bugünkü temel beceri listesi bu yüzden 2027 için çekilmiş bir fotoğraf sayılabilir; becerilerin dönem sonunda aynı sırada kalacağını göstermiyor.
 
-## Yüksek oran, açık kalan iş sayısı anlamına gelmiyor
+## Yüksek Oran, Açık Kalan İş Sayısı Anlamına Gelmiyor
 
 Zor bulunma oranı, bir beceriyi zor bulduğunu söyleyen işverenlerin payı. Kaç pozisyonun boş kaldığını, bir işin ne kadar sürede dolduğunu ya da başvuranlara ne kadar ücret önerildiğini ölçmüyor; açık işlerin sayısı başka bir istatistiğin konusu. İlgili yazılar: [JOLTS açık iş pozisyonları ve işsiz sayısı](/haber/jolts-acik-is-pozisyonlari-issiz-sayisi-ekim-2026/), [ABD tarım dışı istihdam raporu ve işsizlik oranı](/haber/abd-tarim-disi-istihdam-issizlik-orani-kimleri-saymiyor/).
 
@@ -108,7 +108,7 @@ Karşılaştırmaların bir bölümü dünya geneline, bir bölümü tek tek sek
 
 İşverenlerin 2032'ye ilişkin beklentileri, 2026 yılındaki ankette verilen yanıtları yansıtıyor; değişimin gerçekleşip gerçekleşmediği henüz bilinmiyor. Dizinin sonraki bölümü, işverenlere göre çalışanların ne kadarının eğitime ihtiyaç duyacağını ele alıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Dünya Ekonomik Forumu'nun raporunda yalnız bu konuyla ilgili sayfaları okuduk. Temel beceri oranları 36. sayfadaki metinden ve 37. sayfadaki grafikten, zor bulunan beceriler 49. sayfadaki metinden ve 50. sayfadaki grafikten, 2027–2032 beklentileri 43. sayfadan geliyor. Değişmesi beklenen temel becerilerin payı 35. sayfada, işe alım güçlüğünün sektörlere göre dağılımı 51. sayfada.
 

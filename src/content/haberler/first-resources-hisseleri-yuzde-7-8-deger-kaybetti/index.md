@@ -1,5 +1,5 @@
 ---
-title: "First Resources hisseleri yüzde 7,8 değer kaybetti"
+title: "First Resources Hisseleri Yüzde 7,8 Değer Kaybetti"
 description: "Nestlé ve Bunge şirketlerinin alımı durdurmasıyla gerileyen hisseler, 8 Aralık 2026 tarihinde açılışın ardından düştü."
 date: 2026-12-08T04:16:00.000Z
 category: "ekonomi"

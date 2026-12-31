@@ -1,5 +1,5 @@
 ---
-title: "Hindistan hisseleri petrol endişeleri ve ABD Merkez Bankası kararı öncesi yatay açılışa hazırlanıyor"
+title: "Hindistan Hisseleri Petrol Endişeleri ve ABD Merkez Bankası Kararı Öncesi Yatay Açılışa Hazırlanıyor"
 description: "Hindistan borsaları, artan petrol fiyatları ve Batı Asya'daki gerilimlerin etkisiyle güne temkinli başlamaya hazırlanıyor. Nifty 50 endeksi geçen hafta yüzde 2,4 değer kaybetti."
 date: 2026-10-26T04:59:31.000Z
 category: "piyasalar"

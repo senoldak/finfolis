@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda ticaret ve teknoloji gündemi · 20 Aralık, kapanış"
+title: "Küresel Piyasalarda Ticaret ve Teknoloji Gündemi · 20 Aralık, Kapanış"
 description: "Küresel ticaret yollarındaki güvenlik endişeleri ve teknoloji sektöründeki halka arz hazırlıkları öne çıkıyor. Hindistan'ın yeni ticaret anlaşmaları ve büyük teknoloji şirketlerinin finansman süreçleri piyasaların odağında yer alıyor."
 date: 2026-12-21T04:47:38.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027'nin ikinci yarısı"
   olay: "WeDoctor'ın Hong Kong'da halka arzı gerçekleşebilir."
-tablo: {"baslik":"Hindistan'ın ticaret anlaşmaları","sutunlar":["Anlaşma","Kapsam (yüzde)"],"satirlar":[["Avrupa Birliği","99,5"],["Kanada","95"]]}
+tablo: {"baslik":"Hindistan'ın Ticaret Anlaşmaları","sutunlar":["Anlaşma","Kapsam (yüzde)"],"satirlar":[["Avrupa Birliği","99,5"],["Kanada","95"]]}
 why_matters: "Küresel ticaret yollarındaki güvenlik riskleri ve büyük teknoloji şirketlerinin finansman arayışları, yatırımcıların yakından izlediği temel unsurlar arasında yer alıyor. Hindistan'ın ticaret anlaşmaları ve şirketlerin sermaye yapıları piyasaların gelecekteki yönünü etkileyebilecek gelişmeler olarak öne çıkıyor."
 key_points:
   - "Suudi Arabistan'da bir gaz tesisine saldırı düzenlendi."

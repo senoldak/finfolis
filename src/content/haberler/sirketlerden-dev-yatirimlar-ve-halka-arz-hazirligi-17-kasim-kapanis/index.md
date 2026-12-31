@@ -1,5 +1,5 @@
 ---
-title: "Şirketlerden dev yatırımlar ve halka arz hazırlığı · 17 Kasım, kapanış"
+title: "Şirketlerden Dev Yatırımlar ve Halka Arz Hazırlığı · 17 Kasım, Kapanış"
 description: "Anthropic, yapay zekâ sektöründeki halka arz sürecini başlatırken, Mars şirketi üretim kapasitesini artırmak için büyük bir yatırım planlıyor. Samsung Heavy Industries ise yeni bir gemi siparişiyle yıllık hedeflerine yaklaştı."
 date: 2026-11-18T05:24:54.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "19 Kasım 2026"
   olay: "Anthropic hisselerinin Nasdaq borsasında işlem görmeye başlaması"
-tablo: {"baslik":"Anthropic finansman kaynakları","sutunlar":["Kaynak","Tutar (Milyar Dolar)"],"satirlar":[["Halka Arz","64,3"],["Diğer Şirketler","26"]]}
+tablo: {"baslik":"Anthropic Finansman Kaynakları","sutunlar":["Kaynak","Tutar (Milyar Dolar)"],"satirlar":[["Halka Arz","64,3"],["Diğer Şirketler","26"]]}
 why_matters: "Şirketlerin büyük ölçekli sermaye yatırımları ve halka arz süreçleri, hem sektörlerin büyüme beklentilerini hem de kurumsal stratejilerin yönünü belirleyen önemli göstergeler arasında yer alıyor."
 key_points:
   - "Anthropic, 64,3 milyar dolarlık halka arz için hazırlık yapıyor."

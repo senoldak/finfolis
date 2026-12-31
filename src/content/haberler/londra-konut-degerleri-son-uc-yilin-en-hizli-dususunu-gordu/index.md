@@ -1,5 +1,5 @@
 ---
-title: "Londra'da konut değerleri son üç yılın en hızlı düşüşünü gördü"
+title: "Londra'da Konut Değerleri Son Üç Yılın En Hızlı Düşüşünü Gördü"
 description: "Ulusal İstatistik Ofisi verilerine göre, Londra'da konut değerleri Ekim ayında yıllık bazda yüzde 3,8 geriledi. Bu oran, Aralık 2023'teki yüzde 4,1'lik düşüşten bu yana görülen en büyük yıllık değer kaybı oldu."
 date: 2026-12-16T11:37:31.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "%3,6"
   - etiket: "İç Londra düşüş"
     deger: "%6,9"
-tablo: {"baslik":"Bölgesel konut fiyat değişimleri (Ekim 2026)","sutunlar":["Bölge","Ortalama Fiyat (Sterlin)","Yıllık Değişim"],"satirlar":[["İngiltere","292.000","%0,6"],["Galler","217.000","%3,0"],["İskoçya","199.000","%3,1"]]}
+tablo: {"baslik":"Bölgesel Konut Fiyat Değişimleri (Ekim 2026)","sutunlar":["Bölge","Ortalama Fiyat (Sterlin)","Yıllık Değişim"],"satirlar":[["İngiltere","292.000","%0,6"],["Galler","217.000","%3,0"],["İskoçya","199.000","%3,1"]]}
 why_matters: "Konut piyasasındaki fiyat hareketleri ve kira değişimleri, hem mülk sahiplerinin varlık değerlerini hem de konut erişilebilirliğini etkileyen temel ekonomik göstergeler arasında yer alıyor."
 key_points:
   - "Londra'da konut değerleri yıllık yüzde 3,8 düştü."

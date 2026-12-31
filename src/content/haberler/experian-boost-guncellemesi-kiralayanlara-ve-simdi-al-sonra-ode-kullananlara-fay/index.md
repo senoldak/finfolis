@@ -1,5 +1,5 @@
 ---
-title: "Experian boost güncellemesi kiralayanlara ve şimdi al sonra öde kullananlara fayda sağlayabilir"
+title: "Experian Boost Güncellemesi Kiralayanlara ve Şimdi Al Sonra Öde Kullananlara Fayda Sağlayabilir"
 description: "Experian, kira ve şimdi al sonra öde harcamalarını kredi değerlendirmelerine dahil eden yenilenmiş Boost hizmetini duyurdu. Temmuz ayındaki ön çalışmada kullanıcıların yüzde 71 oranında olumlu etki aldığı açıklandı."
 date: 2026-11-09T00:01:00.000Z
 category: "ekonomi"

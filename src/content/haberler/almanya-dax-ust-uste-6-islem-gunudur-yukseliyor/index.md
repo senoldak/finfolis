@@ -1,5 +1,5 @@
 ---
-title: "Almanya DAX üst üste 6 işlem günüdür yükseliyor"
+title: "Almanya DAX Üst Üste 6 İşlem Günüdür Yükseliyor"
 description: "Almanya DAX, üst üste 6 işlem günü yükselerek 26.454,58 puan seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 6,6 artış."
 date: 2026-12-27T21:00:00.000Z
 category: "borsa"

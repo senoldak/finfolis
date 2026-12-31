@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin borsa yatırım fonlarında yıl genelinde 7,5 milyar dolar çıkış oldu"
+title: "Bitcoin Borsa Yatırım Fonlarında Yıl Genelinde 7,5 Milyar Dolar Çıkış Oldu"
 description: "ABD'de işlem gören spot Bitcoin borsa yatırım fonları, 2026 yılında 7,5 milyar dolarlık net çıkışla karşı karşıya kaldı. Fonlar, Ocak 2024'te başlayan ticaret süreçlerinin ardından ilk kez negatif bir takvim yılı geçirme yolunda ilerliyor."
 date: 2026-12-22T09:50:59.000Z
 category: "kripto"

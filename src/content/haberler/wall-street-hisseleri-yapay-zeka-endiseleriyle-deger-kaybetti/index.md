@@ -1,5 +1,5 @@
 ---
-title: "Wall Street hisseleri yapay zekâ endişeleriyle değer kaybetti"
+title: "Wall Street Hisseleri Yapay Zekâ Endişeleriyle Değer Kaybetti"
 description: "S&P 500 endeksi 10 Aralık 2026 tarihinde yüzde 2,88 geriledi. Fed'in faiz artışları ve yapay zekâ sektörüne yönelik finansman kaygıları piyasaları etkiledi."
 date: 2026-12-10T21:54:11.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Aralık 2026"
   olay: "Nvidia CEO'su Jensen Huang'ın ABD Temsilciler Meclisi İstihbarat Komitesi önünde ifade vermesi"
-tablo: {"baslik":"New York borsası endeks değişimleri","sutunlar":["Endeks","Puan Kaybı","Yüzde Değişim","Kapanış Puanı"],"satirlar":[["S&P 500","209,34","yüzde 2,88","7.048,73"],["Nasdaq Composite","729,58","yüzde 3,03","23.333,80"],["Dow Jones","1.594,96","yüzde 3,14","49.140,21"]]}
+tablo: {"baslik":"New York Borsası Endeks Değişimleri","sutunlar":["Endeks","Puan Kaybı","Yüzde Değişim","Kapanış Puanı"],"satirlar":[["S&P 500","209,34","yüzde 2,88","7.048,73"],["Nasdaq Composite","729,58","yüzde 3,03","23.333,80"],["Dow Jones","1.594,96","yüzde 3,14","49.140,21"]]}
 why_matters: "ABD borsalarındaki bu düşüş, yapay zekâ altyapısına yönelik finansman endişeleri ve Merkez Bankasının para politikası adımlarının küresel piyasalardaki risk iştahını nasıl etkilediğini göstermektedir."
 key_points:
   - "S&P 500 endeksi 10 Aralık 2026'da yüzde 2,88 geriledi."

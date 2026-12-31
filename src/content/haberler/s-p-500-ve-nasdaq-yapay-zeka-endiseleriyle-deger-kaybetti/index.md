@@ -1,5 +1,5 @@
 ---
-title: "S&P 500 ve Nasdaq yapay zekâ endişeleriyle değer kaybetti"
+title: "S&P 500 ve Nasdaq Yapay Zekâ Endişeleriyle Değer Kaybetti"
 description: "Yatırımcılar yapay zekâ yatırımlarının sürdürülebilirliğini sorgularken ABD tahvil getirileri yükseldi. S&P 500 yüzde 0,34 geriledi."
 date: 2026-12-29T21:22:25.000Z
 category: "ekonomi"

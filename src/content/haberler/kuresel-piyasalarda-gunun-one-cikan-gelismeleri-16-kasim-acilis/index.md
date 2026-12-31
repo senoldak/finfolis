@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda günün öne çıkan gelişmeleri · 16 Kasım, açılış"
+title: "Küresel Piyasalarda Günün Öne Çıkan Gelişmeleri · 16 Kasım, Açılış"
 description: "Küresel piyasalarda büyüme, emtia ve döviz hareketleri takip edilirken teknoloji ile havacılık sektörlerinde yeni gelişmeler yaşandı. Bankacılık ve blokzincir alanında ise uluslararası para transferlerinde yenilikler duyuruldu."
 date: 2026-11-16T09:09:07.000Z
 category: "ekonomi"

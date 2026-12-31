@@ -1,5 +1,5 @@
 ---
-title: "Norse Atlantic uçuşlarını durdurarak iflasın eşiğine geldi"
+title: "Norse Atlantic Uçuşlarını Durdurarak İflasın Eşiğine Geldi"
 description: "Norveçli ucuz hava yolu şirketi Norse Atlantic, finansal kriz nedeniyle tüm uçuşlarını askıya aldı. Şirket, kısa sürede finansman bulunamazsa iflas başvurusu yapacağını açıkladı."
 date: 2026-11-26T11:46:33.000Z
 category: "ekonomi"

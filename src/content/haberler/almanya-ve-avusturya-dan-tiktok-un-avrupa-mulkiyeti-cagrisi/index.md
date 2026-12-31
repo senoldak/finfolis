@@ -1,5 +1,5 @@
 ---
-title: "Almanya ve Avusturya'dan TikTok'un Avrupa mülkiyeti çağrısı"
+title: "Almanya ve Avusturya'dan TikTok'un Avrupa Mülkiyeti Çağrısı"
 description: "Almanya ve Avusturya, TikTok'un Avrupa'daki iş kolunun Avrupalı mülkiyet ve kontrol altına alınmasını talep etti. Şirket ise iddiaların temelsiz olduğunu belirtti."
 date: 2026-11-26T14:46:08.000Z
 category: "ekonomi"

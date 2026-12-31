@@ -1,5 +1,5 @@
 ---
-title: "Robinhood gelirini artırırken net kârında düşüş yaşadı"
+title: "Robinhood Gelirini Artırırken Net Kârında Düşüş Yaşadı"
 description: "Robinhood üçüncü çeyrekte 1,4 milyar dolar net gelir elde ederken, net kârı yüzde 14 geriledi. Şirketin öngörü piyasası gelirleri kripto para gelirlerini geride bıraktı."
 date: 2026-10-28T20:50:25.000Z
 category: "kripto"

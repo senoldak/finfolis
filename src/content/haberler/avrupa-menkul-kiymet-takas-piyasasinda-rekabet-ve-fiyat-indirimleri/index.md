@@ -1,5 +1,5 @@
 ---
-title: "Avrupa menkul kıymet takas piyasasında rekabet ve fiyat indirimleri"
+title: "Avrupa Menkul Kıymet Takas Piyasasında Rekabet ve Fiyat İndirimleri"
 description: "Euronext'in menkul kıymet takas işlemlerine başlaması, sektörde rekabeti artırdı. Bu gelişme, takas ücretlerinde yüzde 40'a varan indirimleri beraberinde getirdi."
 date: 2026-12-14T06:07:33.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Gelecek bahar"
   olay: "Euronext'te yönetim değişikliği gerçekleşecek."
-tablo: {"baslik":"Saklama kuruluşu sayısı karşılaştırması","sutunlar":["Bölge","Kuruluş Sayısı"],"satirlar":[["Avrupa Birliği","24'ten fazla"],["ABD","2"]]}
+tablo: {"baslik":"Saklama Kuruluşu Sayısı Karşılaştırması","sutunlar":["Bölge","Kuruluş Sayısı"],"satirlar":[["Avrupa Birliği","24'ten fazla"],["ABD","2"]]}
 why_matters: "Avrupa sermaye piyasalarının entegrasyonu ve işlem maliyetlerinin düşürülmesi, bölgenin küresel rekabet gücü ve yatırımcı verimliliği açısından değerlendiriliyor."
 key_points:
   - "Euroclear takas ücretlerini yüzde 40'a varan oranda düşürdü."

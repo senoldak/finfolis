@@ -1,5 +1,5 @@
 ---
-title: "Hindistan borsasında Sensex 600 puanın üzerinde değer kaybetti"
+title: "Hindistan Borsasında Sensex 600 Puanın Üzerinde Değer Kaybetti"
 description: "Hindistan piyasalarında Sensex endeksi 600 puanın üzerinde düşüş yaşarken, Nifty endeksi 25.750 seviyesinin altına geriledi. Kayıplarda özellikle bilişim ve hızlı tüketim ürünleri sektörleri öne çıktı."
 date: 2026-11-27T01:39:08.000Z
 category: "piyasalar"

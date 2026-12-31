@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "Lokanta ve otel fiyatı 2003'ten bu yana genelin iki katını aştı"
 coverSitede: false
 uretim: yazi-isleri
-title: "Lokanta ve otel fiyatı 2003'ten bu yana genelin iki katını aştı"
+title: "Lokanta ve Otel Fiyatı 2003'ten Bu Yana Genelin İki Katını Aştı"
 description: "TÜFE'nin on iki ana harcama grubunu Aralık 2003'ten Aralık 2025'e kadar yan yana koyduk: haberleşme ve giyim genel endeksin çok gerisinde kaldı, eğitim ise son dört yılda sıralamayı değiştirdi."
 category: ekonomi
 why_matters: "Genel endeks, harcama gruplarının ağırlıklı ortalamasıdır. Grupların uzun dönemde bu ortalamadan ne kadar uzaklaştığını görmek, fiyat istatistiklerini grup düzeyinde okumayı kolaylaştırır."
@@ -25,7 +25,7 @@ Genel endeks bütün harcama gruplarının ağırlıklı ortalaması olduğu iç
 ![Çubuk grafik: Aralık 2025’te göreli fiyatı en yüksek grup lokanta ve oteller, en düşüğü haberleşme: Göreli fiyat: Gıda ve alkolsüz içecekler: 1,403, Alkollü içecekler ve tütün: 1,535, Giyim ve ayakkabı: 0,226, Konut, su, elektrik, gaz: 1,247, Mobilya ve ev eşyası: 0,840, Sağlık: 0,600, Ulaştırma: 0,996, Haberleşme: 0,159, Eğlence ve kültür: 0,473, Eğitim: 1,161, Lokanta ve oteller: 2,027, Çeşitli mal ve hizmetler: 1,292, Genel endeks: 1,000.](./graf-1.svg)
 *Grup endeksinin aynı aydaki genel endekse oranı, kat; kesik çizgi genel endeks. Kaynak: TÜİK (TCMB EVDS).*
 
-## Başlangıç çizgisi: Aralık 2003
+## Başlangıç Çizgisi: Aralık 2003
 
 Yolculuğun ilk karesi neredeyse düz bir çizgi. Endeksin temel yılı 2003 olduğu için Aralık 2003'te bütün gruplar yüzün biraz üstünde. Genel endeks 104,12'ydi; grupların göreli fiyatları dar bir bantta toplanıyordu. Eğitim 1,07 ile bandın tepesinde, alkollü içecekler ve tütün 1,05 ile hemen arkasındaydı. Sağlık 0,96 ile en alttaydı.
 
@@ -33,7 +33,7 @@ Küçük farklar yılın içinden geliyor. Endeks 2003'ün on iki ayının ortal
 
 Başlangıçtaki düzlük, sonraki yirmi iki yılın ne kadar dağıldığını görmek için iyi bir ölçü. Aralık 2025'e gelindiğinde aynı on iki grubun göreli fiyatı 0,16 ile 2,03 arasına yayılmış durumda.
 
-## İlk durak: Aralık 2008
+## İlk Durak: Aralık 2008
 
 Beş yıl sonra çizgi kırılmaya başlamıştı. Aralık 2008'de genel endeks 160,44'e çıkmıştı. Lokanta ve oteller 1,26'ya, konut grubu (kira, su, elektrik, gaz ve diğer yakıtlar) 1,23'e yükselmişti. Alkollü içecekler ve tütün 1,20'deydi.
 
@@ -41,7 +41,7 @@ Beş yıl sonra çizgi kırılmaya başlamıştı. Aralık 2008'de genel endeks 
 
 Bu durakta görülen ayrışma, sonraki yıllarda yönünü pek değiştirmedi. Haberleşme ve giyim her durakta biraz daha geriye düştü; lokanta ve oteller her durakta biraz daha öne geçti. Konut ise farklı bir yol izledi; ona aşağıda döneceğiz.
 
-## Aralık 2013 ve Aralık 2018 arası
+## Aralık 2013 ve Aralık 2018 Arası
 
 Aralık 2013'te genel endeks 229,01'deydi. Bu durağın en dikkat çeken grubu alkollü içecekler ve tütündü: göreli fiyatı 1,68'e ulaşmıştı ve o tarihte bütün grupların en üstündeydi. Lokanta ve oteller 1,35 ile ikinciydi. Haberleşme 0,53'e, sağlık 0,60'a inmişti.
 
@@ -69,7 +69,7 @@ Ters yönde de hareket var. Çeşitli mal ve hizmetler grubu Aralık 2021'deki 1
 ![Eğim grafiği: Aralık 2013–Aralık 2025 arasında lokanta, konut ve eğitimin göreli fiyatı yükseldi, haberleşmeninki düştü: Aralık 2013: Lokanta ve oteller: 1,348, Alkollü içecekler ve tütün: 1,677, Gıda ve alkolsüz içecekler: 1,056, Konut, su, elektrik, gaz: 1,177, Eğitim: 1,016, Ulaştırma: 0,989, Sağlık: 0,597, Haberleşme: 0,535; Aralık 2025: Lokanta ve oteller: 2,027, Alkollü içecekler ve tütün: 1,535, Gıda ve alkolsüz içecekler: 1,403, Konut, su, elektrik, gaz: 1,247, Eğitim: 1,161, Ulaştırma: 0,996, Sağlık: 0,600, Haberleşme: 0,159.](./graf-3.svg)
 *Grup endeksinin genel endekse oranı, kat. Kaynak: TÜİK (TCMB EVDS).*
 
-## Uzun yolun iki ucu
+## Uzun Yolun İki Ucu
 
 Bütün yolu tek bir tabloda topladığımızda iki küme beliriyor. Genel endeksin önüne geçenler: lokanta ve oteller (2,03), alkollü içecekler ve tütün (1,535), gıda (1,40), çeşitli mal ve hizmetler (1,29), konut (1,25) ve eğitim (1,16). Genel endeksin gerisinde kalanlar: mobilya ve ev eşyası (0,84), sağlık (0,60), eğlence ve kültür (0,47), giyim (0,23) ve haberleşme (0,16). Ulaştırma 1,00 ile çizginin hemen yanında duruyor.
 
@@ -82,7 +82,7 @@ Tepedeki grubun değişmesi de yolculuğun bir parçası. Aralık 2003'te en yü
 ![Rakam kutusu: Lokanta ve oteller endeksi genel endeksin iki katını aştı: Lokanta ve oteller: Lokanta ve oteller, Aralık 2025: 7.123,56; Karşılaştırma: Lokanta ve oteller: 7.123,56, Genel endeks: 3.513,87, Haberleşme: 560,04.](./graf-4.svg)
 *TÜFE endeksi, 2003 yılı ortalaması yüz, Aralık 2025. Kaynak: TÜİK (TCMB EVDS).*
 
-## Aynı tablonun öbür yüzü
+## Aynı Tablonun Öbür Yüzü
 
 Veriler ilk bakışta farklı yorumlara açık; bu yüzden birkaç temel noktayı ayırmak gerekiyor.
 
@@ -94,7 +94,7 @@ Zamanlama da önemli bir etken. Tek tek duraklara bakınca bir grup bir dönemde
 
 Son olarak, veri bir grubun neden öne geçtiğini açıklamıyor. Maliyetler, teknoloji ya da talep değişiklikleri birer olası etken; ancak bu seriler bunlardan hiçbirini tek başına kanıtlamıyor. Burada yalnızca fiyatların hangi yolu izlediğini aktarıyoruz.
 
-## Endeksin göremedikleri
+## Endeksin Göremedikleri
 
 Her uzun seri gibi bu da bazı sınırlar taşıyor ve sonuçlar bu sınırlar içinde okunmalı.
 
@@ -106,7 +106,7 @@ Birincisi sepetin değişmesi. TÜFE zincirleme bir endekstir: sepetin içeriği
 
 Dördüncüsü kalite. Bir telefonun ya da bir arabanın on yıl arayla aynı ürün olmadığı açık. Fiyat endeksleri bu farkları ele almak için yöntemler kullanır; bu yöntemlerin bir grubun göreli fiyatını ne kadar etkilediğini bu seriler tek başına göstermiyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 TÜİK'in 2003 yılını temel alan TÜFE'sinin genel endeksini ve on iki ana harcama grubu endeksini Türkiye Cumhuriyet Merkez Bankası (TCMB) Elektronik Veri Dağıtım Sistemi (EVDS) üzerinden çektik. Her grup için aralık aylarını aldık: Aralık 2003, Aralık 2008, Aralık 2013, Aralık 2018, Aralık 2021 ve Aralık 2025. Her durakta grup endeksini aynı aydaki genel endekse böldük ve iki ondalığa yuvarladık; bu orana göreli fiyat adını verdik. Endekslerin hepsi aynı temeli, 2003'ün ortalamasını yüz kabul eden ölçeği kullandığı için bu bölme anlamlıdır. Ocak 2026'dan sonra yayımlanan ve 2025'in ortalamasını temel alan seriyi bu hesaba katmadık ve iki temel yılı birbirine bağlamadık.
 

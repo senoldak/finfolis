@@ -1,5 +1,5 @@
 ---
-title: "Nvidia kripto madenciliği gelirleri davasını sonlandırmak için 290 milyon dolar ödemeyi kabul etti"
+title: "Nvidia Kripto Madenciliği Gelirleri Davasını Sonlandırmak İçin 290 Milyon Dolar Ödemeyi Kabul Etti"
 description: "Nvidia, yatırımcıları yanılttığı iddiasıyla açılan uzun soluklu bir hissedar davasını 290 milyon dolar nakit ödemeyle çözmeyi kabul etti. Şirket suçlamaları reddederken, anlaşmanın yürürlüğe girmesi için mahkeme onayı gerekiyor."
 date: 2026-11-25T19:28:54.000Z
 category: "kripto"

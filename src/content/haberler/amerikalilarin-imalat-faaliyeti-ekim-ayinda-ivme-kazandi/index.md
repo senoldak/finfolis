@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların imalat faaliyeti ekim ayında ivme kazandı"
+title: "Amerikalıların İmalat Faaliyeti Ekim Ayında İvme Kazandı"
 description: "Amerika Birleşik Devletleri'nde imalat sektörü ekim ayında büyüme kaydetti ve ISM imalat PMI endeksi 55,5 seviyesine yükseldi. Sektördeki bu hareketlilik, girdi maliyetlerinin yüksek kalmaya devam etmesiyle enflasyon endişelerini artırdı."
 date: 2026-11-02T19:17:36.000Z
 category: "ekonomi"

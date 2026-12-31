@@ -1,5 +1,5 @@
 ---
-title: "Iran ticari gemilere yönelik saldırılarını Fujairah limanına genişletti"
+title: "Iran Ticari Gemilere Yönelik Saldırılarını Fujairah Limanına Genişletti"
 description: "İran'ın ticari gemi saldırılarını Hürmüz Boğazı'nın ötesine taşıması enerji rotalarındaki riskleri artırdı. Brent petrol vadeli işlemleri 14 Aralık 2026 tarihinde yüzde 5 düşüşle 85,57 dolar seviyesine geriledi."
 date: 2026-12-13T22:00:46.000Z
 category: "piyasalar"

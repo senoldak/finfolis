@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası faiz oranlarını yüzde 4,25 seviyesine yükseltebilir"
+title: "İngiltere Merkez Bankası Faiz Oranlarını Yüzde 4,25 Seviyesine Yükseltebilir"
 description: "İngiltere Merkez Bankası, enflasyonla mücadele kapsamında faiz oranlarını artırma eğiliminde. Para piyasaları, 17 Aralık'ta yapılacak toplantıda yüzde 80 ihtimalle faiz artışı bekliyor."
 date: 2026-12-15T15:46:34.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "Para Politikası Kurulu faiz oylaması"
-tablo: {"baslik":"Kurum ve piyasa beklentileri","sutunlar":["Kurum/Piyasa","Beklenti"],"satirlar":[["Para piyasaları","Faiz artışı"],["Deutsche Asset Management","Yakın oylama ile artış"],["Barclays","Faizlerin sabit tutulması"]]}
+tablo: {"baslik":"Kurum ve Piyasa Beklentileri","sutunlar":["Kurum/Piyasa","Beklenti"],"satirlar":[["Para piyasaları","Faiz artışı"],["Deutsche Asset Management","Yakın oylama ile artış"],["Barclays","Faizlerin sabit tutulması"]]}
 why_matters: "İngiltere Merkez Bankası'nın faiz kararı, hem hane halkının harcama gücünü hem de işletmelerin maliyetlerini doğrudan etkileyerek ülke ekonomisinin enflasyonla mücadelesinde kritik bir rol oynuyor."
 cover: kapak.png
 coverAlt: "Mevcut faiz oranı %4"

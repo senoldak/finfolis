@@ -1,5 +1,5 @@
 ---
-title: "BHP Brezilya'daki baraj felaketi davasının ertelenmesini talep etti"
+title: "BHP Brezilya'daki Baraj Felaketi Davasının Ertelenmesini Talep Etti"
 description: "Madencilik devi BHP, 36 milyar sterlinlik tazminat davasının başlangıç tarihinin yedi haftaya kadar ertelenmesini istiyor. Şirket, teknik uzman kanıtlarının Mayıs 2027 sonuna kadar tamamlanamayacağını gerekçe göstererek mahkemeye başvurdu."
 date: 2026-12-04T12:37:21.000Z
 category: "piyasalar"

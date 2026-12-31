@@ -1,5 +1,5 @@
 ---
-title: "Borsa İstanbul'da haftanın hisseleri · 30 Kasım – 4 Aralık 2026"
+title: "Borsa İstanbul'da Haftanın Hisseleri · 30 Kasım – 4 Aralık 2026"
 description: "Geçen hafta BIST'in büyük şirketlerinden 16 kalemden 6 tanesi yükseldi; en çok Tüpraş (TUPRS) (+%1,4) kazandırdı, en çok Turkcell (TCELL) (−%4,7) kaybettirdi."
 date: 2026-12-05T21:41:00.117Z
 category: "borsa"

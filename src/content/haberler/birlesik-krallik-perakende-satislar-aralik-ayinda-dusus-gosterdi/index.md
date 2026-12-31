@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Krallık'ta perakende satışlar aralık ayında düşüş gösterdi"
+title: "Birleşik Krallık'ta Perakende Satışlar Aralık Ayında Düşüş Gösterdi"
 description: "Birleşik Krallık'ta perakende satış koşulları, kasım ayındaki hareketliliğin ardından aralık ayında belirgin bir gerileme yaşadı. CBI verilerine göre aralık ayı perakende satış dengesi -16 seviyesine indi."
 date: 2026-12-21T11:12:27.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "-35"
   - etiket: "Üç aylık satış büyümesi"
     deger: "yüzde 0,1"
-tablo: {"baslik":"CBI perakende satış dengesi ve beklentileri","sutunlar":["Gösterge","Mevcut Dönem","Önceki Dönem"],"satirlar":[["Aralık satış dengesi","-16","+9"],["Ocak satış beklentisi","-35","+1"]]}
+tablo: {"baslik":"CBI Perakende Satış Dengesi ve Beklentileri","sutunlar":["Gösterge","Mevcut Dönem","Önceki Dönem"],"satirlar":[["Aralık satış dengesi","-16","+9"],["Ocak satış beklentisi","-35","+1"]]}
 why_matters: "Tüketici harcamalarındaki yavaşlama ve enflasyon baskısı, İngiltere Merkez Bankası'nın para politikası kararları üzerinde belirleyici bir etkiye sahip."
 key_points:
   - "Aralık ayı perakende satış dengesi -16 seviyesine geriledi."

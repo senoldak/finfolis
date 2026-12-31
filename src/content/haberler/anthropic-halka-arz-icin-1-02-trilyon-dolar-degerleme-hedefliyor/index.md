@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arz için 1,02 trilyon dolar değerleme hedefliyor"
+title: "Anthropic Halka Arz İçin 1,02 Trilyon Dolar Değerleme Hedefliyor"
 description: "Anthropic, halka arz sürecinde 1,02 trilyon dolara kadar değerleme ve 64,4 milyar dolar gelir elde etmeyi hedefliyor. Bu hamle, Wall Street'in yapay zekaya olan güvenini test eden önemli bir adım olarak öne çıkıyor."
 date: 2026-11-10T12:25:00.000Z
 category: "ekonomi"

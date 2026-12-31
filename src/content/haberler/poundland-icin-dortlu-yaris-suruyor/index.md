@@ -1,5 +1,5 @@
 ---
-title: "Poundland için dörtlü yarış sürüyor"
+title: "Poundland İçin Dörtlü Yarış Sürüyor"
 description: "İndirimli ürünler perakendecisi Poundland'i satın almak için dört teklif sahibi yarışırken, anlaşma için çarşamba gecesine kadar süre tanındı. Şirket, alıcı bulunamazsa perşembe günü idareye devredilecek."
 date: 2026-11-24T05:00:00.000Z
 category: "piyasalar"

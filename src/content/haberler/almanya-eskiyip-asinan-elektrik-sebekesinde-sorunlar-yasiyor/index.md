@@ -1,5 +1,5 @@
 ---
-title: "Almanya eskiyip aşınan elektrik şebekesinde sorunlar yaşıyor"
+title: "Almanya Eskiyip Aşınan Elektrik Şebekesinde Sorunlar Yaşıyor"
 description: "Yapay zekâ devrimi ve yeşil enerji dönüşümüyle artan talep, ülkedeki işletmeler ve topluluklar için şebeke bağlantı süreçlerini uzatıyor. Microsoft'un Almanya operasyonları başkanı Agnes Heftberger, bazı durumlarda bağlantıların 20 yıl boyunca sağlanamadığını belirtti."
 date: 2026-12-20T11:36:00.000Z
 category: "ekonomi"

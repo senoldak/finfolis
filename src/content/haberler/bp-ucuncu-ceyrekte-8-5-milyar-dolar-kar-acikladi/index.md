@@ -1,5 +1,5 @@
 ---
-title: "BP üçüncü çeyrekte 8,5 milyar dolar kâr açıkladı"
+title: "BP Üçüncü Çeyrekte 8,5 Milyar Dolar Kâr Açıkladı"
 description: "Enerji devi, dönüşüm yatırımlarının ardından gelen kâr rekoruyla borç azaltma ve geleneksel petrole odaklanma stratejisini açıkladı. Açıklanan rakamlar 15 Aralık 2026 tarihindeki strateji gününde duyuruldu."
 date: 2026-12-16T00:00:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "15 Aralık 2026"
   olay: "BP Strateji Günü düzenlendi."
-grafik: {"baslik":"Üçüncü çeyrek finansal sonuçları","simge":"lira","birimEtiket":"milyar dolar","birim":0.5,"satirlar":[{"etiket":"Temel Kâr","metin":"8,5","deger":8.5},{"etiket":"Net Kâr","metin":"4,7","deger":4.7},{"etiket":"Değer Düşüklüğü","metin":"4","deger":4}]}
+grafik: {"baslik":"Üçüncü Çeyrek Finansal Sonuçları","simge":"lira","birimEtiket":"milyar dolar","birim":0.5,"satirlar":[{"etiket":"Temel Kâr","metin":"8,5","deger":8.5},{"etiket":"Net Kâr","metin":"4,7","deger":4.7},{"etiket":"Değer Düşüklüğü","metin":"4","deger":4}]}
 why_matters: "Şirketin enerji dönüşümü yatırımlarından geleneksel petrol ve gaz üretimine geri dönüşü, sektördeki sermaye tahsisi ve karlılık stratejilerinin değiştiğini gösteriyor."
 key_points:
   - "Üçüncü çeyrekte 8,5 milyar dolar temel kâr elde edildi."
@@ -32,11 +32,11 @@ coverSitede: false
 
 BP, 2026 yılının üçüncü çeyreğinde 8,5 milyar dolar tutarında temel kâr elde ettiğini duyurdu. Bu rakam, şirketin bugüne kadarki en yüksek çeyreklik temel kârı olarak kayıtlara geçti. Söz konusu kârın temelinde, savaş kaynaklı arz kesintilerinin petrol ve gaz fiyatları üzerindeki etkisi yer aldı. Ancak şirket, aynı dönemde enerji dönüşümü faaliyetleriyle ilişkili olarak 4 milyar dolar tutarında vergi sonrası değer düşüklüğü karşılığı ayırdı. Bu karşılıklar sonucunda şirketin bildirilen net kârı 4,7 milyar dolar seviyesinde gerçekleşti.
 
-### Stratejik dönüşüm ve öncelikler
+### Stratejik Dönüşüm ve Öncelikler
 
 Şirketin yeni üst yöneticisi Meg O'Neill yönetiminde izlenen strateji, enerji dönüşümü yerine geleneksel iş kollarına ağırlık verilmesini öngörüyor. Beş yıl önce enerji dönüşümü planlarında oldukça iddialı olan şirket, beklenen getirilerin sağlanamaması üzerine yeniden petrol ve gaz üretimi, rafinerisi ve satışı gibi geleneksel faaliyetlerine odaklanma kararı aldı. Bu kapsamda şirket, borç azaltma, sermaye tahsisi ve hissedar getirilerini temel öncelikleri olarak belirledi. BP, üçüncü çeyrek sonu itibarıyla net borcunu 13,9 milyar dolara kadar düşürdü. Bu seviye, şirketin 2027 yılı sonu için öngördüğü 14 milyar dolar ile 18 milyar dolar arasındaki borç hedef aralığının da altında kaldı.
 
-### Varlık satışları ve Gelecek hedefleri
+### Varlık Satışları ve Gelecek Hedefleri
 
 Şirket, portföyünü yeniden yapılandırma çalışmaları kapsamında Kuzey Denizi'ndeki varlıklarını, 2,45 milyar dolar nakit ve üretim hedeflerine bağlı 1,15 milyar dolara kadar ek ödeme karşılığında Serica Energy'ye satmak üzere anlaşmaya vardı. Bu hamle, şirketin daha yüksek getirili varlıklara odaklanma stratejisinin bir parçası olarak değerlendiriliyor. Gelecek planları arasında 2027 ile 2030 yılları arasında yıllık yüzde 2 üretim büyümesi yer alıyor. Ayrıca şirket, 2030 yılına kadar işletme giderlerini yaklaşık 6 milyar dolar ile 16 milyar dolar arasına çekmeyi hedefliyor.
 

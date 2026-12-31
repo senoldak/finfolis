@@ -1,5 +1,5 @@
 ---
-title: "BSE, 22 hissede vadeli işlem ve opsiyon piyasasında ek teminat alacak"
+title: "BSE, 22 Hissede Vadeli İşlem ve Opsiyon Piyasasında Ek Teminat Alacak"
 description: "BSE bünyesindeki takas kuruluşu, piyasa genelinde yoğunlaşan pozisyonları yönetmek amacıyla 22 hisse senedinde yüzde 15 ek teminat uygulamasına geçiyor. Uygulama 1 Ocak 2027 tarihinden itibaren yürürlüğe girecek."
 date: 2026-12-29T09:22:39.000Z
 category: "piyasalar"

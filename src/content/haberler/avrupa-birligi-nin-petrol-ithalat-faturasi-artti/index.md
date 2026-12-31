@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği'nin petrol ithalat faturası arttı"
+title: "Avrupa Birliği'nin Petrol İthalat Faturası Arttı"
 description: "Orta Doğu'daki krizin ham petrol arzını kısması ve küresel yakıt krizini tetiklemesiyle Avrupa Birliği ham petrol ithalatına her ay 11 milyar dolar daha fazla ödemeye başladı. Analize göre, Avrupa Birliği'nin petrol ithalatının değeri 2026 yılının ikinci çeyreğinde yüzde 55,8 oranında arttı."
 date: 2026-10-29T13:30:00.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Uber Las Vegas'ta iki sürücüsüz robotaksi filosu sunmaya başladı"
+title: "Uber Las Vegas'ta İki Sürücüsüz Robotaksi Filosu Sunmaya Başladı"
 description: "Las Vegas'taki Uber yolcuları, Motional ve Zoox araçlarıyla ek ücret ödemeden yolculuk yapabiliyor. Motional sürücüsüz ticari sürüşlerini 2 Aralık 2026 tarihinde başlattı."
 date: 2026-12-04T21:40:36.000Z
 category: "ekonomi"

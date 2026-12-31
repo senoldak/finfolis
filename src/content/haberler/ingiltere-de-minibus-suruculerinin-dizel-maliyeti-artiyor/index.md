@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de minibüs sürücülerinin dizel maliyeti artıyor"
+title: "İngiltere'de Minibüs Sürücülerinin Dizel Maliyeti Artıyor"
 description: "İngiliz minibüs sürücüleri bu yıl dizel masrafları için toplam 2,5 milyar sterlin ek maliyetle karşı karşıya. Artan yakıt fiyatları, planlanan akaryakıt vergisi artışının iptal edilmesi yönündeki çağrıları artırdı."
 date: 2026-10-12T06:00:49.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "FIMI ve Hapag-Lloyd, ZIM'i satın almak için yeni teklif sundu"
+title: "FIMI ve Hapag-Lloyd, ZIM'i Satın Almak İçin Yeni Teklif Sundu"
 description: "FIMI ve Hapag-Lloyd, ZIM'i devralarak bağımsız bir İsrail denizcilik şirketi kurmak için hükümete revize edilmiş bir teklif iletti. Teklif, 1 milyar dolar öz sermaye ve genişletilmiş bir filo kapasitesi öngörüyor."
 date: 2026-12-14T22:00:49.000Z
 category: "piyasalar"

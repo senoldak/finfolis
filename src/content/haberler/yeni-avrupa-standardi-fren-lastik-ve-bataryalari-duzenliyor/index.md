@@ -1,5 +1,5 @@
 ---
-title: "Yeni Avrupa standardı fren, lastik ve bataryaları düzenliyor"
+title: "Yeni Avrupa Standardı Fren, Lastik ve Bataryaları Düzenliyor"
 description: "Yeni uygulanan Euro 7 standardı, araçların egzoz emisyonlarını değiştirmese de fren, lastik ve batarya aşınmalarını düzenliyor. Geleneksel frenli araçların ince parçacık emisyonları 7 mg/km ile sınırlandırıldı."
 date: 2026-11-29T14:51:41.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 80"
   - etiket: "Batarya performans eşiği (8 yıl/160.000 km)"
     deger: "yüzde 72"
-grafik: {"baslik":"Fren ince parçacık emisyon sınırları","simge":"sepet","birimEtiket":"mg/km","birim":0.5,"satirlar":[{"etiket":"Geleneksel frenli araçlar","metin":"7","deger":7},{"etiket":"Tamamen elektrikli modeller","metin":"3","deger":3}]}
+grafik: {"baslik":"Fren İnce Parçacık Emisyon Sınırları","simge":"sepet","birimEtiket":"mg/km","birim":0.5,"satirlar":[{"etiket":"Geleneksel frenli araçlar","metin":"7","deger":7},{"etiket":"Tamamen elektrikli modeller","metin":"3","deger":3}]}
 why_matters: "Yeni düzenleme, otomotiv sektöründe lastik, fren ve batarya aşınmalarına yönelik ilk yasal sınırlamaları getirerek çevre standartlarını dönüştürüyor."
 key_points:
   - "Euro 7 standardı fren, lastik ve bataryaları düzenliyor."

@@ -1,5 +1,5 @@
 ---
-title: "Emtia Vadeli İşlem Ticaret Komisyonu bireysel hisse senetlerinde kalıcı vadeli işlem sözleşmelerinin ticaretine izin verdi"
+title: "Emtia Vadeli İşlem Ticaret Komisyonu Bireysel Hisse Senetlerinde Kalıcı Vadeli İşlem Sözleşmelerinin Ticaretine İzin Verdi"
 description: "Emtia Vadeli İşlem Ticaret Komisyonu, kripto piyasalarında yaygın olan kalıcı vadeli işlem sözleşmelerinin geleneksel hisse senetlerinde işlem görmesine onay verdi. Başkan Michael Selig, bu adımın yatırımcıları denetimsiz offshore platformlardan korumayı amaçladığını belirtti."
 date: 2026-11-03T19:16:02.000Z
 category: "kripto"

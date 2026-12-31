@@ -9,7 +9,7 @@ import { sayfaSemasi } from '../../lib/seo';
 
 const kur = RESMI.kur;
 const sayfaIle = new Map(KUR_SAYFALARI.map((s) => [s.kod as string, s.slug]));
-const baslik = 'Döviz kurları bugün';
+const baslik = 'Döviz Kurları Bugün';
 const description = kur
   ? `TCMB'nin ${gunYaz(kur.tarih)} tarihli gösterge niteliğindeki döviz kurları: dolar, euro, sterlin ve ${kur.liste.length} para biriminin alış ve satış kurları.`
   : 'TCMB gösterge niteliğindeki döviz kurları.';
@@ -94,7 +94,7 @@ const ad = (s: string) => s.replace(/\s+/g, ' ').trim();
       )
     }
     <section class="bolum prose veri-aciklama">
-      <h2 class="bolum-baslik">Gösterge niteliğindeki kur nedir?</h2>
+      <h2 class="bolum-baslik">Gösterge Niteliğindeki Kur Nedir?</h2>
       <p>
         TCMB her iş günü saat 15.30’da gösterge niteliğindeki döviz kurlarını ilan eder. Bu kurlar resmi işlemlerde ve
         birçok sözleşmede referans olarak kullanılır. Bankalar ve döviz

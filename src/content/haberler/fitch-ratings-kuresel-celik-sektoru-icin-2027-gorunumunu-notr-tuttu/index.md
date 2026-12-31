@@ -1,5 +1,5 @@
 ---
-title: "Fitch Ratings küresel çelik sektörü için 2027 görünümünü nötr tuttu"
+title: "Fitch Ratings Küresel Çelik Sektörü İçin 2027 Görünümünü Nötr Tuttu"
 description: "Fitch Ratings, küresel çelik sektöründe 2027 yılı için nötr bir görünüm öngörüyor. Kurum, bu beklentinin temelinde ılımlı talep artışı ve iyileşen kârlılık beklentilerinin yattığını belirtiyor."
 date: 2026-12-16T11:00:39.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 2"
   - etiket: "Çin üretim miktarı tahmini (2027)"
     deger: "910 milyon ton"
-tablo: {"baslik":"Bölgelere göre çelik sektörü beklentileri","sutunlar":["Bölge","Beklenti"],"satirlar":[["Hindistan","Yüksek tek haneli büyüme"],["Avrupa","Talep toparlanması"],["ABD","İthalat tarifeleriyle destek"]]}
+tablo: {"baslik":"Bölgelere Göre Çelik Sektörü Beklentileri","sutunlar":["Bölge","Beklenti"],"satirlar":[["Hindistan","Yüksek tek haneli büyüme"],["Avrupa","Talep toparlanması"],["ABD","İthalat tarifeleriyle destek"]]}
 why_matters: "Küresel çelik sektörü, altyapı ve savunma gibi temel endüstrilerin girdi maliyetlerini belirlediği için ekonomik faaliyetlerin genel seyri açısından önemli bir gösterge kabul ediliyor."
 key_points:
   - "Küresel ham çelik üretiminin 2026 yılında yüzde 1,6 artması bekleniyor."

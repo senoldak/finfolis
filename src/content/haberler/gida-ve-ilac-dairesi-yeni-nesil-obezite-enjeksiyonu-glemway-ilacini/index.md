@@ -1,5 +1,5 @@
 ---
-title: "Gıda ve İlaç Dairesi yeni nesil obezite enjeksiyonu Glemway ilacını onayladı"
+title: "Gıda ve İlaç Dairesi Yeni Nesil Obezite Enjeksiyonu Glemway İlacını Onayladı"
 description: "Yeni ilaç, düşük kalorili diyet ve artırılmış fiziksel aktivite ile birlikte obezite hastaları için onaylandı. Şirket, ilacı Amerika Birleşik Devletleri'nde ocak ayının başında piyasaya sürmeyi planlıyor."
 date: 2026-12-17T23:15:12.000Z
 category: "piyasalar"

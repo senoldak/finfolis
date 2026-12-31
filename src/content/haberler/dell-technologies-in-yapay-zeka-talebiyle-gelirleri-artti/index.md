@@ -1,5 +1,5 @@
 ---
-title: "Dell Technologies'in yapay zekâ talebiyle gelirleri arttı"
+title: "Dell Technologies'in Yapay Zekâ Talebiyle Gelirleri Arttı"
 description: "Dell Technologies, 2027 mali yılının üçüncü çeyreğinde toplam gelirini 54,9 milyar dolara çıkardı. Şirket, yapay zekâ sunucularına olan talebin artmasıyla birlikte yıllık gelir beklentisini yukarı yönlü güncelledi."
 date: 2026-11-24T22:36:10.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "24 Kasım 2026"
   olay: "Dell Technologies finansal sonuçlarını açıkladı."
-tablo: {"baslik":"Segment bazlı gelir artışı","sutunlar":["Segment","Gelir (Milyar $)","Yıllık Artış"],"satirlar":[["Altyapı Çözümleri (ISG)","42","yüzde 198"],["Yapay Zeka Sunucuları","22","yüzde 291"],["Geleneksel Sunucular","15","yüzde 235"]]}
+tablo: {"baslik":"Segment Bazlı Gelir Artışı","sutunlar":["Segment","Gelir (Milyar $)","Yıllık Artış"],"satirlar":[["Altyapı Çözümleri (ISG)","42","yüzde 198"],["Yapay Zeka Sunucuları","22","yüzde 291"],["Geleneksel Sunucular","15","yüzde 235"]]}
 why_matters: "Yapay zekâ talebinin donanım üreticilerinin gelirlerini ve sipariş birikimlerini nasıl etkilediğini göstermesi bakımından önem taşımaktadır."
 key_points:
   - "Üçüncü çeyrek toplam geliri 54,9 milyar dolar oldu."

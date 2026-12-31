@@ -1,5 +1,5 @@
 ---
-title: "George Soros Intel hisselerini artırdı"
+title: "George Soros Intel Hisselerini Artırdı"
 description: "Soros Fund Management, yapay zekâ çip hisselerine yöneldiği dönemde Intel payını yüzde 2.730 artırdı. Yatırım hamlesi 30 Eylül 2026 tarihli portföy verilerine dayanıyor."
 date: 2026-12-06T12:26:37.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "13 Kasım 2026"
   olay: "Fonun üçüncü çeyrek 13F bildirimi yayımlandı"
-tablo: {"baslik":"Soros Fund Management teknoloji pozisyonları","sutunlar":["Şirket","Hisse Adedi","Değer"],"satirlar":[["Intel","2,83 milyon","340,3 milyon dolar"],["Meta","151.505","110 milyon dolar"],["TSMC","548.915","250 milyon dolar"]]}
+tablo: {"baslik":"Soros Fund Management Teknoloji Pozisyonları","sutunlar":["Şirket","Hisse Adedi","Değer"],"satirlar":[["Intel","2,83 milyon","340,3 milyon dolar"],["Meta","151.505","110 milyon dolar"],["TSMC","548.915","250 milyon dolar"]]}
 why_matters: "Kurumsal yatırımcıların 13F bildirimleri geçmiş döneme ait portföy dağılımlarını gösterdiği için, yayımlanan veriler ile piyasadaki güncel fiyat hareketleri arasında zaman farkı bulunabiliyor."
 cover: kapak.png
 coverAlt: "Intel artış oranı %2.730"

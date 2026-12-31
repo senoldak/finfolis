@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar haftayı artışla kapattı"
+title: "Küresel Piyasalar Haftayı Artışla Kapattı"
 description: "Yapay zekâ odaklı işlemlerdeki sıkıntılara rağmen küresel pay piyasaları 4 Aralık 2026 tarihini hafif artışla tamamladı. İngiltere ve Avrupa genelinde sektör bazlı farklı hareketler görüldü."
 date: 2026-12-04T17:57:26.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 0,46"
   - etiket: "Nasdaq 100 Düşüşü"
     deger: "yüzde 2"
-tablo: {"baslik":"Borsalardaki günlük değişimler","sutunlar":["Endeks","Değişim Oranı"],"satirlar":[["Iseq All-Share","yüzde -0,37"],["FTSE 100","yüzde 0,46"],["FTSE 250","yüzde 0,38"],["Stoxx 50","yüzde -0,21"],["Stoxx 600","yüzde 0,03"],["Nasdaq 100","yüzde -2"],["Samp and P 500","yüzde -1,2"],["Dow Jones Industrial Average","yüzde -0,20"]]}
+tablo: {"baslik":"Borsalardaki Günlük Değişimler","sutunlar":["Endeks","Değişim Oranı"],"satirlar":[["Iseq All-Share","yüzde -0,37"],["FTSE 100","yüzde 0,46"],["FTSE 250","yüzde 0,38"],["Stoxx 50","yüzde -0,21"],["Stoxx 600","yüzde 0,03"],["Nasdaq 100","yüzde -2"],["Samp and P 500","yüzde -1,2"],["Dow Jones Industrial Average","yüzde -0,20"]]}
 why_matters: "Yapay zekâ yatırımlarındaki yavaşlama ve sektörel gelişmeler, küresel hisse senedi piyasalarında dalgalanmalara yol açarak endekslerin yönünü belirledi."
 key_points:
   - "Iseq All-Share endeksi yüzde 0,37 düşerek 14.585,11 puandan kapandı."

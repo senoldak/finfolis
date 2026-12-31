@@ -1,5 +1,5 @@
 ---
-title: "HCLTech ve Anthropic iş birliği anlaşması imzaladı"
+title: "HCLTech ve Anthropic İş Birliği Anlaşması İmzaladı"
 description: "Hindistan merkezli bilgi teknolojileri şirketi HCLTech, yapay zeka alanında iş birliği yapmak üzere Anthropic ile anlaştı. Bu kapsamda özel bir iş birimi ve mükemmeliyet merkezi kurulacak."
 date: 2026-10-12T11:05:33.000Z
 category: "ekonomi"

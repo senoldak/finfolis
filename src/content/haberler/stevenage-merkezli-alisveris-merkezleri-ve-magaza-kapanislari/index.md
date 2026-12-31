@@ -1,5 +1,5 @@
 ---
-title: "Stevenage merkezli alışveriş merkezleri ve mağaza kapanışları"
+title: "Stevenage Merkezli Alışveriş Merkezleri ve Mağaza Kapanışları"
 description: "Danışmanlık firması JDM Retail tarafından hazırlanan araştırmaya göre Stevenage, büyük markaların cadde mağazalarından uzaklaşmasından en çok etkilenen yerleşim yeri oldu. Ülke genelinde son 10 yılda net 878 cadde dükkânı ve mekânı kapandı."
 date: 2026-12-08T07:52:15.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "8 Aralık 2026"
   olay: "JDM Retail tarafından perakende ve cadde mağazacılığı araştırması yayımlandı."
-tablo: {"baslik":"En çok etkilenen ilk beş yerleşim yeri","sutunlar":["Sıra","Yerleşim Yeri"],"satirlar":[["1","Stevenage"],["2","Peterborough"],["3","Rugby"],["4","Basildon"],["5","Swindon"]]}
+tablo: {"baslik":"En Çok Etkilenen İlk Beş Yerleşim Yeri","sutunlar":["Sıra","Yerleşim Yeri"],"satirlar":[["1","Stevenage"],["2","Peterborough"],["3","Rugby"],["4","Basildon"],["5","Swindon"]]}
 why_matters: "Büyük perakende markalarının cadde mağazalarından şehir dışındaki parklara göçü, şehir merkezlerindeki boşluk oranlarını artırarak yerel ticareti ve cadde ekonomisini dönüştürmektedir."
 key_points:
   - "Stevenage, yer değiştirme endeksinde 75,5 puan alarak ilk sırada yer aldı."

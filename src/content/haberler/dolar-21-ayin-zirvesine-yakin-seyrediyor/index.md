@@ -1,5 +1,5 @@
 ---
-title: "Dolar 21 ayın zirvesine yakın seyrediyor"
+title: "Dolar 21 Ayın Zirvesine Yakın Seyrediyor"
 description: "Federal Rezerv'in faiz adımlarına yönelik beklentiler ve artan tahvil getirileri doları yüksek tutarken, Japon yeni 160 seviyesini aştı. Dolar endeksi 2 Aralık 2026 tarihinde 104,73 seviyesinde yatay seyretti."
 date: 2026-12-02T02:36:37.000Z
 category: "ekonomi"

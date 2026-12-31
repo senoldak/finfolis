@@ -1,5 +1,5 @@
 ---
-title: "SoFi Technologies 2026 beklentilerini yükseltti"
+title: "SoFi Technologies 2026 Beklentilerini Yükseltti"
 description: "SoFi Technologies, üçüncü çeyrekte gelirini yüzde 44 artırarak 1,4 milyar dolara ulaştırdı ve 2026 yılı beklentilerini yukarı yönlü revize etti. Şirket ayrıca 2027 finansal öngörülerini de kamuoyuyla paylaştı."
 date: 2026-10-27T11:31:40.000Z
 category: "kripto"

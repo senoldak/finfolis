@@ -1,5 +1,5 @@
 ---
-title: "Çinli üreticiler kasım ayında Avrupa'da pazar payını artırdı"
+title: "Çinli Üreticiler Kasım Ayında Avrupa'da Pazar Payını Artırdı"
 description: "Avrupa'da toplam araç tescilleri kasım ayında yüzde 7,3 artarak 1,16 milyon araca ulaştı. Çinli markaların birleşik pazar payı yüzde 15,2'ye yükseldi."
 date: 2026-12-22T07:14:11.000Z
 category: "ekonomi"

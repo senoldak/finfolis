@@ -1,5 +1,5 @@
 ---
-title: "Strategy hisseleri Bitcoin düşüşüyle değer kaybetti"
+title: "Strategy Hisseleri Bitcoin Düşüşüyle Değer Kaybetti"
 description: "Kuantum bilgisayarlara yönelik güvenlik endişeleri Bitcoin fiyatını aşağı çekerken, şirketin hisseleri yüzde 15 geriledi. Bitcoin fiyatı, şirketin ortalama alım maliyetinin yüzde 31 altına indi."
 date: 2026-12-03T21:09:30.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "41,9 milyar dolar"
   - etiket: "Ortalama alım maliyeti"
     deger: "75.424 dolar"
-tablo: {"baslik":"Kripto odaklı şirketlerde günlük değişim","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["Strive","-20"],["Bullish","-13"],["Circle","-9,5"],["Coinbase","-9"],["Robinhood","-3"]]}
+tablo: {"baslik":"Kripto Odaklı Şirketlerde Günlük Değişim","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["Strive","-20"],["Bullish","-13"],["Circle","-9,5"],["Coinbase","-9"],["Robinhood","-3"]]}
 why_matters: "Kripto varlıklara dayalı borçlanma ve hisse senedi ihracıyla büyüyen şirketler, Bitcoin fiyatındaki sert düşüşler ve teknolojik belirsizlikler karşısında finansal yapılarını korumakta zorlanabilir."
 key_points:
   - "Strategy hisseleri yüzde 15 değer kaybetti"

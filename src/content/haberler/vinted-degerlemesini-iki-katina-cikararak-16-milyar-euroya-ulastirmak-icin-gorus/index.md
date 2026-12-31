@@ -1,5 +1,5 @@
 ---
-title: "Vinted değerlemesini iki katına çıkararak 16 milyar euroya ulaştırmak için görüşmeler yapıyor"
+title: "Vinted Değerlemesini İki Katına Çıkararak 16 Milyar Euroya Ulaştırmak İçin Görüşmeler Yapıyor"
 description: "İkinci el satış platformu Vinted, değerlemesini 16 milyar euroya çıkarmak amacıyla yatırımcılarla görüşmeler yürütüyor. Şirket, nisan ayında 8 milyar euro değerlemeye sahipti."
 date: 2026-12-03T12:43:21.000Z
 category: "ekonomi"

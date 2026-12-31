@@ -1,5 +1,5 @@
 ---
-title: "Walmart çalışanlarına bazı ilaçları ücretsiz sunmaya hazırlanıyor"
+title: "Walmart Çalışanlarına Bazı İlaçları Ücretsiz Sunmaya Hazırlanıyor"
 description: "Walmart, 2027 yılında çalışanları için insülin, inhaler ve bazı GLP-1 ilaçlarını içeren 250'den fazla reçeteli ürünü ücretsiz karşılayacağını açıkladı. Şirket aynı zamanda yan haklarını genişletiyor."
 date: 2026-10-13T20:29:06.000Z
 category: "piyasalar"

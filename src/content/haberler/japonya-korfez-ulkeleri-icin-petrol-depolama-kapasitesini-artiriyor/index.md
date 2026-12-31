@@ -1,5 +1,5 @@
 ---
-title: "Japonya, Körfez ülkeleri için petrol depolama kapasitesini artırıyor"
+title: "Japonya, Körfez Ülkeleri İçin Petrol Depolama Kapasitesini Artırıyor"
 description: "Japonya, enerji arzında yaşanabilecek kesintilere karşı Körfez ülkeleriyle olan petrol depolama anlaşmalarını genişletiyor. Ülkenin toplam depolama kapasitesinin 52 milyon varile çıkarılması hedefleniyor."
 date: 2026-12-14T10:04:23.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "16 milyon varil"
   - etiket: "Kuveyt yeni kapasite"
     deger: "4 milyon varil"
-tablo: {"baslik":"Körfez ülkeleri için planlanan depolama kapasitesi (milyon varil)","sutunlar":["Ülke","Mevcut Kapasite","Hedef Kapasite"],"satirlar":[["Suudi Arabistan","8","24"],["Birleşik Arap Emirlikleri","8","24"],["Kuveyt","3,1","4"]]}
+tablo: {"baslik":"Körfez Ülkeleri İçin Planlanan Depolama Kapasitesi (Milyon Varil)","sutunlar":["Ülke","Mevcut Kapasite","Hedef Kapasite"],"satirlar":[["Suudi Arabistan","8","24"],["Birleşik Arap Emirlikleri","8","24"],["Kuveyt","3,1","4"]]}
 why_matters: "Bu anlaşmalar, Japonya'nın enerji arzında yaşanabilecek olası kesintilere karşı dayanıklılığını artırırken, Körfez ülkeleriyle olan stratejik ilişkilerini de güçlendiriyor."
 key_points:
   - "Toplam depolama kapasitesi 52 milyon varile çıkarılıyor."
@@ -27,7 +27,7 @@ coverAlt: "Avrupa · Japonya, Körfez ülkeleri için petrol depolama kapasitesi
 coverSitede: false
 ---
 
-### Stratejik depolama hamlesi
+### Stratejik Depolama Hamlesi
 
 Japonya, enerji arz güvenliğini sağlamak ve olası tedarik kesintilerine karşı hazırlıklı olmak amacıyla Körfez ülkeleriyle olan petrol depolama anlaşmalarını genişletme kararı aldı. Suudi Arabistan, Birleşik Arap Emirlikleri (BAE) ve Kuveyt ile yürütülen bu iş birliği, Körfez üreticilerine petrol ürünlerini Asyalı müşterilerine daha yakın bir noktada depolama imkânı sunarken, Japonya'ya da acil durumlarda bu kaynaklara öncelikli erişim hakkı sağlıyor.
 

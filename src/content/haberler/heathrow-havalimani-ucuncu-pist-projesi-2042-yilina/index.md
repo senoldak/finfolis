@@ -1,5 +1,5 @@
 ---
-title: "Heathrow Havalimanı üçüncü pist projesi 2042 yılına kadar ertelenebilir"
+title: "Heathrow Havalimanı Üçüncü Pist Projesi 2042 Yılına Kadar Ertelenebilir"
 description: "Londra'daki Heathrow Havalimanı'nın 49 milyar sterlinlik üçüncü pist projesinde, siyasi destek eksikliği nedeniyle gecikme riski oluştu. Havalimanı yönetimi, projenin tamamlanma tarihini 2042 yılına kadar öteleyebilecek senaryolar üzerinde çalışıyor."
 date: 2026-12-13T09:56:56.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "20 Aralık 2026 haftası"
   olay: "Andy Burnham'ın on yıllık ekonomik planının yayımlanması bekleniyor."
-grafik: {"baslik":"Proje yatırım maliyetleri","simge":"lira","birimEtiket":"milyar sterlin","birim":2.5,"satirlar":[{"etiket":"Heathrow Genişlemesi","metin":"49","deger":49},{"etiket":"Gatwick Genişlemesi","metin":"7","deger":7}]}
+grafik: {"baslik":"Proje Yatırım Maliyetleri","simge":"lira","birimEtiket":"milyar sterlin","birim":2.5,"satirlar":[{"etiket":"Heathrow Genişlemesi","metin":"49","deger":49},{"etiket":"Gatwick Genişlemesi","metin":"7","deger":7}]}
 why_matters: "Heathrow'un genişlemesi, İngiltere'nin havacılık kapasitesini ve ekonomik büyüme hedeflerini doğrudan etkileyen, milyarlarca sterlinlik özel sermayenin dahil olduğu kritik bir altyapı projesidir."
 key_points:
   - "Heathrow üçüncü pist projesi için öngörülen yeni tarih 2042 yılına kadar uzayabilir."
@@ -30,14 +30,14 @@ coverAlt: "Avrupa · Heathrow Havalimanı üçüncü pist projesi 2042 yılına 
 coverSitede: false
 ---
 
-### Siyasi destek belirsizliği projeyi yavaşlatıyor
+### Siyasi Destek Belirsizliği Projeyi Yavaşlatıyor
 
 İngiltere'nin en büyük özel finansmanlı altyapı projelerinden olan Heathrow Havalimanı'ndaki 49 milyar sterlinlik genişleme, siyasi destek belirsizliğiyle karşı karşıya. Havalimanı yönetimi, projenin açılışını 2042 yılına kadar ertelemeyi öngören senaryolar üzerinde çalışıyor. Bu durum, projenin başlangıçta hedeflenen 2035 yılından yedi yıl daha geç tamamlanabileceği anlamına geliyor. Havalimanı yönetimi, resmi planlamasında 2039 yılını temel senaryo olarak korumaya devam etse de, politika ve düzenleyici çerçevenin belirsizliği nedeniyle alternatif planların hazırlandığını belirtiyor.
 
-### Hükümet içinde farklı görüşler
+### Hükümet İçinde Farklı Görüşler
 
 Projenin geleceği, hükümet içindeki farklı yaklaşımlar arasında şekilleniyor. Maliye Bakanı John Healey, İş ve Ticaret Bakanı Jonathan Reynolds ve Ulaştırma Bakanı Heidi Alexander projeye destek verirken, sendikalar da girişimin 100.000 kişiye istihdam sağlayabileceğini savunuyor. Ancak Andy Burnham, göreve geldiğinden bu yana projeye karşı daha mesafeli bir tutum sergiliyor. Burnham, daha önce LBC'ye verdiği demeçte, büyüme için mevcut kapasitesi bulunan havalimanlarının genişletilmesini tercih ettiğini belirtti. Bu tutum, projenin onay sürecini belirsizliğe itiyor.
 
-### Hissedarların beklentisi ve Rakip projeler
+### Hissedarların Beklentisi ve Rakip Projeler
 
 Heathrow Üst Yöneticisi Thomas Woldbye, projenin yıl sonuna kadar onay almaması durumunda, aralarında dünyanın en büyük varlık fonlarının da bulunduğu hissedarların projeden çekilebileceği uyarısında bulunmuştu. Rakip Gatwick Havalimanı ise kendi genişleme planlarını sürdürüyor. Gatwick, 7 milyar sterlinlik yatırımla mevcut acil durum pistini 2035 yılına kadar düzenli kullanıma açmayı hedefliyor. Ayrıca, parlamentonun ulaştırma komitesi geçen ay yayımladığı raporda, hükümetin üçüncü pist için yeterli gerekçeyi sunamadığını belirterek projenin mevcut haliyle durdurulması gerektiğini savunmuştu.

@@ -1,5 +1,5 @@
 ---
-title: "Palantir piyasa değeri ilk kez 500 milyar doları aştı"
+title: "Palantir Piyasa Değeri İlk Kez 500 Milyar Doları Aştı"
 description: "Yapay zekâya yönelik talebin etkisiyle hisseleri rekor seviyeye ulaşan Palantir, haziran ayındaki dip seviyelerinden bu yana değerini ikiye katladı."
 date: 2026-12-31T08:48:22.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 148"
   - etiket: "2026 Gelir Hedefi"
     deger: "8,53 milyar dolar"
-tablo: {"baslik":"Palantir 2026 üçüncü çeyrek finansal göstergeleri","sutunlar":["Gösterge","Değer","Yıllık Değişim"],"satirlar":[["Toplam Gelir","2,3 milyar dolar","yüzde 96"],["ABD Ticari Geliri","984 milyon dolar","yüzde 148"],["Serbest Nakit Akışı","1,2 milyar dolar","-"]]}
+tablo: {"baslik":"Palantir 2026 Üçüncü Çeyrek Finansal Göstergeleri","sutunlar":["Gösterge","Değer","Yıllık Değişim"],"satirlar":[["Toplam Gelir","2,3 milyar dolar","yüzde 96"],["ABD Ticari Geliri","984 milyon dolar","yüzde 148"],["Serbest Nakit Akışı","1,2 milyar dolar","-"]]}
 why_matters: "Palantir'in ticari gelirlerinin devlet gelirlerini aşması, şirketin sadece bir savunma yüklenicisi olmaktan çıkıp geniş bir ticari yapay zekâ pazarına yayıldığını gösteriyor."
 key_points:
   - "Piyasa değeri ilk kez 500 milyar doları geçti"

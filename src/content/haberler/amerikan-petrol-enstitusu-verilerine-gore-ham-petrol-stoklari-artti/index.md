@@ -1,5 +1,5 @@
 ---
-title: "Amerikan Petrol Enstitüsü verilerine göre ham petrol stokları arttı"
+title: "Amerikan Petrol Enstitüsü Verilerine Göre Ham Petrol Stokları Arttı"
 description: "Amerikan Petrol Enstitüsü (API), 25 Aralık ile biten haftada ham petrol stoklarının 8,5 milyon varil yükseldiğini tahmin etti. Bir önceki hafta stoklar 2,484 milyon varil artış göstermişti."
 date: 2026-12-29T22:19:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "14,194 milyon varil"
   - etiket: "WTI Fiyatı"
     deger: "78,79 dolar"
-tablo: {"baslik":"Haftalık stok değişimleri (milyon varil)","sutunlar":["Ürün","25 Aralık Haftası"],"satirlar":[["Ham Petrol","+8,5"],["Benzin","-2,1"],["Distile Ürünler","+1,1"],["Cushing","-0,4"]]}
+tablo: {"baslik":"Haftalık Stok Değişimleri (Milyon Varil)","sutunlar":["Ürün","25 Aralık Haftası"],"satirlar":[["Ham Petrol","+8,5"],["Benzin","-2,1"],["Distile Ürünler","+1,1"],["Cushing","-0,4"]]}
 why_matters: "ABD'deki ham petrol stoklarındaki değişimler, ülkedeki arz ve talep dengesine dair piyasalara veri sağlamaktadır."
 key_points:
   - "Ham petrol stokları 8,5 milyon varil arttı"

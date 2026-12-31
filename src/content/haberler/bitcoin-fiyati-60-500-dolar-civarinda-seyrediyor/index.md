@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatı 60.500 dolar civarında seyrediyor"
+title: "Bitcoin Fiyatı 60.500 Dolar Civarında Seyrediyor"
 description: "Hazine tahvil faizlerinin yüzde 5'i aşmasının ardından Bitcoin fiyatı Salı öğleden sonra 60.500 dolar yakınlarında işlem gördü."
 date: 2026-12-01T20:54:59.000Z
 category: "kripto"

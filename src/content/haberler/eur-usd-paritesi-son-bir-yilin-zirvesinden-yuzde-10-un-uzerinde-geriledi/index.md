@@ -1,5 +1,5 @@
 ---
-title: "EUR/USD paritesi son bir yılın zirvesinden yüzde 10'un üzerinde geriledi"
+title: "EUR/USD Paritesi Son Bir Yılın Zirvesinden Yüzde 10'un Üzerinde Geriledi"
 description: "EUR/USD paritesi, son 12 ayın en yüksek kapanışı olan 1,2018 seviyesinin yüzde 10 altında; son kapanış 1,0813."
 date: 2026-12-03T21:00:00.000Z
 category: "doviz"

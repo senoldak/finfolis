@@ -1,5 +1,5 @@
 ---
-title: "Amd hissesi son bir yılın zirvesinden yüzde 15in üzerinde geriledi"
+title: "Amd Hissesi Son Bir Yılın Zirvesinden Yüzde 15in Üzerinde Geriledi"
 description: "Amd hissesi, 16 Ekim 2026 tarihinde 528,75 dolar seviyesinden kapanarak son bir yılın en yüksek seviyesinin yüzde 18,6 altında yer aldı. Günlük kapanış verilerine göre hisse günlük yüzde 6 düşüş kaydetti."
 date: 2026-10-15T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Almanya DAX son 6 ayın en sert günlük yükselişini yaşadı"
+title: "Almanya DAX Son 6 Ayın En Sert Günlük Yükselişini Yaşadı"
 description: "Almanya DAX, 4 Kasım 2026 günü bir önceki kapanışa göre yüzde 2,2 yükselerek 26.437,67 puan seviyesinden kapandı."
 date: 2026-11-03T21:00:00.000Z
 category: "borsa"

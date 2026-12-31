@@ -1,5 +1,5 @@
 ---
-title: "Thames Water kârının düşmesiyle borçları artış gösterdi"
+title: "Thames Water Kârının Düşmesiyle Borçları Artış Gösterdi"
 description: "İngiltere'nin en büyük su sağlayıcısı Thames Water, yaz aylarındaki sıcakların etkisiyle kârında düşüş yaşarken borçlarının arttığını açıkladı. Şirket, devlet kontrolüne geçmemek için hazırlanan borç yeniden yapılandırma planının onaylanmasını bekliyor."
 date: 2026-12-03T10:13:41.000Z
 category: "ekonomi"

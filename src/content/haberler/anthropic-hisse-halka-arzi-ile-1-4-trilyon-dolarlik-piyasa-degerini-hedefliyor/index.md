@@ -1,5 +1,5 @@
 ---
-title: "Anthropic hisse halka arzı ile 1,4 trilyon dolarlık piyasa değerini hedefliyor"
+title: "Anthropic Hisse Halka Arzı ile 1,4 Trilyon Dolarlık Piyasa Değerini Hedefliyor"
 description: "Claude sohbet robotunun üreticisi Anthropic, halka arz sürecinde 1,4 trilyon dolara kadar piyasa değerine ulaşmayı hedefliyor. Şirket ve mevcut hissedarları, hisse başına 70 dolar ile 78 dolar aralığında fiyatlandırılacak 825 milyon hissenin satışı yoluyla 64,4 milyar dolara kadar gelir elde etmeyi amaçlıyor."
 date: 2026-11-11T08:00:57.000Z
 category: "ekonomi"

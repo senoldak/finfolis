@@ -1,5 +1,5 @@
 ---
-title: "Otomobil piyasasında abonelik tabanlı özellikler yaygınlaşıyor"
+title: "Otomobil Piyasasında Abonelik Tabanlı Özellikler Yaygınlaşıyor"
 description: "Otomobil üreticileri, araçlarda uzaktan çalıştırma ve beygir gücü artışı gibi özellikler için aylık abonelik ücretleri talep etmeye başladı. Bu eğilim, yeni araç ödemelerinin ortalama 787 dolarla rekor seviyeye ulaştığı bir dönemde öne çıkıyor."
 date: 2026-11-04T08:01:00.000Z
 category: "ekonomi"

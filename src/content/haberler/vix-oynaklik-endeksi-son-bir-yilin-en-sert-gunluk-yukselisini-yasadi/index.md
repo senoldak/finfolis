@@ -1,5 +1,5 @@
 ---
-title: "VIX oynaklık endeksi son bir yılın en sert günlük yükselişini yaşadı"
+title: "VIX Oynaklık Endeksi Son Bir Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "VIX oynaklık endeksi, 5 Kasım 2026 günü bir önceki kapanışa göre yüzde 69,7 yükselerek 28,18 puan seviyesinden kapandı."
 date: 2026-11-04T21:00:00.000Z
 category: "piyasalar"

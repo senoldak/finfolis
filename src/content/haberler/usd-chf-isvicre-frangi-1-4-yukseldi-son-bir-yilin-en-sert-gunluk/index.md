@@ -1,5 +1,5 @@
 ---
-title: "USD/CHF (İsviçre frangı) %1,4 yükseldi, son bir yılın en sert günlük yükselişi"
+title: "USD/CHF (İsviçre Frangı) %1,4 Yükseldi, Son Bir Yılın En Sert Günlük Yükselişi"
 description: "USD/CHF (İsviçre frangı), 11 Aralık 2026 günü bir önceki kapanışa göre yüzde 1,4 yükselerek 0,8651 seviyesinden kapandı."
 date: 2026-12-10T21:00:00.000Z
 category: "ekonomi"

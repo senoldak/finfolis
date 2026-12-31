@@ -1,5 +1,5 @@
 ---
-title: "Kingspan 2026 yılı ticari kârında artış bekliyor"
+title: "Kingspan 2026 Yılı Ticari Kârında Artış Bekliyor"
 description: "Yapı malzemeleri grubu Kingspan, yılın ilk dokuz ayında satışlarını 7,6 milyar euroya çıkardı. Şirket, veri merkezi talebindeki artışın etkisiyle 2026 yılı ticari kârında büyüme öngörüyor."
 date: 2026-11-09T11:03:07.000Z
 category: "ekonomi"

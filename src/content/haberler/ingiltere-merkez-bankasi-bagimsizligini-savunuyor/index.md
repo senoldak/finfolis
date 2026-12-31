@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası bağımsızlığını savunuyor"
+title: "İngiltere Merkez Bankası Bağımsızlığını Savunuyor"
 description: "İngiltere Merkez Bankası, hükümetten bağımsızlığını korumak adına bir savunma başlattı. Banka, mevcut para politikası çerçevesinin uygun olduğunu belirtti."
 date: 2026-12-02T15:55:06.000Z
 category: "piyasalar"

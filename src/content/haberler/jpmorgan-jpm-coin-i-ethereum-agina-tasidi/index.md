@@ -1,5 +1,5 @@
 ---
-title: "JPMorgan JPM Coin'i Ethereum ağına taşıdı"
+title: "JPMorgan JPM Coin'i Ethereum Ağına Taşıdı"
 description: "JPMorgan, kurumsal müşteriler için JPM Coin'i Ethereum ağında kullanıma sunarak banka dolarını halka açık blokzincire taşıdı. JPM Coin, saniyeler içinde işlem yapma olanağı tanıyan ve banka hesaplarındaki dolarlarla desteklenen bir mevduat token'ı olarak açıklandı."
 date: 2026-10-19T17:31:04.000Z
 category: "kripto"

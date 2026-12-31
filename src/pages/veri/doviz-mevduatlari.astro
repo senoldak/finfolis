@@ -33,7 +33,7 @@ const tuzelPay = son && son.toplam > 0 ? Math.round((son.tuzel / son.toplam) * 1
 // Son 16 haftanın tablosu (tersten, en yeniden eskiye)
 const tablo = satirlar.slice(-16).reverse();
 
-const baslik = 'Döviz mevduatları (YP mevduat toplamı)';
+const baslik = 'Döviz Mevduatları (YP Mevduat Toplamı)';
 const description =
   son && mevduat
     ? `Bankacılık sektöründeki döviz ve altın mevduatları ${gunYaz(son.tarih)} itibarıyla ${milyarUsd(son.toplam)} (${farkUsd(farkToplam)} haftalık değişim). Bireysel ve tüzel kişi dağılımı, dolarlaşma seyri.`
@@ -70,7 +70,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Döviz mevduatları: ${son ? milyarUsd(son.toplam) : 'YP Mevduat'}`} description={description} noindex={!son}>
+<Base title={`Döviz Mevduatları: ${son ? milyarUsd(son.toplam) : 'YP Mevduat'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />

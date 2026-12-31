@@ -1,5 +1,5 @@
 ---
-title: "ABD'nin en büyük şirketlerinde haftanın karnesi · 7–11 Aralık 2026"
+title: "ABD'nin En Büyük Şirketlerinde Haftanın Karnesi · 7–11 Aralık 2026"
 description: "Geçen hafta ABD'nin en büyük şirketlerinden 16 kalemden 3 tanesi yükseldi; en çok Broadcom (+%10,6) kazandırdı, en çok Tesla (−%15,0) kaybettirdi."
 date: 2026-12-12T21:41:16.271Z
 category: "borsa"

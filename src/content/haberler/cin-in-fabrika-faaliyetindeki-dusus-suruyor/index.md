@@ -1,5 +1,5 @@
 ---
-title: "Çin'in fabrika faaliyetindeki düşüş sürüyor"
+title: "Çin'in Fabrika Faaliyetindeki Düşüş Sürüyor"
 description: "Çin'de fabrika faaliyeti kasım ayında ikinci ayında da daraldı ve resmi imalat satın alma yöneticileri endeksi 49,4 olarak açıklandı. Yurt içi talep zayıf kalmaya devam ederken ihracat ve yüksek teknoloji imalatı büyümenin desteklenmesine yardımcı oluyor."
 date: 2026-11-30T04:05:00.000Z
 category: "ekonomi"

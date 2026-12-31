@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 47 bin doların altına geriledi"
+title: "Bitcoin 47 Bin Doların Altına Geriledi"
 description: "Spot Bitcoin borsa yatırım fonları (ETF) altı haftalık çıkışın ardından 571 milyon dolarlık net giriş kaydetti. Ancak Bitcoin fiyatı 47 bin dolar seviyesinin altına indi."
 date: 2026-12-14T11:28:37.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "Yüzde 22,5"
   - etiket: "Güncel Bitcoin fiyatı"
     deger: "46.941 dolar"
-tablo: {"baslik":"Spot Bitcoin ETF verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Haftalık net giriş","571 milyon dolar"],["Altı haftalık toplam çıkış","7,8 milyar dolar"]]}
+tablo: {"baslik":"Spot Bitcoin ETF Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Haftalık net giriş","571 milyon dolar"],["Altı haftalık toplam çıkış","7,8 milyar dolar"]]}
 why_matters: "Kripto piyasasında ETF'lere olan ilginin yeniden canlanması, kurumsal yatırımcıların piyasa hareketleri üzerindeki etkisini göstermesi açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Küresel · Bitcoin 47 bin doların altına geriledi"

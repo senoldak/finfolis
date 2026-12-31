@@ -1,5 +1,5 @@
 ---
-title: "Kripto para piyasası yapay zekâ ve şifreleme uyarılarıyla geriledi"
+title: "Kripto Para Piyasası Yapay Zekâ ve Şifreleme Uyarılarıyla Geriledi"
 description: "Yatırımcılar, yapay zekâ sistemlerinin şifreleme standartlarına yönelik risk oluşturabileceği uyarılarının ardından dijital varlıklarını elden çıkardı. Bitcoin fiyatı 3 Aralık 2026 tarihinde 51.705 dolara kadar düştü."
 date: 2026-12-03T13:45:00.000Z
 category: "ekonomi"

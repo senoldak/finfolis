@@ -1,5 +1,5 @@
 ---
-title: "İngiltere emeklilik fonlarının İngiliz hisselerine yatırımı en düşük seviyeye geriledi"
+title: "İngiltere Emeklilik Fonlarının İngiliz Hisselerine Yatırımı En Düşük Seviyeye Geriledi"
 description: "Hükümetin yerli şirketlere destek çağrılarına rağmen İngiltere emeklilik fonlarının yerli hisse senedi yatırımları Mart 2026 itibarıyla yüzde 4,2 seviyesine düştü. Verilere göre bu oran, toplam 1,1 trilyon sterlinlik varlığın yaklaşık 6,9 milyar sterlinine, yani toplam varlıkların yüzde 0,65'ine karşılık geliyor."
 date: 2026-12-03T13:31:33.000Z
 category: "piyasalar"

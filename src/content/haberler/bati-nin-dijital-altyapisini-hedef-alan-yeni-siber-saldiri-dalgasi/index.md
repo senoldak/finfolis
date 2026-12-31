@@ -1,5 +1,5 @@
 ---
-title: "Batı'nın dijital altyapısını hedef alan yeni siber saldırı dalgası"
+title: "Batı'nın Dijital Altyapısını Hedef Alan Yeni Siber Saldırı Dalgası"
 description: "Ekim ayındaki büyük siber saldırı dalgasının ardından, askeri ve istihbarat kurumlarını hedef alan yeni siber olaylar yaşandı. Kuzey Koreli korsanların Binance'ten 6,3 milyar dolar çaldığı bildirildi."
 date: 2026-11-28T18:34:23.000Z
 category: "ekonomi"

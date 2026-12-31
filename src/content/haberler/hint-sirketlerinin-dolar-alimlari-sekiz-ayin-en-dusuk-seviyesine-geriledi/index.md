@@ -1,5 +1,5 @@
 ---
-title: "Hint şirketlerinin dolar alımları sekiz ayın en düşük seviyesine geriledi"
+title: "Hint Şirketlerinin Dolar Alımları Sekiz Ayın En Düşük Seviyesine Geriledi"
 description: "Hindistan'da şirketlerin rupinin zayıflamasına karşı korunmak amacıyla yaptığı dolar alımları ekim ayında azaldı. Takas odası verilerine göre vadeli dolar alımları yüzde 35 düşüşle 49,5 milyar dolara geriledi."
 date: 2026-11-04T05:15:33.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Çin'in petrol tüketimi bu yıl yüzde 6,5 azalacak"
+title: "Çin'in Petrol Tüketimi Bu Yıl Yüzde 6,5 Azalacak"
 description: "Ulaşımda elektrifikasyonun hızlanmasıyla Çin'in petrol tüketiminde bu yıl sert bir düşüş bekleniyor. Bu gelişmenin küresel piyasaları da dengelemesi öngörülüyor."
 date: 2026-12-14T11:00:23.000Z
 category: "piyasalar"

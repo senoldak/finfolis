@@ -1,5 +1,5 @@
 ---
-title: "Küresel savunma harcamaları artmaya devam ediyor"
+title: "Küresel Savunma Harcamaları Artmaya Devam Ediyor"
 description: "Demokratların ara seçimlerde çoğunluğu kazanmasının ardından Savunma Bakanı Pete Hegseth'in 1,5 trilyon dolarlık bütçe talebi tartışılırken küresel savunma harcamalarının 8 trilyon dolara ulaşabileceği belirtiliyor."
 date: 2026-11-15T12:00:00.000Z
 category: "ekonomi"

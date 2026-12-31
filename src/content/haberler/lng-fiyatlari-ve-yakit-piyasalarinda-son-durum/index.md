@@ -1,5 +1,5 @@
 ---
-title: "Lng fiyatları ve yakıt piyasalarında son durum"
+title: "Lng Fiyatları ve Yakıt Piyasalarında Son Durum"
 description: "Hava tahminlerinin daha ılıman seyretmesi Avrupa'da fiyatları aşağı çekerken, Singapur ve ARA bölgesi verileri yayımlandı. 1 Aralık 2026 tarihli rapora göre piyasalardaki hareketlilik sürüyor."
 date: 2026-12-01T11:00:57.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "New York Başsavcılığı NovaTech kurucularından 1,3 milyar dolar talep ediyor"
+title: "New York Başsavcılığı NovaTech Kurucularından 1,3 Milyar Dolar Talep Ediyor"
 description: "New York Başsavcılığı, mahkeme kararının ardından NovaTech kurucularından 1,3 milyar dolar talep ediyor. Dolandırıcılık planı 200.000'den fazla yatırımcıyı etkiledi."
 date: 2026-10-23T07:13:30.000Z
 category: "kripto"

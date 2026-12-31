@@ -1,5 +1,5 @@
 ---
-title: "Amazon tatil dönemi için 300.000'den fazla personel alacak"
+title: "Amazon Tatil Dönemi İçin 300.000'den Fazla Personel Alacak"
 description: "Amazon, tatil alışveriş sezonu için 2025 yılına göre yüzde 20 artışla 300.000'den fazla çalışan almayı planlıyor. Geçici işçiler saat başına ortalama 20 ABD doları kazanacak."
 date: 2026-10-20T18:28:11.000Z
 category: "ekonomi"

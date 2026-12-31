@@ -1,5 +1,5 @@
 ---
-title: "Fransa'daki süpermarketlerin buzdolaplarına siber saldırı düzenlendi"
+title: "Fransa'daki Süpermarketlerin Buzdolaplarına Siber Saldırı Düzenlendi"
 description: "Fransa'daki çok sayıda süpermarketin buzdolaplarının sıcaklığı siber saldırıyla 50 dereceye çıkarıldı. Olayda yangınlar ve gıda kayıpları bildirildi."
 date: 2026-10-12T18:36:24.000Z
 category: "piyasalar"

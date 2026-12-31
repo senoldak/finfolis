@@ -1,5 +1,5 @@
 ---
-title: "United Fidelity Bank faaliyetlerini durdurdu"
+title: "United Fidelity Bank Faaliyetlerini Durdurdu"
 description: "Indiana merkezli United Fidelity Bank, federal düzenleyiciler tarafından kapatıldı. Bankanın iflasının Mevduat Sigorta Fonu'na 1,83 milyar dolara mal olması bekleniyor."
 date: 2026-11-30T08:01:00.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "30 Kasım 2026"
   olay: "İflasın nedenlerine ilişkin inceleme süreci kapsamında Indiana Senatörü Jim Banks'in bilgilendirilmesi bekleniyor."
-tablo: {"baslik":"Banka iflaslarının maliyet karşılaştırması","sutunlar":["Banka Adı","Varlık Büyüklüğü","Fon Maliyeti"],"satirlar":[["United Fidelity","5,9 milyar dolar","1,83 milyar dolar"],["Republic First","6 milyar dolar","667 milyon dolar"]]}
-grafik: {"baslik":"Kredi portföyü dağılımı","simge":"banka","birimEtiket":"milyar dolar","birim":0.2,"satirlar":[{"etiket":"Toplam Kredi","metin":"3,06","deger":3.06},{"etiket":"Apartman Kredileri","metin":"2,72","deger":2.72}]}
+tablo: {"baslik":"Banka İflaslarının Maliyet Karşılaştırması","sutunlar":["Banka Adı","Varlık Büyüklüğü","Fon Maliyeti"],"satirlar":[["United Fidelity","5,9 milyar dolar","1,83 milyar dolar"],["Republic First","6 milyar dolar","667 milyon dolar"]]}
+grafik: {"baslik":"Kredi Portföyü Dağılımı","simge":"banka","birimEtiket":"milyar dolar","birim":0.2,"satirlar":[{"etiket":"Toplam Kredi","metin":"3,06","deger":3.06},{"etiket":"Apartman Kredileri","metin":"2,72","deger":2.72}]}
 why_matters: "Bölgesel bankaların apartman kredilerine yoğunlaşması, sektördeki risk yönetimi ve finansal istikrar açısından kritik bir gösterge olarak izleniyor."
 key_points:
   - "İflasın Mevduat Sigorta Fonu'na 1,83 milyar dolara mal olması bekleniyor."

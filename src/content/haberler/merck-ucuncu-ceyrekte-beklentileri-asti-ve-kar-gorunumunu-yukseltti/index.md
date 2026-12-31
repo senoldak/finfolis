@@ -1,5 +1,5 @@
 ---
-title: "Merck üçüncü çeyrekte beklentileri aştı ve kâr görünümünü yükseltti"
+title: "Merck Üçüncü Çeyrekte Beklentileri Aştı ve Kâr Görünümünü Yükseltti"
 description: "Merck, üçüncü çeyrekte piyasa beklentilerini aşarak düzeltilmiş kâr görünümünü yukarı yönlü revize etti. Şirketin immünoterapi ilacı Keytruda ve yeni formunun güçlü satışlar elde ettiği açıklandı."
 date: 2026-10-29T11:24:38.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Stratejik Bitcoin Rezervi tasarısı Temsilciler Meclisi genel kuruluna gidiyor"
+title: "Stratejik Bitcoin Rezervi Tasarısı Temsilciler Meclisi Genel Kuruluna Gidiyor"
 description: "Amerika Birleşik Devletleri federal yasalarına stratejik Bitcoin rezervi eklenmesini öngören tasarı, komiteden geçerek genel kurulda oylanmaya hak kazandı. Tasarı, Hazine Bakanlığına rezervdeki Bitcoin'leri en az yirmi yıl boyunca elinde tutma zorunluluğu getiriyor."
 date: 2026-11-25T19:50:00.000Z
 category: "kripto"

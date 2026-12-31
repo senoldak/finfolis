@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin yapay zekâ ve kuantum endişeleriyle geriledi"
+title: "Bitcoin Yapay Zekâ ve Kuantum Endişeleriyle Geriledi"
 description: "Dünyanın en büyük kripto parası Bitcoin, yapay zekâ alanındaki gelişmelerin şifreleme standartlarını tehdit edebileceği endişesiyle 4 Aralık 2026'da yüzde 5 değer kaybederek 50.000 dolar sınırının altına yaklaştı."
 date: 2026-12-04T17:34:57.000Z
 category: "piyasalar"

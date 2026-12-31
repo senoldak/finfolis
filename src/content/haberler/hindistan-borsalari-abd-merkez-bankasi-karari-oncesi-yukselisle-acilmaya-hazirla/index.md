@@ -1,5 +1,5 @@
 ---
-title: "Hindistan borsaları ABD Merkez Bankası kararı öncesi yükselişle açılmaya hazırlanıyor"
+title: "Hindistan Borsaları ABD Merkez Bankası Kararı Öncesi Yükselişle Açılmaya Hazırlanıyor"
 description: "Hindistan piyasaları, ABD Merkez Bankası'nın faiz kararı öncesinde temkinli bir iyimserlik sergiliyor. Nifty 50 endeksi vadeli işlemleri, çarşamba günü güne yükselişle başlanabileceğine işaret ediyor."
 date: 2026-12-09T02:33:27.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "11 Ocak 2027"
   olay: "Suman Hegde'nin Godrej Consumer Products'ta finans direktörü olarak göreve başlaması"
-tablo: {"baslik":"Yabancı yatırımcıların net hisse alım/satım işlemleri","sutunlar":["Dönem","İşlem Tutarı (Milyar Dolar)"],"satirlar":[["Kasım 2026","16,7"],["Aralık 2026 (Şu ana kadar)","1,7"],["9 Aralık 2026 (Salı)","-1,11"]]}
+tablo: {"baslik":"Yabancı Yatırımcıların Net Hisse Alım/Satım İşlemleri","sutunlar":["Dönem","İşlem Tutarı (Milyar Dolar)"],"satirlar":[["Kasım 2026","16,7"],["Aralık 2026 (Şu ana kadar)","1,7"],["9 Aralık 2026 (Salı)","-1,11"]]}
 why_matters: "Fed'in faiz kararları, küresel sermaye akışlarını ve gelişmekte olan piyasaların yatırımcı nezdindeki cazibesini doğrudan etkilediği için piyasalar tarafından yakından izlenmektedir."
 key_points:
   - "Fed'in faiz oranlarını 25 baz puan artırması bekleniyor."
@@ -31,11 +31,11 @@ coverAlt: "Hindistan Nifty 50 son altı ay günlük kapanış grafiği: altı ay
 
 Hindistan borsalarında işlem gören hisseler, 9 Aralık'ta güne yükselişle başlamaya hazırlanıyor. Ancak yatırımcılar, ABD Merkez Bankası'nın (Fed) açıklayacağı faiz kararı öncesinde küresel enflasyon görünümünü değerlendirirken temkinli bir duruş sergiliyor. GIFT Nifty vadeli işlemleri, sabah saatlerinde 26.083 puan seviyesinde seyrederek 8 Aralık'ta 25.935,35 puandan kapanan Nifty 50 endeksi için olumlu bir başlangıca işaret etti.
 
-### Piyasalarda Fed beklentisi
+### Piyasalarda Fed Beklentisi
 Fed'in, yüzde 2 olan enflasyon hedefine ulaşmak amacıyla 10 Aralık'ta faiz oranlarını 25 baz puan artırması bekleniyor. Kurumun, 2027 yılının ilk çeyreğinde de benzer bir faiz artırımına gideceği öngörülüyor. Fed'in faiz oranlarını yükseltmesi, genellikle sermayenin dolar ve ABD devlet tahvillerine yönelmesine neden oluyor. Bu durum, Hindistan gibi gelişmekte olan piyasalardaki hisse senetlerinin cazibesini azaltabiliyor.
 
-### Sermaye hareketleri ve yatırımcı eğilimi
+### Sermaye Hareketleri ve Yatırımcı Eğilimi
 Yabancı yatırımcılar, 8 Aralık'ta büyük ölçüde bir hisse satışı nedeniyle net bazda 102,3 milyar rupi, yani 1,11 milyar dolar değerinde Hindistan hissesi sattı. Bu satışın, GQG Partners'ın Adani Power'daki hisse satışından kaynaklandığı belirtiliyor. Buna karşın, yabancı yatırımcılar aralık ayında şu ana kadar net 1,7 milyar dolarlık alım yaptı. Kasım ayında ise 16,7 milyar dolarlık rekor bir alım yapılarak, iki yıllık düşük performansın ardından Hindistan hisselerinde bir canlanma yaşanmıştı.
 
-### Şirket haberleri ve petrol fiyatları
+### Şirket Haberleri ve Petrol Fiyatları
 Diğer yandan, Brent petrolün varil fiyatı, arz koşulları ve Hürmüz Boğazı'ndaki nakliye risklerinin değerlendirilmesiyle 91 dolar civarında seyrediyor. Şirket tarafında ise Godrej Consumer Products, Jubilant FoodWorks'ün finans başkanı Suman Hegde'yi 11 Ocak tarihinden itibaren geçerli olmak üzere yeni finans direktörü olarak atadı. Cohance Lifesciences, Telangana Kirlilik Kontrol Kurulu'nun kapatma talimatlarını iptal etmesinin ardından Suryapet tesisindeki üretim faaliyetlerine yeniden başlayacağını duyurdu. Ayrıca, Swara Baby Products ve Monomark Engineering, geçen hafta yaptıkları halka arzların ardından piyasaya giriş yapmaya hazırlanıyor.

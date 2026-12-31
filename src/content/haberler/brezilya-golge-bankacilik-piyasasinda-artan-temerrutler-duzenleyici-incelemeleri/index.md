@@ -1,5 +1,5 @@
 ---
-title: "Brezilya gölge bankacılık piyasasında artan temerrütler düzenleyici incelemeleri tetikledi"
+title: "Brezilya Gölge Bankacılık Piyasasında Artan Temerrütler Düzenleyici İncelemeleri Tetikledi"
 description: "Brezilya'da finansal teknoloji şirketlerinin fon kaynağı olan gölge bankacılık piyasasında temerrüt oranları yükseliyor. Bu durum, yatırımcıların riskleri değerlendirmekte zorlandığı endişesiyle düzenleyici kurumların denetimlerini artırmasına yol açtı."
 date: 2026-11-10T20:51:09.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "4.197"
   - etiket: "Yılbaşından bu yana büyüme"
     deger: "yüzde 14"
-tablo: {"baslik":"FIDC temerrüt oranları karşılaştırması","sutunlar":["Dönem","Temerrüt Oranı"],"satirlar":[["Eylül 2025","yüzde 5,95"],["Eylül 2026","yüzde 6,17"]]}
+tablo: {"baslik":"FIDC Temerrüt Oranları Karşılaştırması","sutunlar":["Dönem","Temerrüt Oranı"],"satirlar":[["Eylül 2025","yüzde 5,95"],["Eylül 2026","yüzde 6,17"]]}
 why_matters: "Bu piyasadaki risklerin artması ve düzenleyici denetimlerin sıkılaşması, Brezilya'daki kredi ekosisteminin işleyişini ve yatırımcıların bu alternatif finansman araçlarına olan güvenini doğrudan etkileyebilir."
 cover: kapak.png
 coverAlt: "Asya · Brezilya gölge bankacılık piyasasında artan temerrütler düzenleyici incelemeleri tetikledi"

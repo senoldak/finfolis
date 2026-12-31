@@ -1,5 +1,5 @@
 ---
-title: "Suudi Arabistan Kamu Yatırım Fonu, EA ve Savvy'yi birleştirerek oyun devi kurdu"
+title: "Suudi Arabistan Kamu Yatırım Fonu, EA ve Savvy'yi Birleştirerek Oyun Devi Kurdu"
 description: "Suudi Arabistan'ın 900 milyar doları aşkın varlığa sahip Kamu Yatırım Fonu, oyun sektöründeki varlıklarını tek çatı altında topluyor. Fon, Electronic Arts ve Savvy şirketlerini birleştirerek Savvy Entertainment adında yeni bir platform oluşturdu."
 date: 2026-12-16T15:19:22.000Z
 category: "ekonomi"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "Belirtilmedi"
   olay: "Birleşme işleminin yasal düzenleyici onaylarının alınması bekleniyor."
-grafik: {"baslik":"PIF'in 2025 Finansal performansı","simge":"lira","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"Gelir","metin":"120","deger":120},{"etiket":"Kâr","metin":"17","deger":17}]}
+grafik: {"baslik":"PIF'in 2025 Finansal Performansı","simge":"lira","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"Gelir","metin":"120","deger":120},{"etiket":"Kâr","metin":"17","deger":17}]}
 why_matters: "PIF'in oyun sektöründeki bu konsolidasyonu, Suudi Arabistan'ın petrol dışı sektörlere odaklanan ekonomik çeşitlendirme stratejisinin önemli bir parçası olarak öne çıkıyor."
 key_points:
   - "PIF, EA ve Savvy'yi birleştirerek Savvy Entertainment'ı kurdu."
@@ -28,10 +28,10 @@ coverSitede: false
 
 Suudi Arabistan Kamu Yatırım Fonu (PIF), 16 Aralık 2026 tarihinde yaptığı açıklamayla oyun sektöründeki varlıklarını yeniden düzenlediğini duyurdu. Fon, bünyesinde bulunan Electronic Arts (EA) ve Savvy Games Group şirketlerini birleştirerek Savvy Entertainment adında yeni bir oyun platformu kurdu. Bu yeni yapının yönetiminde, Electronic Arts'ın mevcut üst yöneticisi (CEO) Andrew Wilson yer alacak. Şirketin mali işler başkanlığı (CFO) görevini ise yine EA'dan Stuart Canfield üstlenecek. PIF, birleşen şirketlerin kendi yaratıcı kimliklerini ve operasyonel bağımsızlıklarını korumaya devam edeceğini belirtti.
 
-### Stratejik hedefler ve vizyon
+### Stratejik Hedefler ve Vizyon
 Bu adım, Suudi Arabistan'ın 2030 Vizyonu kapsamında ekonomisini petrole olan bağımlılığından kurtarıp çeşitlendirme hedefiyle doğrudan ilişkili. PIF Başkan Yardımcısı Turqi Alnowaiser, bu birleşmenin portföyün tamamlayıcı güçlerini ve küresel erişimini kullanarak yeni eğlence içerikleri üretmeyi, inovasyonu hızlandırmayı ve dünya genelindeki oyunculara yeni deneyimler sunmayı amaçladığını ifade etti. Söz konusu hamle, fonun 2026-2030 stratejisiyle de uyumlu bir şekilde, eğlence ve teknoloji gibi sektörlerdeki stratejik odak alanlarını güçlendiriyor.
 
-### Portföy ve finansal görünüm
+### Portföy ve Finansal Görünüm
 Yeni kurulan Savvy Entertainment, geniş bir oyun kütüphanesini tek çatı altında topluyor. EA bünyesinde Battlefield, The Sims, Need for Speed, Mass Effect ve EA Sports gibi popüler oyun serileri bulunurken; Savvy'nin iştiraki olan Scopely ise Pokémon GO, WWE Champions ve Star Trek gibi markaların oyunlarını yönetiyor. PIF, bu yıl içinde Electronic Arts'ı 55 milyar dolarlık bir işlemle özel bir şirkete dönüştürme sürecini tamamlamıştı.
 
 900 milyar doları aşan büyüklüğüyle dünyanın en büyük varlık fonlarından biri olan PIF, portföyünü genişletmeye devam ediyor. Fonun 2025 yılı verilerine göre, bir önceki yıla kıyasla yüzde 9 artışla 120 milyar dolar gelir elde ettiği ve kârının iki katından fazla artarak yaklaşık 17 milyar dolara ulaştığı açıklanmıştı. Söz konusu birleşme, yasal düzenleyici onayına tabi.

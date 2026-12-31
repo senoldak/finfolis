@@ -1,5 +1,5 @@
 ---
-title: "Trafigura yıllık kârını 8,3 milyar dolara çıkardı"
+title: "Trafigura Yıllık Kârını 8,3 Milyar Dolara Çıkardı"
 description: "Emtia ticareti şirketi Trafigura, 2026 mali yılında 8,3 milyar dolar ile rekor seviyede kâr elde etti. Şirket, bu sonuçların ardından temettü ödemesini yaklaşık üç katına çıkardı."
 date: 2026-12-08T11:24:10.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "8,9 milyon varil"
   - etiket: "Öz sermaye"
     deger: "17,1 milyar dolar"
-tablo: {"baslik":"Yıllara göre Trafigura net kârı","sutunlar":["Yıl","Net Kâr (Milyar Dolar)"],"satirlar":[["2025","2,7"],["2023","7,4"],["2026","8,3"]]}
+tablo: {"baslik":"Yıllara Göre Trafigura Net Kârı","sutunlar":["Yıl","Net Kâr (Milyar Dolar)"],"satirlar":[["2025","2,7"],["2023","7,4"],["2026","8,3"]]}
 why_matters: "Şirketin elde ettiği rekor kâr, küresel enerji piyasalarındaki arz kesintilerinin ve değişen lojistik rotalarının emtia ticareti üzerindeki doğrudan etkisini ortaya koyuyor."
 key_points:
   - "8,3 milyar dolar yıllık net kâr"

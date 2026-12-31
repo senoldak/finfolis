@@ -1,5 +1,5 @@
 ---
-title: "Tata Chemicals hisseleri Kenya mahkeme kararıyla yükseldi"
+title: "Tata Chemicals Hisseleri Kenya Mahkeme Kararıyla Yükseldi"
 description: "Tata Chemicals hisseleri, Kenya Yüksek Mahkemesi'nin uyuşmazlıkta yetkisi olmadığına karar vermesinin ardından yüzde 10 oranında yükseldi. Şirket hisseleri seans içinde en yüksek ₹ 631,55 seviyesini gördü."
 date: 2026-10-26T06:32:42.000Z
 category: "piyasalar"

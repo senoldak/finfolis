@@ -1,5 +1,5 @@
 ---
-title: "Hindistan kamu bankası hisseleri yabancı yatırım sınırı haberiyle yükseldi"
+title: "Hindistan Kamu Bankası Hisseleri Yabancı Yatırım Sınırı Haberiyle Yükseldi"
 description: "Hindistan hükümetinin kamu bankalarındaki doğrudan yabancı yatırım sınırını yüzde 20'den yüzde 49'a çıkarmayı planladığına dair haberler, banka hisselerinde yüzde 4 artışlar sağladı."
 date: 2026-12-18T07:57:52.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "21 Aralık 2026"
   olay: "Parlamento Kış Oturumu'nun başlaması ve yasa tasarısının sunulması"
-tablo: {"baslik":"Kamu bankası hisselerindeki değişimler","sutunlar":["Banka Adı","Hisse Fiyatı (Rupi)","Günlük Değişim"],"satirlar":[["Punjab National Bank","147,86","yüzde 2,78"],["Bank of India","168,96","yüzde 2,51"],["Union Bank of India","203,06","yüzde 2,07"],["State Bank of India","1.101","yüzde 1,68"],["Indian Bank","911,40","yüzde 1,67"],["Canara Bank","127,50","yüzde 1,67"],["Bank of Baroda","295,35","yüzde 1,44"]]}
+tablo: {"baslik":"Kamu Bankası Hisselerindeki Değişimler","sutunlar":["Banka Adı","Hisse Fiyatı (Rupi)","Günlük Değişim"],"satirlar":[["Punjab National Bank","147,86","yüzde 2,78"],["Bank of India","168,96","yüzde 2,51"],["Union Bank of India","203,06","yüzde 2,07"],["State Bank of India","1.101","yüzde 1,68"],["Indian Bank","911,40","yüzde 1,67"],["Canara Bank","127,50","yüzde 1,67"],["Bank of Baroda","295,35","yüzde 1,44"]]}
 why_matters: "Hindistan'ın kamu bankalarındaki yabancı sermaye sınırını iki katından fazla artırma planı, devlet bankalarının küresel sermayeye erişimini kolaylaştırarak rekabet güçlerini ve teknolojik altyapılarını güçlendirebilir."
 key_points:
   - "Doğrudan yabancı yatırım sınırının yüzde 20'den yüzde 49'a çıkarılması planlanıyor."

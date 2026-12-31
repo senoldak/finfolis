@@ -1,5 +1,5 @@
 ---
-title: "USD1 stablecoin rezervlerinden elde edilen gelir yatırımcılara dağıtılmıyor"
+title: "USD1 Stablecoin Rezervlerinden Elde Edilen Gelir Yatırımcılara Dağıtılmıyor"
 description: "Yaklaşık 2,8 milyar dolarlık rezervi bulunan USD1 stablecoin, yıllık 107,6 milyon dolar potansiyel gelir yaratabiliyor. Bu gelirden stablecoin sahiplerinin herhangi bir pay alma hakkı bulunmuyor."
 date: 2026-12-19T17:30:06.000Z
 category: "kripto"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "18 Ocak 2027"
   olay: "GENIUS Yasası'nın yürürlüğe girmesi"
-tablo: {"baslik":"USD1 Fidelity fonu aylık varlık değişimi","sutunlar":["Tarih","Varlık Tutarı (Dolar)"],"satirlar":[["30 Haziran","3.455.973.922"],["31 Temmuz","2.899.393.738"],["31 Ağustos","3.066.358.657"],["30 Eylül","3.254.103.967"],["31 Ekim","2.793.848.658"]]}
-grafik: {"baslik":"USD1 rezervlerinin dağılımı (31 Ekim 2026)","simge":"sepet","birimEtiket":"milyar dolar","birim":0.2,"satirlar":[{"etiket":"Fidelity Fonu","metin":"2,8","deger":2.8},{"etiket":"Banka Mevduatları","metin":"1,08","deger":1.08}]}
+tablo: {"baslik":"USD1 Fidelity Fonu Aylık Varlık Değişimi","sutunlar":["Tarih","Varlık Tutarı (Dolar)"],"satirlar":[["30 Haziran","3.455.973.922"],["31 Temmuz","2.899.393.738"],["31 Ağustos","3.066.358.657"],["30 Eylül","3.254.103.967"],["31 Ekim","2.793.848.658"]]}
+grafik: {"baslik":"USD1 Rezervlerinin Dağılımı (31 Ekim 2026)","simge":"sepet","birimEtiket":"milyar dolar","birim":0.2,"satirlar":[{"etiket":"Fidelity Fonu","metin":"2,8","deger":2.8},{"etiket":"Banka Mevduatları","metin":"1,08","deger":1.08}]}
 why_matters: "Stablecoin rezervlerinin nasıl yönetildiği ve bu rezervlerden elde edilen gelirin kimlere aktarıldığı, hem yatırımcı hakları hem de finansal düzenlemeler açısından önem taşıyor."
 key_points:
   - "2,8 milyar dolarlık rezerv yıllık 107,6 milyon dolar gelir potansiyeli taşıyor."

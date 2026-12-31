@@ -1,5 +1,5 @@
 ---
-title: "National Australia Bank 2.500 kişiyi işten çıkaracağını duyurdu"
+title: "National Australia Bank 2.500 Kişiyi İşten Çıkaracağını Duyurdu"
 description: "National Australia Bank, operasyonlarını sadeleştirmek amacıyla 2027 yılına kadar 2.500 çalışanı işten çıkaracağını açıkladı. Bu rakam banka iş gücünün yaklaşık yüzde 6'sına denk geliyor."
 date: 2026-10-20T00:00:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Amazon veri merkezi operatörü 2025 yılında 100 milyon avrodan az vergi ödedi"
+title: "Amazon Veri Merkezi Operatörü 2025 Yılında 100 Milyon Avrodan Az Vergi Ödedi"
 description: "Amazon Web Services, İrlanda'daki operasyonlarından 2025 yılında 10,6 milyar avro gelir elde ederken 100 milyon avrodan az vergi ödedi. Şirketin vergi ödemelerine ilişkin kurumsal dosyalama bilgileri paylaşıldı."
 date: 2026-11-30T17:12:50.000Z
 category: "ekonomi"

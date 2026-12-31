@@ -1,5 +1,5 @@
 ---
-title: "TotalEnergies petrol talebinin zirve yapacağı dönemi öne çekti"
+title: "TotalEnergies Petrol Talebinin Zirve Yapacağı Dönemi Öne Çekti"
 description: "TotalEnergies, petrol talebinin zirve yapacağı dönemi 2035 ile 2040 yılları arası olarak güncelledi. Şirket, İran savaşının enerji dönüşümünü hızlandırabileceğini belirtti."
 date: 2026-11-02T17:30:00.000Z
 category: "piyasalar"

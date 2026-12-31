@@ -1,5 +1,5 @@
 ---
-title: "Qantas yapay zeka dönüşümü kapsamında 850 kişiyi işten çıkaracak"
+title: "Qantas Yapay Zeka Dönüşümü Kapsamında 850 Kişiyi İşten Çıkaracak"
 description: "Avustralyalı havayolu şirketi Qantas, yapay zeka teknolojilerine uyum sağlamak amacıyla 850 çalışanının işine son vererek bazı birimlerini Hindistan'a taşıyacağını duyurdu."
 date: 2026-11-10T04:04:31.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "30 Haziran 2027"
   olay: "İlk tur işten çıkarmaların ve kurumsal değişikliklerin tamamlanması beklenen dönem"
-tablo: {"baslik":"Dış kaynak kullanımına giden Avustralyalı şirketler (2026)","sutunlar":["Şirket Adı","Sektör"],"satirlar":[["Qantas","Havacılık"],["Woolworths","Perakende"],["Telstra","Telekomünikasyon"],["National Australia Bank","Bankacılık"],["Officeworks","Perakende"]]}
+tablo: {"baslik":"Dış Kaynak Kullanımına Giden Avustralyalı Şirketler (2026)","sutunlar":["Şirket Adı","Sektör"],"satirlar":[["Qantas","Havacılık"],["Woolworths","Perakende"],["Telstra","Telekomünikasyon"],["National Australia Bank","Bankacılık"],["Officeworks","Perakende"]]}
 why_matters: "Büyük ölçekli şirketlerin yapay zeka ve maliyet verimliliği gerekçesiyle operasyonlarını gelişmekte olan ülkelere kaydırma trendinin havacılık sektöründeki yansımasını göstermektedir."
 key_points:
   - "850 kurumsal pozisyonun kapatılması planlanıyor"

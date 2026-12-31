@@ -1,5 +1,5 @@
 ---
-title: "Asml yapay zeka talebinin kapasiteyi aşacağını duyurdu"
+title: "Asml Yapay Zeka Talebinin Kapasiteyi Aşacağını Duyurdu"
 description: "Yapay zeka odaklı artan talep, çip üretimi ekipmanlarında kapasitenin önüne geçti. ASML, müşterilerin 2028 yılına kadar mevcut kapasiteden daha fazlasını talep ettiğini açıkladı."
 date: 2026-10-14T06:50:27.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Krallık stablecoin ve dijital sterlin için inceleme başlattı"
+title: "Birleşik Krallık Stablecoin ve Dijital Sterlin İçin İnceleme Başlattı"
 description: "Birleşik Krallık parlamentosu, 2027 yılında yürürlüğe girecek yeni kripto varlık düzenlemeleri öncesinde dijital varlıkların ekonomik etkilerini değerlendirmeye alıyor. İnceleme kapsamında stablecoinler, dijital sterlin ve tokenlaştırma süreçleri değerlendiriliyor."
 date: 2026-12-14T13:00:03.000Z
 category: "kripto"
@@ -27,10 +27,10 @@ coverSitede: false
 
 Birleşik Krallık parlamentosu, stablecoinler, dijital sterlin ve tokenlaştırma süreçlerini kapsayan geniş kapsamlı bir inceleme başlattı. Avam Kamarası Hazine Komitesi tarafından 14 Aralık 2026 tarihinde duyurulan bu çalışma, Ekim 2027 tarihinde yürürlüğe girmesi planlanan yeni kripto varlık düzenlemeleri öncesinde, dijital varlıkların sunduğu ekonomik fırsatları ve beraberinde getirdiği güvenlik risklerini belirlemeyi amaçlıyor.
 
-### İncelemenin odak noktaları
+### İncelemenin Odak Noktaları
 Komite, geleneksel bankacılık sisteminde yaşanan siber saldırıların ve hizmet kesintilerinin, stablecoinlerin kullanımını daha cazip kılıp kılmadığını araştıracak. Bu inceleme, stablecoinlerin varlığının, merkez bankası tarafından çıkarılması önerilen dijital sterlin ihtiyacını değiştirip değiştirmediğinin değerlendirilmesini de içeriyor. Çalışma kapsamında ayrıca yapay zekânın stablecoinler üzerindeki potansiyel etkileri, tokenlaştırma teknolojisinin bankacılık hizmetlerinin dayanıklılığına katkısı ve bu varlıkların sterlinin uluslararası ödemelerdeki rolüne etkileri incelenecek.
 
-### Dijital varlık stratejisi ve takvim
+### Dijital Varlık Stratejisi ve Takvim
 Söz konusu inceleme, Birleşik Krallık hükümetinin dijital varlıkların benimsenmesini hızlandırmak ve finansal piyasaları modernize etmek amacıyla bir hafta önce başlattığı "Project Athena" girişiminin ardından geldi. Hükümetin planlarına göre, Dijital Menkul Kıymetler Korumalı Alanı'na (Digital Securities Sandbox) katılan şirketlerin, 2027 yılında dijital menkul kıymet işlemleri için stablecoin mutabakatını test etmelerine izin verilmesi hedefleniyor.
 
 Hazine Bakanlığı, Ekim ayında yaptığı açıklamada, dijital sterlin konusundaki kararın 2026 yılı sonuna kadar duyurulmasının planlandığını belirtmişti. Avam Kamarası Hazine Komitesi, bu kapsamlı inceleme süreci için yazılı kanıtları 25 Ocak 2027 tarihine kadar kabul etmeye devam edecek. Bu süreçle finansal piyasaların küresel rekabet gücünün artırılması hedefleniyor.

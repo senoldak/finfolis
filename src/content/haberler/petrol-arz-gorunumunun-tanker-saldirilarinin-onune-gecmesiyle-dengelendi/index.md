@@ -1,5 +1,5 @@
 ---
-title: "Petrol arz görünümünün tanker saldırılarının önüne geçmesiyle dengelendi"
+title: "Petrol Arz Görünümünün Tanker Saldırılarının Önüne Geçmesiyle Dengelendi"
 description: "Orta Doğu'daki saldırılara rağmen sağlam arz beklentisi petrol fiyatlarının dengelenmesini sağladı. Brent petrol varil başına 90 dolara yakın işlem gördü."
 date: 2026-12-10T06:50:23.000Z
 category: "ekonomi"

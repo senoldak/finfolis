@@ -1,5 +1,5 @@
 ---
-title: "Hindistan devlet tahvilleri ABD getirileri ve petrol fiyatlarıyla geriledi"
+title: "Hindistan Devlet Tahvilleri ABD Getirileri ve Petrol Fiyatlarıyla Geriledi"
 description: "Hindistan devlet tahvilleri, ABD Hazine tahvili getirilerindeki yükseliş ve artan petrol fiyatlarının etkisiyle değer kaybetti. İşlem hacimleri ise son dört yılın en düşük seviyesine geriledi."
 date: 2026-12-29T05:06:07.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 7,2843"
   - etiket: "İşlem hacmi"
     deger: "118 milyar rupi"
-tablo: {"baslik":"Bankacılık sistemi likidite açığı","sutunlar":["Dönem","Açık (Trilyon Rupi)"],"satirlar":[["Geçen hafta","3,84"],["Son kayıt","3,17"]]}
+tablo: {"baslik":"Bankacılık Sistemi Likidite Açığı","sutunlar":["Dönem","Açık (Trilyon Rupi)"],"satirlar":[["Geçen hafta","3,84"],["Son kayıt","3,17"]]}
 why_matters: "Hindistan tahvil piyasasındaki bu hareketlilik, ülkenin petrol ithalatına bağımlılığı ve küresel borçlanma maliyetlerindeki artışın yerel piyasalar üzerindeki baskısını yansıtıyor."
 cover: kapak.png
 coverAlt: "Asya · Hindistan devlet tahvilleri ABD getirileri ve petrol fiyatlarıyla geriledi"

@@ -1,5 +1,5 @@
 ---
-title: "Kripto para borsa yatırım fonlarında çıkışlar yaşandı"
+title: "Kripto Para Borsa Yatırım Fonlarında Çıkışlar Yaşandı"
 description: "Spot Bitcoin borsa yatırım fonları 2026 yılında yaklaşık 7 milyar dolar düşüş gösterdi. Fonlardaki toplam net varlıklar 28 Aralık itibarıyla 63,7 milyar dolar seviyesinde bulunuyor."
 date: 2026-12-30T11:01:03.000Z
 category: "kripto"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Piyasa tahminlerinin kapanış tarihi"
-tablo: {"baslik":"Fon performans göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["2026 Net Çıkış","7 milyar dolar"],["Toplam Net Varlık","63,7 milyar dolar"],["Haziran Çıkışı","4,51 milyar dolar"],["Kasım Çıkışı","6,2 milyar dolar"]]}
+tablo: {"baslik":"Fon Performans Göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["2026 Net Çıkış","7 milyar dolar"],["Toplam Net Varlık","63,7 milyar dolar"],["Haziran Çıkışı","4,51 milyar dolar"],["Kasım Çıkışı","6,2 milyar dolar"]]}
 why_matters: "Kripto ETF'lerinin ana akım finans sistemine entegrasyonu, kurumsal yatırımcıların piyasa hareketlerini ve likiditeyi nasıl etkilediğini göstermesi açısından önem taşıyor."
 key_points:
   - "2026 yılında spot Bitcoin fonlarından yaklaşık 7 milyar dolar net çıkış gerçekleşti."

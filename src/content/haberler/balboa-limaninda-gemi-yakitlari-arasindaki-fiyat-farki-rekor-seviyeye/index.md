@@ -1,5 +1,5 @@
 ---
-title: "Balboa limanında gemi yakıtları arasındaki fiyat farkı rekor seviyeye ulaştı"
+title: "Balboa Limanında Gemi Yakıtları Arasındaki Fiyat Farkı Rekor Seviyeye Ulaştı"
 description: "Panama Kanalı'ndaki Balboa limanında, düşük kükürtlü yakıt ile yüksek kükürtlü yakıt arasındaki fiyat farkı 30 Kasım'da ton başına 449 dolara çıktı. Bu seviye, kayıtların tutulmaya başlandığı Kasım 2021'den bu yana görülen en yüksek fark oldu."
 date: 2026-12-23T11:00:53.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "27 Aralık 2026"
   olay: "Panama Kanalı'nda Neopanamax kilitleri için maksimum su çekimi bir fit azaltılarak 49 fite düşürülecek"
-tablo: {"baslik":"Balboa limanı yakıt fiyat değişimleri (Kasım)","sutunlar":["Yakıt Türü","1 Kasım Fiyatı ($)","30 Kasım Fiyatı ($)"],"satirlar":[["Düşük Kükürtlü (VLSFO)","864","1.128"],["Yüksek Kükürtlü (HSFO)","744","679"]]}
-grafik: {"baslik":"Balboa limanında haftalık ortalama fiyat farkı","simge":"sepet","birimEtiket":"dolar/ton","birim":25,"satirlar":[{"etiket":"28 Eylül haftası","metin":"43","deger":43},{"etiket":"23 Kasım haftası","metin":"401","deger":401},{"etiket":"20 Aralık","metin":"240","deger":240}]}
+tablo: {"baslik":"Balboa Limanı Yakıt Fiyat Değişimleri (Kasım)","sutunlar":["Yakıt Türü","1 Kasım Fiyatı ($)","30 Kasım Fiyatı ($)"],"satirlar":[["Düşük Kükürtlü (VLSFO)","864","1.128"],["Yüksek Kükürtlü (HSFO)","744","679"]]}
+grafik: {"baslik":"Balboa Limanında Haftalık Ortalama Fiyat Farkı","simge":"sepet","birimEtiket":"dolar/ton","birim":25,"satirlar":[{"etiket":"28 Eylül haftası","metin":"43","deger":43},{"etiket":"23 Kasım haftası","metin":"401","deger":401},{"etiket":"20 Aralık","metin":"240","deger":240}]}
 why_matters: "Gemi işletmecilerinin operasyonel maliyetlerini etkileyen \"scrubber\" sistemlerinin ekonomik verimliliği, yakıtlar arasındaki bu fiyat farkına bağlı olarak değişmektedir."
 key_points:
   - "30 Kasım'da fiyat farkı ton başına 449 dolara ulaştı."

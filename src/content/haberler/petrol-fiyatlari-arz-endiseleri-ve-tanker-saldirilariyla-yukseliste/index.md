@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları arz endişeleri ve tanker saldırılarıyla yükselişte"
+title: "Petrol Fiyatları Arz Endişeleri ve Tanker Saldırılarıyla Yükselişte"
 description: "Orta Doğu'daki tanker saldırıları ve arzda yaşanan daralma endişeleriyle petrol fiyatları 7 Aralık 2026'da yüzde 1,8 değer kazandı. 7 Aralık 2026 itibarıyla Brent petrolün varil fiyatı 93,29 dolara ulaştı."
 date: 2026-12-07T09:11:40.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Aralık 2026"
   olay: "Tanker çıkışlarının günlük 9 milyon varile ulaşması bekleniyor"
-grafik: {"baslik":"Petrol fiyatları (varil başına)","simge":"lira","birimEtiket":"dolar","birim":5,"satirlar":[{"etiket":"Brent","metin":"93,29","deger":93.29},{"etiket":"Batı Teksas","metin":"84,67","deger":84.67}]}
+grafik: {"baslik":"Petrol Fiyatları (Varil Başına)","simge":"lira","birimEtiket":"dolar","birim":5,"satirlar":[{"etiket":"Brent","metin":"93,29","deger":93.29},{"etiket":"Batı Teksas","metin":"84,67","deger":84.67}]}
 why_matters: "Petrol fiyatlarındaki değişimler, küresel enerji maliyetleri ve tedarik zinciri güvenliği üzerinde doğrudan etkili olduğu için yakından izlenmektedir."
 key_points:
   - "Brent petrol 93,29 dolar seviyesine yükseldi"
@@ -30,7 +30,7 @@ coverAlt: "Brent petrol artışı %1,8"
 coverSitede: false
 ---
 
-### Arz endişeleri ve güvenlik
+### Arz Endişeleri ve Güvenlik
 
 Petrol fiyatları, Orta Doğu'daki tanker saldırıları ve arzın daralacağına dair endişelerin etkisiyle 7 Aralık 2026'da yükseliş gösterdi. Brent petrolün varil fiyatı, 4 Aralık 2026'da yaşanan yüzde 1,4'lük düşüşün ardından 7 Aralık 2026'da yüzde 1,8 artışla 93,29 dolara çıktı. ABD Batı Teksas türü ham petrol de benzer bir seyir izleyerek yüzde 1,8 yükselişle 84,67 dolara ulaştı.
 

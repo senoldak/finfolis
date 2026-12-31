@@ -1,5 +1,5 @@
 ---
-title: "Arjantin'de USDT, resmi kurun üzerinde işlem görüyor"
+title: "Arjantin'de USDT, Resmi Kurun Üzerinde İşlem Görüyor"
 description: "Arjantin'de Tether'in USDT birimi, 1 Aralık 2026 itibarıyla resmi dolar kurunun yaklaşık yüzde 7 ila 8 üzerinde fiyatlanıyor. Ülkedeki yerel platformlarda dijital dolara erişim, farklı kur sistemleri arasındaki fark nedeniyle piyasa değerinin üzerinde gerçekleşiyor."
 date: 2026-12-01T21:26:31.000Z
 category: "kripto"
@@ -14,8 +14,8 @@ rakamlar:
     deger: "1.610 - 1.617"
   - etiket: "MEP Kuru (Kasım 2026)"
     deger: "1.663"
-tablo: {"baslik":"Arjantin'de USDT ve kur karşılaştırması","sutunlar":["Gösterge","Fiyat (ARS)"],"satirlar":[["USDT (1 Aralık)","1.735 - 1.743"],["Resmi Kur (1 Aralık)","1.610 - 1.617"],["USDT (Kasım sonu)","1.760"],["MEP Kuru (Kasım sonu)","1.663"]]}
-grafik: {"baslik":"USDT prim oranları (Aralık 2026)","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Binance","metin":"7,8","deger":7.8},{"etiket":"OKX","metin":"8,1","deger":8.1}]}
+tablo: {"baslik":"Arjantin'de USDT ve Kur Karşılaştırması","sutunlar":["Gösterge","Fiyat (ARS)"],"satirlar":[["USDT (1 Aralık)","1.735 - 1.743"],["Resmi Kur (1 Aralık)","1.610 - 1.617"],["USDT (Kasım sonu)","1.760"],["MEP Kuru (Kasım sonu)","1.663"]]}
+grafik: {"baslik":"USDT Prim Oranları (Aralık 2026)","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Binance","metin":"7,8","deger":7.8},{"etiket":"OKX","metin":"8,1","deger":8.1}]}
 why_matters: "Arjantin'deki bu fiyat farkı, yerel para birimindeki oynaklık ve sermaye kontrolleri ortamında, vatandaşların dolara erişim sağlamak için sabit değerli kripto varlıkları bir alternatif olarak kullandığını gösteriyor."
 key_points:
   - "USDT, 1 Aralık 2026 itibarıyla resmi kurun yüzde 7-8 üzerinde işlem görüyor."

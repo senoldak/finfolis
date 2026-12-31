@@ -1,5 +1,5 @@
 ---
-title: "SpaceX'in yapay zekâ veri merkezi yatırımlarında enerji ve altyapı tartışması"
+title: "SpaceX'in Yapay Zekâ Veri Merkezi Yatırımlarında Enerji ve Altyapı Tartışması"
 description: "SpaceX, yapay zekâ veri merkezleri için 74 milyar dolarlık bir yatırım planlıyor. Teksas ve Arizona'daki yerel yönetimler, bu tesislerin enerji ve altyapı maliyetlerinin nasıl karşılanacağını sorguluyor."
 date: 2026-11-22T11:25:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Starbase ve Cochise County'de veri merkezi projeleri için planlanan oylamalar"
-tablo: {"baslik":"SpaceX veri merkezi projelerinin karşılaştırması","sutunlar":["Özellik","Arizona","Teksas"],"satirlar":[["Yatırım tutarı","50 milyar dolar","24 milyar dolar"],["Arazi büyüklüğü","747 acre","444,45 acre"]]}
+tablo: {"baslik":"SpaceX Veri Merkezi Projelerinin Karşılaştırması","sutunlar":["Özellik","Arizona","Teksas"],"satirlar":[["Yatırım tutarı","50 milyar dolar","24 milyar dolar"],["Arazi büyüklüğü","747 acre","444,45 acre"]]}
 why_matters: "Bu projeler, yapay zekâ altyapısının enerji ve su ihtiyaçlarının yerel şebekeler üzerindeki etkisini test eden önemli bir örnek oluşturuyor."
 key_points:
   - "SpaceX, yapay zekâ tesisleri için 74 milyar dolarlık yatırım planlıyor."

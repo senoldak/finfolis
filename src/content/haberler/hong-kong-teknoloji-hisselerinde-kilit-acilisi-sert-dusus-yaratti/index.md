@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong teknoloji hisselerinde kilit açılışı sert düşüş yarattı"
+title: "Hong Kong Teknoloji Hisselerinde Kilit Açılışı Sert Düşüş Yarattı"
 description: "Erken dönem yatırımcıların hisse satış hakkını elde etmesiyle üç Hong Kong şirketi değer kaybetti. Satış dalgası 30 Aralık 2026'da gerçekleşti."
 date: 2026-12-30T05:49:43.000Z
 category: "piyasalar"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.nBVA1rWpUaCGceLw.RVTIgnBkRNLvoOrCO8FEb6YtX5ojuZsC3Jq60qak4sgHkP8+ySGMWSGVG221mBS4jpByjUYo4hgV/T5nG3mQVEohQLwLn/CFkyiXYlA/j0RyoG4ism88PMP6XmPnJYcvdrLquRPgXARLJSbcJscxSB2b23WJTqjb+HTkVyOpIfeKjEf7fIUZc4XoM6sK5pTGNLJHxAxyo6/36ZjF15Vlo2M="
-tablo: {"baslik":"Hong Kong hisselerinde kilit açılışı düşüşleri","sutunlar":["Şirket","Düşüş Oranı"],"satirlar":[["Beijing 51WORLD","yüzde 56"],["OneRobotics Shenzhen","yüzde 53"],["Shenzhen Xunce","yüzde 42"],["Z.AI","yüzde 16"],["MiniMax","yüzde 8,1"]]}
+tablo: {"baslik":"Hong Kong Hisselerinde Kilit Açılışı Düşüşleri","sutunlar":["Şirket","Düşüş Oranı"],"satirlar":[["Beijing 51WORLD","yüzde 56"],["OneRobotics Shenzhen","yüzde 53"],["Shenzhen Xunce","yüzde 42"],["Z.AI","yüzde 16"],["MiniMax","yüzde 8,1"]]}
 cover: kapak.png
 coverAlt: "Asya · Hong Kong teknoloji hisselerinde kilit açılışı sert düşüş yarattı"
 coverSitede: false

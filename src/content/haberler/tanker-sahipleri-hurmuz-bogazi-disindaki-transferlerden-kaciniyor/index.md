@@ -1,5 +1,5 @@
 ---
-title: "Tanker sahipleri Hürmüz Boğazı dışındaki transferlerden kaçınıyor"
+title: "Tanker Sahipleri Hürmüz Boğazı Dışındaki Transferlerden Kaçınıyor"
 description: "Hürmüz Boğazı dışındaki transfer alanlarına giden en az altı petrol tankerinin denizde beklediği bildirildi. Gemi takip verileri, aralık ayının başında Fujairah açıklarında yaşanan saldırıların ardından gemi sahiplerinin ihtiyatlı davrandığını ortaya koyuyor."
 date: 2026-12-10T14:30:00.000Z
 category: "piyasalar"

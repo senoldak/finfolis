@@ -1,5 +1,5 @@
 ---
-title: "Jim Cramer Warren Buffett ve piyasa gelişmeleri hakkında değerlendirmelerde bulundu"
+title: "Jim Cramer Warren Buffett ve Piyasa Gelişmeleri Hakkında Değerlendirmelerde Bulundu"
 description: "Jim Cramer, 2 Aralık 2026'da yayımlanan açıklamalarında 2 Aralık 2026 tarihinde vefat eden Warren Buffett'ın yatırım mirasını ele aldı. Piyasa hareketlerinde Dow Jones endeksi yaklaşık 350 puan, yani yüzde 0,7 artış kaydetti."
 date: 2026-12-02T16:31:39.000Z
 category: "piyasalar"

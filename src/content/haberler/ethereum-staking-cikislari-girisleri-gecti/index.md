@@ -1,5 +1,5 @@
 ---
-title: "Ethereum staking çıkışları girişleri geçti"
+title: "Ethereum Staking Çıkışları Girişleri Geçti"
 description: "Ethereum staking çıkış kuyruğu, Aralık 2025 tarihinden bu yana ilk kez giriş kuyruğunu geride bıraktı. Bu değişim, ABD spot Ethereum ETF'lerindeki çıkışlar ve fiyatların gerilediği bir dönemde gerçekleşti."
 date: 2026-12-06T01:36:03.000Z
 category: "kripto"

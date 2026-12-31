@@ -1,5 +1,5 @@
 ---
-title: "Anthropic Finans Direktörü Krishna Rao'nun hisse değeri 1 milyar doları aştı"
+title: "Anthropic Finans Direktörü Krishna Rao'nun Hisse Değeri 1 Milyar Doları Aştı"
 description: "Anthropic hisseleri 4 Aralık 2026 tarihinde 121 dolarla rekor seviyeye ulaştı. Bu yükselişle birlikte şirketin finans direktörü Krishna Rao'nun sahip olduğu hisselerin değeri 1 milyar doları geçti."
 date: 2026-12-04T21:27:52.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 8"
   - etiket: "Rao'nun hisse satışı"
     deger: "75 milyon dolar"
-tablo: {"baslik":"Anthropic hisse fiyatı değişimleri","sutunlar":["Dönem","Fiyat (Dolar)"],"satirlar":[["Halka arz fiyatı","83"],["Halka arz günü zirvesi","115,10"],["Düşük seviye","73,85"],["4 Aralık 2026 kapanışı","121"]]}
+tablo: {"baslik":"Anthropic Hisse Fiyatı Değişimleri","sutunlar":["Dönem","Fiyat (Dolar)"],"satirlar":[["Halka arz fiyatı","83"],["Halka arz günü zirvesi","115,10"],["Düşük seviye","73,85"],["4 Aralık 2026 kapanışı","121"]]}
 why_matters: "Hisse fiyatındaki dalgalanmalar, yöneticilerin sahip olduğu hisse değerlerinin piyasa koşullarına göre nasıl değişkenlik gösterdiğini ortaya koymaktadır."
 key_points:
   - "Anthropic hisseleri 4 Aralık 2026'da 121 dolara ulaşarak rekor kırdı."

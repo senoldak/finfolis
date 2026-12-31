@@ -1,5 +1,5 @@
 ---
-title: "EUR/USD paritesi %1,2 düştü, son bir yılın en sert günlük düşüşü"
+title: "EUR/USD Paritesi %1,2 Düştü, Son Bir Yılın En Sert Günlük Düşüşü"
 description: "EUR/USD paritesi, 11 Aralık 2026 günü bir önceki kapanışa göre yüzde 1,2 gerileyerek 1,0762 seviyesinden kapandı."
 date: 2026-12-10T21:00:00.000Z
 category: "doviz"

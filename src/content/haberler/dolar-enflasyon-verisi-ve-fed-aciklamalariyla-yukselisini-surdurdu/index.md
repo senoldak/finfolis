@@ -1,5 +1,5 @@
 ---
-title: "Dolar, enflasyon verisi ve Fed açıklamalarıyla yükselişini sürdürdü"
+title: "Dolar, Enflasyon Verisi ve Fed Açıklamalarıyla Yükselişini Sürdürdü"
 description: "ABD'de açıklanan yüksek enflasyon verileri ve merkez bankası yetkililerinin faiz artışına işaret eden açıklamaları, doların diğer para birimleri karşısında değer kazanmasını sağladı. Piyasalar, aralık ayında faiz artışı beklentilerini güçlendirdi."
 date: 2026-11-11T13:17:36.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.5/IIfV8W2xyesxIf.gdnEQZmF6PRS3aREVDr9iWHO2Wc6CHYbiRQY9IZgYNcqkiKjBnEo5PXzdcgRABuWZxE3gGBvcRy7XaofDReGWbFi3281i+S1H0OqowHaQ2RwNssZ8H5lY36QXva1jgzneL+MYVefmb2v0sIQo4+1JsKA0NRNhZK2UsRk2SqXCx9GEPrlSJx+jCQ2lIflL9zuyjPFSFqYo2CrkLy7NO4tMZVs6jqLRbLOAljrOE11Ba4Ru7fiv5z/KtBOiYh3y3E3cTmVTL2wAjZekUR/tj6UwPYbmWUmM+I3nkyeyOrsQgLyTfSWEgvKf/35Wl/z38HjBBVQsvTtcB/RdwKiAI1FgJAG5x3Z02fsWTX5gd0Bd6ARue2lXOttxfJ3LpXL4H2WH9tK2ebLcNnoJDmva8e4qmRVN2929K0DIZz/kqIqel6S3ZkBlW3KBOp5/H8bTqIMoGMnaS/r0lEnTUTLYUQlhN+d91OrQFJrBqr8NsJKRTFYpHuye4XBc7dLTed2j6aoxkRq765IL1ngKqYwNiPt3y+e+1zifpydLj/o09vxYVm470rxt2g6HiKQQbvPK64/TcT5m5vXVuqcPaRiXbKsA9RsveBHlpvaHYQmF8uyaHxxgOu0BJsslo5+ZBysDU20T1j8e6evZOQxO395ia7I5NKNAKMMnn7cx93ChaLJCZhh79Q+uIrIKGU/5Kykuac6Yf6EbY1YNeN6FRgSfKqtLtYXcjYbj6Ivhjw="
-tablo: {"baslik":"Bazı varlıkların dolar karşısındaki değerleri","sutunlar":["Varlık","Değer (Dolar)"],"satirlar":[["Euro","1,113"],["Sterlin","1,33"],["Bitcoin","73.973,5"],["Ether","2.055,5"]]}
+tablo: {"baslik":"Bazı Varlıkların Dolar Karşısındaki Değerleri","sutunlar":["Varlık","Değer (Dolar)"],"satirlar":[["Euro","1,113"],["Sterlin","1,33"],["Bitcoin","73.973,5"],["Ether","2.055,5"]]}
 why_matters: "ABD'de yüksek seyreden enflasyon ve Fed yetkililerinin faiz artışı sinyalleri, küresel para birimlerinin dolar karşısında değer kaybetmesine ve faiz beklentilerinin yeniden şekillenmesine yol açmaktadır."
 cover: kapak.png
 coverAlt: "Asya · Dolar, enflasyon verisi ve Fed açıklamalarıyla yükselişini sürdürdü"

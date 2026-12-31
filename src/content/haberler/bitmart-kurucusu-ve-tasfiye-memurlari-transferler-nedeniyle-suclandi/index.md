@@ -1,5 +1,5 @@
 ---
-title: "BitMart kurucusu ve tasfiye memurları transferler nedeniyle suçlandı"
+title: "BitMart Kurucusu ve Tasfiye Memurları Transferler Nedeniyle Suçlandı"
 description: "Aralık ayında yaşanan yetkisiz kripto para transferlerinin ardından taraflar birbirini suçladı. Müşteriler ağustos ayından bu yana para çekme işlemlerinin yeniden başlamasını bekliyor."
 date: 2026-12-29T21:25:13.000Z
 category: "kripto"

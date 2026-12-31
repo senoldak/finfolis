@@ -1,5 +1,5 @@
 ---
-title: "Hero MotoCorp kârını yüzde 41 artırdı"
+title: "Hero MotoCorp Kârını Yüzde 41 Artırdı"
 description: "Hindistan merkezli iki tekerlekli araç üreticisi Hero MotoCorp, 30 Eylül 2026 tarihinde sona eren ikinci çeyrekte kârını yüzde 41 oranında artırdı. Şirket, bu dönemde 18,6055 milyar rupi konsolide net kâr elde etti."
 date: 2026-10-30T11:06:25.000Z
 category: "piyasalar"
@@ -14,8 +14,8 @@ rakamlar:
     deger: "yüzde 23"
   - etiket: "Kâr artışı"
     deger: "yüzde 41"
-tablo: {"baslik":"Finansal performans karşılaştırması (milyon rupi)","sutunlar":["Kalem","Q2 FY26","Q2 FY27"],"satirlar":[["Net Kâr","13.209,8","18.605,5"],["Operasyonel Gelir","122.183,9","149.705"],["Toplam Giderler","105.840","132.280"]]}
-grafik: {"baslik":"Hero MotoCorp çeyrek dönem büyüme oranları","simge":"lira","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Net kâr artışı","metin":"41","deger":41},{"etiket":"Gelir artışı","metin":"23","deger":23},{"etiket":"Scooter satış artışı","metin":"47","deger":47},{"etiket":"VIDA satış artışı","metin":"76","deger":76}]}
+tablo: {"baslik":"Finansal Performans Karşılaştırması (Milyon Rupi)","sutunlar":["Kalem","Q2 FY26","Q2 FY27"],"satirlar":[["Net Kâr","13.209,8","18.605,5"],["Operasyonel Gelir","122.183,9","149.705"],["Toplam Giderler","105.840","132.280"]]}
+grafik: {"baslik":"Hero MotoCorp Çeyrek Dönem Büyüme Oranları","simge":"lira","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Net kâr artışı","metin":"41","deger":41},{"etiket":"Gelir artışı","metin":"23","deger":23},{"etiket":"Scooter satış artışı","metin":"47","deger":47},{"etiket":"VIDA satış artışı","metin":"76","deger":76}]}
 why_matters: "Şirketin kârlılığındaki bu artış, iki tekerlekli araç pazarındaki talebin ve elektrikli araç segmentindeki büyümenin finansal sonuçlara yansımasını göstermesi açısından önem taşıyor."
 key_points:
   - "Net kâr yüzde 41 artışla 18,6055 milyar rupiye ulaştı"

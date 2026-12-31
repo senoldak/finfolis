@@ -1,5 +1,5 @@
 ---
-title: "Endonezya borsasında tarihi düşüş ve yabancı sermaye çıkışı riski"
+title: "Endonezya Borsasında Tarihi Düşüş ve Yabancı Sermaye Çıkışı Riski"
 description: "Endonezya hisse senedi piyasası, MSCI'ın olası statü indirimi uyarısının ardından bu yıl yüzde 40'a yakın değer kaybetti. Cuma günkü sert düşüş, piyasalarda milyarlarca dolarlık yabancı sermaye çıkışı endişesini artırdı."
 date: 2026-10-19T15:07:37.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "ABD Temsilciler Meclisi İran savaşını durdurma kararını kabul etti"
+title: "ABD Temsilciler Meclisi İran Savaşını Durdurma Kararını Kabul Etti"
 description: "Meclis oylaması 213 ila 208 oyla kabul edilirken, uluslararası gösterge Brent petrolün varil fiyatı 88,32 dolara geriledi."
 date: 2026-12-11T04:27:19.000Z
 category: "piyasalar"

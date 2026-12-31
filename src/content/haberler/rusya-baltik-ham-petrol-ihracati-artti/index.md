@@ -1,5 +1,5 @@
 ---
-title: "Rusya'nın Baltık ham petrol ihracatı arttı"
+title: "Rusya'nın Baltık Ham Petrol İhracatı Arttı"
 description: "Rusya'nın Baltık limanlarından Urals cinsi ham petrol ihracatı kasım ayında yüzde 7,3 artış kaydetti. Argus verilerine göre bu durum, Ukrayna'nın saldırıları nedeniyle hasar gören rafinerilerin iç piyasadaki rafineri oranlarını sınırlandırmasından kaynaklandı."
 date: 2026-12-10T15:30:00.000Z
 category: "piyasalar"

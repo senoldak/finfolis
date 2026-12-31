@@ -1,5 +1,5 @@
 ---
-title: "Piyasa bülteni · 24 Ekim 2026, kapanış"
+title: "Piyasa Bülteni · 24 Ekim 2026, Kapanış"
 description: "Önceki bültenden bu yana öne çıkan gelişmeler, bölge bölge."
 date: 2026-10-24T15:41:08.539Z
 category: "piyasalar"

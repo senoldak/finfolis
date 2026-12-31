@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin realized fiyatının altına geriledi"
+title: "Bitcoin Realized Fiyatının Altına Geriledi"
 description: "Kripto para birimi Bitcoin, yapay zekâ kaynaklı güvenlik endişelerinin satış baskısını artırmasıyla realized fiyatının altına indi. Bu gelişmeyle birlikte varlık, geçmişteki ayı piyasalarına benzer bir döneme girdi."
 date: 2026-12-03T12:40:39.000Z
 category: "kripto"

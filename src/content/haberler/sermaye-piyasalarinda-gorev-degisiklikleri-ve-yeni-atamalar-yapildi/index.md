@@ -1,5 +1,5 @@
 ---
-title: "Sermaye piyasalarında görev değişiklikleri ve yeni atamalar yapıldı"
+title: "Sermaye Piyasalarında Görev Değişiklikleri ve Yeni Atamalar Yapıldı"
 description: "Resmi Gazete'de yayımlanan kararlara göre Sermaye Piyasası Kurulu Başkanı Mahmut Sütcü görevden alındı ve Kutluhan Taşkın Hazine ve Maliye bakan yardımcılığına atandı. Yatırım fonu krizinin ardından yedi firma tasfiye sürecine girerken, yaklaşık 455.000 bireysel yatırımcı etkilendi."
 date: 2026-10-20T06:06:00.000Z
 category: "ekonomi"

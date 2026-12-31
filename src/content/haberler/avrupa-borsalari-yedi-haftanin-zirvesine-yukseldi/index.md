@@ -1,5 +1,5 @@
 ---
-title: "Avrupa borsaları yedi haftanın zirvesine yükseldi"
+title: "Avrupa Borsaları Yedi Haftanın Zirvesine Yükseldi"
 description: "Avrupa borsaları, jeopolitik gerilimlerin yatışmasıyla yedi haftanın en yüksek seviyesine ulaştı. STOXX 600 endeksi yılbaşından bu yana yüzde 11,7 değer kazandı."
 date: 2026-12-29T11:00:23.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Aralık 2026"
   olay: "ABD Merkez Bankası (Fed) politika toplantısı tutanaklarının açıklanması"
-tablo: {"baslik":"Avrupa borsalarındaki günlük değişimler","sutunlar":["Endeks","Değişim Oranı"],"satirlar":[["STOXX 600","yüzde 0,2"],["FTSE 100","yüzde 0,4"],["DAX","yüzde 0,3"],["FTSE MIB","yüzde 0,3"],["Fransa Borsası","yüzde 0,2"],["İspanya Borsası","yüzde 0,1"]]}
+tablo: {"baslik":"Avrupa Borsalarındaki Günlük Değişimler","sutunlar":["Endeks","Değişim Oranı"],"satirlar":[["STOXX 600","yüzde 0,2"],["FTSE 100","yüzde 0,4"],["DAX","yüzde 0,3"],["FTSE MIB","yüzde 0,3"],["Fransa Borsası","yüzde 0,2"],["İspanya Borsası","yüzde 0,1"]]}
 why_matters: "Piyasalardaki jeopolitik risklerin etkileri ve Fed'in gelecek dönem para politikasına dair beklentiler, yatırımcıların küresel risk iştahını ve varlık fiyatlarını doğrudan etkiliyor."
 key_points:
   - "STOXX 600 endeksi yılbaşından bu yana yüzde 11,7 değer kazandı."

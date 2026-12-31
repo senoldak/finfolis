@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda döviz ve yapay zeka yatırımları öne çıkıyor · 26 Ekim, kapanış"
+title: "Küresel Piyasalarda Döviz ve Yapay Zeka Yatırımları Öne Çıkıyor · 26 Ekim, Kapanış"
 description: "Brezilya seçimlerinin ardından döviz ve hisse senedi piyasaları hareketlenirken, Meta yapay zeka yatırımları için yeni fonlama adımları atıyor. Piyasalar genelinde teknoloji ve altyapı harcamaları artış gösteriyor."
 date: 2026-10-26T21:00:00.000Z
 category: "piyasalar"

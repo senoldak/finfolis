@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arzı ile yapay zekâ sektöründe yeni dönem"
+title: "Anthropic Halka Arzı ile Yapay Zekâ Sektöründe Yeni Dönem"
 description: "Yapay zekâ şirketi Anthropic, Nasdaq borsasında halka arzını gerçekleştirdi. Şirketin piyasa değeri kapanışta 1,27 trilyon dolar seviyesinde gerçekleşti."
 date: 2026-11-20T12:50:05.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 2,25"
   - etiket: "Dow Jones düşüşü"
     deger: "yüzde 2,19"
-tablo: {"baslik":"İlk işlem günü piyasa hareketleri","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["Nasdaq","2,25"],["Dow Jones","2,19"]]}
+tablo: {"baslik":"İlk İşlem Günü Piyasa Hareketleri","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["Nasdaq","2,25"],["Dow Jones","2,19"]]}
 why_matters: "Anthropic'in halka arzı, yapay zekâ girişimlerinin finansal şeffaflık ve sürdürülebilir iş modelleri konusunda kamuoyu denetimine girdiği yeni bir dönemi temsil ediyor."
 cover: kapak.png
 coverAlt: "ABD · Anthropic halka arzı ile yapay zekâ sektöründe yeni dönem"

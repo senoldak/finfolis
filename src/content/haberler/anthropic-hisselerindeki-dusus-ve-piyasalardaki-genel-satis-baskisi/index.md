@@ -1,5 +1,5 @@
 ---
-title: "Anthropic hisselerindeki düşüş ve piyasalardaki genel satış baskısı"
+title: "Anthropic Hisselerindeki Düşüş ve Piyasalardaki Genel Satış Baskısı"
 description: "Yapay zekâ şirketi Anthropic'in halka arzının ardından hisselerinde yaşanan düşüş, sektör genelindeki satış baskısıyla birleşti. Şirketin hisseleri cuma günü yüzde 8,5 değer kaybederek 88,19 dolara geriledi."
 date: 2026-11-21T06:51:04.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Aralık 2026"
   olay: "ABD Merkez Bankası'nın faiz artırım kararı alma ihtimali"
-tablo: {"baslik":"Anthropic hisse fiyatı gelişimi","sutunlar":["Dönem","Fiyat (Dolar)"],"satirlar":[["Halka arz açılış","83"],["Gün içi en yüksek","100"],["Perşembe kapanış","97"],["Cuma kapanış","88,19"]]}
-grafik: {"baslik":"Bazı varlıkların günlük değişim oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Anthropic","metin":"8,5","deger":8.5},{"etiket":"Nasdaq Composite","metin":"5,28","deger":5.28},{"etiket":"Altın","metin":"4,33","deger":4.33},{"etiket":"Gümüş","metin":"8","deger":8}]}
+tablo: {"baslik":"Anthropic Hisse Fiyatı Gelişimi","sutunlar":["Dönem","Fiyat (Dolar)"],"satirlar":[["Halka arz açılış","83"],["Gün içi en yüksek","100"],["Perşembe kapanış","97"],["Cuma kapanış","88,19"]]}
+grafik: {"baslik":"Bazı Varlıkların Günlük Değişim Oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Anthropic","metin":"8,5","deger":8.5},{"etiket":"Nasdaq Composite","metin":"5,28","deger":5.28},{"etiket":"Altın","metin":"4,33","deger":4.33},{"etiket":"Gümüş","metin":"8","deger":8}]}
 why_matters: "Yapay zekâ sektöründeki satış baskısı, piyasalardaki genel risk iştahını azaltarak teknoloji hisselerinden altın ve kripto paralara kadar geniş bir yelpazede değer değişimlerine neden oluyor."
 key_points:
   - "Anthropic hisseleri cuma günü yüzde 8,5 düşüşle 88,19 dolara geriledi."

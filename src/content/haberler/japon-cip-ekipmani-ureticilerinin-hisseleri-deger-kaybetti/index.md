@@ -1,5 +1,5 @@
 ---
-title: "Japon çip ekipmanı üreticilerinin hisseleri değer kaybetti"
+title: "Japon Çip Ekipmanı Üreticilerinin Hisseleri Değer Kaybetti"
 description: "ABD Senatosu'nun gelişmiş yapay zekâ yarı iletkenleri ve ekipmanlarına yönelik yeni ihracat kısıtlamalarını onaylamasının ardından Japon şirketlerinin hisselerinde düşüş görüldü. Tokyo borsasındaki işlemlerde Kokusai Electric hisseleri yüzde 6,6'ya kadar geriledi."
 date: 2026-12-21T02:40:35.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "22 Aralık 2026"
   olay: "ABD Temsilciler Meclisi'nin ihracat kontrol paketini ele alması bekleniyor."
-tablo: {"baslik":"Japon Çip şirketlerinin hisse performansı","sutunlar":["Şirket Adı","En Yüksek Düşüş Oranı"],"satirlar":[["Kokusai Electric Corp.","yüzde 6,6"],["Screen Holdings Co.","yüzde 5"],["Tokyo Electron Ltd.","yüzde 2,1"]]}
+tablo: {"baslik":"Japon Çip Şirketlerinin Hisse Performansı","sutunlar":["Şirket Adı","En Yüksek Düşüş Oranı"],"satirlar":[["Kokusai Electric Corp.","yüzde 6,6"],["Screen Holdings Co.","yüzde 5"],["Tokyo Electron Ltd.","yüzde 2,1"]]}
 why_matters: "ABD'nin yeni ihracat kısıtlamaları, gelirlerinin büyük kısmını Çin'den sağlayan Japon teknoloji şirketlerinin satışlarını ve bakım hizmeti gelirlerini etkileme potansiyeli taşıyor."
 key_points:
   - "Kokusai Electric hisseleri yüzde 6,6 değer kaybetti."

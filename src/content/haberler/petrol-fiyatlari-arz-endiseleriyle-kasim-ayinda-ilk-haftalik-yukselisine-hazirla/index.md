@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları arz endişeleriyle kasım ayında ilk haftalık yükselişine hazırlanıyor"
+title: "Petrol Fiyatları Arz Endişeleriyle Kasım Ayında İlk Haftalık Yükselişine Hazırlanıyor"
 description: "Orta Doğu'daki enerji tesislerine ve tankerlere yönelik saldırılar, petrol arzında kesinti yaşanabileceği endişelerini artırdı. Bu gelişmelerle birlikte petrol fiyatları, kasım ayında ilk kez haftalık bazda değer kazanma yoluna girdi."
 date: 2026-11-27T09:56:46.000Z
 category: "ekonomi"

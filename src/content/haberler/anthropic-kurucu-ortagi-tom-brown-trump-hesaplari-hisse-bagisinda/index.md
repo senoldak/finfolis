@@ -1,5 +1,5 @@
 ---
-title: "Anthropic kurucu ortağı Tom Brown Trump Hesapları'na hisse bağışında bulunuyor"
+title: "Anthropic Kurucu Ortağı Tom Brown Trump Hesapları'na Hisse Bağışında Bulunuyor"
 description: "Anthropic kurucu ortağı Tom Brown, 2022-2026 yılları arasında doğan yaklaşık 20 milyon çocuğa kişisel hisselerini bağışlayacağını açıkladı. Bağışın toplam değerinin 2,3 milyar dolar ile 2,4 milyar dolar arasında olduğu tahmin ediliyor."
 date: 2026-12-11T18:42:03.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Aralık 2026"
   olay: "SpaceX hisselerinin Trump Hesapları'na dağıtımının başlaması hedefleniyor."
-tablo: {"baslik":"Trump Hesapları'na yönelik bağış yapanlar","sutunlar":["Bağışçı","Kurum"],"satirlar":[["Tom Brown","Anthropic"],["Elon Musk","SpaceX"],["Gwynne Shotwell","SpaceX"]]}
+tablo: {"baslik":"Trump Hesapları'na Yönelik Bağış Yapanlar","sutunlar":["Bağışçı","Kurum"],"satirlar":[["Tom Brown","Anthropic"],["Elon Musk","SpaceX"],["Gwynne Shotwell","SpaceX"]]}
 why_matters: "Bu gelişme, vergi avantajlı yatırım hesaplarına yönelik büyük ölçekli kurumsal ve bireysel hisse bağışlarının arttığını ve bu hesapların çocukların finansal birikim süreçlerindeki yerini göstermektedir."
 key_points:
   - "Yaklaşık 20 milyon çocuğa hisse bağışı yapılacak."

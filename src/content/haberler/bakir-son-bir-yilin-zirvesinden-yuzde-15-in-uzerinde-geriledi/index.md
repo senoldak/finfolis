@@ -1,5 +1,5 @@
 ---
-title: "Bakır son bir yılın zirvesinden yüzde 15'in üzerinde geriledi"
+title: "Bakır Son Bir Yılın Zirvesinden Yüzde 15'in Üzerinde Geriledi"
 description: "Bakır, son 12 ayın en yüksek kapanışı olan $6,804 seviyesinin yüzde 17,3 altında; son kapanış $5,625."
 date: 2026-11-18T21:00:00.000Z
 category: "piyasalar"

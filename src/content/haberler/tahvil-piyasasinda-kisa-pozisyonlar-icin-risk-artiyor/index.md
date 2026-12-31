@@ -1,5 +1,5 @@
 ---
-title: "Tahvil piyasasında kısa pozisyonlar için risk artıyor"
+title: "Tahvil Piyasasında Kısa Pozisyonlar İçin Risk Artıyor"
 description: "Tahvil yatırımcıları, yapay zekâ endişeleri ve teknik aksaklıkların güvenli liman arayışını tetiklemesiyle kısa pozisyonlarda sıkışma riskiyle karşı karşıya. Bank of America stratejistleri, faiz oranlarının yükselmesi durumunda bu pozisyonların piyasada 'acı verici ticaret' olarak adlandırılan duruma yol açabileceği uyarısında bulundu."
 date: 2026-11-17T21:01:16.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Fed politika toplantısı"
-tablo: {"baslik":"JPMorgan tahvil yatırımcı anketi değişimi (16 Kasım haftası)","sutunlar":["Pozisyon Türü","Değişim"],"satirlar":[["Doğrudan Uzun","+3 puan"],["Nötr","-3 puan"]]}
+tablo: {"baslik":"JPMorgan Tahvil Yatırımcı Anketi Değişimi (16 Kasım Haftası)","sutunlar":["Pozisyon Türü","Değişim"],"satirlar":[["Doğrudan Uzun","+3 puan"],["Nötr","-3 puan"]]}
 why_matters: "Tahvil piyasasındaki kısa pozisyonların yoğunlaşması ve ardından gelen güvenli liman arayışı, faiz oranlarında ani dalgalanmalara yol açabiliyor."
 key_points:
   - "10 yıllık tahvil getirileri ayın başlarında yüzde 4,81 seviyesine kadar geriledi."

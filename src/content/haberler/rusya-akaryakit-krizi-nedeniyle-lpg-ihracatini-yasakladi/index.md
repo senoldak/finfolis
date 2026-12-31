@@ -1,5 +1,5 @@
 ---
-title: "Rusya, akaryakıt krizi nedeniyle LPG ihracatını yasakladı"
+title: "Rusya, Akaryakıt Krizi Nedeniyle LPG İhracatını Yasakladı"
 description: "Rusya, ülkede derinleşen akaryakıt krizi nedeniyle üretici olmayan firmaların sıvılaştırılmış petrol gazı (LPG) ihracatını durdurma kararı aldı. Yasak, 30 Nisan 2027 tarihine kadar geçerli olacak."
 date: 2026-12-15T13:30:00.000Z
 category: "piyasalar"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "31 Ocak 2027"
   olay: "Benzin ve dizel ihracat yasağının mevcut süresinin dolması"
-tablo: {"baslik":"Rusya'nın akaryakıt ihracat yasakları","sutunlar":["Yakıt Türü","Yasak Bitiş Tarihi"],"satirlar":[["LPG","30 Nisan 2027"],["Benzin ve Dizel","31 Ocak 2027"]]}
+tablo: {"baslik":"Rusya'nın Akaryakıt İhracat Yasakları","sutunlar":["Yakıt Türü","Yasak Bitiş Tarihi"],"satirlar":[["LPG","30 Nisan 2027"],["Benzin ve Dizel","31 Ocak 2027"]]}
 why_matters: "Rusya'nın enerji ihracatındaki kısıtlamalar, küresel yakıt arzı ve fiyatları üzerinde doğrudan etkili olduğu için yakından takip ediliyor."
 key_points:
   - "LPG ihracat yasağı 30 Nisan 2027 tarihine kadar sürecek."

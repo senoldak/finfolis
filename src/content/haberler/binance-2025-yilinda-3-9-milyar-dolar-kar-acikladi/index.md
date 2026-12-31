@@ -1,5 +1,5 @@
 ---
-title: "Binance 2025 yılında 3,9 milyar dolar kâr açıkladı"
+title: "Binance 2025 Yılında 3,9 Milyar Dolar Kâr Açıkladı"
 description: "Yeni Avrupa Birliği raporlama kuralları, şirketin daha önce az sayıda finansal detay yayımlayan mali yapısını ortaya çıkırdı. Dublin merkezli birim 2025 yılı verilerini paylaştı."
 date: 2026-12-22T03:58:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin gerçekleşmiş piyasa değeri yüzde 6,6 geriledi"
+title: "Bitcoin Gerçekleşmiş Piyasa Değeri Yüzde 6,6 Geriledi"
 description: "Bitcoin fiyatı 5 Aralık'taki 40.800 dolarlık dip seviyesinden yüzde 25 yükselse de gerçekleşmiş piyasa değeri son bir ayda yüzde 6,6 düştü. Bu, 2020 yılından bu yana kaydedilen en hızlı gerileme."
 date: 2026-12-29T11:00:20.000Z
 category: "kripto"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "1,55 milyar dolar"
   - etiket: "Bitcoin dip seviyesi"
     deger: "40.800 dolar"
-tablo: {"baslik":"Aralık ayı Bitcoin ETF hareketleri","sutunlar":["Kategori","Tutar"],"satirlar":[["Aylık net çıkış","1,55 milyar dolar"],["Üç günlük toplam giriş","450 milyon dolar"]]}
-grafik: {"baslik":"Bitcoin piyasa verileri","simge":"banka","birimEtiket":"dolar","birim":50,"satirlar":[{"etiket":"Gerçekleşmiş piyasa değeri","metin":"994,7 milyar","deger":994.7},{"etiket":"Aralık ayı net ETF çıkışı","metin":"1,55 milyar","deger":1.55},{"etiket":"Noel dönemi ETF girişi","metin":"450 milyon","deger":450}]}
+tablo: {"baslik":"Aralık Ayı Bitcoin ETF Hareketleri","sutunlar":["Kategori","Tutar"],"satirlar":[["Aylık net çıkış","1,55 milyar dolar"],["Üç günlük toplam giriş","450 milyon dolar"]]}
+grafik: {"baslik":"Bitcoin Piyasa Verileri","simge":"banka","birimEtiket":"dolar","birim":50,"satirlar":[{"etiket":"Gerçekleşmiş piyasa değeri","metin":"994,7 milyar","deger":994.7},{"etiket":"Aralık ayı net ETF çıkışı","metin":"1,55 milyar","deger":1.55},{"etiket":"Noel dönemi ETF girişi","metin":"450 milyon","deger":450}]}
 why_matters: "Bitcoin'in gerçekleşmiş piyasa değerindeki düşüş, yatırımcıların zararına satış yapmaya devam ettiğini ve piyasadaki sermaye çıkışının henüz durmadığını gösterdiği için önem taşıyor."
 key_points:
   - "Gerçekleşmiş piyasa değeri son bir ayda yüzde 6,6 oranında düştü."

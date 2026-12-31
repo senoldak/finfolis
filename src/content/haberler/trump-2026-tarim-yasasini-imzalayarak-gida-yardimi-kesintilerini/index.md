@@ -1,5 +1,5 @@
 ---
-title: "Trump 2026 tarım yasasını imzalayarak gıda yardımı kesintilerini erteleyecek"
+title: "Trump 2026 Tarım Yasasını İmzalayarak Gıda Yardımı Kesintilerini Erteleyecek"
 description: "Başkan Donald Trump, 2026 tarım yasasını 23 Aralık 2026 tarihinde imzalayacak. 10 yıllık dönemde 1,4 trilyon dolara mal olması beklenen yasa, gıda yardımı kesintilerini iki yıl süreyle ertelemeyi hedefliyor."
 date: 2026-12-23T17:54:37.000Z
 category: "piyasalar"

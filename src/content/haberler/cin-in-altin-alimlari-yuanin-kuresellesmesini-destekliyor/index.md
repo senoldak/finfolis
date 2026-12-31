@@ -1,5 +1,5 @@
 ---
-title: "Çin'in altın alımları yuanın küreselleşmesini destekliyor"
+title: "Çin'in Altın Alımları Yuanın Küreselleşmesini Destekliyor"
 description: "Çin'in aylık altın alımları ve Hong Kong'un altın ticaret merkezi olma çalışmaları yuanın küresel kullanımını artırıyor. Çin, yaklaşık iki yıldır her ay altın alımlarını artırıyor."
 date: 2026-10-12T23:00:01.000Z
 category: "piyasalar"

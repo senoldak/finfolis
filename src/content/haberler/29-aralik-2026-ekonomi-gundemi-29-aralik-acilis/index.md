@@ -1,5 +1,5 @@
 ---
-title: "29 Aralık 2026 ekonomi gündemi · 29 Aralık, açılış"
+title: "29 Aralık 2026 Ekonomi Gündemi · 29 Aralık, Açılış"
 description: "Türkiye'de e-ticaret hacmi ve turizm tüketimine ilişkin veriler açıklandı. Ayrıca, Japonya merkezli bir finans grubunun Hindistan'daki bankacılık sektörüne yönelik satın alma planı gündeme geldi."
 date: 2026-12-29T08:13:16.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Aralık 2026"
   olay: "Yes Bank yönetim kurulu toplantısı gerçekleştirilecek."
-tablo: {"baslik":"Turizm sektörü faaliyet payları (2025)","sutunlar":["Hizmet Türü","Pay (Yüzde)"],"satirlar":[["Konaklama","98,3"],["Yolcu Taşımacılığı","76,6"],["Kültürel Hizmetler","47,1"]]}
+tablo: {"baslik":"Turizm Sektörü Faaliyet Payları (2025)","sutunlar":["Hizmet Türü","Pay (Yüzde)"],"satirlar":[["Konaklama","98,3"],["Yolcu Taşımacılığı","76,6"],["Kültürel Hizmetler","47,1"]]}
 why_matters: "Bu veriler, Türkiye'nin turizm ve e-ticaret sektörlerindeki büyüme eğilimlerini ve enerji tüketimindeki yeşil dönüşümü ortaya koymaktadır."
 key_points:
   - "Türkiye'nin e-ticaret hacminin 2026 sonunda 5 trilyon lirayı aşması bekleniyor."

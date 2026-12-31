@@ -1,5 +1,5 @@
 ---
-title: "Plus500 yeni müşteri artışının ardından yıllık beklentilerini yükseltti"
+title: "Plus500 Yeni Müşteri Artışının Ardından Yıllık Beklentilerini Yükseltti"
 description: "İşlem platformu Plus500, üçüncü çeyrekte yeni müşteri sayısının yüzde 27 artmasıyla yıllık satış ve kazanç beklentilerini yukarı yönlü revize etti. Üç aylık dönemde gelirleri 203,2 milyon ABD dolarına ulaştı."
 date: 2026-10-26T08:22:21.000Z
 category: "ekonomi"

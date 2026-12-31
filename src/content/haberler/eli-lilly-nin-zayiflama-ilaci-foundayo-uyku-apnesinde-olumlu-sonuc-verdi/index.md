@@ -1,5 +1,5 @@
 ---
-title: "Eli Lilly'nin zayıflama ilacı Foundayo uyku apnesinde olumlu sonuç verdi"
+title: "Eli Lilly'nin Zayıflama İlacı Foundayo Uyku Apnesinde Olumlu Sonuç Verdi"
 description: "Eli Lilly, Foundayo adlı ağızdan alınan zayıflama ilacının orta ve ağır şiddetteki uyku apnesi tedavisinde etkili olduğunu duyurdu. İlaç üreticisi, 2026 yılı sonuna kadar ABD'de onay başvurusunda bulunmayı planlıyor."
 date: 2026-11-09T16:42:07.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2026 yılı sonu"
   olay: "ABD'de uyku apnesi tedavisi için onay başvurusu"
-tablo: {"baslik":"Foundayo klinik deney sonuçları","sutunlar":["Hasta Grubu","Nefes Kesilmesinde Azalma","Oksijen Yoksunluğunda Azalma"],"satirlar":[["PAP tedavisi almayanlar","Yüzde 44","Yüzde 55,9"],["PAP tedavisi alanlar","Yüzde 27,5","Yüzde 45,8"]]}
+tablo: {"baslik":"Foundayo Klinik Deney Sonuçları","sutunlar":["Hasta Grubu","Nefes Kesilmesinde Azalma","Oksijen Yoksunluğunda Azalma"],"satirlar":[["PAP tedavisi almayanlar","Yüzde 44","Yüzde 55,9"],["PAP tedavisi alanlar","Yüzde 27,5","Yüzde 45,8"]]}
 why_matters: "Foundayo'nun uyku apnesi tedavisinde başarılı olması, dünya genelinde bir milyar insanı etkileyen bu yaygın rahatsızlık için yeni bir ağızdan tedavi seçeneği sunma potansiyeli taşıyor."
 key_points:
   - "712 hastanın katıldığı çalışmada ana hedeflere ulaşıldı."

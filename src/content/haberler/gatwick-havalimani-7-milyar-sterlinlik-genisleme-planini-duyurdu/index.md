@@ -1,5 +1,5 @@
 ---
-title: "Gatwick Havalimanı 7 milyar sterlinlik genişleme planını duyurdu"
+title: "Gatwick Havalimanı 7 Milyar Sterlinlik Genişleme Planını Duyurdu"
 description: "Havalimanı, 2041 yılına kadar yolcu sayısını iki katına çıkarmayı hedefliyor. Proje kapsamında terminallerin genişletilmesi ve mevcut acil durum pistinin rutin kullanıma açılması planlanıyor."
 date: 2026-12-10T15:03:34.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2035"
   olay: "Acil durum pistinin rutin kullanıma açılması"
-tablo: {"baslik":"Gatwick Havalimanı yatırım ve hedefleri","sutunlar":["Kategori","Değer"],"satirlar":[["Toplam yatırım","7 milyar sterlin"],["Pist bütçesi","3,6 milyar sterlin"],["Çevre bütçesi","400 milyon sterlin"],["Hedef yolcu sayısı","80 milyon+"]]}
+tablo: {"baslik":"Gatwick Havalimanı Yatırım ve Hedefleri","sutunlar":["Kategori","Değer"],"satirlar":[["Toplam yatırım","7 milyar sterlin"],["Pist bütçesi","3,6 milyar sterlin"],["Çevre bütçesi","400 milyon sterlin"],["Hedef yolcu sayısı","80 milyon+"]]}
 why_matters: "Havalimanı kapasitesinin artırılması, İngiltere'nin hava yolu bağlantı gücünü ve operasyonel dayanıklılığını etkileyen bir altyapı projesidir."
 key_points:
   - "Toplam yatırım tutarı 7 milyar sterlin olarak açıklandı."

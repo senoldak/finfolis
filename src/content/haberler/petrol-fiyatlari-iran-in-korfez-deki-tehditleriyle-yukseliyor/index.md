@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları İran'ın Körfez'deki tehditleriyle yükseliyor"
+title: "Petrol Fiyatları İran'ın Körfez'deki Tehditleriyle Yükseliyor"
 description: "İran'ın Körfez'deki petrol sevkiyatına yönelik tehditlerini artırmasıyla ham petrol fiyatları yükseliyor. 2 Aralık 2026 itibarıyla Brent petrolün varil fiyatı 95,03 dolar seviyesine ulaştı."
 date: 2026-12-02T06:30:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Rystad Energy, piyasada günlük 5 milyon varillik arz fazlası oluşabileceğini öngörüyor."
-grafik: {"baslik":"Orta Doğu'dan günlük petrol sevkiyatı","simge":"sepet","birimEtiket":"milyon varil","birim":2,"satirlar":[{"etiket":"12 Ekim haftası","metin":"23,29","deger":23.29},{"etiket":"Geçen hafta","metin":"9,00","deger":9}]}
+grafik: {"baslik":"Orta Doğu'dan Günlük Petrol Sevkiyatı","simge":"sepet","birimEtiket":"milyon varil","birim":2,"satirlar":[{"etiket":"12 Ekim haftası","metin":"23,29","deger":23.29},{"etiket":"Geçen hafta","metin":"9,00","deger":9}]}
 why_matters: "Bölgedeki güvenlik riskleri, küresel petrol arzının önemli bir kısmının geçtiği Hürmüz Boğazı'ndaki sevkiyatları doğrudan etkileyerek fiyatlarda yukarı yönlü baskı oluşturuyor."
 key_points:
   - "Brent petrolün varil fiyatı 95,03 dolar seviyesinde."

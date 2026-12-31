@@ -1,5 +1,5 @@
 ---
-title: "Enerji fiyatlarında bu yıl yüzde 32 artış bekleniyor"
+title: "Enerji Fiyatlarında Bu Yıl Yüzde 32 Artış Bekleniyor"
 description: "Dünya Bankası, küresel şoklar ve çatışmalar nedeniyle enerji fiyatlarının bu yıl yüzde 32 artmasının beklendiğini bildirdi. Küresel emtia fiyatlarının ise 2026 yılında yüzde 23 oranında artacağı öngörülüyor."
 date: 2026-10-28T15:48:39.000Z
 category: "ekonomi"

@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "28 Aralık 2026"
   olay: "Equifax'in kredi puanı hatasıyla ilgili ödeme süreci için son başvuru tarihi."
-tablo: {"baslik":"Konut kredisi faiz oranlarındaki değişim","sutunlar":["Dönem","Faiz Oranı"],"satirlar":[["Geçen yıl","yüzde 6,22"],["10 Aralık 2026","yüzde 7,23"]]}
+tablo: {"baslik":"Konut Kredisi Faiz Oranlarındaki Değişim","sutunlar":["Dönem","Faiz Oranı"],"satirlar":[["Geçen yıl","yüzde 6,22"],["10 Aralık 2026","yüzde 7,23"]]}
 why_matters: "Konut piyasasındaki bu yavaşlama, yüksek faiz oranları ve enflasyonun hanehalkı alım gücü üzerindeki etkisini yansıtıyor. Piyasadaki arz-talep dengesizliği, konut sahiplerinin fiyatlandırma stratejilerini etkiliyor."
 key_points:
   - "Mevcut konut satışları yıllık bazda yüzde 14,7 geriledi."

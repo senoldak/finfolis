@@ -1,5 +1,5 @@
 ---
-title: "CBI gelecek yıl hanehalkı harcamalarının yavaşlayacağını bildirdi"
+title: "CBI Gelecek Yıl Hanehalkı Harcamalarının Yavaşlayacağını Bildirdi"
 description: "Confederation of British Industry, artan enerji faturalarının etkisiyle gelecek yıl hanehalkı harcamalarının ve ekonomik büyümenin yavaşlayacağını açıkladı. Yeni tahminlere göre İngiltere ekonomisi bu yıl yüzde 1,6, 2027'de yüzde 1,1 ve 2028'de yüzde 1,4 büyüyecek."
 date: 2026-12-14T00:01:00.000Z
 category: "ekonomi"

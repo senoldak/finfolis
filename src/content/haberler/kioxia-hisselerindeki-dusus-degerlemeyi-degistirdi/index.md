@@ -1,5 +1,5 @@
 ---
-title: "Kioxia hisselerindeki düşüş değerlemeyi değiştirdi"
+title: "Kioxia Hisselerindeki Düşüş Değerlemeyi Değiştirdi"
 description: "Kioxia Holdings hisseleri, yapay zekâ sektörüne yönelik endişelerle bu ay yüzde 40'ın üzerinde değer kaybetti. Şirket, bu düşüşle birlikte ileriye dönük kazanç tahminlerinin 1,7 katı seviyesinden işlem görmeye başladı."
 date: 2026-11-26T23:01:54.000Z
 category: "piyasalar"

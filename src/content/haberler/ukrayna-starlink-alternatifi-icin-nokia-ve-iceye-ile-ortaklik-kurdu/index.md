@@ -1,5 +1,5 @@
 ---
-title: "Ukrayna Starlink alternatifi için Nokia ve ICEYE ile ortaklık kurdu"
+title: "Ukrayna Starlink Alternatifi İçin Nokia ve ICEYE ile Ortaklık Kurdu"
 description: "SpaceX'in Starlink üzerinde hız sınırları getirmesinin ardından Ukrayna, Nokia ve uydu üreticisi ICEYE ile niyet mektubu imzaladı. Ülke yönetimi savunma ve uydu haberleşme kapasitelerini geliştirmek için yeni adımlar atıyor."
 date: 2026-10-23T20:52:23.000Z
 category: "piyasalar"

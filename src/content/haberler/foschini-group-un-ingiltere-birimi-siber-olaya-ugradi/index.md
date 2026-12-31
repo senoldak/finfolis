@@ -1,5 +1,5 @@
 ---
-title: "Foschini Group'un İngiltere birimi siber olaya uğradı"
+title: "Foschini Group'un İngiltere Birimi Siber Olaya Uğradı"
 description: "Güney Afrikalı moda perakendecisi The Foschini Group, İngiltere operasyonlarındaki siber güvenlik olayını araştırdığını açıkladı. Olay, Phase Eight, Hobbs ve Whistles markalarını etkiledi."
 date: 2026-10-13T05:37:38.000Z
 category: "ekonomi"

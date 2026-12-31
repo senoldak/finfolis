@@ -1,5 +1,5 @@
 ---
-title: "Hindistan rupisi kasım ayında son sekiz yılın en iyi aylık performansını kaydetti"
+title: "Hindistan Rupisi Kasım Ayında Son Sekiz Yılın En İyi Aylık Performansını Kaydetti"
 description: "Hindistan rupisi, yabancı yatırımlar ve petrol fiyatlarındaki düşüşün etkisiyle kasım ayında son sekiz yılın en iyi aylık performansını gösterdi. Para birimi dolar karşısında 92,30 seviyesinden kapandı."
 date: 2026-11-30T10:37:37.000Z
 category: "piyasalar"

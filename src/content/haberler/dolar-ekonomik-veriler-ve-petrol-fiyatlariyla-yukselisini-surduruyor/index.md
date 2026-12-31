@@ -1,5 +1,5 @@
 ---
-title: "Dolar, ekonomik veriler ve petrol fiyatlarıyla yükselişini sürdürüyor"
+title: "Dolar, Ekonomik Veriler ve Petrol Fiyatlarıyla Yükselişini Sürdürüyor"
 description: "ABD ekonomisinin istikrarlı seyrine işaret eden veriler ve artan petrol fiyatları, doların değer kazanmasını destekledi. Dolar endeksi, Mart 2025'ten bu yana en yüksek seviyesine ulaştı."
 date: 2026-12-01T20:17:52.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Fed toplantısı"
-tablo: {"baslik":"ABD ekonomik göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["İmalat PMI","55,4"],["İş açıkları","7,739 milyon"]]}
+tablo: {"baslik":"ABD Ekonomik Göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["İmalat PMI","55,4"],["İş açıkları","7,739 milyon"]]}
 why_matters: "ABD ekonomisindeki veriler ve enerji fiyatlarındaki artış, Fed'in faiz politikası beklentilerini şekillendirerek doların küresel piyasalardaki değerini etkiliyor."
 key_points:
   - "Dolar endeksi 104,7 seviyesine çıkarak Mart 2025'ten bu yana en yüksek seviyesine ulaştı."

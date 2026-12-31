@@ -1,5 +1,5 @@
 ---
-title: "Avrupa borsalarında yapay zekâ kaynaklı düşüş haftası"
+title: "Avrupa Borsalarında Yapay Zekâ Kaynaklı Düşüş Haftası"
 description: "Avrupa borsaları, yapay zekâ yatırımlarının sürdürülebilirliğine yönelik endişelerin artmasıyla son bir yılın en kötü haftasını geride bıraktı. STOXX 600 endeksi haftalık bazda yüzde 5,7'den fazla değer kaybetti."
 date: 2026-11-21T05:08:46.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "Yüzde 5,8"
   - etiket: "STOXX 600 Kapanış Puanı"
     deger: "625,65"
-tablo: {"baslik":"Sektörel performans karşılaştırması","sutunlar":["Sektör","Günlük Değişim"],"satirlar":[["Teknoloji","yüzde -5,4"],["Döngüsel Sektörler","yüzde -2,5"]]}
+tablo: {"baslik":"Sektörel Performans Karşılaştırması","sutunlar":["Sektör","Günlük Değişim"],"satirlar":[["Teknoloji","yüzde -5,4"],["Döngüsel Sektörler","yüzde -2,5"]]}
 why_matters: "Yapay zekâ yatırımlarına yönelik güvenin azalması, teknoloji hisselerinden başlayarak döngüsel sektörlere yayılan geniş çaplı bir satış dalgasına ve ekonomik büyüme beklentilerinin yeniden sorgulanmasına yol açıyor."
 key_points:
   - "STOXX 600 endeksi haftalık bazda yüzde 5,7'den fazla değer kaybetti."
@@ -29,11 +29,11 @@ coverSitede: false
 
 Avrupa borsaları, 21 Kasım 2026 tarihinde haftayı sert bir düşüşle kapattı. Cuma günü yüzde 2 değer kaybeden STOXX 600 endeksi, 625,65 puana gerileyerek son altı haftanın en düşük seviyesine indi. Bu düşüşle birlikte endeks, üst üste beşinci işlem gününü de kayıpla tamamladı. Söz konusu performans, endeksin Mart 2025'ten bu yana yaşadığı en sert haftalık düşüş olarak kayıtlara geçti. Piyasalardaki bu satış dalgasının temelinde, yapay zekâ odaklı yatırımların sürdürülebilirliğine dair artan endişeler yer alıyor. Özellikle Anthropic şirketinin halka arzının, teknoloji sektöründeki güveni tazelemekte yetersiz kalması, yatırımcıların bu alandaki pozisyonlarını yeniden gözden geçirmesine neden oldu.
 
-### Teknoloji sektöründe sert satışlar
+### Teknoloji Sektöründe Sert Satışlar
 
 Teknoloji sektörü, yaşanan bu satış dalgasından en çok etkilenen alanlardan biri oldu. Çip üreticisi şirketler olan ASML ve STMicroelectronics'in yüzde 9'dan fazla değer kaybetmesiyle, teknoloji sektörü günlük bazda yüzde 5,4 oranında geriledi. Bu düşüş, Ekim 2025'ten bu yana görülen en sert günlük kayıp olarak belirlendi. Yatırımcıların borçla finanse edilen harcamaları sorgulaması ve ABD'deki siyasi belirsizlikler, sektörün büyüme hızına ilişkin endişeleri artırdı.
 
-### Ekonomik görünüm ve piyasa analizi
+### Ekonomik Görünüm ve Piyasa Analizi
 
 Swissquote Bank kıdemli piyasa analisti İpek Özkardeskaya, teknoloji sektöründeki satışların boyutunun ekonomik görünümü tehdit ettiğini belirtti. Özkardeskaya'ya göre bu durum, teknoloji sektöründeki satışlardan doğrudan faydalanmayan ancak genel ekonomik aktiviteye bağımlı olan döngüsel hisseleri de olumsuz etkiliyor. Nitekim bankacılık, savunma ve lüks tüketim gibi döngüsel sektörler, haftayı yüzde 2,5'in üzerinde kayıplarla kapattı. Morningstar Wealth kıdemli portföy yöneticisi Mark Preskett ise yatırımcıların yapay zekâ ticaretine yönelik bir yeniden değerlendirme içinde olduklarını ve kâr realizasyonuna gittiklerini ifade etti.
 

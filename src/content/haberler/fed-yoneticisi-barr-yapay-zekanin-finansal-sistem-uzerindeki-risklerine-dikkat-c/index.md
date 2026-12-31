@@ -1,5 +1,5 @@
 ---
-title: "Fed yöneticisi Barr yapay zekânın finansal sistem üzerindeki risklerine dikkat çekti"
+title: "Fed Yöneticisi Barr Yapay Zekânın Finansal Sistem Üzerindeki Risklerine Dikkat Çekti"
 description: "Federal Rezerv Yönetim Kurulu Üyesi Michael Barr, yapay zekânın finansal sistemde siber saldırı ve piyasa istikrarsızlığı gibi riskler oluşturabileceği konusunda uyarıda bulundu. Fed'in son raporuna göre, piyasa katılımcılarının yüzde 87'si yapay zekâyı finansal sistem için önemli bir risk olarak görüyor."
 date: 2026-11-16T10:02:42.000Z
 category: "ekonomi"

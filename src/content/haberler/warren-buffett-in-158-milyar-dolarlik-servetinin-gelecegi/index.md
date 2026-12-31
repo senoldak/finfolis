@@ -1,5 +1,5 @@
 ---
-title: "Warren Buffett'ın 158 milyar dolarlık servetinin geleceği"
+title: "Warren Buffett'ın 158 Milyar Dolarlık Servetinin Geleceği"
 description: "Warren Buffett, vefatının ardından 158 milyar dolarlık servetinin çocukları tarafından yönetilen vakıflara devredilmesini öngören bir plan bıraktı. Plan, bu kaynağın 2034 yılına kadar hayır kurumlarına aktarılmasını hedefliyor."
 date: 2026-12-03T12:59:57.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2034"
   olay: "Hisselerin elden çıkarılmasının tamamlanması hedefleniyor"
-tablo: {"baslik":"Buffett'ın çocuklarının yürüttüğü vakıflar","sutunlar":["İsim","Odak Alanı"],"satirlar":[["Howard Buffett","Gıda güvenliği ve çatışma çözümü"],["Susie Buffett","Erken çocukluk eğitimi ve sosyal adalet"],["Peter Buffett","Kadın ve çocuk sağlığı"]]}
+tablo: {"baslik":"Buffett'ın Çocuklarının Yürüttüğü Vakıflar","sutunlar":["İsim","Odak Alanı"],"satirlar":[["Howard Buffett","Gıda güvenliği ve çatışma çözümü"],["Susie Buffett","Erken çocukluk eğitimi ve sosyal adalet"],["Peter Buffett","Kadın ve çocuk sağlığı"]]}
 why_matters: "Warren Buffett'ın servetinin dağıtımı, dünyanın en büyük hayırseverlik süreçlerinden biri olması ve Berkshire Hathaway hisselerinin gelecekteki yönetimi açısından önem taşıyor."
 key_points:
   - "Toplam servet büyüklüğü 158 milyar dolar"

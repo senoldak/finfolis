@@ -1,5 +1,5 @@
 ---
-title: "Trump'ın İran savaşı açıklaması piyasaları etkiliyor"
+title: "Trump'ın İran Savaşı Açıklaması Piyasaları Etkiliyor"
 description: "Amerika Birleşik Devletleri Başkanı Donald Trump, İran savaşının bittiğini söyledi. Açıklama, Orta Doğu'daki jeopolitik gerilimlerin azalacağına dair umutları artırdı."
 date: 2026-11-11T02:21:52.000Z
 category: "piyasalar"

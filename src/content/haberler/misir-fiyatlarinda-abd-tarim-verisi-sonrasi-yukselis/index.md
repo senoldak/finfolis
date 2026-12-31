@@ -1,5 +1,5 @@
 ---
-title: "Mısır fiyatlarında ABD tarım verisi sonrası yükseliş"
+title: "Mısır Fiyatlarında ABD Tarım Verisi Sonrası Yükseliş"
 description: "ABD Tarım Bakanlığı'nın mısır üretimi ve verimine dair beklentilerin üzerinde kesintiye gitmesi, piyasalarda hareketliliğe yol açtı. Mısır vadeli işlemleri, raporun ardından yüzde 3,7'ye varan oranda değer kazandı."
 date: 2026-11-10T19:31:25.000Z
 category: "piyasalar"

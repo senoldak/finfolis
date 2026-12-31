@@ -1,5 +1,5 @@
 ---
-title: "Trump'tan Rusya'dan dizel ithalatı kararına savunma"
+title: "Trump'tan Rusya'dan Dizel İthalatı Kararına Savunma"
 description: "Amerika Birleşik Devletleri Başkanı Donald Trump, Rusya'dan dizel yakıtı ihracatındaki kısıtlamaların geçici olarak hafifletilmesi kararını savundu. Karar her iki partiden de eleştiri alırken Trump doğru seçimi yaptığını belirtti."
 date: 2026-10-12T15:55:38.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Varlıklı kesimin uyguladığı al, borçlan, öl stratejisi"
+title: "Varlıklı Kesimin Uyguladığı Al, Borçlan, Öl Stratejisi"
 description: "Çok varlıklı kişiler, varlıklarını satıp vergi ödemek yerine bu varlıkları teminat göstererek kredi kullanmayı tercih ediyor. Bu yöntemle, varlıklar mirasçılara devredilene kadar vergi yükümlülüğü ertelenmiş oluyor."
 date: 2026-12-05T11:38:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 40"
   - etiket: "Konut kredisi faizi"
     deger: "yüzde 5,25"
-tablo: {"baslik":"Varlıklı kişilerin kredi kullanımı örnekleri","sutunlar":["İsim","İşlem","Tutar"],"satirlar":[["Paris Hilton","Konut Kredisi","43,75 milyon dolar"],["Elon Musk","Konut Kredisi","61 milyon dolar"],["Larry Ellison","Hisse Teminatı","413 milyon hisse"]]}
+tablo: {"baslik":"Varlıklı Kişilerin Kredi Kullanımı Örnekleri","sutunlar":["İsim","İşlem","Tutar"],"satirlar":[["Paris Hilton","Konut Kredisi","43,75 milyon dolar"],["Elon Musk","Konut Kredisi","61 milyon dolar"],["Larry Ellison","Hisse Teminatı","413 milyon hisse"]]}
 why_matters: "Bu strateji, varlıklı kesimin vergi yükümlülüklerini nasıl yönettiğini ve varlıklarını satmadan nakit akışı sağladığını gösteren önemli bir finansal yöntemdir."
 cover: kapak.png
 coverAlt: "ABD · Varlıklı kesimin uyguladığı al, borçlan, öl stratejisi"

@@ -1,5 +1,5 @@
 ---
-title: "Tata Teleservices hisseleri eylül çeyreği sonuçlarının ardından geriledi"
+title: "Tata Teleservices Hisseleri Eylül Çeyreği Sonuçlarının Ardından Geriledi"
 description: "Tata Teleservices hisseleri, eylül çeyreği sonuçlarının ardından sabah seansında yüzde 11 oranında geriledi. Şirket, eylül çeyreğinde 592 milyon rupi zarar bildirdi."
 date: 2026-10-23T04:40:46.000Z
 category: "piyasalar"

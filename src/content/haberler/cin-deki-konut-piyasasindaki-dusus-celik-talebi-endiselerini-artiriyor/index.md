@@ -1,5 +1,5 @@
 ---
-title: "Çin'deki konut piyasasındaki düşüş çelik talebi endişelerini artırıyor"
+title: "Çin'deki Konut Piyasasındaki Düşüş Çelik Talebi Endişelerini Artırıyor"
 description: "Çin'de kasım ayında konut satışlarındaki düşüş, inşaat çeliği talebine yönelik zayıflama beklentilerini güçlendirdi. Kasım ayında 100 büyük geliştiricinin yeni konut satışları yıllık yüzde 7 geriledi."
 date: 2026-12-07T11:00:35.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Altı şirket 2026 yılında özel temettü ödemesi yapacağını duyurdu"
+title: "Altı Şirket 2026 Yılında Özel Temettü Ödemesi Yapacağını Duyurdu"
 description: "TCS, 3M India ve Nestle India gibi şirketlerin de aralarında bulunduğu altı firma, 2026 yılı içerisinde hissedarlarına tek seferlik özel nakit ödemeleri gerçekleştirdi. Bu ödemeler arasında en yüksek tutarı hisse başına 346 rupi ile 3M India sağladı."
 date: 2026-12-18T14:16:27.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "46 Rupi"
   - etiket: "Indo Borax Temettü"
     deger: "30 Rupi"
-tablo: {"baslik":"2026 yılı özel Temettü ödemeleri","sutunlar":["Şirket","Hisse Başına Ödeme (Rupi)"],"satirlar":[["3M India","346"],["ABB India","90"],["Uni Abex","60"],["TCS","46"],["Indo Borax","30"],["Nestle India","2"]]}
+tablo: {"baslik":"2026 Yılı Özel Temettü Ödemeleri","sutunlar":["Şirket","Hisse Başına Ödeme (Rupi)"],"satirlar":[["3M India","346"],["ABB India","90"],["Uni Abex","60"],["TCS","46"],["Indo Borax","30"],["Nestle India","2"]]}
 why_matters: "Özel temettü ödemeleri, şirketlerin olağan kâr payı dağıtım takviminin dışında, genellikle nakit fazlası veya özel durumlar neticesinde hissedarlara yapılan ek bir ödeme olarak finansal stratejilerde yer almaktadır."
 key_points:
   - "2026 yılında altı şirket hissedarlarına özel temettü ödemesi yapacağını duyurdu."
@@ -29,10 +29,10 @@ coverSitede: false
 
 2026 yılında şirketler, hissedarlarına yönelik kâr payı dağıtımlarında düzenli ödemelerin yanı sıra tek seferlik özel temettü uygulamasına gitti. Tata Consultancy Services (TCS), 3M India, Indo Borax & Chemicals, Nestle India, ABB India ve Uni Abex Alloy Products olmak üzere altı şirket, yıl boyunca hissedarlarına özel temettü ödemesi yapacağını duyurdu.
 
-### Özel temettü nedir?
+### Özel Temettü Nedir?
 Şirketlerin düzenli kâr payı dağıtımları, genellikle farklı çeyrek dönemlerde tekrarlanır. Özel temettü ise bu düzenli ödemelerden farklı olarak, tek seferlik ve tekrarlanmayan bir nakit dağıtımını ifade eder. Bu ödemeler, standart üç aylık veya yıllık temettü miktarlarından daha yüksek olma eğilimi gösterir ve genellikle şirketin nakit akış durumuna bağlı olarak yılın farklı zamanlarında açıklanır.
 
-### Ödemelerde öne çıkanlar
+### Ödemelerde Öne Çıkanlar
 2026'da yapılan özel temettü ödemeleri arasında en yüksek tutarı, hisse başına 346 rupi ile 3M India ödedi. Şirket, ödemeyi Mayıs 2026'da duyurdu ve 17 Temmuz 2026'yı kayıt tarihi olarak belirledi. Diğer şirketlerin ödemeleri incelendiğinde; ABB India hisse başına 90 rupi, Uni Abex Alloy Products 60 rupi, TCS 46 rupi, Indo Borax & Chemicals 30 rupi ve Nestle India ise 2 rupi özel temettü dağıttı.
 
 ### Piyasa Hareketleri

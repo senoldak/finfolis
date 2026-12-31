@@ -1,5 +1,5 @@
 ---
-title: "Melrose Industries için 8,8 milyar sterlinlik satın alma teklifi"
+title: "Melrose Industries İçin 8,8 Milyar Sterlinlik Satın Alma Teklifi"
 description: "İngiltere merkezli havacılık ve savunma şirketi Melrose Industries, iki Amerikan özel sermaye şirketinden 8,8 milyar sterlin değerinde bir satın alma teklifi aldı. 9 Aralık 2026'da gelen bu haberin ardından şirketin hisseleri yüzde 22 yükseldi."
 date: 2026-12-09T11:16:14.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "705,4 peni"
   - etiket: "Prim oranı"
     deger: "yüzde 31,3"
-tablo: {"baslik":"Satın alma teklifinin detayları","sutunlar":["Kalem","Değer"],"satirlar":[["Hisse başına teklif","705,4 peni"],["Salı kapanış fiyatı","537,4 peni"],["Prim oranı","yüzde 31,3"]]}
-grafik: {"baslik":"Melrose hisse fiyatı değişimi","simge":"lira","birimEtiket":"peni","birim":50,"satirlar":[{"etiket":"8 Aralık Kapanış","metin":"537,4","deger":537.4},{"etiket":"Teklif Sonrası","metin":"656","deger":656}]}
+tablo: {"baslik":"Satın Alma Teklifinin Detayları","sutunlar":["Kalem","Değer"],"satirlar":[["Hisse başına teklif","705,4 peni"],["Salı kapanış fiyatı","537,4 peni"],["Prim oranı","yüzde 31,3"]]}
+grafik: {"baslik":"Melrose Hisse Fiyatı Değişimi","simge":"lira","birimEtiket":"peni","birim":50,"satirlar":[{"etiket":"8 Aralık Kapanış","metin":"537,4","deger":537.4},{"etiket":"Teklif Sonrası","metin":"656","deger":656}]}
 why_matters: "Londra borsasında işlem gören şirketlerin özel sermaye grupları tarafından satın alınması, 2026 yılı boyunca piyasada görülen bir gelişme olarak öne çıkıyor."
 key_points:
   - "8,8 milyar sterlinlik satın alma teklifi"

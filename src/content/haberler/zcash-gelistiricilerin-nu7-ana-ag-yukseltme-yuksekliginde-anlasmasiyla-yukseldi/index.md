@@ -1,5 +1,5 @@
 ---
-title: "Zcash geliştiricilerin NU7 ana ağ yükseltme yüksekliğinde anlaşmasıyla yükseldi"
+title: "Zcash Geliştiricilerin NU7 Ana Ağ Yükseltme Yüksekliğinde Anlaşmasıyla Yükseldi"
 description: "Zcash geliştiricilerin NU7 ana ağ yükseltme yüksekliğinde anlaşmasının ardından yaklaşık yüzde 12 değer kazandı. Token Çarşamba günü yapılan son incelemelerde 1.270 dolar civarında işlem gördü."
 date: 2026-10-21T10:15:00.000Z
 category: "kripto"

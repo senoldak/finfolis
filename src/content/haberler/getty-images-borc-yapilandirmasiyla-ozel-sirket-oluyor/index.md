@@ -1,5 +1,5 @@
 ---
-title: "Getty Images borç yapılandırmasıyla özel şirket oluyor"
+title: "Getty Images Borç Yapılandırmasıyla Özel Şirket Oluyor"
 description: "Görsel arşiv şirketi Getty Images, borç yapılandırması ve planlı iflas süreciyle borsa dışına çıkma kararı aldı. Şirket, bu süreçte operasyonların normal şekilde devam edeceğini açıkladı."
 date: 2026-10-14T11:40:00.000Z
 category: "ekonomi"

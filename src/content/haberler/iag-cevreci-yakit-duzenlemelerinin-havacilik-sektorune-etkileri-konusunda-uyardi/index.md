@@ -1,5 +1,5 @@
 ---
-title: "IAG, çevreci yakıt düzenlemelerinin havacılık sektörüne etkileri konusunda uyardı"
+title: "IAG, Çevreci Yakıt Düzenlemelerinin Havacılık Sektörüne Etkileri Konusunda Uyardı"
 description: "British Airways'in çatı şirketi IAG'nin üst yöneticisi Luis Gallego, planlanan çevreci yakıt düzenlemelerinin sektör maliyetlerini artırabileceğini belirtti. Gallego, bu düzenlemelerin Avrupa havacılığını olumsuz etkileyebileceği uyarısında bulundu."
 date: 2026-11-09T11:43:54.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 16"
   - etiket: "Vergi öncesi kâr"
     deger: "3 milyar avro"
-tablo: {"baslik":"Sürdürülebilir havacılık yakıtı (SAF) kullanım oranları","sutunlar":["Dönem","Hedef Oran"],"satirlar":[["Mevcut","yüzde 3,7"],["On yılın sonu","yüzde 10"]]}
-grafik: {"baslik":"Sürdürülebilir havacılık yakıtı (SAF) kullanım hedefi","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Mevcut","metin":"3,7","deger":3.7},{"etiket":"On yılın sonu","metin":"10","deger":10}]}
+tablo: {"baslik":"Sürdürülebilir Havacılık Yakıtı (SAF) Kullanım Oranları","sutunlar":["Dönem","Hedef Oran"],"satirlar":[["Mevcut","yüzde 3,7"],["On yılın sonu","yüzde 10"]]}
+grafik: {"baslik":"Sürdürülebilir Havacılık Yakıtı (SAF) Kullanım Hedefi","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Mevcut","metin":"3,7","deger":3.7},{"etiket":"On yılın sonu","metin":"10","deger":10}]}
 why_matters: "Havacılık sektöründeki çevreci yakıt zorunlulukları ve artan enerji maliyetleri, havayolu şirketlerinin operasyonel giderlerini etkileyerek şirket kârlılığı üzerinde baskı oluşturuyor."
 key_points:
   - "Sürdürülebilir havacılık yakıtı kullanım oranının on yılın sonunda yüzde 10'a çıkması hedefleniyor."

@@ -1,5 +1,5 @@
 ---
-title: "Mitsui Chemicals, çip malzemeleri üreticisi JSR'yi 11,61 milyar dolara satın alıyor"
+title: "Mitsui Chemicals, Çip Malzemeleri Üreticisi JSR'yi 11,61 Milyar Dolara Satın Alıyor"
 description: "Mitsui Chemicals, çip üretiminde kullanılan malzemelerin üreticisi JSR'yi 11,61 milyar dolar karşılığında satın almak üzere anlaşmaya vardı. Japonya kimya sektöründeki en büyük işlem olarak öne çıkan bu satın almanın, çip tedarik zincirini etkilemesi bekleniyor."
 date: 2026-11-09T02:11:02.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Kasım 2026"
   olay: "Mitsui Chemicals'ın JSR'yi satın alma anlaşmasını duyurması"
-tablo: {"baslik":"Japonya kimya sektöründeki büyük satın almalar","sutunlar":["İşlem","Yıl","Tutar (milyar dolar)"],"satirlar":[["Mitsui Chemicals-JSR","2026","11,61"],["Showa Denki-Hitachi Chemical","2020","4,55"]]}
+tablo: {"baslik":"Japonya Kimya Sektöründeki Büyük Satın Almalar","sutunlar":["İşlem","Yıl","Tutar (milyar dolar)"],"satirlar":[["Mitsui Chemicals-JSR","2026","11,61"],["Showa Denki-Hitachi Chemical","2020","4,55"]]}
 why_matters: "Bu satın alma, Japonya'nın çip tedarik zincirini yeniden şekillendirme ve çip endüstrisindeki rekabet gücünü artırma hedefleriyle ilişkilendiriliyor."
 key_points:
   - "11,61 milyar dolarlık işlem, Japonya kimya sektörünün en büyük satın alması oldu."

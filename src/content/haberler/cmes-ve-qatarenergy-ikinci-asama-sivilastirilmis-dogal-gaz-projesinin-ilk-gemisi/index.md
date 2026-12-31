@@ -1,5 +1,5 @@
 ---
-title: "Cmes ve qatarenergy ikinci aşama sıvılaştırılmış doğal gaz projesinin ilk gemisine adını verdi"
+title: "Cmes ve Qatarenergy İkinci Aşama Sıvılaştırılmış Doğal Gaz Projesinin İlk Gemisine Adını Verdi"
 description: "Çinli gemi sahibi Cmes ile QatarEnergy iş birliğindeki ilk sıvılaştırılmış doğal gaz gemisi Güney Kore'de düzenlenen törenle adlandırıldı. LEKHRAIB adı verilen gemi, Samsung Heavy Industries tarafından inşa edilen altı gemiden ilki olma özelliğini taşıyor."
 date: 2026-11-02T11:00:45.000Z
 category: "piyasalar"

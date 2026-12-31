@@ -1,5 +1,5 @@
 ---
-title: "Terra Quantum 3,5 milyar dolarlık halka arzını 2027 yılına erteledi"
+title: "Terra Quantum 3,5 Milyar Dolarlık Halka Arzını 2027 Yılına Erteledi"
 description: "İsviçre merkezli kuantum teknolojisi şirketi Terra Quantum, 3,5 milyar dolarlık halka arz planını 2027 yılının ilk çeyreğine öteledi. Şirket, bu kararın arkasında hisse yapısındaki düzenlemelerin ve ABD'deki siber güvenlik talebinin etkili olduğunu belirtti."
 date: 2026-12-15T14:56:53.000Z
 category: "ekonomi"

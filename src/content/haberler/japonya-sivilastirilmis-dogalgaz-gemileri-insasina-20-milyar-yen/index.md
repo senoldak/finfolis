@@ -1,5 +1,5 @@
 ---
-title: "Japonya sıvılaştırılmış doğalgaz gemileri inşasına 20 milyar yen ayıracak"
+title: "Japonya Sıvılaştırılmış Doğalgaz Gemileri İnşasına 20 Milyar Yen Ayıracak"
 description: "Hükümet, özel sektör yatırımlarını desteklemek amacıyla 2027 mali yılında yaklaşık 20 milyar yenlik bütçe tahsis edecek. Bu adım, ekonomik güvenlik için gerekli LNG gemilerinin yurtiçinde yeniden inşa edilmesini hedefliyor."
 date: 2026-12-28T22:00:51.000Z
 category: "piyasalar"

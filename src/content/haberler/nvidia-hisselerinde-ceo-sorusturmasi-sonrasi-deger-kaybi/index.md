@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hisselerinde CEO soruşturması sonrası değer kaybı"
+title: "Nvidia Hisselerinde CEO Soruşturması Sonrası Değer Kaybı"
 description: "Nvidia hisseleri, CEO Jensen Huang hakkındaki iddiaların ardından yüzde 6'nın üzerinde değer kaybetti. Jim Cramer, şirketin teknolojik varlığının önemini koruduğunu belirtti."
 date: 2026-11-09T17:09:44.000Z
 category: "piyasalar"

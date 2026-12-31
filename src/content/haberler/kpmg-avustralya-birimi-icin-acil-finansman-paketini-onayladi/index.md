@@ -1,5 +1,5 @@
 ---
-title: "KPMG, Avustralya birimi için acil finansman paketini onayladı"
+title: "KPMG, Avustralya Birimi İçin Acil Finansman Paketini Onayladı"
 description: "Denetim skandalı nedeniyle müşteri kaybı yaşayan ve istikrarı sarsılan Avustralya koluna, ortakların ayrılmasını önlemek amacıyla kredi desteği sağlandı."
 date: 2026-12-26T14:46:00.000Z
 category: "ekonomi"

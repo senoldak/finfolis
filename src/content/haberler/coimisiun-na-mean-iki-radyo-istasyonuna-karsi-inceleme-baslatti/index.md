@@ -1,5 +1,5 @@
 ---
-title: "Coimisiún na Meán iki radyo istasyonuna karşı inceleme başlattı"
+title: "Coimisiún Na Meán İki Radyo İstasyonuna Karşı İnceleme Başlattı"
 description: "Medya denetçisi Coimisiún na Meán, South East Radio ve Tipp FM hakkında resmi yayın incelemeleri başlattı. İncelemeler sonucunda kuralların ihlal edilmesi durumunda ciro üzerinden yüzde 10'a varan veya 20 milyon euro para cezası uygulanabileceği belirtildi."
 date: 2026-11-09T14:20:34.000Z
 category: "ekonomi"

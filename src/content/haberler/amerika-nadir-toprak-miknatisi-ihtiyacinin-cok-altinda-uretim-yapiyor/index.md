@@ -1,5 +1,5 @@
 ---
-title: "Amerika nadir toprak mıknatısı ihtiyacının çok altında üretim yapıyor"
+title: "Amerika Nadir Toprak Mıknatısı İhtiyacının Çok Altında Üretim Yapıyor"
 description: "Amerika yılda yaklaşık 48.000 ton nadir toprak mıknatısına ihtiyaç duyarken, yerli kaynaklar yalnızca 300 ton üretebiliyor. Çin ise dünya arzının yüzde 90'ından fazlasını karşılıyor."
 date: 2026-10-19T01:00:00.000Z
 category: "piyasalar"

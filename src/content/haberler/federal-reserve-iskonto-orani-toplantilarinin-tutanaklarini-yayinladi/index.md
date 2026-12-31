@@ -1,5 +1,5 @@
 ---
-title: "Federal Reserve iskonto oranı toplantılarının tutanaklarını yayınladı"
+title: "Federal Reserve İskonto Oranı Toplantılarının Tutanaklarını Yayınladı"
 description: "Federal Reserve Board, iskonto oranı toplantılarının tutanaklarını kamuoyuyla paylaştı. Tutanaklar 17 Ağustos, 9 Eylül ve 16 Eylül 2026 tarihlerindeki toplantıları kapsıyor."
 date: 2026-10-13T18:00:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Brookfield şirketinden İngiltere'de 27 milyar dolarlık yapay zeka veri merkezi planı"
+title: "Brookfield Şirketinden İngiltere'de 27 Milyar Dolarlık Yapay Zeka Veri Merkezi Planı"
 description: "Brookfield, İngiltere'deki bir santral sahasında 27 milyar doları aşabilecek bir yapay zeka veri merkezi inşa etmeyi planlıyor. Proje açıklamasının ardından Drax Group hisseleri salı günü sabah saatlerinde yüzde 8'den fazla yükseldi."
 date: 2026-11-03T09:30:35.000Z
 category: "piyasalar"

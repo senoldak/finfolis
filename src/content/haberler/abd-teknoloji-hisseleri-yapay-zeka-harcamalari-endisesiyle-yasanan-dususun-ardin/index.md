@@ -1,5 +1,5 @@
 ---
-title: "ABD teknoloji hisseleri yapay zeka harcamaları endişesiyle yaşanan düşüşün ardından toparlandı"
+title: "ABD Teknoloji Hisseleri Yapay Zeka Harcamaları Endişesiyle Yaşanan Düşüşün Ardından Toparlandı"
 description: "ABD borsalarında teknoloji hisseleri, yapay zeka harcamalarına yönelik endişelerin yarattığı satış baskısının ardından salı günü toparlanma eğilimi gösterdi. S&P 500 endeksi günü yüzde 0,37 artışla kapattı."
 date: 2026-11-03T22:18:45.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.rSxYuWdvhcx58Qt9.bIobqlUqSQXlEzoH+DxDI5xke+h+VzBLHeF6PM9owdv1wIwbHFc3/qM07mPDkzgJuG9O21AMbgDYQg+JOPHVmvyQq/v+GKTomtVksJJOWUbt6reTo14plpr35/50zwvqBSiOvoz+ABpf2ujGQ9Tzn5duHCVeeiD3/6C6j2szPsOjPxcTxpwmTAw="
-tablo: {"baslik":"ABD borsa endekslerinin yılbaşından bu yana değişim oranları","sutunlar":["Endeks","Yıllık Değişim (Yüzde)"],"satirlar":[["S&P 500","10"],["Nasdaq","9"],["Dow Jones","7"]]}
+tablo: {"baslik":"ABD Borsa Endekslerinin Yılbaşından Bu Yana Değişim Oranları","sutunlar":["Endeks","Yıllık Değişim (Yüzde)"],"satirlar":[["S&P 500","10"],["Nasdaq","9"],["Dow Jones","7"]]}
 why_matters: "ABD borsalarındaki bu hareketlilik, yapay zeka sektörüne yönelik yatırımcı iştahının ve teknoloji şirketlerinin maliyet baskılarının piyasa genelindeki ağırlığını yansıtması açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Avrupa · ABD teknoloji hisseleri yapay zeka harcamaları endişesiyle yaşanan düşüşün ardından toparlandı"

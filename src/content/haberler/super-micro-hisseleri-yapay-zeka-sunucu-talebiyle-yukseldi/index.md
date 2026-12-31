@@ -1,5 +1,5 @@
 ---
-title: "Super Micro hisseleri yapay zeka sunucu talebiyle yükseldi"
+title: "Super Micro Hisseleri Yapay Zeka Sunucu Talebiyle Yükseldi"
 description: "Super Micro Computer, yapay zeka veri merkezi talebinin etkisiyle birinci çeyrek gelir ve kâr marjı beklentilerinin Wall Street tahminlerinin üzerine çıktığını açıkladı. Bu gelişmenin ardından şirketin hisseleri mesai sonrası işlemlerde yüzde 11,3 oranında değer kazandı."
 date: 2026-10-21T01:13:41.000Z
 category: "piyasalar"

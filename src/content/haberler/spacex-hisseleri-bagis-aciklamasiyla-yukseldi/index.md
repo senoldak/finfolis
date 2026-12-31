@@ -1,5 +1,5 @@
 ---
-title: "SpaceX hisseleri bağış açıklamasıyla yükseldi"
+title: "SpaceX Hisseleri Bağış Açıklamasıyla Yükseldi"
 description: "SpaceX hisseleri, üst yönetici Elon Musk'ın her yıl Amerika'daki çocuklara SpaceX hissesi bağışlayacağını duyurmasının ardından alternatif işlem platformunda yükseliş kaydetti. Şirket hisseleri, piyasa saatleri dışında işlem gördü."
 date: 2026-11-27T04:20:55.000Z
 category: "piyasalar"

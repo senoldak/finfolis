@@ -1,5 +1,5 @@
 ---
-title: "Coinbase, ABD'de hisse senedi sürekli vadeli işlemlerini başlattı"
+title: "Coinbase, ABD'de Hisse Senedi Sürekli Vadeli İşlemlerini Başlattı"
 description: "Coinbase, 55 farklı hisse senedi ve borsa yatırım fonu için sürekli vadeli işlem sözleşmelerini kullanıma sundu. Haftanın beş günü, 24 saat işlem imkânı sağlayan bu yeni ürünler 15 Aralık 2026 tarihinde işleme açıldı."
 date: 2026-12-15T20:25:57.000Z
 category: "piyasalar"

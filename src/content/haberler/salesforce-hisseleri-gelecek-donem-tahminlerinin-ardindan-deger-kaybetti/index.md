@@ -1,5 +1,5 @@
 ---
-title: "Salesforce hisseleri, gelecek dönem tahminlerinin ardından değer kaybetti"
+title: "Salesforce Hisseleri, Gelecek Dönem Tahminlerinin Ardından Değer Kaybetti"
 description: "Bulut yazılım şirketi Salesforce, üçüncü çeyrekte beklentilerin üzerinde finansal sonuçlar açıklamasına rağmen, gelecek döneme dair tahminlerinin piyasa öngörülerinin altında kalmasıyla hisselerinde düşüş yaşadı. Şirket, yapay zekâ alanında yeni bir eklenti tanıttı."
 date: 2026-12-02T21:12:07.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2 Aralık 2026"
   olay: "Yöneticilerin sonuçları analistlerle görüşeceği konferans görüşmesi."
-tablo: {"baslik":"Üçüncü çeyrek finansal sonuçları ve beklentiler","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["Hisse başına kazanç","4,14 dolar","3,44 dolar"],["Gelir","11,63 milyar dolar","11,47 milyar dolar"]]}
+tablo: {"baslik":"Üçüncü Çeyrek Finansal Sonuçları ve Beklentiler","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["Hisse başına kazanç","4,14 dolar","3,44 dolar"],["Gelir","11,63 milyar dolar","11,47 milyar dolar"]]}
 why_matters: "Gelecek dönem tahminleri, yatırımcıların şirket büyümesine dair beklentilerini şekillendirdiği için hisse fiyatları üzerinde etkili olabilmektedir."
 key_points:
   - "Salesforce üçüncü çeyrekte 11,63 milyar dolar gelir elde etti."

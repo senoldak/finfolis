@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "Seyahat gelirinde yaz aylarının payı %61,2'den %47,1'e indi"
 coverSitede: false
 uretim: yazi-isleri
-title: "Turizm geliri dört mevsimin takvimine yayılıyor: Yazın payı %61,2'den %47,1'e indi"
+title: "Turizm Geliri Dört Mevsimin Takvimine Yayılıyor: Yazın Payı %61,2'den %47,1'e İndi"
 description: "Ödemeler dengesindeki seyahat gelirini ve çıkış yapan ziyaretçi sayısını ay ay inceledik. Yaz ayları hâlâ en yoğun dönem olsa da yılın geri kalanı artık daha büyük bir ağırlık taşıyor."
 category: ekonomi
 why_matters: "Turizm geliri ülkenin döviz kaynaklarından biri ve kıyı kentlerinde birçok işin çalışma takvimini belirliyor. Gelirin aylara nasıl dağıldığı, sektördeki hareketliliğin yılın kaç ayına yayıldığını da gösteriyor."
@@ -22,7 +22,7 @@ Tatil planı yapan herkes yaz ile kış arasındaki farkı bilir: ağustosta yer
 
 Turizmin ekonomideki ağırlığı yalnızca yıllık toplamla ölçülmüyor. Gelirin hangi aylara dağıldığı, otelden lokantaya, ulaşımdan küçük esnafa kadar bu harcamaya bağlı işlerin yılın kaç ayında aktif kaldığını da belirliyor. Seyahat gelirini ve çıkış yapan ziyaretçi sayısını dört dönüm noktası üzerinden izledik: 2003, 2010, 2019 ve 2025.
 
-## Seyahat geliri neyi sayar
+## Seyahat Geliri Neyi Sayar
 
 Ödemeler dengesinde seyahat geliri, Türkiye'de yerleşik olmayan kişilerin ülkede yaptığı harcamaların toplamıdır: konaklama, yeme içme, yurt içi ulaşım, alışveriş. Ziyaretçi sayısı Türkiye İstatistik Kurumu'nun (TÜİK) turizm istatistiklerinden gelir ve ülkeden çıkış anında sayılır. Seyahat geliri de çıkış yapan ziyaretçilere dayanarak ölçüldüğü için, ağustosta gelip eylülde dönen bir ziyaretçinin harcaması büyük ölçüde eylül ayının rakamına girer.
 
@@ -31,19 +31,19 @@ Rakamlar ABD doları cinsinden ve cari fiyatlarla. Yıllık seyahat geliri 2003 
 ![Küçük çoklu grafik: Ağustosun tepesi 2003 yılından 2025 yılına alçaldı, kış ayları yükseldi: 2003 yılı: Oca: %2,85, Şub: %3,15, Mar: %3,07, Nis: %3,35, May: %5,86, Haz: %7,92, Tem: %13,72, Ağu: %21,80, Eyl: %17,72, Eki: %11,04, Kas: %5,82, Ara: %3,71; 2010 yılı: Oca: %3,44, Şub: %3,37, Mar: %4,48, Nis: %5,00, May: %7,80, Haz: %9,35, Tem: %13,15, Ağu: %15,30, Eyl: %12,63, Eki: %13,19, Kas: %7,26, Ara: %5,03; 2019 yılı: Oca: %3,89, Şub: %3,32, Mar: %4,09, Nis: %5,45, May: %7,19, Haz: %9,14, Tem: %14,17, Ağu: %17,17, Eyl: %14,23, Eki: %11,17, Kas: %5,78, Ara: %4,43; 2025 yılı: Oca: %5,42, Şub: %4,49, Mar: %4,74, Nis: %6,53, May: %8,52, Haz: %9,92, Tem: %11,68, Ağu: %13,94, Eyl: %11,60, Eki: %11,25, Kas: %6,68, Ara: %5,24.](./graf-1.svg)
 *Her ayın yıllık seyahat gelirindeki payı, yüzde. Kaynak: TCMB.*
 
-## 2003: Dört ayın taşıdığı yıl
+## 2003: Dört Ayın Taşıdığı Yıl
 
 2003 yılında ağustos ayının seyahat geliri 2.899 milyon dolar, şubatın ise 419 milyon dolardı; ağustos tek başına şubatın 6,9 katı gelir getirdi. Ağustos yıllık gelirin %21,8'ini, eylül %17,7'sini, temmuz %13,7'sini oluşturuyordu. Ocak ayının payı %2,9, şubatın payı ise %3,2'ydi.
 
 Ziyaretçi sayısında mevsimsellik biraz daha hafifti. Haziran–eylül dönemi 2003 yılında ziyaretçilerin %55,3'ünü, gelirin ise %61,2'sini kapsıyordu. Ağustosta 3.063.383 ziyaretçi çıkış yaptı, şubatta 574.047; oran 5,3. Gelirin ziyaretçi sayısından daha mevsimsel olması, yaz aylarında gelen ziyaretçilerin kişi başına daha fazla harcama bıraktığıyla uyumlu. TCMB'nin verisinde 2003 yılında kişi başı ortalama harcama şubatta 731 dolar, ağustosta 946 dolardı.
 
-## 2010 yılı: yazın payı yarıya indi
+## 2010 Yılı: Yazın Payı Yarıya İndi
 
 2010 yılında yıllık seyahat geliri 22.585 milyon dolara, ziyaretçi sayısı 33.027.945 kişiye ulaşmıştı. Toplam büyürken dağılım da değişti: haziran–eylül dönemi yıllık seyahat gelirinin %50,4'üne inmişti. Ağustos ayının payı %15,3'tü. Ağustosun şubata oranı 4,5'e düştü. Ziyaretçi tarafında yaz dört ayının payı %52,7 oldu, ağustosun şubata oranı 4,7.
 
 O yıl gelir ziyaretçiden daha az mevsimsel göründü: dört yaz ayının gelirdeki payı, ziyaretçi sayısındaki payının altına indi. Yani yaz dışında gelen ziyaretçiler, sayılarına göre gelirde daha büyük bir pay bırakır hâle gelmişti.
 
-## 2019 yılı: geri dönüş mü
+## 2019 Yılı: Geri Dönüş mü
 
 Tablo düz bir çizgi değil. 2019 yılında yıllık seyahat geliri 38.753 milyon dolar, ziyaretçi sayısı 51.860.042 kişiydi. O yıl haziran–eylül payı yeniden %54,7'ye çıktı. Ağustosun yıllık gelirdeki payı %17,2'ye yükseldi, ağustosun şubata oranı 5,2 oldu. Ziyaretçi tarafında ise yaz dört ayının payı %51,8 ile 2010 yılında ölçülen %52,7'nin biraz altındaydı; ağustosun şubata oranı 4,2'ye geriledi.
 
@@ -52,7 +52,7 @@ Yani 2019 yılında ziyaretçilerin takvimi yayılmaya devam ederken gelirin tak
 ![Sütun grafik: 2025 yılında seyahat geliri ağustosta zirve yaptı, şubatta en düşük düzeydeydi: Seyahat geliri: Oca: 3,25 milyar dolar, Şub: 2,70 milyar dolar, Mar: 2,84 milyar dolar, Nis: 3,92 milyar dolar, May: 5,11 milyar dolar, Haz: 5,95 milyar dolar, Tem: 7,01 milyar dolar, Ağu: 8,36 milyar dolar, Eyl: 6,96 milyar dolar, Eki: 6,75 milyar dolar, Kas: 4,01 milyar dolar, Ara: 3,14 milyar dolar.](./graf-2.svg)
 *Aylık seyahat geliri, 2025 yılı, dolar. Kaynak: TCMB.*
 
-## 2025 yılı: yılın geri kalanı ağırlık kazandı
+## 2025 Yılı: Yılın Geri Kalanı Ağırlık Kazandı
 
 2025 yılında tablo en dağınık hâline ulaştı. Haziran–eylül dönemi gelirin %47,1'ini, ziyaretçilerin %47,2'sini oluşturdu. İki oran neredeyse eşitlendi; 2003 yılında aralarında belirgin bir fark vardı, gelirin payı ziyaretçinin payından yüksekti. 2025 yılında yaz ziyaretçisi ile kış ziyaretçisi, sayılarıyla orantılı bir gelir bırakıyor. Ağustos ayının seyahat geliri 8.362 milyon dolar, şubatın 2.695 milyon dolardı; oran 3,1. Ziyaretçi sayısında ağustosta 8.912.005, şubatta 2.782.758 kişi çıkış yaptı; oran 3,2.
 
@@ -68,7 +68,7 @@ Kişi başı harcama tarafında da mevsim farkı yok denecek kadar azaldı. 2025
 ![Kare grafik: 2025 yılında seyahat gelirinin yarısından fazlası yaz dışındaki sekiz aydan geldi: Pay: Haziran–eylül: %47,1, Diğer sekiz ay: %52,9.](./graf-4.svg)
 *Yıllık seyahat gelirinin dağılımı, 2025 yılı, yüzde. Kaynak: TCMB.*
 
-## Ay ay neler değişti
+## Ay Ay Neler Değişti
 
 Payları tek tek aylara indirdiğimizde değişimin nereden geldiği daha açık görülüyor. 2003 yılı ile 2025 yılı arasında temmuz, ağustos ve eylül aylarının payı düştü; geri kalan dokuz ayın hepsinin payı yükseldi.
 
@@ -78,7 +78,7 @@ Bu tablo, yaz sezonunun bir bütün olarak zayıfladığını değil, sezonun ik
 
 Ziyaretçi sayısında da benzer bir kayma var. 2003 yılında ağustos ayı yılın ziyaretçilerinin %18,8'ini, 2025 yılında %13,9'unu topladı. Nisanın ziyaretçi payı %3,9'dan %6,6'ya, mayısın %6,7'den %8,8'e çıktı. Gelirdeki kaymanın büyük bölümü, ziyaretçilerin kendisinin yıl içine daha geniş yayılmasıyla aynı yönde.
 
-## Takvimi değiştirebilecek başka okumalar
+## Takvimi Değiştirebilecek Başka Okumalar
 
 Verinin başka türlü okunabileceği birkaç yer var. Birincisi, payların değişmesi yaz gelirinin azaldığı anlamına gelmiyor. Haziran–eylül döneminin geliri 2003 yılında 8.133 milyon dolardı, 2025 yılında 28.285 milyon dolar oldu. Yaz büyüdü; yılın geri kalanı daha hızlı büyüdü. Yaz dışındaki sekiz ayın geliri 2003 yılında 5.165 milyon dolardı, 2025 yılında 31.710 milyon dolar oldu: 6,1 kat. Haziran–eylül döneminin geliri ise aynı sürede 3,5 katına çıktı.
 
@@ -86,7 +86,7 @@ Verinin başka türlü okunabileceği birkaç yer var. Birincisi, payların değ
 
 Üçüncüsü, ziyaretçi sayısı bir kişinin kaç gece kaldığını göstermez. Kışın gelen bir ziyaretçi kısa bir şehir gezisine, yazın gelen biri uzun bir tatile gelmiş olabilir. Gece sayısı ve konaklama süresi bu yazının verisinde yok. Bu yüzden kışın gelen ziyaretçi sayısının artması, kışın konaklanan gece sayısının da aynı ölçüde arttığı anlamına gelmeyebilir; bu sorunun yanıtı için konaklama istatistiklerine bakmak gerekir. Ayrıca seyahat geliri yalnız turistik tatili değil, iş seyahatini, eğitim ve sağlık amaçlı harcamaları da kapsar; bu amaçların yıl içindeki dağılımı tatil turizminden farklı olabilir.
 
-## Ölçümün takvime etkisi
+## Ölçümün Takvime Etkisi
 
 Ölçüm biçimi de takvimi etkiliyor. Harcama büyük ölçüde ziyaretçinin ülkeden çıktığı aya yazılıyor. Ay sonunda gelip bir sonraki ayda dönen ziyaretçiler, harcamayı geldikleri değil döndükleri aya taşıyor. Tarihi yıldan yıla kayan tatil dönemleri de bu yüzden aylar arasındaki payları oynatabilir.
 
@@ -97,7 +97,7 @@ Son olarak en yeni veri Haziran 2026 ayına kadar uzanıyor. Ocak–Haziran 2026
 ![Rakam kutusu: Haziran–eylül dönemi 2025 yılında seyahat gelirinin yarısının altına indi: Pay: 2025 yılı: %47,1; Karşılaştırma: 2003 yılı: %61,2, 2019 yılı: %54,7, 2025 yılı: %47,1.](./graf-5.svg)
 *Haziran–eylül döneminin yıllık seyahat gelirindeki payı, yüzde. Kaynak: TCMB.*
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 TCMB'nin Elektronik Veri Dağıtım Sistemi'nden (EVDS) seyahat gelirleri ve giderleri veri grubundaki üç seriyi aldık: toplam seyahat geliri, toplam çıkış yapan ziyaretçi sayısı ve kişi başına ortalama harcama. 2003 yılı, 2010 yılı, 2019 yılı ve 2025 yılı için on iki ayın değerlerini çektik ve yıllık toplamları kendimiz topladık. Her ayın payını o ayın değerini yıllık toplama bölerek, haziran–eylül payını bu dört ayın toplamını yıllık toplama bölerek hesapladık. Mevsimselliğin ikinci ölçüsü olarak ağustos ayının değerini şubat ayının değerine böldük. Ocak–Haziran 2026 karşılaştırmasında bu altı ayın toplamını bir önceki yılın aynı aylarıyla karşılaştırdık. Payları yüzde olarak bir ondalıkla yazdık; aylık payların toplamı yuvarlama nedeniyle yüze tam eşit görünmeyebilir. Yıllar arasındaki karşılaştırmada dolar cinsinden düzeyleri değil, her yılın kendi içindeki payları esas aldık.
 

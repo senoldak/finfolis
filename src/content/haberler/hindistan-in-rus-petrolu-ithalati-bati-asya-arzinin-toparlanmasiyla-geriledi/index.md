@@ -1,5 +1,5 @@
 ---
-title: "Hindistan'ın Rus petrolü ithalatı Batı Asya arzının toparlanmasıyla geriledi"
+title: "Hindistan'ın Rus Petrolü İthalatı Batı Asya Arzının Toparlanmasıyla Geriledi"
 description: "Hindistan'ın Rus ham petrolü ithalatı, Batı Asya'dan gelen arzın artması ve nakliye maliyetlerinin yükselmesiyle kasım ayında geriledi. Rus petrol ithalatı kasım ayında günlük yaklaşık 1,65 milyon varile düştü."
 date: 2026-11-29T06:05:31.000Z
 category: "piyasalar"

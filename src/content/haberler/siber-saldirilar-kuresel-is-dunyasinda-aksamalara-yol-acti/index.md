@@ -1,5 +1,5 @@
 ---
-title: "Siber saldırılar küresel iş dünyasında aksamalara yol açtı"
+title: "Siber Saldırılar Küresel İş Dünyasında Aksamalara Yol Açtı"
 description: "8 Aralık 2026 tarihinde dünya genelinde yaşanan siber saldırılar üretim süreçlerini ve operasyonel planları etkiledi. Bazı şirketler üretimlerini durdururken halka arz planlarını iptal eden firmalar oldu."
 date: 2026-12-07T18:31:57.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "244"
   - etiket: "Eylül ayı siber olay"
     deger: "96"
-grafik: {"baslik":"Japonya'da aylık siber güvenlik olayları","simge":"banka","birimEtiket":"adet","birim":20,"satirlar":[{"etiket":"Eylül","metin":"96","deger":96},{"etiket":"Ekim","metin":"265","deger":265},{"etiket":"Kasım","metin":"244","deger":244}]}
+grafik: {"baslik":"Japonya'da Aylık Siber Güvenlik Olayları","simge":"banka","birimEtiket":"adet","birim":20,"satirlar":[{"etiket":"Eylül","metin":"96","deger":96},{"etiket":"Ekim","metin":"265","deger":265},{"etiket":"Kasım","metin":"244","deger":244}]}
 why_matters: "Küresel çapta artan siber saldırılar, şirketlerin üretim ve fon toplama süreçlerini doğrudan etkileyerek yatırımcıların risk yönetimi konusundaki hassasiyetini artırıyor."
 key_points:
   - "LG Energy Solution, 15 tesisinden 7'sinde üretime yeniden başladı."

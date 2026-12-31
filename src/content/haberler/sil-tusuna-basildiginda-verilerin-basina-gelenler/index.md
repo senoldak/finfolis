@@ -1,5 +1,5 @@
 ---
-title: "Sil tuşuna basıldığında verilerin başına gelenler"
+title: "Sil Tuşuna Basıldığında Verilerin Başına Gelenler"
 description: "Silinen öğelerin tamamen ortadan kalktığı düşüncesi genellikle yanlıştır. Sürecin şeffaf olmaması kullanıcıları güvenlik riskleriyle karşı karşıya bırakır."
 date: 2026-11-26T09:35:16.000Z
 category: "ekonomi"

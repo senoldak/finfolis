@@ -1,5 +1,5 @@
 ---
-title: "Exa, yapay zekâ aracıları için geliştirdiği arama motoruyla 500 milyon dolar yatırım aldı"
+title: "Exa, Yapay Zekâ Aracıları İçin Geliştirdiği Arama Motoruyla 500 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ aracılarına yönelik arama platformu Exa, gerçekleştirdiği D serisi yatırım turunda 500 milyon dolar fon sağladı. Şirketin değerlemesi bu turla birlikte 7 milyar dolara ulaştı."
 date: 2026-12-09T11:28:21.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "7.000"
   - etiket: "Önceki değerleme"
     deger: "2,2 milyar dolar"
-tablo: {"baslik":"Exa yatırım turları karşılaştırması","sutunlar":["Yatırım Turu","Değerleme (Milyar Dolar)","Yatırım Tutarı (Milyon Dolar)"],"satirlar":[["C Serisi","2,2","250"],["D Serisi","7","500"]]}
+tablo: {"baslik":"Exa Yatırım Turları Karşılaştırması","sutunlar":["Yatırım Turu","Değerleme (Milyar Dolar)","Yatırım Tutarı (Milyon Dolar)"],"satirlar":[["C Serisi","2,2","250"],["D Serisi","7","500"]]}
 why_matters: "Yapay zekâ araçlarının kullanımının artmasıyla birlikte, bu sistemlerin ihtiyaç duyduğu veri erişim ve arama yöntemleri, geleneksel arama motorlarından farklılaşan yeni bir pazar alanı oluşturuyor."
 key_points:
   - "Exa, D serisi yatırım turunda 500 milyon dolar fon topladı."

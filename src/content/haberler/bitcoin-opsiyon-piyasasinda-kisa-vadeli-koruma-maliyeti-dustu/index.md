@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin opsiyon piyasasında kısa vadeli koruma maliyeti düştü"
+title: "Bitcoin Opsiyon Piyasasında Kısa Vadeli Koruma Maliyeti Düştü"
 description: "Bitcoin'de Noel haftasına yönelik düşüş koruması maliyetleri gerilerken, Ocak ayına uzanan vadelerdeki primler yüksek kalmaya devam etti. Yedi günlük ve 30 günlük opsiyon eğilimleri arasındaki fark, bir haftada 1,93'ten 4,66 volatilite puanına çıktı."
 date: 2026-12-23T18:00:06.000Z
 category: "kripto"

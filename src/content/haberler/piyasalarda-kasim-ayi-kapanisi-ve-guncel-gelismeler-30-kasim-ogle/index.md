@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda Kasım ayı kapanışı ve güncel gelişmeler · 30 Kasım, öğle"
+title: "Piyasalarda Kasım Ayı Kapanışı ve Güncel Gelişmeler · 30 Kasım, Öğle"
 description: "Küresel piyasalarda kasım ayı tamamlanırken ekonomik veriler ve piyasa hareketleri takip ediliyor. Farklı ülkelerden büyüme, enflasyon ve istihdam rakamları öne çıkıyor."
 date: 2026-11-30T13:37:59.000Z
 category: "piyasalar"

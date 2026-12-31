@@ -1,5 +1,5 @@
 ---
-title: "Yamal LNG ihracatı AB yaptırımlarıyla daralacak"
+title: "Yamal LNG İhracatı AB Yaptırımlarıyla Daralacak"
 description: "Kpler verilerine göre tesisin 2027 ihracatı 14,4 milyon tona gerileyecek. Avrupa Birliği'nin yasak kararı 1 Ocak 2027 tarihinde yürürlüğe girecek."
 date: 2026-12-23T11:00:25.000Z
 category: "piyasalar"

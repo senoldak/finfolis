@@ -1,5 +1,5 @@
 ---
-title: "Siber güvenlik uzmanı altı ipucu paylaştı"
+title: "Siber Güvenlik Uzmanı Altı İpucu Paylaştı"
 description: "Siber güvenlik uzmanı Conor O'Neill, yapay zekanın siber saldırıları kolaylaştırdığı bir dönemde işletmeler için altı önlem sıraladı. Uzman, temel adımların atılması gerektiğini belirtti."
 date: 2026-10-22T09:32:37.000Z
 category: "ekonomi"

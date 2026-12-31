@@ -1,5 +1,5 @@
 ---
-title: "Borsa İstanbul'da haftanın hisseleri · 26–30 Ekim 2026"
+title: "Borsa İstanbul'da Haftanın Hisseleri · 26–30 Ekim 2026"
 description: "Geçen hafta BIST'in büyük şirketlerinden 16 kalemden 3 tanesi yükseldi; en çok Aselsan (ASELS) (+%2,7) kazandırdı, en çok Pegasus (PGSUS) (−%7,8) kaybettirdi."
 date: 2026-10-31T21:41:15.578Z
 category: "borsa"

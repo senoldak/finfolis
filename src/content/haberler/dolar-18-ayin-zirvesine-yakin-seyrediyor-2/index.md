@@ -1,5 +1,5 @@
 ---
-title: "Dolar 18 ayın zirvesine yakın seyrediyor"
+title: "Dolar 18 Ayın Zirvesine Yakın Seyrediyor"
 description: "Orta Doğu'daki hareketlilik ve ABD enflasyonu yatırımcıları temkinli tutarken dolar 18 ayın zirvesine yakın seyretti. Dolar endeksi 102,39 seviyesinde ölçüldü."
 date: 2026-10-12T08:57:46.000Z
 category: "ekonomi"

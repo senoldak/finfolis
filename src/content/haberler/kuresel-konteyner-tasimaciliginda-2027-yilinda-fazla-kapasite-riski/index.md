@@ -1,5 +1,5 @@
 ---
-title: "Küresel Konteyner taşımacılığında 2027 yılında fazla kapasite riski"
+title: "Küresel Konteyner Taşımacılığında 2027 Yılında Fazla Kapasite Riski"
 description: "S&P Global Energy verilerine göre Platts Konteyner Endeksi, 14 Aralık tarihinde FEU başına 6.783 dolara ulaştı."
 date: 2026-12-21T22:00:59.000Z
 category: "piyasalar"

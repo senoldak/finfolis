@@ -1,5 +1,5 @@
 ---
-title: "Japonya Merkez Bankası yapay zekâ talebinin enflasyonu artırdığını bildirdi"
+title: "Japonya Merkez Bankası Yapay Zekâ Talebinin Enflasyonu Artırdığını Bildirdi"
 description: "Japonya Merkez Bankası Başkanı Kazuo Ueda, küresel yapay zekâ talebinin ülke içindeki enflasyonu yukarı çektiğini duyurdu. Ueda, yapay zekânın etkilerinin faiz artışlarının zamanlamasını ve hızını belirlemede temel faktörlerden biri olacağını söyledi."
 date: 2026-12-24T07:53:54.000Z
 category: "ekonomi"

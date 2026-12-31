@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları İran'ın tanker saldırılarıyla 80 doların üzerine çıktı"
+title: "Petrol Fiyatları İran'ın Tanker Saldırılarıyla 80 Doların Üzerine Çıktı"
 description: "Orta Doğu'daki tanker saldırıları sonrası küresel piyasalarda petrol fiyatları yükselişe geçti. Şubat vadeli Batı Teksas türü ham petrolün varil fiyatı 18 Aralık 2026 itibarıyla 80,37 dolara ulaştı."
 date: 2026-12-18T12:30:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "25 Aralık 2026"
   olay: "Şubat vadeli WTI ham petrol sözleşmesinin yönünün belirlenmesi"
-tablo: {"baslik":"ABD Petrol Stok Değişimleri (11 Aralık ile biten hafta)","sutunlar":["Kalem","Değişim"],"satirlar":[["Ham Petrol","-2,1 milyon varil"],["Benzin","+3,1 milyon varil"],["Distilat","+0,6 milyon varil"]]}
+tablo: {"baslik":"ABD Petrol Stok Değişimleri (11 Aralık ile Biten Hafta)","sutunlar":["Kalem","Değişim"],"satirlar":[["Ham Petrol","-2,1 milyon varil"],["Benzin","+3,1 milyon varil"],["Distilat","+0,6 milyon varil"]]}
 why_matters: "Orta Doğu'daki jeopolitik gerilimler, küresel petrol arzının güvenliği ve maliyeti üzerinde doğrudan etki yaratarak fiyat dalgalanmalarına yol açıyor. Bu durum, enerji piyasalarındaki arz-talep dengesini ve lojistik rotaların sürdürülebilirliğini yeniden şekillendiriyor."
 cover: kapak.png
 coverAlt: "Küresel · Petrol fiyatları İran'ın tanker saldırılarıyla 80 doların üzerine çıktı"

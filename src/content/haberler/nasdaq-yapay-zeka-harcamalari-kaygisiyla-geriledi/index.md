@@ -1,5 +1,5 @@
 ---
-title: "Nasdaq yapay zeka harcamaları kaygısıyla geriledi"
+title: "Nasdaq Yapay Zeka Harcamaları Kaygısıyla Geriledi"
 description: "Yapay zeka altyapı maliyetleri ve artan harcama planları piyasalarda tedirginliğe yol açtı. Nasdaq endeks açılışında 2,26 yüzde düşüş kaydetti."
 date: 2026-10-30T12:14:11.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "OpenAI gelir artışı için Çinli reklam firmalarıyla iş birliği yapıyor"
+title: "OpenAI Gelir Artışı İçin Çinli Reklam Firmalarıyla İş Birliği Yapıyor"
 description: "OpenAI, halka arz öncesinde gelirlerini artırmak amacıyla Çinli reklam şirketleriyle ortaklık kurmaya başladı. Şirket, dördüncü çeyrekte gelir hedeflerinin gerisinde kalmıştı."
 date: 2026-12-15T10:14:08.000Z
 category: "piyasalar"
@@ -27,10 +27,10 @@ coverSitede: false
 
 OpenAI, halka arz sürecine hazırlık kapsamında Çinli reklam firmalarıyla çalışmaya başladı. Şirket, BlueMedia, Meetsocial Group ve Tec-Do gibi ortaklarla iş birliği yaparak Çin dışındaki pazarlarda reklam yerleşimi sağlıyor. OpenAI, Meta ve Google gibi teknoloji devlerinin uzun süredir uyguladığı yöntemleri izliyor. Söz konusu şirketler, hizmetlerini Çin ana karasında sunmasalar dahi, bu bölgedeki reklam ortaklıklarını küresel gelirlerini artırmak için kullanıyorlar.
 
-### Gelir artışı öncelik kazandı
+### Gelir Artışı Öncelik Kazandı
 OpenAI için gelir büyümesi şu aşamada en önemli gündem maddelerinden biri haline geldi. Şirketin dördüncü çeyrekte gelir hedeflerinin gerisinde kaldığı belirtiliyor. Bu durum, yapay zekâ alanındaki rakiplerin veri merkezleri ve bilgi işlem altyapısı için ihtiyaç duydukları milyarlarca dolarlık harcamaları karşılama kapasitelerine yönelik şüphelerin arttığı bir dönemde, şirketin uzun vadeli kârlılığı konusunda ikna edici bir tablo çizme ihtiyacını doğuruyor. Şirket, daha önce rakibi Anthropic'in Kasım ayındaki halka arzıyla benzer bir zaman diliminde yapmayı planladığı halka arzını 2027 yılına erteledi.
 
-### Jeopolitik hassasiyet ve reklamcılık
+### Jeopolitik Hassasiyet ve Reklamcılık
 ABD merkezli yapay zekâ şirketleri ile Çinli ortaklar arasındaki ilişkiler, jeopolitik gerilimler ve yapay zekâ üstünlüğü yarışı nedeniyle hassas bir konu olarak değerlendiriliyor. Ancak Emarketer analisti Asa Hiken, reklamcılığın yapay zekâ hesaplama teknolojileri gibi alanlara kıyasla daha az hassas olduğunu belirtiyor. Hiken, imajın önemli olduğunu ancak OpenAI'ın yeni reklam işini önemli bir gelir kaynağına dönüştürme baskısı altında olduğunu belirtiyor.
 
 ### Operasyonel Sınırlar

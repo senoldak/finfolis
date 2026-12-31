@@ -1,5 +1,5 @@
 ---
-title: "Dünya genelinde milyarder sayısı 3.300 ile rekor seviyeye ulaştı"
+title: "Dünya Genelinde Milyarder Sayısı 3.300 ile Rekor Seviyeye Ulaştı"
 description: "Dünya genelindeki milyarderlerin sayısı ilk kez 3.000 sınırını aşarak 3.300'e ulaştı. UBS raporuna göre, riskli ve yenilikçi teknolojilere yatırım yapan milyarderler, diğerlerine kıyasla daha hızlı servet biriktiriyor."
 date: 2026-12-04T08:00:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 19,3"
   - etiket: "Moonshot milyarder sayısı"
     deger: "440"
-tablo: {"baslik":"Moonshot milyarderlerinin bölgesel dağılımı","sutunlar":["Bölge","Kişi Sayısı","Toplam Servet"],"satirlar":[["Amerika Birleşik Devletleri","196","3,6 trilyon dolar"],["Çin","110","705 milyar dolar"]]}
+tablo: {"baslik":"Moonshot Milyarderlerinin Bölgesel Dağılımı","sutunlar":["Bölge","Kişi Sayısı","Toplam Servet"],"satirlar":[["Amerika Birleşik Devletleri","196","3,6 trilyon dolar"],["Çin","110","705 milyar dolar"]]}
 why_matters: "Yapay zekâ ve ileri teknolojiye odaklanan bu yatırımcı grubu, küresel servet birikiminin yönünü değiştirerek teknolojik inovasyonun finansmanında belirleyici bir rol oynamaktadır."
 key_points:
   - "Dünya genelindeki milyarder sayısı ilk kez 3.000'i aşarak 3.300'e ulaştı."

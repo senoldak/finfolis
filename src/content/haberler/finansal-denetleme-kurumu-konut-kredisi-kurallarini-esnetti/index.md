@@ -1,5 +1,5 @@
 ---
-title: "Finansal Denetleme Kurumu konut kredisi kurallarını esnetti"
+title: "Finansal Denetleme Kurumu Konut Kredisi Kurallarını Esnetti"
 description: "Kurum, geleneksel modellere uymayan kişilerin ev sahibi olmasını kolaylaştıracak yeni düzenlemeleri onayladı. Yapılan açıklamaya göre değişiklikler derhal yürürlüğe girdi."
 date: 2026-12-17T00:01:00.000Z
 category: "ekonomi"

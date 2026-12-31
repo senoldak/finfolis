@@ -11,7 +11,7 @@ dizi:
   sira: 2
   toplam: 6
 uretim: yazi-isleri
-title: "Kredi kartı ve KMH limitlerinde büyüme yavaşladı"
+title: "Kredi Kartı ve KMH Limitlerinde Büyüme Yavaşladı"
 description: "TCMB'ye göre kredi kartı ve KMH limitlerinin yıllık büyümesi Eylül 2026'da %31'e indi. Aynı ayda borç, iki üründe de limitlerden hızlı artıyordu."
 category: kisisel-finans
 why_matters: "29 Ocak 2026 tarihli düzenleme, kart ve KMH limitlerinde belgelenen geliri esas aldı. Aralık kararı ise bankalara gelir tespiti için 1 Temmuz 2027'ye kadar süre verdi."
@@ -29,7 +29,7 @@ Borç tarafı daha karışık. Kart borcunun artış hızı kurallardan önce ne
 
 Kart ya da KMH kullanan biri için limit, ne kadar borçlanılabileceğinin tavanını, bakiye ise kullanılmış borcu gösteriyor. Kurallar doğrudan tavana dokunduğu için, borcun da aynı hızla yavaşlayıp yavaşlamadığı ancak iki seriye ayrı ayrı bakılınca görülüyor.
 
-## KMH limitlerine ocakta iki ayrı sınır geldi
+## KMH Limitlerine Ocakta İki Ayrı Sınır Geldi
 
 Gelirle kart limiti arasındaki bağ Banka Kartları ve Kredi Kartları Kanunu'na dayanıyor: bir kişinin toplam kart limiti ilk yıl aylık ortalama gelirinin iki katını, ikinci yıldan sonra dört katını aşamıyor. Bankacılık Düzenleme ve Denetleme Kurumu'nun (BDDK) 29 Ocak 2026 tarihli düzenlemesi, yeni kart ve limit artışı taleplerinde yalnız gelirin dikkate alınması ve bu gelirin belgeyle teyit edilmesi şartını getirdi. Aynı tarihli düzenlemeyle yeni açılan KMH'lerde ve KMH limiti artışlarında da gelirin iki katı aşılamıyor; eğitim ödemeleri bu kuralın dışında.
 
@@ -39,7 +39,7 @@ Aynı günlerde TCMB, KMH için ikinci bir kural getirdi: tüketicilere ayrılan
 
 BDDK'nın uyguladığı tavan kişinin limitini gelirinin katıyla, TCMB'ninki ise KMH limitlerinin sekiz haftalık büyümesini yüzdeyle sınırlıyor. KMH böylece iki kuralın birden kapsamına girdi. Kart faizi ise bu düzenlemelerin konusu dışında kalıyor; [kredi kartı faizinin referans oran ve dilimlerle nasıl belirlendiği](/haber/kredi-karti-faizi-nasil-belirlenir-referans-oran-dilimler/) ayrı bir sayfada anlatılıyor.
 
-## Limitlerin büyümesi iki üründe aynı orana indi
+## Limitlerin Büyümesi İki Üründe Aynı Orana İndi
 
 Rapordaki yıllık oran, 2025 yılı sonundan Eylül 2026'ya kart limitlerinde 48 puan düştü, KMH limitlerinde 67 puan geriledi. KMH limitleri yıla daha hızlı büyüyerek girmişti, dokuz ay sonra iki ürün arasındaki fark kapandı.
 
@@ -50,7 +50,7 @@ Yavaşlayan şey artış hızı; limitlerin toplamı büyümeyi sürdürüyor. E
 
 Burada yıllık oranın hesaplanışı da önem kazanıyor: Eylül 2026 oranı önceki yılın eylül ayına göre hesaplandığı için, 2025'in son aylarında, yani ocak kurallarından önce verilen limitler de hesabın içinde. Bu yüzden KMH'deki yıllık oran, sekiz haftalık sınırla doğrudan karşılaştırılamaz.
 
-## TCMB yavaşlamanın nedenini kurallara bağlıyor
+## TCMB Yavaşlamanın Nedenini Kurallara Bağlıyor
 
 Raporun limitler için kurduğu neden-sonuç ilişkisi açık: “Uygulanmakta olan makroihtiyati tedbirlerin belirleyici etkileriyle … BKK ve KMH limit büyümeleri yüzde 31 seviyesine kadar gerilemiştir”. Cümledeki BKK, bireysel kredi kartının kısaltması; makroihtiyati tedbirler sözü de limit sınırları gibi kredinin geneline yönelik kuralları anlatıyor.
 
@@ -60,7 +60,7 @@ Kuralların yanında TCMB ikinci bir etken daha sayıyor: enflasyondaki düşü�
 
 Yıllık enflasyon Aralık 2025 ile Eylül 2026 arasında 1,2 puan indi; limitlerin büyüme hızındaki düşüş ise benzer bir sürede bunun çok üzerindeydi. İki düşüş arasındaki büyüklük farkı, kurallara belirleyici rol veren açıklamayla uyumlu. Yine de böyle bir karşılaştırma her etkenin payını ölçmeye yetmez.
 
-## KMH borcu ocaktan önce de yavaşlıyordu
+## KMH Borcu Ocaktan Önce de Yavaşlıyordu
 
 TCMB'nin haftalık verilerinden borcun kurallardan önceki seyri de izlenebiliyor. KMH borcundaki yıllık artış 27 Haziran 2025'te %107,0'ydi; sınırın duyurulmasından önceki son gözlem olan 30 Ocak 2026'da %68,4'e inmişti, 18 Aralık 2026'da %38,3'tü.
 
@@ -78,7 +78,7 @@ Kart borcu başka bir yol izledi: Haziran 2025 sonundan Ocak 2026 sonuna kadar y
 
 KMH'deki iniş düz bir çizgi de değil: yıllık artış 29 Mayıs 2026'da %45,9'a kadar gerilemişken 31 Temmuz'da yeniden %53,6'ya çıktı, sonra tekrar düştü. Sınırın %1'e indirilmesini izleyen haftalarda hızın artmış olması, tek bir aya bakarak sonuç çıkarmanın neden yanıltabileceğini gösteriyor. Haftalık veriler bu geçici yükselişin nedenini açıklamıyor.
 
-## Borç, limitlerden hızlı büyüdü
+## Borç, Limitlerden Hızlı Büyüdü
 
 Hanehalkı yükümlülüklerini gösteren rapor tablosunda kart borcunun yıllık artışı Eylül 2026'da %40,9; KMH'deki artış bundan da yüksek. Limitler ise iki üründe de daha yavaş büyüdü, yani kullanılan borç tavandan hızlı arttı. Kart, ihtiyaç kredisi ve KMH'yi birlikte kapsayan teminatsız bireysel kredilerin yıllık büyümesi ise 6 Kasım 2026'da %34'e gerilemişti.
 
@@ -91,7 +91,7 @@ Limitler yavaşlarken de borcun artabileceği bir alan vardı, çünkü kart lim
 
 30 Ocak 2026 ile 18 Aralık 2026 arasında borç tutarı da büyüdü: haftalık bakiyelerden hesapladığımız artış KMH'de %27,7, kartta %23,3. Eylül 2026'da hanehalkı yükümlülüklerinin %47,0'ı kartlarda, %13,2'si KMH'deydi. KMH borcu daha hızlı büyüyor, ama hanehalkı borcu içindeki payı kart borcununkinden çok daha küçük.
 
-## Kart borcu yüksek limitli grupta toplanıyor
+## Kart Borcu Yüksek Limitli Grupta Toplanıyor
 
 Kullanıcılar arasında kart borcu eşit dağılmıyor. Rapora göre toplam kart limiti 200 bin TL'nin altında olanlar müşterilerin %40'ından fazlasını oluşturuyor, ama borcun yalnız %12,7'sini taşıyor.
 
@@ -102,7 +102,7 @@ Kullanıcılar arasında kart borcu eşit dağılmıyor. Rapora göre toplam kar
 
 Kullanıcıların çoğu düşük limitli gruplarda. BDDK'nın verilerine göre Aralık 2025'te 40,7 milyon kart kullanıcısının 30,6 milyonunun limiti 400 bin TL'nin altındaydı; bu, her dört kullanıcıdan üçü demek. Aynı eşik, yıl sonunda alınan yeni kararda da yer alıyor.
 
-## Aralık kararının etkisi henüz verilerde yok
+## Aralık Kararının Etkisi Henüz Verilerde Yok
 
 BDDK 24 Aralık 2026'da çerçevenin bir kısmını değiştirdi: bankalara, gelir tespiti ve teyidi için gerekli altyapıyı kurmaları amacıyla 1 Temmuz 2027'ye kadar süre tanındı. Bu tarihe kadar yeni kart ve limit artışı taleplerinde, banka bazında 400 bin TL'ye kadar önceki uygulama sürebilecek.
 
@@ -112,7 +112,7 @@ Limit ve borç büyümesine ilişkin rapor verileri Eylül 2026'ya, teminatsız 
 
 Dizinin sonraki bölümü, konut kredisi taksitlerinin hane bütçesine getirdiği yükü ele alıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 TCMB'nin Kasım 2026 tarihli Finansal İstikrar Raporu'nun basılı sayfalarından s. 9, s. 11, s. 12 ve s. 29'u esas aldık. Rapor, limit büyümesinin son değerini kart ve KMH için tek oran olarak veriyor; dönemini, dayandığı grafiklerin son gözlemi olan Eylül 2026 kabul ettik. Kuralların ayrıntısı BDDK ve TCMB duyurularından geliyor.
 

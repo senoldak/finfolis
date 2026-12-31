@@ -1,5 +1,5 @@
 ---
-title: "Avustralya'da faiz oranları yükseldi ve konut fiyatları geriledi · 3 Kasım, açılış"
+title: "Avustralya'da Faiz Oranları Yükseldi ve Konut Fiyatları Geriledi · 3 Kasım, Açılış"
 description: "Avustralya Rezerv Bankası resmi faiz oranını yüzde 4,85'e çıkardı. Ülkede ulusal konut fiyatları ekim ayında yüzde 1,2 düştü."
 date: 2026-11-03T07:11:36.000Z
 category: "ekonomi"

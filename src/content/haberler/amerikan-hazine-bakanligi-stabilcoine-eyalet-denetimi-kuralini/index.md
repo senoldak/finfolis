@@ -1,5 +1,5 @@
 ---
-title: "Amerikan Hazine Bakanlığı stabilcoine eyalet denetimi kuralını tamamladı"
+title: "Amerikan Hazine Bakanlığı Stabilcoine Eyalet Denetimi Kuralını Tamamladı"
 description: "GENIUS Yasası kapsamında 10 milyar dolara kadar stabilcoin ihraç edenler eyalet denetimini seçebilecek. Düzenleme 18 Ocak 2027 tarihinde yürürlüğe giriyor."
 date: 2026-12-24T10:56:22.000Z
 category: "ekonomi"

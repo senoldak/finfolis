@@ -11,7 +11,7 @@ dizi:
   sira: 3
   toplam: 5
 uretim: yazi-isleri
-title: "İşverenlere göre çalışanların çoğu eğitime ihtiyaç duyacak"
+title: "İşverenlere Göre Çalışanların Çoğu Eğitime İhtiyaç Duyacak"
 description: "Dünya Ekonomik Forumu'nun işveren anketine göre 2027–2032 döneminde her 100 çalışandan 64'ünün ek eğitime ihtiyacı olacak, 14'ünün bu eğitimi alması beklenmiyor."
 category: "ekonomi"
 why_matters: "Rapor, eğitim ihtiyacının ne kadarının karşılanmasının beklendiğini ve hangi sektörlerde daha çok çalışanın eğitim dışında kalacağını işverenlerin gözünden gösteriyor."
@@ -25,7 +25,7 @@ Dünya Ekonomik Forumu'nun (WEF) işveren anketine göre 2027–2032 döneminde 
 
 Rakamlar, işverenlerin kendi çalışanları hakkındaki beklentisinin dünya işgücünü temsil eden bir gruba uyarlanmasıyla elde edildi. Çalışan açısından bakıldığında iki soru öne çıkıyor: eğitime kaç kişinin ihtiyacı olduğu ve ihtiyacı olanların ne kadarının ona ulaşabileceği. İlk sorunun yanıtı, işgücünün çoğunluğu. İkincisinin yanıtı ise sektöre göre belirgin biçimde değişiyor.
 
-## İhtiyaç duyanların çoğu eğitimi kendi kurumunda alacak
+## İhtiyaç Duyanların Çoğu Eğitimi Kendi Kurumunda Alacak
 
 Rapora göre 100 çalışanın 36'sı önümüzdeki beş yılda kayda değer bir eğitime ihtiyaç duymayacak. En kalabalık ikinci grupta, bulunduğu görevden ayrılmadan becerisini geliştirecek 31 kişi var; işin içeriği değişse de bu çalışanların görevi aynı kalıyor.
 
@@ -38,7 +38,7 @@ Son grupta eğitim alması beklenmeyen 14 kişi var. Bu sayı bütün çalışan
 
 Raporun okuduğumuz sayfaları, bu çalışanların neden dışarıda kalacağını açıklamıyor. Bu grup için kullanılan ifade iki ayrı durumu, eğitimin olası görülmemesini ve uygulanabilir bulunmamasını, birlikte kapsıyor; hangisinin ağır bastığı rakamdan çıkarılamıyor. Bu yüzden oran, eğitim verilmeyeceğine dair alınmış bir karar gibi okunamaz; işverenlerin bugünkü öngörüsünü yansıtıyor.
 
-## Raporun iki baskısı arasında hem ihtiyaç hem dışarıda kalması beklenenler arttı
+## Raporun İki Baskısı Arasında Hem İhtiyaç Hem Dışarıda Kalması Beklenenler Arttı
 
 Rapor, aynı göstergelerin önceki baskıdaki değerlerini de veriyor. O baskıda her 100 çalışandan 41'inin eğitime ihtiyaç duymayacağı düşünülüyordu; yeni baskıda bu grup 5 kişi küçüldü. Başka deyişle, eğitime ihtiyaç duyacağı öngörülenlerin sayısı 59'dan 64'e çıktı.
 
@@ -49,7 +49,7 @@ Eğitimi alması beklenmeyenler de çoğaldı: Önceki baskıda 11 olan sayı 3 
 
 Karşılaştırma bir çalışan grubunun yıllar içindeki izini sürmüyor; elde iki ayrı ankette bildirilen beklentiler var ve aradaki birkaç kişilik fark, işverenlerin görüşündeki kaymayı gösteriyor. Bu dönem için veriler, beklentinin iki göstergede birden daha yoğun bir eğitim ihtiyacına doğru değiştiğini söylüyor.
 
-## Eğitimini tamamlayanların payı 2023'ten bu yana yükseldi
+## Eğitimini Tamamlayanların Payı 2023'ten Bu Yana Yükseldi
 
 Beklentilerin yanında bir de bugünkü durum var: 2026 anketinde işverenler, işgücünün %59'unun eğitimini tamamladığını belirtti. Önceki baskıda %50 olan bu payda, yeni baskıdaki artış 9 puan.
 
@@ -60,7 +60,7 @@ Geçmişe doğru gidildiğinde artış daha da belirginleşiyor. 2023'te %41 ola
 
 Tamamlanan eğitimin artması ile dışarıda kalması beklenenlerin artması ilk bakışta çelişse de iki gösterge farklı şeyleri ölçtüğü için ikisi bir arada doğru olabilir: Biri bugüne kadar eğitim almış olanları sayıyor, öteki gelecek dönemin ihtiyacına bakıyor. Eğitimini tamamlamış bir çalışanın 2032'ye kadar yeniden eğitime ihtiyaç duyması da mümkün.
 
-## Eğitim dışında kalma beklentisi sektöre göre değişiyor
+## Eğitim Dışında Kalma Beklentisi Sektöre Göre Değişiyor
 
 Sektörlere inildiğinde eğitim ihtiyacının her yerde çoğunluğu kapsadığı, ama aynı yoğunlukta olmadığı görülüyor. Madencilik ve metal sektöründe işverenler çalışanların %72'sinin ek eğitime ihtiyaç duyacağını düşünüyor; sigorta ve varlık yönetiminde bu pay %71. En düşük pay ise %57 ile su ve atık yönetiminde.
 
@@ -77,7 +77,7 @@ Eğitimini tamamlayanların payı da sektörden sektöre birbirini tutmuyor. Ene
 
 Su ve atık yönetiminde eğitimini tamamlayanların payı %50 ile dünya genelinin altında; eğitim dışında kalması beklenenlerin payı da grafikteki sektörlerin çoğundan az. Gayrimenkulde ise iki gösterge de dünya genelinin altında: Eğitimini tamamlayanların payı %53, ek eğitime ihtiyaç duyacağı düşünülenlerin payı %59. Az eğitim verilmiş olması, işverenlerin bu sektörde ortalamanın üzerinde bir ihtiyaç öngördüğü anlamına gelmiyor. Geçmişte verilen eğitim ile gelecekteki eksik arasında bu sektörlerde tek yönlü bir ilişki görünmüyor.
 
-## İşverenlerin yarısından fazlası eğitimin karşılığını altı aydan önce beklemiyor
+## İşverenlerin Yarısından Fazlası Eğitimin Karşılığını Altı Aydan Önce Beklemiyor
 
 Eğitimin bir de maliyet tarafı var: Ankete katılan işverenlerin %54'ü, eğitimin sağladığı yararın maliyeti aşması için en az altı ay gerektiğini düşünüyor. Daha kısa sürede karşılık bekleyenlerin toplamını ise %33 olarak hesapladık.
 
@@ -90,7 +90,7 @@ Rapor eğitimin yararını geniş tanımlıyor; çalışanların görevler aras�
 
 Süre beklentisi de sektöre göre değişiyor. Elektronikte işverenlerin %33'ü bir ila üç ay içinde karşılık bekliyor; bütün işverenlerde aynı aralığı seçenlerin payı %11. Buna karşın elektronikte çalışanların %17'sinin gerekli eğitimi alması olası görülmüyor. Eğitimin çabuk karşılık vereceği beklentisi, bu sektörde herkesin eğitime ulaşacağı beklentisiyle birlikte gelmiyor.
 
-## Yapay zekâya açık mesleklerin ilanları eğitimden daha az söz ediyor
+## Yapay Zekâya Açık Mesleklerin İlanları Eğitimden Daha Az Söz Ediyor
 
 Raporda işveren anketinin dışında bir gösterge daha bulunuyor: Indeed'in ABD iş ilanlarına dayanan verisi, ilan metinlerinde eğitimden ne sıklıkla söz edildiğini mesleklerin yapay zekâya maruz kalma düzeyine göre ayrı ayrı gösteriyor. Bu kez işverenlerin beklentisi yerine, yayımladıkları ilanların metnine bakılıyor.
 
@@ -98,7 +98,7 @@ Raporda işveren anketinin dışında bir gösterge daha bulunuyor: Indeed'in AB
 
 Verinin kapsamı sınırlı: Perakende ve satış ilanları hesaba katılmamış, üstelik ilanda eğitimin anılmaması işe başlayan kişinin eğitim almayacağını göstermiyor. ABD işgücü piyasasının başka yönleri, [açık iş pozisyonları](/haber/jolts-acik-is-pozisyonlari-issiz-sayisi-ekim-2026/) ve [işsizlik oranının kapsamı](/haber/abd-tarim-disi-istihdam-issizlik-orani-kimleri-saymiyor/) üzerine yazılarda ele alınıyor.
 
-## Türkiye'de eğitime ihtiyaç duyacakların payı dünya genelinin altında
+## Türkiye'de Eğitime İhtiyaç Duyacakların Payı Dünya Genelinin Altında
 
 Raporun Türkiye profiline göre çalışanların %40'ı önümüzdeki beş yılda eğitime ihtiyaç duymayacak; dünya genelinde bu pay %36. Türkiye'de çalışanların %30'unun bulunduğu görevde becerisini geliştirmesi, %18'inin eğitimden sonra başka bir göreve kaydırılması bekleniyor. Kalan %12'nin gerekli eğitimi alması olası görülmüyor.
 
@@ -113,7 +113,7 @@ Türkiye'de katılım oranı 2007'de %14,1 iken 2022'de %21,7'ye yükseldi. Art�
 
 AB genelinde oran 2016'da %43,7, 2022'de %46,6 idi; yani aynı yıllar arasında orada da yükseldi. Türkiye'nin 2022'deki oranıyla arasındaki farkı 24,9 puan olarak hesapladık. Bu fark yetişkinlerin eğitime katılımına ilişkin; işverenlerin beklentisini göstermiyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Raporun Aralık 2026'da yayımlanan metninde, eğitim ihtiyacını anlatan bölümü (s. 57–61) ve Türkiye profilini (s. 218) okuduk. Anket rakamları işverenlerin bildirimi ve beklentisi; önceki baskıya ait değerleri de yeni raporun aktardığı biçimiyle aldık.
 

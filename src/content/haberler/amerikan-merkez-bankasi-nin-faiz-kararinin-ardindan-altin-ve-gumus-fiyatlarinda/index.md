@@ -1,5 +1,5 @@
 ---
-title: "Amerikan Merkez Bankası'nın faiz kararının ardından altın ve gümüş fiyatlarında gerileme yaşandı"
+title: "Amerikan Merkez Bankası'nın Faiz Kararının Ardından Altın ve Gümüş Fiyatlarında Gerileme Yaşandı"
 description: "10 Aralık'ta faiz artırımına giden Amerikan Merkez Bankası'nın ardından Multi Commodity Exchange borsasında altın 10 gramda 400 rupi, gümüş ise kilogramda 1.200 rupi düştü. 10 Aralık 2026 tarihindeki işlemlerde kıymetli madenler hafta başındaki yüksek seviyelerinden geriledi."
 date: 2026-12-10T03:27:10.000Z
 category: "piyasalar"

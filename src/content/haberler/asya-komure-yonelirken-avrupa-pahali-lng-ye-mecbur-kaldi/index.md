@@ -1,5 +1,5 @@
 ---
-title: "Asya kömüre yönelirken Avrupa pahalı LNG'ye mecbur kaldı"
+title: "Asya Kömüre Yönelirken Avrupa Pahalı LNG'ye Mecbur Kaldı"
 description: "Orta Doğu'daki tedarik sorunları nedeniyle sıvılaştırılmış doğal gaz (LNG) fiyatları yüksek seyrederken, Asya ülkeleri kömüre yöneliyor. Avrupa ise kömür santrallerini kapattığı için yüksek fiyatlara rağmen LNG alımına devam etmek zorunda kalıyor."
 date: 2026-12-06T22:00:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3,71 dolar/mmBtu"
   - etiket: "Avrupa LNG İthalatı (Ocak-Kasım)"
     deger: "107,05 milyon ton"
-grafik: {"baslik":"Avrupa'nın LNG ithalatı (milyon ton)","simge":"sepet","birimEtiket":"milyon ton","birim":1,"satirlar":[{"etiket":"Kasım 2025","metin":"11,81","deger":11.81},{"etiket":"Ekim 2026","metin":"8,98","deger":8.98},{"etiket":"Kasım 2026","metin":"10,74","deger":10.74},{"etiket":"Ocak 2027 (Tahmin)","metin":"13,07","deger":13.07}]}
+grafik: {"baslik":"Avrupa'nın LNG İthalatı (Milyon Ton)","simge":"sepet","birimEtiket":"milyon ton","birim":1,"satirlar":[{"etiket":"Kasım 2025","metin":"11,81","deger":11.81},{"etiket":"Ekim 2026","metin":"8,98","deger":8.98},{"etiket":"Kasım 2026","metin":"10,74","deger":10.74},{"etiket":"Ocak 2027 (Tahmin)","metin":"13,07","deger":13.07}]}
 why_matters: "Enerji piyasalarındaki bu değişim, küresel LNG arzındaki daralmanın hem Asya'nın enerji tercihlerini değiştirdiğini hem de Avrupa'nın kış aylarında daha yüksek maliyetlerle karşı karşıya kalacağını gösteriyor."
 key_points:
   - "Asya'nın Kasım ayı LNG ithalatı 22,65 milyon ton oldu."

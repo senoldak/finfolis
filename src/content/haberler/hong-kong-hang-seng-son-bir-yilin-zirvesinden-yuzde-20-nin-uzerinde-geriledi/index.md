@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Hang Seng son bir yılın zirvesinden yüzde 20'nin üzerinde geriledi"
+title: "Hong Kong Hang Seng Son Bir Yılın Zirvesinden Yüzde 20'nin Üzerinde Geriledi"
 description: "Hong Kong Hang Seng, son 12 ayın en yüksek kapanışı olan 27.968,09 puan seviyesinin yüzde 20,6 altında; son kapanış 22.219,65 puan."
 date: 2026-11-23T21:00:00.000Z
 category: "borsa"

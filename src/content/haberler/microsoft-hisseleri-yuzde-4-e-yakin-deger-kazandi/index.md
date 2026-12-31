@@ -1,5 +1,5 @@
 ---
-title: "Microsoft hisseleri yüzde 4'e yakın değer kazandı"
+title: "Microsoft Hisseleri Yüzde 4'e Yakın Değer Kazandı"
 description: "Teknoloji hisselerindeki genel toparlanmanın etkisiyle Microsoft hisseleri 8 Aralık 2026 tarihinde yükseliş kaydetti. Şirket hisseleri günü 476,88 dolar seviyesinden kapattı."
 date: 2026-12-09T07:09:40.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 0,84"
   - etiket: "Moore Capital hisse artışı"
     deger: "yüzde 710,9"
-tablo: {"baslik":"Teknoloji endekslerindeki günlük değişim","sutunlar":["Endeks","Değişim (Yüzde)"],"satirlar":[["Nasdaq Bileşik","0,84"],["S&P 500","0,48"]]}
+tablo: {"baslik":"Teknoloji Endekslerindeki Günlük Değişim","sutunlar":["Endeks","Değişim (Yüzde)"],"satirlar":[["Nasdaq Bileşik","0,84"],["S&P 500","0,48"]]}
 why_matters: "Teknoloji sektöründeki bu hareketlilik, yatırımcıların yazılım şirketlerine olan ilgisini ve yapay zekâ alanındaki kurumsal stratejilerin piyasa duyarlılığı üzerindeki etkisini göstermesi açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Microsoft hissesi son altı ay günlük kapanış grafiği: altı ayda +%12,6, son kapanış $439,91"

@@ -1,5 +1,5 @@
 ---
-title: "Hmv Oxford Street mağazasını kapatma kararı aldı"
+title: "Hmv Oxford Street Mağazasını Kapatma Kararı Aldı"
 description: "Eğlence zinciri Hmv, kira artışı teklifi nedeniyle amiral gemisi Oxford Street mağazasını kapatacağını açıkladı. Karar 50'den fazla çalışanı etkileyecek."
 date: 2026-10-12T10:36:39.000Z
 category: "ekonomi"

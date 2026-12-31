@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'nın sıvılaştırılmış doğal gaz arayışı Asya piyasalarını etkiliyor"
+title: "Avrupa'nın Sıvılaştırılmış Doğal Gaz Arayışı Asya Piyasalarını Etkiliyor"
 description: "Avrupa'daki düşük gaz stokları, bölgenin Asya ile rekabet ederek daha yüksek fiyatlar ödemesine yol açıyor. Bu durum, küresel sıvılaştırılmış doğal gaz piyasasındaki sıkışıklığın devam etmesine neden oluyor."
 date: 2026-11-18T00:00:00.000Z
 category: "piyasalar"

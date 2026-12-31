@@ -1,5 +1,5 @@
 ---
-title: "Amerika Çalışma Bakanlığı emeklilik planları kuralını yayımladı"
+title: "Amerika Çalışma Bakanlığı Emeklilik Planları Kuralını Yayımladı"
 description: "Düzenleme ile 90 milyondan fazla Amerikan vatandaşının emeklilik birikimleri üzerinden Bitcoin dahil alternatif yatırımlara erişimi kolaylaşıyor. Karar 16 Şubat 2027 tarihinde yürürlüğe girecek."
 date: 2026-12-11T21:00:51.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Microsoft küresel kesintinin nedenlerini açıkladı"
+title: "Microsoft Küresel Kesintinin Nedenlerini Açıkladı"
 description: "Microsoft, Outlook ve Exchange gibi ofis yazılımlarını etkileyen küresel kesintinin arkasındaki temel nedenleri duyurdu. Şirket, kesintinin aylar öncesinden kalan bir hata, arızalı iç bağlantılar ve sunucu kapasitesinden kaynaklandığını bildirdi."
 date: 2026-11-16T20:54:40.000Z
 category: "ekonomi"

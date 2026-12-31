@@ -1,5 +1,5 @@
 ---
-title: "AirAsia çalışan maaş ödemelerini ay sonuna erteledi"
+title: "AirAsia Çalışan Maaş Ödemelerini Ay Sonuna Erteledi"
 description: "AirAsia, nakit akışını korumak amacıyla Kasım ayından Mart ayına kadar personel maaş ödemelerini her ayın sonuna erteleme kararı aldı. Şirket, bu adımı artan jet yakıtı maliyetleri nedeniyle attığını belirtti."
 date: 2026-11-27T06:24:00.000Z
 category: "ekonomi"

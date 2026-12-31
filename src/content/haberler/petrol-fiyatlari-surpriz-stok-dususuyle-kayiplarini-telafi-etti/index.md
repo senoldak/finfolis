@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları sürpriz stok düşüşüyle kayıplarını telafi etti"
+title: "Petrol Fiyatları Sürpriz Stok Düşüşüyle Kayıplarını Telafi Etti"
 description: "Amerikan Petrol Enstitüsünün haftalık raporuna göre ham petrol stoklarında 1,43 milyon varillik düşüş görüldü. Brent ham petrolünün varil fiyatı 83,85 dolar seviyesinde işlem görüyor."
 date: 2026-12-16T05:45:00.000Z
 category: "piyasalar"

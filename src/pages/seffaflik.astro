@@ -62,7 +62,7 @@ const icerikToplam = Object.values(v.icerik).reduce((t, n) => t + n, 0) || 1;
 ---
 
 <Base
-  title="Şeffaflık: haberlerimiz nasıl seçiliyor"
+  title="Şeffaflık: Haberlerimiz Nasıl Seçiliyor"
   description="finfolis haber botunun son günlerde taradığı içerik, yayımladığı haber ve kullandığı kaynak türleri."
 >
   <div class="container">
@@ -98,7 +98,7 @@ const icerikToplam = Object.values(v.icerik).reduce((t, n) => t + n, 0) || 1;
       </p>
 
       <section class="bolum" aria-labelledby="gunluk-baslik">
-        <h2 id="gunluk-baslik">Günlük yayımlanan haber</h2>
+        <h2 id="gunluk-baslik">Günlük Yayımlanan Haber</h2>
         {/* SVG: yükseklikler öznitelikle verilir (CSP satır içi stile izin vermez). */}
         <svg class="cubuklar" viewBox={`0 0 ${G.genislik} ${G.yukseklik}`} width={G.genislik} height={G.yukseklik} role="img" aria-labelledby="gunluk-baslik">
           <line class="taban" x1="0" x2={G.genislik} y1={G.taban} y2={G.taban} />
@@ -115,7 +115,7 @@ const icerikToplam = Object.values(v.icerik).reduce((t, n) => t + n, 0) || 1;
           }
         </svg>
         <details class="tablo-gorunumu">
-          <summary>Tablo olarak göster</summary>
+          <summary>Tablo Olarak Göster</summary>
           <table>
             <thead>
               <tr><th scope="col">Gün</th><th scope="col">Taranan</th><th scope="col">Haber</th><th scope="col">Bülten</th></tr>
@@ -132,7 +132,7 @@ const icerikToplam = Object.values(v.icerik).reduce((t, n) => t + n, 0) || 1;
       </section>
 
       <section class="bolum" aria-labelledby="kaynak-baslik">
-        <h2 id="kaynak-baslik">Taranan içeriğin kaynağı</h2>
+        <h2 id="kaynak-baslik">Taranan İçeriğin Kaynağı</h2>
         <table class="dagilim">
           <thead>
             <tr><th scope="col">Kaynak türü</th><th scope="col">Kaynak</th><th scope="col">Taranan içerik</th></tr>
@@ -152,7 +152,7 @@ const icerikToplam = Object.values(v.icerik).reduce((t, n) => t + n, 0) || 1;
       </section>
 
       <section class="bolum" aria-labelledby="icerik-baslik">
-        <h2 id="icerik-baslik">Yayımlananların türü</h2>
+        <h2 id="icerik-baslik">Yayımlananların Türü</h2>
         <table class="dagilim">
           <thead>
             <tr><th scope="col">Tür</th><th scope="col">Yazı</th><th scope="col">Pay</th></tr>

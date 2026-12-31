@@ -25,7 +25,7 @@ const haftaSatirlari = R.hafta
 const baslangic = tarih(R.not?.baslangic ?? '2026-11-03');
 const KAOS = [['serverbrann', 'Sunucu yangını'], ['strombrudd', 'Elektrik kesintisi'], ['ekstra', 'Son dakika!'], ['kaffekrise', 'Kahve krizi'], ['abakus', 'Abaküs']];
 const TEMA = [['ingen', 'Olağan'], ['republikk', 'Cumhuriyet Bayramı (29 Ekim)'], ['id', 'Ramazan Bayramı'], ['yilbasi', 'Yılbaşı']];
-const baslik = 'Yayın odası';
+const baslik = 'Yayın Odası';
 const aciklama = 'finfolis haber masası nasıl çalışıyor, bot dün ve son yedi günde ne yaptı.';
 ---
 
@@ -39,7 +39,7 @@ const aciklama = 'finfolis haber masası nasıl çalışıyor, bot dün ve son y
 
   <div class="yo">
     <header>
-      <h1>Yayın odası</h1>
+      <h1>Yayın Odası</h1>
       <p>
         finfolis'te bir gazeteci, Şenol Dak, ve yapay zekâ ajanlarıyla çalışan üç ekip var. Haber masası kısa haberleri, yazı işleri uzun yazıları hazırlıyor. Yazar odasında Şenol Dak kendi yazılarını yazıyor; yapay zekâ yalnız dilini düzeltiyor. Bir figüre tıklarsanız ne yaptığını görürsünüz.
       </p>
@@ -74,14 +74,14 @@ const aciklama = 'finfolis haber masası nasıl çalışıyor, bot dün ve son y
 
     <section class="kort" aria-live="polite">
       <div id="kort">
-        <h2>Bir figür seçin</h2>
+        <h2>Bir Figür Seçin</h2>
         <p>Her figür, haberin bulunmasından yayımlanmasına kadar yolun bir adımını yapıyor.</p>
       </div>
     </section>
 
     <section class="panel">
       <div class="tavle">
-        <h2>Dünün sayıları</h2>
+        <h2>Dünün Sayıları</h2>
         {
           R.dun ? (
             <>
@@ -102,7 +102,7 @@ const aciklama = 'finfolis haber masası nasıl çalışıyor, bot dün ve son y
       </div>
 
       <div class="tavle">
-        <h2>Son 7 gün</h2>
+        <h2>Son 7 Gün</h2>
         {
           R.hafta ? (
             <>
@@ -123,7 +123,7 @@ const aciklama = 'finfolis haber masası nasıl çalışıyor, bot dün ve son y
         {
           R.elenenler.length > 0 && (
             <>
-              <h3>Yayın kapısında elenenler</h3>
+              <h3>Yayın Kapısında Elenenler</h3>
               <ul>
                 {R.elenenler.map((a) => (
                   <li>
@@ -138,7 +138,7 @@ const aciklama = 'finfolis haber masası nasıl çalışıyor, bot dün ve son y
       </div>
 
       <div class="tavle">
-        <h2>Son uzun yazı</h2>
+        <h2>Son Uzun Yazı</h2>
         {
           R.sonUzunYazi ? (
             <>

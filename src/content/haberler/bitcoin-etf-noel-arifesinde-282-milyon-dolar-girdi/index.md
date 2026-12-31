@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin ETF'lerine Noel arifesinde 282 milyon dolar girdi"
+title: "Bitcoin ETF'lerine Noel Arifesinde 282 Milyon Dolar Girdi"
 description: "Amerika Birleşik Devletleri'ndeki spot Bitcoin ETF'leri, 24 Aralık 2026 tarihinde 281,7 milyon dolar çekti. Bu giriş, önceki seanslardaki çıkışları tersine çevirdi."
 date: 2026-12-26T12:00:31.000Z
 category: "kripto"

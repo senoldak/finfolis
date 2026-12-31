@@ -1,5 +1,5 @@
 ---
-title: "Hindistan enerji tedarikini çeşitlendiriyor"
+title: "Hindistan Enerji Tedarikini Çeşitlendiriyor"
 description: "Orta Doğu'daki kriz nedeniyle Hindistan, LPG ithalatında çeşitliliğe giderek ABD'den alımlarını artırdı. Ülkenin dış ticaret açığı 2026 yılının ilk çeyreğinde 86,1 milyar dolara yükseldi."
 date: 2026-12-20T22:00:00.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "ABD hizmet sektörü PMI aralıkta 51,7 seviyesine geriledi"
+title: "ABD Hizmet Sektörü PMI Aralıkta 51,7 Seviyesine Geriledi"
 description: "Markit Economics tarafından açıklanan verilere göre ABD hizmet sektörü PMI, beklentilerin altında kalarak 51,7 değerini aldı. Bu rakam, bir önceki ay kaydedilen 53,8 seviyesine göre büyümede yavaşlamaya işaret etti."
 date: 2026-12-16T18:00:43.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "16 Aralık 2026"
   olay: "ABD Hizmet Sektörü PMI verilerinin Markit Economics tarafından açıklanması"
-tablo: {"baslik":"Hizmet sektörü PMI veri seti","sutunlar":["Dönem/Kriter","Endeks Değeri"],"satirlar":[["Aralık Gerçekleşen","51,7"],["Piyasa Beklentisi","54,5"],["Kasım Ayı Verisi","53,8"]]}
+tablo: {"baslik":"Hizmet Sektörü PMI Veri Seti","sutunlar":["Dönem/Kriter","Endeks Değeri"],"satirlar":[["Aralık Gerçekleşen","51,7"],["Piyasa Beklentisi","54,5"],["Kasım Ayı Verisi","53,8"]]}
 why_matters: "Hizmet sektörü ABD ekonomisinin en büyük bileşenlerinden biri olduğu için bu verideki yavaşlama genel ekonomik büyüme ve para politikası üzerinde belirleyici olabilir."
 key_points:
   - "Hizmet PMI 51,7 ile 54,5 olan beklentinin altında kaldı."

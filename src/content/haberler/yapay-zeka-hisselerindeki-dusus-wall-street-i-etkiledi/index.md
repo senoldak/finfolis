@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka hisselerindeki düşüş Wall Street'i etkiledi"
+title: "Yapay Zeka Hisselerindeki Düşüş Wall Street'i Etkiledi"
 description: "Wall Street'te yapay zeka odaklı hisselerde yaşanan sert satışlar, piyasalarda genel bir düşüşe yol açtı. S&P 500 endeksi 5 Kasım 2026 günü yüzde 4,4 değer kaybetti."
 date: 2026-11-05T21:56:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "ABD borsaları Küba'ya düzenlenen saldırıların ardından düştü"
+title: "ABD Borsaları Küba'ya Düzenlenen Saldırıların Ardından Düştü"
 description: "ABD'nin Küba'daki insansız hava aracı ve füze programına yönelik saldırı açıklaması sonrası Wall Street'te endeksler 28 Aralık 2026'da güne kayıpla başladı. Yatırımcılar varlıklarını dolar gibi daha güvenli limanlara yönlendirdi."
 date: 2026-12-28T15:05:00.000Z
 category: "ekonomi"

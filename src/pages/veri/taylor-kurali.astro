@@ -30,7 +30,7 @@ const taylorGruplar = [
 const taylorNoktalar = taylor.seri.map((s: any) => [ayT(s.ay), s.faiz, s.alt, s.ust]);
 const varyantlar = [...taylor.son.varyantlar].sort((a: any, b: any) => a.faiz - b.faiz);
 
-const baslik = 'Taylor kuralı bandı';
+const baslik = 'Taylor Kuralı Bandı';
 const description = `Taylor kuralının ${ayYaz(taylor.son.ay)} verisiyle verdiği faiz bandı: ${yuzdeYaz(taylor.son.alt, 1)} ile ${yuzdeYaz(taylor.son.ust, 1)} arası; politika faizi %${oranYaz(taylor.son.faiz)}. Varsayımlar açık, finfolis hesaplaması.`;
 const yolu = [
   { ad: 'Anasayfa', href: '/' },
@@ -79,7 +79,7 @@ const jsonLd = sayfaSemasi({ yol: yolu, ad: baslik, aciklama: description, sayfa
         </ul>
       </div>
       <ZamanGrafik
-        baslik="Politika faizi ve Taylor kuralı bandı"
+        baslik="Politika Faizi ve Taylor Kuralı Bandı"
         ipucu="Yüzde, ay sonu · Bant, varsayımların bütün birleşimlerinde kuralın verdiği en düşük ve en yüksek faiz"
         kaynak="Kaynak: TCMB (politika faizi, PKA), TÜİK verisi; bant finfolis hesaplaması."
         siklik="ay"

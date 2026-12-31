@@ -1,5 +1,5 @@
 ---
-title: "Halfords kârını artırırken fiyat artış sinyali verdi"
+title: "Halfords Kârını Artırırken Fiyat Artış Sinyali Verdi"
 description: "Halfords, ilk yarıda vergi öncesi kârını yüzde 66 artırarak 39 milyon sterline çıkardı ve artan maliyetler nedeniyle fiyat artışlarının devam edebileceğini bildirdi."
 date: 2026-11-26T11:13:32.000Z
 category: "ekonomi"

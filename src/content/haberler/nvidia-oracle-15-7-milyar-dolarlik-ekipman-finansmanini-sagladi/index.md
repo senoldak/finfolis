@@ -1,5 +1,5 @@
 ---
-title: "Nvidia, Oracle'ın 15,7 milyar dolarlık ekipman finansmanını sağladı"
+title: "Nvidia, Oracle'ın 15,7 Milyar Dolarlık Ekipman Finansmanını Sağladı"
 description: "Nvidia, Oracle'ın bu hafta açıkladığı 15,7 milyar dolarlık ekipman finansmanının arkasındaki tedarikçi oldu. Finansman, 5 yıl vadeli ve yüzde 5,5 sabit faiz oranıyla yapılandırıldı."
 date: 2026-12-15T21:36:21.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "105 milyar dolar"
   - etiket: "Bulut hizmeti taahhüdü"
     deger: "32 milyar dolar"
-tablo: {"baslik":"Nvidia'nın finansal taahhütleri","sutunlar":["Kategori","Tutar"],"satirlar":[["Oracle Ekipman Finansmanı","15,7 milyar dolar"],["Ohio Veri Merkezi Garantisi","105 milyar dolar"],["Bulut Hizmeti Alım Taahhüdü","32 milyar dolar"]]}
+tablo: {"baslik":"Nvidia'nın Finansal Taahhütleri","sutunlar":["Kategori","Tutar"],"satirlar":[["Oracle Ekipman Finansmanı","15,7 milyar dolar"],["Ohio Veri Merkezi Garantisi","105 milyar dolar"],["Bulut Hizmeti Alım Taahhüdü","32 milyar dolar"]]}
 why_matters: "Çip üreticilerinin müşterilerine doğrudan finansman sağlaması, sektördeki şirketler arası bağımlılığın arttığını gösteriyor."
 key_points:
   - "Oracle, 15,7 milyar dolarlık ekipman finansmanı sağladı."

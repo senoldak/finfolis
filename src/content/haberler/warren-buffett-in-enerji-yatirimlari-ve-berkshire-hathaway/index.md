@@ -1,5 +1,5 @@
 ---
-title: "Warren Buffett'ın enerji yatırımları ve Berkshire Hathaway"
+title: "Warren Buffett'ın Enerji Yatırımları ve Berkshire Hathaway"
 description: "Berkshire Hathaway'in enerji birimi 1999'dan bu yana yıllık yaklaşık yüzde 18 bileşik getiri sağladı. Warren Buffett'ın enerji sektöründeki yatırımları, farklı dönemlerde çeşitli sonuçlar ortaya koydu."
 date: 2026-12-06T14:17:16.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "9,7 milyar dolar"
   - etiket: "PetroChina kazancı"
     deger: "3,5 milyar dolar"
-tablo: {"baslik":"Bazı enerji yatırımlarının sonuçları","sutunlar":["Yatırım","Tutar","Sonuç"],"satirlar":[["PetroChina","488 milyon dolar","3,5 milyar dolar kazanç"],["Occidental kimya birimi","9,7 milyar dolar","Değer yüzde 30 arttı"],["Burlington Northern","44 milyar dolar","Değerleme tahmini"]]}
+tablo: {"baslik":"Bazı Enerji Yatırımlarının Sonuçları","sutunlar":["Yatırım","Tutar","Sonuç"],"satirlar":[["PetroChina","488 milyon dolar","3,5 milyar dolar kazanç"],["Occidental kimya birimi","9,7 milyar dolar","Değer yüzde 30 arttı"],["Burlington Northern","44 milyar dolar","Değerleme tahmini"]]}
 why_matters: "Buffett'ın enerji yatırımları, piyasalardaki dalgalı emtia fiyatlarına rağmen uzun vadeli stratejilerin ve altyapı odaklı iş modellerinin önemini göstermesi açısından takip ediliyor."
 key_points:
   - "Berkshire Hathaway Energy'nin 1999'dan bu yana yıllık yaklaşık yüzde 18 bileşik getiri sağlaması"

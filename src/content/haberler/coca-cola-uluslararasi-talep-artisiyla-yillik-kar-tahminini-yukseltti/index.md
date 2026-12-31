@@ -1,5 +1,5 @@
 ---
-title: "Coca-cola uluslararası talep artışıyla yıllık kar tahminini yükseltti"
+title: "Coca-Cola Uluslararası Talep Artışıyla Yıllık Kar Tahminini Yükseltti"
 description: "Coca-Cola, Hindistan ve Brezilya gibi pazarlardaki talep sayesinde yıllık kar tahminini yukarı yönlü revize etti. Şirketin üçüncü çeyrek geliri 13,38 milyar dolara ulaştı."
 date: 2026-10-27T14:23:54.000Z
 category: "ekonomi"

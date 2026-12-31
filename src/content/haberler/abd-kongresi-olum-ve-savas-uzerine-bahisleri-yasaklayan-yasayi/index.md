@@ -1,5 +1,5 @@
 ---
-title: "ABD Kongresi ölüm ve savaş üzerine bahisleri yasaklayan yasayı onayladı"
+title: "ABD Kongresi Ölüm ve Savaş Üzerine Bahisleri Yasaklayan Yasayı Onayladı"
 description: "ABD Kongresi, tahmin piyasalarında savaş, terör ve ölüm gibi olaylar üzerine bahis yapılmasını engelleyen düzenlemeyi kabul etti. Yasa, Başkan'ın imzasına sunulmak üzere onaylandı."
 date: 2026-12-22T02:55:57.000Z
 category: "piyasalar"

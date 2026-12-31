@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 51.000 dolar seviyesini aştı, kısa pozisyonlarda tasfiye yaşandı"
+title: "Bitcoin 51.000 Dolar Seviyesini Aştı, Kısa Pozisyonlarda Tasfiye Yaşandı"
 description: "Bitcoin, fiyat düşüşüne karşı bahis oynayan yatırımcıların pozisyonlarının kapanmasıyla 51.691 dolara kadar yükseldi. Bu hareket, yaklaşık 24 saat içinde kısa pozisyon sahiplerinin 600 milyon dolar civarında zarar etmesine yol açtı."
 date: 2026-12-31T06:02:58.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "600 milyon dolar"
   - etiket: "Bitcoin tasfiyesi"
     deger: "426 milyon dolar"
-tablo: {"baslik":"Kripto para tasfiyelerinde kayıplar","sutunlar":["Varlık","Tasfiye Miktarı"],"satirlar":[["Bitcoin","426 milyon dolar"],["Ethereum","185 milyon dolar"]]}
+tablo: {"baslik":"Kripto Para Tasfiyelerinde Kayıplar","sutunlar":["Varlık","Tasfiye Miktarı"],"satirlar":[["Bitcoin","426 milyon dolar"],["Ethereum","185 milyon dolar"]]}
 why_matters: "Bitcoin'deki bu fiyat hareketi, kısa pozisyonların tasfiye edilmesiyle fiyat üzerinde yukarı yönlü baskı oluşturması nedeniyle takip ediliyor. Glassnode, 51.000 dolar seviyesinin korunmasının toparlanma için kritik olduğunu belirtiyor."
 key_points:
   - "Bitcoin 51.691 dolara yükseldi"

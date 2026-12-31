@@ -1,5 +1,5 @@
 ---
-title: "Woolworths üst yöneticisi siber olaylar için özür diledi"
+title: "Woolworths Üst Yöneticisi Siber Olaylar İçin Özür Diledi"
 description: "Şirket, arka arkaya yaşanan siber olaylar nedeniyle çevrim içi alışveriş hizmetlerini durdurdu. Üst yönetici Amanda Bardwell, çevrim içi hizmetlerin ne zaman yeniden açılacağı konusunda henüz bir takvim bulunmadığını açıkladı."
 date: 2026-12-09T05:49:51.000Z
 category: "ekonomi"

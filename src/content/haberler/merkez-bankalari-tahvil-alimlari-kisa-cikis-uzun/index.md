@@ -11,7 +11,7 @@ dizi:
   sira: 6
   toplam: 6
 uretim: yazi-isleri
-title: "Merkez bankalarının tahvil alımları kısa, çıkış uzun sürüyor"
+title: "Merkez Bankalarının Tahvil Alımları Kısa, Çıkış Uzun Sürüyor"
 description: "BIS'in Aralık 2026 raporuna göre piyasayı yatıştırmak için yapılan alımlar bir yıl içinde bitiyor, alınan varlıkların elden çıkarılması ise ilk duyurudan sonraki beş yılda tamamlanmıyor."
 category: "piyasalar"
 why_matters: "Bir alım programının bittiği duyurulduğunda tahviller merkez bankasının bilançosundan çıkmış olmuyor. ECB ve Fed verileri bu iki tarihin birbirinden ne kadar uzaklaşabildiğini gösteriyor."
@@ -27,7 +27,7 @@ BIS, piyasadaki tıkanmayı aşmak için başlatılan bu tür alım programları
 
 Bir programın sona erdiği haberi yalnız yeni alımların durduğunu bildiriyor, tahvillerin ne zaman elden çıkarılacağını söylemiyor. Avrupa Merkez Bankası (ECB) ve ABD Merkez Bankası (Fed) verileri, BIS'in ölçtüğü sürelerin tek tek bilançolarda nasıl göründüğünü sınama olanağı veriyor; Türkiye Cumhuriyet Merkez Bankası (TCMB) verileri ise yalnız alım tarafını gösteriyor.
 
-## Alımlar bir yılda bitiyor, elden çıkarma beş yılı aşıyor
+## Alımlar Bir Yılda Bitiyor, Elden Çıkarma Beş Yılı Aşıyor
 
 BIS'in veri tabanı 22 merkez bankasının 98 varlık alım programını kapsıyor. Raporun yazarları bunların çoğunu son alıcı programı sayıyor, kalanını parasal genişleme ya da iki amacı birlikte taşıyan karma program olarak sınıflandırıyor.
 
@@ -37,7 +37,7 @@ Sürecin öteki ucu daha ağır işliyor. Medyan programda elden çıkarma ilk y
 
 Sürelerin nereden sayıldığı da sonucu etkiliyor. BIS süreyi alımların bittiği günden değil, programın ilk duyurulduğu günden başlatıyor. Bu nedenle beş yılın içinde duyuru, alım ve elden çıkarma dönemleri birlikte yer alıyor.
 
-## Sınırı baştan konan programlar genelde planına uyuyor
+## Sınırı Baştan Konan Programlar Genelde Planına Uyuyor
 
 Alımın ne kadar süreceği, programın nasıl kurulduğuyla da bağlantılı. BIS'e göre süresi ya da tutarı baştan sınırlanan medyan son alıcı programı sonradan genişletilmiyor. Gerçekleşen alım süresi ilk taahhütle genel olarak örtüşüyor, harcanan tutar ise taahhüdün altında kalıyor.
 
@@ -45,7 +45,7 @@ Son alıcı programlarının %35'inde böyle ölçülebilir bir tavan yok. Açı
 
 Bazı programlarda ise hiç alım yapılmıyor. Raporun örneği, ECB'nin 2012'de ayrıntılarını açıkladığı ve tutarına önceden sınır koymadığı Doğrudan Parasal İşlemler (OMT) programı. Kullanılmadan yıllarca açık kalan bu tür programlarda süre, duyuruya mı alıma mı bakıldığına göre değişiyor.
 
-## ECB'nin kapanan programından geriye hâlâ varlık kalıyor
+## ECB'nin Kapanan Programından Geriye Hâlâ Varlık Kalıyor
 
 Süre farkını en uzun izleyebildiğimiz örnek, ECB'nin Menkul Kıymet Piyasaları Programı (SMP). Banka Mayıs 2010'daki duyurusunda amacı, işleyişi bozulan piyasa kesimlerinde derinliği ve likiditeyi, yani alıcı ile satıcının kolayca buluşabilmesini sağlamak diye tanımlamıştı. Bu tarif BIS'in son alıcı tanımına yakın duruyor.
 
@@ -58,7 +58,7 @@ Portföyün 2012 sonundaki büyüklüğünün %41,7'si, beş yıl sonra 2017'nin
 
 Portföy yine de sıfırlanmadı: ECB'nin 25 Aralık 2026 tarihli tablosunda SMP satırında 14 milyon euro yazıyor. Yıl bazında hesapladığımızda bu, ilk alımdan 16 yıl, sonlandırma kararından 14 yıl sonrasına denk geliyor. Kalan tutar bilançonun ölçeğinde çok küçük; süreyi uzatan, vadesi en geç dolan kıymetler.
 
-## Pandemi programı büyüdükçe takvim de uzadı
+## Pandemi Programı Büyüdükçe Takvim de Uzadı
 
 ECB'nin Mart 2020'de duyurduğu pandemi acil alım programı (PEPP) farklı bir yol izledi. İlk açıklamada alımların 2020 yılının sonuna kadar süreceği duyurulmuş, programın toplam tutarı 750 milyar euro olarak belirlenmişti. Aralık 2020'deki kararla bu tutar 1.850 milyar euroya, yani ilk tutarın 2,5 katına çıktı.
 
@@ -71,7 +71,7 @@ Zirve ile Kasım 2026 arasında portföy %26,4 azaldı. Başka bir deyişle, net
 
 PEPP'i son alıcı programlarının tipik örneği saymak doğru olmaz. BIS, euro bölgesini pandemide devlet tahvili alımının ekonomiyi desteklemek için de kullanıldığı yerler arasında sayıyor. SMP ile PEPP yan yana konduğunda, aynı merkez bankasının iki programında portföyün farklı nedenlerle uzun süre taşındığı görülüyor: Birinde vade beklendi, ötekinde vadesi gelen tahvil bir süre yenilendi.
 
-## Fed bir programdan hızla, ötekinden yavaş çıktı
+## Fed Bir Programdan Hızla, Ötekinden Yavaş Çıktı
 
 ABD, aynı yıl başlayan iki alımın ne kadar ayrışabildiğini gösteriyor. Fed'in 23 Mart 2020'de duyurduğu şirket tahvili alım programları aynı yılın sonunda kapandı. İkincil piyasadan alınan varlıkların satışı da 31 Ağustos 2021'de tamamlandı. Fed Başkanı Kongre'ye yaptığı sunumda programın hızla ve kredi koşullarını olumsuz etkilemeden tasfiye edildiğini söyledi.
 
@@ -91,7 +91,7 @@ Hesapladığımızda, bu küçülme Mart 2020 sonrasındaki artışın %48,7'sin
 
 Aralık 2025'ten sonra portföy yeniden büyüdü ve 23 Aralık 2026'da 4,61 trilyon dolara ulaştı. Bu artış, Mart 2020'de başlayan alımların devamı sayılmıyor: Fed, 10 Aralık 2025'te bankacılık sistemindeki rezervleri yeterli düzeyde tutmak için kısa vadeli Hazine kıymeti alımına başlayacağını açıklamıştı.
 
-## BIS yavaş çıkışın nedenini çift amaçta arıyor
+## BIS Yavaş Çıkışın Nedenini Çift Amaçta Arıyor
 
 Rapora göre son alıcı programlarının yaklaşık %20'si zamanla parasal genişlemeye dönüşüyor. Dönüşüm, piyasadaki bozulma ekonomik kötüleşmeyle aynı ana denk geldiğinde ve [politika faizi](/haber/politika-faizi-ile-enflasyon-farki-eylul-2026/) inebileceği en alt sınırdayken görülüyor. Örneklerin çoğu pandemi döneminden.
 
@@ -103,7 +103,7 @@ Fed'in kendi metinleri bu kaymayı izlemeye elverişli. Mart 2020 açıklamasın
 
 Karşı örnekler de var. Macaristan, İzlanda, Hindistan, Romanya ve Güney Afrika'da merkez bankaları devlet tahvili alımını ekonomiyi canlandırmak için kullanmadı. Rapora göre bu ülkelerdeki ilk programlar son alıcı niteliğini korudu.
 
-## Türkiye BIS örnekleminde yok, TCMB 2020'de tahvil aldı
+## Türkiye BIS Örnekleminde Yok, TCMB 2020'de Tahvil Aldı
 
 Türkiye, BIS'in 22 merkez bankalık örnekleminde yer almıyor; süreler bu yüzden Türkiye için ölçülmüş değil. Rapor, Türkiye'nin neden listede olmadığını belirtmiyor.
 
@@ -118,7 +118,7 @@ Portföy bir yılda 19,37 milyar TL'den 79,94 milyar TL'ye, yani 4,1 katına yü
 
 Bu rakamlar alım tarafını anlatıyor. Kullandığımız veri 2020 yılının sonunda bittiğinden, o yıl alınan senetlerin ne kadar sürede elden çıktığı hesaplanamıyor. BIS'in beş yıllık alt sınırı da Türkiye'ye taşınamaz.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Raporun son alıcı programlarını ele alan yazısını basılı 33. sayfadan 35. sayfaya ve 41. sayfadan 44. sayfaya kadar, örneklemdeki ülkeler için de 46. sayfadaki notları okuduk. Medyan süreler ve program payları BIS'in hesabı. SMP, PEPP, Fed ve TCMB portföylerindeki değişim, pay ve kat hesapları bizim.
 

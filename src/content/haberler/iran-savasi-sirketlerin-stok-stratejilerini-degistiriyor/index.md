@@ -1,5 +1,5 @@
 ---
-title: "İran savaşı şirketlerin stok stratejilerini değiştiriyor"
+title: "İran Savaşı Şirketlerin Stok Stratejilerini Değiştiriyor"
 description: "İran savaşıyla birlikte şirketler tam zamanında üretim modelinden vazgeçerek stok yapmaya yöneldi. SIG Group gibi firmalar güvenlik stoklarını artırırken, BSI araştırmasına göre şirketlerin yüzde 81'i stratejik stok oluşturuyor."
 date: 2026-11-28T11:47:00.000Z
 category: "ekonomi"

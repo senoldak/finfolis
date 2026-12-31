@@ -1,5 +1,5 @@
 ---
-title: "Ripple'ın RLUSD stablecoin varlığı Ethereum ağında artış gösterdi"
+title: "Ripple'ın RLUSD Stablecoin Varlığı Ethereum Ağında Artış Gösterdi"
 description: "Ripple'ın dolar destekli stablecoini RLUSD, 27 Aralık 2026'ya kadar olan 30 günlük dönemde Ethereum ağında 405,5 milyon adet artış kaydetti. Aynı dönemde XRP Ledger ağındaki RLUSD miktarı ise 55,4 milyon adet azaldı."
 date: 2026-12-28T09:40:44.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "27 Aralık 2026"
   olay: "30 günlük veri dönemi sona erdi."
-tablo: {"baslik":"Ağlara göre 30 günlük RLUSD değişimi","sutunlar":["Ağ","Değişim (Milyon Adet)"],"satirlar":[["Ethereum","+405,5"],["XRP Ledger","-55,4"],["Base","+3,17"]]}
+tablo: {"baslik":"Ağlara Göre 30 Günlük RLUSD Değişimi","sutunlar":["Ağ","Değişim (Milyon Adet)"],"satirlar":[["Ethereum","+405,5"],["XRP Ledger","-55,4"],["Base","+3,17"]]}
 why_matters: "RLUSD'nin farklı ağlardaki arz değişimi, stablecoin'in ekosistem içindeki dağılımının ve ağlar arası kullanım tercihlerinin nasıl şekillendiğini göstermesi açısından önem taşıyor."
 key_points:
   - "Ethereum'daki RLUSD arzı 405,5 milyon adet arttı."

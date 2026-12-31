@@ -1,5 +1,5 @@
 ---
-title: "İtalyan rekabet kurumu Intesa Sanpaolo'nun Monte dei Paschi'yi alımına koşullu onay verdi"
+title: "İtalyan Rekabet Kurumu Intesa Sanpaolo'nun Monte Dei Paschi'yi Alımına Koşullu Onay Verdi"
 description: "İtalyan Rekabet Kurumu, devralma işleminin bazı yerel piyasalarda rekabeti olumsuz etkileyebileceğini belirterek işleme sıkı koşullarla onay tanıdı. Onay kararı 2 Aralık 2026 tarihinde duyuruldu."
 date: 2026-12-02T10:38:20.000Z
 category: "piyasalar"

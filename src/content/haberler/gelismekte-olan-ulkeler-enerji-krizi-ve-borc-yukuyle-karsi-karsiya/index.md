@@ -1,5 +1,5 @@
 ---
-title: "Gelişmekte olan ülkeler enerji krizi ve borç yüküyle karşı karşıya"
+title: "Gelişmekte Olan Ülkeler Enerji Krizi ve Borç Yüküyle Karşı Karşıya"
 description: "Birleşmiş Milletler kalkınma birimi, gelişmekte olan ülkelerin enerji krizi, El Nino ve artan borçlanma maliyetleri nedeniyle üçlü şokla karşı karşıya olduğunu belirtti. Kurum, uluslararası topluma acil eylem çağrısı yaptı."
 date: 2026-10-11T04:00:15.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "ABD Körfezi'nde dizel ihracat farkları 2010'dan bu yana en düşük seviyede"
+title: "ABD Körfezi'nde Dizel İhracat Farkları 2010'dan Bu Yana En Düşük Seviyede"
 description: "ABD Körfezi'nde ultra düşük kükürtlü dizel su yolu farkı, 15 Aralık 2026'da boru hattı referans fiyatının 6 sent altına geriledi. Bu seviye, değerlendirmelerin başladığı 2010 yılından bu yana görülen en düşük nokta oldu."
 date: 2026-12-17T22:00:53.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "Piyasa kaynağının beklentisine göre farkın düşük kalmaya devam etmesi"
-tablo: {"baslik":"Boru hattı kapasite değerleri","sutunlar":["Hat","Değer (Sent/Galon)"],"satirlar":[["Line 2","2,50"],["Line 3","4,25"]]}
+tablo: {"baslik":"Boru Hattı Kapasite Değerleri","sutunlar":["Hat","Değer (Sent/Galon)"],"satirlar":[["Line 2","2,50"],["Line 3","4,25"]]}
 why_matters: "Boru hattı kapasitesindeki kısıtlamalar ve rekor düzeydeki navlun maliyetleri, ihracat arbitrajını zorlaştırarak küresel akaryakıt ticaretindeki sevkiyat dengelerini etkiliyor."
 key_points:
   - "ABD Körfezi'nde dizel su yolu farkı, boru hattı referans fiyatının 6 sent altına geriledi."

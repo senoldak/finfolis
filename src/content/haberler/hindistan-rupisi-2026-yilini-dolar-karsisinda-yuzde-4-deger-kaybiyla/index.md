@@ -1,5 +1,5 @@
 ---
-title: "Hindistan rupisi 2026 yılını dolar karşısında yüzde 4 değer kaybıyla tamamladı"
+title: "Hindistan Rupisi 2026 Yılını Dolar Karşısında Yüzde 4 Değer Kaybıyla Tamamladı"
 description: "Enerji maliyetlerindeki artış ve yabancı sermaye çıkışlarıyla zorlu bir yıl geçiren Hindistan rupisi, dolar karşısında yaklaşık yüzde 4 değer kaybetti. Merkez Bankası'nın aldığı önlemler, yılın son döneminde para biriminin toparlanmasına yardımcı oldu."
 date: 2026-12-31T10:56:15.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "96,96"
   - etiket: "Sağlanan kaynak"
     deger: "140 milyar dolar"
-tablo: {"baslik":"Rupi piyasa verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Yıllık değişim","yüzde 4"],["Kapanış fiyatı","93,46"],["Tüm zamanların en düşük seviyesi","96,96"]]}
+tablo: {"baslik":"Rupi Piyasa Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Yıllık değişim","yüzde 4"],["Kapanış fiyatı","93,46"],["Tüm zamanların en düşük seviyesi","96,96"]]}
 why_matters: "Hindistan'ın dünyanın üçüncü büyük petrol ithalatçısı olması ve cari açığını kapatmak için dış sermayeye bağımlı olması, rupideki hareketliliği yakından izlenen bir ekonomik gösterge haline getiriyor."
 key_points:
   - "Rupi 2026 yılını dolar karşısında yaklaşık yüzde 4 değer kaybıyla kapattı."

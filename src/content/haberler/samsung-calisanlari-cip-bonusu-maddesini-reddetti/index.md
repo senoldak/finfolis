@@ -1,5 +1,5 @@
 ---
-title: "Samsung çalışanları çip bonusu maddesini reddetti"
+title: "Samsung Çalışanları Çip Bonusu Maddesini Reddetti"
 description: "Ulusal Samsung Elektronik Sendikası üyeleri, çip çalışanları için hazırlanan özel bonus maddesine yüzde 96 ret oyu verdi. Kararın ardından sendika hukuki seçenekleri değerlendirmek üzere bir dava çalışma grubu kurdu."
 date: 2026-12-06T01:41:57.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Sainsbury's ve yatırım platformlarında siber güvenlik ihlalleri"
+title: "Sainsbury's ve Yatırım Platformlarında Siber Güvenlik İhlalleri"
 description: "İngiltere'de Sainsbury's, yılbaşı sipariş sitesine yönelik bir siber saldırı gerçekleştiğini duyurdu. Benzer dönemde AJ Bell ve Hargreaves Lansdown gibi yatırım platformları da siber saldırıların hedefi oldu."
 date: 2026-12-15T16:08:57.000Z
 category: "piyasalar"

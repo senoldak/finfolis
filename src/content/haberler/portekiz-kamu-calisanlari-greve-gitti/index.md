@@ -1,5 +1,5 @@
 ---
-title: "Portekiz kamu çalışanları greve gitti"
+title: "Portekiz Kamu Çalışanları Greve Gitti"
 description: "Portekiz'de kamu sektörü çalışanlarının 24 saatlik grevi nedeniyle okullarda eğitim aksarken, sağlık kuruluşlarında ameliyat ve muayeneler ertelendi. 2 Aralık 2026 tarihinde gerçekleşen eylemde çalışanlar ücret artışı ve çalışma koşullarının iyileştirilmesini talep ediyor."
 date: 2026-12-02T12:54:22.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "10,20 euro"
   - etiket: "Grev tarihi"
     deger: "2 Aralık 2026"
-grafik: {"baslik":"Sağlık sektöründe greve katılım tahmini","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Alt sınır","metin":"75","deger":75},{"etiket":"Üst sınır","metin":"80","deger":80}]}
+grafik: {"baslik":"Sağlık Sektöründe Greve Katılım Tahmini","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Alt sınır","metin":"75","deger":75},{"etiket":"Üst sınır","metin":"80","deger":80}]}
 why_matters: "Kamu sektöründeki geniş çaplı iş bırakma eylemleri, temel hizmetlerin aksamasına yol açarak ülke ekonomisi ve sosyal yaşam üzerinde doğrudan etkiler yaratmaktadır."
 key_points:
   - "Kamu çalışanları 24 saatlik greve gitti"

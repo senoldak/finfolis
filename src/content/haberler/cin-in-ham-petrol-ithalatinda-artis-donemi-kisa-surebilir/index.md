@@ -1,5 +1,5 @@
 ---
-title: "Çin'in ham petrol ithalatında artış dönemi kısa sürebilir"
+title: "Çin'in Ham Petrol İthalatında Artış Dönemi Kısa Sürebilir"
 description: "Çin'in ham petrol ithalatı, düşük fiyatlar ve artan sevkiyatlarla Kasım ayında yüzde 24 yükselerek günlük 12,2 milyon varile ulaştı. Bu seviye, son dokuz ayın en yüksek ithalat verisi olarak kaydedildi."
 date: 2026-12-10T01:00:00.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "İthalat verilerinin açıklanması ve piyasa beklentilerinin test edilmesi"
-tablo: {"baslik":"Çin'in ham petrol stoklarındaki değişim","sutunlar":["Dönem","Stok Miktarı (Milyar Varil)"],"satirlar":[["Ekim Ortası","1,119"],["30 Kasım Haftası","1,146"]]}
-grafik: {"baslik":"Çin'in görünür ham petrol stokları","simge":"sepet","birimEtiket":"milyar varil","birim":0.1,"satirlar":[{"etiket":"Ekim Ortası","metin":"1,119","deger":1.119},{"etiket":"30 Kasım","metin":"1,146","deger":1.146}]}
+tablo: {"baslik":"Çin'in Ham Petrol Stoklarındaki Değişim","sutunlar":["Dönem","Stok Miktarı (Milyar Varil)"],"satirlar":[["Ekim Ortası","1,119"],["30 Kasım Haftası","1,146"]]}
+grafik: {"baslik":"Çin'in Görünür Ham Petrol Stokları","simge":"sepet","birimEtiket":"milyar varil","birim":0.1,"satirlar":[{"etiket":"Ekim Ortası","metin":"1,119","deger":1.119},{"etiket":"30 Kasım","metin":"1,146","deger":1.146}]}
 why_matters: "Çin, küresel petrol piyasasında dalgalanmaları dengeleyen bir alıcı rolü üstlendiği için ithalat verileri ve stoklama faaliyetleri piyasa dengeleri açısından takip ediliyor."
 key_points:
   - "Kasım ayı ham petrol ithalatı günlük 12,2 milyon varil ile son dokuz ayın zirvesinde."

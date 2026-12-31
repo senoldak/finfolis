@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatı dört ayın en düşük seviyesi yakınında işlem görüyor"
+title: "Petrol Fiyatı Dört Ayın En Düşük Seviyesi Yakınında İşlem Görüyor"
 description: "Hürmüz Boğazı'ndaki saldırılar arz fazlası endişeleriyle dengelenirken petrol fiyatları son dört ayın dip seviyelerinde seyrediyor. West Texas Intermediate türü ham petrol 77 dolar civarında işlem görüyor."
 date: 2026-12-15T00:10:46.000Z
 category: "piyasalar"

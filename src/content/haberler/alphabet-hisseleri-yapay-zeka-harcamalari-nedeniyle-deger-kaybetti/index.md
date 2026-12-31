@@ -1,5 +1,5 @@
 ---
-title: "Alphabet hisseleri yapay zeka harcamaları nedeniyle değer kaybetti"
+title: "Alphabet Hisseleri Yapay Zeka Harcamaları Nedeniyle Değer Kaybetti"
 description: "Google'ın ana şirketi Alphabet'in hisseleri, üçüncü çeyrek bilançosunun beklentileri karşılayamaması ve artan yapay zeka harcamalarıyla yüzde 13 değer kaybetti. Şirketin serbest nakit akışının negatif bölgeye gerilemesi yatırımcılar arasında endişe yarattı."
 date: 2026-10-29T14:11:28.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "9,1 milyar dolar"
   - etiket: "Sermaye harcamaları"
     deger: "51,4 milyar dolar"
-grafik: {"baslik":"Alphabet üçüncü çeyrek finansal göstergeleri","simge":"lira","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"Net kâr","metin":"26,17","deger":26.17},{"etiket":"Toplam gelir","metin":"127,58","deger":127.58},{"etiket":"Sermaye harcamaları","metin":"51,4","deger":51.4},{"etiket":"Google Bulut geliri","metin":"30,71","deger":30.71}]}
+grafik: {"baslik":"Alphabet Üçüncü Çeyrek Finansal Göstergeleri","simge":"lira","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"Net kâr","metin":"26,17","deger":26.17},{"etiket":"Toplam gelir","metin":"127,58","deger":127.58},{"etiket":"Sermaye harcamaları","metin":"51,4","deger":51.4},{"etiket":"Google Bulut geliri","metin":"30,71","deger":30.71}]}
 why_matters: "Alphabet'in yapay zeka altyapısına yönelik devasa harcamaları, bu yatırımların ne zaman kâra dönüşeceği konusunda piyasalarda belirsizlik yaratıyor. Şirketin ana gelir kaynağı olan reklamcılık büyümesinin yavaşlaması da yatırımcıların teknoloji devinin gelecekteki kârlılığına dair endişelerini artırıyor."
 key_points:
   - "Alphabet hisseleri, üçüncü çeyrek sonuçlarının ardından yüzde 13,4 değer kaybetti."

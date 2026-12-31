@@ -1,5 +1,5 @@
 ---
-title: "Spines, yapay zeka destekli yayıncılık platformu için 64 milyon dolar yatırım aldı"
+title: "Spines, Yapay Zeka Destekli Yayıncılık Platformu İçin 64 Milyon Dolar Yatırım Aldı"
 description: "Yapay zeka tabanlı yayıncılık girişimi Spines, faaliyetlerini büyütmek amacıyla 64 milyon dolar tutarında yeni finansman sağladığını duyurdu. Şirket, bu kaynağı ürün geliştirme ve uluslararası pazarlara açılma süreçlerinde kullanmayı hedefliyor."
 date: 2026-11-09T16:16:39.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "Yüzde 400"
   - etiket: "Yazar sayısı"
     deger: "8.000"
-tablo: {"baslik":"Finansman kaynakları","sutunlar":["Kaynak Türü","Tutar"],"satirlar":[["Öz sermaye","29 milyon dolar"],["Borç finansmanı","35 milyon dolar"]]}
-grafik: {"baslik":"Platformun ulaştığı büyüklük","simge":"sepet","birimEtiket":"adet","birim":1000,"satirlar":[{"etiket":"Yazar sayısı","metin":"8.000","deger":8000},{"etiket":"Kitap sayısı","metin":"12.000","deger":12000}]}
+tablo: {"baslik":"Finansman Kaynakları","sutunlar":["Kaynak Türü","Tutar"],"satirlar":[["Öz sermaye","29 milyon dolar"],["Borç finansmanı","35 milyon dolar"]]}
+grafik: {"baslik":"Platformun Ulaştığı Büyüklük","simge":"sepet","birimEtiket":"adet","birim":1000,"satirlar":[{"etiket":"Yazar sayısı","metin":"8.000","deger":8000},{"etiket":"Kitap sayısı","metin":"12.000","deger":12000}]}
 why_matters: "Spines'ın yapay zeka destekli otomasyon modeli, yayıncılık süreçlerini hızlandırmayı ve yazarların eserlerini daha geniş pazarlara ulaştırmayı hedefliyor."
 key_points:
   - "Spines 64 milyon dolar yeni finansman sağladı."

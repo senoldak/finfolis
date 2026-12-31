@@ -1,5 +1,5 @@
 ---
-title: "St. Louis Fed Başkanı Musalem'den yeni faiz artışı sinyali"
+title: "St. Louis Fed Başkanı Musalem'den Yeni Faiz Artışı Sinyali"
 description: "St. Louis Federal Reserve Bankası Başkanı Alberto Musalem, enflasyonu hedefe düşürmek için ilave faiz artışlarının gerekli olduğunu belirtti. Bu açıklamalar, Federal Açık Piyasa Komitesi'nin temel faiz oranında artışa gitmesinden kısa bir süre sonra geldi."
 date: 2026-12-14T14:31:33.000Z
 category: "piyasalar"

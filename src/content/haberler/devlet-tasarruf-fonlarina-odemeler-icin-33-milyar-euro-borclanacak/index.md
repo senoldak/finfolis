@@ -1,5 +1,5 @@
 ---
-title: "Devlet tasarruf fonlarına ödemeler için 33 milyar euro borçlanacak"
+title: "Devlet Tasarruf Fonlarına Ödemeler İçin 33 Milyar Euro Borçlanacak"
 description: "İrlanda Mali Müşavirlik Konseyi, hızlanan kamu harcamaları nedeniyle devletin iki tasarruf fonuna yapılacak ödemeler için borçlanmak zorunda kalacağını bildirdi."
 date: 2026-12-02T00:01:01.000Z
 category: "ekonomi"

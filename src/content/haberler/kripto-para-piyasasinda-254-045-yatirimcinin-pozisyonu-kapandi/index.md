@@ -1,5 +1,5 @@
 ---
-title: "Kripto para piyasasında 254.045 yatırımcının pozisyonu kapandı"
+title: "Kripto Para Piyasasında 254.045 Yatırımcının Pozisyonu Kapandı"
 description: "Son 24 saat içinde kripto para piyasasında 254.045 yatırımcının pozisyonu zorunlu olarak kapatıldı. Toplamda 1,67 milyar dolar değerindeki işlem tasfiye edildi."
 date: 2026-10-30T17:21:30.000Z
 category: "kripto"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "560 milyon dolar"
   - etiket: "Ethereum tasfiye tutarı"
     deger: "360 milyon dolar"
-tablo: {"baslik":"Borsa bazlı tasfiye hacmi dağılımı","sutunlar":["Borsa","Pay"],"satirlar":[["Binance","Yaklaşık yüzde 50"],["Hyperliquid","Yüzde 19-22"],["OKX","Daha küçük pay"]]}
-grafik: {"baslik":"En çok tasfiye edilen kripto varlıklar (milyon dolar)","simge":"sepet","birimEtiket":"milyon dolar","birim":50,"satirlar":[{"etiket":"Bitcoin","metin":"560","deger":560},{"etiket":"Ethereum","metin":"360","deger":360}]}
+tablo: {"baslik":"Borsa Bazlı Tasfiye Hacmi Dağılımı","sutunlar":["Borsa","Pay"],"satirlar":[["Binance","Yaklaşık yüzde 50"],["Hyperliquid","Yüzde 19-22"],["OKX","Daha küçük pay"]]}
+grafik: {"baslik":"En Çok Tasfiye Edilen Kripto Varlıklar (Milyon Dolar)","simge":"sepet","birimEtiket":"milyon dolar","birim":50,"satirlar":[{"etiket":"Bitcoin","metin":"560","deger":560},{"etiket":"Ethereum","metin":"360","deger":360}]}
 why_matters: "Piyasadaki yoğun kaldıraçlı pozisyonların tasfiyesi, fiyat hareketlerini hızlandırarak piyasa oynaklığını artırıyor ve büyük borsalardaki güvenlik sorunlarının yatırımcıların fon yönetimi üzerindeki risklerini ortaya koyuyor."
 key_points:
   - "254.045 yatırımcının pozisyonu 24 saat içinde tasfiye edildi."

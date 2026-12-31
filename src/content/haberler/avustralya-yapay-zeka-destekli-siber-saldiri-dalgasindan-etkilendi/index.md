@@ -1,5 +1,5 @@
 ---
-title: "Avustralya yapay zekâ destekli siber saldırı dalgasından etkilendi"
+title: "Avustralya Yapay Zekâ Destekli Siber Saldırı Dalgasından Etkilendi"
 description: "Avustralya Başsavcısı, aralarında büyük şirketlerin de olduğu bir dizi kurumun yapay zekâ destekli siber saldırılara uğradığını bildirdi. Açıklama 9 Aralık 2026 tarihinde yapıldı."
 date: 2026-12-09T00:57:17.000Z
 category: "ekonomi"

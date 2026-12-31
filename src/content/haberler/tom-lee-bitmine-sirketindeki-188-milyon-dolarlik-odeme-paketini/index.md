@@ -1,5 +1,5 @@
 ---
-title: "Tom Lee, Bitmine şirketindeki 188 milyon dolarlık ödeme paketini savundu"
+title: "Tom Lee, Bitmine Şirketindeki 188 Milyon Dolarlık Ödeme Paketini Savundu"
 description: "Bitmine Immersion Technologies Yönetim Kurulu Başkanı Tom Lee, şirketin hisselerinde ve ether fiyatında yaşanan düşüşlerin gölgesinde 188 milyon dolarlık tazminat paketine yönelik eleştirileri yanıtladı. Lee, paketin büyük oranda performans hedeflerine bağlı olduğunu belirtti."
 date: 2026-12-24T13:43:10.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Ekim 2026"
   olay: "Kaynakta geleceğe yönelik belirli bir sonraki olay tarihi bulunmamaktadır."
-tablo: {"baslik":"Bitmine ve Ether performans verileri","sutunlar":["Varlık","Yıllık Değişim"],"satirlar":[["Bitmine Hisseleri","Yüzde 51 düşüş"],["Ether","Yüzde 48 düşüş"]]}
+tablo: {"baslik":"Bitmine ve Ether Performans Verileri","sutunlar":["Varlık","Yıllık Değişim"],"satirlar":[["Bitmine Hisseleri","Yüzde 51 düşüş"],["Ether","Yüzde 48 düşüş"]]}
 why_matters: "Şirket yöneticisinin yüksek tazminat paketi, hisse senetleri ve ether varlıklarındaki büyük düşüşlerin yaşandığı bir dönemde kamuoyunun ve yatırımcıların dikkatini çekmektedir."
 key_points:
   - "Tom Lee'nin tazminat paketi 188 milyon dolar değerinde"

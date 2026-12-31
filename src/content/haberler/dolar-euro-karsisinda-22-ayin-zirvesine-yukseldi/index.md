@@ -1,5 +1,5 @@
 ---
-title: "Dolar euro karşısında 22 ayın zirvesine yükseldi"
+title: "Dolar Euro Karşısında 22 Ayın Zirvesine Yükseldi"
 description: "ABD doları, merkez bankası tutanaklarının beklendiği günde euro karşısında son 22 ayın en yüksek seviyesine ulaştı. Dolar endeksi yıl genelinde yüzde 8,6 değer kazanma yolunda ilerliyor."
 date: 2026-12-29T19:32:16.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Aralık 2026"
   olay: "Fed toplantı tutanaklarının açıklanması"
-tablo: {"baslik":"Para birimlerinin 2026 yılı performans beklentisi","sutunlar":["Para Birimi","Yıllık Değişim"],"satirlar":[["Dolar Endeksi","yüzde 8,6"],["Euro","yüzde -9,5"]]}
+tablo: {"baslik":"Para Birimlerinin 2026 Yılı Performans Beklentisi","sutunlar":["Para Birimi","Yıllık Değişim"],"satirlar":[["Dolar Endeksi","yüzde 8,6"],["Euro","yüzde -9,5"]]}
 why_matters: "Fed'in faiz politikası ve doların küresel piyasalardaki gücü, küresel ticaret dengeleri üzerinde etkili olduğu için yakından takip ediliyor."
 key_points:
   - "Dolar endeksi 2026 yılında yüzde 8,6 değer kazandı."

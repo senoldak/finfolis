@@ -1,5 +1,5 @@
 ---
-title: "Apple yapay zekâ temsilcileri için uygulama mağazası geliştirmeyi değerlendiriyor"
+title: "Apple Yapay Zekâ Temsilcileri İçin Uygulama Mağazası Geliştirmeyi Değerlendiriyor"
 description: "Teknoloji devi Apple, kendi otonom yapay zekâ temsilcisi üzerinde çalışırken üçüncü taraf yazılımların ekosisteme nasıl dahil edileceğini inceliyor. Şirketin bu alana özel bir uygulama mağazası kurma fikrini tartıştığı bildiriliyor."
 date: 2026-12-06T15:07:26.000Z
 category: "borsa"

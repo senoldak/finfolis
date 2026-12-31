@@ -1,5 +1,5 @@
 ---
-title: "Kredi işlemlerindeki azalma küçük ölçekli şirket hisselerindeki düşüşü hızlandırıyor"
+title: "Kredi İşlemlerindeki Azalma Küçük Ölçekli Şirket Hisselerindeki Düşüşü Hızlandırıyor"
 description: "Hindistan piyasalarında marjlı işlem kolaylığı pozisyonlarındaki gerileme, küçük ölçekli hisselerdeki satış baskısını artırıyor. Eylül ayında 1,6 trilyon rupi ile rekor kıran toplam pozisyonlar 22 Ekim 2026 itibarıyla yaklaşık 1,54 trilyon rupiye geriledi."
 date: 2026-10-26T15:01:48.000Z
 category: "piyasalar"

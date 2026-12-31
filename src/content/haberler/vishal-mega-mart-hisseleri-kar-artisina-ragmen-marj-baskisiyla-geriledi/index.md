@@ -1,5 +1,5 @@
 ---
-title: "Vishal Mega Mart hisseleri kâr artışına rağmen marj baskısıyla geriledi"
+title: "Vishal Mega Mart Hisseleri Kâr Artışına Rağmen Marj Baskısıyla Geriledi"
 description: "Vishal Mega Mart hisseleri, şirketin mali yılının ikinci çeyreğinde kârını artırmasına rağmen kâr marjının daralmasıyla Çarşamba günü yüzde 8'in üzerinde geriledi. Şirket, marj baskısının festival zamanlamasındaki kaymadan kaynaklandığını bildirdi."
 date: 2026-10-21T09:09:13.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatı yapay zekâ tehdidiyle 41.000 doların altına geriledi"
+title: "Bitcoin Fiyatı Yapay Zekâ Tehdidiyle 41.000 Doların Altına Geriledi"
 description: "Kripto para birimi yapay zekâ şifreleme endişeleriyle bir ayda yarı yarıya değer kaybetti. Düşüş, 5 Aralık 2026 tarihinde hızlandı."
 date: 2026-12-05T15:23:35.000Z
 category: "piyasalar"

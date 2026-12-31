@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği'nde dijital euro ve nakit kullanımı için yasal çerçeve belirlendi"
+title: "Avrupa Birliği'nde Dijital Euro ve Nakit Kullanımı İçin Yasal Çerçeve Belirlendi"
 description: "Avrupa Birliği kurumları, dijital euronun yasal çerçevesi ve fiziksel nakit ödemelerin korunmasına yönelik anlaşmaya vardı. Düzenleme, dijital cüzdanlarda tutulabilecek miktara sınır getirilmesini ve işletmelerin nakit kabul etme zorunluluğunu içeriyor."
 date: 2026-12-10T02:53:45.000Z
 category: "ekonomi"

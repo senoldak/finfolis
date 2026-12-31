@@ -1,5 +1,5 @@
 ---
-title: "Armani hisse satışı için görüşmelerde sona yaklaştı"
+title: "Armani Hisse Satışı İçin Görüşmelerde Sona Yaklaştı"
 description: "İtalyan moda grubu Armani, kurucusu Giorgio Armani'nin vasiyeti doğrultusunda yüzde 15'lik hissesini satmak üzere görüşmeler yürütüyor. İşlemin 16 Aralık 2026'da duyurulması bekleniyor."
 date: 2026-12-15T14:32:00.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "16 Aralık 2026"
   olay: "Satış işleminin duyurulması bekleniyor."
-tablo: {"baslik":"Hissedarlık yapısı ve alıcılar","sutunlar":["Alıcı","Hisse Oranı"],"satirlar":[["L’Oreal","yüzde 10"],["EssilorLuxottica","yüzde 2"],["Armani Mirasçıları","yüzde 3"]]}
-grafik: {"baslik":"Hisse alım görüşmeleri","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"L’Oreal","metin":"10","deger":10},{"etiket":"Mirasçılar","metin":"3","deger":3},{"etiket":"EssilorLuxottica","metin":"2","deger":2}]}
+tablo: {"baslik":"Hissedarlık Yapısı ve Alıcılar","sutunlar":["Alıcı","Hisse Oranı"],"satirlar":[["L’Oreal","yüzde 10"],["EssilorLuxottica","yüzde 2"],["Armani Mirasçıları","yüzde 3"]]}
+grafik: {"baslik":"Hisse Alım Görüşmeleri","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"L’Oreal","metin":"10","deger":10},{"etiket":"Mirasçılar","metin":"3","deger":3},{"etiket":"EssilorLuxottica","metin":"2","deger":2}]}
 why_matters: "Giorgio Armani'nin vasiyeti doğrultusunda gerçekleşen bu satış, lüks sektöründe uzun süredir bağımsızlığını koruyan bir markanın kurumsal yapısında bir değişimin ilk adımını oluşturuyor."
 key_points:
   - "Armani, yüzde 15 hisse satışı için görüşmelerde sona yaklaştı."

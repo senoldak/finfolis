@@ -1,5 +1,5 @@
 ---
-title: "Jio Platforms halka arzına 2,5 trilyon rupi kurumsal talep geldi"
+title: "Jio Platforms Halka Arzına 2,5 Trilyon Rupi Kurumsal Talep Geldi"
 description: "Jio Platforms Limited'in ilk halka arzı, kurumsal yatırımcılardan 2,5 trilyon rupiyi aşan rekor talep gördü. Bu miktar, çapa yatırımcı miktarının 30 katından fazla oldu."
 date: 2026-10-19T17:28:35.000Z
 category: "piyasalar"

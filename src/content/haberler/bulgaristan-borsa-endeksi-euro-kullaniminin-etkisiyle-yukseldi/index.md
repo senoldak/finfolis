@@ -1,5 +1,5 @@
 ---
-title: "Bulgaristan borsa endeksi euro kullanımının etkisiyle yükseldi"
+title: "Bulgaristan Borsa Endeksi Euro Kullanımının Etkisiyle Yükseldi"
 description: "Sofix endeksi lev para biriminden çıkılmasından bu yana yüzde 95 değer kazandı. Bu gelişme 2026 yılında ülkenin borsasını dünyanın en iyi performans gösteren piyasası haline getirdi."
 date: 2026-12-21T06:28:08.000Z
 category: "piyasalar"

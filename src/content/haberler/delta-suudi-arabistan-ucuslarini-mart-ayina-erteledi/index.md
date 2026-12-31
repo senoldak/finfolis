@@ -1,5 +1,5 @@
 ---
-title: "Delta, Suudi Arabistan uçuşlarını mart ayına erteledi"
+title: "Delta, Suudi Arabistan Uçuşlarını Mart Ayına Erteledi"
 description: "Delta Air Lines, Riyad Havalimanı'na düzenlenen saldırıların ardından Suudi Arabistan seferlerinin başlangıcını mart ayına erteledi. Kararla birlikte 2.000'den fazla uçuş iptal edildi."
 date: 2026-10-12T15:48:28.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Salesforce hisseleri beklentinin altında kalan gelir tahminiyle düştü"
+title: "Salesforce Hisseleri Beklentinin Altında Kalan Gelir Tahminiyle Düştü"
 description: "Yazılım şirketi Salesforce, dördüncü çeyrek gelir beklentisini analist tahminlerinin altında açıkladı. Bu gelişmenin ardından şirketin hisseleri, mesai sonrası işlemlerde yaklaşık yüzde 11 değer kaybetti."
 date: 2026-12-02T22:59:41.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "03 Aralık 2026"
   olay: "Şirket dördüncü çeyrek gelir beklentisini açıkladı."
-tablo: {"baslik":"Gelir beklentileri ve gerçekleşenler","sutunlar":["Dönem","Tahmin (Milyar $)","Gerçekleşen (Milyar $)"],"satirlar":[["3. Çeyrek","11,45","11,63"],["4. Çeyrek","12,34","12,14-12,29"]]}
+tablo: {"baslik":"Gelir Beklentileri ve Gerçekleşenler","sutunlar":["Dönem","Tahmin (Milyar $)","Gerçekleşen (Milyar $)"],"satirlar":[["3. Çeyrek","11,45","11,63"],["4. Çeyrek","12,34","12,14-12,29"]]}
 why_matters: "Şirketin yapay zekâ odaklı büyüme stratejisinin kısa vadeli finansal sonuçlara henüz tam olarak yansımaması, yatırımcıların teknoloji şirketlerinin büyüme beklentilerini yeniden değerlendirmesine yol açıyor."
 key_points:
   - "Dördüncü çeyrek gelir tahmini 12,14-12,29 milyar dolar aralığında açıklandı."

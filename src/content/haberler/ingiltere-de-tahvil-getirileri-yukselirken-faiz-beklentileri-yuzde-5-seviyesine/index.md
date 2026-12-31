@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de tahvil getirileri yükselirken faiz beklentileri yüzde 5 seviyesine çıktı"
+title: "İngiltere'de Tahvil Getirileri Yükselirken Faiz Beklentileri Yüzde 5 Seviyesine Çıktı"
 description: "İngiltere'de borçlanma maliyetleri, faiz oranlarının 2027 sonuna kadar yüzde 5'e ulaşacağı beklentisiyle yükseldi. Piyasalarda, İngiltere Merkez Bankası'nın aralık ayında faiz artırımına gideceğine yönelik beklentiler yüzde 90'ın üzerinde seyrediyor."
 date: 2026-11-16T13:12:10.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "İngiltere Merkez Bankası Para Politikası Kurulu toplantısı"
-tablo: {"baslik":"İngiltere enflasyon ve faiz görünümü","sutunlar":["Gösterge","Oran"],"satirlar":[["Eylül enflasyonu","yüzde 3,5"],["Enflasyon hedefi","yüzde 2"],["Mevcut faiz oranı","yüzde 4"],["Beklenen faiz oranı (Aralık)","yüzde 4,25"]]}
+tablo: {"baslik":"İngiltere Enflasyon ve Faiz Görünümü","sutunlar":["Gösterge","Oran"],"satirlar":[["Eylül enflasyonu","yüzde 3,5"],["Enflasyon hedefi","yüzde 2"],["Mevcut faiz oranı","yüzde 4"],["Beklenen faiz oranı (Aralık)","yüzde 4,25"]]}
 why_matters: "İngiltere'de borçlanma maliyetlerinin artması, değişken faizli kredi kullanan milyonlarca hane halkını ve sabit faizli kredi sözleşmeleri sona erecek borçluları doğrudan etkileyerek hane bütçeleri üzerinde baskı oluşturuyor."
 key_points:
   - "İki yıl vadeli tahvil getirileri yüzde 5'in üzerine çıktı."

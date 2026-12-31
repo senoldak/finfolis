@@ -1,5 +1,5 @@
 ---
-title: "Çin, ABD Senatosunun çip tasarısına karşı önlem alacak"
+title: "Çin, ABD Senatosunun Çip Tasarısına Karşı Önlem Alacak"
 description: "ABD Senatosu, çip ihracatına yönelik denetimleri sıkılaştıran üç yasa tasarısını onayladı. Tasarıların yasalaşması için Temsilciler Meclisi'nin onayı ve Başkan'ın imzası gerekiyor."
 date: 2026-12-21T15:24:14.000Z
 category: "ekonomi"

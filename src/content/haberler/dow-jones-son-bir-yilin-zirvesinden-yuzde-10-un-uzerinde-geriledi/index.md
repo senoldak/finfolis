@@ -1,5 +1,5 @@
 ---
-title: "Dow Jones son bir yılın zirvesinden yüzde 10'un üzerinde geriledi"
+title: "Dow Jones Son Bir Yılın Zirvesinden Yüzde 10'un Üzerinde Geriledi"
 description: "Dow Jones, son 12 ayın en yüksek kapanışı olan 54.349,12 puan seviyesinin yüzde 11,4 altında; son kapanış 48.147,33 puan."
 date: 2026-11-19T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Rusya'dan yabancı yatırımcılara altı aylık kripto sınırlaması"
+title: "Rusya'dan Yabancı Yatırımcılara Altı Aylık Kripto Sınırlaması"
 description: "Rusya Merkez Bankası, bazı ülkelerden gelen yatırımcıların Rus aracı kurumlar üzerinden kripto para satın almasını engelleme kararı aldı. Bu adım, ülkenin ilk borsa işlem gören kripto piyasasının açılmasından bir gün önce duyuruldu."
 date: 2026-12-01T02:06:47.000Z
 category: "kripto"

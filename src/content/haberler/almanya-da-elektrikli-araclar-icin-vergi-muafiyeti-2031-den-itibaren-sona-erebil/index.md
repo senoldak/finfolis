@@ -1,5 +1,5 @@
 ---
-title: "Almanya'da elektrikli araçlar için vergi muafiyeti 2031'den itibaren sona erebilir"
+title: "Almanya'da Elektrikli Araçlar İçin Vergi Muafiyeti 2031'den İtibaren Sona Erebilir"
 description: "Almanya Maliye Bakanlığı, 2031 yılından itibaren trafiğe çıkacak elektrikli araçlar için uygulanan vergi muafiyetinin kaldırılmasını önerdi. Bakanlık, araç vergilendirme sisteminde de değişikliğe gidilmesini değerlendiriyor."
 date: 2026-12-04T10:36:53.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2031"
   olay: "Yeni vergi hesaplama yönteminin yürürlüğe girebileceği tarih"
-tablo: {"baslik":"Araç vergisi gelirlerindeki değişim","sutunlar":["Yıl","Gelir (Milyar Avro)"],"satirlar":[["2020","7,58"],["2025","7,3"]]}
+tablo: {"baslik":"Araç Vergisi Gelirlerindeki Değişim","sutunlar":["Yıl","Gelir (Milyar Avro)"],"satirlar":[["2020","7,58"],["2025","7,3"]]}
 why_matters: "Almanya'nın vergi sistemindeki bu olası değişiklik, elektrikli araçların maliyet avantajını azaltarak otomobil piyasasındaki talebi ve geçiş sürecini etkileyebilir."
 key_points:
   - "1 Ocak 2031'den itibaren yeni tescil edilecek elektrikli araçlarda vergi muafiyeti kalkabilir"

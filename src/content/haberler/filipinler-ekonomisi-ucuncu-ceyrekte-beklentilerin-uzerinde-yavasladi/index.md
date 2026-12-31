@@ -1,5 +1,5 @@
 ---
-title: "Filipinler ekonomisi üçüncü çeyrekte beklentilerin üzerinde yavaşladı"
+title: "Filipinler Ekonomisi Üçüncü Çeyrekte Beklentilerin Üzerinde Yavaşladı"
 description: "Filipinler ekonomisi üçüncü çeyrekte yüzde 2,1 büyüme kaydetti ve beşinci çeyrekte de yavaşlamasını sürdürdü. Hükümetin yıllık büyüme hedefinin alt sınırına ulaşabilmesi için dördüncü çeyrekte yüzde 6,3 büyümesi gerekiyor."
 date: 2026-11-09T04:15:00.000Z
 category: "ekonomi"

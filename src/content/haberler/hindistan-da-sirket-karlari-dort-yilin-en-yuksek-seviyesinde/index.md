@@ -1,5 +1,5 @@
 ---
-title: "Hindistan'da şirket kârları dört yılın en yüksek seviyesinde"
+title: "Hindistan'da Şirket Kârları Dört Yılın En Yüksek Seviyesinde"
 description: "Hindistan'ın en büyük 50 şirketini kapsayan Nifty 50 endeksinde kârlar, eylül çeyreğinde yüzde 19 ile yüzde 27 arasında artış gösterdi. Bu sonuç, şirketlerin son dört yılın en güçlü kâr büyümesini kaydettiğine işaret ediyor."
 date: 2026-11-17T09:50:16.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 22"
   - etiket: "Emkay Satış Büyümesi"
     deger: "yüzde 24,6"
-tablo: {"baslik":"Gelir büyümesi tahminleri","sutunlar":["Kurum","Tahmin"],"satirlar":[["PhillipCapital","yüzde 22"],["Emkay","yüzde 24,6"]]}
+tablo: {"baslik":"Gelir Büyümesi Tahminleri","sutunlar":["Kurum","Tahmin"],"satirlar":[["PhillipCapital","yüzde 22"],["Emkay","yüzde 24,6"]]}
 why_matters: "Şirket kârlarındaki bu geniş tabanlı artış, piyasalarda iyimserliği artırarak yabancı sermaye girişlerini destekliyor."
 key_points:
   - "Nifty 50 şirketlerinin net kârı eylül çeyreğinde yüzde 19 ile yüzde 27 arasında arttı."

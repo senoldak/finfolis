@@ -1,5 +1,5 @@
 ---
-title: "Kripto hırsızlıkları 2026 yılında 9,6 milyar dolara ulaştı"
+title: "Kripto Hırsızlıkları 2026 Yılında 9,6 Milyar Dolara Ulaştı"
 description: "Blokzincir güvenlik şirketi CertiK'in verilerine göre, kripto para sektöründe yaşanan güvenlik ihlalleri 2026 yılında rekor seviyeye çıktı. Toplam kayıp, bir önceki yıla kıyasla yüzde 149 arttı."
 date: 2026-12-15T09:48:27.000Z
 category: "kripto"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.ctb53PN7NKWSEWAH.1qKpneZ+l1CF26JadzgBZ7nLT/Fd4WJSF3q2mUTqyqo8kXvhNRQ1rUGQn2YYTfOdhV/Q3ZTyWOhcKcFMeHRDtPhVc2M+dNi7Pm5jaF5xxVe7c/qvt2RLfWIoLNSLIdM1a3HdWFJOg5w7jErURI5RJCE9wdxGdRuIzawPhsIjv4bBsYcd2oVfJC3jCk9hLkmb3cwyrKXCcIkomqdwINHSuD7JvHozUgzzuLuLHMRvBn/gyReKymDrqrgKXnRXuI7My0Z0kkeieWedkRNzbV12U4N0dfpZ"
-tablo: {"baslik":"Kripto güvenlik olayları karşılaştırması","sutunlar":["Gösterge","2025","2026"],"satirlar":[["Toplam güvenlik olayı","799","850"],["Cüzdan ihlalleri","12","87"]]}
+tablo: {"baslik":"Kripto Güvenlik Olayları Karşılaştırması","sutunlar":["Gösterge","2025","2026"],"satirlar":[["Toplam güvenlik olayı","799","850"],["Cüzdan ihlalleri","12","87"]]}
 why_matters: "Kripto ekosistemindeki güvenlik ihlallerinin rekor seviyeye ulaşması, dijital varlık piyasalarında yatırımcı güvenliği ve altyapı dayanıklılığı konusundaki risklerin arttığını gösteriyor."
 cover: kapak.png
 coverAlt: "Küresel · Kripto hırsızlıkları 2026 yılında 9,6 milyar dolara ulaştı"

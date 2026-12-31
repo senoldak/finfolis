@@ -1,5 +1,5 @@
 ---
-title: "Razorpay halka arz için onay aldı"
+title: "Razorpay Halka Arz İçin Onay Aldı"
 description: "Finansal teknoloji şirketi Razorpay, halka arz planı için piyasa düzenleyicisi SEBI'den onay aldı. Şirketin halka arz yoluyla 600 milyon dolar fon toplamayı hedeflediği belirtiliyor."
 date: 2026-11-13T16:19:54.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Çekya Merkez Bankası tokenlaştırılmış tahvil denemeleri yaptı"
+title: "Çekya Merkez Bankası Tokenlaştırılmış Tahvil Denemeleri Yaptı"
 description: "Çekya Merkez Bankası, dağıtık defter teknolojisi kullanarak tahvil ve repo işlemleri gerçekleştirdi. Banka yönetimi, bu tür işlemlerde merkez bankası parasının kullanılmasını hedefleyerek özel stablecoin'lere olan ihtiyacı sınırlamayı amaçlıyor."
 date: 2026-11-13T08:30:07.000Z
 category: "kripto"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "10 Kasım 2026"
   - etiket: "Pontes başlangıç tarihi"
     deger: "21 Eylül 2026"
-tablo: {"baslik":"Tokenlaştırılmış varlık yerleşim modelleri","sutunlar":["Model","Başlangıç","Ödeme Aracı"],"satirlar":[["CNB Denemesi","Ekim 2026","Açıklanmadı"],["Pontes","21 Eylül 2026","Merkez bankası parası"]]}
+tablo: {"baslik":"Tokenlaştırılmış Varlık Yerleşim Modelleri","sutunlar":["Model","Başlangıç","Ödeme Aracı"],"satirlar":[["CNB Denemesi","Ekim 2026","Açıklanmadı"],["Pontes","21 Eylül 2026","Merkez bankası parası"]]}
 why_matters: "Merkez bankalarının dijital varlık işlemlerinde kendi para birimlerini kullanma çabası, özel stablecoin'lerin finansal piyasalardaki kullanım alanlarını daraltma potansiyeli taşıyor."
 cover: kapak.png
 coverAlt: "Küresel · Çekya Merkez Bankası tokenlaştırılmış tahvil denemeleri yaptı"

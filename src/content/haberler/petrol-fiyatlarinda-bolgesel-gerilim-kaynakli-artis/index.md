@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatlarında bölgesel gerilim kaynaklı artış"
+title: "Petrol Fiyatlarında Bölgesel Gerilim Kaynaklı Artış"
 description: "Hürmüz Boğazı'ndaki tanker saldırıları ve bölgedeki arz endişeleriyle petrol fiyatları 1 Aralık 2026'da yüzde 5'e yakın yükseldi. Brent petrolün varil fiyatı 94,67 dolara ulaştı."
 date: 2026-12-01T16:33:42.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 4,68"
   - etiket: "WTI petrol artış"
     deger: "yüzde 4,92"
-tablo: {"baslik":"Petrol fiyatları (1 Aralık 2026)","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent","94,67","4,68"],["Batı Teksas (WTI)","86,45","4,92"]]}
-grafik: {"baslik":"Petrol fiyatlarındaki günlük değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Brent petrol","metin":"4,68","deger":4.68},{"etiket":"Batı Teksas (WTI)","metin":"4,92","deger":4.92}]}
+tablo: {"baslik":"Petrol Fiyatları (1 Aralık 2026)","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent","94,67","4,68"],["Batı Teksas (WTI)","86,45","4,92"]]}
+grafik: {"baslik":"Petrol Fiyatlarındaki Günlük Değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Brent petrol","metin":"4,68","deger":4.68},{"etiket":"Batı Teksas (WTI)","metin":"4,92","deger":4.92}]}
 why_matters: "Hürmüz Boğazı, küresel petrol sevkiyatı için kullanılan bir geçiş noktasıdır. Bölgedeki güvenlik riskleri, arz görünümüne ilişkin piyasa değerlendirmelerini etkilemektedir."
 key_points:
   - "Brent petrolün varil fiyatı 94,67 dolara yükseldi."

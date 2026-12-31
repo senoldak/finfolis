@@ -1,5 +1,5 @@
 ---
-title: "South Eastern Coalfields halka arz için taslak belgelerini sundu"
+title: "South Eastern Coalfields Halka Arz İçin Taslak Belgelerini Sundu"
 description: "Coal India'nın bağlı ortaklığı South Eastern Coalfields, ilk halka arzı için SEBI'ye taslak belgelerini iletti. Halka arz kapsamında 668,1 milyon adet hissenin satışı planlanıyor."
 date: 2026-11-02T17:20:10.000Z
 category: "piyasalar"

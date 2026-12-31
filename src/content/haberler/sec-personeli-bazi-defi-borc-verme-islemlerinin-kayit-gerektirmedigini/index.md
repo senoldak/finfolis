@@ -1,5 +1,5 @@
 ---
-title: "SEC personeli bazı DeFi borç verme işlemlerinin kayıt gerektirmediğini açıkladı"
+title: "SEC Personeli Bazı DeFi Borç Verme İşlemlerinin Kayıt Gerektirmediğini Açıkladı"
 description: "ABD Menkul Kıymetler ve Borsa Komisyonu (SEC) çalışanları, belirli merkeziyetsiz finans (DeFi) borç verme havuzlarının menkul kıymet kaydı gerektirmediğini duyurdu. Açıklamada, bu muafiyetin hangi koşullarda geçerli olacağı detaylandırıldı."
 date: 2026-12-17T00:44:15.000Z
 category: "kripto"

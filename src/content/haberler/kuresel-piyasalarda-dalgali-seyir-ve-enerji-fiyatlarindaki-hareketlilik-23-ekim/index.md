@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda dalgalı seyir ve enerji fiyatlarındaki hareketlilik · 23 Ekim, kapanış"
+title: "Küresel Piyasalarda Dalgalı Seyir ve Enerji Fiyatlarındaki Hareketlilik · 23 Ekim, Kapanış"
 description: "Borsa ve piyasalarda yapay zeka endişeleriyle hareketli bir hafta geride kalırken, enerji fiyatları ve şirket gelişmeleri öne çıktı. Yatırımcılar kurumsal bilançoları ve Federal Rezerv toplantısını bekliyor."
 date: 2026-10-23T21:02:36.000Z
 category: "piyasalar"

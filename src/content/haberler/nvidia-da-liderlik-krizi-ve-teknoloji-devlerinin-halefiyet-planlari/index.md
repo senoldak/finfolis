@@ -1,5 +1,5 @@
 ---
-title: "Nvidia'da liderlik krizi ve teknoloji devlerinin halefiyet planları"
+title: "Nvidia'da Liderlik Krizi ve Teknoloji Devlerinin Halefiyet Planları"
 description: "Nvidia yönetiminin baş üst yöneticisi Jensen Huang'ı yeniden göreve getirmesi, teknoloji şirketlerindeki liderlik geçiş planlarını gündeme getirdi. Apple ve Samsung gibi diğer devlerin aksine Nvidia'nın belirgin bir halefiyet planının bulunmaması yatırımcıları endişelendirdi."
 date: 2026-11-25T03:00:00.000Z
 category: "ekonomi"

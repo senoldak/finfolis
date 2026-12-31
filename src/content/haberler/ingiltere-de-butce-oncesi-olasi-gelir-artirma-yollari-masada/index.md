@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de bütçe öncesi olası gelir artırma yolları masada"
+title: "İngiltere'de Bütçe Öncesi Olası Gelir Artırma Yolları Masada"
 description: "Hükümetin bütçe açığını kapatmak ve harcamaları finanse etmek için değerlendirdiği dört farklı seçenek arasında banka vergileri ve çevrim içi pazar yerleri yer alıyor. Ekonomistlere göre bütçe tamponu son altı ayda yaklaşık 24 milyar sterlinden 11 milyar sterline geriledi."
 date: 2026-10-25T06:00:15.000Z
 category: "ekonomi"

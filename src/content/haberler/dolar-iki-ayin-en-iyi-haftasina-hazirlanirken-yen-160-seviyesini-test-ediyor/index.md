@@ -1,5 +1,5 @@
 ---
-title: "Dolar iki ayın en iyi haftasına hazırlanırken yen 160 seviyesini test ediyor"
+title: "Dolar İki Ayın En İyi Haftasına Hazırlanırken Yen 160 Seviyesini Test Ediyor"
 description: "ABD doları, faiz artışı beklentileriyle son iki ayın en güçlü haftalık performansına yöneldi. Japon yeni ise 160 seviyesine yakın seyrederek müdahale endişelerini gündeme taşıdı."
 date: 2026-11-13T09:56:57.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
   - etiket: "Japon yeni"
     deger: "159,90"
 tablo: {"baslik":"Haftalık Değişimler","sutunlar":["Varlık","Haftalık Değişim"],"satirlar":[["Dolar Endeksi","Yüzde 0,9"],["Euro","Yüzde -0,7"],["Japon Yeni","Yüzde -0,9"],["Bitcoin","Yüzde -3,8"]]}
-grafik: {"baslik":"Döviz ve piyasa göstergeleri","simge":"lira","birimEtiket":"değer","birim":10,"satirlar":[{"etiket":"Dolar endeksi","metin":"103,17","deger":103.17},{"etiket":"Yen (dolar karşısında)","metin":"159,90","deger":159.9},{"etiket":"Euro (dolar karşısında)","metin":"1,1065","deger":1.1065}]}
+grafik: {"baslik":"Döviz ve Piyasa Göstergeleri","simge":"lira","birimEtiket":"değer","birim":10,"satirlar":[{"etiket":"Dolar endeksi","metin":"103,17","deger":103.17},{"etiket":"Yen (dolar karşısında)","metin":"159,90","deger":159.9},{"etiket":"Euro (dolar karşısında)","metin":"1,1065","deger":1.1065}]}
 why_matters: "ABD dolarındaki güçlenme, küresel piyasalarda enflasyon beklentilerini ve merkez bankalarının faiz politikalarına yönelik tahminleri doğrudan etkiliyor."
 key_points:
   - "Fed'in 50 baz puan faiz artırma ihtimali yüzde 12,1'e yükseldi."

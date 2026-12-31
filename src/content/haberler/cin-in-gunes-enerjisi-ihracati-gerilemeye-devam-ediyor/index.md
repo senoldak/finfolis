@@ -1,5 +1,5 @@
 ---
-title: "Çin'in güneş enerjisi ihracatı gerilemeye devam ediyor"
+title: "Çin'in Güneş Enerjisi İhracatı Gerilemeye Devam Ediyor"
 description: "Çin'in güneş enerjisi ekipmanı ihracatı eylül ayında geçen yılın aynı dönemine göre yüzde 6,4 oranında azaldı. Pekin yönetimi, bazı güneş enerjisi üretim teknolojilerine ihracat kısıtlamaları getirmeyi değerlendiriyor."
 date: 2026-10-19T12:30:00.000Z
 category: "piyasalar"

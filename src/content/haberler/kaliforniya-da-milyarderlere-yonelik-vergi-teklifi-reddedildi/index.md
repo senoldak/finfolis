@@ -1,5 +1,5 @@
 ---
-title: "Kaliforniya'da milyarderlere yönelik vergi teklifi reddedildi"
+title: "Kaliforniya'da Milyarderlere Yönelik Vergi Teklifi Reddedildi"
 description: "Kaliforniya eyaletinde milyarderlerden bir defaya mahsus yüzde 5 oranında vergi alınmasını öngören teklif, teknoloji dünyasının yoğun finansal müdahalesiyle reddedildi. Karşıt kampanya, eyalet tarihindeki en yüksek harcamayı yaparak toplam 425 milyon dolar fon topladı."
 date: 2026-11-10T13:19:35.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2028"
   olay: "Sağlık işçileri milyarder vergisi için yeniden sandığa dönebilir"
-tablo: {"baslik":"Kampanya finansman karşılaştırması","sutunlar":["Kampanya Grubu","Toplanan Fon (Dolar)"],"satirlar":[["Karşıt Kampanya","425 milyon"],["Destekçi Kampanya","31 milyon"]]}
+tablo: {"baslik":"Kampanya Finansman Karşılaştırması","sutunlar":["Kampanya Grubu","Toplanan Fon (Dolar)"],"satirlar":[["Karşıt Kampanya","425 milyon"],["Destekçi Kampanya","31 milyon"]]}
 why_matters: "Bu gelişme, büyük teknoloji şirketlerinin ve milyarderlerin siyasi süreçler ve yasa teklifleri üzerindeki finansal etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Proposition 40 oylaması reddedildi"

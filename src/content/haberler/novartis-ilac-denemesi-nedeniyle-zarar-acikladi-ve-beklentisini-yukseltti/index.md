@@ -1,5 +1,5 @@
 ---
-title: "Novartis ilaç denemesi nedeniyle zarar açıkladı ve beklentisini yükseltti"
+title: "Novartis İlaç Denemesi Nedeniyle Zarar Açıkladı ve Beklentisini Yükseltti"
 description: "İsviçreli ilaç üreticisi Novartis, bir ilaç denemesindeki aksaklık nedeniyle 1,9 milyar dolar zarar yazarken yıl sonu beklentisini yükseltti. Şirket üçüncü çeyrek faaliyet gelirinde yüzde 61 düşüş bildirdi."
 date: 2026-10-27T10:10:05.000Z
 category: "ekonomi"

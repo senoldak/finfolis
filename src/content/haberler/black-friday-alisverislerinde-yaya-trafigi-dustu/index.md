@@ -1,5 +1,5 @@
 ---
-title: "Black Friday alışverişlerinde yaya trafiği düştü"
+title: "Black Friday Alışverişlerinde Yaya Trafiği Düştü"
 description: "İngiltere'de bu yılki Black Friday alışverişlerinde yaya trafiği geçen yıla göre yüzde 9,9 azaldı. Caddeler düşüşten en çok etkilenen yerler oldu."
 date: 2026-11-29T14:27:45.000Z
 category: "piyasalar"

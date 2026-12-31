@@ -1,5 +1,5 @@
 ---
-title: "Coinbase üst yöneticisi kripto güvenliği için acil durum ilan etti"
+title: "Coinbase Üst Yöneticisi Kripto Güvenliği İçin Acil Durum İlan Etti"
 description: "Ulusal Güvenlik Ajansı ve teknoloji devlerinin çarşamba akşamı yayımladığı ortak açıklamanın ardından Bitcoin fiyatı yüzde 15'e yakın geriledi. Gelişmeler, yapay zekâ modellerinin şifreleme sistemlerini beklenenden önce aşabileceği endişelerini artırdı."
 date: 2026-12-03T22:36:59.000Z
 category: "ekonomi"

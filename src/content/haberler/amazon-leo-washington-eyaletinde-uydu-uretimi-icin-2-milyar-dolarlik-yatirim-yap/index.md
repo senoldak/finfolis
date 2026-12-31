@@ -1,5 +1,5 @@
 ---
-title: "Amazon Leo, Washington eyaletinde uydu üretimi için 2 milyar dolarlık yatırım yapacak"
+title: "Amazon Leo, Washington Eyaletinde Uydu Üretimi İçin 2 Milyar Dolarlık Yatırım Yapacak"
 description: "Amazon, düşük yörünge uydu internet girişimi Amazon Leo için Washington'da yaklaşık 2 milyar dolarlık yatırım planını açıkladı. Şirket, bu yatırımla uydu üretim kapasitesini artırmayı ve araştırma faaliyetlerini genişletmeyi hedefliyor."
 date: 2026-12-02T21:14:16.000Z
 category: "ekonomi"
@@ -28,10 +28,10 @@ coverAlt: "Amazon hissesi son altı ay günlük kapanış grafiği: altı ayda +
 
 Amazon, 2 Aralık 2026 tarihinde yaptığı açıklamada, düşük yörünge uydu internet girişimi Amazon Leo'nun Washington eyaletinin Puget Sound bölgesine yaklaşık 2 milyar dolar tutarında yatırım yapacağını duyurdu. Bu yatırım, şirketin uydu üretim ve araştırma tesislerini genişletmesini sağlıyor. Amazon'un düşük yörünge uydu ağı, mevcut ağların erişim sağlayamadığı bölgelere ve topluluklara yüksek hızlı internet hizmeti götürmeyi amaçlıyor. Şirket, bu girişimiyle SpaceX'in Starlink hizmetiyle rekabet etmeyi hedefliyor. Amazon Leo, hâlihazırda ilk nesil uydu ağını kurma sürecine devam ediyor ve yörüngede 400'den fazla uydu bulunduruyor.
 
-### Üretim ve araştırma tesisleri
+### Üretim ve Araştırma Tesisleri
 
 Yatırım planı, Seattle Limanı'nda yeni bir uydu üretim tesisinin inşasını ve Bellevue'de bir araştırma ve geliştirme kampüsünün kurulmasını kapsıyor. Seattle'da inşa edilecek iki katlı fabrikanın, Amazon Leo'nun mevcut uydu üretim kapasitesini üç katından fazla artırması bekleniyor. 2028 yılında üretime hazır hale gelmesi planlanan bu tesis, uyduların Florida'daki Cape Canaveral ve diğer fırlatma sahalarına gönderilmeden önce depolanması, nakliyesi ve lojistik süreçlerinin yönetilmesi için gerekli alanları da bünyesinde barındıracak.
 
-### Operasyonel merkez ve istihdam
+### Operasyonel Merkez ve İstihdam
 
 Bellevue'de kurulacak kampüs, Amazon Leo'nun uzun vadeli araştırma, geliştirme ve operasyonel merkezi olacak. Bu merkezde uydu araştırmaları, tasarım, prototipleme, test süreçleri, ağ mühendisliği ve görev operasyonları üzerinde çalışan ekipler bir araya getirilecek. Amazon'un paylaştığı bilgilere göre, bu yatırımın Puget Sound bölgesinde 1.400'den fazla kişiye istihdam sağlaması öngörülüyor. Bu adım, merkezi Seattle'da bulunan Amazon'un Washington eyaletindeki varlığını daha da genişletmesini sağlayacak.

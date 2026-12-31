@@ -1,5 +1,5 @@
 ---
-title: "Japonya'da imalat aktivitesi aralık ayında dört ayın zirvesine çıktı"
+title: "Japonya'da İmalat Aktivitesi Aralık Ayında Dört Ayın Zirvesine Çıktı"
 description: "S&P Global'in verilerine göre, imalat satın alma yöneticileri endeksi (PMI) aralık ayında 54,8 seviyesine yükseldi."
 date: 2026-12-16T00:32:34.000Z
 category: "ekonomi"

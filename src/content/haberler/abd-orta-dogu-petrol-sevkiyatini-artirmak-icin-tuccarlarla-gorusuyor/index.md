@@ -1,5 +1,5 @@
 ---
-title: "ABD, Orta Doğu petrol sevkiyatını artırmak için tüccarlarla görüşüyor"
+title: "ABD, Orta Doğu Petrol Sevkiyatını Artırmak İçin Tüccarlarla Görüşüyor"
 description: "ABD, Hürmüz Boğazı'nı yeniden açma çabalarının sonuçsuz kalması üzerine emtia tüccarlarından destek talep ediyor. 9 Aralık 2026 itibarıyla devam eden tanker saldırıları ve lojistik sorunlar küresel arzı kısıtlamayı sürdürüyor."
 date: 2026-12-09T23:00:00.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "İşsizlik oranı kasımda yüzde 4,8 seviyesine geriledi"
+title: "İşsizlik Oranı Kasımda Yüzde 4,8 Seviyesine Geriledi"
 description: "Kasım 2026 döneminde işsizlik oranı yüzde 4,9 seviyesinden yüzde 4,8 seviyesine düştü. Yarı zamanlı istihdam artarken tam zamanlı istihdamda düşüş görüldü."
 date: 2026-12-17T00:49:42.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Nasdaq vadeli işlemleri yüzde 2,3 geriledi"
+title: "Nasdaq Vadeli İşlemleri Yüzde 2,3 Geriledi"
 description: "Teknoloji şirketlerindeki yapay zeka endişeleri piyasaları baskılarken Nasdaq vadeli işlemleri yüzde 2,3 oranında düştü. Alphabet, Amazon ve Intel hisselerindeki düşüşler küresel piyasalarda hareketliliğe neden oldu."
 date: 2026-10-30T12:18:50.000Z
 category: "ekonomi"

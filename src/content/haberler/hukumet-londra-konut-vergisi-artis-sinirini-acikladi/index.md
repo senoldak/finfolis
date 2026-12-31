@@ -1,5 +1,5 @@
 ---
-title: "Hükümet Londra'da konut vergisi artış sınırını açıkladı"
+title: "Hükümet Londra'da Konut Vergisi Artış Sınırını Açıkladı"
 description: "Konut vergilerinde yüzde 5'in üzerindeki dev artış planlarından vazgeçildi. Karar, 17 Aralık 2026 tarihinde duyuruldu."
 date: 2026-12-17T16:55:00.000Z
 category: "piyasalar"
@@ -13,7 +13,7 @@ rakamlar:
 sirada:
   tarih: "2029"
   olay: "Windsor ve Maidenhead için yüzde 5'lik vergi artış sınırı süresi"
-tablo: {"baslik":"Konut vergisi düzenlemesi","sutunlar":["Bölge","Durum"],"satirlar":[["Wandsworth","Yüzde 5 Sınırı"],["Westminster","Yüzde 5 Sınırı"],["Hammersmith ve Fulham","Yüzde 5 Sınırı"],["Londra Şehri","Yüzde 5 Sınırı"],["Kensington ve Chelsea","Yüzde 5 Sınırı"]]}
+tablo: {"baslik":"Konut Vergisi Düzenlemesi","sutunlar":["Bölge","Durum"],"satirlar":[["Wandsworth","Yüzde 5 Sınırı"],["Westminster","Yüzde 5 Sınırı"],["Hammersmith ve Fulham","Yüzde 5 Sınırı"],["Londra Şehri","Yüzde 5 Sınırı"],["Kensington ve Chelsea","Yüzde 5 Sınırı"]]}
 why_matters: "Bu karar, yerel yönetimlerin bütçe planlamalarını ve bölge sakinlerinin ödeyeceği vergi yükünü doğrudan etkileyen bir politika değişikliğini temsil ediyor."
 key_points:
   - "Londra'da konut vergisi artışlarına yüzde 5 tavanı getirildi."

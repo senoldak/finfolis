@@ -1,5 +1,5 @@
 ---
-title: "Intel üçüncü çeyrek sonuçları ve dördüncü çeyrek beklentileri"
+title: "Intel Üçüncü Çeyrek Sonuçları ve Dördüncü Çeyrek Beklentileri"
 description: "Intel, üçüncü çeyrekte 16,5 milyar dolar gelir elde ederken, dördüncü çeyrek için açıkladığı gelir beklentisi piyasa tahminlerinin altında kaldı. Şirket, müşteri tarafındaki zayıflığı artan bellek maliyetlerine bağlıyor."
 date: 2026-11-18T21:23:03.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "8,1 milyar dolar"
   - etiket: "Q4 Gelir Beklentisi"
     deger: "15-16 milyar dolar"
-tablo: {"baslik":"Intel üçüncü çeyrek gelir dağılımı","sutunlar":["Birim","Gelir (Milyar Dolar)"],"satirlar":[["Veri Merkezi","7,3"],["Müşteri Bilişim ve Fiziksel Yapay Zekâ","8,1"]]}
+tablo: {"baslik":"Intel Üçüncü Çeyrek Gelir Dağılımı","sutunlar":["Birim","Gelir (Milyar Dolar)"],"satirlar":[["Veri Merkezi","7,3"],["Müşteri Bilişim ve Fiziksel Yapay Zekâ","8,1"]]}
 why_matters: "Intel'in yaşadığı arz kısıtları ve dördüncü çeyrek için piyasa beklentilerinin altında kalan gelir öngörüsü, çip sektöründeki tedarik zinciri dinamiklerinin şirket kârlılığı üzerindeki etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Üçüncü çeyrek geliri yıllık yüzde 21 artışla 16,5 milyar dolar oldu."

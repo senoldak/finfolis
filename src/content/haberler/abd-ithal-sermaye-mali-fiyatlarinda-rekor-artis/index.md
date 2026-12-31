@@ -1,5 +1,5 @@
 ---
-title: "ABD ithal sermaye malı fiyatlarında rekor artış"
+title: "ABD İthal Sermaye Malı Fiyatlarında Rekor Artış"
 description: "ABD'de ithal sermaye mallarının fiyatları Ekim ayında yüzde 1,5 artarak 1988'den bu yana en yüksek aylık yükselişini kaydetti. Sanayi üretimi ise aynı dönemde yüzde 0,4 oranında geriledi."
 date: 2026-11-18T14:50:59.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.z2ik9gALktTvgg0O.N9/L9v1V18pJ2P2ISD7vu4f1pWF0X45EMWLPClK0dwpJFUMfjUbdisYhJJ0ba7qvnPS1aYf3M7P+Fhxm3V7AJDeQTcvT6N03qOF7vpRmKBWw38YVCUNJdFrdUgwvgVaPWpWQ1TXK0rY8fiSf/gyyGn67vF3ZxWk28HuOVIawEXq3Y+d9v1Fd1uw0d7GVw1j1AQ=="
-tablo: {"baslik":"Ekim 2026 ekonomik göstergeler (Eylül ayına göre değişim)","sutunlar":["Gösterge","Değişim"],"satirlar":[["Sermaye malı ithalat fiyatları","yüzde 1,5"],["Yakıt dışı ithalat fiyatları","yüzde 0,8"],["Genel ithalat fiyatları","yüzde 1,1"],["Sanayi üretimi","yüzde -0,4"]]}
+tablo: {"baslik":"Ekim 2026 Ekonomik Göstergeler (Eylül Ayına Göre Değişim)","sutunlar":["Gösterge","Değişim"],"satirlar":[["Sermaye malı ithalat fiyatları","yüzde 1,5"],["Yakıt dışı ithalat fiyatları","yüzde 0,8"],["Genel ithalat fiyatları","yüzde 1,1"],["Sanayi üretimi","yüzde -0,4"]]}
 why_matters: "İthalat fiyatlarındaki artış ve sanayi üretimindeki yavaşlama, Fed'in faiz politikaları üzerinde etkili olabileceği için piyasalar tarafından yakından izleniyor. Bu durum, özellikle borçlu dolarla işlem yapan yatırımcılar için yeni bir maliyet ve risk unsuru oluşturuyor."
 cover: kapak.png
 coverAlt: "Küresel · ABD ithal sermaye malı fiyatlarında rekor artış"

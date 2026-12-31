@@ -1,5 +1,5 @@
 ---
-title: "Filipinler'de enflasyon 44 ayın zirvesine çıktı"
+title: "Filipinler'de Enflasyon 44 Ayın Zirvesine Çıktı"
 description: "Orta Doğu'daki çatışmaların petrol fiyatlarını artırmasıyla Filipinler'de enflasyon ekim ayında yüzde 7,8'e yükseldi. Bu oran, ülkede son 44 ayın en yüksek seviyesi olarak kaydedildi."
 date: 2026-11-05T06:17:21.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 5,5"
   - etiket: "Yıllık ortalama enflasyon"
     deger: "yüzde 5,6"
-grafik: {"baslik":"Filipinler enflasyon verileri","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Ekim 2026 enflasyonu","metin":"7,8","deger":7.8},{"etiket":"Yılbaşından bu yana ortalama","metin":"5,6","deger":5.6},{"etiket":"Hükümet hedefi (üst sınır)","metin":"4,0","deger":4}]}
+grafik: {"baslik":"Filipinler Enflasyon Verileri","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Ekim 2026 enflasyonu","metin":"7,8","deger":7.8},{"etiket":"Yılbaşından bu yana ortalama","metin":"5,6","deger":5.6},{"etiket":"Hükümet hedefi (üst sınır)","metin":"4,0","deger":4}]}
 why_matters: "Petrol fiyatlarındaki artışın ithalat bağımlısı ekonomilerde ulaşım ve gıda gibi temel maliyetleri doğrudan etkileyerek enflasyonu yukarı taşıması, merkez bankalarını sert para politikası adımları atmaya zorluyor."
 key_points:
   - "Ekim ayı enflasyonu yüzde 7,8 ile 44 ayın zirvesine ulaştı"

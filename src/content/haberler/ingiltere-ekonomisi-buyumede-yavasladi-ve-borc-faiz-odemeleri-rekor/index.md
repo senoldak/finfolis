@@ -1,5 +1,5 @@
 ---
-title: "İngiltere ekonomisi büyümede yavaşladı ve borç faiz ödemeleri rekor kırdı"
+title: "İngiltere Ekonomisi Büyümede Yavaşladı ve Borç Faiz Ödemeleri Rekor Kırdı"
 description: "İngiltere ekonomisi üçüncü çeyrekte yüzde 0,6 büyürken, kasım ayında borç faiz ödemeleri 8,1 milyar sterlin ile rekor seviyeye ulaştı. Hanehalkı harcanabilir geliri ise yılın üçüncü çeyreğinde değişmeyerek kişi başına 6.547 sterlin seviyesinde kaldı."
 date: 2026-12-23T06:00:49.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "6.547 sterlin"
   - etiket: "Kamu borçlanması"
     deger: "8,7 milyar sterlin"
-grafik: {"baslik":"Kasım ayı kamu maliyesi verileri","simge":"lira","birimEtiket":"milyar sterlin","birim":0.5,"satirlar":[{"etiket":"Borçlanma","metin":"8,7","deger":8.7},{"etiket":"Borç faiz ödemesi","metin":"8,1","deger":8.1}]}
+grafik: {"baslik":"Kasım Ayı Kamu Maliyesi Verileri","simge":"lira","birimEtiket":"milyar sterlin","birim":0.5,"satirlar":[{"etiket":"Borçlanma","metin":"8,7","deger":8.7},{"etiket":"Borç faiz ödemesi","metin":"8,1","deger":8.1}]}
 why_matters: "İngiltere'de ekonomik büyümenin yavaşlaması ve borç faiz yükünün rekor kırması, hem kamu maliyesi hem de hanehalkı harcama gücü üzerinde baskı oluşturarak önümüzdeki dönemde ekonomik riskleri artırıyor."
 key_points:
   - "İngiltere ekonomisi üçüncü çeyrekte yüzde 0,6 büyüdü."

@@ -1,5 +1,5 @@
 ---
-title: "Özel sermaye ve girişim sermayesi yatırımları eylül çeyreğinde yüzde 46 arttı"
+title: "Özel Sermaye ve Girişim Sermayesi Yatırımları Eylül Çeyreğinde Yüzde 46 Arttı"
 description: "Hindistan'da özel sermaye ve girişim sermayesi yatırımları eylül çeyreğinde yıllık bazda yüzde 46 artarak 17,1 milyar dolara ulaştı. Yatırım tutarındaki artış büyük ölçekli işlemlerden kaynaklandı."
 date: 2026-10-30T12:28:42.000Z
 category: "piyasalar"

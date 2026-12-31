@@ -1,5 +1,5 @@
 ---
-title: "Gine, boksit ve demir cevheri ihracatıyla dökme yükte ilk beşe girdi"
+title: "Gine, Boksit ve Demir Cevheri İhracatıyla Dökme Yükte İlk Beşe Girdi"
 description: "Gine, boksit ve demir cevheri sevkiyatlarındaki artışla Kasım 2026'da dökme yük yüklemelerinde ilk kez dünyanın en büyük beşinci ülkesi oldu."
 date: 2026-12-22T22:00:57.000Z
 category: "piyasalar"

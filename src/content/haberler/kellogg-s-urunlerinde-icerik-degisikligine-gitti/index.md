@@ -1,5 +1,5 @@
 ---
-title: "Kellogg’s ürünlerinde içerik değişikliğine gitti"
+title: "Kellogg’s Ürünlerinde İçerik Değişikliğine Gitti"
 description: "Kellogg’s, iklim krizinin pirinç tedarikini etkilemesi nedeniyle Rice Krispies ve Coco Pops ürünlerinin içeriğini değiştirdi. Yeni tariflerde pirinç yerine pirinç unu ve mısır unu kullanılıyor."
 date: 2026-11-03T16:23:48.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka harcamalarının kârlılığı tartışılıyor"
+title: "Yapay Zeka Harcamalarının Kârlılığı Tartışılıyor"
 description: "Altı büyük bulut bilişim sağlayıcısının 2026 ile 2030 yılları arasında yapay zekaya 7,7 trilyon dolar harcaması bekleniyor. UBS'e göre bu yatırımların maliyetini çıkarabilmesi için ek kazanç gerekecek."
 date: 2026-10-26T05:49:26.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "LVMH hissesi son 6 yılın en düşük seviyesinde"
+title: "LVMH Hissesi Son 6 Yılın En Düşük Seviyesinde"
 description: "LVMH hissesi, 15 Aralık 2026 kapanışında €370,40 ile son 6 yılın en düşük seviyesinde."
 date: 2026-12-14T21:00:00.000Z
 category: "borsa"

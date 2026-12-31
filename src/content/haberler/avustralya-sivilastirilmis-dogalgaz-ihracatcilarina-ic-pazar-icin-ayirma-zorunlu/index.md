@@ -1,5 +1,5 @@
 ---
-title: "Avustralya sıvılaştırılmış doğalgaz ihracatçılarına iç pazar için ayırma zorunluluğu getirdi"
+title: "Avustralya Sıvılaştırılmış Doğalgaz İhracatçılarına İç Pazar İçin Ayırma Zorunluluğu Getirdi"
 description: "Avustralya parlamentosu, sıvılaştırılmış doğalgaz ihracatçılarına yıllık ihracat hacimlerinin yüzde 20'sine varan kısmını iç pazar için ayırmasını zorunlu kılan bir yasayı kabul etti. Düzenlemenin 2028 yılında başlaması öngörülüyor."
 date: 2026-11-27T07:30:00.000Z
 category: "piyasalar"

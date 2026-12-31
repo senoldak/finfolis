@@ -1,5 +1,5 @@
 ---
-title: "Borç danışmanlığı konusunda uzmanlardan uyarı"
+title: "Borç Danışmanlığı Konusunda Uzmanlardan Uyarı"
 description: "Artan faturalar nedeniyle kredi kartı ödemelerini aksatan kişilerin sayısı yükseliyor. Uzmanlar, borç çözümleri sunan ancak ek masraflar çıkarabilen güvenilir olmayan firmalara karşı uyarıda bulunuyor."
 date: 2026-10-11T23:19:07.000Z
 category: "ekonomi"

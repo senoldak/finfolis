@@ -1,5 +1,5 @@
 ---
-title: "Dubai borsası kasım ayında yüzde 14 değer kazandı"
+title: "Dubai Borsası Kasım Ayında Yüzde 14 Değer Kazandı"
 description: "Dubai finans piyasaları, kasım ayında kaydettiği yaklaşık yüzde 14 artışla savaş dönemi kayıplarını telafi etti. Ana endeks, 27 Kasım 2026 itibarıyla 6.575,07 puana yükselerek 2020'den bu yana en büyük haftalık ilerlemesini gerçekleştirdi."
 date: 2026-11-27T16:59:27.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "27 Kasım 2026"
   olay: "Dubai Finans Piyasası Genel Endeksi'nin 6.575,07 puana ulaşmasıyla haftalık kapanışın gerçekleşmesi."
-tablo: {"baslik":"Dubai piyasası ve ekonomi verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Kasım ayı borsa artışı","%14"],["Yılbaşından bu yana borsa artışı","%7,6"],["2026 ilk yarı GSYH","128,8 milyar dolar"],["Ekim ayı ziyaretçi sayısı","1,15 milyon"]]}
-grafik: {"baslik":"Körfez piyasaları performans karşılaştırması","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Dubai (Yılbaşından bu yana)","metin":"7,6","deger":7.6},{"etiket":"Abu Dabi (Savaş öncesine göre fark)","metin":"3","deger":3}]}
+tablo: {"baslik":"Dubai Piyasası ve Ekonomi Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Kasım ayı borsa artışı","%14"],["Yılbaşından bu yana borsa artışı","%7,6"],["2026 ilk yarı GSYH","128,8 milyar dolar"],["Ekim ayı ziyaretçi sayısı","1,15 milyon"]]}
+grafik: {"baslik":"Körfez Piyasaları Performans Karşılaştırması","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Dubai (Yılbaşından bu yana)","metin":"7,6","deger":7.6},{"etiket":"Abu Dabi (Savaş öncesine göre fark)","metin":"3","deger":3}]}
 why_matters: "Dubai borsasının savaş dönemi kayıplarını telafi etmesi, bölgedeki ekonomik direncin ve hükümetin aldığı önlemlerin piyasalar üzerindeki yansımasını göstermesi açısından önem taşıyor."
 key_points:
   - "Dubai borsası kasım ayında yaklaşık yüzde 14 değer kazandı."

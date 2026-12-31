@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore Adil Ticaret Komisyonu Naver'ın Dunamu'yu satın almasını engelledi"
+title: "Güney Kore Adil Ticaret Komisyonu Naver'ın Dunamu'yu Satın Almasını Engelledi"
 description: "Güney Kore Adil Ticaret Komisyonu, 30 Aralık 2026 tarihinde rekabet risklerini gerekçe göstererek 11,4 milyar dolarlık hisse değişim anlaşmasını durdurdu. Anlaşma Dunamu'ya 15,1 trilyon won değer biçiyordu."
 date: 2026-12-30T14:25:00.000Z
 category: "kripto"

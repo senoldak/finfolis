@@ -1,5 +1,5 @@
 ---
-title: "Dell hisseleri Nscale projesindeki finansman sorunları nedeniyle değer kaybetti"
+title: "Dell Hisseleri Nscale Projesindeki Finansman Sorunları Nedeniyle Değer Kaybetti"
 description: "Dell hisseleri, Nvidia destekli Nscale şirketinin yaşadığı finansman sorunları nedeniyle 11 Aralık'ta yüzde 7 değer kaybetti. Şirketin, West Virginia'daki veri merkezi projesinde inşaat çalışmaları geçici olarak durduruldu."
 date: 2026-12-11T16:33:31.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Fransa'nın borçlanma maliyeti bütçe kargaşası ve protestoların etkisiyle ABD'yi geçti"
+title: "Fransa'nın Borçlanma Maliyeti Bütçe Kargaşası ve Protestoların Etkisiyle ABD'yi Geçti"
 description: "Fransa'nın 10 yıllık tahvil faizinin yüzde 5,089 seviyesine çıkmasıyla birlikte, ülkenin borçlanma maliyetleri 2013 yılından bu yana ilk kez ABD Hazine tahvillerinin üzerine çıktı. Bütçe belirsizliği ve hafta sonu şiddetlenen protestolar piyasalarda hareketliliğe neden oldu."
 date: 2026-10-22T08:40:36.000Z
 category: "ekonomi"

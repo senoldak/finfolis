@@ -1,5 +1,5 @@
 ---
-title: "Cmorg küresel bulut kesintisi simülasyonu gerçekleştirdi"
+title: "Cmorg Küresel Bulut Kesintisi Simülasyonu Gerçekleştirdi"
 description: "Çapraz Piyasa Operasyonel Dirençlilik Grubu (CMORG), küresel bulut hizmetleri kesintisini ele alan SIMEX26 tatbikatını tamamladı. Tatbikata 38 büyük banka ve piyasa altyapı işletmecisi katıldı."
 date: 2026-10-09T09:00:00.000Z
 category: "ekonomi"

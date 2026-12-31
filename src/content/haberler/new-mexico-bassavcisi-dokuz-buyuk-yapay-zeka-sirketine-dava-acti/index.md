@@ -1,5 +1,5 @@
 ---
-title: "New Mexico başsavcısı dokuz büyük yapay zekâ şirketine dava açtı"
+title: "New Mexico Başsavcısı Dokuz Büyük Yapay Zekâ Şirketine Dava Açtı"
 description: "New Mexico Başsavcısı Raúl Torrez, yapay zekâ şirketlerinin aşırı tehlikeli faaliyetlerde bulunduğunu öne sürerek federal mahkemeye başvurdu. Dava, yeni nesil yüksek riskli yapay zekâ modellerinin geliştirilmesinin ve piyasaya sürülmesinin durdurulmasını talep ediyor."
 date: 2026-12-16T22:01:19.000Z
 category: "ekonomi"

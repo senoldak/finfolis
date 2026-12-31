@@ -1,5 +1,5 @@
 ---
-title: "Fca taşıt kredisi tazminat planında hata tespit etti"
+title: "Fca Taşıt Kredisi Tazminat Planında Hata Tespit Etti"
 description: "İngiltere Finansal Yürütme Kurulu, taşıt kredisi tazminat planının ekonomik modellemesinde bir hata olduğunu açıkladı. Ortalama tazminat üzerindeki etkinin 10 sterlinden az olacağı belirtildi."
 date: 2026-11-30T18:00:00.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore kripto para vergisini 2029 yılına erteledi"
+title: "Güney Kore Kripto Para Vergisini 2029 Yılına Erteledi"
 description: "Güney Kore Ulusal Meclisi, kripto varlıklardan alınması planlanan yüzde 22'lik vergiyi iki yıl daha erteleme kararı aldı. Bu düzenleme, vergi sisteminin oluşturulduğu 2020 yılından bu yana yapılan dördüncü erteleme oldu."
 date: 2026-12-02T19:13:27.000Z
 category: "kripto"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Sanal varlık hizmet sağlayıcıları için raporlama yükümlülüklerinin başlaması"
-tablo: {"baslik":"Kripto vergi düzenlemesi süreci","sutunlar":["Dönem","Durum"],"satirlar":[["Ocak 2022","Başlangıç Tarihi"],["Ocak 2029","Yeni Yürürlük Tarihi"]]}
+tablo: {"baslik":"Kripto Vergi Düzenlemesi Süreci","sutunlar":["Dönem","Durum"],"satirlar":[["Ocak 2022","Başlangıç Tarihi"],["Ocak 2029","Yeni Yürürlük Tarihi"]]}
 why_matters: "Güney Kore'nin bu erteleme kararı, uluslararası vergi uyum süreçlerini bekleyerek yerel kripto piyasasını koruma ve vergilendirme altyapısını daha sağlıklı bir zemine oturtma stratejisini yansıtıyor."
 key_points:
   - "Kripto para kazançlarına yönelik yüzde 22'lik vergi uygulaması Ocak 2029'a ertelendi."

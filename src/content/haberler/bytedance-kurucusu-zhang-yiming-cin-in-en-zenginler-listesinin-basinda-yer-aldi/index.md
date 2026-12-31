@@ -1,5 +1,5 @@
 ---
-title: "ByteDance kurucusu Zhang Yiming Çin'in en zenginler listesinin başında yer aldı"
+title: "ByteDance Kurucusu Zhang Yiming Çin'in En Zenginler Listesinin Başında Yer Aldı"
 description: "ByteDance kurucusu Zhang Yiming, şirketinin yapay zeka hamlesiyle Çin'in en zenginler listesinde birinci sıraya yerleşti. Serveti 100 milyar dolara ulaştı."
 date: 2026-10-27T14:17:10.000Z
 category: "ekonomi"

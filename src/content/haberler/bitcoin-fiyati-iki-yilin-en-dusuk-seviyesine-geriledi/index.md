@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatı iki yılın en düşük seviyesine geriledi"
+title: "Bitcoin Fiyatı İki Yılın En Düşük Seviyesine Geriledi"
 description: "Dünyanın en büyük kripto para birimi Bitcoin, yapay zekâ hisselerindeki endişelerin ardından son iki yılın en düşük seviyesine geriledi. Bitcoin yüzde 5,10 düşüşle 55.830 dolara indi."
 date: 2026-11-21T14:46:56.000Z
 category: "piyasalar"

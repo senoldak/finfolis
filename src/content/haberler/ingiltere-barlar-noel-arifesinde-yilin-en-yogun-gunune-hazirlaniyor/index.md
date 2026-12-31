@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de barlar Noel arifesinde yılın en yoğun gününe hazırlanıyor"
+title: "İngiltere'de Barlar Noel Arifesinde Yılın En Yoğun Gününe Hazırlanıyor"
 description: "İngiliz Bira ve Bar Birliği verilerine göre, 24 Aralık tarihinde barlarda yaklaşık 19 milyon bardak bira tüketilmesi bekleniyor. Sektör temsilcileri, bu tarihte bira harcamalarının 100 milyon sterline yaklaşacağını öngörüyor."
 date: 2026-12-17T00:01:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "Yılın en yoğun ikinci günü olarak tahmin edilen 18 Aralık Cuma günü barların 16 milyon bardak bira servis etmesi bekleniyor."
-tablo: {"baslik":"Noel döneminde barlara yönelik tüketici tercihleri","sutunlar":["Tarih","Tercih oranı"],"satirlar":[["24 Aralık","yüzde 29"],["Boxing Day","yüzde 27"],["19 Aralık","yüzde 24"]]}
+tablo: {"baslik":"Noel Döneminde Barlara Yönelik Tüketici Tercihleri","sutunlar":["Tarih","Tercih oranı"],"satirlar":[["24 Aralık","yüzde 29"],["Boxing Day","yüzde 27"],["19 Aralık","yüzde 24"]]}
 why_matters: "Noel dönemi ve seyahat hareketliliği, artan maliyetler ve kapanma riskleriyle karşı karşıya kalan barlar ve konaklama sektörü için önemli bir gelir kaynağı oluşturuyor."
 key_points:
   - "24 Aralık'ta yaklaşık 19 milyon bardak bira dökülmesi bekleniyor"

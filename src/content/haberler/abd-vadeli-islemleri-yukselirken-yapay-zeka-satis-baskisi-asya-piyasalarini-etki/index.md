@@ -1,5 +1,5 @@
 ---
-title: "ABD vadeli işlemleri yükselirken yapay zekâ satış baskısı Asya piyasalarını etkiledi"
+title: "ABD Vadeli İşlemleri Yükselirken Yapay Zekâ Satış Baskısı Asya Piyasalarını Etkiledi"
 description: "Nasdaq 100 vadelileri yüzde 3'e yakın artış kaydederken Güney Kore'nin KOSPI endeksi 10 ayın en düşük seviyelerine geriledi. Bölgedeki otoriteler piyasaları dengelemek için harekete geçti."
 date: 2026-11-23T03:54:32.000Z
 category: "borsa"

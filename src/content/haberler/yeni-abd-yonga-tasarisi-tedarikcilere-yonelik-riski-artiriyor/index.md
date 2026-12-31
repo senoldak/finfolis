@@ -1,5 +1,5 @@
 ---
-title: "Yeni ABD yonga tasarısı tedarikçilere yönelik riski artırıyor"
+title: "Yeni ABD Yonga Tasarısı Tedarikçilere Yönelik Riski Artırıyor"
 description: "Washington ve Pekin arasındaki teknoloji savaşını genişletmesi beklenen yeni yonga tasarısı onay bekliyor. Tasarı, Çin pazarındaki şirketlerin büyümesini yavaşlatmayı hedefliyor."
 date: 2026-12-23T01:35:00.000Z
 category: "ekonomi"

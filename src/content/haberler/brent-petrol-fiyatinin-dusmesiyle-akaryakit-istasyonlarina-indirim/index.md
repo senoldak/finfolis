@@ -1,5 +1,5 @@
 ---
-title: "Brent petrol fiyatının düşmesiyle akaryakıt istasyonlarına indirim çağrısı"
+title: "Brent Petrol Fiyatının Düşmesiyle Akaryakıt İstasyonlarına İndirim Çağrısı"
 description: "Brent petrolün varil fiyatı, yaz aylarından bu yana ilk kez 84 doların altına geriledi. Bu gelişmenin ardından akaryakıt istasyonlarına fiyatları düşürmeleri yönünde çağrıda bulunuldu."
 date: 2026-12-11T17:06:38.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "151 peni"
   - etiket: "Dizel fiyatı"
     deger: "184,5 peni"
-tablo: {"baslik":"Akaryakıt fiyatlarında yıllık karşılaştırma","sutunlar":["Ürün","Mevcut Fiyat (peni)","Geçen Yıl (peni)"],"satirlar":[["Benzin","151","137,4"],["Dizel","184,5","146,7"]]}
+tablo: {"baslik":"Akaryakıt Fiyatlarında Yıllık Karşılaştırma","sutunlar":["Ürün","Mevcut Fiyat (peni)","Geçen Yıl (peni)"],"satirlar":[["Benzin","151","137,4"],["Dizel","184,5","146,7"]]}
 why_matters: "Petrol fiyatlarındaki düşüşün pompa fiyatlarına yansıtılmaması, tüketicilerin ulaşım maliyetlerini doğrudan etkileyerek hane bütçeleri üzerinde baskı oluşturmaya devam ediyor."
 cover: kapak.png
 coverAlt: "Brent petrol son altı ay günlük kapanış grafiği: altı ayda −%0,2, son kapanış $90,18"

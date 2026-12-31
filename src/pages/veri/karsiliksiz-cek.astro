@@ -43,7 +43,7 @@ const noktalar2 = satirlar.map((s) => [ayAnahtari(s), milyar(s.karsiliksizTutar)
 
 const tablo = satirlar.slice(-12).reverse();
 
-const baslik = 'Karşılıksız çek';
+const baslik = 'Karşılıksız Çek';
 const description = son
   ? `${ayAdi(son)} ayında ${sayiYaz(son.karsiliksizAdet, 0)} çek karşılıksız çıktı, tutarı ${milyarYaz(son.karsiliksizTutar)}. İbraz edilen çek tutarı içindeki payı ${yuzdeYaz(tutarPayi(son))}. Takasbank verisi.`
   : 'Takas odalarına ibraz edilen ve karşılıksız çıkan çeklerin adet ve tutarı, Takasbank verisi.';
@@ -82,7 +82,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Karşılıksız çek: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
+<Base title={`Karşılıksız Çek: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -125,7 +125,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Karşılıksız çeklerin payı"
+            baslik="Karşılıksız Çeklerin Payı"
             ipucu="Yüzde, ibraz edilen çekler içinde · Sayfada hesaplanır"
             kaynak="Kaynak: Takasbank (TCMB EVDS); pay sayfada hesaplanır."
             siklik="ay"
@@ -137,7 +137,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 ay</h2>
+              <h2 class="bolum-baslik">Son 12 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -167,7 +167,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Bir çek bankaya ibraz edildiğinde hesapta yeterli para yoksa karşılıksız çıkar. Takas odaları, bankalar arasında
                 el değiştiren çeklerin takasını yapar; bu sayfadaki rakamlar oraya ibraz edilen çeklerdir.
@@ -180,7 +180,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <ZamanGrafik
-            baslik="Karşılıksız çek tutarı ve adedi"
+            baslik="Karşılıksız Çek Tutarı ve Adedi"
             ipucu="Tutar milyar TL (cari fiyatlarla), adet bin çek · Grup düğmesiyle geçilir"
             kaynak="Kaynak: Takasbank (TCMB EVDS)."
             siklik="ay"

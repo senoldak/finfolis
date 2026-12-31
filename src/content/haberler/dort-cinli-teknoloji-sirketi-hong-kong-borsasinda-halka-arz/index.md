@@ -1,5 +1,5 @@
 ---
-title: "Dört Çinli teknoloji şirketi Hong Kong borsasında halka arz için başvurdu"
+title: "Dört Çinli Teknoloji Şirketi Hong Kong Borsasında Halka Arz İçin Başvurdu"
 description: "PRM Technology, Hefei Youibot Robotics, XTX Technology ve Shenzhen CVA Innovation, 21 Aralık 2026 itibarıyla halka arz sürecini başlattı. Şirketlerin toplamda 229 milyon dolar ile 275 milyon dolar arasında sermaye toplaması hedefleniyor."
 date: 2026-12-21T02:14:19.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.GiLHuzUhMvH3yhXp.hGznYtwTFd3aUYKmhovtu44kpY7DgD48GT0jbd2712Wu0zsCZaRBHkhADBU7U2ZAtqdK9gG5EE2OfJ2MfDHIspvbzhP1T24YiVcruYzhiljPcXXyRySPHpkXMeMj57Ln/QBHfnkBU8Gr77AR2kQjoXMiwAklvNunKGJxh6/cf3/IYgA2lwne2PMGoQ0OOszVeKKCelvVBIn2+EcEIr0="
-tablo: {"baslik":"Şirketlerin halka arz hedefleri","sutunlar":["Şirket","Hisse Adedi","Hedeflenen Tutar"],"satirlar":[["PRM Technology","11,4 milyon","54 milyon dolar"],["Youibot","34,7 milyon","72 milyon dolar"],["XTX Technology","13,8 milyon","91 milyon dolar"],["CVA Innovation","11,6 milyon","58 milyon dolar"]]}
+tablo: {"baslik":"Şirketlerin Halka Arz Hedefleri","sutunlar":["Şirket","Hisse Adedi","Hedeflenen Tutar"],"satirlar":[["PRM Technology","11,4 milyon","54 milyon dolar"],["Youibot","34,7 milyon","72 milyon dolar"],["XTX Technology","13,8 milyon","91 milyon dolar"],["CVA Innovation","11,6 milyon","58 milyon dolar"]]}
 why_matters: "Bu halka arzlar, Çinli teknoloji şirketlerinin sermaye piyasalarına erişimini ve yatırımcıların bu sektördeki şirketlere olan ilgisini göstermesi açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Asya · Dört Çinli teknoloji şirketi Hong Kong borsasında halka arz için başvurdu"

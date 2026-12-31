@@ -1,5 +1,5 @@
 ---
-title: "Tether üst yöneticisi altın token ürünü için ETF iddiasını paylaştı"
+title: "Tether Üst Yöneticisi Altın Token Ürünü İçin ETF İddiasını Paylaştı"
 description: "Tether üst yöneticisi, altın destekli token varlığının altın borsa yatırım fonlarına rakip olabileceğini belirtti. Anchorage Digital ise kurumsal müşteriler için saklama ve işlem hizmeti duyurdu."
 date: 2026-11-15T17:25:18.000Z
 category: "kripto"

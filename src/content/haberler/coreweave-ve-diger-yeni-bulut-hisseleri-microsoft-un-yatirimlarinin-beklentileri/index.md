@@ -1,5 +1,5 @@
 ---
-title: "CoreWeave ve diğer yeni bulut hisseleri Microsoft'un yatırımlarının beklentilerin altında kalmasıyla düştü"
+title: "CoreWeave ve Diğer Yeni Bulut Hisseleri Microsoft'un Yatırımlarının Beklentilerin Altında Kalmasıyla Düştü"
 description: "Microsoft'un sermaye harcamalarının beklentilerin altında kalması, CoreWeave ve Nebius gibi yeni bulut hisselerinin düşmesine yol açtı. Microsoft, çeyrek dönemde 45,2 milyar dolar sermaye harcaması ve finansal kiralama bildirdi."
 date: 2026-10-29T00:16:39.000Z
 category: "piyasalar"

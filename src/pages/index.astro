@@ -47,7 +47,7 @@ const sections = CATEGORIES.map((c) => ({
     )
   }
 
-  <h1 class="sr-only">finfolis: piyasa, borsa, döviz, kripto ve ekonomi haberleri</h1>
+  <h1 class="sr-only">finfolis: Piyasa, Borsa, Döviz, Kripto ve Ekonomi Haberleri</h1>
   <Indicators />
 
   <div class="container">
@@ -77,7 +77,7 @@ const sections = CATEGORIES.map((c) => ({
             <Cizelge />
             {bulten && (
               <div class="yan-bulten">
-                <h2 class="bolum-baslik">Piyasa bülteni</h2>
+                <h2 class="bolum-baslik">Piyasa Bülteni</h2>
                 <h3>
                   <a href={newsUrl(bulten)}>{bulten.data.title}</a>
                 </h3>
@@ -100,7 +100,7 @@ const sections = CATEGORIES.map((c) => ({
               Kapak görseli yoksa manşet kısadır; liste tek sütun akarak boşluğu doldurur. */}
           {latest.length > 0 && (
             <section class="ust-son" aria-label="Son haberler">
-              <h2 class="bolum-baslik">Son haberler</h2>
+              <h2 class="bolum-baslik">Son Haberler</h2>
               <div class:list={['liste', { 'liste-iki': mansetResimli }]}>
                 {latest.map((h) => (
                   <NewsCard haber={h} />

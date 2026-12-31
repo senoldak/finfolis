@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları haftalık düşüş eğilimini sürdürüyor"
+title: "Petrol Fiyatları Haftalık Düşüş Eğilimini Sürdürüyor"
 description: "Petrol fiyatları, ABD Başkanı Donald Trump'ın İran ile anlaşmaya ihtiyaç duymadıklarını açıklamasıyla haftalık bazda ikinci kez düşüşe yöneldi. Brent petrol varil başına 95,71 dolar seviyesine geriledi."
 date: 2026-11-13T11:00:25.000Z
 category: "piyasalar"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.j47YrunRYyzzvNIb.32nM74mBIvkiYEF4674QnEP6y4ObToZGD/Ixwxzgmw+z8bRRjBCSChwI6rAWMB8VCnEFxbRYVZ7R04heme9kqZSyLgjhCjl588GhzcC8y2fLtFJX7Qv5YsDD1CVj05KrgatK6jn39PD4Yoz6Uss9GhotivTIVUcsjRV9UM7uk9fcLCl8Qfp0BTC5RjFmHObRM1NC6a9XSr6Y5+eRqluRg04Oa45ZuoKzWK8="
-tablo: {"baslik":"Petrol fiyatlarında haftalık değişim","sutunlar":["Petrol Türü","Haftalık Değişim"],"satirlar":[["Brent","yüzde 2,4"],["WTI","yüzde 2,5"]]}
+tablo: {"baslik":"Petrol Fiyatlarında Haftalık Değişim","sutunlar":["Petrol Türü","Haftalık Değişim"],"satirlar":[["Brent","yüzde 2,4"],["WTI","yüzde 2,5"]]}
 why_matters: "Petrol fiyatlarındaki bu hareketlilik, Orta Doğu'daki jeopolitik gerilimlerin enerji arzı ve küresel piyasalar üzerindeki etkisini doğrudan yansıtması açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Küresel · Petrol fiyatları haftalık düşüş eğilimini sürdürüyor"

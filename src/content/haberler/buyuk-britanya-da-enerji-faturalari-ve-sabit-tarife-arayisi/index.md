@@ -1,5 +1,5 @@
 ---
-title: "Büyük Britanya'da enerji faturaları ve sabit tarife arayışı"
+title: "Büyük Britanya'da Enerji Faturaları ve Sabit Tarife Arayışı"
 description: "Büyük Britanya'da enerji tavan fiyatının 1 Ocak'ta yüzde 26 artması bekleniyor. Yetkililer, tüketicileri artış öncesinde sabit fiyatlı tarifeleri değerlendirmeye çağırıyor."
 date: 2026-12-04T07:00:38.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak"
   olay: "Enerji tavan fiyatının yeniden düzenlenmesi"
-grafik: {"baslik":"Enerji tavan fiyatı birim maliyetleri","simge":"sepet","birimEtiket":"peni","birim":2,"satirlar":[{"etiket":"Mevcut elektrik","metin":"26","deger":26},{"etiket":"1 Ocak elektrik","metin":"33","deger":33},{"etiket":"Mevcut doğal gaz","metin":"8","deger":8},{"etiket":"1 Ocak doğal gaz","metin":"11","deger":11}]}
+grafik: {"baslik":"Enerji Tavan Fiyatı Birim Maliyetleri","simge":"sepet","birimEtiket":"peni","birim":2,"satirlar":[{"etiket":"Mevcut elektrik","metin":"26","deger":26},{"etiket":"1 Ocak elektrik","metin":"33","deger":33},{"etiket":"Mevcut doğal gaz","metin":"8","deger":8},{"etiket":"1 Ocak doğal gaz","metin":"11","deger":11}]}
 why_matters: "Enerji fiyatlarındaki artış hane halkı bütçeleri üzerinde baskı oluştururken, sabit tarifelerin bir seçenek olarak öne çıkması tüketiciler için karar sürecini etkiliyor."
 key_points:
   - "Enerji tavan fiyatı 1 Ocak'ta yüzde 26 artarak 2.166 sterline yükselecek."

@@ -1,5 +1,5 @@
 ---
-title: "Microsoft CEO'su Satya Nadella yapay zekânın siber riskleri konusunda uyardı"
+title: "Microsoft CEO'su Satya Nadella Yapay Zekânın Siber Riskleri Konusunda Uyardı"
 description: "Microsoft CEO'su Satya Nadella, yapay zekânın neden olduğu siber güvenlik risklerini konu alan bir makale kaleme aldı. 22 Aralık 2026 tarihli değerlendirmeler, yapay zekâ teknolojilerinin güvenliğine dair endişeleri içeriyor."
 date: 2026-12-22T10:27:01.000Z
 category: "ekonomi"

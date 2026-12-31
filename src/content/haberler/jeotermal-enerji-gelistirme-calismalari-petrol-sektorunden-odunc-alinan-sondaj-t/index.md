@@ -1,5 +1,5 @@
 ---
-title: "Jeotermal enerji geliştirme çalışmaları petrol sektöründen ödünç alınan sondaj teknolojileriyle ilerliyor"
+title: "Jeotermal Enerji Geliştirme Çalışmaları Petrol Sektöründen Ödünç Alınan Sondaj Teknolojileriyle İlerliyor"
 description: "Geliştirilmiş jeotermal enerji projeleri, petrol sektörünün hidrolik çatlatma yöntemlerini ve yeni teknolojileri kullanarak kesintisiz sıfır emisyonlu elektrik üretmeyi hedefliyor. Enerji Bakanlığı, Birleşik Devletler'de 2050 yılına kadar yaklaşık 90 gigavatlık gelişmiş jeotermal kapasitesi öngörüyor."
 date: 2026-11-26T22:00:00.000Z
 category: "piyasalar"

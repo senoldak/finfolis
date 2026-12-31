@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arzı binlerce çalışanı milyoner yapmaya hazırlanıyor"
+title: "Anthropic Halka Arzı Binlerce Çalışanı Milyoner Yapmaya Hazırlanıyor"
 description: "Anthropic'in halka arzı, yapay zekâ sektöründe çalışan binlerce kişiye büyük bir servet kazandırmaya hazırlanıyor. Şirketin hisse başına 83 dolardan Nasdaq'ta işlem görmeye başlaması bekleniyor."
 date: 2026-11-18T20:43:34.000Z
 category: "ekonomi"

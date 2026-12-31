@@ -1,5 +1,5 @@
 ---
-title: "Platin üst üste 7 işlem günüdür düşüyor"
+title: "Platin Üst Üste 7 İşlem Günüdür Düşüyor"
 description: "Platin, üst üste 7 işlem günü gerileyerek $1.289,40 seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 16,2 düşüş."
 date: 2026-11-19T21:00:00.000Z
 category: "doviz"

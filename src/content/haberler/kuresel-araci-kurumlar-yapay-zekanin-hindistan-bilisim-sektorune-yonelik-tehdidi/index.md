@@ -1,5 +1,5 @@
 ---
-title: "Küresel aracı kurumlar yapay zekânın Hindistan bilişim sektörüne yönelik tehdidinin abartıldığını belirtiyor"
+title: "Küresel Aracı Kurumlar Yapay Zekânın Hindistan Bilişim Sektörüne Yönelik Tehdidinin Abartıldığını Belirtiyor"
 description: "Hindistan'ın bilişim sektörü, yapay zekâ endişeleriyle şubat ayında yüzde 20'den fazla değer kaybetti. Küresel aracı kurumlar, sektörün gelir büyümesinin önümüzdeki yıllarda iyileşmesini bekliyor."
 date: 2026-12-03T00:34:53.000Z
 category: "piyasalar"

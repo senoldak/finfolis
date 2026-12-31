@@ -1,5 +1,5 @@
 ---
-title: "Tether piyasa değerinde Ethereum'u geride bıraktı"
+title: "Tether Piyasa Değerinde Ethereum'u Geride Bıraktı"
 description: "Dünyanın en büyük ikinci kripto para birimi olan USDT, 15 Aralık 2026 itibarıyla Ethereum'u geride bırakarak yaklaşık 3 milyar dolar öne geçti. Bu gelişmeyle Tether, piyasa değerine göre ikinci sıraya yerleşti."
 date: 2026-12-16T16:30:47.000Z
 category: "kripto"

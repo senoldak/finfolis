@@ -1,5 +1,5 @@
 ---
-title: "Endonezya hisseleri düşüşü durdurdu"
+title: "Endonezya Hisseleri Düşüşü Durdurdu"
 description: "Endonezya borsası, MSCI uyarısının ardından yaşanan rekor satış dalgasının ardından yüzde 4 oranında yükseldi. Endonezya hisseleri, yetkililerin satışı sınırlama ve piyasayı sakinleştirme adımlarıyla toparlandı."
 date: 2026-10-20T04:05:00.000Z
 category: "ekonomi"

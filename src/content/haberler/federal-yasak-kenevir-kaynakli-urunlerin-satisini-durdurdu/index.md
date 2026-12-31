@@ -1,5 +1,5 @@
 ---
-title: "Federal yasak kenevir kaynaklı ürünlerin satışını durdurdu"
+title: "Federal Yasak Kenevir Kaynaklı Ürünlerin Satışını Durdurdu"
 description: "11 Aralık'ta yürürlüğe giren federal yasak, THC içeren yiyecek ve içecek sektöründe tedirginliğe yol açtı. THC içeceklerinin ulusal satışları nisan ayına kadar olan yılda 239 milyon dolara ulaştı."
 date: 2026-12-11T17:42:11.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Sembcorp hisseleri Micron ile yapılan enerji anlaşmasıyla değer kazandı"
+title: "Sembcorp Hisseleri Micron ile Yapılan Enerji Anlaşmasıyla Değer Kazandı"
 description: "Enerji şirketi Sembcorp, ABD merkezli çip üreticisi Micron ile uzun vadeli elektrik tedarik anlaşması imzaladığını ve Singapur'daki üretim kapasitesini 2,5 milyar dolar yatırımla artıracağını duyurdu. Bu gelişmelerin ardından şirketin hisseleri 18 Aralık 2026'da gün içinde yüzde 2,26 yükseldi."
 date: 2026-12-18T04:10:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "700 MW"
   - etiket: "B.Grimm yatırım tutarı"
     deger: "441 milyon dolar"
-tablo: {"baslik":"Singapur elektrik talebi projeksiyonu","sutunlar":["Dönem","Talep (GW)"],"satirlar":[["Ağustos 2026","8,6"],["2031 (Tahmin)","9,9 - 13"]]}
+tablo: {"baslik":"Singapur Elektrik Talebi Projeksiyonu","sutunlar":["Dönem","Talep (GW)"],"satirlar":[["Ağustos 2026","8,6"],["2031 (Tahmin)","9,9 - 13"]]}
 why_matters: "Enerji şirketlerinin üretim kapasitelerini artırması, yapay zekâ ve veri merkezlerinin yarattığı yüksek elektrik talebinin karşılanması ve sanayi üretiminin sürekliliği açısından kritik önem taşıyor."
 cover: kapak.png
 coverAlt: "Hisse artışı %2,26"

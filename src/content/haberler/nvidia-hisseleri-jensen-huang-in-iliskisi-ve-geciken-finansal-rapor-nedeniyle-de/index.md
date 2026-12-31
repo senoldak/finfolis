@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hisseleri Jensen Huang'ın ilişkisi ve geciken finansal rapor nedeniyle değer kaybetti"
+title: "Nvidia Hisseleri Jensen Huang'ın İlişkisi ve Geciken Finansal Rapor Nedeniyle Değer Kaybetti"
 description: "Nvidia hisseleri, üst yönetici Jensen Huang'ın ilişkisinin ardından mali raporun ertelenmesiyle pazartesi günü yüzde 7 geriledi. Cuma günkü kayıp ise yaklaşık yüzde 8 oldu."
 date: 2026-12-07T16:46:39.000Z
 category: "ekonomi"

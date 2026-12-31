@@ -1,5 +1,5 @@
 ---
-title: "Bob Diamond Körfez bölgesindeki yatırım fırsatlarına odaklanıyor"
+title: "Bob Diamond Körfez Bölgesindeki Yatırım Fırsatlarına Odaklanıyor"
 description: "Eski Barclays Üst Yöneticisi Bob Diamond, bölgedeki jeopolitik gerilimlere rağmen Körfez ülkelerinde iş yapma ortamının canlı kaldığını belirtiyor. Diamond'ın yatırım şirketi, bu bölgedeki faaliyetlerini genişletmek amacıyla Bahreyn'de yeni bir ofis açıyor."
 date: 2026-11-03T14:11:35.000Z
 category: "ekonomi"

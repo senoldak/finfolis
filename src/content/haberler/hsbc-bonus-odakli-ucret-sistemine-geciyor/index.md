@@ -1,5 +1,5 @@
 ---
-title: "HSBC bonus odaklı ücret sistemine geçiyor"
+title: "HSBC Bonus Odaklı Ücret Sistemine Geçiyor"
 description: "HSBC, kıdemli çalışanları için sabit ödenekleri kaldırarak Wall Street benzeri bonus sistemine geçiş yapacağını açıkladı. Banka, yeni ödeme sistemini 2028'in başında uygulamaya başlayacak."
 date: 2026-10-12T15:15:00.000Z
 category: "ekonomi"

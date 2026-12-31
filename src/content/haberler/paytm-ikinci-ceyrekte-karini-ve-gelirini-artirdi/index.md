@@ -1,5 +1,5 @@
 ---
-title: "Paytm ikinci çeyrekte kârını ve gelirini artırdı"
+title: "Paytm İkinci Çeyrekte Kârını ve Gelirini Artırdı"
 description: "Finansal teknoloji kuruluşu Paytm, ikinci çeyrekte net kârını yüzde 976 artırarak 2,26 milyar rupi seviyesine ulaştırdı. Şirketin faaliyet gelirleri ise yüzde 28 yükselerek 26,48 milyar rupi oldu."
 date: 2026-10-26T15:45:42.000Z
 category: "piyasalar"

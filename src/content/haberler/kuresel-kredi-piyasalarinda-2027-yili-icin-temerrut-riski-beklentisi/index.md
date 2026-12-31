@@ -1,5 +1,5 @@
 ---
-title: "Küresel kredi piyasalarında 2027 yılı için temerrüt riski beklentisi"
+title: "Küresel Kredi Piyasalarında 2027 Yılı İçin Temerrüt Riski Beklentisi"
 description: "Küresel kredi piyasalarında en düşük notlu borçlular arasında temerrüt oranlarının artması bekleniyor. 6-16 Kasım 2026 tarihleri arasında yapılan bir ankete katılanların yüzde 90'ından fazlası, bu durumun 2027 yılı sonunda daha yüksek seviyelere ulaşacağını öngörüyor."
 date: 2026-12-01T20:57:08.000Z
 category: "piyasalar"

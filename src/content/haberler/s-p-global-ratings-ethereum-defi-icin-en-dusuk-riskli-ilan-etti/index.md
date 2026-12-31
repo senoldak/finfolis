@@ -1,5 +1,5 @@
 ---
-title: "S&P Global Ratings, Ethereum'u DeFi için en düşük riskli ilan etti"
+title: "S&P Global Ratings, Ethereum'u DeFi İçin En Düşük Riskli İlan Etti"
 description: "Kredi derecelendirme kuruluşu, 16 Aralık 2026 tarihinde yayımladığı raporda dört büyük blok zincirini değerlendirdi. Ethereum 1 puan alırken Solana ve Arbitrum 2, Base ise 3 puan aldı."
 date: 2026-12-17T20:05:06.000Z
 category: "kripto"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.dCDvYjyzymueepqV.SDH2XJvipdHLvIjxQ8jiBQEZF3zEUnsXKA2WgMeVF0TrFm+Xun7VkKpxwOuzbNz9JYU5wO+ZdSxTfFiF4XMn/o49zR3iaqm2SDtV2g0DMZcDAT70QenouCQ0j33Mc8R+tI9o4qJ9KceEN/y5BFPVXgg8oB5McJGDNAiQkQpFieXp6fJw2UA5H1R4LI9BILfXIw01yeQ4YFvKRBMGWL9mYxG95QhERLyvF7ANbpX6hYtzM9Rb/sr+B3tCpNpwu/kHHMOtlfqH8SjKkw=="
-tablo: {"baslik":"Blok zincirleri risk puanları","sutunlar":["Blok Zinciri","Risk Puanı"],"satirlar":[["Ethereum","1"],["Solana","2"],["Arbitrum","2"],["Base","3"]]}
+tablo: {"baslik":"Blok Zincirleri Risk Puanları","sutunlar":["Blok Zinciri","Risk Puanı"],"satirlar":[["Ethereum","1"],["Solana","2"],["Arbitrum","2"],["Base","3"]]}
 why_matters: "DeFi piyasasındaki risklerin değerlendirilmesi, yatırımcıların ve kurumların ağ güvenliği ile merkeziyetsizlik konularını görmesini sağlıyor."
 cover: kapak.png
 coverAlt: "Ethereum son altı ay günlük kapanış grafiği: altı ayda −%22,3, son kapanış $1.358,84"

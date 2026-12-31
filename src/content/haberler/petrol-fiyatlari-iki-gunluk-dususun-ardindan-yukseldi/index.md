@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları iki günlük düşüşün ardından yükseldi"
+title: "Petrol Fiyatları İki Günlük Düşüşün Ardından Yükseldi"
 description: "Orta Doğu'daki gerilimlerin etkisiyle petrol fiyatları Asya piyasalarında artış gösterdi. Şubat vadeli Brent petrolün varil fiyatı yüzde 1,5 artarak 93,03 dolar seviyesine çıktı."
 date: 2026-12-07T11:00:29.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3,3 milyon varil"
   - etiket: "Ticari Ham Petrol Stokları"
     deger: "422,2 milyon varil"
-tablo: {"baslik":"Petrol vadeli işlem sözleşmeleri","sutunlar":["Sözleşme","Değişim","Fiyat"],"satirlar":[["Brent Petrol","yüzde 1,5","93,03 dolar"],["Batı Teksas Türü (WTI)","yüzde 1,5","84,41 dolar"]]}
+tablo: {"baslik":"Petrol Vadeli İşlem Sözleşmeleri","sutunlar":["Sözleşme","Değişim","Fiyat"],"satirlar":[["Brent Petrol","yüzde 1,5","93,03 dolar"],["Batı Teksas Türü (WTI)","yüzde 1,5","84,41 dolar"]]}
 why_matters: "Orta Doğu'daki gerilimler ve küresel stok verileri, enerji piyasalarında arz ve talep dengesini etkileyerek petrol fiyatlarının yönünü belirliyor."
 cover: kapak.png
 coverAlt: "Küresel · Petrol fiyatları iki günlük düşüşün ardından yükseldi"

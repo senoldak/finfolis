@@ -1,5 +1,5 @@
 ---
-title: "RBA 2027 yılı için zorlu bir ekonomik görünüm uyarısında bulundu"
+title: "RBA 2027 Yılı İçin Zorlu Bir Ekonomik Görünüm Uyarısında Bulundu"
 description: "Avustralya Merkez Bankası (RBA), Aralık ayı toplantı tutanaklarında faiz artışlarının enflasyonu yavaşlatmada etkili olduğunu belirtti. Banka, 2027 yılında faizlerin yeniden artırılabileceği senaryoların bulunduğunu vurguladı."
 date: 2026-12-21T20:23:51.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "87 puan"
   - etiket: "Bitcoin"
     deger: "45.558 dolar"
-tablo: {"baslik":"Piyasa göstergeleri (22 Aralık 2026)","sutunlar":["Gösterge","Değişim"],"satirlar":[["ASX 200","+%0,1"],["Avustralya Doları","-%0,1"],["Bitcoin","+%1,5"],["Brent Petrol","-%0,2"]]}
+tablo: {"baslik":"Piyasa Göstergeleri (22 Aralık 2026)","sutunlar":["Gösterge","Değişim"],"satirlar":[["ASX 200","+%0,1"],["Avustralya Doları","-%0,1"],["Bitcoin","+%1,5"],["Brent Petrol","-%0,2"]]}
 why_matters: "Merkez bankasının faiz politikası, hem hanehalkı harcamalarını hem de yatırımcıların 2027 yılına dair ekonomik beklentilerini doğrudan etkileme potansiyeline sahip."
 cover: kapak.png
 coverAlt: "Asya · RBA 2027 yılı için zorlu bir ekonomik görünüm uyarısında bulundu"

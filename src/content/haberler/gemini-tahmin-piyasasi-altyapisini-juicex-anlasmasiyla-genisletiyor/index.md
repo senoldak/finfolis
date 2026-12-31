@@ -1,5 +1,5 @@
 ---
-title: "Gemini, tahmin piyasası altyapısını JuiceX anlaşmasıyla genişletiyor"
+title: "Gemini, Tahmin Piyasası Altyapısını JuiceX Anlaşmasıyla Genişletiyor"
 description: "Gemini, kripto para işlem hacmindeki düşüşün ardından gelir kaynaklarını çeşitlendirmek amacıyla tahmin piyasası altyapısını dışarıya açıyor. Şirket, Ocak 2027'de spor odaklı borsa JuiceX'in takas işlemlerini üstlenecek."
 date: 2026-12-22T20:29:20.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Gemini Olympus'un JuiceX için takas işlemlerine başlaması."
-tablo: {"baslik":"2026 ilk dokuz ay finansal veriler","sutunlar":["Kategori","Değer"],"satirlar":[["Gemini Spot Hacim Düşüşü","%65"],["En Büyük 10 Borsa Hacim Düşüşü","%56"],["Tahmin Piyasası Gelir Payı","%1,3"]]}
+tablo: {"baslik":"2026 İlk Dokuz Ay Finansal Veriler","sutunlar":["Kategori","Değer"],"satirlar":[["Gemini Spot Hacim Düşüşü","%65"],["En Büyük 10 Borsa Hacim Düşüşü","%56"],["Tahmin Piyasası Gelir Payı","%1,3"]]}
 why_matters: "Gemini'nin ana iş kolundaki daralma nedeniyle, düzenlemeye tabi altyapı hizmetlerini dışarıya açarak gelir çeşitliliği sağlamaya çalışması, kripto borsalarının iş modellerindeki değişimi gösteriyor."
 key_points:
   - "Gemini, Ocak 2027'de JuiceX'in takas işlemlerini üstlenecek."

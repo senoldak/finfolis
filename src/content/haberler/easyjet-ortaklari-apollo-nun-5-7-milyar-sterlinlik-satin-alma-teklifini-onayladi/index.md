@@ -1,5 +1,5 @@
 ---
-title: "EasyJet ortakları Apollo'nun 5,7 milyar sterlinlik satın alma teklifini onayladı"
+title: "EasyJet Ortakları Apollo'nun 5,7 Milyar Sterlinlik Satın Alma Teklifini Onayladı"
 description: "EasyJet hissedarları, ABD'li yatırım grubu Apollo'nun 5,7 milyar sterlinlik satın alma teklifini kabul etti. Oylama sonucunda şirketin borsadan çıkma süreci bir adım daha yaklaştı."
 date: 2026-11-11T13:25:03.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Mart 2027"
   olay: "Satın alma işleminin ilk çeyrek sonuna kadar tamamlanması hedefleniyor."
-grafik: {"baslik":"Satın alma oylaması sonuçları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Lehte kullanılan paylar","metin":"97,07","deger":97.07},{"etiket":"Destekleyen hissedarlar","metin":"83,29","deger":83.29}]}
+grafik: {"baslik":"Satın Alma Oylaması Sonuçları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Lehte kullanılan paylar","metin":"97,07","deger":97.07},{"etiket":"Destekleyen hissedarlar","metin":"83,29","deger":83.29}]}
 why_matters: "Bu gelişme, Avrupa havacılık sektöründeki en büyük özel sermaye satın almalarından biri olması ve EasyJet'in 25 yılı aşkın süredir işlem gördüğü borsadan çekilme ihtimali nedeniyle önem taşıyor."
 key_points:
   - "Satın alma bedeli 5,7 milyar sterlin (7 milyar avro) olarak belirlendi."
@@ -34,10 +34,10 @@ EasyJet hissedarları, 11 Kasım 2026 Çarşamba günü gerçekleştirilen topla
 
 Gerçekleştirilen oylamada, kullanılan payların yüzde 97,07 oranında lehte olduğu ve oy veren hissedarların yüzde 83,29'unun anlaşmayı desteklediği açıklandı. Alınan bu sonuç, hava yolu şirketinin özel bir şirkete dönüştürülmesi için gereken eşiğin aşılmasını sağladı. Şirket, satın almanın gelecek yılın ilk çeyreğinin sonundan önce tamamlanmasını hedeflerken, bu adım aynı zamanda hava yolunun 25 yılı aşkın süren Londra borsasındaki işlem görme geçmişini de sonlandırmaya yaklaştırıyor.
 
-### Düzenleyici kurumların incelemesi sürüyor
+### Düzenleyici Kurumların İncelemesi Sürüyor
 
 Satın alma anlaşması, Avrupa Birliği'ndeki düzenleyici kurumların incelemesiyle karşı karşıya bulunuyor. Brüksel'deki yetkililer, yabancı yatırımcıların taşıyıcılar üzerinde fiili kontrol sağlamasını engellemek amacıyla hava yolu sahipliği kurallarına yönelik bir inceleme hazırlığı yürütüyor. Şirket tarafından paylaşılan verilere göre, Apollo daha önce hisse başına 715 pence fiyat teklifinde bulunmuştu.
 
-### Geçmişten günümüze EasyJet
+### Geçmişten Günümüze EasyJet
 
 1995 yılında Sir Stelios Haji-Ioannou tarafından kurulan EasyJet, 22 Kasım 2000 tarihinde Londra Borsası'nda işlem görmeye başlamıştı. Şirket, İngiliz hava yolu British Airways'e düşük maliyetli bir alternatif sunma hedefiyle yola çıkmıştı. Apollo'nun bu satın alma sürecindeki başarısı, rakip yatırım firması Castlelake'in ağustos ayında teklifini geri çekmesinin ardından kesinleşmiş oldu.

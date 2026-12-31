@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Krallık Kuzey Denizi'ndeki Jackdaw gaz sahasına onay verdi"
+title: "Birleşik Krallık Kuzey Denizi'ndeki Jackdaw Gaz Sahasına Onay Verdi"
 description: "Birleşik Krallık, yerli gaz üretimini artırmak ve enerji güvenliğini güçlendirmek amacıyla Jackdaw sahasının geliştirilmesine onay verdi. Çevreciler ise kararın ülkenin iklim taahhütleriyle çeliştiğini savunuyor."
 date: 2026-10-31T19:00:00.000Z
 category: "piyasalar"

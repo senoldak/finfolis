@@ -1,5 +1,5 @@
 ---
-title: "Küresel petrol talebi 2032 yılında zirveye ulaşacak"
+title: "Küresel Petrol Talebi 2032 Yılında Zirveye Ulaşacak"
 description: "Dünya genelindeki petrol rafinerilerinin beşte biri kapanma riskiyle karşı karşıya bulunuyor. Küresel petrol talebinin 2032 yılında zirve yapması ve ardından yapısal düşüşe geçmesi bekleniyor."
 date: 2026-11-18T11:00:31.000Z
 category: "piyasalar"

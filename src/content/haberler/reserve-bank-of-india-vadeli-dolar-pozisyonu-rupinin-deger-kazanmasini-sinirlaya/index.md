@@ -1,5 +1,5 @@
 ---
-title: "Reserve Bank of India vadeli dolar pozisyonu rupinin değer kazanmasını sınırlayabilir"
+title: "Reserve Bank of India Vadeli Dolar Pozisyonu Rupinin Değer Kazanmasını Sınırlayabilir"
 description: "Hindistan Merkez Bankasının vadeli piyasadaki net açık pozisyonu 239 milyar dolar seviyesinde bulunuyor. Bu durum, yabancı portföy yatırımlarındaki artışa rağmen rupinin değer kazanmasını sınırlayabilir."
 date: 2026-11-09T10:04:34.000Z
 category: "piyasalar"

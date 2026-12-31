@@ -1,5 +1,5 @@
 ---
-title: "Trump politikaları ABD'de enflasyonu artırdı"
+title: "Trump Politikaları ABD'de Enflasyonu Artırdı"
 description: "Donald Trump'ın ikinci dönemindeki tarife ve İran savaş politikaları ABD'de enflasyonu ve fiyatları artırdı. Yale Budget Lab verilerine göre tarifelerin hane halkına maliyeti bu yıl 1.100 dolar olacak."
 date: 2026-10-30T10:00:50.000Z
 category: "ekonomi"

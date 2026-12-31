@@ -1,5 +1,5 @@
 ---
-title: "New York Stock Exchange sahibi hisse tokenları için günün her saati işlem planlıyor"
+title: "New York Stock Exchange Sahibi Hisse Tokenları İçin Günün Her Saati İşlem Planlıyor"
 description: "Intercontinental Exchange ve OKX iştiraki olan OKXICE, geleneksel borsa fiyat kuralları olmadan haftanın yedi günü ve günün yirmi dört saati hisse token ticareti yapmayı planlıyor. On altı şirket, kendi hisselerinin bu platformda işlem görmesine 19 Ekim 2026 itibarıyla itiraz etti."
 date: 2026-10-24T17:00:27.000Z
 category: "kripto"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "16"
   - etiket: "İlk Liste Şirket Sayısı"
     deger: "62"
-tablo: {"baslik":"Hipotetik havuz ve işlem karşılaştırması","sutunlar":["Havuz durumu","Müşteri harcaması","Alınan token","Ortalama ödeme"],"satirlar":[["100 token ve 10.000 dolar","100","0,9901","101,00 dolar"],["100 token ve 10.000 dolar","1.000","9,0909","110,00 dolar"],["100 token ve 10.000 dolar","5.000","33,3333","150,00 dolar"],["1.000 token ve 100.000 dolar","1.000","9,9010","101,00 dolar"],["10.000 token ve 1 milyon dolar","1.000","9,9900","100,10 dolar"]]}
+tablo: {"baslik":"Hipotetik Havuz ve İşlem Karşılaştırması","sutunlar":["Havuz durumu","Müşteri harcaması","Alınan token","Ortalama ödeme"],"satirlar":[["100 token ve 10.000 dolar","100","0,9901","101,00 dolar"],["100 token ve 10.000 dolar","1.000","9,0909","110,00 dolar"],["100 token ve 10.000 dolar","5.000","33,3333","150,00 dolar"],["1.000 token ve 100.000 dolar","1.000","9,9010","101,00 dolar"],["10.000 token ve 1 milyon dolar","1.000","9,9900","100,10 dolar"]]}
 why_matters: "Geleneksel borsa saatleri dışında hisse senedi ticaretine olanak tanımayı amaçlayan bu yeni model, farklı fiyatlandırma mekanizmaları ve şirket itirazlarıyla finans piyasalarında yeni bir tartışma alanı yaratıyor."
 key_points:
   - "OKXICE, geleneksel borsa fiyat kuralları olmadan 7/24 hisse token ticareti planlıyor."

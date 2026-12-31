@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hissesi son bir yılın zirvesinden yüzde 15'in üzerinde geriledi"
+title: "Nvidia Hissesi Son Bir Yılın Zirvesinden Yüzde 15'in Üzerinde Geriledi"
 description: "Nvidia hissesi, son 12 ayın en yüksek kapanışı olan $239,24 seviyesinin yüzde 15,5 altında; son kapanış $202,06."
 date: 2026-11-01T21:00:00.000Z
 category: "borsa"

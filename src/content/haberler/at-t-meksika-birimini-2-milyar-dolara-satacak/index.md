@@ -1,5 +1,5 @@
 ---
-title: "AT&T, Meksika birimini 2 milyar dolara satacak"
+title: "AT&T, Meksika Birimini 2 Milyar Dolara Satacak"
 description: "AT&T, Meksika'daki birimini 2 milyar dolar nakit karşılığında satma kararı aldı. Şirket bu adımla ABD pazarındaki faaliyetlerine odaklanmayı hedefliyor."
 date: 2026-10-13T20:32:12.000Z
 category: "ekonomi"

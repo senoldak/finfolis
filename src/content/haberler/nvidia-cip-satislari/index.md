@@ -1,5 +1,5 @@
 ---
-title: "Nvidia çip satışları"
+title: "Nvidia Çip Satışları"
 description: "Nvidia'nın en gelişmiş çiplerini alan iki Kaliforniya şirketinin Çin bağlantılı olduğu ortaya çıktı. ABD'li yetkililer ihracat kontrollerinin denetlenmesi konusunda sorular yöneltiyor."
 date: 2026-11-25T23:10:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Kripto piyasalarında yapay zekâ ve şifreleme endişeleri · 3 Aralık, kapanış"
+title: "Kripto Piyasalarında Yapay Zekâ ve Şifreleme Endişeleri · 3 Aralık, Kapanış"
 description: "Kripto para piyasaları, yapay zekâ ve kuantum bilgisayarların şifreleme sistemlerine yönelik oluşturabileceği risklere dair uyarılarla iki yılın en düşük seviyesine geriledi. Gelişmelerin ardından 2,77 milyar dolar değerindeki yükseliş yönlü kripto pozisyonu tasfiye edildi."
 date: 2026-12-04T05:43:26.000Z
 category: "ekonomi"

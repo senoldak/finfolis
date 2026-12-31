@@ -1,5 +1,5 @@
 ---
-title: "Berkshire hathaway hisseleri yatırımcıların yapay zeka sarsıntısından kaçmasıyla yeniden güvenli liman oldu"
+title: "Berkshire Hathaway Hisseleri Yatırımcıların Yapay Zeka Sarsıntısından Kaçmasıyla Yeniden Güvenli Liman Oldu"
 description: "Yatırımcıların yapay zeka sarsıntısından kaçmasıyla Berkshire Hathaway hisseleri yeniden güvenli liman haline geldi. Berkshire B sınıfı hisseleri bu yıl yüzde 13,6 oranında değer kazandı."
 date: 2026-11-07T17:09:20.000Z
 category: "ekonomi"

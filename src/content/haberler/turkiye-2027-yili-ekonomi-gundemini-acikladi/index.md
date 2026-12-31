@@ -1,5 +1,5 @@
 ---
-title: "Türkiye 2027 yılı ekonomi gündemini açıkladı"
+title: "Türkiye 2027 Yılı Ekonomi Gündemini Açıkladı"
 description: "Türkiye, 2027'de enflasyonla mücadeleyi ve ticaret diplomasisini öncelik olarak belirledi. Hazine ve Maliye Bakanı Mehmet Şimşek, enflasyonun 2027'de yüzde 21'e gerilemesini öngördü."
 date: 2026-12-31T06:36:46.000Z
 category: "ekonomi"

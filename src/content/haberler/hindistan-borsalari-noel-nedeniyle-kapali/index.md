@@ -1,5 +1,5 @@
 ---
-title: "Hindistan borsaları Noel nedeniyle kapalı"
+title: "Hindistan Borsaları Noel Nedeniyle Kapalı"
 description: "Bombay Menkul Kıymetler Borsası ve Ulusal Borsa'da işlemler 25 Aralık 2026 tarihinde askıya alındı. Noel tatili, 2026 yılının son hafta içi borsa tatili oldu."
 date: 2026-12-25T01:05:02.000Z
 category: "piyasalar"

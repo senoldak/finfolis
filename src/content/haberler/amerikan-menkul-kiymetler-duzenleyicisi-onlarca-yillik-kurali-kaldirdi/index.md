@@ -1,5 +1,5 @@
 ---
-title: "Amerikan menkul kıymetler düzenleyicisi onlarca yıllık kuralı kaldırdı"
+title: "Amerikan Menkul Kıymetler Düzenleyicisi Onlarca Yıllık Kuralı Kaldırdı"
 description: "ABD Menkul Kıymetler ve Borsa Komisyonu, yatırımcıların işlemlerinde en iyi fiyatı almasını sağlayan kuralı yürürlükten kaldırdı. Karar 19 Aralık 2026 tarihinde duyuruldu."
 date: 2026-12-19T00:05:00.000Z
 category: "piyasalar"

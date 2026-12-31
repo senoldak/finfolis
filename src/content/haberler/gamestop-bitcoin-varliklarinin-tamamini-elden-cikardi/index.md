@@ -1,5 +1,5 @@
 ---
-title: "GameStop Bitcoin varlıklarının tamamını elden çıkardı"
+title: "GameStop Bitcoin Varlıklarının Tamamını Elden Çıkardı"
 description: "Şirket, üçüncü çeyrekte tüm bitcoin varlıklarını sattı. Satış, ilk alımdan bu yana 18 aydan kısa bir sürede gerçekleşti."
 date: 2026-12-08T23:35:03.000Z
 category: "kripto"

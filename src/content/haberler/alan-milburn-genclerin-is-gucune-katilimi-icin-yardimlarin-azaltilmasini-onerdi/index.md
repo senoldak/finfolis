@@ -1,5 +1,5 @@
 ---
-title: "Alan Milburn gençlerin iş gücüne katılımı için yardımların azaltılmasını önerdi"
+title: "Alan Milburn Gençlerin İş Gücüne Katılımı İçin Yardımların Azaltılmasını Önerdi"
 description: "Gençlerin eğitimde, istihdamda veya kursta olmadığını belirten incelemenin yazarı Alan Milburn, istihdam desteği sağlamak için refah harcamalarının azaltılması gerektiğini söyledi. Hesaplamalara göre 1 milyon genç bu durumda bulunuyor."
 date: 2026-10-18T18:30:19.000Z
 category: "ekonomi"

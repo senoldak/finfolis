@@ -1,5 +1,5 @@
 ---
-title: "Coinbase kurumsal biriminden ana borsasına 218 milyon dolarlık USDC transferi yaptı"
+title: "Coinbase Kurumsal Biriminden Ana Borsasına 218 Milyon Dolarlık USDC Transferi Yaptı"
 description: "Kripto para borsası Coinbase, 3 Aralık 2026 tarihinde kurumsal hizmetler biriminden ana borsa cüzdanlarına 217,6 milyon USDC aktardı. Bu işlem, şirketin kendi cüzdanları arasında yaptığı bir dizi büyük ölçekli stablecoin transferinden biri olarak kaydedildi."
 date: 2026-12-04T19:03:27.000Z
 category: "kripto"

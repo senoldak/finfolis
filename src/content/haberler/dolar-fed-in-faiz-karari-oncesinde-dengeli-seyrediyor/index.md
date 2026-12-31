@@ -1,5 +1,5 @@
 ---
-title: "Dolar, Fed'in faiz kararı öncesinde dengeli seyrediyor"
+title: "Dolar, Fed'in Faiz Kararı Öncesinde Dengeli Seyrediyor"
 description: "ABD doları, piyasalarda beklenen faiz artışı öncesinde majör para birimleri karşısında dengeli bir seyir izledi. Yatırımcılar, Fed'in gelecek yıla ilişkin para politikası sinyallerine odaklanıyor."
 date: 2026-12-09T17:12:58.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Aralık 2026"
   olay: "ABD tüketici fiyat endeksi (CPI) raporunun açıklanması"
-tablo: {"baslik":"Bazı para birimlerinin dolar karşısındaki günlük değişimi","sutunlar":["Para Birimi","Değişim (Yüzde)"],"satirlar":[["Euro","+0,13"],["Yeni Zelanda Doları","+0,34"],["Avustralya Doları","+0,33"],["Kanada Doları","-0,29"],["İsviçre Frangı","+0,21"]]}
+tablo: {"baslik":"Bazı Para Birimlerinin Dolar Karşısındaki Günlük Değişimi","sutunlar":["Para Birimi","Değişim (Yüzde)"],"satirlar":[["Euro","+0,13"],["Yeni Zelanda Doları","+0,34"],["Avustralya Doları","+0,33"],["Kanada Doları","-0,29"],["İsviçre Frangı","+0,21"]]}
 why_matters: "Fed'in faiz kararı ve gelecek yıla dair projeksiyonları, küresel piyasalarda doların değerini ve diğer merkez bankalarının adımlarını etkilediği için takip ediliyor."
 key_points:
   - "Piyasalar, Fed'in 25 baz puanlık faiz artışı yapma ihtimalini yüzde 95 olarak fiyatlıyor."

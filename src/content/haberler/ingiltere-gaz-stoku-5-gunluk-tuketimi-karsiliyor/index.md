@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'nin gaz stoku 5 günlük tüketimi karşılıyor"
+title: "İngiltere'nin Gaz Stoku 5 Günlük Tüketimi Karşılıyor"
 description: "İngiltere, depolama kapasitesinin sınırlı olması nedeniyle kış aylarında yaşanabilecek enerji şoklarına karşı savunmasız kalıyor. Ülkedeki tesisler, 15 Aralık 2026 itibarıyla yaklaşık 12 teravatsaat gaz barındırıyordu."
 date: 2026-12-17T23:00:00.000Z
 category: "piyasalar"

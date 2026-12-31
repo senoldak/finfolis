@@ -1,5 +1,5 @@
 ---
-title: "Siber güvenlik sektöründe dev satın alma ve borsalardaki yeni hareketler · 23 Kasım, öğle"
+title: "Siber Güvenlik Sektöründe Dev Satın Alma ve Borsalardaki Yeni Hareketler · 23 Kasım, Öğle"
 description: "Siber güvenlik alanında milyar dolarlık bir birleşme gerçekleşirken, küresel şirketlerin borsa tercihleri ve yeni halka arz süreçleri piyasaların odağında yer alıyor."
 date: 2026-11-23T12:16:00.000Z
 category: "piyasalar"

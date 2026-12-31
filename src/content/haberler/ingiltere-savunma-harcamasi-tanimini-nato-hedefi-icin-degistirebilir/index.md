@@ -1,5 +1,5 @@
 ---
-title: "İngiltere savunma harcaması tanımını NATO hedefi için değiştirebilir"
+title: "İngiltere Savunma Harcaması Tanımını NATO Hedefi İçin Değiştirebilir"
 description: "İngiltere, 2035 yılına kadar gayrisafi yurtiçi hasılanın yüzde 3,5'ini savunmaya ayırma hedefine ulaşmak için yeni bir yol haritası hazırlıyor. Hükümet, bu hedefin kapsamına bazı özel sektör yatırımlarını da dahil etmeyi değerlendiriyor."
 date: 2026-12-13T18:00:10.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Gelecek sonbahar"
   olay: "Harcama incelemesi"
-grafik: {"baslik":"Savunma harcaması hedefleri","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"2035 Hedefi","metin":"3,5","deger":3.5},{"etiket":"2030 Tahmini","metin":"2,7","deger":2.7}]}
+grafik: {"baslik":"Savunma Harcaması Hedefleri","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"2035 Hedefi","metin":"3,5","deger":3.5},{"etiket":"2030 Tahmini","metin":"2,7","deger":2.7}]}
 why_matters: "İngiltere'nin savunma harcaması tanımını değiştirmesi, NATO taahhütlerinin karşılanma biçimini ve kamu bütçesi üzerindeki baskıyı doğrudan etkileyebilecek bir adım olarak değerlendiriliyor."
 key_points:
   - "İngiltere, 2035 yılına kadar savunma harcamalarını GSYH'nin yüzde 3,5'ine çıkarma hedefi üzerinde çalışıyor."

@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de bütçenin hayal ürünü olabileceği uyarısı"
+title: "İngiltere'de Bütçenin Hayal Ürünü Olabileceği Uyarısı"
 description: "Mali Araştırmalar Enstitüsü, İngiltere'de bütçenin 35 milyar sterlinlik harcama baskısını karşılayacak net bir plan olmadan hayal ürünü riski taşıdığını belirtti. Enstitü, enflasyon şokunu telafi etmek ve savunma harcamalarını artırmak için vergilerin artırılması veya yardımların kesilmesi gerektiğini bildirdi."
 date: 2026-10-12T05:49:11.000Z
 category: "ekonomi"

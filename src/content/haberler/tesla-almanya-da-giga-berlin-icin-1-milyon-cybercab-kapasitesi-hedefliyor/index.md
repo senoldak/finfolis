@@ -1,5 +1,5 @@
 ---
-title: "Tesla Almanya'da Giga Berlin için 1 milyon Cybercab kapasitesi hedefliyor"
+title: "Tesla Almanya'da Giga Berlin İçin 1 Milyon Cybercab Kapasitesi Hedefliyor"
 description: "Tesla, Giga Berlin fabrikasında 1 milyon Cybercab kapasitesi için ilk aşamada 3 milyar euro yatırım planlıyor. Şirket bu hamleyi 16 Kasım 2026 tarihinde onayladı."
 date: 2026-11-29T18:28:49.000Z
 category: "borsa"

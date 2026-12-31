@@ -1,5 +1,5 @@
 ---
-title: "Snap 500 milyon dolara varan ödeme ve platform değişikliği kararı aldı"
+title: "Snap 500 Milyon Dolara Varan Ödeme ve Platform Değişikliği Kararı Aldı"
 description: "Snap, gençlerin platform bağımlılığına ilişkin iddiaları çözüme kavuşturmak için 33 eyaletle anlaşmaya vardı. Şirket, 30 Aralık 2026'da duyurulan anlaşma kapsamında 500 milyon dolara varan bir ödeme yapmayı ve platformda kısıtlamalara gitmeyi kabul etti."
 date: 2026-12-30T14:08:31.000Z
 category: "ekonomi"

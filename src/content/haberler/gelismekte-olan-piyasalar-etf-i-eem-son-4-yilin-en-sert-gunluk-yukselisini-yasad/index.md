@@ -1,5 +1,5 @@
 ---
-title: "Gelişmekte olan piyasalar ETF'i (EEM) son 4 yılın en sert günlük yükselişini yaşadı"
+title: "Gelişmekte Olan Piyasalar ETF'i (EEM) Son 4 Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "Gelişmekte olan piyasalar ETF'i (EEM), 23 Kasım 2026 günü bir önceki kapanışa göre yüzde 7,4 yükselerek $57,83 seviyesinden kapandı."
 date: 2026-11-22T21:00:00.000Z
 category: "borsa"

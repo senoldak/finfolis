@@ -1,5 +1,5 @@
 ---
-title: "Elektrikli araç hedeflerinde henüz karar alınmadı"
+title: "Elektrikli Araç Hedeflerinde Henüz Karar Alınmadı"
 description: "Başbakan Andy Burnham, elektrikli araç satış hedeflerinin düşürülebileceğine dair haberler hakkında henüz bir karar alınmadığını açıkladı. Mevcut düzene göre 2030 yılına kadar araç satışlarının yüzde 80'inin sıfır emisyonlu olması gerekiyor."
 date: 2026-11-09T13:30:35.000Z
 category: "ekonomi"

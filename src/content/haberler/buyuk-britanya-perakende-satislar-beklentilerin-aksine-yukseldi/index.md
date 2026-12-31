@@ -1,5 +1,5 @@
 ---
-title: "Büyük Britanya'da perakende satışlar beklentilerin aksine yükseldi"
+title: "Büyük Britanya'da Perakende Satışlar Beklentilerin Aksine Yükseldi"
 description: "Büyük Britanya'da perakende satış hacmi, Kasım ayında yüzde 0,3 artış gösterdi. Uzmanların yüzde 0,2 düşüş beklentisine rağmen gerçekleşen bu artışta, yeni çıkan oyunlar etkili oldu."
 date: 2026-12-18T09:41:21.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 1,8"
   - etiket: "Tüketici güven endeksi"
     deger: "-22"
-tablo: {"baslik":"Kasım ayı perakende satış değişimleri","sutunlar":["Sektör","Değişim (yüzde)"],"satirlar":[["Departmanlı mağazalar","1,6"],["Gıda dışı perakende","1,0"],["Tekstil ve giyim","0,7"],["Gıda mağazaları","-1,1"]]}
+tablo: {"baslik":"Kasım Ayı Perakende Satış Değişimleri","sutunlar":["Sektör","Değişim (yüzde)"],"satirlar":[["Departmanlı mağazalar","1,6"],["Gıda dışı perakende","1,0"],["Tekstil ve giyim","0,7"],["Gıda mağazaları","-1,1"]]}
 why_matters: "Perakende satış verileri, tüketicilerin harcama eğilimlerini ve ekonominin genel canlılığını yansıttığı için yakından takip ediliyor. Özellikle oyun gibi belirli sektörlerdeki hareketliliğin genel verileri yukarı taşıması, tüketici davranışlarının değişen önceliklerini ortaya koyuyor."
 key_points:
   - "Perakende satış hacmi Kasım ayında yüzde 0,3 arttı"

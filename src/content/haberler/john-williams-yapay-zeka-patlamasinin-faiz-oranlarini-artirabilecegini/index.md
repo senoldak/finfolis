@@ -1,5 +1,5 @@
 ---
-title: "John Williams yapay zekâ patlamasının faiz oranlarını artırabileceğini söyledi"
+title: "John Williams Yapay Zekâ Patlamasının Faiz Oranlarını Artırabileceğini Söyledi"
 description: "New York Fed Başkanı John Williams, yapay zekâ harcamalarının fiyatları yukarı ittiğini belirtti. Fed yetkilileri gelecek yıl için faiz artışı senaryolarını değerlendiriyor."
 date: 2026-12-20T18:00:40.000Z
 category: "piyasalar"

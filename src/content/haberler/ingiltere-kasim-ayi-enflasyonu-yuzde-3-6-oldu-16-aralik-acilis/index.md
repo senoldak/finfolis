@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de Kasım ayı enflasyonu yüzde 3,6 oldu · 16 Aralık, açılış"
+title: "İngiltere'de Kasım Ayı Enflasyonu Yüzde 3,6 Oldu · 16 Aralık, Açılış"
 description: "İngiltere'de tüketici fiyatları Kasım ayında değişmeyerek yüzde 3,6 seviyesinde gerçekleşti. Japonya ise yükselen enerji maliyetlerinin etkisiyle 1,22 trilyon yen ticaret açığı verdi."
 date: 2026-12-16T09:30:20.000Z
 category: "ekonomi"

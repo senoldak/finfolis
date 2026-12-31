@@ -1,5 +1,5 @@
 ---
-title: "Fidelity'nin kripto borsa yatırım fonlarında çıkışlar kaydedildi"
+title: "Fidelity'nin Kripto Borsa Yatırım Fonlarında Çıkışlar Kaydedildi"
 description: "Fidelity'nin Bitcoin ve Ethereum borsa yatırım fonlarında 3 Aralık 2026'da yatırımcı çıkışları görüldü. Bitcoin fonundan 203,55 milyon dolar, Ethereum fonundan ise 41,55 milyon dolar tutarında çıkış gerçekleşti."
 date: 2026-12-04T03:41:41.000Z
 category: "kripto"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "6,2 milyar dolar"
   - etiket: "Kümülatif Bitcoin çıkışı"
     deger: "4,18 milyar dolar"
-tablo: {"baslik":"3 Aralık 2026 ETF çıkışları","sutunlar":["Fon Türü","Çıkış Miktarı (Milyon $)"],"satirlar":[["Bitcoin ETF","203,55"],["Ethereum ETF","41,55"]]}
-grafik: {"baslik":"Fidelity fonlarından günlük çıkışlar","simge":"banka","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"Bitcoin fonu","metin":"203,55","deger":203.55},{"etiket":"Ethereum fonu","metin":"41,55","deger":41.55}]}
+tablo: {"baslik":"3 Aralık 2026 ETF Çıkışları","sutunlar":["Fon Türü","Çıkış Miktarı (Milyon $)"],"satirlar":[["Bitcoin ETF","203,55"],["Ethereum ETF","41,55"]]}
+grafik: {"baslik":"Fidelity Fonlarından Günlük Çıkışlar","simge":"banka","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"Bitcoin fonu","metin":"203,55","deger":203.55},{"etiket":"Ethereum fonu","metin":"41,55","deger":41.55}]}
 why_matters: "Fidelity gibi büyük fonlardaki çıkışlar, kurumsal yatırımcıların kripto varlıklara yönelik eğilimlerini ve piyasadaki genel hareketliliği anlamak açısından takip ediliyor."
 key_points:
   - "3 Aralık 2026 tarihinde Fidelity Bitcoin ETF'den 203,55 milyon dolar çıkış yaşandı."

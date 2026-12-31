@@ -1,5 +1,5 @@
 ---
-title: "Shein ABD Federal Ticaret Komisyonu soruşturmasını uzlaşmayla sonlandırmak için 100 milyon dolar ödemeyi kabul etti"
+title: "Shein ABD Federal Ticaret Komisyonu Soruşturmasını Uzlaşmayla Sonlandırmak İçin 100 Milyon Dolar Ödemeyi Kabul Etti"
 description: "Hızlı moda grubu Shein, teslimat gecikmeleri ve müşteri şikayetleri hakkındaki soruşturmayı kapatmak için 100 milyon dolar ödeyecek. Bu tutar şirketin ikinci çeyrek kârının yüzde 44 oranına denk geliyor."
 date: 2026-10-23T14:39:00.000Z
 category: "ekonomi"

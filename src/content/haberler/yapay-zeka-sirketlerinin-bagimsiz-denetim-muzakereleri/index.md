@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka şirketlerinin bağımsız denetim müzakereleri"
+title: "Yapay Zeka Şirketlerinin Bağımsız Denetim Müzakereleri"
 description: "Anthropic ve OpenAI, dış denetçilerin yayımlayacağı bulgular üzerinde kontrol sahibi olmaya çalışıyor. Şirketler bu müzakerelerde ticari sırların korunmasını amaçlıyor."
 date: 2026-10-13T10:12:29.000Z
 category: "piyasalar"

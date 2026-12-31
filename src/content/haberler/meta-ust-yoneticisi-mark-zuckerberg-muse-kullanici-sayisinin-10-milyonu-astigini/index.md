@@ -1,5 +1,5 @@
 ---
-title: "Meta üst yöneticisi Mark Zuckerberg Muse kullanıcı sayısının 10 milyonu aştığını açıkladı"
+title: "Meta Üst Yöneticisi Mark Zuckerberg Muse Kullanıcı Sayısının 10 Milyonu Aştığını Açıkladı"
 description: "Meta üst yöneticisi Mark Zuckerberg, Muse yapay zeka aracını 10 milyondan fazla kişinin kullandığını duyurdu. Yoğun talep nedeniyle Stripe ile çalışılarak kredi limitlerinin artırıldığı belirtildi."
 date: 2026-10-22T18:32:19.000Z
 category: "ekonomi"

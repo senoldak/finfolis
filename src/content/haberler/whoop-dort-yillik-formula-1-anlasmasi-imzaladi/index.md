@@ -1,5 +1,5 @@
 ---
-title: "Whoop dört yıllık Formula 1 anlaşması imzaladı"
+title: "Whoop Dört Yıllık Formula 1 Anlaşması İmzaladı"
 description: "Whoop, sürücülerin kalp atış hızlarını ve diğer fizyolojik göstergelerini ekrana taşımak için dört yıllık bir Formula 1 anlaşması imzaladı. Anlaşma Las Vegas'ta yapıldı."
 date: 2026-11-18T17:00:00.000Z
 category: "piyasalar"

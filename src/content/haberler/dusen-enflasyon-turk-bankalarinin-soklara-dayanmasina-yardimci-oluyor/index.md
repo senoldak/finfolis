@@ -1,5 +1,5 @@
 ---
-title: "Düşen enflasyon Türk bankalarının şoklara dayanmasına yardımcı oluyor"
+title: "Düşen Enflasyon Türk Bankalarının Şoklara Dayanmasına Yardımcı Oluyor"
 description: "S&P Global Ratings'e göre enflasyondaki düşüş, Türkiye'deki bankaların küresel ve bölgesel şoklara karşı dayanıklılığını artırıyor. Kurum, yüksek finansman maliyetlerinin baskısına rağmen risklerin yönetilebilir seviyede kaldığını belirtti."
 date: 2026-10-24T06:23:36.000Z
 category: "ekonomi"

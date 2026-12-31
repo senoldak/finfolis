@@ -1,5 +1,5 @@
 ---
-title: "Cidde'deki gaz şirketine insansız hava aracıyla saldırı düzenlendi"
+title: "Cidde'deki Gaz Şirketine İnsansız Hava Aracıyla Saldırı Düzenlendi"
 description: "Suudi Arabistan öncülüğündeki koalisyon, Husilerin Cidde'deki Khazeen gaz şirketini vurduğunu açıkladı. Orta Doğu'daki enerji arzı kesintilerine yönelik endişeler sürerken petrol fiyatları haftalık yüzde 5'in üzerinde kazanç kaydetti."
 date: 2026-12-20T13:26:34.000Z
 category: "piyasalar"

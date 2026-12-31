@@ -1,5 +1,5 @@
 ---
-title: "Fed üyeleri enflasyonda ilerlemenin durduğunu değerlendirdi"
+title: "Fed Üyeleri Enflasyonda İlerlemenin Durduğunu Değerlendirdi"
 description: "ABD Merkez Bankası'nın 8-9 Aralık 2026 tarihli toplantı tutanaklarına göre, uzun vadeli yüzde 2 enflasyon hedefine ulaşma süreci duraksadı. Kurul üyeleri, enflasyonun yakın dönemde yüksek kalmaya devam edeceğini öngörüyor."
 date: 2026-12-31T11:56:16.000Z
 category: "ekonomi"

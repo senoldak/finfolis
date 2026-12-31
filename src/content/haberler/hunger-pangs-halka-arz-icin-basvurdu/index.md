@@ -1,5 +1,5 @@
 ---
-title: "Hunger Pangs halka arz için başvurdu"
+title: "Hunger Pangs Halka Arz İçin Başvurdu"
 description: "Burma Burma restoran zincirinin işletmecisi Hunger Pangs, halka arz için Sermaye Piyasası Kurulu'na taslak izahname sundu. Taslak arz, 1,5 milyar rupiye kadar yeni pay ihracı ve mevcut ortakların 27,9 milyon adede kadar pay satışını içeriyor."
 date: 2026-10-17T07:30:07.000Z
 category: "piyasalar"

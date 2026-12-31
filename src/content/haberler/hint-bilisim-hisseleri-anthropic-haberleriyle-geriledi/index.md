@@ -1,5 +1,5 @@
 ---
-title: "Hint bilişim hisseleri Anthropic haberleriyle geriledi"
+title: "Hint Bilişim Hisseleri Anthropic Haberleriyle Geriledi"
 description: "Tata Consultancy Services ve Infosys dahil Hint bilişim hisseleri, Anthropic'in ilk halka arz hazırlıkları kapsamında yüzde 3'e varan oranlarda değer kaybetti. Küresel yapay zeka hisselerinde ise yükseliş görüldü."
 date: 2026-10-27T05:36:16.000Z
 category: "piyasalar"

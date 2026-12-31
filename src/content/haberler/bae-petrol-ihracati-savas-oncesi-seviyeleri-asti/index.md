@@ -1,5 +1,5 @@
 ---
-title: "BAE petrol ihracatı savaş öncesi seviyeleri aştı"
+title: "BAE Petrol İhracatı Savaş Öncesi Seviyeleri Aştı"
 description: "Birleşik Arap Emirlikleri'nin petrol ihracatı, Hürmüz Boğazı'ndaki aksamalara rağmen savaş öncesi seviyelerin üzerine çıktı. Enerji ve Altyapı Bakanı Suhail Al Mazrouei, ülkenin güvenilir bir tedarikçi olarak çalışmaya devam ettiğini belirtti."
 date: 2026-11-02T12:20:41.000Z
 category: "ekonomi"

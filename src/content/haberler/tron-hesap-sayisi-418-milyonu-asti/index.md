@@ -1,5 +1,5 @@
 ---
-title: "Tron hesap sayısı 418 milyonu aştı"
+title: "Tron Hesap Sayısı 418 Milyonu Aştı"
 description: "Ağ üzerindeki toplam hesap sayısı 418 milyon sınırını geride bıraktı. Gelişme, aralık ayının başında blokzincir tarayıcısı TRONSCAN tarafından doğrulandı."
 date: 2026-12-05T22:24:31.000Z
 category: "kripto"

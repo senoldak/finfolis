@@ -1,5 +1,5 @@
 ---
-title: "Dolar bazında BIST 100 son 3 yılın en düşük seviyesinde"
+title: "Dolar Bazında BIST 100 Son 3 Yılın En Düşük Seviyesinde"
 description: "Dolar bazında BIST 100, 22 Ekim 2026 kapanışında $226,29 ile son 3 yılın en düşük seviyesinde."
 date: 2026-10-21T21:00:00.000Z
 category: "borsa"

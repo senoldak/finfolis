@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin ETF varlıkları üç ayın en düşük seviyesine geriledi"
+title: "Bitcoin ETF Varlıkları Üç Ayın En Düşük Seviyesine Geriledi"
 description: "ABD'de işlem gören spot Bitcoin borsa yatırım fonlarındaki (ETF) net varlıklar, 2026 yılındaki çıkışların 2,5 milyar doları aşmasıyla üç ayın en düşük seviyesine indi. Fonlardan çarşamba günü 306,4 milyon dolarlık net çıkış gerçekleşti."
 date: 2026-11-19T08:26:19.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "77,7 Milyar Dolar"
   - etiket: "Toplam BTC"
     deger: "1,25 Milyon"
-grafik: {"baslik":"Önde gelen Bitcoin ETF fonlarının varlıkları","simge":"banka","birimEtiket":"BTC","birim":50000,"satirlar":[{"etiket":"BlackRock (IBIT)","metin":"779.870","deger":779870},{"etiket":"Fidelity (FBTC)","metin":"172.080","deger":172080},{"etiket":"Grayscale (GBTC)","metin":"122.730","deger":122730}]}
+grafik: {"baslik":"Önde Gelen Bitcoin ETF Fonlarının Varlıkları","simge":"banka","birimEtiket":"BTC","birim":50000,"satirlar":[{"etiket":"BlackRock (IBIT)","metin":"779.870","deger":779870},{"etiket":"Fidelity (FBTC)","metin":"172.080","deger":172080},{"etiket":"Grayscale (GBTC)","metin":"122.730","deger":122730}]}
 why_matters: "ABD'deki spot Bitcoin ve Ether ETF'lerinden yaşanan çıkışlar, kurumsal yatırımcıların piyasa duyarlılığını ve para politikalarına yönelik beklentilerini yansıtması açısından önem taşıyor."
 key_points:
   - "2026 yılı toplam net çıkışları 2,5 milyar doları aştı."

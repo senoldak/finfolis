@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka yatırımları küresel ölçekte nakit arayışını hızlandırıyor"
+title: "Yapay Zeka Yatırımları Küresel Ölçekte Nakit Arayışını Hızlandırıyor"
 description: "Yapay zeka patlaması küresel bir nakit yarışını tetiklerken, merkez bankacıları faiz oranlarının daha yüksek kalabileceği bir geleceğe hazırlanıyor."
 date: 2026-10-16T13:33:47.000Z
 category: "ekonomi"

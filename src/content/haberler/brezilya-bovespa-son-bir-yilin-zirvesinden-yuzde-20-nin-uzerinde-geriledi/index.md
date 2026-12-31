@@ -1,5 +1,5 @@
 ---
-title: "Brezilya Bovespa son bir yılın zirvesinden yüzde 20'nin üzerinde geriledi"
+title: "Brezilya Bovespa Son Bir Yılın Zirvesinden Yüzde 20'nin Üzerinde Geriledi"
 description: "Brezilya Bovespa, son 12 ayın en yüksek kapanışı olan 209.067,00 puan seviyesinin yüzde 20,8 altında; son kapanış 165.528,92 puan."
 date: 2026-11-02T21:00:00.000Z
 category: "borsa"

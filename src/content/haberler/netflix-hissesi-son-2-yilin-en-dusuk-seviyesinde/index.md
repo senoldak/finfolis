@@ -1,5 +1,5 @@
 ---
-title: "Netflix hissesi son 2 yılın en düşük seviyesinde"
+title: "Netflix Hissesi Son 2 Yılın En Düşük Seviyesinde"
 description: "Netflix hissesi, 16 Kasım 2026 kapanışında $60,75 ile son 2 yılın en düşük seviyesinde."
 date: 2026-11-15T21:00:00.000Z
 category: "borsa"

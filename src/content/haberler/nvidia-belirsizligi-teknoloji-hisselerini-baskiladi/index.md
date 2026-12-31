@@ -1,5 +1,5 @@
 ---
-title: "Nvidia belirsizliği teknoloji hisselerini baskıladı"
+title: "Nvidia Belirsizliği Teknoloji Hisselerini Baskıladı"
 description: "S&P 500 ve Nasdaq endeksleri, Nvidia'daki yönetim değişikliği ve teknoloji sektörüne yönelik endişelerle 13 Kasım 2026 tarihinde günü düşüşle kapattı. Enflasyon verileri ise ABD Merkez Bankası'nın faiz artırım beklentilerini değiştirmedi."
 date: 2026-11-13T22:15:43.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "18 Kasım 2026 haftası"
   olay: "Anthropic şirketinin halka arzı (IPO) gerçekleşecek."
-tablo: {"baslik":"ABD borsalarında günlük değişimler","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["S&P 500","-0,40"],["Nasdaq","-0,91"],["Dow Jones","+0,10"]]}
+tablo: {"baslik":"ABD Borsalarında Günlük Değişimler","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["S&P 500","-0,40"],["Nasdaq","-0,91"],["Dow Jones","+0,10"]]}
 why_matters: "Nvidia'nın yapay zekâ sektöründeki merkezi rolü nedeniyle şirketteki yönetim belirsizliği teknoloji hisselerini baskılarken, yüksek seyreden üretici enflasyonu Fed'in faiz artırım beklentilerini canlı tutuyor."
 key_points:
   - "Nvidia hisseleri, CEO Jensen Huang'ın istifasıyla 6 hafta üst üste değer kaybetti."

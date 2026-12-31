@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Krallık bütçesi enerji faturalarını düşürüyor ve savunmayı artırıyor"
+title: "Birleşik Krallık Bütçesi Enerji Faturalarını Düşürüyor ve Savunmayı Artırıyor"
 description: "Birleşik Krallık Maliye Bakanı John Healey, yaşam maliyetlerini hafifletmeyi, yapay zekayı ve savunmayı desteklemeyi amaçlayan ilk bütçesini açıkladı. Bütçe kapsamında bankalar vergilendirilirken, enflasyon Eylül ayında yüzde 3,5 seviyesine ulaştı."
 date: 2026-10-28T15:42:16.000Z
 category: "piyasalar"

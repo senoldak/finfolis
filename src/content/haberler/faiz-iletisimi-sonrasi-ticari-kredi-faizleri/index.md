@@ -11,7 +11,7 @@ dizi:
   sira: 5
   toplam: 6
 uretim: yazi-isleri
-title: "Faiz iletişimi sonrası ticari kredi faizlerinin eğilimi döndü"
+title: "Faiz İletişimi Sonrası Ticari Kredi Faizlerinin Eğilimi Döndü"
 description: "TCMB'ye göre ağustostaki faiz iletişiminin ardından ticari kredi faizleri aşağı yöneldi, düşüş uzun vadede belirginleşti, mevduatta ise anlamlı bir etki görülmedi."
 category: "piyasalar"
 why_matters: "TCMB'nin raporu, ticari kredi faizlerinin faiz iletişiminin ardından, fonlama maliyeti değişmeden önce nasıl hareket ettiğini ölçüyor. Haftalık veriler ise repo ihaleleri yeniden başladıktan sonra kredi ile mevduat faizlerinin farklı yollar izlediğini gösteriyor."
@@ -27,7 +27,7 @@ Ortalamaya bakınca bu hareket pek seçilmiyor. Türk lirası ticari kredilerin 
 
 Oysa yerinde sayan bir ortalama, kredi kullanan bir işletmeyi ilgilendiren uzun vadeli kredilerdeki aşağı yönlü hareketi gizleyebiliyor. TCMB'nin haftalık verilerinde de kredi ve mevduat faizleri, repo ihalelerinin yeniden başladığı haftada birlikte geriledi.
 
-## Ortalama yerinde sayarken günlük eğilim yön değiştirdi
+## Ortalama Yerinde Sayarken Günlük Eğilim Yön Değiştirdi
 
 Rapor iki ortalamayı karşılaştırmakla yetinmiyor; günlük kredi faizlerinin iletişimden önceki ve sonraki eğimini, yani faizin her iş günü ortalama ne kadar yükseldiğini ya da düştüğünü tahmin ediyor. İncelenen pencere 23 Temmuz'da başlıyor, 21 Ağustos'ta bitiyor.
 
@@ -40,7 +40,7 @@ Günlük adımlar baz puanla, yani yüzde puanın yüzde biriyle ölçülecek ka
 
 Raporun ölçtüğü şey bu nedenle büyük bir faiz indirimi olarak okunamaz. Elde, yönü değişmiş bir seri ile kısa bir gözlem süresi var; tahmin, eğimin iletişimden sonraki günlerdeki hâlini anlatıyor, aynı hızın sonraki haftalarda sürüp sürmediği ise bu hesabın dışında kalıyor.
 
-## TCMB'ye göre düşüş uzun vadeli kredilerde belirginleşti
+## TCMB'ye Göre Düşüş Uzun Vadeli Kredilerde Belirginleşti
 
 Ortalamanın göstermediği ayrıntı vade kırılımında ortaya çıkıyor: rapor, kredileri vade dilimlerine ayırıp her dilimi en kısa vadeli grupla, yani vadesi bir haftayı aşmayan kredilerle karşılaştırıyor.
 
@@ -48,7 +48,7 @@ Bu karşılaştırmada 180 günü aşan iki vade diliminin faizi, iletişim tari
 
 En uzun dilimde hareket ilk günle sınırlı kalmadı. Vadesi 365 günü aşan kredilerde faizin eğimi, iletişimden sonra referans gruba göre iş günü başına yaklaşık 0,2 puan azaldı, yani bu dilimde faizin günlük seyri kısa vadeye kıyasla aşağı yönde değişti. Rapor bulguyu tek cümlede topluyor: “Ticari kredi faizlerindeki düşüş özellikle uzun vadeli kredilerde belirgin olurken, mevduat faizlerinde anlamlı bir etki görülmemektedir.”
 
-## Kredilerin vadesi kısalmayı bırakıp uzamaya başladı
+## Kredilerin Vadesi Kısalmayı Bırakıp Uzamaya Başladı
 
 Raporda faizin yanında vade de inceleniyor: yeni ticari kredilerin iletişimden önceki günlerde kısalan vadesi, iletişimden sonra uzamaya başladı; eğimdeki değişim iş günü başına yaklaşık 2 gün.
 
@@ -56,7 +56,7 @@ Vade bulgusu istatistik bakımından faiz bulgusundan daha güçlü: rapor vaded
 
 Üç bulgu birbiriyle tutarlı, fakat hangisinin önce geldiğini göstermiyor. Raporun bu bulguları, vadenin uzun vadeli kredi ucuzladığı için mi, yoksa bu kredilerin payı başka bir nedenle arttığı için mi uzadığını ortaya koymuyor.
 
-## Haftalık veri ilk haftada aynı düşüşü göstermiyor
+## Haftalık Veri İlk Haftada Aynı Düşüşü Göstermiyor
 
 Raporun bulgusunu, TCMB'nin elektronik veri sisteminde yayımlanan haftalık ticari kredi faiziyle ikinci bir pencereden de sınamak mümkün. Ancak iki seri birbirinin yerine geçmiyor: rapor günlük bileşik faizi ve taksitli, sabit faizli kredileri kullanıyor; haftalık seri ise şirketlerin kredili mevduat hesapları ile kurumsal kredi kartları dışındaki yeni ticari kredileri kapsıyor.
 
@@ -69,7 +69,7 @@ Bu terslik raporun bulgusunu çürütmeye yetmiyor, çünkü haftalık seri zate
 
 Haftanın bittiği gün de karşılaştırmayı bulandırıyor. Haftalık veri cuma günü kapanıyor, iletişimin yapıldığı 13 Ağustos ise perşembeye denk geliyor; dolayısıyla 14 Ağustos'ta biten haftanın büyük bölümü iletişimden önceki günlerden, son iki günü iletişim günü ile ertesi günden oluşuyor.
 
-## Kredi ve mevduat faizleri ihaleler başlayınca birlikte düştü
+## Kredi ve Mevduat Faizleri İhaleler Başlayınca Birlikte Düştü
 
 Bir hafta vadeli repo ihalelerine TCMB, 1 Mart 2026'da ara vermişti; rapora göre ara boyunca para piyasası faizleri %40 olan gecelik borç verme faizine yakın seyretti. İhaleler iletişimden 11 gün sonra, 24 Ağustos'ta %37'lik politika faizinden yeniden açıldı.
 
@@ -82,7 +82,7 @@ Bir hafta vadeli repo ihalelerine TCMB, 1 Mart 2026'da ara vermişti; rapora gö
 
 Mevduat tarafında iki kaynak birbirini destekliyor: rapor iletişimin mevduata anlamlı bir etkisini görmüyor, haftalık veri de mevduat faizlerinin iletişimi izleyen haftada çok az oynadığını gösteriyor.
 
-## Eylül sonunda mevduat faizi kredi faizinden daha çok gerilemişti
+## Eylül Sonunda Mevduat Faizi Kredi Faizinden Daha Çok Gerilemişti
 
 İhalelerden sonraki haftalarda kredi ve mevduat faizleri ayrıştı. Kredi faizi ağustosun son haftasında %47,26'ya indikten sonra yeniden yükseldi ve 18 Eylül'de biten haftada %49,77 ile ihalelerden önceki düzeyine döndü. Ticari mevduat faizi ise her hafta biraz daha düştü ve 25 Eylül'de biten haftada %43,21 oldu.
 
@@ -100,7 +100,7 @@ Arada fonlama koşulları da değişti: TCMB 26 Kasım 2026'da repo ihalelerine 
 ![Boncuk grafik: Fonlama maliyeti repo ihalelerinin açık olduğu günlerde daha düşüktü: Fonlama maliyeti: 13 Ağu: %40, 21 Ağu: %40, 24 Ağu: %37, 20 Kas: %36, 25 Ara: %39.](./graf-5.svg)
 *TCMB ağırlıklı ortalama fonlama maliyeti, seçilmiş günler, yüzde. Kaynak: TCMB.*
 
-## Neden sorusunda rapor kendi sınırını çiziyor
+## Neden Sorusunda Rapor Kendi Sınırını Çiziyor
 
 TCMB Başkanı 13 Ağustos'taki Enflasyon Raporu toplantısında genel ilişkiyi şöyle tarif etmişti: “Mevduat ve ticari kredi faiz oranları, ağırlıklı ortalama fonlama maliyeti ile uyumlu hareket ediyor.” Haftalık seriler ihalelerin başladığı hafta bu tarifle örtüşüyor, çünkü fonlama maliyeti ile üç faiz aynı hafta içinde birlikte düştü. İletişimden sonraki günler ise farklı: maliyet sabitken kredi faizinin eğimi, raporun tahminine göre aşağı döndü.
 
@@ -112,7 +112,7 @@ Bir başka sınır da pencerenin kısalığı: ana modelde iletişimden önce 15
 
 TCMB'nin tahmini, ticari kredi faizlerinin iletişimden sonraki günlerde aşağı döndüğünü gösteriyor, bu dönüşün iletişimden kaynaklandığını ise kanıtlamıyor. Düşüş en çok uzun vadeli kredilerde belirgin, ortalama faizdeki değişim ise çok küçük. Dizinin son bölümü yatırım fonları ile mevduat faizleri arasındaki ilişkiyi konu alıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Faiz iletişimini inceleyen kutuyu TCMB'nin 27 Kasım 2026 tarihli Finansal İstikrar Raporu'ndan, basılı sayfa numaralarıyla okuduk: s. 32, s. 33, s. 35 ve s. 36. Eğim, vade ve vade dilimi rakamları TCMB'nin model tahminleridir. Raporun yaklaşık diye verdiği değerleri biz de öyle aktardık.
 

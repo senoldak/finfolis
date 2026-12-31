@@ -1,5 +1,5 @@
 ---
-title: "Procter & Gamble fabrikalarında otomasyonu artırıyor"
+title: "Procter & Gamble Fabrikalarında Otomasyonu Artırıyor"
 description: "Tide, Gillette ve Crest gibi markaların üreticisi Procter & Gamble, 2030 yılına kadar 10 milyar dolarlık tasarruf hedefi doğrultusunda fabrikalarında insan müdahalesi olmadan çalışan üretim hatlarını genişletmeyi planlıyor. Şirket, bu stratejiyle üretim ve depolama süreçlerinde otomasyonu yaygınlaştırmayı amaçlıyor."
 date: 2026-11-22T10:09:39.000Z
 category: "borsa"

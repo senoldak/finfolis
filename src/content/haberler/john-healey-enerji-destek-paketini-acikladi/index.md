@@ -1,5 +1,5 @@
 ---
-title: "John Healey enerji destek paketini açıkladı"
+title: "John Healey Enerji Destek Paketini Açıkladı"
 description: "Hükümet, artan enerji maliyetlerine karşı hane halkına yönelik bir destek paketi hazırladı. Paket kapsamında ocak ayında 20 milyon haneye 100 sterlinlik ödeme yapılması planlanıyor."
 date: 2026-10-29T05:06:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Hane halkı enerji ödemesinin yapılması"
-tablo: {"baslik":"Enerji destek önlemleri ve beklenen tasarruflar","sutunlar":["Önlem","Yıllık Tasarruf"],"satirlar":[["Elektrik KDV muafiyeti","50 sterlin"],["Gaz sabit ücret kaldırma","45 sterlin"]]}
+tablo: {"baslik":"Enerji Destek Önlemleri ve Beklenen Tasarruflar","sutunlar":["Önlem","Yıllık Tasarruf"],"satirlar":[["Elektrik KDV muafiyeti","50 sterlin"],["Gaz sabit ücret kaldırma","45 sterlin"]]}
 why_matters: "Enerji maliyetlerindeki artış, hane halkının harcanabilir gelirini baskı altına alırken, hükümetin bu adımları kış aylarındaki ekonomik yükü hafifletmeyi hedefliyor."
 key_points:
   - "20 milyon haneye ocak ayında 100 sterlinlik tek seferlik ödeme yapılacak."

@@ -1,5 +1,5 @@
 ---
-title: "Citi yapay zekâ kullanımıyla 2026 yılında 1,5 milyar dolar tasarruf edebilir"
+title: "Citi Yapay Zekâ Kullanımıyla 2026 Yılında 1,5 Milyar Dolar Tasarruf Edebilir"
 description: "Banka, Devin adlı yapay zekâ yazılım aracını kullanarak dış tedarikçi maliyetlerini düşürmeyi ve eski yazılım projelerini kendi bünyesine katmayı hedefliyor. Cognition Üst Yöneticisi Scott Wu, bu girişimin 2026 yılında yaklaşık 1,5 milyar dolar tasarruf sağlayabileceğini öngörüyor."
 date: 2026-11-28T04:10:56.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2026"
   olay: "Citi'nin gelecek dönem finansal sonuçlarında teknoloji harcamalarındaki düşüşün devamlılığı takip edilecek."
-tablo: {"baslik":"Yapay zeka kullanım etkileri","sutunlar":["Kriter","Değişim Oranı"],"satirlar":[["Tedarikçi Harcamaları","yüzde 30 azalış"],["Ürün Lansman Hızı","yüzde 30-40 artış"],["Yatırım Geri Dönüşü (Ortalama)","12 kat"]]}
+tablo: {"baslik":"Yapay Zeka Kullanım Etkileri","sutunlar":["Kriter","Değişim Oranı"],"satirlar":[["Tedarikçi Harcamaları","yüzde 30 azalış"],["Ürün Lansman Hızı","yüzde 30-40 artış"],["Yatırım Geri Dönüşü (Ortalama)","12 kat"]]}
 why_matters: "Büyük bir bankanın yapay zekâ kullanarak dış maliyetleri milyar dolarlık seviyede düşürebilmesi, finans sektöründeki operasyonel verimlilik standartlarını ve teknoloji bütçelerinin yönetimini değiştirebilir."
 key_points:
   - "2026 yılı için 1,5 milyar dolar tasarruf öngörülüyor."

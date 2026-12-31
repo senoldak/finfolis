@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ temsilcilerine iş devretmenin sınırları"
+title: "Yapay Zekâ Temsilcilerine İş Devretmenin Sınırları"
 description: "Kuse kurucusu Xiankun Wu, yapay zekâ temsilcilerine çok fazla görev devretmenin şirket üzerindeki kontrolü kaybetmesine yol açtığını belirtti. Wu, bu durumun yapay zekânın kendisini şirketin işleyişini yavaşlatan bir unsur olarak tanımlamasına kadar vardığını ifade etti."
 date: 2026-12-07T12:08:06.000Z
 category: "ekonomi"

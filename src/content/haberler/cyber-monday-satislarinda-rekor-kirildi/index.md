@@ -1,5 +1,5 @@
 ---
-title: "Cyber Monday satışlarında rekor kırıldı"
+title: "Cyber Monday Satışlarında Rekor Kırıldı"
 description: "Amerikalılar Cyber Monday'de online olarak 15,6 milyar dolar harcayarak tarihi bir rekora imza attı. Alışveriş sepetlerinde hem günlük temel ihtiyaçlar hem de pahalı elektronik eşyalar yer aldı."
 date: 2026-12-03T08:00:00.000Z
 category: "ekonomi"

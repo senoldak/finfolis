@@ -1,5 +1,5 @@
 ---
-title: "Nifty ve Sensex endekslerinde düşüş eğilimi sürdü"
+title: "Nifty ve Sensex Endekslerinde Düşüş Eğilimi Sürdü"
 description: "Ham petrol fiyatlarındaki artış ve teknoloji hisselerindeki satışlar, Hindistan borsalarında baskı oluşturdu. Bankacılık hisselerindeki toparlanma ise kayıpların sınırlı kalmasını sağladı."
 date: 2026-10-28T13:52:54.000Z
 category: "piyasalar"

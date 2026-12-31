@@ -1,5 +1,5 @@
 ---
-title: "Amerikan hazine tahvil getirileri yükseldi ancak gösterge tahvil yüzde 5 seviyesinin altında kaldı"
+title: "Amerikan Hazine Tahvil Getirileri Yükseldi Ancak Gösterge Tahvil Yüzde 5 Seviyesinin Altında Kaldı"
 description: "Amerikan hazine tahvil getirileri cuma günü artış kaydetti ancak 10 yıllık gösterge tahvil yüzde 5'in altında seyretti. Yapay zeka piyasasındaki belirsizlikler yatırımcıları temkinli tutmaya devam ediyor."
 date: 2026-10-23T17:24:04.000Z
 category: "piyasalar"

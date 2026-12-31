@@ -1,5 +1,5 @@
 ---
-title: "Amerikan tahvil faizleri enerji fiyatlarındaki düşüşle geriledi"
+title: "Amerikan Tahvil Faizleri Enerji Fiyatlarındaki Düşüşle Geriledi"
 description: "Enerji fiyatlarının gerilemesi ve yatırımcıların bu hafta açıklanacak verilere odaklanmasıyla salı günü Amerikan tahvil faizleri düştü. On yıllık tahvil faizi yüzde 5,1937 seviyesine geriledi."
 date: 2026-10-13T08:31:37.000Z
 category: "piyasalar"

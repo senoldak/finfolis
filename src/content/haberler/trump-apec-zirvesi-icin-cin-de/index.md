@@ -1,5 +1,5 @@
 ---
-title: "Trump, APEC zirvesi için Çin'de"
+title: "Trump, APEC Zirvesi İçin Çin'de"
 description: "ABD Başkanı Donald Trump, Asya-Pasifik Ekonomik İşbirliği (APEC) zirvesine katılmak üzere Çin'in Shenzhen kentine geldi. Trump'ın burada Çin Devlet Başkanı Şi Cinping ve Rusya Devlet Başkanı Vladimir Putin ile üçlü bir görüşme yapması bekleniyor."
 date: 2026-11-18T09:11:50.000Z
 category: "piyasalar"

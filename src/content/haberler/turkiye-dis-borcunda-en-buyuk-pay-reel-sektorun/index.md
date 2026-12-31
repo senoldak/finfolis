@@ -11,7 +11,7 @@ dizi:
   sira: 5
   toplam: 5
 uretim: yazi-isleri
-title: "Türkiye'nin dış borcunda en büyük pay reel sektörün"
+title: "Türkiye'nin Dış Borcunda En Büyük Pay Reel Sektörün"
 description: "BBVA Research'ün borç raporu ve TCMB serileri, Türkiye'nin dış borcunun 2026'nın üçüncü çeyreğinde kamu, bankalar, reel sektör ve Merkez Bankası arasında nasıl dağıldığını gösteriyor."
 category: "ekonomi"
 why_matters: "Aynı dış borç toplamı, kesimlerin nasıl gruplandığına ve hangi vadeye bakıldığına göre farklı bir tablo veriyor."
@@ -29,7 +29,7 @@ Sıralamanın başında kimin göründüğü ise gruplamaya bağlı. Rapor kamu 
 
 Brüt dış borç, Türkiye'deki kamu kurumlarının, şirketlerin, kişilerin ve Merkez Bankası'nın yurt dışı yerleşiklere olan yükümlülüklerinin toplamıdır. TCMB'nin tanımında krediler, ticari krediler, mevduat yükümlülükleri ve ihraç edilen menkul kıymetlerden doğan borçlar bu toplamın içinde yer alıyor. Dolayısıyla Türkiye'nin borcu diye anılan rakam tek bir borçluya ait değil; ödeme yükümlülüğü birbirinden çok farklı kesimlere dağılıyor.
 
-## Raporun ayrımında altı borçlu dilimi
+## Raporun Ayrımında Altı Borçlu Dilimi
 
 Rapor borçluları reel sektör, özel bankalar, kamu bankaları, bankacılık dışı finansal kuruluşlar, kamu bankaları hariç kamu sektörü ve TCMB olarak ayırıyor. TCMB metaverisine göre finansal olmayan özel sektör, kamu iktisadi teşebbüsleri dışındaki özel şirketlerle gerçek kişileri kapsıyor. Finansal kiralama, sigorta ve faktöring kuruluşları ise bankacılık dışı finansal kuruluşlar satırında duruyor.
 
@@ -38,7 +38,7 @@ Rapor borçluları reel sektör, özel bankalar, kamu bankaları, bankacılık d
 
 Dolar tutarlarıyla bakıldığında reel sektörün 198,0 milyar dolarlık borcu, özel bankaların 108,7 milyar dolarlık ve kamu bankalarının 80,7 milyar dolarlık borcunun toplamına yakın bir büyüklükte. Bankacılık bir bütün olarak düşünüldüğünde de şirketlerin ve kişilerin borcu, iki banka grubunun toplam borcunu aşıyor.
 
-## Kamu ve özel ayrımında sıra değişiyor
+## Kamu ve Özel Ayrımında Sıra Değişiyor
 
 TCMB istatistiği önce üç ana borçlu ayırıyor: kamu, Merkez Bankası ve özel sektör. Kurumun tanımında genel yönetim kuruluşları, kamu bankaları ve kamu iktisadi teşebbüsleri kamu sektörünü oluşturuyor; özel bankalar, bankacılık dışı finansal kuruluşlar ve finansal olmayan özel sektör ise özel tarafta toplanıyor.
 
@@ -46,7 +46,7 @@ Bu ayrımda kamunun borcu 203,8 milyar dolar, yani toplamın %37,1'i. Reel sekt�
 
 Üç oran birbiriyle çelişmiyor, her biri başka bir soruya cevap veriyor. Borcun ne kadarının özel kesimde olduğu sorulursa yanıt yarıdan fazlası oluyor; kamu kesimi tek parça sayılırsa en büyük tek blok o görünüyor; bankalar ve şirketler ayrı ayrı izlenmek istendiğinde ise öne finansal olmayan özel sektör çıkıyor. Raporun altı dilimli ayrımı bu üçüncü okumaya dayanıyor.
 
-## Reel sektörün payı yıl sonlarında nasıl seyretti
+## Reel Sektörün Payı Yıl Sonlarında Nasıl Seyretti
 
 Güncel TCMB serisiyle yaptığımız hesapta reel sektörün payı 2018'in sonunda %33,6 idi. 2026'nın üçüncü çeyreğindeki %36,1 bunun 2,5 puan üzerinde, ancak aradaki yol düz bir çizgi izlemiyor.
 
@@ -62,7 +62,7 @@ Aynı dönemin daha büyük hareketi bankalarda. Özel bankaların payı 2018'in
 
 Özel bankalardaki 8,3 puanlık gerileme, reel sektör, kamu bankaları ve TCMB'deki artışlarla karşılanmış görünüyor; kamu bankaları hariç kamu sektöründe ise fark yalnızca 0,5 puan. Bunlar pay değişimleri: toplam aynı kalmadığı için bir grubun payının düşmesi borcunun aynı ölçüde azaldığı anlamına gelmez. Özel bankaların borcu 2018'in sonundaki 115,8 milyar dolardan 2026'nın üçüncü çeyreğinde 108,7 milyar dolara inerken toplam 411,8 milyar dolardan 549,2 milyar dolara büyüdü.
 
-## Yılın ilk üç çeyreğinde dolar olarak kim ne ekledi
+## Yılın İlk Üç Çeyreğinde Dolar Olarak Kim Ne Ekledi
 
 2025'in sonunda 523,6 milyar dolar olan brüt dış borç, 2026'nın üçüncü çeyreğine kadar 25,6 milyar dolar, oran olarak %4,9 arttı. Bu artışın en büyük parçası 11,9 milyar dolarla reel sektörden geldi; kesimin borcu 186,2 milyar dolardan 198,0 milyar dolara çıktı.
 
@@ -72,7 +72,7 @@ Büyüme hızlarındaki bu fark payları da kaydırdı. Kamu bankaları dahil ka
 
 Puan olarak değişimler küçük: dokuz ayda altı borçlu diliminin hiçbirinin payı 1 puandan fazla oynamadı; kamu bankaları hariç kamu sektörü 0,7 puanla en fazla gerileyen dilim oldu.
 
-## Raporun karşılaştırma sütunları güncel seriden ayrılıyor
+## Raporun Karşılaştırma Sütunları Güncel Seriden Ayrılıyor
 
 Rapor üçüncü çeyreği 2025'in ve 2018'in sonuyla yan yana koyuyor ve yayıncı bu karşılaştırmayı şöyle okuyor: “Sectoral composition of external debt remained broadly unchanged between 4Q25 and 3Q26 except for the real sector”. Buna göre reel sektör dışında dağılım 2025'in sonundan bu yana genel olarak aynı kaldı; reel sektör için rapor %32'den %36,1'e bir yükseliş gösteriyor.
 
@@ -83,7 +83,7 @@ Güncel TCMB serisiyle hesapladığımız 2025 yılı sonu payı ise %35,6. Üç
 
 Farkın kaynağını elimizdeki sayfalardan çıkaramıyoruz. Bilinen bir nokta, TCMB'nin 12 Mart 2026'da dış borç istatistiklerinde yöntem değişikliğine gittiği: kurum, menkul kıymetlerde ihraç yeri yerine elinde bulunduranın yerleşikliğini, nominal tutarlar yerine de piyasa değerlerini esas almaya başladı ve serileri geriye dönük olarak güncelledi. Raporun eski sütunlarının hangi seriden alındığı ise gösterilmiyor, bu yüzden yöntem değişikliğini aradaki farkla ilişkilendirmiyoruz.
 
-## Vadeye bakınca tablo başka
+## Vadeye Bakınca Tablo Başka
 
 Borcun kimde olduğu kadar ne zaman ödeneceği de önemli. Kalan vadeye göre kısa vadeli borç, başlangıçtaki vadesi ne olursa olsun ödenmesine bir yıl ya da daha az kalmış yükümlülükleri gösteriyor. Eylül 2026 itibarıyla bu tutar 240,2 milyar dolar, vadesine bir yıldan uzun süre kalan bölüm ise 309,0 milyar dolar.
 
@@ -94,7 +94,7 @@ Reel sektör kısa vadede %33,9 ile yine en büyük dilim, uzun vadede ise payı
 
 Yıl içindeki hareketi rapor 30. sayfada şöyle tarif ediyor: “a growing relative weight of the real sector in LT external financing, alongside a modest shift towards the public sector in ST external debt”. Buna göre uzun vadeli finansmanda reel sektörün ağırlığı artıyor, kısa vadeli borçta kamuya doğru sınırlı bir kayma var. Kısa vade tarafında TCMB serileri de kamu bankaları hariç kamunun payının 2025'in sonundaki %5,1'den Eylül 2026'da %6,3'e çıktığını gösteriyor. Aynı aralıkta reel sektörün kısa vadedeki payı 1 puan, TCMB'ninki 1,2 puan geriledi.
 
-## Dağılımın göstermedikleri
+## Dağılımın Göstermedikleri
 
 Paylar borcun hangi kesimde olduğunu söylüyor, o kesimin ödeme gücünü ise söylemiyor; döviz varlıkları, gelirlerin para birimi ya da borcun faiz koşulları bu dağılımda yok. Elimizdeki kayıtlar dağılımın neden böyle olduğunu da açıklamıyor.
 
@@ -102,7 +102,7 @@ Finansal olmayan özel sektör satırı şirketlerle gerçek kişileri birlikte 
 
 Seriler geriye dönük güncellenebildiği için daha önce yayımlanmış bir orana bakan okur farklı bir rakamla karşılaşabilir. Dış borcun karşısında duran kalemlerden rezervlerin nasıl ölçüldüğünü [brüt ve net rezerv](/haber/brut-ve-net-rezerv-nedir/) ayrımı açıklıyor; dış finansman ihtiyacıyla ilişkili akımlar ise [cari işlemler dengesi](/haber/cari-islemler-dengesi-nedir/) içinde izleniyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 BBVA Research'ün "Türkiye: Quarterly Debt Outlook" raporunun dış borç bölümünü okuduk; rapora atfettiğimiz oranlar ve ilk alıntı raporun 29. sayfasından, ikinci alıntı 30. sayfasından. BBVA Research, raporun konusu olan kredi piyasasında faaliyet gösteren bir bankayı da içeren BBVA grubunun araştırma birimidir. Dolar tutarlarını TCMB'nin Elektronik Veri Dağıtım Sistemi'ndeki borçlu dağılımı ve kalan vade serilerinden aldık. Payları her grubun tutarını ilgili toplama bölerek hesapladık; kamu bankaları hariç kamu sektörünü, kamu toplamından kamu bankalarını çıkararak, uzun vadeli tutarları da stoktan kalan vadesi bir yıla kadar olan bölümü düşerek bulduk. Puan farkları ve yüzde değişimler de aynı serilerden kendi hesabımız.
 

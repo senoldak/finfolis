@@ -1,5 +1,5 @@
 ---
-title: "Hint piyasaları 30 Aralık 2026'da geriledi"
+title: "Hint Piyasaları 30 Aralık 2026'da Geriledi"
 description: "Sensex endeksi yüzde 0,78, Nifty 50 ise yüzde 0,38 değer kaybetti. Yıl sonu volatilitesi yıllık kayıpları artırdı."
 date: 2026-12-30T11:57:31.000Z
 category: "piyasalar"

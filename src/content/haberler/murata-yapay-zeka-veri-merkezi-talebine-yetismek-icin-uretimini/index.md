@@ -1,5 +1,5 @@
 ---
-title: "Murata yapay zekâ veri merkezi talebine yetişmek için üretimini artırıyor"
+title: "Murata Yapay Zekâ Veri Merkezi Talebine Yetişmek İçin Üretimini Artırıyor"
 description: "Şirket, yapay zekâ sunucularında kullanılan bileşenler için siparişlerin üretim kapasitesini aştığını açıkladı. 2030 mali yılına kadar yaklaşık 1 trilyon yen yatırım planlanıyor."
 date: 2026-12-22T04:23:00.000Z
 category: "ekonomi"
@@ -28,11 +28,11 @@ coverSitede: false
 
 Japonya merkezli Murata Manufacturing, yapay zekâ veri merkezlerinde kullanılan elektronik bileşenlere yönelik artan taleple karşı karşıya. Şirket, akıllı telefonlardan yapay zekâ sunucularına kadar pek çok cihazda elektriksel enerjiyi depolayan ve düzenleyen çok katmanlı seramik kondansatörlerin (MLCC) dünyanın en büyük üreticisi. Üst yönetici Norio Nakajima, veri merkezi talebindeki hızlı yükselişin üretim kapasitelerini aştığını belirtti. Nakajima, mevcut durumda aldıkları siparişlerin üretim hacimlerinin oldukça üzerinde olduğunu ifade etti. Şirketin yıllık MLCC üretim hacmi yaklaşık 1,5 trilyon adet.
 
-### Yatırım ve büyüme hedefleri
+### Yatırım ve Büyüme Hedefleri
 Murata, küresel MLCC pazarında yaklaşık yüzde 40'lık bir paya sahip. Şirket, bu pazar liderliğini korumak ve artan talebi karşılamak amacıyla yatırım planını devreye alıyor. Nakajima, 2030 mali yılına kadar MLCC gelirlerini 2025 mali yılı seviyelerine kıyasla iki katından fazla artırmayı hedeflediklerini açıkladı. Şirket, 2030 mali yılına kadar yaklaşık 1 trilyon yen, yani yaklaşık 8 milyar Singapur doları tutarında yatırım yapmayı planlıyor.
 
-### Gelecek beklentileri ve risk yönetimi
+### Gelecek Beklentileri ve Risk Yönetimi
 Şirket yönetimi, yapay zekâ bileşenlerine olan talebin veri merkezleriyle sınırlı kalmayacağını öngörüyor. Nakajima, yapay zekâ altyapısının arkasında otonom araçlar, insansı robotlar ve tıbbi cihazlar gibi alanlarda çok daha büyük bir elektronik sektörü talebi bulunduğunu vurguladı. ABD ara seçimlerinde Demokratların zafer kazanmasının yapay zekâ odaklı sermaye harcamalarında keskin bir düşüşe yol açmayacağını belirten şirket, gelişmeleri izliyor.
 
-### Tedarik zinciri ve piyasa durumu
+### Tedarik Zinciri ve Piyasa Durumu
 Murata, jeopolitik riskleri yönetmek amacıyla üretim ve tedarik zincirlerini Japonya, Çin ve Güneydoğu Asya arasında çeşitlendiriyor. Üretimde kullanılan nadir toprak elementi disprosiyum için yeterli stoklarının bulunduğunu belirten Nakajima, Çin'in ihracat kısıtlamalarının uzun sürmesi durumunda maliyet açısından Güney Koreli rakibi Samsung Electro-Mechanics karşısında dezavantajlı duruma düşebileceklerini ifade etti. Şirketin hisseleri 22 Aralık 2026 itibarıyla 5.500 yen civarında işlem görüyor. Hisse senedi fiyatı 2026 yılı genelinde yaklaşık yüzde 70 artış kaydetse de, Haziran ayında ulaştığı 12.895 yen seviyesindeki zirveden bu yana yarıdan fazla değer kaybetti.

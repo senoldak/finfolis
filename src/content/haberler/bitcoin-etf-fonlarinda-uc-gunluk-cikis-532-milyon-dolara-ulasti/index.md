@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin ETF fonlarında üç günlük çıkış 532 milyon dolara ulaştı"
+title: "Bitcoin ETF Fonlarında Üç Günlük Çıkış 532 Milyon Dolara Ulaştı"
 description: "Amerika Birleşik Devletleri'ndeki spot Bitcoin borsa yatırım fonları, üst üste üçüncü gününde de yatırımcı çıkışlarıyla karşılaştı. Son işlem gününde 293 milyon dolarlık net çıkış kaydedildi."
 date: 2026-12-15T15:01:29.000Z
 category: "kripto"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "15 Aralık 2026"
   olay: "Spot Bitcoin ETF fonlarında üçüncü gün üst üste net çıkış kaydedildi."
-tablo: {"baslik":"Öne çıkan fonlarda günlük çıkış miktarları","sutunlar":["Fon Adı","Çıkış Miktarı (Milyon Dolar)"],"satirlar":[["BlackRock IBIT","153,9"],["Fidelity FBTC","115,4"]]}
-grafik: {"baslik":"Günlük net çıkış miktarı (milyon dolar)","simge":"lira","birimEtiket":"milyon dolar","birim":50,"satirlar":[{"etiket":"Son İşlem Günü","metin":"293","deger":293},{"etiket":"Üç Günlük Toplam","metin":"532","deger":532}]}
+tablo: {"baslik":"Öne Çıkan Fonlarda Günlük Çıkış Miktarları","sutunlar":["Fon Adı","Çıkış Miktarı (Milyon Dolar)"],"satirlar":[["BlackRock IBIT","153,9"],["Fidelity FBTC","115,4"]]}
+grafik: {"baslik":"Günlük Net Çıkış Miktarı (Milyon Dolar)","simge":"lira","birimEtiket":"milyon dolar","birim":50,"satirlar":[{"etiket":"Son İşlem Günü","metin":"293","deger":293},{"etiket":"Üç Günlük Toplam","metin":"532","deger":532}]}
 why_matters: "Yatırımcıların yıl sonu işlemleri ve piyasa koşullarına göre pozisyonlarını yeniden düzenlemeleri, fonlarda önceki haftanın pozitif eğiliminin tersine dönmesine neden oldu."
 key_points:
   - "Üç günlük toplam net çıkış 532 milyon dolara ulaştı."

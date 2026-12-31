@@ -1,5 +1,5 @@
 ---
-title: "Tata Sons hisse halka arz planını onayladı"
+title: "Tata Sons Hisse Halka Arz Planını Onayladı"
 description: "Tata Sons yönetim kurulu, halka arz uygulama planını Reserve Bank of India kurumuna sunma kararını onayladı. Gelişme sonrasında Tata Grubu hisseleri odak noktası oldu."
 date: 2026-11-30T15:27:13.000Z
 category: "piyasalar"

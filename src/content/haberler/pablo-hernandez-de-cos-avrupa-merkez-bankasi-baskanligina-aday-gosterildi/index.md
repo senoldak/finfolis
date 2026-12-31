@@ -1,5 +1,5 @@
 ---
-title: "Pablo Hernández de Cos Avrupa Merkez Bankası başkanlığına aday gösterildi"
+title: "Pablo Hernández de Cos Avrupa Merkez Bankası Başkanlığına Aday Gösterildi"
 description: "Euro bölgesi liderleri, Avrupa Merkez Bankası başkanlığı için İspanyol ekonomist Pablo Hernández de Cos üzerinde uzlaştı. Christine Lagarde'ın görevden ayrılmasının ardından görevi devralması beklenen De Cos, 55 yaşında."
 date: 2026-11-26T15:28:26.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "7 Şubat 2027"
   olay: "Christine Lagarde'ın görevden ayrılması"
-tablo: {"baslik":"ECB Yönetim Kurulu atamaları","sutunlar":["İsim","Görev"],"satirlar":[["Pablo Hernández de Cos","Başkan"],["Laurence Boone","Piyasa Operasyonları"],["Markus Brunnermeier","Baş Ekonomist"]]}
+tablo: {"baslik":"ECB Yönetim Kurulu Atamaları","sutunlar":["İsim","Görev"],"satirlar":[["Pablo Hernández de Cos","Başkan"],["Laurence Boone","Piyasa Operasyonları"],["Markus Brunnermeier","Baş Ekonomist"]]}
 why_matters: "ECB, euro kullanan 21 ülkenin faiz oranlarını belirleyen kurum olduğu için başkanlık değişimi, bölgenin para politikası açısından takip ediliyor."
 key_points:
   - "Pablo Hernández de Cos, ECB başkanlığı için aday gösterildi"

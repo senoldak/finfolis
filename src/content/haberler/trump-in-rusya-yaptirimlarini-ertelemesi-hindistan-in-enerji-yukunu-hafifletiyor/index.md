@@ -1,5 +1,5 @@
 ---
-title: "Trump'ın Rusya yaptırımlarını ertelemesi Hindistan'ın enerji yükünü hafifletiyor"
+title: "Trump'ın Rusya Yaptırımlarını Ertelemesi Hindistan'ın Enerji Yükünü Hafifletiyor"
 description: "Amerika Birleşik Devletleri Başkanı Donald Trump'ın Rusya yaptırımlarından muafiyet kararı, Hindistan'ın enerji endişelerini hafifletirken ticaret anlaşması şansını artırıyor. Kararın, iki ülke arasındaki ilişkileri güçlendirmesi bekleniyor."
 date: 2026-10-19T11:35:42.000Z
 category: "ekonomi"

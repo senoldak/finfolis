@@ -1,5 +1,5 @@
 ---
-title: "İran'da enerji krizi ve enflasyonun hane halkına etkileri"
+title: "İran'da Enerji Krizi ve Enflasyonun Hane Halkına Etkileri"
 description: "İran'da enerji altyapısındaki aksaklıklar nedeniyle elektrik kesintileri ve yakıt tasarrufu önlemleri gündeme geliyor. Yüksek enflasyonun temel gıda ve sağlık giderlerine yansıması hane halkı bütçelerini zorluyor."
 date: 2026-12-21T10:32:31.000Z
 category: "ekonomi"
@@ -14,8 +14,8 @@ rakamlar:
     deger: "yüzde 50"
   - etiket: "Yakıt fiyatı (rial)"
     deger: "100.000"
-tablo: {"baslik":"Bazı temel ürünlerin fiyatları","sutunlar":["Ürün","Fiyat (toman)"],"satirlar":[["Pişirme yağı","1,5 milyon"],["Tavuk","2 milyon"],["Kira","15 milyon"]]}
-grafik: {"baslik":"Yakıt fiyatlarındaki değişim","simge":"lira","birimEtiket":"riyal","birim":5000,"satirlar":[{"etiket":"Sübvanse edilen","metin":"50.000","deger":50000},{"etiket":"Güncel","metin":"100.000","deger":100000}]}
+tablo: {"baslik":"Bazı Temel Ürünlerin Fiyatları","sutunlar":["Ürün","Fiyat (toman)"],"satirlar":[["Pişirme yağı","1,5 milyon"],["Tavuk","2 milyon"],["Kira","15 milyon"]]}
+grafik: {"baslik":"Yakıt Fiyatlarındaki Değişim","simge":"lira","birimEtiket":"riyal","birim":5000,"satirlar":[{"etiket":"Sübvanse edilen","metin":"50.000","deger":50000},{"etiket":"Güncel","metin":"100.000","deger":100000}]}
 why_matters: "Enerji arzındaki aksaklıklar ve yüksek enflasyon, İran'da sanayi üretimini ve hane halkının temel ihtiyaçlara erişimini kısıtlayarak ekonomik yaşamı zorlaştırıyor."
 key_points:
   - "Ülke genelinde elektrik kesintileri günde iki ila dört saat arasında değişiyor."

@@ -1,5 +1,5 @@
 ---
-title: "Asya borsalarında yükseliş ve petrol fiyatlarında artış"
+title: "Asya Borsalarında Yükseliş ve Petrol Fiyatlarında Artış"
 description: "Asya borsaları, Wall Street'teki yükselişin ardından haftaya değer kazanarak başladı. MSCI Asya Pasifik Endeksi yüzde 1,8 artış kaydetti."
 date: 2026-12-21T06:57:42.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 3,3"
   - etiket: "Malezya Borsası"
     deger: "yüzde -0,9"
-tablo: {"baslik":"Asya piyasalarında değişimler","sutunlar":["Gösterge","Değişim"],"satirlar":[["MSCI Asya Pasifik","yüzde 1,8"],["Tayvan Semiconductor","yüzde 3,3"],["Malezya Borsası","yüzde -0,9"]]}
-grafik: {"baslik":"Borsa endekslerindeki değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"MSCI Asya Pasifik","metin":"1,8","deger":1.8},{"etiket":"Tayvan ve Güney Kore","metin":"2,5","deger":2.5}]}
+tablo: {"baslik":"Asya Piyasalarında Değişimler","sutunlar":["Gösterge","Değişim"],"satirlar":[["MSCI Asya Pasifik","yüzde 1,8"],["Tayvan Semiconductor","yüzde 3,3"],["Malezya Borsası","yüzde -0,9"]]}
+grafik: {"baslik":"Borsa Endekslerindeki Değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"MSCI Asya Pasifik","metin":"1,8","deger":1.8},{"etiket":"Tayvan ve Güney Kore","metin":"2,5","deger":2.5}]}
 why_matters: "Yapay zekâ sektörüne dair gelişmeler ve ABD'nin ihracat kısıtlamaları gibi düzenleyici riskler, küresel piyasaların yönünü belirleyen unsurlar arasında yer alıyor."
 key_points:
   - "MSCI Asya Pasifik Endeksi yüzde 1,8 oranında yükseldi."

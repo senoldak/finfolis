@@ -1,5 +1,5 @@
 ---
-title: "Asyalı hükümetlerden ABD'nin yeni gümrük vergisi hamlesine karşı tepki ve müzakere adımı"
+title: "Asyalı Hükümetlerden ABD'nin Yeni Gümrük Vergisi Hamlesine Karşı Tepki ve Müzakere Adımı"
 description: "ABD yönetiminin 14 ticaret ortağına yönelik yeni gümrük vergisi önerisinin ardından Asyalı hükümetler tepki gösterdi ve ticaret anlaşmaları için girişim başlattı."
 date: 2026-11-26T01:29:00.000Z
 category: "ekonomi"

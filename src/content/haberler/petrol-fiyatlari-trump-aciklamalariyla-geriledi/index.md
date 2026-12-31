@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Trump'ın açıklamalarıyla geriledi"
+title: "Petrol Fiyatları Trump'ın Açıklamalarıyla Geriledi"
 description: "ABD Başkanı Donald Trump'ın İran'a yönelik acil bir askeri adım planlamadığını belirtmesi piyasalardaki tedirginliği hafifletti. Brent ve Batı Teksas türü ham petrol fiyatları düşüş kaydetti."
 date: 2026-12-24T01:52:25.000Z
 category: "ekonomi"

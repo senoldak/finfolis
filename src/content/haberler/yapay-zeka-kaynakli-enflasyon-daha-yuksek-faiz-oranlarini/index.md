@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ kaynaklı enflasyon daha yüksek faiz oranlarını gerektirebilir"
+title: "Yapay Zekâ Kaynaklı Enflasyon Daha Yüksek Faiz Oranlarını Gerektirebilir"
 description: "New York Fed Başkanı John Williams, yapay zekâ yatırımlarının ekonomide talep şoku yaratarak fiyatları yukarı taşıdığını belirtti. Williams, bu durumun faiz oranlarında artış gerektirebileceğini ifade etti."
 date: 2026-12-18T14:48:16.000Z
 category: "piyasalar"

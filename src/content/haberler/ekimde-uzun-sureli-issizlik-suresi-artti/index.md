@@ -1,5 +1,5 @@
 ---
-title: "Ekimde uzun süreli işsizlik süresi arttı"
+title: "Ekimde Uzun Süreli İşsizlik Süresi Arttı"
 description: "Ekim ayında işsizliğin ortalama süresi 27,1 haftaya yükseldi ve bu durum salgın dönemi hariç son on yılın en yüksek seviyesi oldu. Yaklaşık 2 milyon kişi en az 27 haftadır işsiz durumda bulunuyor."
 date: 2026-11-06T20:11:17.000Z
 category: "piyasalar"

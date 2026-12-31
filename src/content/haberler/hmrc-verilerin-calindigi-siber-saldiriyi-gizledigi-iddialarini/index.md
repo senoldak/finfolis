@@ -1,5 +1,5 @@
 ---
-title: "HMRC verilerin çalındığı siber saldırıyı gizlediği iddialarını reddetti"
+title: "HMRC Verilerin Çalındığı Siber Saldırıyı Gizlediği İddialarını Reddetti"
 description: "İngiltere vergi dairesi HMRC, 8,5 milyon kişinin verisinin ele geçirildiği siber saldırıyı sakladığı yönündeki iddiaları yalanladı ve kurum, 2023 yılında gerçekleşen olayın ardından Bilgi Komiserliği Ofisi tarafından resmi bir kınama aldı."
 date: 2026-12-22T10:12:07.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Senato ilk kez tahmin piyasası yasa tasarısını onayladı"
+title: "Senato İlk Kez Tahmin Piyasası Yasa Tasarısını Onayladı"
 description: "Senato, savaş ve ölüm gibi konulara bağlı tahmin piyasası sözleşmelerini yasaklamayı öngören yasa tasarısını 20 Kasım 2026 akşamı onayladı. Tasarı, yasalaşması için Temsilciler Meclisi'nden de geçmek zorunda."
 date: 2026-11-20T16:53:26.000Z
 category: "ekonomi"

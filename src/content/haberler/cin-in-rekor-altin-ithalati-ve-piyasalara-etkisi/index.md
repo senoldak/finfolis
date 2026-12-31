@@ -1,5 +1,5 @@
 ---
-title: "Çin'in rekor altın ithalatı ve piyasalara etkisi"
+title: "Çin'in Rekor Altın İthalatı ve Piyasalara Etkisi"
 description: "Çin merkez bankasının alımları ve hanehalkının güvenli liman arayışı, altın ithalatını rekor seviyeye taşıdı. Ülke, yılın ilk sekiz ayında 1.000 tondan fazla altın ithal etti."
 date: 2026-10-12T00:51:10.000Z
 category: "piyasalar"

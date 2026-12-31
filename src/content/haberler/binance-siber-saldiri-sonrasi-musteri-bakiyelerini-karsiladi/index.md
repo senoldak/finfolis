@@ -1,5 +1,5 @@
 ---
-title: "Binance, siber saldırı sonrası müşteri bakiyelerini karşıladı"
+title: "Binance, Siber Saldırı Sonrası Müşteri Bakiyelerini Karşıladı"
 description: "Binance, 29 Ekim 2026 tarihinde gerçekleşen siber saldırıdan etkilenen müşteri varlıklarını kendi fonlarıyla karşıladığını duyurdu. Platform, saldırıyla bağlantılı son para çekme kısıtlamasını 26 Kasım 2026 tarihinde kaldırdı."
 date: 2026-12-20T12:12:31.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "10 milyar dolar"
   - etiket: "İade edilen varlık (USD1)"
     deger: "27,82 milyon"
-tablo: {"baslik":"Binance saldırısı sonrası önemli tarihler","sutunlar":["Tarih","Olay"],"satirlar":[["29 Ekim 2026","Siber saldırı gerçekleşti"],["12 Kasım 2026","Varlık karşılama duyuruldu"],["26 Kasım 2026","Son kısıtlama kaldırıldı"]]}
+tablo: {"baslik":"Binance Saldırısı Sonrası Önemli Tarihler","sutunlar":["Tarih","Olay"],"satirlar":[["29 Ekim 2026","Siber saldırı gerçekleşti"],["12 Kasım 2026","Varlık karşılama duyuruldu"],["26 Kasım 2026","Son kısıtlama kaldırıldı"]]}
 why_matters: "Bu gelişme, büyük ölçekli bir siber saldırının ardından bir kripto borsasının müşteri varlıklarını kendi kaynaklarıyla nasıl telafi edebileceğine dair bir örnek oluşturuyor."
 key_points:
   - "Binance, 29 Ekim 2026 saldırısı sonrası 6,3 milyar dolardan fazla kendi fonunu kullandı."

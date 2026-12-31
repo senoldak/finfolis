@@ -1,5 +1,5 @@
 ---
-title: "Brent petrol 93 doların üzerine çıktı"
+title: "Brent Petrol 93 Doların Üzerine Çıktı"
 description: "Petrol fiyatları, tankerlere yönelik saldırıların Irak'ın Basra limanına sıçramasıyla yüzde 3'ün üzerinde artış gösterdi. Küresel gösterge Brent petrol, 22 Aralık 2026'da varil başına 93,63 dolardan işlem gördü."
 date: 2026-12-22T14:02:24.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Ocak 2027"
   olay: "Fransa'nın yakıt fiyatı desteğini uzatıp uzatmayacağının değerlendirilmesi"
-tablo: {"baslik":"Petrol fiyatlarında günlük değişim","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent","93,63","3,33"],["Batı Teksas (WTI)","84,70","3,71"]]}
+tablo: {"baslik":"Petrol Fiyatlarında Günlük Değişim","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent","93,63","3,33"],["Batı Teksas (WTI)","84,70","3,71"]]}
 why_matters: "Bölgedeki jeopolitik gerilimlerin petrol arzı ve fiyatları üzerindeki etkisi, küresel enerji piyasalarında yakından takip ediliyor."
 key_points:
   - "Brent petrol fiyatı 93,63 dolara yükseldi"

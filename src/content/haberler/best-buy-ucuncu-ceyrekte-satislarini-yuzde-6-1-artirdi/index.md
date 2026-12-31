@@ -1,5 +1,5 @@
 ---
-title: "Best Buy üçüncü çeyrekte satışlarını yüzde 6,1 artırdı"
+title: "Best Buy Üçüncü Çeyrekte Satışlarını Yüzde 6,1 Artırdı"
 description: "Best Buy, mali yılının üçüncü çeyreğinde beklentilerin üzerinde satış büyümesi kaydetti ve yılın geri kalanı için beklentilerini yukarı yönlü güncelledi. Şirket, yüzde 6,1'lik karşılaştırılabilir satış büyümesiyle son beş yılın en yüksek seviyesine ulaştı."
 date: 2026-11-24T14:51:58.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1,62 dolar"
   - etiket: "Net gelir"
     deger: "353 milyon dolar"
-grafik: {"baslik":"Bölgesel karşılaştırılabilir satış büyümesi","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Yurt içi","metin":"6,2","deger":6.2},{"etiket":"Uluslararası","metin":"4,9","deger":4.9}]}
+grafik: {"baslik":"Bölgesel Karşılaştırılabilir Satış Büyümesi","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Yurt içi","metin":"6,2","deger":6.2},{"etiket":"Uluslararası","metin":"4,9","deger":4.9}]}
 why_matters: "Best Buy'ın açıkladığı veriler, tüketici elektroniği sektöründeki talep eğilimlerini ve perakende şirketlerinin uyguladığı yeniden yapılandırma stratejilerinin finansal sonuçlara etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Karşılaştırılabilir satışlar yüzde 6,1 artarak son beş yılın en yüksek seviyesine ulaştı"

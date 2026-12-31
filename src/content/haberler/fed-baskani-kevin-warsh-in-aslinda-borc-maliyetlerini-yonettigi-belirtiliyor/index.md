@@ -1,5 +1,5 @@
 ---
-title: "Fed başkanı Kevin Warsh'ın aslında borç maliyetlerini yönettiği belirtiliyor"
+title: "Fed Başkanı Kevin Warsh'ın Aslında Borç Maliyetlerini Yönettiği Belirtiliyor"
 description: "Brookings Institution kıdemli üyesi Robin Brooks, Fed Başkanı Kevin Warsh'ın politikalarının enflasyondan ziyade ABD borç maliyetleriyle ilgili olduğunu ifade etti. ABD'nin brüt borcu 40 trilyon doların üzerine çıktı."
 date: 2026-11-01T23:07:18.000Z
 category: "ekonomi"

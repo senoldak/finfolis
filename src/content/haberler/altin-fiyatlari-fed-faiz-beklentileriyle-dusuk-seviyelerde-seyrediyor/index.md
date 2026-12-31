@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları Fed faiz beklentileriyle düşük seviyelerde seyrediyor"
+title: "Altın Fiyatları Fed Faiz Beklentileriyle Düşük Seviyelerde Seyrediyor"
 description: "Altın fiyatları, ABD dolarının güçlenmesi ve Fed'in faiz artıracağına yönelik beklentilerle bir yıldan uzun sürenin en düşük seviyelerine yakın seyrediyor. Spot altın, gün içinde yüzde 0,5 artışla 3.874,41 dolar seviyesinde işlem gördü."
 date: 2026-11-17T07:32:35.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "18 Kasım 2026"
   olay: "Fed Açık Piyasa Komitesi toplantı tutanaklarının açıklanması."
-tablo: {"baslik":"Değerli metallerde günlük değişim","sutunlar":["Metal","Fiyat (Ons/Dolar)","Değişim (%)"],"satirlar":[["Altın","3.874,41","+0,5"],["Gümüş","47,50","+1,1"],["Platin","1.467,29","+1,2"],["Paladyum","976,58","+0,8"]]}
+tablo: {"baslik":"Değerli Metallerde Günlük Değişim","sutunlar":["Metal","Fiyat (Ons/Dolar)","Değişim (%)"],"satirlar":[["Altın","3.874,41","+0,5"],["Gümüş","47,50","+1,1"],["Platin","1.467,29","+1,2"],["Paladyum","976,58","+0,8"]]}
 why_matters: "Yüksek faiz oranları, faiz getirisi olmayan altın gibi değerli metallerin cazibesini azaltarak yatırımcı tercihlerini etkileyebiliyor; bu nedenle Fed'in faiz politikası piyasalarca yakından izleniyor."
 key_points:
   - "Spot altın yüzde 0,5 artışla 3.874,41 dolardan işlem gördü."

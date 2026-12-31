@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatlarındaki gerileme kredi verenlerin riskini artırıyor"
+title: "Altın Fiyatlarındaki Gerileme Kredi Verenlerin Riskini Artırıyor"
 description: "Ocak ayındaki zirvesinden yüzde 28 düşen altın fiyatları, borç verenlerin teminat tamponunu zayıflatıyor. Bu durum kredi büyümesi ve varlık kalitesi üzerinde baskı oluşturuyor."
 date: 2026-12-14T01:30:53.000Z
 category: "piyasalar"

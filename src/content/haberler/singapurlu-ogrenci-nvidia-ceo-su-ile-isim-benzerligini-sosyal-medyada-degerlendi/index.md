@@ -1,5 +1,5 @@
 ---
-title: "Singapurlu öğrenci, Nvidia CEO'su ile isim benzerliğini sosyal medyada değerlendirdi"
+title: "Singapurlu Öğrenci, Nvidia CEO'su ile İsim Benzerliğini Sosyal Medyada Değerlendirdi"
 description: "Nvidia'nın üst yöneticisi Jensen Huang ile aynı ismi taşıyan 24 yaşındaki öğrenci, şirketteki süreçte yaptığı paylaşımlarla öne çıktı. Bu etkileşim, öğrencinin kendi yapay zekâ girişimi için görünürlük sağladı."
 date: 2026-12-05T09:00:00.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "5 Aralık 2026"
   olay: "Haberin yayımlandığı tarih"
-grafik: {"baslik":"Paylaşımların beğeni sayıları","simge":"sepet","birimEtiket":"adet","birim":2000,"satirlar":[{"etiket":"İlk paylaşım","metin":"30.000","deger":30000},{"etiket":"Geri dönüş paylaşımı","metin":"31.000","deger":31000}]}
+grafik: {"baslik":"Paylaşımların Beğeni Sayıları","simge":"sepet","birimEtiket":"adet","birim":2000,"satirlar":[{"etiket":"İlk paylaşım","metin":"30.000","deger":30000},{"etiket":"Geri dönüş paylaşımı","metin":"31.000","deger":31000}]}
 why_matters: "Nvidia'nın üst yöneticisinin yaşadığı süreç küresel piyasalarda hareketliliğe yol açarken, bu durumun sosyal medya üzerindeki yansımaları bireysel girişimciler için beklenmedik bir görünürlük fırsatı yarattı."
 key_points:
   - "Genç girişimci 5 milyon ile 6 milyon arasında profil görüntülenmesi aldı."

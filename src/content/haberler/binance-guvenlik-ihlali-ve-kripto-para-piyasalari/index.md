@@ -1,5 +1,5 @@
 ---
-title: "Binance güvenlik ihlali ve kripto para piyasaları"
+title: "Binance Güvenlik İhlali ve Kripto Para Piyasaları"
 description: "Binance platformunda yaşanan güvenlik ihlalinden etkilenen yaklaşık 6,3 milyar dolar değerindeki varlık, tarihteki en büyük kripto hırsızlığı olarak kayda geçti. Olay sonrasında kripto cüzdan güvenliği ve borsaların durumu tartışılmaya başlandı."
 date: 2026-10-31T12:55:13.000Z
 category: "piyasalar"

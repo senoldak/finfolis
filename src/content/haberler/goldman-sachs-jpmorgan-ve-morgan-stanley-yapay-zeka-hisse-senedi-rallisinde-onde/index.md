@@ -1,5 +1,5 @@
 ---
-title: "Goldman Sachs, JPMorgan ve Morgan Stanley yapay zeka hisse senedi rallisinde önde"
+title: "Goldman Sachs, JPMorgan ve Morgan Stanley Yapay Zeka Hisse Senedi Rallisinde Önde"
 description: "Wall Street'in en büyük üç yatırım bankası, yılın ilk üç çeyreğinde toplam 52 milyar dolar hisse senedi alım satım geliri elde etti. Bu gelir, yapay zeka hisselerine yönelik kaldıraçlı işlemler için artan fon talebiyle desteklendi."
 date: 2026-10-21T13:30:57.000Z
 category: "piyasalar"

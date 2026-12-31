@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore'nin kasım ayı ihracatı yapay zekâ çip talebiyle artıyor"
+title: "Güney Kore'nin Kasım Ayı İhracatı Yapay Zekâ Çip Talebiyle Artıyor"
 description: "Güney Kore'nin kasım ayı ihracatının yapay zekâ çip talebiyle yüzde 96,8 artması bekleniyor. Bu oran Ocak 1974'ten bu yana görülen en hızlı büyümedir."
 date: 2026-11-27T14:38:32.000Z
 category: "ekonomi"

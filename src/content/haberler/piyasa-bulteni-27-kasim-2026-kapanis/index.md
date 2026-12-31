@@ -1,5 +1,5 @@
 ---
-title: "Piyasa bülteni · 27 Kasım 2026, kapanış"
+title: "Piyasa Bülteni · 27 Kasım 2026, Kapanış"
 description: "Önceki bültenden bu yana öne çıkan gelişmeler, bölge bölge."
 date: 2026-11-27T15:41:41.975Z
 category: "piyasalar"

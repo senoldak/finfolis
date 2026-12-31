@@ -1,5 +1,5 @@
 ---
-title: "Medline halka arzı için nihai izahnameyi sec'e sundu"
+title: "Medline Halka Arzı İçin Nihai İzahnameyi Sec'e Sundu"
 description: "Medline Inc., 60.000.000 adet A sınıfı adi hisse senedinin satışı için hazırlanan nihai izahnameyi 19 Kasım 2026 tarihinde SEC'e sundu. Halka arz fiyatı hisse başına 35,50 dolar olarak belirlendi."
 date: 2026-11-19T21:12:59.000Z
 category: "borsa"

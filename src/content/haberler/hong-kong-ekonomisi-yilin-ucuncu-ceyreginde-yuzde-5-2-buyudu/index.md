@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong ekonomisi yılın üçüncü çeyreğinde yüzde 5,2 büyüdü"
+title: "Hong Kong Ekonomisi Yılın Üçüncü Çeyreğinde Yüzde 5,2 Büyüdü"
 description: "Hong Kong ekonomisi üçüncü çeyrekte yıllık bazda yüzde 5,2 büyüme kaydetti. Bu sonuç, ihracattaki artış ve güçlü iç talebin etkisiyle üst üste 15'inci çeyrekte de büyümenin sürmesini sağladı."
 date: 2026-11-03T08:47:16.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "3 Kasım 2026"
   olay: "Resmi öncü tahminlerin açıklandığı tarih"
-grafik: {"baslik":"2026 yılı çeyreklik GSYİH büyüme oranları","simge":"lira","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Birinci Çeyrek","metin":"5,9","deger":5.9},{"etiket":"İkinci Çeyrek","metin":"4,2","deger":4.2},{"etiket":"Üçüncü Çeyrek","metin":"5,2","deger":5.2}]}
+grafik: {"baslik":"2026 Yılı Çeyreklik GSYİH Büyüme Oranları","simge":"lira","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Birinci Çeyrek","metin":"5,9","deger":5.9},{"etiket":"İkinci Çeyrek","metin":"4,2","deger":4.2},{"etiket":"Üçüncü Çeyrek","metin":"5,2","deger":5.2}]}
 why_matters: "Hong Kong'un üçüncü çeyrekte yüzde 5,2 büyümesi ve ihracattaki güçlü artış, bölgedeki ekonomik aktivitenin gücünü göstermesi açısından takip ediliyor."
 key_points:
   - "Hong Kong ekonomisi üçüncü çeyrekte yıllık bazda yüzde 5,2 büyüdü."

@@ -1,5 +1,5 @@
 ---
-title: "ABD doları yüksek faiz beklentileriyle değer kazandı"
+title: "ABD Doları Yüksek Faiz Beklentileriyle Değer Kazandı"
 description: "ABD Merkez Bankası'nın (Fed) faiz artırım kararı ve gelecek döneme ilişkin beklentiler, doların küresel piyasalarda değer kazanmasını sağladı. Dolar endeksi 11 Aralık 2026 itibarıyla yüzde 1,1 artışla 105,71 seviyesine yükseldi."
 date: 2026-12-10T20:59:37.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Fed'in faiz kararı toplantısı"
-tablo: {"baslik":"Doların önemli para birimleri karşısındaki kapanış değerleri","sutunlar":["Para Birimi","Değer"],"satirlar":[["Euro","1,0761"],["İngiliz Sterlini","1,2911"],["İsviçre Frangı","0,8655"],["Kanada Doları","1,44"]]}
-grafik: {"baslik":"Doların diğer para birimleri karşısındaki günlük değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"İsviçre frangı","metin":"1,47","deger":1.47},{"etiket":"Euro","metin":"1,23","deger":1.23},{"etiket":"İngiliz sterlini","metin":"1,1","deger":1.1},{"etiket":"Kanada doları","metin":"0,74","deger":0.74},{"etiket":"Japon yeni","metin":"0,35","deger":0.35}]}
+tablo: {"baslik":"Doların Önemli Para Birimleri Karşısındaki Kapanış Değerleri","sutunlar":["Para Birimi","Değer"],"satirlar":[["Euro","1,0761"],["İngiliz Sterlini","1,2911"],["İsviçre Frangı","0,8655"],["Kanada Doları","1,44"]]}
+grafik: {"baslik":"Doların Diğer Para Birimleri Karşısındaki Günlük Değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"İsviçre frangı","metin":"1,47","deger":1.47},{"etiket":"Euro","metin":"1,23","deger":1.23},{"etiket":"İngiliz sterlini","metin":"1,1","deger":1.1},{"etiket":"Kanada doları","metin":"0,74","deger":0.74},{"etiket":"Japon yeni","metin":"0,35","deger":0.35}]}
 why_matters: "Fed'in faiz politikası, küresel sermaye akışlarını ve para birimlerinin değerini etkileyerek piyasalarda fiyatlama değişikliğine yol açıyor."
 key_points:
   - "Fed, faizleri 25 baz puan artırdı."

@@ -1,5 +1,5 @@
 ---
-title: "Emtia piyasalarında ABD ve İran görüşmeleri beklentisi"
+title: "Emtia Piyasalarında ABD ve İran Görüşmeleri Beklentisi"
 description: "ABD ve İran arasında olası görüşmelere dair umutların artmasıyla enerji piyasalarında sert düşüşler görüldü. ICE Brent yüzde 7,6 oranında geriledi."
 date: 2026-11-03T11:00:31.000Z
 category: "piyasalar"

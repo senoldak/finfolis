@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı veri merkezi harcamaları 2028 yılına kadar hızla artacak"
+title: "Amerikalı Veri Merkezi Harcamaları 2028 Yılına Kadar Hızla Artacak"
 description: "Küresel veri merkezi harcamalarının 2026 yılında 1 trilyon dolara ulaşması ve 2028 yılına kadar 2,1 trilyon doları aşması bekleniyor. Bu artışta yapay zeka hizmetlerine olan talebin büyümesi etkili oluyor."
 date: 2026-10-23T18:30:36.000Z
 category: "piyasalar"

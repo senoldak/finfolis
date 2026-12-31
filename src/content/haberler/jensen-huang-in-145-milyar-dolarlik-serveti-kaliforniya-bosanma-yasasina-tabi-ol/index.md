@@ -1,5 +1,5 @@
 ---
-title: "Jensen Huang'ın 145 milyar dolarlık serveti Kaliforniya boşanma yasasına tabi olabilir"
+title: "Jensen Huang'ın 145 Milyar Dolarlık Serveti Kaliforniya Boşanma Yasasına Tabi Olabilir"
 description: "Nvidia'nın görevinden ayrılan yöneticisi Jensen Huang'ın 145 milyar dolarlık servetinin olası bir boşanma durumunda nasıl bölüneceği Kaliforniya yasalarına bağlı. Eyalet yasalarına göre evlilik sırasında edinilen varlıklar eşler arasında eşit şekilde paylaştırılıyor."
 date: 2026-11-14T09:37:00.000Z
 category: "ekonomi"

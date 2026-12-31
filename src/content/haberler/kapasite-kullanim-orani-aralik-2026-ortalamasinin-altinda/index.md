@@ -6,7 +6,7 @@ cover: ./cover.png
 coverAlt: "Kapasite kullanım oranı Aralık 2026'da ortalamasının altında"
 coverSitede: false
 uretim: yazi-isleri
-title: "Kapasite kullanım oranı Aralık 2026'da ortalamasının altında"
+title: "Kapasite Kullanım Oranı Aralık 2026'da Ortalamasının Altında"
 description: "İmalat sanayinde oran %73,4 ile 2007–2026 ortalamasından 2,5 puan düşük. Motorlu kara taşıtları kendi ortalamasından 10,5 puan düşük, tütün ürünleri ise 8,3 puan yüksek."
 category: ekonomi
 why_matters: "Kapasite kullanım oranı, fabrikaların mevcut fiziki kapasitesinin ne kadarının fiilen kullanıldığını gösterir. Her sektörü kendi geçmişiyle karşılaştırmak, düzeyi zaten düşük olan sektörü ortalamasının altına inen sektörden ayırır."
@@ -21,7 +21,7 @@ Türkiye'de fabrikalar Aralık 2026'da fiziki kapasitelerinin %73,4'ünü kullan
 
 Oranı Türkiye Cumhuriyet Merkez Bankası (TCMB) her ay yayımlıyor; sektörlerin uzun dönem ortalamaları da bankanın Elektronik Veri Dağıtım Sistemi'ndeki (EVDS) aylık serilerin yıllık ortalamalarından hesaplandı.
 
-## En düşük oran deride, ortalamaya en uzak oran taşıtlarda
+## En Düşük Oran Deride, Ortalamaya En Uzak Oran Taşıtlarda
 
 Yalnız aralık ayının oranlarına bakıldığında son sırada %61,5 ile deri ve ilgili ürünler var. Oysa bu sektörün 2007–2026 ortalaması da %62,04, yani aralık oranı ortalamadan yalnız 0,5 puan düşük.
 
@@ -62,7 +62,7 @@ Yukarı yönde en geniş fark tütün ürünlerinde: %81,2'lik oran ortalamayı 
 
 Kok kömürü ve rafine edilmiş petrol ürünleri tabloda yok; TCMB bu alt sektörün verisini istatistiki gizlilik ilkesi gereğince yayımlamıyor.
 
-## Taşıtlarda oran bir ayda 6,3 puan indi
+## Taşıtlarda Oran Bir Ayda 6,3 Puan İndi
 
 Motorlu kara taşıtlarında Kasım 2026'da %73,0 olan oran, aralıkta 6,3 puan düştü; bir yıl öncesine göre düşüş de 6,6 puan. Sektör serileri yalnız oranı verdiği için düşüşün nedeni bu veriden okunamıyor.
 
@@ -75,7 +75,7 @@ Makine ve ekipmanda ise düşük düzey yeni değil: oran Aralık 2025'te de %64
 
 Tütün ürünleri ise uzun dönemde öteki yöne gitti: 2007'de %54,6 olan yıllık ortalama 2026'da %84,0 oldu. Sektörün en yüksek yıllık ortalaması %84,3 ile 2025 yılına ait.
 
-## Genel oranın 2026 yılı ortalaması, uzun dönem ortalamasından 2,0 puan düşük
+## Genel Oranın 2026 Yılı Ortalaması, Uzun Dönem Ortalamasından 2,0 Puan Düşük
 
 İmalat sanayi genelinde 2026 yılının ortalaması %73,9 oldu; bu, 2025 yılı ortalamasından 0,4 puan düşük. Seride bundan daha düşük yıllık ortalama yalnız 2009'da (%66,9), 2010'da (%73,8) ve 2020'de (%71,9) var.
 
@@ -86,7 +86,7 @@ Aylık seride uçlar birbirinden daha uzak: en yüksek değer Temmuz 2007'de %84
 
 Aralıkta genel oran kasıma göre 1,0 puan geriledi. Yılın belli aylarında yinelenen hareketleri ayıklayan, mevsim etkisinden arındırılmış oran da 0,8 puan azalarak %73,3'e indi. Yatırım mallarında aylık düşüş 3,0 puan oldu; tüketim malları 0,5 puan, ara malları 0,3 puan geriledi.
 
-## Oran, iş yerlerinin anket yanıtlarından çıkıyor
+## Oran, İş Yerlerinin Anket Yanıtlarından Çıkıyor
 
 TCMB'nin tanımına göre kapasite kullanım oranı, imalat sanayindeki iş yerlerinin “referans dönemdeki mevcut fiziki kapasitelerine göre fiilen gerçekleşen kapasite kullanımlarıdır”. Rakam, İktisadi Yönelim Anketi'ne verilen yanıtlara dayanıyor; yanıtlar, iş yerlerinin bir önceki yıldaki üretim değerleriyle ağırlıklandırılıyor.
 
@@ -94,7 +94,7 @@ Tanım gereği bu bir orandır ve kaç birim mal üretildiğini göstermez. Üre
 
 TCMB geçmiş oranlarda revizyon yapmıyor ve karşılaştırılabilir serileri 2007'den başlatıyor; buradaki ortalamalar bu nedenle o yıldan önceki dönemi kapsamıyor.
 
-## Bu ne demek?
+## Bu Ne Demek?
 
 Kapasite kullanım oranı, fabrikadaki mevcut imkânın ne kadarının kullanıldığını anlatır. Tek başına bir sektörün oranı düşük ya da yüksek görünebilir. Bunun o sektör için alışılmış bir düzey olup olmadığı, deri ile taşıt üretimi arasındaki fark örneğinde görüldüğü gibi, ancak kendi geçmişiyle karşılaştırılınca anlaşılır.
 

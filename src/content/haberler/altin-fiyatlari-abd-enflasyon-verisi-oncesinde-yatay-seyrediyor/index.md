@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları ABD enflasyon verisi öncesinde yatay seyrediyor"
+title: "Altın Fiyatları ABD Enflasyon Verisi Öncesinde Yatay Seyrediyor"
 description: "ABD dolarındaki değer kaybının etkisiyle altın fiyatları haftalık kayıpların ardından dengelendi. Ons altın 21 Aralık 2026 itibarıyla 3.662,08 dolar seviyesinde işlem görüyor."
 date: 2026-12-21T05:21:16.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 0,2"
   - etiket: "Gümüş Fiyatı"
     deger: "43,13 dolar"
-grafik: {"baslik":"Günlük fiyat değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":0.05,"satirlar":[{"etiket":"Altın","metin":"0,1","deger":0.1},{"etiket":"Gümüş","metin":"0,6","deger":0.6},{"etiket":"Dolar Endeksi","metin":"0,2","deger":0.2}]}
+grafik: {"baslik":"Günlük Fiyat Değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":0.05,"satirlar":[{"etiket":"Altın","metin":"0,1","deger":0.1},{"etiket":"Gümüş","metin":"0,6","deger":0.6},{"etiket":"Dolar Endeksi","metin":"0,2","deger":0.2}]}
 why_matters: "Altın fiyatları, ABD Merkez Bankası'nın faiz politikasına dair ipuçları sunabilecek enflasyon verileri ve doların seyri doğrultusunda şekilleniyor."
 key_points:
   - "Ons altın 3.662,08 dolar seviyesinde işlem görüyor"

@@ -1,5 +1,5 @@
 ---
-title: "Hazine Bakanlığı raporuna göre büyük bankalar politikaların etkilemesine izin verdi"
+title: "Hazine Bakanlığı Raporuna Göre Büyük Bankalar Politikaların Etkilemesine İzin Verdi"
 description: "Hazine Bakanlığı'na bağlı Kurumun Denetleme Ofisi, en büyük dokuz bankanın bankacılık hizmeti kararlarında politik ve sosyal etkilere yer verdiğini açıkladı. İncelemede yaklaşık 100.000 şikayet ele alındı."
 date: 2026-10-14T16:13:10.000Z
 category: "piyasalar"

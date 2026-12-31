@@ -1,5 +1,5 @@
 ---
-title: "Husi tehditleri Cidde Limanı'nda bekleyen gemi sayısını yüzde 40 azalttı"
+title: "Husi Tehditleri Cidde Limanı'nda Bekleyen Gemi Sayısını Yüzde 40 Azalttı"
 description: "Husi tehditlerinin ardından Cidde Limanı açıklarında bekleyen gemi sayısı yüzde 40 düştü. 18 Aralık 2026 tarihli verilere göre liman operasyonları faaliyetlerine devam ediyor."
 date: 2026-12-17T22:00:45.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "31"
   - etiket: "Yıllık elleçleme kapasitesi"
     deger: "130 milyon ton"
-tablo: {"baslik":"Cidde Limanı'nda AIS ve uydu veri karşılaştırması","sutunlar":["Tarih","AIS Gemi Sayısı","Uydu/Radar Gemi Sayısı"],"satirlar":[["12 Aralık","5","39"],["15 Aralık","4","19"]]}
-grafik: {"baslik":"Cidde Limanı açıklarında bekleyen gemi sayısı","simge":"sepet","birimEtiket":"adet","birim":2,"satirlar":[{"etiket":"Ağustos-Aralık ortalaması","metin":"31","deger":31},{"etiket":"15 Aralık","metin":"19","deger":19}]}
+tablo: {"baslik":"Cidde Limanı'nda AIS ve Uydu Veri Karşılaştırması","sutunlar":["Tarih","AIS Gemi Sayısı","Uydu/Radar Gemi Sayısı"],"satirlar":[["12 Aralık","5","39"],["15 Aralık","4","19"]]}
+grafik: {"baslik":"Cidde Limanı Açıklarında Bekleyen Gemi Sayısı","simge":"sepet","birimEtiket":"adet","birim":2,"satirlar":[{"etiket":"Ağustos-Aralık ortalaması","metin":"31","deger":31},{"etiket":"15 Aralık","metin":"19","deger":19}]}
 why_matters: "Cidde Limanı, Suudi Arabistan'ın Kızıldeniz'deki ana ticaret kapısıdır. Limandaki operasyonel durum, bölgedeki lojistik akışın ve ticaretin sürekliliği açısından kritik bir gösterge niteliğindedir."
 key_points:
   - "Cidde Limanı açıklarında bekleyen gemi sayısı yüzde 40 azaldı."

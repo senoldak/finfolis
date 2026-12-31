@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları savaş sonrası dönemde dengelenebilir"
+title: "Petrol Fiyatları Savaş Sonrası Dönemde Dengelenebilir"
 description: "UBS Global Wealth Management Baş Ekonomisti Paul Donovan, savaş sonrası petrol fiyatlarının varil başına 80-85 dolar seviyesine gerileyebileceğini öngörüyor. Donovan ayrıca, ABD Merkez Bankası'nın (Fed) 2027 yılında en fazla bir faiz artışına gidebileceğini tahmin ediyor."
 date: 2026-11-05T14:10:33.000Z
 category: "ekonomi"

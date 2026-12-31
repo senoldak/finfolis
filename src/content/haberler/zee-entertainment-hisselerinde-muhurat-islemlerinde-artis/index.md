@@ -1,5 +1,5 @@
 ---
-title: "Zee Entertainment hisselerinde Muhurat işlemlerinde artış"
+title: "Zee Entertainment Hisselerinde Muhurat İşlemlerinde Artış"
 description: "Zee Entertainment hisseleri, yönetim kurulunun pay geri alımı ve temettü tekliflerini görüşeceği duyurusunun ardından yüzde 11,1 oranında yükseldi. Şirket, hissedar endişelerini gidermek amacıyla 12 Kasım 2026 tarihinde toplanacak."
 date: 2026-11-08T09:29:55.000Z
 category: "piyasalar"

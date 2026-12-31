@@ -119,7 +119,7 @@ test('kısa haberler dilim boyunca havuzda bekler; dilim bitince tek derleme olu
   const dosyalar = await readdir(path.join(s.rot, 'src/content/haberler'));
   assert.equal(dosyalar.length, 1);
   const md = await readFile(path.join(s.rot, 'src/content/haberler', dosyalar[0], 'index.md'), 'utf8');
-  assert.match(md, /title: "Faiz ve emtia gündemi · 12 Ekim, açılış"/);
+  assert.match(md, /title: "Faiz ve Emtia Gündemi · 12 Ekim, Açılış"/);
   assert.deepEqual(s.durum.havuz, []);
   assert.deepEqual(bultendekiler, []);
   for (const id of ['a1', 'a2', 'a3']) assert.equal(s.durum.gorulen[id].yazildi, true);

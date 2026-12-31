@@ -1,5 +1,5 @@
 ---
-title: "Elon Musk seçim harcamaları ve şirketlerin konumu"
+title: "Elon Musk Seçim Harcamaları ve Şirketlerin Konumu"
 description: "Elon Musk, 2026 ara seçimleri için yaklaşık 366 milyon dolar harcama taahhüdünde bulundu. Bu durum SpaceX ve Tesla gibi şirketlerin federal ilişkilerini etkileyebilir."
 date: 2026-10-22T19:09:11.000Z
 category: "piyasalar"

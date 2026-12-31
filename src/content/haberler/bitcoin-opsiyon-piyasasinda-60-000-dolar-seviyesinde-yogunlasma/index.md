@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin opsiyon piyasasında 60.000 dolar seviyesinde yoğunlaşma"
+title: "Bitcoin Opsiyon Piyasasında 60.000 Dolar Seviyesinde Yoğunlaşma"
 description: "Bitcoin yatırımcıları, fiyat düşüşüne karşı korunma amacıyla 60.000 dolar kullanım fiyatlı opsiyon sözleşmelerine yöneldi. Deribit borsasında bu seviyedeki açık pozisyonların toplam değeri yaklaşık 900 milyon dolara ulaştı."
 date: 2026-11-16T05:07:40.000Z
 category: "kripto"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "16 Kasım 2026"
   olay: "Bitcoin opsiyon piyasasında toplam açık pozisyonların yaklaşık 32 milyar dolara ulaşması"
-tablo: {"baslik":"Bitcoin opsiyon piyasası verileri","sutunlar":["Veri Türü","Değer"],"satirlar":[["60.000 dolar seviyesindeki açık pozisyon","900 milyon dolar"],["Toplam Bitcoin opsiyon açık pozisyonu","32 milyar dolar"],["BVIV endeksi (Kasım 2026 ortası)","44-46"]]}
+tablo: {"baslik":"Bitcoin Opsiyon Piyasası Verileri","sutunlar":["Veri Türü","Değer"],"satirlar":[["60.000 dolar seviyesindeki açık pozisyon","900 milyon dolar"],["Toplam Bitcoin opsiyon açık pozisyonu","32 milyar dolar"],["BVIV endeksi (Kasım 2026 ortası)","44-46"]]}
 why_matters: "60.000 dolar seviyesindeki yoğun açık pozisyon, bu fiyatın piyasa için bir referans noktası haline geldiğini ve yatırımcıların olası bir düşüşe karşı hazırlık yaptığını gösteriyor."
 key_points:
   - "60.000 dolar seviyesindeki satış opsiyonlarında yaklaşık 900 milyon dolarlık açık pozisyon bulunuyor."

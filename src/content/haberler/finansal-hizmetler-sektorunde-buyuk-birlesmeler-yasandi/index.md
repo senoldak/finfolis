@@ -1,5 +1,5 @@
 ---
-title: "Finansal hizmetler sektöründe büyük birleşmeler yaşandı"
+title: "Finansal Hizmetler Sektöründe Büyük Birleşmeler Yaşandı"
 description: "Yılın ilk altı ayında finansal hizmetler anlaşmaları sekiz kat artarken sigorta, bankacılık ve varlık yönetimi alanında dev ortaklıklar kuruldu."
 date: 2026-12-25T03:13:00.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "AMD, Nvidia karşısında beş günlük işlem döneminde rekor fark attı"
+title: "AMD, Nvidia Karşısında Beş Günlük İşlem Döneminde Rekor Fark Attı"
 description: "Çip üreticisi AMD, beş işlem günü içerisinde Nvidia'yı 53,2 puan geride bıraktı. Bu fark, Nvidia'nın 1999 yılındaki halka arzından bu yana iki şirket arasında görülen en geniş ayrışma olarak kaydedildi."
 date: 2026-11-13T15:00:31.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "%11"
   - etiket: "AMD Q3 veri merkezi geliri"
     deger: "8,5 milyar dolar"
-tablo: {"baslik":"Şirketlerin yılbaşından kasım ortasına kadar hisse performansı","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["AMD","173"],["Nvidia","-11"]]}
+tablo: {"baslik":"Şirketlerin Yılbaşından Kasım Ortasına Kadar Hisse Performansı","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["AMD","173"],["Nvidia","-11"]]}
 why_matters: "Yapay zekâ donanım pazarında liderlik yarışının seyrini değiştirebilecek bu ayrışma, yatırımcıların Nvidia'dan AMD'ye yöneldiğine dair güçlü bir piyasa sinyali olarak değerlendiriliyor."
 key_points:
   - "AMD, beş işlem gününde Nvidia'yı 53,2 puan geride bıraktı."

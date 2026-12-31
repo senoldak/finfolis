@@ -1,5 +1,5 @@
 ---
-title: "İran savaşının denizcilik risklerini artırması"
+title: "İran Savaşının Denizcilik Risklerini Artırması"
 description: "İran savaşı ve Basra Körfezi'ndeki gerilimler denizcilik risklerini artırırken, OPEC+ üretim hedefleri görüşmeleri öncesinde enerji piyasaları yakından izleniyor. İki petrol tankerinin mayınlar nedeniyle alev aldığı bildirildi."
 date: 2026-11-30T11:00:23.000Z
 category: "piyasalar"

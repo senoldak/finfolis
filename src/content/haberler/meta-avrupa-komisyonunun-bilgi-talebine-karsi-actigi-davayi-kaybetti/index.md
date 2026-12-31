@@ -1,5 +1,5 @@
 ---
-title: "Meta, Avrupa Komisyonunun bilgi talebine karşı açtığı davayı kaybetti"
+title: "Meta, Avrupa Komisyonunun Bilgi Talebine Karşı Açtığı Davayı Kaybetti"
 description: "Avrupa Birliği'nin en yüksek mahkemesi, Meta'nın iki rekabet soruşturması kapsamında talep edilen belgeleri sunması gerektiğine hükmetti. Karar, kurumun 2024 yılında şirkete kestiği 798 milyon avroluk para cezasının ardından geldi."
 date: 2026-12-10T10:45:09.000Z
 category: "ekonomi"

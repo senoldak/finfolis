@@ -1,5 +1,5 @@
 ---
-title: "Outset yapay zekâ tabanlı pazar araştırmaları için 80 milyon dolar yatırım aldı"
+title: "Outset Yapay Zekâ Tabanlı Pazar Araştırmaları İçin 80 Milyon Dolar Yatırım Aldı"
 description: "San Francisco merkezli girişim Outset, 800 milyon dolar değerleme üzerinden aldığı yeni yatırımla müşteri mülakatlarını yapay zekâ aracılığıyla gerçekleştirmeye odaklanıyor."
 date: 2026-12-02T14:00:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "İngiliz sterlini Brexit referandumundan bu yana en yüksek seviyesine ulaştı"
+title: "İngiliz Sterlini Brexit Referandumundan Bu Yana En Yüksek Seviyesine Ulaştı"
 description: "İngiliz sterlini, dolar ve euro karşısında son haftalarda belirgin şekilde değer kazanarak Brexit referandumundan bu yana en yüksek genel seviyesine ulaştı. Banka verilerine göre para biriminin değeri endekste 86,4 olarak kaydedildi."
 date: 2026-11-04T21:35:50.000Z
 category: "ekonomi"

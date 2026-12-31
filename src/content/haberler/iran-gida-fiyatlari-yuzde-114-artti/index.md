@@ -1,5 +1,5 @@
 ---
-title: "İran'da gıda fiyatları yüzde 114 arttı"
+title: "İran'da Gıda Fiyatları Yüzde 114 Arttı"
 description: "Kasım ayında yıllık gıda fiyatlarındaki artış yüzde 114 olarak kaydedildi. Enflasyon oranları ülkede ekonomik baskıyı artırıyor."
 date: 2026-12-14T11:20:33.000Z
 category: "ekonomi"

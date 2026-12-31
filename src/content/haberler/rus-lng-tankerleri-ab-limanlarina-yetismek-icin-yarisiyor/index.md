@@ -1,5 +1,5 @@
 ---
-title: "Rus LNG tankerleri AB limanlarına yetişmek için yarışıyor"
+title: "Rus LNG Tankerleri AB Limanlarına Yetişmek İçin Yarışıyor"
 description: "Avrupa Birliği'nin deniz yoluyla taşınan Rus sıvılaştırılmış doğal gazına yönelik 1 Ocak 2027 yasak tarihi öncesinde tankerler limanlara yöneliyor. Kısıtlamalar, enerji piyasalarında kış dönemi için arz endişelerini beraberinde getiriyor."
 date: 2026-12-27T22:00:56.000Z
 category: "piyasalar"

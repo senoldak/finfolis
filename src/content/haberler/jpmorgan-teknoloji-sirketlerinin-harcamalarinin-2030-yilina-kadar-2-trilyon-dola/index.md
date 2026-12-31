@@ -1,5 +1,5 @@
 ---
-title: "JPMorgan, teknoloji şirketlerinin harcamalarının 2030 yılına kadar 2 trilyon dolara ulaşacağını öngörüyor"
+title: "JPMorgan, Teknoloji Şirketlerinin Harcamalarının 2030 Yılına Kadar 2 Trilyon Dolara Ulaşacağını Öngörüyor"
 description: "JPMorgan, yapay zekâ altyapısına yönelik talebin artmasıyla büyük bulut operatörlerinin sermaye harcamalarının 2030 yılına kadar yaklaşık 2 trilyon dolara çıkacağını tahmin ediyor. Banka, bu süreçte şirketlerin operasyonel kâr marjlarında ve nakit akışlarında değişimler bekliyor."
 date: 2026-11-22T10:34:16.000Z
 category: "borsa"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "624 milyar dolar"
   - etiket: "2028 Nakit Çıkışı Tahmini"
     deger: "284 milyar dolar"
-tablo: {"baslik":"Şirket bazlı harcama projeksiyonları","sutunlar":["Şirket","Tahmini Harcama (Milyar Dolar)"],"satirlar":[["Amazon","470"],["Alphabet","470"],["Microsoft","330"],["Meta","290"],["Oracle","100"]]}
-grafik: {"baslik":"Şirket bazlı harcama projeksiyonları","simge":"banka","birimEtiket":"milyar dolar","birim":25,"satirlar":[{"etiket":"Amazon","metin":"470","deger":470},{"etiket":"Alphabet","metin":"470","deger":470},{"etiket":"Microsoft","metin":"330","deger":330},{"etiket":"Meta","metin":"290","deger":290},{"etiket":"Oracle","metin":"100","deger":100}]}
+tablo: {"baslik":"Şirket Bazlı Harcama Projeksiyonları","sutunlar":["Şirket","Tahmini Harcama (Milyar Dolar)"],"satirlar":[["Amazon","470"],["Alphabet","470"],["Microsoft","330"],["Meta","290"],["Oracle","100"]]}
+grafik: {"baslik":"Şirket Bazlı Harcama Projeksiyonları","simge":"banka","birimEtiket":"milyar dolar","birim":25,"satirlar":[{"etiket":"Amazon","metin":"470","deger":470},{"etiket":"Alphabet","metin":"470","deger":470},{"etiket":"Microsoft","metin":"330","deger":330},{"etiket":"Meta","metin":"290","deger":290},{"etiket":"Oracle","metin":"100","deger":100}]}
 why_matters: "Yapay zekâ altyapısına yönelik bu sermaye harcaması, teknoloji devlerinin finansal yapılarını ve küresel enerji altyapısının kapasitesini etkileyen bir ekonomik trendi temsil ediyor."
 key_points:
   - "JPMorgan, büyük bulut operatörlerinin harcamalarının 2030 yılına kadar 2 trilyon dolara ulaşacağını öngörüyor."

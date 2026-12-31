@@ -1,5 +1,5 @@
 ---
-title: "Demokratların seçim zaferi sonrası teknoloji hisselerinde düşüş görüldü"
+title: "Demokratların Seçim Zaferi Sonrası Teknoloji Hisselerinde Düşüş Görüldü"
 description: "Demokratların ara seçimlerdeki başarısının ardından SpaceX ve Tesla hisseleri geriledi. Yatırımcılar yapay zeka veri merkezi kısıtlamalarının olası etkilerini değerlendiriyor."
 date: 2026-11-04T10:15:07.000Z
 category: "piyasalar"

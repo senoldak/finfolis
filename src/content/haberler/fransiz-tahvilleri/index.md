@@ -1,5 +1,5 @@
 ---
-title: "Fransız tahvilleri"
+title: "Fransız Tahvilleri"
 description: "Fransız devlet tahvilleri, iş dünyasına yakınlığıyla bilinen David Lisnard'ın cumhurbaşkanlığı yarışındaki oy oranının artmasıyla değer kazandı. Fransa ve Almanya arasındaki borçlanma maliyeti farkı iki ayın en düşük seviyesine geriledi."
 date: 2026-12-03T13:33:20.000Z
 category: "ekonomi"

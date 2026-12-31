@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları enerji maliyetleri ve tahvil faizlerindeki artışla geriledi"
+title: "Altın Fiyatları Enerji Maliyetleri ve Tahvil Faizlerindeki Artışla Geriledi"
 description: "ABD'de açıklanacak enflasyon verileri öncesinde yükselen enerji fiyatları tahvil faizlerini yukarı çekerken altın fiyatlarında düşüş görüldü. Değerli metal, yıl genelinde yüzde 16 kayıp yaşadı."
 date: 2026-12-31T02:46:26.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 1,2"
   - etiket: "Gümüş günlük düşüş"
     deger: "yüzde 2,0"
-grafik: {"baslik":"Değerli metal fiyatlarındaki günlük düşüş","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"Altın","metin":"1,2","deger":1.2},{"etiket":"Gümüş","metin":"2,0","deger":2}]}
+grafik: {"baslik":"Değerli Metal Fiyatlarındaki Günlük Düşüş","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"Altın","metin":"1,2","deger":1.2},{"etiket":"Gümüş","metin":"2,0","deger":2}]}
 why_matters: "Enflasyon verileri ve merkez bankalarının faiz kararları, piyasalardaki yatırım araçlarının değerini etkileyen temel göstergeler arasında yer alıyor."
 key_points:
   - "Altın fiyatları yıl genelinde yüzde 16 değer kaybetti."

@@ -1,5 +1,5 @@
 ---
-title: "Uluslararası Enerji Ajansı orta doğu krizini enerji güvenliğine yönelik en büyük tehdit olarak nitelendirdi"
+title: "Uluslararası Enerji Ajansı Orta Doğu Krizini Enerji Güvenliğine Yönelik En Büyük Tehdit Olarak Nitelendirdi"
 description: "Uluslararası Enerji Ajansı, Orta Doğu'daki krizin tarihin en büyük enerji güvenliği tehdidini yarattığını açıkladı. Ajans, tüketicilerin artan faturalarla karşı karşıya kaldığını belirtti."
 date: 2026-11-19T06:13:06.000Z
 category: "ekonomi"

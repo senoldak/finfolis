@@ -1,5 +1,5 @@
 ---
-title: "Uniswap platformunda bir günde 2,3 milyar dolarlık sabit coin işlemi gerçekleşti"
+title: "Uniswap Platformunda Bir Günde 2,3 Milyar Dolarlık Sabit Coin İşlemi Gerçekleşti"
 description: "Merkeziyetsiz borsa Uniswap, 24 saatlik bir zaman diliminde 2,3 milyar dolarlık sabit coin işlem hacmine ulaştı. Bu rakam, merkeziyetsiz borsalardaki toplam sabit coin hacminin yüzde 44,6'sını oluşturdu."
 date: 2026-11-20T20:57:28.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "76,2 milyar dolar"
   - etiket: "Toplam pazar hacmi"
     deger: "161,4 milyar dolar"
-grafik: {"baslik":"Kasım ayı ortasındaki 24 saatlik sabit coin hacmi","simge":"banka","birimEtiket":"milyon dolar","birim":200,"satirlar":[{"etiket":"Uniswap","metin":"2.100","deger":2100},{"etiket":"Metric","metin":"706","deger":706},{"etiket":"Aerodrome","metin":"633","deger":633},{"etiket":"PancakeSwap","metin":"461,5","deger":461.5}]}
+grafik: {"baslik":"Kasım Ayı Ortasındaki 24 Saatlik Sabit Coin Hacmi","simge":"banka","birimEtiket":"milyon dolar","birim":200,"satirlar":[{"etiket":"Uniswap","metin":"2.100","deger":2100},{"etiket":"Metric","metin":"706","deger":706},{"etiket":"Aerodrome","metin":"633","deger":633},{"etiket":"PancakeSwap","metin":"461,5","deger":461.5}]}
 why_matters: "Uniswap'in sabit coin işlem hacmindeki yüksek pazar payı, merkeziyetsiz finans ekosistemindeki likidite akışının ve protokol güncellemelerinin piyasa üzerindeki etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Uniswap, 24 saatte 2,3 milyar dolarlık sabit coin işlemi gerçekleştirdi."

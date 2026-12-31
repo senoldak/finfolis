@@ -1,5 +1,5 @@
 ---
-title: "Trump'ın tarife açıklamalarının İrlanda için iki ana mesajı"
+title: "Trump'ın Tarife Açıklamalarının İrlanda İçin İki Ana Mesajı"
 description: "ABD Başkanı Donald Trump'ın yeni tarife açıklamalarının İrlanda için barındırdığı iki ana mesaj değerlendiriliyor. Geçen yıl yapılan anlaşmada Avrupa Birliği ile kararlaştırılan yüzde 15'lik üst sınırın kalacağı belirtiliyor."
 date: 2026-11-26T05:21:00.000Z
 category: "ekonomi"

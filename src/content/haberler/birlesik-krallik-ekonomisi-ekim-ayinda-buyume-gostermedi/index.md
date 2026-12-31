@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Krallık ekonomisi ekim ayında büyüme göstermedi"
+title: "Birleşik Krallık Ekonomisi Ekim Ayında Büyüme Göstermedi"
 description: "Birleşik Krallık'ta gayrisafi yurt içi hasıla, eylül ayındaki yüzde 0,2'lik genişlemenin ardından ekim ayında yüzde 0 büyüme kaydederek piyasa beklentilerinin altında kaldı."
 date: 2026-12-11T09:09:39.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 2,2"
   - etiket: "Hizmet Sektörü Değişimi"
     deger: "yüzde -0,1"
-tablo: {"baslik":"Ekim ayı sektörel büyüme oranları","sutunlar":["Sektör","Aylık Değişim (Yüzde)"],"satirlar":[["İnşaat","0,7"],["Sanayi Üretimi","0,3"],["Hizmetler","-0,1"],["İmalat","-0,4"],["Tüketici Hizmetleri","-0,7"],["Toptan ve Perakende Ticaret","-4,6"]]}
+tablo: {"baslik":"Ekim Ayı Sektörel Büyüme Oranları","sutunlar":["Sektör","Aylık Değişim (Yüzde)"],"satirlar":[["İnşaat","0,7"],["Sanayi Üretimi","0,3"],["Hizmetler","-0,1"],["İmalat","-0,4"],["Tüketici Hizmetleri","-0,7"],["Toptan ve Perakende Ticaret","-4,6"]]}
 why_matters: "Birleşik Krallık ekonomisinin beklenmedik şekilde duraklaması, yüksek faiz ve enflasyonun tüketici harcamalarını kısıtlamaya başladığını gösteriyor."
 key_points:
   - "Birleşik Krallık ekonomisi ekim ayında yüzde 0 büyüme kaydederek beklentilerin altında kaldı."

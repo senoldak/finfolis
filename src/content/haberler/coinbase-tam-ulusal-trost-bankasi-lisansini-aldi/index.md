@@ -1,5 +1,5 @@
 ---
-title: "Coinbase tam ulusal tröst bankası lisansını aldı"
+title: "Coinbase Tam Ulusal Tröst Bankası Lisansını Aldı"
 description: "Coinbase, Para Birimi Denetleme Ofisinden tam ulusal tröst bankası lisansı aldı. Bu onay, kurumsal saklama hizmetlerini doğrudan federal denetime taşıyor."
 date: 2026-11-09T14:18:31.000Z
 category: "kripto"

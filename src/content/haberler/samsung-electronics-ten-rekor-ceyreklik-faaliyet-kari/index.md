@@ -1,5 +1,5 @@
 ---
-title: "Samsung Electronics'ten rekor çeyreklik faaliyet karı"
+title: "Samsung Electronics'ten Rekor Çeyreklik Faaliyet Karı"
 description: "Samsung Electronics, yapay zeka bellek çiplerine yönelik talep artışıyla 107,4 trilyon wonluk rekor faaliyet karı açıkladı. Şirket hisseleri, piyasalardaki teknoloji yatırımlarının sürdürülebilirliğine dair endişelerle perşembe günü geriledi."
 date: 2026-10-29T04:26:38.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "195,3 trilyon won"
   - etiket: "Hisse Düşüşü"
     deger: "yüzde 5"
-grafik: {"baslik":"Üçüncü çeyrek finansal sonuçları","simge":"lira","birimEtiket":"trilyon won","birim":10,"satirlar":[{"etiket":"Faaliyet Karı","metin":"107,4","deger":107.4},{"etiket":"Net Kar","metin":"75,1","deger":75.1},{"etiket":"Gelir","metin":"195,3","deger":195.3}]}
+grafik: {"baslik":"Üçüncü Çeyrek Finansal Sonuçları","simge":"lira","birimEtiket":"trilyon won","birim":10,"satirlar":[{"etiket":"Faaliyet Karı","metin":"107,4","deger":107.4},{"etiket":"Net Kar","metin":"75,1","deger":75.1},{"etiket":"Gelir","metin":"195,3","deger":195.3}]}
 why_matters: "Yapay zeka çiplerine olan yoğun talep, yarı iletken üreticilerinin karlarını artırırken, piyasalar bu yatırımların uzun vadeli getirisi konusunda temkinli bir yaklaşım sergiliyor."
 key_points:
   - "Faaliyet karı 107,4 trilyon won seviyesine ulaştı."

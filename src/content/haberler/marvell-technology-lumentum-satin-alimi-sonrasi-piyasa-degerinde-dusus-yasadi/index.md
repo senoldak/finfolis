@@ -1,5 +1,5 @@
 ---
-title: "Marvell Technology, Lumentum satın alımı sonrası piyasa değerinde düşüş yaşadı"
+title: "Marvell Technology, Lumentum Satın Alımı Sonrası Piyasa Değerinde Düşüş Yaşadı"
 description: "Marvell Technology, optik bileşen üreticisi Lumentum'u satın alma kararının ardından piyasa değerinde 140 milyar dolarlık bir kayıp yaşadı. 5 Aralık 2026 itibarıyla yatırımcıların hisse senedi satışları, şirketin piyasa değerini etkiledi."
 date: 2026-12-05T14:25:38.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3,155 milyar dolar"
   - etiket: "Lumentum gelir artışı"
     deger: "yüzde 136,5"
-tablo: {"baslik":"Şirketlerin yıllık gelir artış oranları","sutunlar":["Şirket","Gelir Artışı"],"satirlar":[["Marvell Technology","yüzde 52"],["Lumentum","yüzde 136,5"]]}
+tablo: {"baslik":"Şirketlerin Yıllık Gelir Artış Oranları","sutunlar":["Şirket","Gelir Artışı"],"satirlar":[["Marvell Technology","yüzde 52"],["Lumentum","yüzde 136,5"]]}
 why_matters: "Bu gelişme, büyük ölçekli teknoloji satın almalarının yatırımcılar tarafından nasıl karşılandığını ve yapay zekâ altyapısına yönelik piyasa beklentilerinin hisse değerleri üzerindeki etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Marvell'ın piyasa değerinde 140 milyar dolarlık düşüş gerçekleşti"

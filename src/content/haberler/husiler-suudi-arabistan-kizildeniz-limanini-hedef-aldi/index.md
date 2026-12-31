@@ -1,5 +1,5 @@
 ---
-title: "Husiler Suudi Arabistan'ın Kızıldeniz limanını hedef aldı"
+title: "Husiler Suudi Arabistan'ın Kızıldeniz Limanını Hedef Aldı"
 description: "Suudi Arabistan'ın Jazan limanına düzenlenen saldırıda 1 kişi hayatını kaybetti, Brent petrolün varil fiyatı 90,34 dolar seviyesinde dengelendi."
 date: 2026-12-21T12:06:26.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "21 Aralık 2026"
   olay: "Suudi Arabistan liderliğindeki koalisyonun Houthi saldırılarına yanıt vermesi bekleniyor."
-tablo: {"baslik":"Enerji emtiaları güncel durum","sutunlar":["Ürün","Fiyat (Dolar)","Değişim (%)"],"satirlar":[["Brent Petrol","90,34","%0,36"],["WTI Petrol","81,25","%0,69"],["Doğal Gaz","3,49","-%2,24"],["Isınma Yakıtı","3,35","%0,65"]]}
+tablo: {"baslik":"Enerji Emtiaları Güncel Durum","sutunlar":["Ürün","Fiyat (Dolar)","Değişim (%)"],"satirlar":[["Brent Petrol","90,34","%0,36"],["WTI Petrol","81,25","%0,69"],["Doğal Gaz","3,49","-%2,24"],["Isınma Yakıtı","3,35","%0,65"]]}
 why_matters: "Dünyanın en büyük petrol ihracatçılarından biri olan Suudi Arabistan'ın enerji altyapısına yönelik saldırılar, küresel arz güvenliğini tehdit ederek petrol fiyatlarında dalgalanmaya neden oluyor."
 key_points:
   - "Jazan limanındaki saldırıda 1 işçi hayatını kaybetti, 2 işçi yaralandı."

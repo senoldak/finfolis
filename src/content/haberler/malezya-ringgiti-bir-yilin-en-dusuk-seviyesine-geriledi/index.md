@@ -1,5 +1,5 @@
 ---
-title: "Malezya ringgiti bir yılın en düşük seviyesine geriledi"
+title: "Malezya Ringgiti Bir Yılın En Düşük Seviyesine Geriledi"
 description: "Para birimi 2 Aralık 2026 tarihinde Amerikan doları karşısında yüzde 0,6 düştü. Son bir ayda ise yüzde 2 değer kaybetti."
 date: 2026-12-02T05:38:00.000Z
 category: "ekonomi"

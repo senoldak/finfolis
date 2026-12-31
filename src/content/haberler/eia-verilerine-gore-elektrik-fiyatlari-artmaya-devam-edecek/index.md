@@ -1,5 +1,5 @@
 ---
-title: "EIA verilerine göre elektrik fiyatları artmaya devam edecek"
+title: "EIA Verilerine Göre Elektrik Fiyatları Artmaya Devam Edecek"
 description: "Enerji Enformasyon İdaresi, 2027 yılında benzin fiyatlarının düşmesini, mesken elektrik fiyatlarının ise artmasını bekliyor. Altyapı ve iletim maliyetlerindeki yükseliş, ucuzlayan yakıtların sağladığı tasarrufu dengeliyor."
 date: 2026-12-18T15:00:00.000Z
 category: "piyasalar"

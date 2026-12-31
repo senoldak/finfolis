@@ -1,5 +1,5 @@
 ---
-title: "Nifty geçen hafta yüzde 2 değer kazandı"
+title: "Nifty Geçen Hafta Yüzde 2 Değer Kazandı"
 description: "Hindistan hisse senedi piyasalarında Nifty endeksi geçen hafta yüzde 2 oranında artış kaydetti. Endeks, 22.700 seviyesindeki 200 haftalık hareketli ortalamanın üzerine çıkarak toparlandı."
 date: 2026-10-31T11:05:04.000Z
 category: "piyasalar"

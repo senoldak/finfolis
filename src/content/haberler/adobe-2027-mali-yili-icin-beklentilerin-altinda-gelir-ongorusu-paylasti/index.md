@@ -1,5 +1,5 @@
 ---
-title: "Adobe 2027 mali yılı için beklentilerin altında gelir öngörüsü paylaştı"
+title: "Adobe 2027 Mali Yılı İçin Beklentilerin Altında Gelir Öngörüsü Paylaştı"
 description: "Şirket, 2026 mali yılında 26,64 milyar dolarla tarihinin en yüksek gelirine ulaşmasına rağmen, gelecek yıl için piyasa beklentilerinin gerisinde kalan bir tahmin açıkladı."
 date: 2026-12-09T21:18:28.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "450 milyon dolar"
   - etiket: "2026 Yıllık Gelir Artışı"
     deger: "yüzde 12"
-tablo: {"baslik":"Adobe 2026 mali yılı gelir performansı","sutunlar":["Dönem","Gelir (Milyar Dolar)"],"satirlar":[["2026 Mali Yılı Toplam","26,64"],["2026 Dördüncü Çeyrek","6,87"]]}
+tablo: {"baslik":"Adobe 2026 Mali Yılı Gelir Performansı","sutunlar":["Dönem","Gelir (Milyar Dolar)"],"satirlar":[["2026 Mali Yılı Toplam","26,64"],["2026 Dördüncü Çeyrek","6,87"]]}
 why_matters: "Şirketin açıkladığı gelir tahminlerinin piyasa beklentilerinin altında kalması, yatırımcıların gelecekteki büyüme değerlemelerini yeniden gözden geçirmesine neden olabilir."
 cover: kapak.png
 coverAlt: "Küresel · Adobe 2027 mali yılı için beklentilerin altında gelir öngörüsü paylaştı"

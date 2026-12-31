@@ -1,5 +1,5 @@
 ---
-title: "Standard Chartered Bitcoin için 2026 fiyat hedefini düşürdü"
+title: "Standard Chartered Bitcoin İçin 2026 Fiyat Hedefini Düşürdü"
 description: "Banka, 2026 yılı sonu için Bitcoin fiyat tahminini 100.000 dolardan 60.000 dolara çekti. Kurum, bu revizyona gerekçe olarak yapay zekâ ve kuantum bilgisayarlarından kaynaklanabilecek riskleri gösterdi."
 date: 2026-12-07T13:00:42.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "250.000 dolar"
   - etiket: "Risk altındaki arz"
     deger: "6,5 milyon BTC"
-tablo: {"baslik":"Bitcoin fiyat tahminlerindeki değişim","sutunlar":["Yıl","Eski Hedef (Dolar)","Yeni Hedef (Dolar)"],"satirlar":[["2026","100.000","60.000"],["2027","200.000","100.000"],["2030","500.000","250.000"]]}
+tablo: {"baslik":"Bitcoin Fiyat Tahminlerindeki Değişim","sutunlar":["Yıl","Eski Hedef (Dolar)","Yeni Hedef (Dolar)"],"satirlar":[["2026","100.000","60.000"],["2027","200.000","100.000"],["2030","500.000","250.000"]]}
 why_matters: "Bankanın kuantum teknolojisi risklerini gerekçe göstererek uzun vadeli fiyat tahminlerini düşürmesi, kripto varlıkların gelecekteki güvenlik altyapısına yönelik piyasa endişelerini yansıtması açısından önem taşıyor."
 key_points:
   - "2026 Bitcoin fiyat hedefi 100.000 dolardan 60.000 dolara düşürüldü."

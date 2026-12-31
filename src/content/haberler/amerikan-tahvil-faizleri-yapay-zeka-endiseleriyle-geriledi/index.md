@@ -1,5 +1,5 @@
 ---
-title: "Amerikan tahvil faizleri yapay zeka endişeleriyle geriledi"
+title: "Amerikan Tahvil Faizleri Yapay Zeka Endişeleriyle Geriledi"
 description: "Yapay zeka kaygıları hisse senetlerini etkilerken 10 yıllık Amerikan Hazine tahvili faizi yüzde 5 seviyesinin altına indi. 23 Ekim 2026 tarihinde yayımlanan verilere göre faizler, yatırımcıların güvenli liman arayışıyla geriledi."
 date: 2026-10-23T13:13:58.000Z
 category: "piyasalar"

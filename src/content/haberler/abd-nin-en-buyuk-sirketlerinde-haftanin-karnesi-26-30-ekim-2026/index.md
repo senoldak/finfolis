@@ -1,5 +1,5 @@
 ---
-title: "ABD'nin en büyük şirketlerinde haftanın karnesi · 26–30 Ekim 2026"
+title: "ABD'nin En Büyük Şirketlerinde Haftanın Karnesi · 26–30 Ekim 2026"
 description: "Geçen hafta ABD'nin en büyük şirketlerinden 16 kalemden 8 tanesi yükseldi; en çok Eli Lilly (+%11,3) kazandırdı, en çok Alphabet (−%12,6) kaybettirdi."
 date: 2026-10-31T21:41:15.578Z
 category: "borsa"

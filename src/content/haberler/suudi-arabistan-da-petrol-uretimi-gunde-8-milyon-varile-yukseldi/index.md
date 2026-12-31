@@ -1,5 +1,5 @@
 ---
-title: "Suudi Arabistan'da petrol üretimi günde 8 milyon varile yükseldi"
+title: "Suudi Arabistan'da Petrol Üretimi Günde 8 Milyon Varile Yükseldi"
 description: "Suudi Arabistan'ın ham petrol üretimi eylül ayında günlük 8 milyon varile çıktı. Ülkenin imalat sanayi satın alma yöneticileri endeksi ise şubat ayından bu yana en yüksek seviyesine ulaştı."
 date: 2026-10-27T11:00:23.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Elon Musk ve SpaceX çocukların tasarruf hesapları için hisse taahhüdünü artırdı"
+title: "Elon Musk ve SpaceX Çocukların Tasarruf Hesapları İçin Hisse Taahhüdünü Artırdı"
 description: "Elon Musk ve SpaceX, Amerikan çocukların Trump Hesapları için çocuk başına ikişer hisse bağışlayacağını açıkladı. Yaklaşık 18 milyar dolar değerindeki toplam bağış, ekim ayındaki taahhüdün iki katına çıkarılması anlamına geliyor."
 date: 2026-11-26T18:22:34.000Z
 category: "ekonomi"

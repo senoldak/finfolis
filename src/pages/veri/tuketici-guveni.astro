@@ -22,7 +22,7 @@ const gruplar = [{ id: 'hepsi', ad: 'Hepsi', seriler: ALANLAR.map((a, i) => ({ i
 const tablo = satirlar.slice(-24).reverse();
 const endeks = (n: number) => sayiYaz(n, 1);
 
-const baslik = 'Tüketici güveni';
+const baslik = 'Tüketici Güveni';
 const description = son
   ? `TÜİK verisine göre tüketici güven endeksi ${ayAdi(son)} itibarıyla ${endeks(son.endeks)}. Endeks 100’ün altındaysa tüketici güveni kötümser, üstündeyse iyimserdir. Alt endekslerle aylık seri.`
   : 'Tüketici güven endeksi ve alt endeksleri: TÜİK verisi, aylık.';
@@ -57,7 +57,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Tüketici güveni: ${son ? ayAdi(son) : 'TÜİK verisi'}`} description={description} noindex={!son}>
+<Base title={`Tüketici Güveni: ${son ? ayAdi(son) : 'TÜİK verisi'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -95,7 +95,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Tüketici güveni ve alt endeksler"
+            baslik="Tüketici Güveni ve Alt Endeksler"
             ipucu="Endeks, aylık · Serileri açıp kapatmak için adlarına dokunun"
             kaynak="Kaynak: TÜİK tüketici eğilim anketi (TCMB EVDS)."
             siklik="ay"
@@ -108,7 +108,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 24 ay</h2>
+              <h2 class="bolum-baslik">Son 24 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -136,7 +136,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Tüketici güven endeksini TÜİK, TCMB ile birlikte yaptığı aylık tüketici eğilim anketinden hesaplar. Ankette
                 hanelere maddi durumları, genel ekonomi, harcama ve tasarruf eğilimleri sorulur.

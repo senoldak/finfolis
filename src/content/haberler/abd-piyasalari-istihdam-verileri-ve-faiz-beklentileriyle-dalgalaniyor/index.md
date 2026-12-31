@@ -1,5 +1,5 @@
 ---
-title: "ABD piyasaları istihdam verileri ve faiz beklentileriyle dalgalanıyor"
+title: "ABD Piyasaları İstihdam Verileri ve Faiz Beklentileriyle Dalgalanıyor"
 description: "ABD hisse senedi piyasalarında yapay zekâ bağlantılı hisselerdeki oynaklık sürerken, yatırımcılar 4 Aralık'ta açıklanacak istihdam raporuna odaklandı. S&P 500 endeksi 6 Ekim 2026 tarihindeki zirvesinden bu yana yüzde 7 geriledi."
 date: 2026-11-28T03:47:47.000Z
 category: "piyasalar"

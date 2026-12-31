@@ -1,5 +1,5 @@
 ---
-title: "Stellantis lüks markası Maserati için yeni bir strateji açıklayacak"
+title: "Stellantis Lüks Markası Maserati İçin Yeni Bir Strateji Açıklayacak"
 description: "2017 yılında 51.500 adetle zirve yapan Maserati satışları, 2025 yılında 8.000 adedin altına geriledi. Şirket, 112 yıllık markanın geleceğini belirleyecek yeni planını 10 Aralık 2026'da duyuracak."
 date: 2026-12-08T07:12:12.000Z
 category: "ekonomi"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "10 Aralık 2026"
   olay: "Maserati için yeni strateji planının açıklanması"
-tablo: {"baslik":"Maserati satışlarındaki değişim","sutunlar":["Dönem","Satış Adedi"],"satirlar":[["2017 (Zirve)","51.500"],["2025","8.000'in altı"]]}
-grafik: {"baslik":"Maserati yıllık satış adetleri","simge":"sepet","birimEtiket":"adet","birim":5000,"satirlar":[{"etiket":"2017 Zirvesi","metin":"51.500","deger":51500},{"etiket":"2025 Sonuçları","metin":"8.000","deger":8000}]}
+tablo: {"baslik":"Maserati Satışlarındaki Değişim","sutunlar":["Dönem","Satış Adedi"],"satirlar":[["2017 (Zirve)","51.500"],["2025","8.000'in altı"]]}
+grafik: {"baslik":"Maserati Yıllık Satış Adetleri","simge":"sepet","birimEtiket":"adet","birim":5000,"satirlar":[{"etiket":"2017 Zirvesi","metin":"51.500","deger":51500},{"etiket":"2025 Sonuçları","metin":"8.000","deger":8000}]}
 why_matters: "Maserati'nin yaşadığı satış kaybı ve Stellantis'in bu markayı yeniden yapılandırma çabası, lüks otomobil sektöründeki elektrikli araç ve yazılım dönüşümünün köklü markaları nasıl etkilediğini gösteriyor."
 key_points:
   - "Maserati satışları 2017'deki 51.500 seviyesinden 2025'te 8.000'in altına geriledi."

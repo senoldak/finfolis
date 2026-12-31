@@ -1,5 +1,5 @@
 ---
-title: "Platin piyasası 2027 yılında yeniden açığa dönebilir"
+title: "Platin Piyasası 2027 Yılında Yeniden Açığa Dönebilir"
 description: "Dünya Platin Yatırım Konseyi, bu yıl fazla veren platin piyasasının 2027 yılında 270.000 ons açık vereceğini öngörüyor. Kurum, toplam talebin 2027 yılında yüzde 12 artışla 7,70 milyon ons seviyesine çıkmasını bekliyor."
 date: 2026-12-16T15:40:15.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 12"
   - etiket: "2027 Toplam Arz"
     deger: "7,42 milyon ons"
-tablo: {"baslik":"2027 yılı Platin piyasası projeksiyonları","sutunlar":["Kalem","Miktar"],"satirlar":[["Toplam Arz","7,42 moz"],["Toplam Talep","7,70 moz"],["Piyasa Açığı","270.000 ons"]]}
+tablo: {"baslik":"2027 Yılı Platin Piyasası Projeksiyonları","sutunlar":["Kalem","Miktar"],"satirlar":[["Toplam Arz","7,42 moz"],["Toplam Talep","7,70 moz"],["Piyasa Açığı","270.000 ons"]]}
 why_matters: "Platinin endüstriyel ve yapay zekâ uygulamalarındaki kullanımı, arz-talep dengesini piyasa analistleri için takip edilen bir gösterge haline getiriyor."
 key_points:
   - "Platin piyasasının 2027 yılında 270.000 ons açık vermesi öngörülüyor."

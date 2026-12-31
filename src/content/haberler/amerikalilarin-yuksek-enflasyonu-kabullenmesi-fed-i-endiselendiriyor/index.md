@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların yüksek enflasyonu kabullenmesi Fed'i endişelendiriyor"
+title: "Amerikalıların Yüksek Enflasyonu Kabullenmesi Fed'i Endişelendiriyor"
 description: "Amerika Birleşik Devletleri'nde enflasyonun uzun süredir yüksek seyretmesi tüketicilerin davranışlarını değiştiriyor. Eylül ayında tüketici fiyat endeksi yıllık bazda yüzde 3,7 arttı."
 date: 2026-10-14T17:20:23.000Z
 category: "piyasalar"

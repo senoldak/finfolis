@@ -1,5 +1,5 @@
 ---
-title: "ABD'de yeni konut satışları Kasım ayında 562 bine geriledi"
+title: "ABD'de Yeni Konut Satışları Kasım Ayında 562 Bine Geriledi"
 description: "ABD'de Kasım 2026 döneminde yeni konut satışları 562 bin seviyesinde gerçekleşti. Piyasa beklentisi satışların 650 bin düzeyinde olması yönündeydi."
 date: 2026-12-23T15:00:18.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "632 bin"
   - etiket: "Satış değişimi"
     deger: "yüzde -11,1"
-tablo: {"baslik":"Kasım 2026 Konut satış verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Gerçekleşen satış","562 bin"],["Piyasa beklentisi","650 bin"],["Önceki ay (revize)","632 bin"]]}
+tablo: {"baslik":"Kasım 2026 Konut Satış Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Gerçekleşen satış","562 bin"],["Piyasa beklentisi","650 bin"],["Önceki ay (revize)","632 bin"]]}
 why_matters: "Yeni konut satışları toplam piyasanın küçük bir kısmını oluştursa da inşaat, istihdam ve tüketim harcamalarını doğrudan tetiklediği için gayrisafi yurtiçi hasıla ve ekonomik büyüme açısından kritik bir öncü göstergedir."
 cover: kapak.png
 coverAlt: "Kasım satışları 562 bin"

@@ -1,5 +1,5 @@
 ---
-title: "Muhafazakar Parti şirket hisselerindeki damga vergisini kaldırmayı vaat ediyor"
+title: "Muhafazakar Parti Şirket Hisselerindeki Damga Vergisini Kaldırmayı Vaat Ediyor"
 description: "Birleşik Krallık'ta Muhafazakar Parti, borsa yatırımlarını teşvik etmek amacıyla çoğu şirketin hisse alımındaki damga vergisini kaldırmayı önerdi. Ülkede geçen yıl borsa işlemlerindeki yüzde 0,5 damga vergisinden Hazineye 4,5 milyar sterlin gelir sağlanmıştı."
 date: 2026-12-08T12:40:14.000Z
 category: "ekonomi"

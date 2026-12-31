@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore'nin ihracat artışı merkez bankası kararı öncesinde sürüyor"
+title: "Güney Kore'nin İhracat Artışı Merkez Bankası Kararı Öncesinde Sürüyor"
 description: "Güney Kore'nin ihracatı ekim ayının ilk yirmi gününde yapay zeka talebinin etkisiyle güçlü kalmaya devam etti ve ticaret fazlası 14,5 milyar dolar oldu."
 date: 2026-10-21T01:30:00.000Z
 category: "ekonomi"

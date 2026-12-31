@@ -1,5 +1,5 @@
 ---
-title: "Anthropic yapay zekâ eğitim sürecinde ertelemeye gidiyor"
+title: "Anthropic Yapay Zekâ Eğitim Sürecinde Ertelemeye Gidiyor"
 description: "Anthropic, bir sonraki büyük yapay zekâ ön eğitim sürecini Kasım ayından Ocak 2027'ye erteledi. Şirket ayrıca yeni geliştirilen modellerin kullanımında 14 günlük bir bekleme süresi uygulamayı planlıyor."
 date: 2026-12-01T13:50:45.000Z
 category: "borsa"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Ön eğitim sürecinin en erken başlama tarihi"
-tablo: {"baslik":"Anthropic'in planlanan bekleme süreleri","sutunlar":["Uygulama","Süre"],"satirlar":[["Ön eğitim ertelemesi","En az 6 hafta"],["Yeni model bekleme süresi","14 gün"],["Yasal öneri süresi","60-90 gün"]]}
+tablo: {"baslik":"Anthropic'in Planlanan Bekleme Süreleri","sutunlar":["Uygulama","Süre"],"satirlar":[["Ön eğitim ertelemesi","En az 6 hafta"],["Yeni model bekleme süresi","14 gün"],["Yasal öneri süresi","60-90 gün"]]}
 why_matters: "Şirketin aldığı bu kararlar, yapay zekâ modellerinin geliştirilme süreçlerinde güvenlik ve denetim odaklı yeni uygulamaların hayata geçirilmesini amaçlıyor."
 key_points:
   - "Anthropic, bir sonraki yapay zekâ ön eğitim sürecini en az altı hafta erteledi."

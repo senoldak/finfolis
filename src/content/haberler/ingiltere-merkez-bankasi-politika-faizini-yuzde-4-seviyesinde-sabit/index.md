@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası politika faizini yüzde 4 seviyesinde sabit tuttu"
+title: "İngiltere Merkez Bankası Politika Faizini Yüzde 4 Seviyesinde Sabit Tuttu"
 description: "İngiltere Merkez Bankası Para Politikası Kurulu, 16 Aralık 2026 tarihli toplantısında faiz oranını değiştirmedi. Kurul üyeleri kararı 5'e karşı 4 oyla aldı."
 date: 2026-12-17T12:00:00.000Z
 category: "ekonomi"
@@ -21,7 +21,7 @@ rakamlar:
 sirada:
   tarih: "4 Şubat 2027"
   olay: "Bir sonraki Para Politikası Kurulu toplantısı"
-tablo: {"baslik":"Kasım 2026 enflasyon verileri","sutunlar":["Gösterge","Oran"],"satirlar":[["Tüketici enflasyonu (TÜFE)","yüzde 3,6"],["Hizmet enflasyonu","yüzde 3,7"]]}
+tablo: {"baslik":"Kasım 2026 Enflasyon Verileri","sutunlar":["Gösterge","Oran"],"satirlar":[["Tüketici enflasyonu (TÜFE)","yüzde 3,6"],["Hizmet enflasyonu","yüzde 3,7"]]}
 why_matters: "Bu karar, İngiltere'deki borçlanma maliyetlerinin yönü ve merkez bankasının enflasyonu yüzde 2 hedefine çekme stratejisi açısından piyasalar için kritik bir gösterge niteliği taşıyor."
 key_points:
   - "Politika faizi yüzde 4 seviyesinde sabit tutuldu"
@@ -34,7 +34,7 @@ coverSitede: false
 
 İngiltere Merkez Bankası (BoE) Para Politikası Kurulu, 16 Aralık 2026 tarihinde sona eren toplantısında politika faizini yüzde 4 seviyesinde sabit tutma kararı aldı. Kurul, kararı 5'e karşı 4 oyla aldı. Karara muhalif kalan dört üye, faiz oranının 0,25 puan artırılarak yüzde 4,25 seviyesine yükseltilmesi yönünde görüş bildirdi.
 
-### Enflasyon ve enerji fiyatları
+### Enflasyon ve Enerji Fiyatları
 Banka verilerine göre, Kasım ayında tüketici fiyat endeksi (TÜFE) enflasyonu yüzde 3,6, hizmet enflasyonu ise yüzde 3,7 olarak kaydedildi. Her iki veri de bir önceki aya göre değişim göstermedi. Kurul, küresel enerji fiyatlarının bir önceki toplantıdan bu yana düştüğünü ancak çatışma öncesi seviyelerin üzerinde kaldığını belirtti. Enerji maliyetlerindeki bu seyre paralel olarak, Ofgem tarafından açıklanan Ocak-Mart dönemi enerji tavan fiyatının yaklaşık yüzde 26 artışla 2.166 sterline yükseleceği belirtildi.
 
 ### Gelecek Beklentileri

@@ -16,7 +16,7 @@ const birYilOnce = son && iss?.satirlar.find((s) => s.yil === son.yil - 1 && s.a
 const tablo = (iss?.satirlar ?? []).slice(-24).reverse();
 const grafikNoktalari = (iss?.satirlar ?? []).map((s) => [ayAnahtari(s), s.oran]);
 const yuzde = (n: number) => `%${sayiYaz(n, 1)}`;
-const baslik = 'İşsizlik oranı';
+const baslik = 'İşsizlik Oranı';
 const description =
   son && iss
     ? `TÜİK verisine göre işsizlik oranı ${ayAdi(son)} itibarıyla ${yuzde(son.oran)} (mevsimsellikten arındırılmış). Son 24 ayın aylık işsizlik oranı.`
@@ -51,7 +51,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`İşsizlik oranı: ${son ? ayAdi(son) : 'TÜİK verisi'}`} description={description} noindex={!son}>
+<Base title={`İşsizlik Oranı: ${son ? ayAdi(son) : 'TÜİK verisi'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -89,7 +89,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="İşsizlik oranı"
+            baslik="İşsizlik Oranı"
             ipucu="Yüzde, aylık, mevsimsellikten arındırılmış"
             kaynak="Kaynak: TÜİK, TCMB EVDS üzerinden."
             siklik="ay"
@@ -102,7 +102,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 24 ay</h2>
+              <h2 class="bolum-baslik">Son 24 Ay</h2>
               <table class="cizelge veri-tablo">
                 <thead>
                   <tr>
@@ -122,7 +122,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 İşsizlik oranı, iş arayan ama çalışmayan kişilerin işgücüne oranıdır. İşgücü, çalışanlarla iş arayanların
                 toplamıdır; iş aramayan kişiler (öğrenciler, emekliler, ev işleriyle uğraşanlar gibi) bu hesaba girmez.

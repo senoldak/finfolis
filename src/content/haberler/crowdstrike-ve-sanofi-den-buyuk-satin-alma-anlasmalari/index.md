@@ -1,5 +1,5 @@
 ---
-title: "CrowdStrike ve Sanofi'den büyük satın alma anlaşmaları"
+title: "CrowdStrike ve Sanofi'den Büyük Satın Alma Anlaşmaları"
 description: "CrowdStrike siber güvenlik şirketi Zscaler'ı 43,9 milyar dolara satın alacağını duyururken, Fransız ilaç devi Sanofi de biyofarma şirketi Insmed'i 41 milyar dolara bünyesine katma kararı aldı."
 date: 2026-11-24T10:45:00.000Z
 category: "borsa"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.FLM+Ty49r9EkF6hP.i7IqDrmkLOEAWkEKyk3rWDtH9W/kM10elKc97B8UfwS86/B+vJIwvW2JjjNPyTjYar4b3K0pCchzLq6FOSJpaMlx2iW0gzN3iUlCjPP/J+uos3YyoUPaUJ6TvfI8sInUNdynaC9Z6dbYi6+k5gVVxBF3jOSFLAICS2fT41ImUc6+ap0ifsFrxy1hh/NGtq0CQwxBpkcgxRWoyVQqwxBmD5X57sEpY+NC3VuWVudqCBqtU9PobyohuJHBMshrqxTpL8wseWOM/w5c6xFuR5Zp69IUXhi9TxLpxHf+pXvMI0TIhitqSigDTy5mlmibkI20+x/pYuBb/z5LqDzJHCv00PkQqkv8uUGm67qZ33vzCw=="
-tablo: {"baslik":"Satın alma anlaşmalarının büyüklüğü","sutunlar":["Şirket","Satın Alınan","Anlaşma Bedeli"],"satirlar":[["CrowdStrike","Zscaler","43,9 milyar dolar"],["Sanofi","Insmed","41 milyar dolar"]]}
+tablo: {"baslik":"Satın Alma Anlaşmalarının Büyüklüğü","sutunlar":["Şirket","Satın Alınan","Anlaşma Bedeli"],"satirlar":[["CrowdStrike","Zscaler","43,9 milyar dolar"],["Sanofi","Insmed","41 milyar dolar"]]}
 why_matters: "Bu büyük ölçekli satın almalar, hem siber güvenlik hem de ilaç sektörlerinde şirketlerin pazar paylarını artırma ve patent kayıpları gibi risklere karşı portföylerini çeşitlendirme stratejilerini yansıtıyor."
 cover: kapak.png
 coverAlt: "Küresel · CrowdStrike ve Sanofi'den büyük satın alma anlaşmaları"

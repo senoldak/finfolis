@@ -142,7 +142,7 @@ const kararSayilari = { artis: 0, sabit: 0, indirim: 0 } as Record<string, numbe
 for (const s of ton.satirlar) if (s.olculur && s.sonraki) kararSayilari[s.sonraki]++;
 
 // ---- Sayfa -------------------------------------------------------------------------------------------------------
-const baslik = 'TCMB karnesi';
+const baslik = 'TCMB Karnesi';
 const guncelleme = [(erVerisi as { alinma?: string }).alinma, (tonVerisi as { guncelleme?: string }).guncelleme, RESMI.enflasyon?.alinma].filter(Boolean).sort().at(-1) as string | undefined;
 const description = `TCMB tahminleri ne kadar tuttu? Enflasyon Raporu tahminleri ve ara hedefleri, Piyasa Katılımcıları Anketi’ndeki 12 ay sonrası beklenti ve PPK metin tonu, sonradan gerçekleşenle yan yana.`;
 const yol = [
@@ -172,7 +172,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`${baslik}: TCMB tahminleri ne kadar tuttu?`} description={description} noindex={!raporlar.length && !esler.length}>
+<Base title={`${baslik}: TCMB Tahminleri Ne Kadar Tuttu?`} description={description} noindex={!raporlar.length && !esler.length}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa karne">
     <Breadcrumb yol={yol} />
@@ -196,7 +196,7 @@ const jsonLd = sayfaSemasi({
 
     <!-- 1) Enflasyon Raporu ------------------------------------------------------------------------------------ -->
     <section class="bolum" id="er">
-      <h2 class="bolum-baslik">1. Enflasyon Raporu: tahminler, ara hedefler ve gerçekleşen</h2>
+      <h2 class="bolum-baslik">1. Enflasyon Raporu: Tahminler, Ara Hedefler ve Gerçekleşen</h2>
       {
         raporlar.length ? (
           <>
@@ -335,7 +335,7 @@ const jsonLd = sayfaSemasi({
 
     <!-- 2) Piyasa Katılımcıları Anketi -------------------------------------------------------------------------- -->
     <section class="bolum" id="pka">
-      <h2 class="bolum-baslik">2. Piyasa Katılımcıları Anketi: 12 ay sonrası beklenti ve gerçekleşen</h2>
+      <h2 class="bolum-baslik">2. Piyasa Katılımcıları Anketi: 12 Ay Sonrası Beklenti ve Gerçekleşen</h2>
       {
         esler.length ? (
           <>
@@ -346,7 +346,7 @@ const jsonLd = sayfaSemasi({
             </p>
 
             <ZamanGrafik
-              baslik="12 ay önce beklenen ve gerçekleşen yıllık enflasyon"
+              baslik="12 Ay Önce Beklenen ve Gerçekleşen Yıllık Enflasyon"
               ipucu="Yüzde, yıllık TÜFE; beklenti 12 ay ileri kaydırılmış"
               kaynak="Kaynak: TCMB Piyasa Katılımcıları Anketi, TÜİK yıllık TÜFE."
               siklik="ay"
@@ -394,7 +394,7 @@ const jsonLd = sayfaSemasi({
               )}
             </dl>
 
-            <h3 class="karne-alt-baslik">Anketin yapıldığı yıla göre</h3>
+            <h3 class="karne-alt-baslik">Anketin Yapıldığı Yıla Göre</h3>
             <div class="tablo-kaydir">
               <table class="cizelge veri-tablo karne-tablo">
                 <thead>
@@ -437,7 +437,7 @@ const jsonLd = sayfaSemasi({
 
     <!-- 3) İletişim karnesi ---------------------------------------------------------------------------------------- -->
     <section class="bolum" id="ton">
-      <h2 class="bolum-baslik">3. İletişim karnesi: PPK metin tonu sonraki kararı ne kadar gösterdi?</h2>
+      <h2 class="bolum-baslik">3. İletişim Karnesi: PPK Metin Tonu Sonraki Kararı Ne Kadar Gösterdi?</h2>
       {
         ton.n > 0 ? (
           <>
@@ -486,7 +486,7 @@ const jsonLd = sayfaSemasi({
               </table>
             </div>
 
-            <h3 class="karne-alt-baslik">Toplantı toplantı</h3>
+            <h3 class="karne-alt-baslik">Toplantı Toplantı</h3>
             <div class="tablo-kaydir">
               <table class="cizelge veri-tablo veri-tablo-genis karne-tablo">
                 <thead>

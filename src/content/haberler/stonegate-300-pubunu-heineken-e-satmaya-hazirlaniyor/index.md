@@ -1,5 +1,5 @@
 ---
-title: "Stonegate 300 pubunu Heineken'e satmaya hazırlanıyor"
+title: "Stonegate 300 Pubunu Heineken'e Satmaya Hazırlanıyor"
 description: "İngiltere'nin en büyük pub işletmecisi Stonegate, en iyi 300 pubunu Hollandalı grup Heineken'e satmak üzere anlaşmaya vardı. Satıştan elde edilecek gelir şirketin borçlarını azaltmak için kullanılacak."
 date: 2026-11-20T16:18:58.000Z
 category: "piyasalar"

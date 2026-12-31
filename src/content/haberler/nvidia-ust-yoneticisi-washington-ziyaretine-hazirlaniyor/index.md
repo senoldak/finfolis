@@ -1,5 +1,5 @@
 ---
-title: "Nvidia üst yöneticisi Washington ziyaretine hazırlanıyor"
+title: "Nvidia Üst Yöneticisi Washington Ziyaretine Hazırlanıyor"
 description: "Nvidia üst yöneticisi Jensen Huang, yapay zekâ sektörü ve şirket için kritik önem taşıyan bir hafta boyunca Washington'da görüşmeler gerçekleştirecek. Yatırımcılar, bu temasları ve Kongre'deki oturumları yakından takip ediyor."
 date: 2026-11-29T18:38:09.000Z
 category: "borsa"

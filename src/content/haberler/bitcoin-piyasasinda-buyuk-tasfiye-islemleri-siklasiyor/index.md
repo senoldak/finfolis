@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin piyasasında büyük tasfiye işlemleri sıklaşıyor"
+title: "Bitcoin Piyasasında Büyük Tasfiye İşlemleri Sıklaşıyor"
 description: "Kripto para piyasasında 500 milyon doları aşan büyük tasfiye işlemleri giderek daha sık görülmeye başlandı. Son dönemde yaşanan sert hareketler, 24 saat içinde 1,3 milyar dolarlık pozisyonun kapanmasına yol açtı."
 date: 2026-11-14T04:16:35.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "13"
   - etiket: "Bitcoin fiyatı"
     deger: "67.600 dolar"
-tablo: {"baslik":"Kripto para birimlerinde günlük değişimler","sutunlar":["Varlık","Fiyat (TL)","Günlük Değişim"],"satirlar":[["Bitcoin","6.312.918","-2,09%"],["Ethereum","178.720","-1,24%"],["BNB","58.121","-2,23%"]]}
-grafik: {"baslik":"Son bir yıldaki büyük tasfiye olayları","simge":"sepet","birimEtiket":"adet","birim":1,"satirlar":[{"etiket":"500 milyon dolar üzeri","metin":"13","deger":13},{"etiket":"1 milyar dolar üzeri","metin":"3","deger":3}]}
+tablo: {"baslik":"Kripto Para Birimlerinde Günlük Değişimler","sutunlar":["Varlık","Fiyat (TL)","Günlük Değişim"],"satirlar":[["Bitcoin","6.312.918","-2,09%"],["Ethereum","178.720","-1,24%"],["BNB","58.121","-2,23%"]]}
+grafik: {"baslik":"Son Bir Yıldaki Büyük Tasfiye Olayları","simge":"sepet","birimEtiket":"adet","birim":1,"satirlar":[{"etiket":"500 milyon dolar üzeri","metin":"13","deger":13},{"etiket":"1 milyar dolar üzeri","metin":"3","deger":3}]}
 why_matters: "Kripto piyasasındaki büyük tasfiye olayları, piyasa oynaklığının arttığını ve yatırımcıların risk algısının değiştiğini gösteriyor."
 key_points:
   - "Son bir yılda 500 milyon doları aşan 13 büyük tasfiye olayı yaşandı."

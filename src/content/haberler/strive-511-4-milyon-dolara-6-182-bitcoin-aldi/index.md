@@ -1,5 +1,5 @@
 ---
-title: "Strive 511,4 milyon dolara 6.182 bitcoin aldı"
+title: "Strive 511,4 Milyon Dolara 6.182 Bitcoin Aldı"
 description: "Strive, 511,4 milyon dolar karşılığında 6.182 bitcoin satın alarak toplam varlıklarını 43.000 biteoin'e çıkardı. Şirket ayrıca daha fazla alım için 1 milyar dolarlık bir program duyurdu."
 date: 2026-10-26T12:24:27.000Z
 category: "kripto"

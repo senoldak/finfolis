@@ -1,5 +1,5 @@
 ---
-title: "Vix endeksi dört ayın en yüksek seviyesine ulaştı"
+title: "Vix Endeksi Dört Ayın En Yüksek Seviyesine Ulaştı"
 description: "Yapay zeka odaklı hisselerdeki düşüş, Cboe Volatilite Endeksi'ni (VIX) 22 seviyesinin üzerine taşıdı. Yatırımcılar endeksin daha da yükselebileceğine dair işlemler gerçekleştiriyor."
 date: 2026-10-16T19:28:10.000Z
 category: "piyasalar"

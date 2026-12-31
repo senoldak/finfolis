@@ -1,5 +1,5 @@
 ---
-title: "Tencent ve Visa Çin'deki ödeme iş birliğini genişletiyor"
+title: "Tencent ve Visa Çin'deki Ödeme İş Birliğini Genişletiyor"
 description: "Tencent ve Visa, Çin'deki düzenleyici onaylarının ardından çapraz sınır ödemeleri, yapay zeka destekli ticaret ve uluslararası para transferlerinde iş birliğini büyütme kararı aldı. Bu adım, Çin'in ödemeler pazarına yönelik ortak hamleleri derinleştiriyor."
 date: 2026-10-29T07:01:50.000Z
 category: "piyasalar"

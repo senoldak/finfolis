@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin borsa yatırım fonlarında çıkışlar sürüyor"
+title: "Bitcoin Borsa Yatırım Fonlarında Çıkışlar Sürüyor"
 description: "ABD'de işlem gören spot Bitcoin borsa yatırım fonlarından (ETF) 12 Kasım 2026 itibarıyla son beş günde yaklaşık 1,44 milyar dolar çıkış gerçekleşti. Yatırımcılar bu dönemde hisse senedi fonlarına yönelmeyi tercih etti."
 date: 2026-11-12T14:24:00.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "2 milyar dolar"
   - etiket: "Bitcoin haftalık değişim"
     deger: "yüzde -8,5"
-grafik: {"baslik":"Spot Bitcoin ETF'lerinde günlük net çıkışlar (12 Kasım 2026)","simge":"banka","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"Salı","metin":"95","deger":95},{"etiket":"Çarşamba","metin":"300","deger":300}]}
+grafik: {"baslik":"Spot Bitcoin ETF'lerinde Günlük Net Çıkışlar (12 Kasım 2026)","simge":"banka","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"Salı","metin":"95","deger":95},{"etiket":"Çarşamba","metin":"300","deger":300}]}
 why_matters: "Bitcoin ETF'lerinden yaşanan bu sermaye çıkışları, yatırımcıların kripto varlıklardan uzaklaşıp hisse senedi gibi geleneksel piyasalara yöneldiğini ve piyasadaki risk iştahının azaldığını gösteriyor."
 key_points:
   - "ABD spot Bitcoin ETF'lerinden son beş günde 1,44 milyar dolar çıkış oldu."

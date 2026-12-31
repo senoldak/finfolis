@@ -1,5 +1,5 @@
 ---
-title: "Çin borsaları öğle saatlerindeki ender açıklamayla 2024 yılından bu yana en büyük kazancını elde etti"
+title: "Çin Borsaları Öğle Saatlerindeki Ender Açıklamayla 2024 Yılından Bu Yana En Büyük Kazancını Elde Etti"
 description: "Çinli yetkililerin destek taahhüdü içeren ender öğle vakti açıklaması piyasalara hareketlilik getirdi. CSI 300 Endeksi yüzde 4,2 artış kaydetti."
 date: 2026-11-28T10:16:41.000Z
 category: "piyasalar"

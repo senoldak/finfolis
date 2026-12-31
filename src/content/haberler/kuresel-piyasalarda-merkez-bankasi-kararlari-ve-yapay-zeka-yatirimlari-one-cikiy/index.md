@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda merkez bankası kararları ve yapay zeka yatırımları öne çıkıyor · 26 Ekim, öğle"
+title: "Küresel Piyasalarda Merkez Bankası Kararları ve Yapay Zeka Yatırımları Öne Çıkıyor · 26 Ekim, Öğle"
 description: "Piyasalar merkez bankalarının faiz kararlarını ve yapay zeka finansman hamlelerini izliyor. Yatırımcılar yoğun bilanço haftasına hazırlanıyor."
 date: 2026-10-26T13:39:49.000Z
 category: "piyasalar"

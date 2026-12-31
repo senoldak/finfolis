@@ -1,5 +1,5 @@
 ---
-title: "Çin'in sanayi teşvikleri küresel harcama yarışını hızlandırıyor"
+title: "Çin'in Sanayi Teşvikleri Küresel Harcama Yarışını Hızlandırıyor"
 description: "Çin, 2019 ile 2024 yılları arasında sanayi sektörünü desteklemek için 5 trilyon dolar harcayarak dünyanın en büyük sanayi politikası harcamasını gerçekleştirdi. Bu durum, ABD ve diğer büyük ekonomilerin kendi destek programlarını artırmasına yol açtı."
 date: 2026-12-08T11:30:08.000Z
 category: "ekonomi"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "5 trilyon dolar"
   - etiket: "ABD'nin harcama katı"
     deger: "5"
-grafik: {"baslik":"Sanayi politikası harcamaları (2019-2024)","simge":"sepet","birimEtiket":"Trilyon Dolar","birim":0.25,"satirlar":[{"etiket":"Çin","metin":"5","deger":5},{"etiket":"ABD","metin":"1","deger":1}]}
+grafik: {"baslik":"Sanayi Politikası Harcamaları (2019-2024)","simge":"sepet","birimEtiket":"Trilyon Dolar","birim":0.25,"satirlar":[{"etiket":"Çin","metin":"5","deger":5},{"etiket":"ABD","metin":"1","deger":1}]}
 why_matters: "Küresel ekonomide sanayi politikalarının devletler tarafından bir rekabet aracı olarak kullanılması, ülkelerin sanayi stratejilerini ve kamu harcama önceliklerini yeniden şekillendiriyor."
 key_points:
   - "Çin 2019-2024 döneminde sanayi için 5 trilyon dolar harcadı."

@@ -1,5 +1,5 @@
 ---
-title: "Singapur'da HSFO fiyatları Ekim ayına göre yüzde 32 geriledi"
+title: "Singapur'da HSFO Fiyatları Ekim Ayına Göre Yüzde 32 Geriledi"
 description: "Singapur'da yüksek kükürtlü yakıt yağı (HSFO) ortalama fiyatı Aralık ayında 573 dolar seviyesine indi. Buna karşın VLSFO ile HSFO arasındaki fiyat farkı geniş seyretmeye devam ediyor."
 date: 2026-12-22T11:00:55.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 32"
   - etiket: "Ocak ayına göre değişim"
     deger: "yüzde 52"
-grafik: {"baslik":"Limanlara göre HSFO aylık ortalama fiyatları (Aralık)","simge":"sepet","birimEtiket":"dolar/ton","birim":50,"satirlar":[{"etiket":"Zhoushan","metin":"615","deger":615},{"etiket":"Singapur","metin":"573","deger":573},{"etiket":"Fujairah","metin":"553","deger":553}]}
+grafik: {"baslik":"Limanlara Göre HSFO Aylık Ortalama Fiyatları (Aralık)","simge":"sepet","birimEtiket":"dolar/ton","birim":50,"satirlar":[{"etiket":"Zhoushan","metin":"615","deger":615},{"etiket":"Singapur","metin":"573","deger":573},{"etiket":"Fujairah","metin":"553","deger":553}]}
 why_matters: "HSFO ve VLSFO arasındaki fiyat farkı (Hi5 spread), gemi işletmecilerinin yakıt maliyetlerini ve scrubber (egzoz gazı temizleme sistemi) kullanım tercihlerini doğrudan etkileyen kritik bir göstergedir."
 key_points:
   - "Singapur'da HSFO fiyatı Aralık ayında 573 dolar/ton seviyesine geriledi"

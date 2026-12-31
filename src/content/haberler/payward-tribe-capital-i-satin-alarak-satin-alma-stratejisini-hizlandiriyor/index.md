@@ -1,5 +1,5 @@
 ---
-title: "Payward, Tribe Capital'ı satın alarak satın alma stratejisini hızlandırıyor"
+title: "Payward, Tribe Capital'ı Satın Alarak Satın Alma Stratejisini Hızlandırıyor"
 description: "Kripto para borsası Kraken'in ana şirketi Payward, yaklaşık 2,7 milyar dolar varlığa sahip risk sermayesi şirketi Tribe Capital'ı satın almak üzere anlaşmaya vardı. Anlaşma 18 Kasım 2026 tarihinde duyuruldu."
 date: 2026-11-23T13:19:57.000Z
 category: "kripto"

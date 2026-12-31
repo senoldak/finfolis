@@ -1,5 +1,5 @@
 ---
-title: "Home Depot hisselerinde seçim sonrası yükseliş"
+title: "Home Depot Hisselerinde Seçim Sonrası Yükseliş"
 description: "Home Depot hisseleri, seçim sonuçlarının ardından konut piyasasına yönelik beklentilerle değer kazandı. Şirket hisseleri çarşamba günü yüzde 6,5 oranında yükseldi."
 date: 2026-11-04T22:13:45.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Krallık'ta şirket iflasları kasım ayında yüzde 10 arttı"
+title: "Birleşik Krallık'ta Şirket İflasları Kasım Ayında Yüzde 10 Arttı"
 description: "İngiltere ve Galler'de kayıtlı şirket iflasları kasımda 1.929'a yükseldi. Bu artış, işletmeler üzerindeki finansal baskının sürdüğünü gösteriyor."
 date: 2026-12-18T11:56:51.000Z
 category: "ekonomi"

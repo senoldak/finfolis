@@ -1,5 +1,5 @@
 ---
-title: "Çekya Merkez Bankası blokzinciri üzerinde ilk tahvil ihracını gerçekleştirdi"
+title: "Çekya Merkez Bankası Blokzinciri Üzerinde İlk Tahvil İhracını Gerçekleştirdi"
 description: "Çekya Merkez Bankası, dağıtık defter teknolojisini kullanarak koruna cinsinden tahvil ihracı yaptı. Banka, test sürecinde işlemlerin neredeyse anlık olarak gerçekleştiğini belirtti."
 date: 2026-11-15T05:34:20.000Z
 category: "kripto"
@@ -22,14 +22,14 @@ coverAlt: "Küresel · Çekya Merkez Bankası blokzinciri üzerinde ilk tahvil i
 coverSitede: false
 ---
 
-### Blokzinciri tabanlı tahvil ihracı
+### Blokzinciri Tabanlı Tahvil İhracı
 
 Çekya Merkez Bankası (CNB), dağıtık defter teknolojisi (DLT) kullanarak blokzinciri üzerinde ilk tahvil ihracını gerçekleştirdi. 10 Kasım 2026 tarihinde duyurulan bu gelişme, bankanın kendi bünyesindeki inovasyon birimi CNB Lab aracılığıyla yürütüldü. Tahviller, Avrupa Birliği'nin DLT Pilot Rejimi kapsamında lisans alan ilk altyapı olan CSD Prague platformunda oluşturuldu.
 
-### Test süreci ve sonuçlar
+### Test Süreci ve Sonuçlar
 
 Ekim ve Kasım 2026 boyunca süren testlerde, tahvilin tüm yaşam döngüsü incelendi. Bu süreçte basit transferler, ödeme karşılığı alım-satım işlemleri, faiz ödemeleri ve repo işlemleri gerçekleştirildi. CNB'ye göre, geleneksel menkul kıymet takas süreçlerinde karşılaşılan bekleme süreleri ve aracı kurumların aksine, bu yeni sistemde işlemler neredeyse anlık olarak sonuçlandı. Testlerde bankanın tek ticari banka karşı tarafı Česká spořitelna oldu. Ayrıca banka, rezerv yönetimi testleri kapsamında DLT üzerinde var olan euro cinsinden bir devlet tahvili de satın aldı.
 
-### Başkan Michl'in hedefleri
+### Başkan Michl'in Hedefleri
 
 CNB Başkanı Aleš Michl, projeyi iki temel hedef doğrultusunda değerlendirdi. İlk hedef, koruna cinsinden varlıkların likiditesini artırmak ve ticaretini kolaylaştırmak; ikinci hedef ise takas işlemlerinin özel araçlar yerine merkez bankası parasıyla yapılması. Her bir tahvilin nominal değeri 10.000 Çek korunası olarak belirlenirken, toplam test hacmi on binlerce koruna seviyesinde gerçekleşti. Banka, bu süreçte sözleşmelerde ve kurallarda gerekli değişikliklerin yapılarak enstrümanların uçtan uca yaşam döngüsünün doğrulandığını ifade etti.

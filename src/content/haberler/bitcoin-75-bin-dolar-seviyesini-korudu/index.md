@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 75 bin dolar seviyesini korudu"
+title: "Bitcoin 75 Bin Dolar Seviyesini Korudu"
 description: "Bitcoin, ABD teknoloji hisselerindeki düşüş ve Güney Kore borsasındaki sert kayıplara rağmen 75.000 doların üzerinde tutundu. Güney Kore yönetimi, piyasadaki dalgalanmayı sakinleştirmek için yeni adımlar atacağını duyurdu."
 date: 2026-11-06T11:16:53.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Kasım 2026"
   olay: "Güney Kore'de aracı kurumlar için marjlı kredilerde teminat oranı zorunluluğunun üç ay süreyle kaldırılması uygulaması başlayacak."
-tablo: {"baslik":"ABD piyasalarındaki günlük değişimler","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["S&P 500","-4,4"],["Nasdaq Composite","-5,5"],["Philadelphia Yarı İletken","-12,2"]]}
+tablo: {"baslik":"ABD Piyasalarındaki Günlük Değişimler","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["S&P 500","-4,4"],["Nasdaq Composite","-5,5"],["Philadelphia Yarı İletken","-12,2"]]}
 why_matters: "ABD teknoloji hisselerindeki düşüşün küresel piyasalara ve kripto varlıklara etkisi, yatırımcıların yapay zeka düzenlemelerine yönelik endişeleriyle birleşerek piyasalarda oynaklığı artırıyor."
 key_points:
   - "Bitcoin 75.000 doların üzerinde tutundu."

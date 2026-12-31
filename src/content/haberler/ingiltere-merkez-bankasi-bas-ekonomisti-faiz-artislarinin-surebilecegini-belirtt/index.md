@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası Baş Ekonomisti faiz artışlarının sürebileceğini belirtti"
+title: "İngiltere Merkez Bankası Baş Ekonomisti Faiz Artışlarının Sürebileceğini Belirtti"
 description: "İngiltere Merkez Bankası Baş Ekonomisti Huw Pill, enflasyonla mücadele için önümüzdeki aylarda faiz artışlarının muhtemel olduğunu söyledi. Banka, faiz oranını bu ay yüzde 3,75'ten yüzde 4'e yükseltmişti."
 date: 2026-11-14T14:42:27.000Z
 category: "ekonomi"

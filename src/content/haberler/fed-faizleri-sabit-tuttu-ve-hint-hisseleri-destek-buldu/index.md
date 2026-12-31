@@ -1,5 +1,5 @@
 ---
-title: "Fed faizleri sabit tuttu ve Hint hisseleri destek buldu"
+title: "Fed Faizleri Sabit Tuttu ve Hint Hisseleri Destek Buldu"
 description: "Amerika Birleşik Devletleri Merkez Bankası'nın faizleri değiştirmeme kararı Hint hisse senetlerine destek sağladı. Karar sonrasında Sensex 762 puan yükseldi."
 date: 2026-10-29T09:07:27.000Z
 category: "piyasalar"

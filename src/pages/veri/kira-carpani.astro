@@ -28,7 +28,7 @@ const ceyrekAdi = (s: { yil: number; ceyrek: number }) => `${s.ceyrek}. çeyrek 
 const yil = (n: number) => `${sayiYaz(n, 1)} yıl`;
 const tl = (n: number) => `${sayiYaz(n, 0)} TL`;
 
-const baslik = 'Kira çarpanı';
+const baslik = 'Kira Çarpanı';
 const description = son
   ? `TCMB verisiyle ${ceyrekAdi(son)} itibarıyla Türkiye’de ortanca m² konut fiyatı ${yil(carpan(son.iller.Türkiye))}lık kiraya eşit; İstanbul’da ${yil(carpan(son.iller.İstanbul))}. İl il m² fiyat, m² kira ve kira çarpanı.`
   : 'Konut fiyatının kaç yıllık kiraya eşit olduğu: TCMB birim fiyat ve birim kira verisinden finfolis hesaplaması.';
@@ -45,7 +45,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Kira çarpanı: ${son ? ceyrekAdi(son) : 'TCMB verisi'}`} description={description} noindex={!son}>
+<Base title={`Kira Çarpanı: ${son ? ceyrekAdi(son) : 'TCMB verisi'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -88,7 +88,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Kira çarpanı"
+            baslik="Kira Çarpanı"
             ipucu="Yıl, üç aylık · m² fiyatın yıllık m² kiraya oranı"
             kaynak="Kaynak: TCMB, değerlemesi yapılan konutların birim fiyatları ve birim kiraları (EVDS). Hesaplama: finfolis."
             siklik="ceyrek"
@@ -101,7 +101,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">İllere göre, {ceyrekAdi(bf.ilTablosu)}</h2>
+              <h2 class="bolum-baslik">İllere Göre, {ceyrekAdi(bf.ilTablosu)}</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -128,7 +128,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar nasıl hesaplanıyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Nasıl Hesaplanıyor?</h2>
               <p>
                 TCMB, konut kredisi başvurularında hazırlanan değerleme raporlarından her il için ortanca m² satış fiyatını
                 ve ortanca m² kirayı üç ayda bir yayımlar. Birim fiyat konut değerinin, birim kira kira değerinin konutun

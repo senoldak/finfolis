@@ -1,5 +1,5 @@
 ---
-title: "OpenAI'ın geliri kasım ayı sonunda 50 milyar dolarda kaldı"
+title: "OpenAI'ın Geliri Kasım Ayı Sonunda 50 Milyar Dolarda Kaldı"
 description: "Yapay zekâ şirketi OpenAI'ın yıllıklandırılmış geliri kasım ayı sonunda 50 milyar dolar seviyesinde gerçekleşti. Bu rakam, şirketin dördüncü çeyreğe ilişkin iç öngörülerinin yaklaşık yüzde 20 altında kaldı."
 date: 2026-12-04T10:51:47.000Z
 category: "ekonomi"

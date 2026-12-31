@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda günün öne çıkan gelişmeleri · 7 Aralık, öğle"
+title: "Küresel Piyasalarda Günün Öne Çıkan Gelişmeleri · 7 Aralık, Öğle"
 description: "Küresel piyasalarda enerji arzına yönelik endişeler ve yapay zekâ yatırımları gündemi belirlerken, tahvil ve para politikası kararları yakından izleniyor. Piyasalar, merkez bankalarının hamleleri ve kurumsal gelişmeler etrafında şekilleniyor."
 date: 2026-12-07T13:30:00.000Z
 category: "piyasalar"

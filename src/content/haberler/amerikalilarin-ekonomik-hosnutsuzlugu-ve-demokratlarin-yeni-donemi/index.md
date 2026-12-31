@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların ekonomik hoşnutsuzluğu ve Demokratların yeni dönemi"
+title: "Amerikalıların Ekonomik Hoşnutsuzluğu ve Demokratların Yeni Dönemi"
 description: "Seçimlerin ardından iktidara gelen Demokratlar, artan yaşam maliyetleri ve ekonomik sorunlar karşısında sınırlı bir etki alanına sahip bulunuyor. Uzmanlar, bütçe açığının gayri safi yurt içi hasılanın yüzde 6 seviyesinde seyrettiğini belirtiyor."
 date: 2026-11-07T11:00:08.000Z
 category: "ekonomi"

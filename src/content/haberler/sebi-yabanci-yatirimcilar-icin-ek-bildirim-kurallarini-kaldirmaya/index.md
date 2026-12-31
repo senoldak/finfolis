@@ -1,5 +1,5 @@
 ---
-title: "SEBI yabancı yatırımcılar için ek bildirim kurallarını kaldırmaya hazırlanıyor"
+title: "SEBI Yabancı Yatırımcılar İçin Ek Bildirim Kurallarını Kaldırmaya Hazırlanıyor"
 description: "Hindistan piyasa düzenleyicisi SEBI, 2023 yılında yürürlüğe giren ek bildirim zorunluluklarını gelecek hafta yapılacak yönetim kurulu toplantısında gündeme alacak. Yabancı yatırımcılar, yüksek uyum maliyetleri nedeniyle bu zorunlulukların kaldırılmasını destekliyor."
 date: 2026-12-14T08:22:40.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "22 Aralık 2026"
   olay: "SEBI yönetim kurulu toplantısı"
-grafik: {"baslik":"Yabancı Yatırımcı hareketleri","simge":"sepet","birimEtiket":"milyar dolar","birim":2.5,"satirlar":[{"etiket":"Ocak 2025 - Ekim 2026 Satış","metin":"50","deger":50},{"etiket":"Kasım - Aralık 2026 Giriş","metin":"19,5","deger":19.5}]}
+grafik: {"baslik":"Yabancı Yatırımcı Hareketleri","simge":"sepet","birimEtiket":"milyar dolar","birim":2.5,"satirlar":[{"etiket":"Ocak 2025 - Ekim 2026 Satış","metin":"50","deger":50},{"etiket":"Kasım - Aralık 2026 Giriş","metin":"19,5","deger":19.5}]}
 why_matters: "Bu düzenleme değişikliği, yabancı yatırımcıların Hindistan piyasalarına erişimini kolaylaştırarak uyum maliyetlerini düşürmeyi ve sermaye akışını desteklemeyi amaçlıyor."
 key_points:
   - "SEBI, 22 Aralık 2026'da ek bildirim kurallarını kaldırmayı görüşecek."
@@ -30,10 +30,10 @@ coverSitede: false
 
 Hindistan'ın piyasa düzenleyicisi SEBI, yabancı yatırımcılara yönelik ek bildirim şartlarını kaldırmaya hazırlanıyor. Konuyla ilgili doğrudan bilgi sahibi iki kaynağa göre, bu karar 22 Aralık 2026 tarihinde yapılması planlanan yönetim kurulu toplantısında onaylanacak. Söz konusu kurallar, 2023 yılında Adani grubuyla bağlantılı fonların incelenmesi sürecinde yürürlüğe girmişti. O dönemde getirilen düzenleme, Hindistan'daki varlıklarının yüzde 50'sinden fazlasını tek bir şirket grubunda tutan yabancı fonların, kendi yatırımcılarını açıklamalarını zorunlu kılıyordu.
 
-### Uyum maliyetlerinde kolaylık hedefi
+### Uyum Maliyetlerinde Kolaylık Hedefi
 
 Düzenleyici kurum, yabancı yatırımcıların uyum süreçlerini kolaylaştırmak amacıyla bu şartları kaldırmayı önerdi. Bu adım, özellikle yüksek değerlemeler ve yapay zekâ alanındaki yatırım fırsatlarının eksikliği nedeniyle yaşanan yoğun portföy çıkışlarının ardından gündeme geldi. Yabancı yatırımcılar Ocak 2025 ile Ekim 2026 döneminde yaklaşık 50 milyar dolarlık Hint hissesi sattı. Bu durum, rupi üzerinde de baskı oluşturmuştu. Ancak Kasım ve Aralık aylarında bu eğilim tersine döndü ve yabancı yatırımlar 1,8 trilyon rupiyi, yani yaklaşık 19,5 milyar doları aştı.
 
-### Denetim ve kısıtlamalar devam edecek
+### Denetim ve Kısıtlamalar Devam Edecek
 
 SEBI, genel bir zorunluluk getirmek yerine, kuralların kötüye kullanıldığı durumlarda cezaları artırmayı hedefliyor. Kaynakların belirttiğine göre, özellikle asgari halka açıklık oranlarını aşmak için yatırım yapılarının suistimal edildiği şüphesi bulunan durumlarda, kurumun soruşturma sonuçlanana kadar yabancı fonların para transferini kısıtlayabileceği ifade ediliyor. Yatırımcı grupları, mevcut kuralların yüksek uyum maliyetleri yarattığını belirterek, bu zorunlulukların kaldırılmasını destekliyor.

@@ -1,5 +1,5 @@
 ---
-title: "Dow Jones son bir yılın en sert günlük yükselişini yaşadı"
+title: "Dow Jones Son Bir Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "Dow Jones, 4 Kasım 2026 günü bir önceki kapanışa göre yüzde 3 yükselerek 53.356,12 puan seviyesinden kapandı."
 date: 2026-11-03T21:00:00.000Z
 category: "borsa"

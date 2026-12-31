@@ -1,5 +1,5 @@
 ---
-title: "Canva'da yeniden yapılanma: 1.271 çalışan etkilenecek"
+title: "Canva'da Yeniden Yapılanma: 1.271 Çalışan Etkilenecek"
 description: "Tasarım platformu Canva, küresel iş gücünün yüzde 22'sini etkileyecek bir yeniden yapılanma sürecine girdiğini duyurdu. Şirket, bu süreçte 1.271 çalışanın işten çıkarılacağını veya görev yerlerinin değiştirileceğini açıkladı."
 date: 2026-11-04T11:25:02.000Z
 category: "ekonomi"

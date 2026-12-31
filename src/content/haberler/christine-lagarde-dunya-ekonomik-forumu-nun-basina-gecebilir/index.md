@@ -1,5 +1,5 @@
 ---
-title: "Christine Lagarde Dünya Ekonomik Forumu'nun başına geçebilir"
+title: "Christine Lagarde Dünya Ekonomik Forumu'nun Başına Geçebilir"
 description: "Avrupa Merkez Bankası Başkanı Christine Lagarde, görevinden ayrılmasının ardından Dünya Ekonomik Forumu'na liderlik etmesi için teklif aldı. Teklifin kabul edilmesi durumunda Lagarde'ın mart ayı sonunda yeni görevine başlaması öngörülüyor."
 date: 2026-12-05T01:32:09.000Z
 category: "ekonomi"

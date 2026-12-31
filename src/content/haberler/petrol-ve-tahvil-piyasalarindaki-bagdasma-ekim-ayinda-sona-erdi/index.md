@@ -1,5 +1,5 @@
 ---
-title: "Petrol ve tahvil piyasalarındaki bağdaşma ekim ayında sona erdi"
+title: "Petrol ve Tahvil Piyasalarındaki Bağdaşma Ekim Ayında Sona Erdi"
 description: "Petrol vadeli işlemleri ile Hazine tahvili getirileri arasındaki yüzde 80'lik korelasyon ekim ayında sona erdi. Yapay zeka hisselerindeki gerileme piyasalarda yeni bir dönemin sinyalini verdi."
 date: 2026-11-01T15:58:24.000Z
 category: "piyasalar"

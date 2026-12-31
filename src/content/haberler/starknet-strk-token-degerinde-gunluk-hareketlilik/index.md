@@ -1,5 +1,5 @@
 ---
-title: "Starknet STRK token değerinde günlük hareketlilik"
+title: "Starknet STRK Token Değerinde Günlük Hareketlilik"
 description: "Starknet ağının yerel varlığı olan STRK token, son 24 saat içinde yüzde 50'ye varan bir yükseliş kaydetti. Bu hareketlilik, ağın geleceğine yönelik stratejik planlar ve türev piyasalardaki artan işlem hacminden kaynaklandı."
 date: 2026-12-03T13:23:44.000Z
 category: "kripto"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "0,02 - 0,03 dolar"
   - etiket: "Şubat 2024 zirve fiyatı"
     deger: "4,41 dolar"
-grafik: {"baslik":"STRK fiyatındaki günlük değişim oranları","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Günlük artış tahmini (alt sınır)","metin":"25","deger":25},{"etiket":"Günlük artış tahmini (üst sınır)","metin":"50","deger":50}]}
+grafik: {"baslik":"STRK Fiyatındaki Günlük Değişim Oranları","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Günlük artış tahmini (alt sınır)","metin":"25","deger":25},{"etiket":"Günlük artış tahmini (üst sınır)","metin":"50","deger":50}]}
 why_matters: "Bu hareketlilik, kripto varlık piyasalarında kaldıraçlı işlemlerin fiyat üzerindeki etkisini ve ağ geliştirme süreçlerinin yatırımcı ilgisini nasıl yönlendirdiğini göstermesi açısından önem taşıyor."
 key_points:
   - "STRK token değeri 3 Aralık 2026'da yüzde 50'ye varan artış gösterdi"

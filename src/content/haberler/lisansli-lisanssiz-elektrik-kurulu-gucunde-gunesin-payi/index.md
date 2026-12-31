@@ -11,7 +11,7 @@ dizi:
   sira: 2
   toplam: 5
 uretim: yazi-isleri
-title: "Lisanssız elektrik kurulu gücünün neredeyse tamamı güneş"
+title: "Lisanssız Elektrik Kurulu Gücünün Neredeyse Tamamı Güneş"
 description: "EPDK'nın Ekim 2026 raporuna göre güneş, lisanssız kurulu gücün neredeyse tamamını, lisanslı kurulu gücün ise küçük bir bölümünü oluşturuyor."
 category: "ekonomi"
 why_matters: "Güneşin elektrik kapasitesindeki yeri, yalnız lisanslı santrallere bakıldığında olduğundan çok daha küçük görünüyor."
@@ -32,13 +32,13 @@ Bir başka ayrım da ölçüyle ilgili: kurulu güç megavatla (MW), üretilen e
 ![Sütun grafik: Güneşin payı lisanssız tarafta neredeyse tam, lisanslı tarafta küçük: Güneşin payı: Lisanssız: %96,85, Lisanslı: %3,29.](./graf-1.svg)
 *Ekim raporuna göre ilgili kurulu güç içindeki oran, yüzde. Kaynak: EPDK.*
 
-## Lisanssız santrallerde güneş dışındaki kaynaklar küçük kalıyor
+## Lisanssız Santrallerde Güneş Dışındaki Kaynaklar Küçük Kalıyor
 
 Ekim 2026 sonunda lisanssız kurulu güçte güneşten geriye kalan küçük bölümü beş kaynak paylaşıyor: doğal gaz, rüzgâr, biyokütle, hidrolik ve linyit. Beşlinin en büyüğü doğal gaz, ama payı yalnız %1,63; rüzgârınkini ise tablodaki megavat değerlerinden %1,00 olarak hesapladık. Biyokütle, hidrolik ve linyitin her biri yüzde birin altında, en küçük kalem olan linyitin payı ise %0,05.
 
 Rüzgârın durumu iki grup arasındaki farkı iyi özetliyor. Lisanslı santrallerde rüzgâr %15,07 ile büyük kaynaklar arasında yer alırken lisanssız tarafta yüzde bir dolayında kalıyor. Yani lisanssız üretim, yenilenebilir kaynakların tümünün değil, neredeyse tek başına güneşin ağır bastığı bir alan.
 
-## Lisanslı tarafta güneş yedinci sırada
+## Lisanslı Tarafta Güneş Yedinci Sırada
 
 Lisans sahibi santrallerde kurulu gücün dağılımı çok daha dengeli. İlk iki sırayı birbirine yakın paylarla doğal gaz (%24,19) ve barajlı hidrolik (%23,48) alıyor; onları rüzgâr, ithal kömür, linyit ve akarsu santralleri izliyor.
 
@@ -51,7 +51,7 @@ Dağılımın biçimi de iki tarafta birbirine benzemiyor. Lisanslı santrallerd
 ![Çubuk grafik: Lisanslı kurulu güçte güneş altı kaynağın gerisinde kalıyor: Lisanslı pay: Doğal gaz: %24,19, Barajlı hidrolik: %23,48, Rüzgâr: %15,07, İthal kömür: %10,30, Linyit: %10,06, Akarsu: %8,26, Güneş: %3,29, Biyokütle: %2,05, Jeotermal: %1,77, Taş kömürü: %0,90, Asfaltit: %0,40, Fuel oil: %0,22.](./graf-2.svg)
 *Kaynakların lisanslı kurulu güç içindeki payı, yüzde. Kaynak: EPDK.*
 
-## Lisanslı güneş bir yılda üçte bir büyüdü
+## Lisanslı Güneş Bir Yılda Üçte Bir Büyüdü
 
 Payı küçük olsa da lisanslı güneş hızlı büyüyor. Ekim 2025'ten Ekim 2026'ya kurulu gücü %33,05 arttı; aynı dönemde lisanslı santrallerin toplamındaki artış %3,00 oldu. Farklı hızlar payı da yukarı taşıdı: güneşin lisanslı kurulu güçteki payı bir yılda 0,74 puan yükseldi. Artış oranı yüksekken puan değişiminin küçük kalması, büyümenin düşük bir düzeyden başlamasından ileri geliyor.
 
@@ -66,7 +66,7 @@ Yıl sonuna göre bakıldığında hız farkının yeni olduğu görülüyor. EP
 
 Hangi tarafın daha hızlı büyüdüğü değişse de toplam içindeki ağırlık değişmedi: Ekim 2026'da bile lisanslı güneş, toplam güneş kurulu gücünün onda birinden biraz fazlasını oluşturuyor; geri kalanı lisanssız santrallerde.
 
-## Toplam içindeki pay 2021'den bu yana yükseliyor
+## Toplam İçindeki Pay 2021'den Bu Yana Yükseliyor
 
 Lisanslı ve lisanssız santraller birleştirildiğinde uzun dönemli tablo daha açık okunuyor. EPDK'nın güncel yıllık serisinden, güneşin toplam kurulu güçteki payını 2021 yılı sonu için %8,55 olarak hesapladık. Pay sonraki her yıl sonunda bir öncekinden yüksek çıktı: 2023 yılı sonunda %13,91'i buldu, 2025 yılı sonunda %20,95'e ulaştı.
 
@@ -77,7 +77,7 @@ Pay dört yılda 12,40 puan arttı ve yönü yıl içinde de değişmedi: Ekim 2
 
 Yükselişte lisanssız santrallerin ağırlığı belirgin. Yıllık rapordaki değerlere göre lisanssız toplam, 2022'den 2025'e her yıl sonunda bir öncekinin üzerine çıktı ve bu sürede lisanslı toplamdan hızlı büyüdü. Güneş özelinde de sonuç aynı: 2025 yılı sonunda toplam güneş kurulu gücünün %90,16'sı lisanssız santrallerdeydi, bütün kaynaklar birlikte alındığında ise lisanssız santrallerin toplam kurulu güçteki payı %19,51'di.
 
-## Üretimdeki pay kurulu güçteki payın gerisinde
+## Üretimdeki Pay Kurulu Güçteki Payın Gerisinde
 
 Kurulu güçteki pay, tüketicinin kullandığı elektriğin ne kadarının güneşten geldiğini göstermiyor. 2025 yılında güneş santralleri 36.428 GWh elektrik üretti; bu, toplam üretimin %10,27'siydi. Aynı yılın sonunda güneşin kurulu güçteki payı ise %20,95'ti; kurulu güçte beşte biri aşan kaynak, üretimde onda bir dolayında kalıyor.
 
@@ -86,7 +86,7 @@ Farkın bir bölümü ölçümün kendisiyle ilgili olabilir. Kurulu güç yıl 
 ![Tablo: Güneşin üretimdeki payı kurulu güçteki payının gerisinde: Pay: Kurulu güç: %20,95, Üretim: %10,27.](./graf-5.svg)
 *Lisanslı ve lisanssız toplamda güneşin payı, yüzde. Kaynak: EPDK.*
 
-## Muafiyetin sınırlarını yönetmelik çiziyor
+## Muafiyetin Sınırlarını Yönetmelik Çiziyor
 
 Sektör raporu, güneşin lisanssız tarafta neden bu kadar ağır bastığını açıklamıyor; lisanssız üretimi düzenleyen mevzuat ise kimlerin lisans almadan üretim yapabileceğini gösteriyor.
 
@@ -96,7 +96,7 @@ Ağustos 2022'deki değişiklik, tüketim tesisiyle bağlantılı santraller iç
 
 Söz konusu hükümler yenilenebilir kaynakların tümünü kapsayıp güneşi ayrıca öne çıkarmadığı için, mevzuat metni muafiyetin çerçevesini verse de güneşin rüzgâra ya da biyokütleye göre neden bu kadar çok tercih edildiğini tek başına yanıtlamıyor.
 
-## Geçmiş ayların rakamları sonradan değişebiliyor
+## Geçmiş Ayların Rakamları Sonradan Değişebiliyor
 
 EPDK, lisans sahiplerinin bildirimlerini düzeltebildiğini hatırlatıyor ve ekliyor: “Bu sebeple yayımlanan raporlar arasında veri farklılıkları olabilmektedir.” Lisanssız kurulu güçte bu farklar küçük değil.
 
@@ -117,7 +117,7 @@ Lisanssız kurulu güçte güneş dört yıl önce de açık arayla ilk sıraday
 
 Kurulu güç tablolarının yanında, EPDK'nın Ekim 2026 raporu Yenilenebilir Enerji Kaynakları Destekleme Mekanizması (YEKDEM) kapsamındaki elektriğe ne kadar ödendiğini de ele alıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 EPDK'nın Ekim 2026 raporunun basılı 2. sayfasındaki, 3. sayfasındaki ve 6. sayfasındaki tabloları temel aldık: kaynak bazında lisanslı kurulu güç, ekimde devreye giren lisanslı santraller ve kaynak bazında lisanssız kurulu güç. Toplam kurulu güç ile Ekim 2025'in güncel değerleri raporun başındaki özet tablolardan geliyor.
 

@@ -1,5 +1,5 @@
 ---
-title: "Citi, Hindistan borsası için 2027 sonu hedefini açıkladı"
+title: "Citi, Hindistan Borsası İçin 2027 Sonu Hedefini Açıkladı"
 description: "Citi Araştırma, Hindistan'ın gösterge endeksi Nifty 50'nin 2027 yılı sonunda 28.000 puana ulaşabileceğini öngörüyor. Kurum, bu beklentisini güçlü kazanç görünümü ve düşen petrol fiyatlarına dayandırıyor."
 date: 2026-11-09T04:45:45.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "4,1 milyar dolar"
   - etiket: "Yeni fiyat hedefi"
     deger: "28.000"
-grafik: {"baslik":"Nifty 50 endeks hedefi karşılaştırması","simge":"sepet","birimEtiket":"puan","birim":2000,"satirlar":[{"etiket":"Önceki hedef (Eylül 2027)","metin":"26.000","deger":26000},{"etiket":"Yeni hedef (2027 sonu)","metin":"28.000","deger":28000}]}
+grafik: {"baslik":"Nifty 50 Endeks Hedefi Karşılaştırması","simge":"sepet","birimEtiket":"puan","birim":2000,"satirlar":[{"etiket":"Önceki hedef (Eylül 2027)","metin":"26.000","deger":26000},{"etiket":"Yeni hedef (2027 sonu)","metin":"28.000","deger":28000}]}
 why_matters: "Hindistan piyasalarındaki bu beklenti değişimi, küresel yatırımcıların yapay zeka odaklı varlıklardan gelişmekte olan piyasalara doğru sermaye kaydırma eğilimini ve petrol fiyatlarının Hindistan ekonomisi üzerindeki kritik etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Nifty 50 endeksi için 2027 sonu hedefi 28.000 puan olarak belirlendi."

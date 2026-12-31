@@ -1,5 +1,5 @@
 ---
-title: "Borsa İstanbul'da haftanın hisseleri · 21–25 Aralık 2026"
+title: "Borsa İstanbul'da Haftanın Hisseleri · 21–25 Aralık 2026"
 description: "Geçen hafta BIST'in büyük şirketlerinden 16 kalemden 8 tanesi yükseldi; en çok İş Bankası (ISCTR) (+%22,6) kazandırdı, en çok Ford Otosan (FROTO) (−%4,4) kaybettirdi."
 date: 2026-12-26T21:41:04.440Z
 category: "borsa"

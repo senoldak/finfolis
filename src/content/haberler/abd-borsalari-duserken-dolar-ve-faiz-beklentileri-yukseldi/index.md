@@ -1,5 +1,5 @@
 ---
-title: "ABD borsaları düşerken dolar ve faiz beklentileri yükseldi"
+title: "ABD Borsaları Düşerken Dolar ve Faiz Beklentileri Yükseldi"
 description: "ABD'de açıklanan tüketici fiyat verileri ve Fed'in faiz artış sinyalleri piyasalarda etkili oldu. Kasım ayında yıllık enflasyon yüzde 3,7 seviyesinde gerçekleşti."
 date: 2026-12-10T13:08:05.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 4,794"
   - etiket: "Ocak Ayı Faiz Artış İhtimali"
     deger: "yüzde 78,1"
-tablo: {"baslik":"ABD hisse senedi endekslerindeki değişim","sutunlar":["Endeks","Puan Değişimi","Yüzde Değişim"],"satirlar":[["Dow Jones","-1.057,05","-2,07"],["S&P 500","-119,35","-1,64"],["Nasdaq","-368,12","-1,53"]]}
+tablo: {"baslik":"ABD Hisse Senedi Endekslerindeki Değişim","sutunlar":["Endeks","Puan Değişimi","Yüzde Değişim"],"satirlar":[["Dow Jones","-1.057,05","-2,07"],["S&P 500","-119,35","-1,64"],["Nasdaq","-368,12","-1,53"]]}
 why_matters: "Enflasyon verileri ve Fed'in faiz politikasına dair beklentiler, küresel piyasalardaki yatırımcı kararlarını ve varlık fiyatlarını doğrudan etkiliyor."
 key_points:
   - "ABD'de yıllık enflasyon Kasım ayında yüzde 3,7 olarak gerçekleşti"

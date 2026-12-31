@@ -1,5 +1,5 @@
 ---
-title: "Nvidia üst yöneticisi Jensen Huang çiplerin Çin'e kaçırıldığını kabul etti"
+title: "Nvidia Üst Yöneticisi Jensen Huang Çiplerin Çin'e Kaçırıldığını Kabul Etti"
 description: "ABD Senatosu Bankacılık Komitesi'nde ifade veren Nvidia CEO'su Jensen Huang, şirketin gelişmiş çiplerini içeren bilgisayarların Çin'e kaçırıldığını belirtti. Huang, bu durumun karmaşık tedarik zincirlerinden kaynaklandığını savundu."
 date: 2026-12-05T08:34:29.000Z
 category: "ekonomi"

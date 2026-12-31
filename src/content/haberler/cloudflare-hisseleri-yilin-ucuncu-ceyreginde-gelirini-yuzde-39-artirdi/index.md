@@ -1,5 +1,5 @@
 ---
-title: "Cloudflare hisseleri yılın üçüncü çeyreğinde gelirini yüzde 39 artırdı"
+title: "Cloudflare Hisseleri Yılın Üçüncü Çeyreğinde Gelirini Yüzde 39 Artırdı"
 description: "Bulut altyapı şirketi Cloudflare'in üçüncü çeyrek geliri 782,5 milyon dolara ulaştı. Şirketin hisseleri mesai saatleri sonrasında yüzde 17'den fazla değer kazandı."
 date: 2026-11-05T21:23:41.000Z
 category: "borsa"

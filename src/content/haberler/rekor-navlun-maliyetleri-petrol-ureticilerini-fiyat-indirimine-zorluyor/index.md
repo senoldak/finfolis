@@ -1,5 +1,5 @@
 ---
-title: "Rekor navlun maliyetleri petrol üreticilerini fiyat indirimine zorluyor"
+title: "Rekor Navlun Maliyetleri Petrol Üreticilerini Fiyat İndirimine Zorluyor"
 description: "Yükselen nakliye ücretleri petrol üreticilerini indirim yapmaya ve Çin'deki teslimat fiyatlarını varil başına 140 dolara taşımaya yöneltiyor."
 date: 2026-10-18T23:00:00.000Z
 category: "piyasalar"

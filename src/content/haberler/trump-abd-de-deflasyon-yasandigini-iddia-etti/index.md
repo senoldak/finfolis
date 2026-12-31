@@ -1,5 +1,5 @@
 ---
-title: "Trump, ABD'de deflasyon yaşandığını iddia etti"
+title: "Trump, ABD'de Deflasyon Yaşandığını İddia Etti"
 description: "Başkan Donald Trump, Amerika Birleşik Devletleri'nde deflasyon yaşandığını öne sürerek ABD Merkez Bankası'nı (Fed) harekete geçmeye çağırdı. Bu açıklama, Ekim 2026'da tüketici fiyatlarının yüzde 0,4 arttığını gösteren verilerle çelişiyor."
 date: 2026-12-06T15:27:56.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "28 Ocak 2027"
   olay: "Fed toplantısı"
-tablo: {"baslik":"Ocak 2027 Fed faiz kararı piyasa beklentileri","sutunlar":["Senaryo","Piyasa Olasılığı"],"satirlar":[["Senaryo 1","yüzde 0,9"],["Senaryo 2","yüzde 1,7"],["Senaryo 3","yüzde 43,5"],["25 baz puan artış","yüzde 53,5"],["Senaryo 5","yüzde 1,4"]]}
+tablo: {"baslik":"Ocak 2027 Fed Faiz Kararı Piyasa Beklentileri","sutunlar":["Senaryo","Piyasa Olasılığı"],"satirlar":[["Senaryo 1","yüzde 0,9"],["Senaryo 2","yüzde 1,7"],["Senaryo 3","yüzde 43,5"],["25 baz puan artış","yüzde 53,5"],["Senaryo 5","yüzde 1,4"]]}
 why_matters: "Trump'ın deflasyon iddiası ile resmi enflasyon verileri arasındaki uyumsuzluk, piyasaların Fed'in gelecekteki faiz politikasına dair beklentilerini şekillendiren kritik bir belirsizlik yaratıyor."
 key_points:
   - "Ekim 2026 TÜFE verisi yüzde 0,4 artış gösterdi."

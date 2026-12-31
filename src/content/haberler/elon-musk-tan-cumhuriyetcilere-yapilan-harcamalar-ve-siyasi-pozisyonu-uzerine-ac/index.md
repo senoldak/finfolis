@@ -1,5 +1,5 @@
 ---
-title: "Elon Musk'tan cumhuriyetçilere yapılan harcamalar ve siyasi pozisyonu üzerine açıklamalar"
+title: "Elon Musk'tan Cumhuriyetçilere Yapılan Harcamalar ve Siyasi Pozisyonu Üzerine Açıklamalar"
 description: "Elon Musk, katıldığı bir zirvede Cumhuriyetçi partinin politikalarına körü körüne bağlı olmadığını belirterek siyasi harcamalarından pişmanlık duyduğunu ifade etti. Dünyanın en zengin insanı, seçim harcamalarının başarısız olduğunu kaydetti."
 date: 2026-11-19T01:07:51.000Z
 category: "ekonomi"

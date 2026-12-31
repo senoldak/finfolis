@@ -1,5 +1,5 @@
 ---
-title: "Teksas'taki veri merkezi projeleri için denetim sonuçları açıklandı"
+title: "Teksas'taki Veri Merkezi Projeleri İçin Denetim Sonuçları Açıklandı"
 description: "Teksas'ta elektrik şebekesine bağlanmayı bekleyen 362 büyük veri merkezi projesinden 344'ü denetimden geçti. Yapılan araştırmalar, önerilen sahaların üçte ikisinin henüz bir müşterisi olmadığını gösteriyor."
 date: 2026-12-11T17:41:46.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "ERCOT, Kamu Hizmetleri Komisyonu'na yeni çalışma takvimi sunacak"
-tablo: {"baslik":"Veri merkezi projelerinin denetim sonuçları","sutunlar":["Kategori","Sayı"],"satirlar":[["İncelenen toplam proje","362"],["Onaylanan proje","344"],["Elenen proje","18"]]}
+tablo: {"baslik":"Veri Merkezi Projelerinin Denetim Sonuçları","sutunlar":["Kategori","Sayı"],"satirlar":[["İncelenen toplam proje","362"],["Onaylanan proje","344"],["Elenen proje","18"]]}
 why_matters: "Veri merkezlerinin elektrik şebekesine yönelik yoğun talebi ve müşteri garantisi olmadan yapılan yatırımlar, Teksas'ta enerji arzı ve siyasi düzenlemeler açısından tartışılıyor."
 key_points:
   - "Teksas'ta denetlenen 362 veri merkezi projesinden 344'ü onay aldı."

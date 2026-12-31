@@ -1,5 +1,5 @@
 ---
-title: "Tayland'da bağımsız elektrik üreticileri için yeni düzenleme"
+title: "Tayland'da Bağımsız Elektrik Üreticileri İçin Yeni Düzenleme"
 description: "Tayland, yenilenebilir enerji kullanımını artırmak amacıyla bağımsız elektrik tedarikçileri için ticaret kurallarını esnetiyor. 9 Aralık 2026 tarihinde duyurulan yeni politika, sıvılaştırılmış doğal gaz ithalatına bağımlılığı azaltmayı hedefliyor."
 date: 2026-12-08T21:54:00.000Z
 category: "ekonomi"

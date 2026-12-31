@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hisseleri yapay zekâ balonu endişeleriyle geriledi"
+title: "Nvidia Hisseleri Yapay Zekâ Balonu Endişeleriyle Geriledi"
 description: "Yapay zekâ altyapısına yönelik yatırımların getiri sağlayıp sağlamayacağına dair soru işaretleri piyasalarda düşüşe neden oldu. Nasdaq endeksi ekim ayındaki zirvesinden gerilerken Nvidia hisseleri de değer kaybetti."
 date: 2026-11-21T14:01:06.000Z
 category: "borsa"

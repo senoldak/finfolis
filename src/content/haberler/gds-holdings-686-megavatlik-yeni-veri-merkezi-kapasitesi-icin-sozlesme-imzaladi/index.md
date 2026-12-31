@@ -1,5 +1,5 @@
 ---
-title: "GDS Holdings 686 megavatlık yeni veri merkezi kapasitesi için sözleşme imzaladı"
+title: "GDS Holdings 686 Megavatlık Yeni Veri Merkezi Kapasitesi İçin Sözleşme İmzaladı"
 description: "Çinli veri merkezi işletmecisi GDS Holdings, yapay zekâ altyapısına yönelik artan taleple birlikte yılın ilk dokuz ayında 686 megavatlık yeni kapasite için sözleşme imzaladı. Şirket, 2026 yılının tamamında yaklaşık bir gigavatlık yeni sözleşme hacmine ulaşmayı öngörüyor."
 date: 2026-11-27T12:43:06.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2026 yıl sonu"
   olay: "Toplam birikmiş iş hacminin 1,15 gigavata ulaşması bekleniyor"
-tablo: {"baslik":"GDS Holdings üçüncü çeyrek finansal sonuçları","sutunlar":["Gösterge","Değer"],"satirlar":[["Gelir","3.180,1 milyon Çin yuanı"],["Düzeltilmiş FAVÖK","1.380,2 milyon Çin yuanı"],["Doluluk Oranı","Yüzde 81,2"]]}
+tablo: {"baslik":"GDS Holdings Üçüncü Çeyrek Finansal Sonuçları","sutunlar":["Gösterge","Değer"],"satirlar":[["Gelir","3.180,1 milyon Çin yuanı"],["Düzeltilmiş FAVÖK","1.380,2 milyon Çin yuanı"],["Doluluk Oranı","Yüzde 81,2"]]}
 why_matters: "Veri merkezi sözleşmeleri, yapay zekâ altyapısına olan talebi ve şirketlerin gelecekteki inşaat planlarını görmeyi sağlayan bir göstergedir."
 key_points:
   - "GDS, yılın ilk dokuz ayında 686 megavatlık yeni kapasite sözleşmesi imzaladı."

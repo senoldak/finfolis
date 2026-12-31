@@ -1,5 +1,5 @@
 ---
-title: "Çinli şirketler Brezilya madencilik yatırımlarını çeşitlendiriyor"
+title: "Çinli Şirketler Brezilya Madencilik Yatırımlarını Çeşitlendiriyor"
 description: "Çinli firmaların Brezilya'daki madencilik yatırımları geçen yıl 1,76 milyar dolara ulaşarak bir önceki yıla göre üç katından fazla artış gösterdi. Yatırımlar artık demir cevherinin ötesine geçerek elektrikli araç ve batarya teknolojilerinde kullanılan minerallere yöneliyor."
 date: 2026-12-23T22:00:29.000Z
 category: "piyasalar"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.EKFfmM7Pprx+lQNm.FZYxjlPX0xPIK8ZogRNd7Z8RiVlsqSmJeN6s/HLnpdi/V6ObS++fbh3CfYKh7jnT66QR0/7N4sdDX8ijXJSPvUX//REY9+CHfjSIW6DQif309EyEqee/1+O6ux9gxwDQeJOIIHx7r7l9FmeQySIz83Kl6mFlHMK8K/xmtWZSZQDzryc+AhPiQUkd/5onxrP4TIvCP5JIsDoxG0fBLUX4JeT/h9Td"
-tablo: {"baslik":"Brezilya madencilik sektörü verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Yıllık Çin yatırımı","1,76 milyar dolar"],["Toplam M&A hacmi (Ocak 2025-Ekim 2026)","8,2 milyar dolar"],["Çin'in M&A içindeki payı","yüzde 30"],["Madenciliğin toplam yatırımdaki payı","yüzde 29"]]}
+tablo: {"baslik":"Brezilya Madencilik Sektörü Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Yıllık Çin yatırımı","1,76 milyar dolar"],["Toplam M&A hacmi (Ocak 2025-Ekim 2026)","8,2 milyar dolar"],["Çin'in M&A içindeki payı","yüzde 30"],["Madenciliğin toplam yatırımdaki payı","yüzde 29"]]}
 why_matters: "Çin'in Brezilya'daki maden yatırımlarını çeşitlendirmesi, küresel elektrikli araç ve batarya tedarik zincirlerinin geleceği açısından kritik bir stratejik hamle olarak değerlendiriliyor."
 cover: kapak.png
 coverAlt: "Küresel · Çinli şirketler Brezilya madencilik yatırımlarını çeşitlendiriyor"

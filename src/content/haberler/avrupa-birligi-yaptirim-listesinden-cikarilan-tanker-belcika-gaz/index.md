@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği yaptırım listesinden çıkarılan tanker Belçika'ya gaz taşıdı"
+title: "Avrupa Birliği Yaptırım Listesinden Çıkarılan Tanker Belçika'ya Gaz Taşıdı"
 description: "Melicertes adlı tanker 8 Aralık 2026 tarihinde Zeebrugge terminaline 74.263 ton sıvılaştırılmış doğalgaz ulaştırdı. Bu sevkiyat, Rusya'nın Yamal projesinden bir Avrupa Birliği limanına yapılan 199. teslimat olarak kayıtlara geçti."
 date: 2026-12-10T22:00:51.000Z
 category: "piyasalar"

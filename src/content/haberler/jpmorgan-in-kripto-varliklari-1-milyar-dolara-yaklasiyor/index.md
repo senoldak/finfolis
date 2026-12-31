@@ -1,5 +1,5 @@
 ---
-title: "JPMorgan'ın kripto varlıkları 1 milyar dolara yaklaşıyor"
+title: "JPMorgan'ın Kripto Varlıkları 1 Milyar Dolara Yaklaşıyor"
 description: "Banka, üçüncü çeyrek bildirimine göre spot Bitcoin borsa yatırım fonları, Strategy ve Coinbase'de yaklaşık 981 milyon dolar tutuyor. Robinhood ve madencilik yatırımlarıyla bu tutar 1 milyar doları buluyor."
 date: 2026-11-13T20:16:03.000Z
 category: "kripto"

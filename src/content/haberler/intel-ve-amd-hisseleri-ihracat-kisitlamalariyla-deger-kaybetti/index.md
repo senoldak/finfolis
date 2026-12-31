@@ -1,5 +1,5 @@
 ---
-title: "Intel ve AMD hisseleri ihracat kısıtlamalarıyla değer kaybetti"
+title: "Intel ve AMD Hisseleri İhracat Kısıtlamalarıyla Değer Kaybetti"
 description: "ABD'nin Çin'e yönelik yarı iletken ihracatına getirdiği yeni kısıtlamalar teknoloji hisselerinde satış baskısı oluşturdu. Gelişmelerin ardından Intel ve AMD hisselerinde düşüş görüldü."
 date: 2026-12-23T06:23:42.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 8"
   - etiket: "Endeks düşüşü"
     deger: "yüzde 6,2"
-grafik: {"baslik":"Yarı iletken hisselerindeki günlük değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"AMD","metin":"8","deger":8},{"etiket":"Intel","metin":"6","deger":6},{"etiket":"Philadelphia Endeksi","metin":"6,2","deger":6.2}]}
+grafik: {"baslik":"Yarı İletken Hisselerindeki Günlük Değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"AMD","metin":"8","deger":8},{"etiket":"Intel","metin":"6","deger":6},{"etiket":"Philadelphia Endeksi","metin":"6,2","deger":6.2}]}
 why_matters: "ABD'nin Çin'e yönelik ihracat kısıtlamaları, teknoloji şirketlerinin Çin pazarındaki faaliyetlerine ve gelecekteki gelir beklentilerine ilişkin belirsizlik yarattığı için piyasalarda satış baskısına yol açtı."
 key_points:
   - "ABD Temsilciler Meclisi, ihracat kısıtlamalarını içeren yasayı 331-0 oyla kabul etti."

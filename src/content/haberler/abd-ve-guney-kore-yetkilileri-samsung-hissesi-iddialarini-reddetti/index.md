@@ -1,5 +1,5 @@
 ---
-title: "ABD ve Güney Kore yetkilileri Samsung hissesi iddialarını reddetti"
+title: "ABD ve Güney Kore Yetkilileri Samsung Hissesi İddialarını Reddetti"
 description: "Washington yönetiminin Samsung'da yüzde 15 hisse talep ettiği yönündeki iddialar, ABD ve Güney Koreli yetkililer tarafından yalanlandı. İddialar, Güney Kore'nin Temmuz 2025'te açıkladığı 350 milyar dolarlık yatırım taahhüdüyle ilişkilendirilmişti."
 date: 2026-12-17T01:34:16.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 25"
   - etiket: "Yeni ithalat vergisi"
     deger: "yüzde 15"
-tablo: {"baslik":"Güney Kore yatırım paketinin dağılımı","sutunlar":["Sektör","Tutar (Milyar Dolar)"],"satirlar":[["Gemi inşası","150"],["Stratejik sektörler","200"]]}
+tablo: {"baslik":"Güney Kore Yatırım Paketinin Dağılımı","sutunlar":["Sektör","Tutar (Milyar Dolar)"],"satirlar":[["Gemi inşası","150"],["Stratejik sektörler","200"]]}
 why_matters: "ABD ve Güney Kore arasındaki ticaret anlaşmalarının ve yatırım taahhütlerinin içeriği, iki ülke arasındaki diplomatik ilişkilerin seyri açısından önem taşımaktadır."
 key_points:
   - "Güney Kore'nin 350 milyar dolarlık yatırım taahhüdü"

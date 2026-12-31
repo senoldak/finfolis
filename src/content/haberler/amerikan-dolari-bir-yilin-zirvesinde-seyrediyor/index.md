@@ -1,5 +1,5 @@
 ---
-title: "Amerikan doları bir yılın zirvesinde seyrediyor"
+title: "Amerikan Doları Bir Yılın Zirvesinde Seyrediyor"
 description: "Dolar endeksi 105,93 seviyesinde bulunuyor ve piyasalar merkez bankalarının faiz kararlarına odaklanıyor. 15 Aralık 2026 itibarıyla dolar, geçen yılın mart ayından bu yana en yüksek seviyesini koruyor."
 date: 2026-12-15T02:02:11.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "27 Ocak"
   olay: "Fed'in iki günlük toplantısı gerçekleşecek."
-tablo: {"baslik":"Bazı para birimlerinin dolar karşısındaki durumu","sutunlar":["Para Birimi","Dolar Karşılığı"],"satirlar":[["Euro","1,0740"],["İngiliz Sterlini","1,2840"],["Avustralya Doları","0,6449"],["Yeni Zelanda Doları","0,5342"]]}
-grafik: {"baslik":"Bazı para birimlerinin dolar karşısındaki değişimi","simge":"sepet","birimEtiket":"dolar","birim":0.1,"satirlar":[{"etiket":"Euro","metin":"1,0740","deger":1.074},{"etiket":"İngiliz Sterlini","metin":"1,28405","deger":1.28405},{"etiket":"Avustralya Doları","metin":"0,6449","deger":0.6449},{"etiket":"Yeni Zelanda Doları","metin":"0,5342","deger":0.5342}]}
+tablo: {"baslik":"Bazı Para Birimlerinin Dolar Karşısındaki Durumu","sutunlar":["Para Birimi","Dolar Karşılığı"],"satirlar":[["Euro","1,0740"],["İngiliz Sterlini","1,2840"],["Avustralya Doları","0,6449"],["Yeni Zelanda Doları","0,5342"]]}
+grafik: {"baslik":"Bazı Para Birimlerinin Dolar Karşısındaki Değişimi","simge":"sepet","birimEtiket":"dolar","birim":0.1,"satirlar":[{"etiket":"Euro","metin":"1,0740","deger":1.074},{"etiket":"İngiliz Sterlini","metin":"1,28405","deger":1.28405},{"etiket":"Avustralya Doları","metin":"0,6449","deger":0.6449},{"etiket":"Yeni Zelanda Doları","metin":"0,5342","deger":0.5342}]}
 why_matters: "Doların küresel piyasalardaki seyri, merkez bankalarının faiz politikaları ve yatırımcıların risk algısı üzerinde belirleyici bir etkiye sahip olması nedeniyle yakından takip ediliyor."
 key_points:
   - "Dolar endeksi 105,93 seviyesinde kalarak geçen yılın mart ayından bu yana en yüksek seviyesini korudu."

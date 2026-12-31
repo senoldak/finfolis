@@ -1,5 +1,5 @@
 ---
-title: "Nvidia yöneticisi Jensen Huang neocloud talebinin çok yüksek olduğunu söyledi"
+title: "Nvidia Yöneticisi Jensen Huang Neocloud Talebinin Çok Yüksek Olduğunu Söyledi"
 description: "Nvidia Üst Yöneticisi Jensen Huang, neocloud firmalarına olan talebin çok yüksek olduğunu ancak sermaye kıtlığının büyümeyi sınırladığını açıkladı. Açıklama 22 Ekim 2026 Perşembe günü yapıldı."
 date: 2026-10-22T10:49:16.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "22 Ekim 2026 Perşembe"
   olay: "Neocloud hisseleri piyasa öncesi işlemlerde düşüş yaşadı"
-grafik: {"baslik":"Neocloud hisselerindeki değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Nebius","metin":"3,6","deger":3.6},{"etiket":"CoreWeave","metin":"4","deger":4},{"etiket":"Iren","metin":"4","deger":4}]}
+grafik: {"baslik":"Neocloud Hisselerindeki Değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Nebius","metin":"3,6","deger":3.6},{"etiket":"CoreWeave","metin":"4","deger":4},{"etiket":"Iren","metin":"4","deger":4}]}
 why_matters: "Jensen Huang'ın açıklamaları, yapay zeka altyapısına olan yoğun talebi ve Avrupa pazarındaki sermaye ile enerji kısıtlarının sektör büyümesi üzerindeki etkilerini gösteriyor."
 cover: kapak.png
 coverAlt: "Nvidia hissesi son altı ay günlük kapanış grafiği: altı ayda +%9,6, son kapanış $221,97"

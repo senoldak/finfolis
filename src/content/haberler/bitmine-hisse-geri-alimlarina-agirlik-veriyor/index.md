@@ -1,5 +1,5 @@
 ---
-title: "Bitmine hisse geri alımlarına ağırlık veriyor"
+title: "Bitmine Hisse Geri Alımlarına Ağırlık Veriyor"
 description: "Ethereum hazine şirketi Bitmine, yaklaşık on haftalık aranın ardından hisse geri alımlarına devam etti ve geçen hafta 2,04 milyon hisse için yaklaşık 45,9 milyon dolar harcadı."
 date: 2026-10-26T18:40:26.000Z
 category: "kripto"

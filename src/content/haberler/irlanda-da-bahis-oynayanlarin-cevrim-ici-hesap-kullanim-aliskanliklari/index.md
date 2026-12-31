@@ -1,5 +1,5 @@
 ---
-title: "İrlanda'da bahis oynayanların çevrim içi hesap kullanım alışkanlıkları"
+title: "İrlanda'da Bahis Oynayanların Çevrim İçi Hesap Kullanım Alışkanlıkları"
 description: "İrlanda'da son bir yıl içinde bahis oynayanların yüzde 80'inin en az bir çevrim içi hesabı olduğu belirlendi. Araştırma, kullanıcıların büyük bir kısmının birden fazla hesabı aynı anda kullandığını gösteriyor."
 date: 2026-11-04T12:30:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 59"
   - etiket: "Çevrim içi kayıp oranı"
     deger: "yüzde 26"
-tablo: {"baslik":"Bahis oynama yöntemleri (yüzde)","sutunlar":["Yöntem","Oran"],"satirlar":[["Çevrim içi bahis","77"],["Yüz yüze bahis","59"],["Hem çevrim içi hem yüz yüze","44"]]}
+tablo: {"baslik":"Bahis Oynama Yöntemleri (Yüzde)","sutunlar":["Yöntem","Oran"],"satirlar":[["Çevrim içi bahis","77"],["Yüz yüze bahis","59"],["Hem çevrim içi hem yüz yüze","44"]]}
 why_matters: "Araştırma, bahis sektöründeki dijitalleşmenin tüketiciler üzerindeki etkilerini ve kumarla ilgili sorunların kapsamını anlamak açısından önem taşıyor."
 key_points:
   - "İrlanda'da son bir yıl içinde bahis oynayanların yüzde 80'inin en az bir çevrim içi hesabı bulunuyor."

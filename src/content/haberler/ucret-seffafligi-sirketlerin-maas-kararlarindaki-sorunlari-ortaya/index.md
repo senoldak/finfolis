@@ -1,5 +1,5 @@
 ---
-title: "Ücret şeffaflığı şirketlerin maaş kararlarındaki sorunları ortaya çıkarıyor"
+title: "Ücret Şeffaflığı Şirketlerin Maaş Kararlarındaki Sorunları Ortaya Çıkarıyor"
 description: "Atlanta'da düzenlenen bir zirvede konuşan uzmanlar, asıl sorunun şeffaflıktan ziyade şirketlerin maaşları açıklayamaması olduğunu belirtti. ABD'de tam zamanlı çalışan kadınların erkeklerin kazancına oranı 2024 yılında yüzde 80,9 olarak gerçekleşti."
 date: 2026-12-19T14:29:33.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "RBI döviz rezervlerini artırma yollarını değerlendiriyor"
+title: "RBI Döviz Rezervlerini Artırma Yollarını Değerlendiriyor"
 description: "Merkez bankası, rupinin son dönemdeki toparlanmasına zarar vermeden döviz rezervlerini yenilemek için büyük bankalarla görüştü. Görüşmeler 22 Aralık 2026 tarihinde gerçekleşti."
 date: 2026-12-22T13:43:34.000Z
 category: "piyasalar"

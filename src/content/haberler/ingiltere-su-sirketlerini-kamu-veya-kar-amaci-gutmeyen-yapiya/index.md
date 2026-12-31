@@ -1,5 +1,5 @@
 ---
-title: "İngiltere su şirketlerini kamu veya kâr amacı gütmeyen yapıya geçirecek"
+title: "İngiltere Su Şirketlerini Kamu veya Kâr Amacı Gütmeyen Yapıya Geçirecek"
 description: "Başbakan Andy Burnham, performans standartlarını karşılayamayan su şirketlerinin yönetiminin kamuya veya kâr amacı gütmeyen kuruluşlara geçeceğini açıkladı. Uygulama, 2036 yılına kadar sürecek 10 yıllık planın parçası olacak."
 date: 2026-12-17T11:48:05.000Z
 category: "ekonomi"

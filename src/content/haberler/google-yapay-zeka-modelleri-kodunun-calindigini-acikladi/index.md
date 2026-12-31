@@ -1,5 +1,5 @@
 ---
-title: "Google yapay zekâ modelleri kodunun çalındığını açıkladı"
+title: "Google Yapay Zekâ Modelleri Kodunun Çalındığını Açıkladı"
 description: "Alphabet bünyesindeki Google, bir saldırganın bulut test ortamına sızarak Gemini modellerine ait kodları Noel tatilinde ele geçirdiğini bildirdi."
 date: 2026-12-30T14:55:28.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Hindistan ve Amerika Birleşik Devletleri yeni bir ticaret anlaşması imzaladı"
+title: "Hindistan ve Amerika Birleşik Devletleri Yeni Bir Ticaret Anlaşması İmzaladı"
 description: "Mumbai'de imzalanan anlaşmayla iki ülke ilişkilerini yenileme fırsatı bulurken, ihracatçılar da yüksek tarifelerden kurtuldu."
 date: 2026-12-17T01:35:00.000Z
 category: "ekonomi"

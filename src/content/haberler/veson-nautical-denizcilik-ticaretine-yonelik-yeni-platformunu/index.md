@@ -1,5 +1,5 @@
 ---
-title: "Veson Nautical denizcilik ticaretine yönelik yeni platformunu kullanıma sundu"
+title: "Veson Nautical Denizcilik Ticaretine Yönelik Yeni Platformunu Kullanıma Sundu"
 description: "Veson Nautical, 2026'da denizcilik operasyonlarını tek bir merkezde toplayan platformunu hayata geçirdi. Şirket, yılın son çeyreğinde ise yapay zekâ destekli iş akışlarını sisteme entegre etti."
 date: 2026-12-28T11:00:55.000Z
 category: "piyasalar"

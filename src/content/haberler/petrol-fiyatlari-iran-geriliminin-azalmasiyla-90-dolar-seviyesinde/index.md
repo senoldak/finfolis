@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları İran geriliminin azalmasıyla 90 dolar seviyesinde dengelendi"
+title: "Petrol Fiyatları İran Geriliminin Azalmasıyla 90 Dolar Seviyesinde Dengelendi"
 description: "ABD Başkanı Donald Trump'ın İran'a yönelik acil bir askeri müdahale planı olmadığını belirtmesiyle petrol fiyatlarındaki hareketlilik duruldu. Brent petrol 90,61 dolar, ABD tipi ham petrol ise 81,12 dolar seviyesinde seyrediyor."
 date: 2026-12-24T01:52:25.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "25 Aralık 2026"
   olay: "Noel tatili nedeniyle piyasalarda işlem yapılmayacak."
-tablo: {"baslik":"Petrol göstergelerinde yıllık değişim ve güncel fiyatlar","sutunlar":["Gösterge","Fiyat (Dolar)","Yıllık Değişim (Yüzde)"],"satirlar":[["Brent","90,61","49"],["WTI","81,12","41"]]}
+tablo: {"baslik":"Petrol Göstergelerinde Yıllık Değişim ve Güncel Fiyatlar","sutunlar":["Gösterge","Fiyat (Dolar)","Yıllık Değişim (Yüzde)"],"satirlar":[["Brent","90,61","49"],["WTI","81,12","41"]]}
 why_matters: "Petrol fiyatlarındaki seyir, küresel enerji maliyetleri ve jeopolitik risklerin piyasalar üzerindeki etkisini yansıtması açısından önem taşıyor."
 key_points:
   - "Brent petrol 90,61 dolar seviyesinde işlem görüyor."

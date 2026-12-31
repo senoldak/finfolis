@@ -1,5 +1,5 @@
 ---
-title: "Binance geleneksel finans piyasalarına açılımını genişletiyor"
+title: "Binance Geleneksel Finans Piyasalarına Açılımını Genişletiyor"
 description: "Dünyanın en büyük kripto para borsası Binance, Hong Kong'da işlem gören hisse senetleri ve borsa yatırım fonlarının platformda alınıp satılacağını açıkladı. Açıklama, ortak üst yönetici Yi He tarafından 29 Kasım 2026 tarihinde yapıldı."
 date: 2026-11-29T06:34:41.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "BP, fosil yakıt talebinin 2035'e kadar artacağını öngörüyor"
+title: "BP, Fosil Yakıt Talebinin 2035'e Kadar Artacağını Öngörüyor"
 description: "BP, veri merkezleri ve plastik üretimi kaynaklı talep artışı nedeniyle fosil yakıt tüketiminin 2035 yılına kadar yükselmeye devam edeceğini tahmin ediyor. Şirket, bu doğrultuda petrol ve gaz üretimine odaklanan yeni bir yatırım stratejisi açıkladı."
 date: 2026-12-15T17:08:34.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 15-25"
   - etiket: "Kuzey Denizi satış bedeli"
     deger: "3,6 milyar dolar"
-tablo: {"baslik":"BP'nin stratejik hedefleri ve finansal verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Yıllık yatırım bütçesi","12 milyar dolar"],["Yıllık üretim artış hedefi","yüzde 2"],["Yatırım getirisi hedefi (2030 sonu)","yüzde 14"],["Kuzey Denizi satış bedeli","3,6 milyar dolar"]]}
+tablo: {"baslik":"BP'nin Stratejik Hedefleri ve Finansal Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Yıllık yatırım bütçesi","12 milyar dolar"],["Yıllık üretim artış hedefi","yüzde 2"],["Yatırım getirisi hedefi (2030 sonu)","yüzde 14"],["Kuzey Denizi satış bedeli","3,6 milyar dolar"]]}
 why_matters: "BP'nin fosil yakıtlara dönüş stratejisi, şirketin yatırım tercihlerini ve küresel enerji politikalarındaki yönelimini yansıtıyor."
 key_points:
   - "Fosil yakıt talebinin 2035 yılına kadar artmaya devam edeceği öngörülüyor."

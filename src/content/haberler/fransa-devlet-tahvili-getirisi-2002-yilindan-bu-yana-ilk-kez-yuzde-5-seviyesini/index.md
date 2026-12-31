@@ -1,5 +1,5 @@
 ---
-title: "Fransa devlet tahvili getirisi 2002 yılından bu yana ilk kez yüzde 5 seviyesini aştı"
+title: "Fransa Devlet Tahvili Getirisi 2002 Yılından Bu Yana İlk Kez Yüzde 5 Seviyesini Aştı"
 description: "Fransa'nın 10 yıllık tahvil getirisi Çarşamba günü yüzde 5 sınırını geçti. Bu gelişme, bütçe görüşmeleri ve borç endişelerinin ardından yaşandı."
 date: 2026-10-21T09:49:13.000Z
 category: "ekonomi"

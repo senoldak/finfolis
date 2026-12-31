@@ -1,5 +1,5 @@
 ---
-title: "Ashtead technology 505 milyon sterlinlik satın alma teklifini kabul etti"
+title: "Ashtead Technology 505 Milyon Sterlinlik Satın Alma Teklifini Kabul Etti"
 description: "Londra Borsası'nda işlem gören Ashtead Technology, New York merkezli Ember Infrastructure Management ile 505 milyon sterlinlik devralma anlaşması imzaladı. Teklif, hisse başına 615 peni nakit olarak belirlendi."
 date: 2026-10-21T06:51:57.000Z
 category: "piyasalar"

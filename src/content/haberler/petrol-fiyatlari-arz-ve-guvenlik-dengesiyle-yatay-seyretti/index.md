@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları arz ve güvenlik dengesiyle yatay seyretti"
+title: "Petrol Fiyatları Arz ve Güvenlik Dengesiyle Yatay Seyretti"
 description: "Brent petrolün varil fiyatı 22 Aralık 2026 tarihinde 90,60 dolar seviyesinde işlem görürken, Suudi Arabistan'ın artan ihracatı Orta Doğu'daki sevkiyat risklerini dengeledi."
 date: 2026-12-22T07:33:24.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "18 Aralık 2026"
   olay: "ABD ham petrol stoklarındaki 300.000 varillik tahmini düşüşün gerçekleştiği haftanın sonu."
-tablo: {"baslik":"Petrol piyasası göstergeleri","sutunlar":["Gösterge","Değer","Birim"],"satirlar":[["Brent Petrol Fiyatı","90,60","Dolar"],["WTI Petrol Fiyatı","81,66","Dolar"],["Suudi Günlük İhracat","6,27","Milyon Varil"],["ABD Stratejik Rezervi","259,4","Milyon Varil"]]}
+tablo: {"baslik":"Petrol Piyasası Göstergeleri","sutunlar":["Gösterge","Değer","Birim"],"satirlar":[["Brent Petrol Fiyatı","90,60","Dolar"],["WTI Petrol Fiyatı","81,66","Dolar"],["Suudi Günlük İhracat","6,27","Milyon Varil"],["ABD Stratejik Rezervi","259,4","Milyon Varil"]]}
 why_matters: "Orta Doğu'daki sevkiyat rotalarına yönelik saldırılar arz güvenliğini tehdit ederken, Suudi Arabistan gibi büyük üreticilerin üretim artışları küresel enerji fiyatlarının dengelenmesinde kritik rol oynamaktadır."
 key_points:
   - "Suudi Arabistan'ın petrol ihracatı ekim ayında yüzde 16,5 artarak günlük 6,27 milyon varile ulaştı."

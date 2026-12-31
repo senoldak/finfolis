@@ -1,5 +1,5 @@
 ---
-title: "Hindistan imzaladığı ticaret anlaşmalarıyla ihracatını artırmayı hedefliyor"
+title: "Hindistan İmzaladığı Ticaret Anlaşmalarıyla İhracatını Artırmayı Hedefliyor"
 description: "Hindistan, ABD, Avrupa Birliği ve Kanada ile yaptığı yeni ticaret anlaşmalarıyla ihracatını artırmayı amaçlıyor. Anlaşmaların, ülkenin ekonomik yapısını desteklemesi bekleniyor."
 date: 2026-12-17T08:56:23.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 15,3"
   - etiket: "İthalat artışı"
     deger: "yüzde 19"
-tablo: {"baslik":"Hindistan dış Ticaret verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Mart 2026 Toplam İhracat","860 milyar dolar"],["Kasım 2026 İhracat","645 milyar dolar"],["Kasım 2026 İthalat","774,6 milyar dolar"],["2025 Ticaret/GSYH Oranı","yüzde 46,27"]]}
+tablo: {"baslik":"Hindistan Dış Ticaret Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Mart 2026 Toplam İhracat","860 milyar dolar"],["Kasım 2026 İhracat","645 milyar dolar"],["Kasım 2026 İthalat","774,6 milyar dolar"],["2025 Ticaret/GSYH Oranı","yüzde 46,27"]]}
 why_matters: "Bu ticaret anlaşmaları, Hindistan'ın ticaret hacmini ve ihracatını artırma süreçlerinde önemli bir rol oynuyor."
 key_points:
   - "Hindistan 2031 yılına kadar ihracatını 2 trilyon dolara çıkarmayı hedefliyor."

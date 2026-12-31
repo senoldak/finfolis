@@ -5,12 +5,12 @@ import Base from '../layouts/Base.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 ---
 
-<Base title="Haberlerde ara" description="finfolis haberlerinde başlık, spot ve kategoriye göre arama." noindex>
+<Base title="Haberlerde Ara" description="finfolis haberlerinde başlık, spot ve kategoriye göre arama." noindex>
   <div class="container">
     <article class="makale arama">
       <Breadcrumb yol={[{ ad: 'Anasayfa', href: '/' }, { ad: 'Arama' }]} />
       <header class="makale-bas">
-        <h1>Haberlerde ara</h1>
+        <h1>Haberlerde Ara</h1>
       </header>
       <form class="arama-form" action="/arama/" method="get" role="search">
         <label for="arama-q">Aranacak kelimeler</label>

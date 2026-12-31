@@ -1,5 +1,5 @@
 ---
-title: "Nvidia'nın Çin ile yaptığı anlaşma Kongre'ye sunulan ifadelerde yer aldı"
+title: "Nvidia'nın Çin ile Yaptığı Anlaşma Kongre'ye Sunulan İfadelerde Yer Aldı"
 description: "Nvidia'nın hukuk işlerinden sorumlu üst düzey yöneticisi Tim Teter, ABD Kongresi'ne verdiği ifadede şirketinin Çinli düzenleyicilerle kamuoyuna açıklanmayan bir anlaşma yaptığını doğruladı. 2 Aralık 2026 tarihinde gerçekleşen oturumda, şirketin Çin ile olan ticari ilişkileri ve güvenlik protokolleri detaylandırıldı."
 date: 2026-12-08T10:17:17.000Z
 category: "ekonomi"

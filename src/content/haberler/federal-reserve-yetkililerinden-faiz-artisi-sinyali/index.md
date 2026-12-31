@@ -1,5 +1,5 @@
 ---
-title: "Federal Reserve yetkililerinden faiz artışı sinyali"
+title: "Federal Reserve Yetkililerinden Faiz Artışı Sinyali"
 description: "Federal Reserve yetkilileri enflasyonu dizginlemek için faizlerin yeniden artırılabileceğini belirtti. Açıklamalar, merkez bankasının faizleri sabit tutma kararının ardından geldi."
 date: 2026-10-30T17:40:19.000Z
 category: "piyasalar"

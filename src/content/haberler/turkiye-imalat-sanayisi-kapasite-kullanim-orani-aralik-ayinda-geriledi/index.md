@@ -1,5 +1,5 @@
 ---
-title: "Türkiye imalat sanayisi kapasite kullanım oranı aralık ayında geriledi"
+title: "Türkiye İmalat Sanayisi Kapasite Kullanım Oranı Aralık Ayında Geriledi"
 description: "Türkiye Cumhuriyet Merkez Bankası verilerine göre imalat sanayisinde kapasite kullanım oranı aralık ayında yüzde 73,3 seviyesine indi. Kasım ayında bu oran yüzde 74,1 olarak kaydedilmişti."
 date: 2026-12-21T08:37:50.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1.960"
   - etiket: "Güven endeksi değişimi"
     deger: "-3,8 puan"
-tablo: {"baslik":"Aralık ayı kapasite kullanım oranları","sutunlar":["Sektör Grubu","Oran (yüzde)"],"satirlar":[["Ara malları","74,2"],["Dayanıklı tüketim malları","67,9"],["Kağıt ürünleri","84,8"],["Deri endüstrisi","60,8"]]}
+tablo: {"baslik":"Aralık Ayı Kapasite Kullanım Oranları","sutunlar":["Sektör Grubu","Oran (yüzde)"],"satirlar":[["Ara malları","74,2"],["Dayanıklı tüketim malları","67,9"],["Kağıt ürünleri","84,8"],["Deri endüstrisi","60,8"]]}
 why_matters: "Türkiye Cumhuriyet Merkez Bankası tarafından açıklanan bu veriler, imalat sanayisinin üretim kapasitesindeki değişimleri ve reel kesimin ekonomik görünüme dair eğilimlerini ortaya koymaktadır."
 key_points:
   - "İmalat sanayisi kapasite kullanım oranı yüzde 73,3 seviyesine geriledi."

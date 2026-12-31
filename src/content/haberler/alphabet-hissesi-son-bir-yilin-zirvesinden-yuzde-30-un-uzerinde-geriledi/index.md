@@ -1,5 +1,5 @@
 ---
-title: "Alphabet hissesi son bir yılın zirvesinden yüzde 30'un üzerinde geriledi"
+title: "Alphabet Hissesi Son Bir Yılın Zirvesinden Yüzde 30'un Üzerinde Geriledi"
 description: "Alphabet hissesi, son 12 ayın en yüksek kapanışı olan $402,62 seviyesinin yüzde 30,5 altında; son kapanış $279,84."
 date: 2026-10-29T21:00:00.000Z
 category: "borsa"

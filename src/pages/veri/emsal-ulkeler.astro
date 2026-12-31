@@ -60,7 +60,7 @@ const tcmb = faizVeri.tcmbKarsilastirma;
 const bisGeride = !!tcmb && tcmb.farkli && tcmb.gecerlilik > tcmb.bisTarih;
 const tcmbUzatildi = !!tcmb?.uzatildi;
 
-const baslik = 'Emsal ülkeler';
+const baslik = 'Emsal Ülkeler';
 const trTufe = tr.tufe;
 const description = `Türkiye ile 22 ekonominin büyüme, enflasyon, işsizlik, politika faizi, tahvil getirisi ve reel faizi tek tabloda. Kaynak OECD ve BIS${trTufe ? `; Türkiye TÜFE %${sayi(trTufe.deger)} (${donemEtiket(trTufe.donem)})` : ''}.`;
 const yol = [
@@ -114,7 +114,7 @@ const bisGruplari = [
 const bisNoktalari = (bis?.ceyrekler ?? []).map((s) => [s.yil * 4 + s.ceyrek - 1, s.kredi, s.krediAcigi, s.dsr, s.mb]);
 ---
 
-<Base title={`${baslik}: Türkiye ve 22 ekonomi karşılaştırması`} description={description}>
+<Base title={`${baslik}: Türkiye ve 22 Ekonomi Karşılaştırması`} description={description}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -171,7 +171,7 @@ const bisNoktalari = (bis?.ceyrekler ?? []).map((s) => [s.yil * 4 + s.ceyrek - 1
 
     <div class="tablo-kaydir">
       <table class="cizelge veri-tablo veri-tablo-genis ep-tablo">
-        <caption class="ep-baslik">Türkiye ve emsal ülkelerin göstergeleri</caption>
+        <caption class="ep-baslik">Türkiye ve Emsal Ülkelerin Göstergeleri</caption>
         <thead>
           <tr>
             <th scope="col">Ülke</th>
@@ -220,9 +220,9 @@ const bisNoktalari = (bis?.ceyrekler ?? []).map((s) => [s.yil * 4 + s.ceyrek - 1
 
     {bis && bisUlkeler.length > 0 && (
       <section class="bolum" id="bis">
-        <h2 class="bolum-baslik">Kredi, borç servisi ve merkez bankası bilançosu (BIS)</h2>
+        <h2 class="bolum-baslik">Kredi, Borç Servisi ve Merkez Bankası Bilançosu (BIS)</h2>
         <ZamanGrafik
-          baslik="Türkiye: BIS göstergeleri"
+          baslik="Türkiye: BIS Göstergeleri"
           ipucu="Yüzde, üç aylık · Kredi/GSYH açığı, oranın BIS’in hesapladığı uzun dönem eğiliminden farkıdır (yüzde puanı) · Grup düğmesiyle geçilir"
           kaynak="Kaynak: Uluslararası Ödemeler Bankası (BIS), TCMB EVDS üzerinden."
           siklik="ceyrek"
@@ -267,7 +267,7 @@ const bisNoktalari = (bis?.ceyrekler ?? []).map((s) => [s.yil * 4 + s.ceyrek - 1
 
     <div class="veri-izgara">
       <section class="bolum prose veri-aciklama">
-        <h2 class="bolum-baslik">Göstergeler nereden alınıyor?</h2>
+        <h2 class="bolum-baslik">Göstergeler Nereden Alınıyor?</h2>
         <ul>
           {
             veri.gostergeler.map((g) => (
@@ -281,7 +281,7 @@ const bisNoktalari = (bis?.ceyrekler ?? []).map((s) => [s.yil * 4 + s.ceyrek - 1
           OECD verisi <code>sdmx.oecd.org</code> üzerindeki SDMX arayüzünden, BIS verisi <code>data.bis.org</code> veri portalından alınır. TÜFE için OECD’nin iki fiyat
           veri akışı birleştirilir ve her ülkenin en yeni gözlemi kullanılır. Euro Bölgesi’nde ulusal tanımlı TÜFE yoksa uyumlaştırılmış TÜFE (HICP) esas alınır.
         </p>
-        <h2 class="bolum-baslik">Reel faiz nasıl hesaplanıyor?</h2>
+        <h2 class="bolum-baslik">Reel Faiz Nasıl Hesaplanıyor?</h2>
         <p>
           Reel faiz, politika faizinden aynı satırdaki OECD yıllık TÜFE değişimini çıkararak bulunur. ABD için BIS hedef aralığın orta noktasını verir ve
           hesapta orta nokta kullanılır. Gerçekleşmiş enflasyon kullanıldığı için beklenen enflasyon hesaba girmez. <a href="/veri/dunya-politika-faizleri/">Dünya politika faizleri</a>

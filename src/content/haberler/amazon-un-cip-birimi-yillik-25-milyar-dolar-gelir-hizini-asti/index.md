@@ -1,5 +1,5 @@
 ---
-title: "Amazon'un çip birimi yıllık 25 milyar dolar gelir hızını aştı"
+title: "Amazon'un Çip Birimi Yıllık 25 Milyar Dolar Gelir Hızını Aştı"
 description: "Amazon'un kendi geliştirdiği çip birimi, yıllık 25 milyar doların üzerinde bir gelir hızına ulaştı. Şirketin yapay zekâ hizmeti Bedrock'ın iş yüklerinin büyük bölümü, Amazon üretimi Trainium hızlandırıcıları ile karşılanıyor."
 date: 2026-11-28T04:03:28.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2026 başı"
   olay: "Trainium3 çip modelinin sevkiyatına başlanması planlanıyor"
-grafik: {"baslik":"Amazon çip birimi yıllık gelir hızı","simge":"sepet","birimEtiket":"milyar dolar","birim":2,"satirlar":[{"etiket":"2026 1. Çeyrek","metin":"20","deger":20},{"etiket":"Güncel","metin":"25","deger":25}]}
+grafik: {"baslik":"Amazon Çip Birimi Yıllık Gelir Hızı","simge":"sepet","birimEtiket":"milyar dolar","birim":2,"satirlar":[{"etiket":"2026 1. Çeyrek","metin":"20","deger":20},{"etiket":"Güncel","metin":"25","deger":25}]}
 why_matters: "Amazon'un kendi çiplerini üretmesi ve bunları dış müşterilere satma hedefi, şirketin bulut bilişim pazarındaki maliyet yapısını ve rekabet gücünü etkileyebilir. Bu durum, Amazon'u sadece bir bulut hizmet sağlayıcısı değil, aynı zamanda doğrudan bir çip tedarikçisi konumuna taşıyabilir."
 key_points:
   - "Amazon'un çip birimi yıllık 25 milyar dolar gelir hızını aştı"

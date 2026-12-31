@@ -1,5 +1,5 @@
 ---
-title: "Marco Rubio ABD'nin İran ile çatışmayı çözmeye yakın olmadığını belirtti"
+title: "Marco Rubio ABD'nin İran ile Çatışmayı Çözmeye Yakın Olmadığını Belirtti"
 description: "ABD Dışişleri Bakanı, bölgedeki tanker saldırılarının devam ettiği bir dönemde çatışmanın çözümüne dair ilerleme kaydedilmediğini açıkladı. Açıklamalar, Hürmüz Boğazı'ndaki deniz trafiği ve enerji sevkiyatı üzerindeki baskıların sürdüğü bir süreçte geldi."
 date: 2026-12-21T05:04:04.000Z
 category: "piyasalar"

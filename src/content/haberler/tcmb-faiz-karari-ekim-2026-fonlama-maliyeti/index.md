@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "TCMB faiz kararı Ekim 2026: üç faiz ve fonlama maliyeti indi"
 coverSitede: false
 uretim: yazi-isleri
-title: "TCMB'den üçlü faiz indirimi: Politika faizi %36'ya, fonlama maliyeti %36,04'e indi"
+title: "TCMB'den Üçlü Faiz İndirimi: Politika Faizi %36'ya, Fonlama Maliyeti %36,04'e İndi"
 description: "Merkez Bankası politika faizini %37'den %36'ya çekerken koridorun iki ucunu da 1 puan indirdi. Bankaların TCMB'den aldığı paranın ortalama maliyeti ertesi gün %36,04'e geriledi; oysa yılın büyük bölümünde politika faizi %37 iken bu maliyet %40'ta seyretmişti."
 category: piyasalar
 why_matters: "PPK toplantısında açıklanan politika faizi ile bankaların TCMB'den fiilen borçlandığı ortalama maliyet her zaman örtüşmüyor; 31 Mart 2026'da aradaki makas 3 puana çıkmıştı. Kararın piyasaya nasıl yansıdığını görmek için iki orana birlikte bakmak gerekiyor."
@@ -20,7 +20,7 @@ Türkiye Cumhuriyet Merkez Bankası (TCMB) 22 Ekim 2026'da tek bir faizi değil,
 
 Bu iki rakam her zaman bu kadar yakın durmuyor. 6 Mart–21 Ağustos 2026 arasındaki gözlemlerde politika faizi %37'yken bu ortalama maliyet %40'tı. Aradaki farkı belirleyen, TCMB'nin parayı hangi kanaldan verdiği.
 
-## Kararda üç faiz birden değişti
+## Kararda Üç Faiz Birden Değişti
 
 Para Politikası Kurulu (PPK) kararını şu cümleyle duyurdu: “Para Politikası Kurulu (Kurul), politika faizi olan bir hafta vadeli repo ihale faiz oranının yüzde 37’den yüzde 36’ya indirilmesine karar vermiştir.” TCMB'nin 2026 yılı para politikası metninde de aynı tanım yer alıyor: “TCMB’nin temel politika aracı bir hafta vadeli repo ihale faiz oranıdır.”
 
@@ -33,7 +33,7 @@ Gecelik borç verme ve borçlanma faizleri arasındaki aralığa bu yazıda kıs
 
 EVDS'deki gecelik kotasyon serileri de aynı hareketi gösteriyor. TCMB'nin gecelik satış kotasyonu 21 Ekim 2026'da %40, 23 Ekim 2026'da %39; alış kotasyonu aynı günlerde %35,5'ten %34,5'e indi. Yani gecelik işlemlerde TCMB'nin verdiği oranlar koridorun iki ucuyla aynı yerde.
 
-## TCMB piyasayı hangi kanallardan fonluyor?
+## TCMB Piyasayı Hangi Kanallardan Fonluyor?
 
 Bankacılık sistemiyle TCMB arasındaki para alışverişi EVDS'de iki ana kalemle izleniyor. Birincisi fonlama: TCMB'nin ihale yoluyla ve kotasyon yoluyla piyasaya verdiği para. İkincisi sterilizasyon: TCMB'nin sistemdeki fazla parayı geri çektiği işlemler. Net fonlama, fonlamadan sterilizasyonun çıkarılmasıyla bulunuyor.
 
@@ -41,7 +41,7 @@ Net fonlamanın eksi çıkması, TCMB'nin verdiğinden fazlasını çektiği anl
 
 Ağırlıklı ortalama fonlama maliyeti ise TCMB'nin o gün verdiği fonlamanın ortalama faizini gösteriyor. Bu maliyetin politika faiziyle ne zaman örtüştüğünü ve ne zaman ayrıldığını aşağıdaki örnekler gösteriyor.
 
-## Karardan sonraki ilk gün fonlama nasıl değişti?
+## Karardan Sonraki İlk Gün Fonlama Nasıl Değişti?
 
 Karar günü, 22 Ekim 2026'da, TCMB'nin toplam fonlaması 51,3 milyar TL, toplam sterilizasyonu 1.238,0 milyar TL'ydi. Net fonlama -1.186,8 milyar TL'ydi; sistem fazla likidite tarafındaydı. Ortalama fonlama maliyeti o gün hâlâ eski politika faiziyle aynı, %37'ydi.
 
@@ -54,7 +54,7 @@ Fonun neredeyse tamamı ihaleden verildi; ihalenin faizi artık %36. Ortalama fo
 
 17 Eylül 2026 tarihli likidite duyurusunda TCMB şunu yazmıştı: “Haftalık repo ihaleleriyle sağlanacak fonlama miktarı likidite koşulları göz önünde bulundurularak artırılacaktır.” 22 Ekim 2026 tarihli karar metninde likidite için şu cümle yer alıyor: “Likidite koşulları yakından izlenmeye ve likidite yönetimi araçları etkili şekilde kullanılmaya devam edilecektir.”
 
-## Ortalama maliyet ne zaman politika faizinden ayrılır?
+## Ortalama Maliyet Ne Zaman Politika Faizinden Ayrılır?
 
 2026 yılı boyunca iki farklı durum yaşandı. Birincisi kararın maliyete birkaç günde yansıması. Ocak 2026'daki indirimde politika faizi %38'den %37'ye inmişti. Ortalama fonlama maliyeti karar günü, 22 Ocak 2026'da, %38'di; 23 Ocak'ta %37,3'e, 26 Ocak'ta %37,01'e, 28 Ocak 2026'da %37'ye indi; 1 puanlık düşüş böylece tamamlandı. Ekimdeki indirimde ise düşüşün 0,96 puanı ilk gün gerçekleşti.
 
@@ -88,7 +88,7 @@ Aşağıdaki tablo ay sonu gözlemlerini ve karar dönemini bir arada veriyor:
 
 Tablodaki net fonlama sütunu 31 Mart–31 Temmuz 2026 satırlarında bazı tarihlerde artı, bazılarında eksi; ortalama maliyet ise bu tarihlerin hepsinde %40. İhalelerin yeniden başladığı ağustos sonundan sonraki tarihlerde net fonlama eksi tarafta, ortalama maliyet ise politika faiziyle aynı düzeyde.
 
-## Piyasa için anlamı
+## Piyasa İçin Anlamı
 
 Faiz kararı duyurusundaki politika faizi, bir hafta vadeli ihalenin faizini ifade ediyor. Bankaların TCMB'ye fiilen ödediği ortalama faiz ise o gün paranın hangi kanaldan verildiğine bağlı. Fonun neredeyse tamamı ihaleden sağlandığında iki rakam birbirine çok yakın duruyor; 23 Ekim 2026'daki fark 0,04 puandı. İhalelere ara verilen dönemde, 31 Mart 2026'da ortalama maliyet politika faizinin 3 puan üzerindeydi.
 

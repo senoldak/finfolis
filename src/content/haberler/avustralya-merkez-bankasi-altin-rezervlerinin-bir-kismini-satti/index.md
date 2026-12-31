@@ -1,5 +1,5 @@
 ---
-title: "Avustralya merkez bankası altın rezervlerinin bir kısmını sattı"
+title: "Avustralya Merkez Bankası Altın Rezervlerinin Bir Kısmını Sattı"
 description: "Avustralya Rezerv Bankası 30 yıla yakın sürede ilk kez 36 metrik ton altın rezervi elden çıkardı. Satışlar eylül ayında başladı ve aralık ayının başlarında tamamlandı."
 date: 2026-12-15T00:46:00.000Z
 category: "ekonomi"

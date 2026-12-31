@@ -1,5 +1,5 @@
 ---
-title: "Michigan tüketici güven endeksi beklentilerin üzerine çıktı"
+title: "Michigan Tüketici Güven Endeksi Beklentilerin Üzerine Çıktı"
 description: "Michigan Üniversitesi Tüketici Güven Endeksi 51,0 seviyesine yükselerek beklentileri aştı. Bu gelişme tüketiciler arasında ekonomik iyimserliğin arttığına işaret ediyor."
 date: 2026-11-06T18:00:45.000Z
 category: "piyasalar"

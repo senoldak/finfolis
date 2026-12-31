@@ -1,5 +1,5 @@
 ---
-title: "TMRW Sports girişimi 1,2 milyar dolar değerlemeye ulaştı"
+title: "TMRW Sports Girişimi 1,2 Milyar Dolar Değerlemeye Ulaştı"
 description: "Tiger Woods ve Rory McIlroy tarafından kurulan spor girişimi, yeni bir yatırım turunu tamamlayarak değerlemesini 1,2 milyar dolara taşıdı. Şirket, golf ve Amerikan futbolu gibi branşlarda yeni formatlar geliştirmeye odaklanıyor."
 date: 2026-12-21T07:22:48.000Z
 category: "ekonomi"

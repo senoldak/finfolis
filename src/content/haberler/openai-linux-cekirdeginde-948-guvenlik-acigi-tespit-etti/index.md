@@ -1,5 +1,5 @@
 ---
-title: "OpenAI, Linux çekirdeğinde 948 güvenlik açığı tespit etti"
+title: "OpenAI, Linux Çekirdeğinde 948 Güvenlik Açığı Tespit Etti"
 description: "OpenAI tarafından geliştirilen otonom siber güvenlik sistemi, Linux çekirdeğinde 948 farklı güvenlik açığı bularak bu açıklar için çalışan istismar kodları geliştirdi. Çalışmanın toplam maliyeti 1,21 milyon dolar olarak açıklandı."
 date: 2026-11-05T19:16:03.000Z
 category: "borsa"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.9Pb25xxz+RJ4cdfL.7Nr1NwGdc2ugZ/88vb4tmLSYrpHiffgSt3IJR9LgQHGrneyR9/FuZSrHkLnql1MKivwL7M2/g010yO32qkgQU011wihAcebu8hL/1L8ytFEAOy/aBwF3KD2FWMj4FeindbABltI3Ms8="
-tablo: {"baslik":"OpenAI siber güvenlik denemeleri karşılaştırması","sutunlar":["Dönem","Bulunan Açık Sayısı","Maliyet (USD)"],"satirlar":[["Temmuz","166","513.690"],["Ekim","948","1.213.430"]]}
+tablo: {"baslik":"OpenAI Siber Güvenlik Denemeleri Karşılaştırması","sutunlar":["Dönem","Bulunan Açık Sayısı","Maliyet (USD)"],"satirlar":[["Temmuz","166","513.690"],["Ekim","948","1.213.430"]]}
 why_matters: "Yapay zekanın kritik yazılımlardaki güvenlik açıklarını düşük maliyetle ve büyük ölçekte tespit edebilmesi, siber güvenlik savunma stratejilerinin yeniden değerlendirilmesine neden oluyor."
 cover: kapak.png
 coverAlt: "Küresel · OpenAI, Linux çekirdeğinde 948 güvenlik açığı tespit etti"

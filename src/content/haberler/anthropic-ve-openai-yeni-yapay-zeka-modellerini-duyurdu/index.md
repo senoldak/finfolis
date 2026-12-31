@@ -1,5 +1,5 @@
 ---
-title: "Anthropic ve OpenAI yeni yapay zekâ modellerini duyurdu"
+title: "Anthropic ve OpenAI Yeni Yapay Zekâ Modellerini Duyurdu"
 description: "Anthropic ve OpenAI, teknoloji sektöründe yapay zekâ güvenliği tartışmalarının sürdüğü bir dönemde yeni modellerini tanıttı. Şirketler, 21 Aralık 2026 tarihinde farklı alanlarda uzmanlaşmış yeni yapay zekâ araçlarını kullanıma sundu."
 date: 2026-12-21T20:57:21.000Z
 category: "piyasalar"
@@ -13,7 +13,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "ABD'de yeni Kongre döneminin başlamasıyla yapay zeka düzenlemelerinin öncelik haline gelmesi bekleniyor."
-tablo: {"baslik":"Yeni duyurulan yapay zeka modelleri","sutunlar":["Şirket","Model","Odak Alanı"],"satirlar":[["Anthropic","Claude Opus 5.6","Kodlama, sağlık, hukuk"],["Anthropic","Claude Sonnet 5.6","Tekrarlayan işler"],["OpenAI","GPT-6.2 Cyber","Siber güvenlik"],["OpenAI","GPT-Ada","Kurumsal sorun çözümü"]]}
+tablo: {"baslik":"Yeni Duyurulan Yapay Zeka Modelleri","sutunlar":["Şirket","Model","Odak Alanı"],"satirlar":[["Anthropic","Claude Opus 5.6","Kodlama, sağlık, hukuk"],["Anthropic","Claude Sonnet 5.6","Tekrarlayan işler"],["OpenAI","GPT-6.2 Cyber","Siber güvenlik"],["OpenAI","GPT-Ada","Kurumsal sorun çözümü"]]}
 why_matters: "Yapay zekâ modellerinin yeteneklerinin artması ve güvenlik önlemlerinin sıkılaştırılması, teknoloji sektöründeki düzenleme tartışmalarını ve şirketlerin stratejilerini etkiliyor."
 key_points:
   - "Anthropic, kodlama ve profesyonel işler için Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı."

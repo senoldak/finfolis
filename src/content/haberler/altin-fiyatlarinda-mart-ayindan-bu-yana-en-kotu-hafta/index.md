@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatlarında mart ayından bu yana en kötü hafta"
+title: "Altın Fiyatlarında Mart Ayından Bu Yana En Kötü Hafta"
 description: "ABD Merkez Bankasının faiz artış sinyalleri vermesi ve yapay zekâ hisselerindeki düşüş, altını mart ayından bu yana en kötü haftasına taşıdı. Spot altın, ons başına 3.596,09 dolara geriledi."
 date: 2026-11-20T02:15:00.000Z
 category: "ekonomi"

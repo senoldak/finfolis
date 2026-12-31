@@ -57,7 +57,7 @@ const yuzde = (n: number) => yuzdeYaz(n);
 const milyarTl = (binTl: number) => `${sayiYaz(milyar(binTl), 1)} milyar TL`;
 const sonTufe = tufeSatirlari.at(-1);
 
-const baslik = 'Kartlı harcamalar';
+const baslik = 'Kartlı Harcamalar';
 const description = son
   ? `TCMB verisine göre ${gunYaz(son.tarih)} ile biten haftada banka ve kredi kartıyla ${milyarTl(son.sektorler.KT1.tutar)} harcandı; bir yıl öncesinin aynı haftasına göre değişim ${yuzde(son.sektorler.KT1.yillik ?? 0)}. Sektörlere göre haftalık kart harcamaları.`
   : 'TCMB haftalık banka ve kredi kartı harcama tutarları, sektörlere göre.';
@@ -91,7 +91,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Kartlı harcamalar: ${son ? gunYaz(son.tarih) : 'TCMB verisi'}`} description={description} noindex={!son}>
+<Base title={`Kartlı Harcamalar: ${son ? gunYaz(son.tarih) : 'TCMB verisi'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -129,7 +129,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Harcama artışı ve enflasyon"
+            baslik="Harcama Artışı ve Enflasyon"
             ipucu="Bir önceki yılın aynı haftasına göre değişim · Sektör seçin"
             kaynak="Kaynak: TCMB banka kartı ve kredi kartı harcama tutarı (EVDS); enflasyon TÜİK."
             siklik="hafta"
@@ -142,7 +142,7 @@ const jsonLd = sayfaSemasi({
           />
 
           <ZamanGrafik
-            baslik="Haftalık harcama tutarı"
+            baslik="Haftalık Harcama Tutarı"
             ipucu="Milyar TL, nominal · Sektör seçin"
             kaynak="Kaynak: TCMB banka kartı ve kredi kartı harcama tutarı (EVDS)."
             siklik="hafta"
@@ -156,7 +156,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Sektörler, {gunYaz(son.tarih)} ile biten hafta</h2>
+              <h2 class="bolum-baslik">Sektörler, {gunYaz(son.tarih)} ile Biten Hafta</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -184,7 +184,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 TCMB her hafta, Türkiye’deki bankaların POS cihazlarından yerli ve yabancı banka kartları ve kredi kartlarıyla
                 yapılan harcamaları sektörlere göre yayımlar. Sanal POS’lar da dahildir. Kartla nakit avans ve nakit

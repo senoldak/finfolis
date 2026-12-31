@@ -1,5 +1,5 @@
 ---
-title: "Çin hisseleri yetkililerin destek hamlesi sonrasındaki kazançlarını sildi"
+title: "Çin Hisseleri Yetkililerin Destek Hamlesi Sonrasındaki Kazançlarını Sildi"
 description: "Çin hisseleri, geçen ay yetkililerin açıkladığı destek hamlesinin ardından elde ettiği tüm kazançları kaybetti. CSI 300 Endeksi 3.904,10 seviyesine geriledi."
 date: 2026-12-25T05:51:57.000Z
 category: "piyasalar"

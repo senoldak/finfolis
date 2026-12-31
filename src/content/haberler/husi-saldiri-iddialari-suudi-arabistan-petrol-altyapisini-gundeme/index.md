@@ -1,5 +1,5 @@
 ---
-title: "Husi saldırı iddiaları Suudi Arabistan petrol altyapısını gündeme getirdi"
+title: "Husi Saldırı İddiaları Suudi Arabistan Petrol Altyapısını Gündeme Getirdi"
 description: "Yemen'deki Husiler Suudi Arabistan'daki boru hattı ve rafinerilere saldırdıklarını öne sürerken, yetkililer deniz trafiğinin sürdüğünü bildirdi. Günlük 7 milyon varil taşıma kapasiteli Doğu-Batı hattının sonundaki Yanbu limanı piyasalar tarafından izleniyor."
 date: 2026-12-18T21:34:46.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Dangote rafinerisi yerel ham petrol kullanımını artırıyor"
+title: "Dangote Rafinerisi Yerel Ham Petrol Kullanımını Artırıyor"
 description: "Nijerya'daki Dangote rafinerisi, Kasım ayında ithal ham petrol alımını azaltarak yerel kaynaklara yöneldi. Rafinerinin yerel ham petrol kullanım oranı Ekim ayındaki yüzde 83,9 seviyesinden yüzde 91,4'e yükseldi."
 date: 2026-12-29T16:30:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2030"
   olay: "Dangote Grubu'nun stratejik yatırım planı dönemi"
-tablo: {"baslik":"Dangote Rafinerisi yerel ham Petrol payı","sutunlar":["Dönem","Yerel Ham Petrol Payı"],"satirlar":[["Ekim 2026","yüzde 83,9"],["Kasım 2026","yüzde 91,4"]]}
+tablo: {"baslik":"Dangote Rafinerisi Yerel Ham Petrol Payı","sutunlar":["Dönem","Yerel Ham Petrol Payı"],"satirlar":[["Ekim 2026","yüzde 83,9"],["Kasım 2026","yüzde 91,4"]]}
 why_matters: "Rafinerinin yerel kaynaklara yönelmesi, Nijerya'nın enerji tedarik zincirinde dışa bağımlılığını azaltma ve yerel üretimi güçlendirme stratejisi açısından önem taşıyor."
 key_points:
   - "Kasım ayında ithal ham petrol alımı yüzde 47 azaldı"

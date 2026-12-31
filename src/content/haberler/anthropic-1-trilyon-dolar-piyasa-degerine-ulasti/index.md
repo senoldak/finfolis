@@ -1,5 +1,5 @@
 ---
-title: "Anthropic 1 trilyon dolar piyasa değerine ulaştı"
+title: "Anthropic 1 Trilyon Dolar Piyasa Değerine Ulaştı"
 description: "Yapay zekâ şirketi Anthropic, 19 Kasım 2026'da Nasdaq borsasında işlem görmeye başlamasının ardından 1 trilyon dolarlık piyasa değerine ulaşan en genç şirket oldu. 2021 yılında kurulan şirket, bu seviyeye ulaşan en yeni kuruluş olarak kayıtlara geçti."
 date: 2026-12-07T01:04:31.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "Yüzde 15"
   - etiket: "Google payı"
     deger: "Yüzde 14"
-tablo: {"baslik":"Anthropic piyasa değeri gelişimi","sutunlar":["Tarih","Değer (Milyar Dolar)"],"satirlar":[["Mart 2025","61,5"],["Eylül 2025","183"],["Şubat 2026","380"],["Mayıs 2026","965"]]}
+tablo: {"baslik":"Anthropic Piyasa Değeri Gelişimi","sutunlar":["Tarih","Değer (Milyar Dolar)"],"satirlar":[["Mart 2025","61,5"],["Eylül 2025","183"],["Şubat 2026","380"],["Mayıs 2026","965"]]}
 why_matters: "Anthropic'in ulaştığı piyasa değeri, büyük teknoloji şirketlerinin yapay zekâ alanındaki yatırımlarını ve şirketin bu sektördeki konumunu yansıtıyor."
 key_points:
   - "Anthropic, 19 Kasım 2026 tarihinde Nasdaq borsasında işlem görmeye başladı."

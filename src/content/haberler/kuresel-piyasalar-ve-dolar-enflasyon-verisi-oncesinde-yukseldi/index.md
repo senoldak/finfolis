@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve dolar enflasyon verisi öncesinde yükseldi"
+title: "Küresel Piyasalar ve Dolar Enflasyon Verisi Öncesinde Yükseldi"
 description: "MSCI Dünya endeksi yüzde 0,1 artış kaydetti. ABD kasım ayı enflasyon raporu 23 Aralık 2026 tarihinde yayımlandı."
 date: 2026-12-23T11:12:00.000Z
 category: "ekonomi"

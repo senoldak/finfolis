@@ -1,5 +1,5 @@
 ---
-title: "Cipla ikinci çeyrekte net kârını yüzde 35 düşürdü"
+title: "Cipla İkinci Çeyrekte Net Kârını Yüzde 35 Düşürdü"
 description: "İlaç üreticisi Cipla, Eylül ayında sona eren ikinci çeyrekte net kârının yüzde 35 azalarak 8,78 milyar rupi olduğunu açıkladı. Şirketin toplam gelirleri ise yüzde 2 gerileme gösterdi."
 date: 2026-10-27T10:11:06.000Z
 category: "piyasalar"

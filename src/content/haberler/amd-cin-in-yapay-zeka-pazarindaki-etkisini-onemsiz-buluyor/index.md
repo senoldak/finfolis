@@ -1,5 +1,5 @@
 ---
-title: "AMD Çin'in yapay zekâ pazarındaki etkisini önemsiz buluyor"
+title: "AMD Çin'in Yapay Zekâ Pazarındaki Etkisini Önemsiz Buluyor"
 description: "AMD, 2027 yılı için yüzde 80'in üzerinde gelir büyümesi hedefinde ısrar ediyor. Finans direktörü Jean Hu, Çin pazarındaki kısıtlamaların şirketin genel hedeflerini riske atmadığını belirtti."
 date: 2026-12-08T13:09:37.000Z
 category: "borsa"

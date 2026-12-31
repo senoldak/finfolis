@@ -1,5 +1,5 @@
 ---
-title: "Tüketici güveni üç yılı aşkın sürenin en düşük seviyesine geriledi"
+title: "Tüketici Güveni Üç Yılı Aşkın Sürenin En Düşük Seviyesine Geriledi"
 description: "Tüketici güveni, enflasyon ve faiz artışı endişeleriyle üç yılı aşkın sürenin en düşük noktasına geriledi. S&P Global verilerine göre ekim ayında hanelerin yüzde 57'si daha yüksek faiz oranları bekliyor."
 date: 2026-10-19T10:15:40.000Z
 category: "ekonomi"

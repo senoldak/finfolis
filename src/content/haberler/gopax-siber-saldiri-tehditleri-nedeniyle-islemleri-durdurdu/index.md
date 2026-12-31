@@ -1,5 +1,5 @@
 ---
-title: "Gopax siber saldırı tehditleri nedeniyle işlemleri durdurdu"
+title: "Gopax Siber Saldırı Tehditleri Nedeniyle İşlemleri Durdurdu"
 description: "Güney Koreli kripto para borsası Gopax, potansiyel bir siber saldırı tehdidi almasının ardından işlemlerini ve hizmetlerini geçici olarak askıya aldı. Borsa, müşteri varlıklarını korumak için önlemler artırırken, işlemler 6 Kasım 2026 tarihinde durduruldu."
 date: 2026-11-06T11:39:24.000Z
 category: "kripto"

@@ -179,11 +179,9 @@ test('kalkanNotlari: kalkanların değiştirdiğini kısa notla verir, değişik
     govde: ['A. B. C. D.', 'A. B.\n\nC. D.'],
     alanlar: { why_matters: ['x'.repeat(500), ''], perspektif: ['Sağlam.', 'Sağlam.'], kisa: ['Bitti.0', 'Bitti.'] },
     maddeler: [['a', 'b', 'c'], ['a', 'b']],
-    basliklar: [['grafik', 'Her Kelimesi Büyük Başlık', 'Her kelimesi büyük başlık'], ['tablo', undefined, undefined]],
   });
   assert.deepEqual(notlar, [
-    'gövde 1→2 paragraf', 'why_matters atıldı (500 krk)', 'kisa sonu temizlendi', '1 key_points maddesi atıldı', 'grafik başlığı cümle düzenine indi',
+    'gövde 1→2 paragraf', 'why_matters atıldı (500 krk)', 'kisa sonu temizlendi', '1 key_points maddesi atıldı',
   ]);
-  assert.deepEqual(kalkanNotlari({ govde: ['## Başlık Büyük Yazıldı\n\nMetin.', '## Başlık büyük yazıldı\n\nMetin.'] }), ['1 ara başlık cümle düzenine indi']);
   assert.deepEqual(kalkanNotlari({ govde: ['A.\n\nB.', 'A.\n\nB.'], alanlar: { why_matters: [undefined, ''] }, maddeler: [undefined, []] }), []);
 });

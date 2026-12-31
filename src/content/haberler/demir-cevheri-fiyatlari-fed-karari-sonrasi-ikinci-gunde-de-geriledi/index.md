@@ -1,5 +1,5 @@
 ---
-title: "Demir cevheri fiyatları Fed kararı sonrası ikinci günde de geriledi"
+title: "Demir Cevheri Fiyatları Fed Kararı Sonrası İkinci Günde de Geriledi"
 description: "ABD Merkez Bankası'nın faiz artırım kararına rağmen demir cevheri vadeli işlemleri ve spot piyasa fiyatları düşüş eğilimini sürdürdü. 11 Aralık 2026 tarihli verilere göre, Qingdao limanındaki spot ürünlerin tamamında 1 ila 3 yuan arasında değer kaybı yaşandı."
 date: 2026-12-11T11:00:23.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "785 yuan/wmt"
   - etiket: "Yurt içi cevher endeksi"
     deger: "797,01 yuan/mt"
-tablo: {"baslik":"Demir cevheri spot endeksleri (yuan/wmt)","sutunlar":["Endeks","Fiyat"],"satirlar":[["61'lik liman spot","643"],["65'lik liman spot","785"],["58'lik liman spot","610"]]}
+tablo: {"baslik":"Demir Cevheri Spot Endeksleri (Yuan/Wmt)","sutunlar":["Endeks","Fiyat"],"satirlar":[["61'lik liman spot","643"],["65'lik liman spot","785"],["58'lik liman spot","610"]]}
 why_matters: "Demir cevheri fiyatlarındaki hareketlilik, küresel çelik üretimi ve hammadde maliyetleri üzerinde belirleyici bir rol oynadığı için piyasalar tarafından yakından izleniyor."
 cover: kapak.png
 coverAlt: "Küresel · Demir cevheri fiyatları Fed kararı sonrası ikinci günde de geriledi"

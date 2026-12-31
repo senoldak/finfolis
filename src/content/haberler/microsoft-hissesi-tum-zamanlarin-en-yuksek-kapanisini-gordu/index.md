@@ -1,5 +1,5 @@
 ---
-title: "Microsoft hissesi tüm zamanların en yüksek kapanışını gördü"
+title: "Microsoft Hissesi Tüm Zamanların En Yüksek Kapanışını Gördü"
 description: "Microsoft hissesi, 4 Kasım 2026 kapanışında $555,80 ile tüm zamanların en yüksek günlük kapanışına ulaştı; önceki rekor $543,45 idi."
 date: 2026-11-03T21:00:00.000Z
 category: "borsa"

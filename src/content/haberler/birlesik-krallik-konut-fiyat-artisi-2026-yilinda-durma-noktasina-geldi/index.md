@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Krallık'ta konut fiyat artışı 2026 yılında durma noktasına geldi"
+title: "Birleşik Krallık'ta Konut Fiyat Artışı 2026 Yılında Durma Noktasına Geldi"
 description: "Birleşik Krallık'ta konut fiyatları, artan borçlanma maliyetleri ve enflasyon baskısıyla yıl genelinde ivme kaybetti. Aralık ayında ortalama konut fiyatı yıllık bazda yüzde 0,1 düşüşle 270.693 sterline geriledi."
 date: 2026-12-30T07:27:40.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Nationwide, konut fiyatlarının yüzde 1 oranında sınırlı bir artış göstermesini bekliyor."
-tablo: {"baslik":"2026 son çeyrek bölgesel konut fiyat performansı","sutunlar":["Bölge","Yıllık Değişim (yüzde)"],"satirlar":[["Kuzey İngiltere","5,4"],["Doğu Midlands","-2,3"]]}
+tablo: {"baslik":"2026 Son Çeyrek Bölgesel Konut Fiyat Performansı","sutunlar":["Bölge","Yıllık Değişim (yüzde)"],"satirlar":[["Kuzey İngiltere","5,4"],["Doğu Midlands","-2,3"]]}
 why_matters: "Birleşik Krallık'taki konut fiyatlarının seyri ve borçlanma maliyetleri, hane halkı bütçelerini ve genel ekonomik güveni doğrudan etkiliyor."
 key_points:
   - "Aralık ayında ortalama konut fiyatı yıllık bazda yüzde 0,1 düştü."

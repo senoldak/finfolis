@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "Altın ve enerji hariç cari denge 2012'den bu yana fazla veriyor"
 coverSitede: false
 uretim: yazi-isleri
-title: "Altın ve enerji hariç cari denge 2012'den bu yana fazla veriyor"
+title: "Altın ve Enerji Hariç Cari Denge 2012'den Bu Yana Fazla Veriyor"
 description: "Cari işlemler dengesini enerji ve parasal olmayan altın kalemlerinden ayırarak 2003–2025 yıllık serisinde işaretin ve büyüklüğün nerede değiştiğine baktık."
 category: ekonomi
 why_matters: "Cari denge, ülkenin dünyayla mal, hizmet ve gelir alışverişinin net sonucudur; açığın ne kadarının enerji ve altın ticaretinden geldiğini bilmek, manşet rakamın neyi topladığını anlamayı kolaylaştırır."
@@ -22,7 +22,7 @@ Ama aynı seriyi iki kalemden ayırınca başka bir tarih çıkıyor. Türkiye C
 
 Okur açısından bu ayrım önemli bir gerçeğe işaret ediyor: Manşette okunan cari açık tek bir bütün değil. İçinde petrol, doğal gaz ve kömür gibi enerji ürünlerinin dış ticareti, altın ticareti ve geri kalan tüm mal ve hizmet alışverişi var. 23 yıllık seride bu parçaların hangi yıllarda yön ya da büyüklük değiştirdiğini yalnızca rakamlara bakarak izlediğimizde, kırılmanın nerede yaşandığı netleşiyor.
 
-## Üç kalem, bir denge
+## Üç Kalem, Bir Denge
 
 Önce terimler. Enerji kalemi, dış ticaret sınıflamasının 27. fasılıdır: mineral yakıtlar, mineral yağlar ve bunların ürünleri. Parasal olmayan altın, merkez bankasının rezerv varlığı olarak tutmadığı altının dış ticaretidir. Her iki kalemde de ihracat eksi ithalat net değeri verir. TCMB'nin yayımladığı altın ve enerji hariç cari işlemler hesabı, toplam cari dengeden bu iki net değerin çıkarılmasıyla elde edilen dengedir.
 
@@ -33,7 +33,7 @@ Okur açısından bu ayrım önemli bir gerçeğe işaret ediyor: Manşette okun
 
 Bu yazıda kırılmayı iki ölçütle tanımladık. Birincisi işaret: altın ve enerji hariç denge eksiden artıya ya da artıdan eksiye geçtiyse ve yeni işaret en az üç yıl sürdüyse. İkincisi büyüklük: aynı denge bir yılda önceki yıla göre yirmi milyar dolardan fazla değiştiyse. İki ölçüt de yalnız seriye bakar; o yıl ne olduğunu sormaz. Bu tanımla altı kırılma yılı çıkıyor: 2010 yılı, 2012 yılı ve 2018–2021 arasındaki dört yıl.
 
-## 2003–2011: açık büyürken çekirdek sıfır çevresinde
+## 2003–2011: Açık Büyürken Çekirdek Sıfır Çevresinde
 
 Yolculuğa 2003 yılından başlayalım. O yıl toplam cari denge eksi 7,6 milyar dolardı. Enerji ticaretinin net açığı eksi 10,6 milyar dolar, altının net değeri eksi 2,5 milyar dolardı. Bu iki kalem dışarıda bırakıldığında kalan denge 5,6 milyar dolar fazla veriyordu.
 
@@ -43,7 +43,7 @@ Sonraki yıllarda toplam açık hızla büyüdü. 2007 yılında eksi 36,9 milya
 
 2011 yılında iki seri de 2003–2025 arasındaki en düşük değerini aldı. Toplam cari denge eksi 74,4 milyar dolar, altın ve enerji hariç denge eksi 22 milyar dolar oldu. Enerjinin net açığı eksi 47,6 milyar dolara ulaşmıştı.
 
-## 2012 yılı: işaretin döndüğü yıl
+## 2012 Yılı: İşaretin Döndüğü Yıl
 
 ![Çizgi grafik: Toplam cari denge yalnız 2019 yılında artıya geçti, altın ve enerji hariç denge 2012 yılından bu yana artıda: Toplam: 2003 yılında −7,55 milyar dolar, 2004 yılında −14,20 milyar dolar, 2005 yılında −20,98 milyar dolar, 2006 yılında −31,16 milyar dolar, 2007 yılında −36,95 milyar dolar, 2008 yılında −39,43 milyar dolar, 2009 yılında −11,36 milyar dolar, 2010 yılında −44,63 milyar dolar, 2011 yılında −74,40 milyar dolar, 2012 yılında −41,80 milyar dolar, 2013 yılında −49,33 milyar dolar, 2014 yılında −32,11 milyar dolar, 2015 yılında −21,35 milyar dolar, 2016 yılında −22,17 milyar dolar, 2017 yılında −35,14 milyar dolar, 2018 yılında −14,61 milyar dolar, 2019 yılında 15,01 milyar dolar, 2020 yılında −31,02 milyar dolar, 2021 yılında −7,07 milyar dolar, 2022 yılında −46,67 milyar dolar, 2023 yılında −41,82 milyar dolar, 2024 yılında −13,59 milyar dolar, 2025 yılında −30,28 milyar dolar; Altın ve enerji hariç: 2003 yılında 5,56 milyar dolar, 2004 yılında 2,19 milyar dolar, 2005 yılında 1,39 milyar dolar, 2006 yılında −2,53 milyar dolar, 2007 yılında −3,86 milyar dolar, 2008 yılında 2,69 milyar dolar, 2009 yılında 11,62 milyar dolar, 2010 yılında −10,14 milyar dolar, 2011 yılında −22,05 milyar dolar, 2012 yılında 4,90 milyar dolar, 2013 yılında 10,08 milyar dolar, 2014 yılında 20,46 milyar dolar, 2015 yılında 8,20 milyar dolar, 2016 yılında 0,13 milyar dolar, 2017 yılında 7,69 milyar dolar, 2018 yılında 31,92 milyar dolar, 2019 yılında 57,57 milyar dolar, 2020 yılında 15,59 milyar dolar, 2021 yılında 37,13 milyar dolar, 2022 yılında 52,85 milyar dolar, 2023 yılında 36,55 milyar dolar, 2024 yılında 49,11 milyar dolar, 2025 yılında 37,08 milyar dolar.](./graf-2.svg)
 *Yıllık cari işlemler dengesi, dolar. Kaynak: TCMB.*
@@ -56,7 +56,7 @@ Dönemin bir başka özelliği, çekirdek fazlanın dalgalı seyri. 2014 yılın
 
 Aynı yıllarda iki dengenin arası açık kaldı. 2017 yılında altın ve enerji hariç denge 7,7 milyar dolar fazla verirken toplam cari denge eksi 35,1 milyar dolardı. O yıl enerjinin net değeri eksi 32,9 milyar dolar, altının net değeri eksi 10 milyar dolardı. Enerji açığı bir yıl önce, 2016 yılında, eksi 24,1 milyar dolara inmişti; bu, 2005 yılından sonraki en dar enerji açığı.
 
-## 2018–2021: dört yıllık salınım
+## 2018–2021: Dört Yıllık Salınım
 
 Büyüklük ölçütümüze göre ikinci kırılma kümesi 2018–2021 arasında. 2018 yılında altın ve enerji hariç denge bir önceki yıla göre 24,2 milyar dolar artarak 31,9 milyar dolara çıktı. 2019 yılında 25,6 milyar dolar daha artıp 57,6 milyar dolara ulaştı. Toplam cari denge de bu yıl 15 milyar dolar fazla verdi.
 
@@ -67,7 +67,7 @@ Büyüklük ölçütümüze göre ikinci kırılma kümesi 2018–2021 arasında
 
 2020 yılında seri bu kez aşağı kırıldı. Altın ve enerji hariç denge bir önceki yıla göre 42 milyar dolar geriledi ve 15,6 milyar dolara indi. Bu, serideki en büyük yıllık daralma. Yine de işaret artıda kaldı. Aynı yıl altının net değeri eksi 22,4 milyar dolar oldu; toplam cari denge eksi 31 milyar dolara döndü. 2021 yılında çekirdek denge 21,5 milyar dolar artarak 37,1 milyar dolara çıktı, toplam denge eksi 7,1 milyar dolara iyileşti.
 
-## 2022 yılı ve sonrası: enerji ve altının ağırlığı
+## 2022 Yılı ve Sonrası: Enerji ve Altının Ağırlığı
 
 2022 yılında enerjinin net açığı eksi 80,1 milyar dolara yükseldi; bu, 2003 yılı açığının 7,6 katı. Enerji ithalatı ise 2003 yılında 11,6 milyar dolardı, 2022 yılında 96,5 milyar dolara çıktı. Altının net değeri eksi 19,4 milyar dolardı. İki kalemin birlikte açığı eksi 99,5 milyar dolara ulaştı. Aynı yıl altın ve enerji hariç denge 52,8 milyar dolar fazla verdi, toplam cari denge eksi 46,7 milyar dolar oldu.
 
@@ -81,7 +81,7 @@ Son veri Ağustos 2026. Son on iki ayın toplamında cari denge eksi 42,1 milyar
 ![Tablo: Enerji ithalatı büyürken altın ve enerji hariç denge 2012 yılından bu yana fazla verdi: Enerji ithalatı: 2003 yılında 11,6 milyar dolar, 2011 yılında 54,1 milyar dolar, 2019 yılında 41,7 milyar dolar, 2022 yılında 96,5 milyar dolar, 2025 yılında 62,5 milyar dolar; Hariç denge: 2003 yılında 5,6 milyar dolar, 2011 yılında −22,0 milyar dolar, 2019 yılında 57,6 milyar dolar, 2022 yılında 52,8 milyar dolar, 2025 yılında 37,1 milyar dolar.](./graf-5.svg)
 *Enerji ithalatı ve altın ile enerji hariç cari denge, yıllık, dolar. Kaynak: TCMB.*
 
-## Ayrıştırmanın başka okumaları
+## Ayrıştırmanın Başka Okumaları
 
 Bu ayrıştırmanın kolay bir yanlış okuması var: altın ve enerji hariç denge fazla verdiği için açığın yalnız bu iki kalemden geldiği sonucuna varmak. Rakamlar bunu söylemiyor. Enerji ve altın ticareti de ekonominin bir parçası; onları hesaptan çıkarmak bir muhasebe ayrımıdır, bir açıklama değil. 2025 yılında enerjinin net açığı eksi 47,3 milyar dolardı ve bu açık, toplam dengenin içinde gerçek bir dış ödemedir.
 
@@ -89,7 +89,7 @@ Bu ayrıştırmanın kolay bir yanlış okuması var: altın ve enerji hariç de
 
 Üçüncüsü, çekirdek dengenin sürekli fazla vermesi, o dengenin içindeki kalemlerin hep aynı kaldığı anlamına gelmiyor. Bu denge mal ticaretinin enerji ve altın dışındaki kısmını, turizm dahil hizmetleri, yatırım gelirlerini ve faiz ödemelerini birlikte topluyor. 2016 yılında 130 milyon dolara inen fazla ile 2019 yılında ulaşılan 57,6 milyar dolar, aynı adı taşısa da çok farklı bileşimlerden oluşmuş olabilir.
 
-## Dolar cinsinden bir serinin sınırları
+## Dolar Cinsinden Bir Serinin Sınırları
 
 Serinin okunmasında akılda tutulacak birkaç ölçüm sınırı var. Rakamlar cari ABD doları cinsinden. 2003 yılında bir milyar dolar ile 2025 yılında bir milyar dolar, ne ekonominin büyüklüğüne göre ne de dolar fiyatlarındaki değişime göre aynı ağırlığı taşır. Bu yazıda dengeyi milli gelire oranlamadık; oranlamak bazı yılların sırasını değiştirebilir.
 
@@ -97,7 +97,7 @@ Yıllık toplam, takvim yılının on iki ayının toplamıdır. Bu, yıl içind
 
 Enerji kalemi dış ticaret sınıflamasındaki 27. fasıla dayanıyor; bu fasıl ham petrol ve doğal gazın yanında kömürü ve rafine ürünleri de kapsar; kalemin içindeki ürünlerin payı yıldan yıla değişebilir. Son olarak ödemeler dengesi istatistikleri sonradan güncellenebilir; buradaki rakamlar 23 Ekim 2026 tarihinde EVDS'den çekilen değerlerdir.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 TCMB'nin Elektronik Veri Dağıtım Sistemi'nden (EVDS) cari işlemler hesabı, parasal olmayan altın ve enerji dış ticareti veri grubundaki dört seriyi aldık: cari işlemler hesabı, parasal olmayan altın net, enerji (27. fasıl) net, altın ve enerji hariç cari işlemler hesabı. Aylık serileri EVDS'nin on iki aylık toplam formülüyle çektik; her yılın aralık değeri o takvim yılının toplamıdır. Ağustos 2026 değeri son on iki ayın toplamıdır. Yıllık değişimi bir yılın değerinden önceki yılın değerini çıkararak hesapladık. Kırılma için iki ölçüt kullandık: altın ve enerji hariç dengenin işareti değişip en az üç yıl sürdüyse ya da denge bir yılda yirmi milyar dolardan fazla değiştiyse o yılı kırılma saydık. 2011 yılı ile 2019 yılı karşılaştırmasında her parçanın iki yıl arasındaki farkını aldık. Rakamlar milyon dolardan milyar dolara yuvarlanarak yazıldı.
 

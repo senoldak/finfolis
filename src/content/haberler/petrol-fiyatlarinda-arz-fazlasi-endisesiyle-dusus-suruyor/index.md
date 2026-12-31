@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatlarında arz fazlası endişesiyle düşüş sürüyor"
+title: "Petrol Fiyatlarında Arz Fazlası Endişesiyle Düşüş Sürüyor"
 description: "Petrol fiyatları, arzın talebi karşıladığına ve bazı bölgelerde aştığına dair işaretlerin artmasıyla üst üste dördüncü gün geriledi. Brent petrolün varil fiyatı 89,49 dolara, ABD tipi ham petrolün varil fiyatı ise 81,09 dolara indi."
 date: 2026-12-08T08:43:36.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "267,1 milyon"
   - etiket: "Çin günlük ithalat (varil)"
     deger: "12,24 milyon"
-grafik: {"baslik":"Petrol fiyatlarındaki günlük değişim","simge":"sepet","birimEtiket":"dolar","birim":5,"satirlar":[{"etiket":"Brent petrol","metin":"89,49","deger":89.49},{"etiket":"ABD tipi ham petrol","metin":"81,09","deger":81.09}]}
+grafik: {"baslik":"Petrol Fiyatlarındaki Günlük Değişim","simge":"sepet","birimEtiket":"dolar","birim":5,"satirlar":[{"etiket":"Brent petrol","metin":"89,49","deger":89.49},{"etiket":"ABD tipi ham petrol","metin":"81,09","deger":81.09}]}
 why_matters: "Petrol fiyatlarındaki arz fazlası beklentisi, küresel enerji maliyetlerini ve üretici ülkelerin gelir dengelerini doğrudan etkileyen kritik bir göstergedir."
 key_points:
   - "Brent petrol 89,49 dolara, ABD tipi ham petrol 81,09 dolara geriledi"

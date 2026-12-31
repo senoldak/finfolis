@@ -1,5 +1,5 @@
 ---
-title: "Avrupa hisseleri kayıplarını sildi"
+title: "Avrupa Hisseleri Kayıplarını Sildi"
 description: "Avrupa borsaları, ABD ile İran arasında barış umutlarının artmasıyla kayıplarını telafi etti. Brent ham petrolün varil fiyatı 115 dolar oldu."
 date: 2026-10-27T12:51:16.000Z
 category: "piyasalar"

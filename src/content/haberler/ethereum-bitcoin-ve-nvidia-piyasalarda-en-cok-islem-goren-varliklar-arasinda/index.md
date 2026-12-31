@@ -1,5 +1,5 @@
 ---
-title: "Ethereum, Bitcoin ve Nvidia piyasalarda en çok işlem gören varlıklar arasında"
+title: "Ethereum, Bitcoin ve Nvidia Piyasalarda En Çok İşlem Gören Varlıklar Arasında"
 description: "Ethereum, Hyperliquid, Bitcoin, gümüş ve Nvidia, 8 Aralık 2026 haftasında en çok işlem gören sürekli vadeli işlem sözleşmeleri oldu. Bitcoin haftalık bazda yüzde 22 değer kaybetti."
 date: 2026-12-08T17:54:43.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Fed faiz kararı"
-tablo: {"baslik":"Varlıkların haftalık değişim oranları","sutunlar":["Varlık","Değişim (Yüzde)"],"satirlar":[["Bitcoin","-22"],["Ethereum","-15"],["Hyperliquid","-14"],["Nvidia","-16"]]}
+tablo: {"baslik":"Varlıkların Haftalık Değişim Oranları","sutunlar":["Varlık","Değişim (Yüzde)"],"satirlar":[["Bitcoin","-22"],["Ethereum","-15"],["Hyperliquid","-14"],["Nvidia","-16"]]}
 why_matters: "Piyasalardaki bu hareketlilik, teknoloji ve kripto dünyasındaki şifreleme endişeleri ile yaklaşan Fed faiz kararlarının yatırımcı iştahı üzerindeki etkisini yansıtıyor."
 key_points:
   - "Bitcoin haftalık bazda yüzde 22 değer kaybederek 41.300 dolar seviyesini test etti."

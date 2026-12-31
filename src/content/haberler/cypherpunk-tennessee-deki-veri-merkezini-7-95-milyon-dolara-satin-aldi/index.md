@@ -1,5 +1,5 @@
 ---
-title: "Cypherpunk, Tennessee'deki veri merkezini 7,95 milyon dolara satın aldı"
+title: "Cypherpunk, Tennessee'deki Veri Merkezini 7,95 Milyon Dolara Satın Aldı"
 description: "Cypherpunk Technologies, Zcash madencilik faaliyetlerini genişletmek amacıyla Tennessee'de 15 megavatlık bir veri merkezini nakit ödeme ile bünyesine kattı. Şirket, bu yatırımla Zcash ağındaki toplam işlem gücünün yüzde 25'ine ulaşmayı hedefliyor."
 date: 2026-12-01T19:26:48.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "9,9 milyon dolar"
   - etiket: "Üçüncü çeyrek ZEC üretimi"
     deger: "8.967,29"
-tablo: {"baslik":"Üçüncü çeyrek madencilik verileri","sutunlar":["Veri","Miktar"],"satirlar":[["Üretilen ZEC","8.967,29"],["Madencilik Geliri","9,9 milyon dolar"]]}
+tablo: {"baslik":"Üçüncü Çeyrek Madencilik Verileri","sutunlar":["Veri","Miktar"],"satirlar":[["Üretilen ZEC","8.967,29"],["Madencilik Geliri","9,9 milyon dolar"]]}
 why_matters: "Şirketlerin Zcash ağındaki madencilik yatırımlarını artırması, finansal gizlilik odaklı blokzincir teknolojilerine yönelik kurumsal ilginin bir göstergesi olarak değerlendiriliyor."
 key_points:
   - "Tennessee'de 15 megavatlık veri merkezi 7,95 milyon dolara satın alındı."

@@ -1,5 +1,5 @@
 ---
-title: "Filipinler merkez bankası enflasyon tahminlerinde hava olaylarını hesaba katıyor"
+title: "Filipinler Merkez Bankası Enflasyon Tahminlerinde Hava Olaylarını Hesaba Katıyor"
 description: "Filipinler merkez bankası, enflasyonu kontrol altına almaya çalışırken petrol şokları ve şiddetli hava olaylarına karşı hazırlık yapıyor. Ülkede enflasyon eylül ayında yüzde 7,2 seviyesine ulaştı."
 date: 2026-10-14T04:24:28.000Z
 category: "piyasalar"

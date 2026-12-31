@@ -1,5 +1,5 @@
 ---
-title: "Kripto para ve teknoloji sektöründeki gelişmeler piyasaları sarstı"
+title: "Kripto Para ve Teknoloji Sektöründeki Gelişmeler Piyasaları Sarstı"
 description: "Binance borsasında yaşanan milyarlarca dolarlık hırsızlık ve yapay zeka maliyetlerinin baskıladığı teknoloji hisseleri piyasalarda dalgalanmaya yol açtı. Binance saldırısında çalınan kripto paraların değeri 6,4 milyar doları buldu."
 date: 2026-11-01T03:00:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Avrupalı rakipler BP'nin Kuzey Denizi portföyü için yarışıyor"
+title: "Avrupalı Rakipler BP'nin Kuzey Denizi Portföyü İçin Yarışıyor"
 description: "Enerji firmaları ve özel sermaye yatırımcıları, BP'nin Kuzey Denizi'ndeki petrol ve gaz varlıklarını satın almak için önde gelen adaylar arasında yer alıyor. Satış sürecinin, şirketin borçlarını azaltma planının bir parçası olarak yürütüldüğü belirtiliyor."
 date: 2026-11-29T07:00:46.000Z
 category: "piyasalar"

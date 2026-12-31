@@ -1,5 +1,5 @@
 ---
-title: "Riot Platforms ve American Bitcoin üçüncü çeyrek finansal sonuçlarını açıkladı"
+title: "Riot Platforms ve American Bitcoin Üçüncü Çeyrek Finansal Sonuçlarını Açıkladı"
 description: "Riot Platforms ve American Bitcoin, 2026 yılının üçüncü çeyreğine ilişkin finansal verilerini paylaştı. Şirketler, veri merkezi yatırımları ve Bitcoin varlıkları üzerinden stratejilerini şekillendiriyor."
 date: 2026-11-05T22:43:18.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "Riot Platforms'un 573 milyon dolarlık köprü finansman kredisinin vadesi dolacak."
-tablo: {"baslik":"Şirketlerin üçüncü çeyrek finansal göstergeleri","sutunlar":["Şirket","Gelir (Milyon Dolar)"],"satirlar":[["Riot Platforms","181,4"],["American Bitcoin","63,4"]]}
+tablo: {"baslik":"Şirketlerin Üçüncü Çeyrek Finansal Göstergeleri","sutunlar":["Şirket","Gelir (Milyon Dolar)"],"satirlar":[["Riot Platforms","181,4"],["American Bitcoin","63,4"]]}
 why_matters: "Bitcoin madenciliği yapan şirketlerin, artan enerji maliyetleri ve değişen piyasa koşulları karşısında yapay zeka ve veri merkezi yatırımlarına yönelerek iş modellerini dönüştürmeye çalıştıklarını gösteriyor."
 key_points:
   - "Riot Platforms, Corsicana yerleşkesi için 28 milyar dolarlık kira sözleşmesi imzaladı."

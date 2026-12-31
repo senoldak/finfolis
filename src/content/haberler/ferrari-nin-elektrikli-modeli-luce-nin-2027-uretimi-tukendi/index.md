@@ -1,5 +1,5 @@
 ---
-title: "Ferrari'nin elektrikli modeli Luce'nin 2027 üretimi tükendi"
+title: "Ferrari'nin Elektrikli Modeli Luce'nin 2027 Üretimi Tükendi"
 description: "Ferrari'nin ilk elektrikli aracı Luce'nin 2027 yılı için planlanan tüm üretimi satıldı. Otomobilin başlangıç fiyatı 560.800 dolar olarak açıklandı."
 date: 2026-11-06T19:31:32.000Z
 category: "ekonomi"

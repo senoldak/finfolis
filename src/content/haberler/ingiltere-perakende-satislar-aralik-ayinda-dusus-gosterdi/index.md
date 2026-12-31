@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de perakende satışlar aralık ayında düşüş gösterdi"
+title: "İngiltere'de Perakende Satışlar Aralık Ayında Düşüş Gösterdi"
 description: "İngiltere'de perakende sektörü, aralık ayında satışların gerilemesiyle zor bir dönemden geçiyor. Perakendecilerin yarısı satışların geçen yılın aynı dönemine göre azaldığını belirtti."
 date: 2026-12-22T11:01:13.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Şubat 2027"
   olay: "İngiltere Merkez Bankası'nın faiz kararı bekleniyor."
-tablo: {"baslik":"Perakende satış dengesi değişimi","sutunlar":["Dönem","Denge"],"satirlar":[["Kasım","+9"],["Aralık","-16"],["Ocak (Tahmin)","-35"]]}
+tablo: {"baslik":"Perakende Satış Dengesi Değişimi","sutunlar":["Dönem","Denge"],"satirlar":[["Kasım","+9"],["Aralık","-16"],["Ocak (Tahmin)","-35"]]}
 why_matters: "Perakende satış verileri, hane halkının harcama eğilimini ve enflasyonun ekonomik aktivite üzerindeki etkisini göstermesi açısından kritik bir gösterge olarak takip ediliyor."
 key_points:
   - "Perakendecilerin yarısı satışların geçen yılın aynı dönemine göre düştüğünü belirtti."

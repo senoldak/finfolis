@@ -1,5 +1,5 @@
 ---
-title: "Dow Jones endeksi 1.100 puandan fazla düştü"
+title: "Dow Jones Endeksi 1.100 Puandan Fazla Düştü"
 description: "Hisse senetleri, enflasyonun yüksek kalması ve artan faiz oranları endişesiyle geriledi. Kasım ayında tüketici fiyatları yıllık bazda yüzde 3,7 arttı."
 date: 2026-12-10T17:22:32.000Z
 category: "ekonomi"

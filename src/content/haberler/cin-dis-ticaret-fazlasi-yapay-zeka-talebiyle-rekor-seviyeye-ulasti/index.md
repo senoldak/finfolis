@@ -1,5 +1,5 @@
 ---
-title: "Çin dış ticaret fazlası yapay zekâ talebiyle rekor seviyeye ulaştı"
+title: "Çin Dış Ticaret Fazlası Yapay Zekâ Talebiyle Rekor Seviyeye Ulaştı"
 description: "Yılın ilk 11 ayında 1,16 trilyon dolara ulaşan dış ticaret fazlası, Çin'in geçen yılki rekorunu aşmaya hazırlandığını gösteriyor. Kasım ayında ihracat geçen yılın aynı dönemine göre yüzde 30,2 arttı."
 date: 2026-12-08T07:27:18.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 112,1"
   - etiket: "Kasım ayı ithalat artışı"
     deger: "yüzde 41,8"
-grafik: {"baslik":"Kasım ayı ihracat ve ithalat değişim oranları","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"İhracat artışı","metin":"30,2","deger":30.2},{"etiket":"İthalat artışı","metin":"41,8","deger":41.8}]}
+grafik: {"baslik":"Kasım Ayı İhracat ve İthalat Değişim Oranları","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"İhracat artışı","metin":"30,2","deger":30.2},{"etiket":"İthalat artışı","metin":"41,8","deger":41.8}]}
 why_matters: "Çin'in dış ticaret fazlasındaki rekor artış, küresel teknoloji talebinin ekonomik etkilerini gösterirken, büyük ticaret ortaklarıyla yaşanan gümrük vergisi ve ithalat kısıtlamaları gibi ticaret gerilimlerini de tetikleme riski taşıyor."
 key_points:
   - "Çin'in yılın ilk 11 ayındaki dış ticaret fazlası 1,16 trilyon dolar oldu."

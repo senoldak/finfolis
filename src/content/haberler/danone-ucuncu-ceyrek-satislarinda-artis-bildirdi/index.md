@@ -1,5 +1,5 @@
 ---
-title: "Danone üçüncü çeyrek satışlarında artış bildirdi"
+title: "Danone Üçüncü Çeyrek Satışlarında Artış Bildirdi"
 description: "Danone, artan fiyatların etkisiyle üçüncü çeyrekte beklentilerin üzerinde organik satış büyümesi açıkladı. Üçüncü çeyrek satışları 7,233 milyar euroya ulaştı."
 date: 2026-10-28T08:27:18.000Z
 category: "ekonomi"

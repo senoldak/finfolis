@@ -1,5 +1,5 @@
 ---
-title: "Amerikan tahvilleri yükseldi, getiriler 2023'ten bu yana en büyük aylık düşüşünü yaşadı"
+title: "Amerikan Tahvilleri Yükseldi, Getiriler 2023'ten Bu Yana En Büyük Aylık Düşüşünü Yaşadı"
 description: "Amerika Birleşik Devletleri tahvilleri, teknoloji hisselerindeki satışların güvenli limanlara yönelimi artırmasıyla değer kazandı. Gösterge 10 yıllık tahvilin getirisi, yaklaşık üç yılın en büyük aylık düşüşünü kaydetti."
 date: 2026-10-31T11:53:53.000Z
 category: "piyasalar"

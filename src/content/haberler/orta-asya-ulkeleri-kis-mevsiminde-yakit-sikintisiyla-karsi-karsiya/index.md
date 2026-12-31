@@ -1,5 +1,5 @@
 ---
-title: "Orta Asya ülkeleri kış mevsiminde yakıt sıkıntısıyla karşı karşıya"
+title: "Orta Asya Ülkeleri Kış Mevsiminde Yakıt Sıkıntısıyla Karşı Karşıya"
 description: "Kırgızistan, Tacikistan ve Özbekistan tedarik krizine karşı acil önlemler devreye soktu. Bölge ülkeleri ihracatı kısıtlayıp ithalat vergilerini kaldırıyor."
 date: 2026-12-21T19:00:00.000Z
 category: "piyasalar"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "Mart 2027"
   olay: "Özbekistan'ın benzin ihracat yasağının sona ermesi planlanıyor."
-tablo: {"baslik":"Bölge ülkelerinin enerji önlemleri","sutunlar":["Ülke","Alınan Önlem"],"satirlar":[["Kırgızistan","Akaryakıt sübvansiyonu"],["Tacikistan","İthalat vergisi muafiyeti"],["Özbekistan","İhracat yasağı ve soruşturma"]]}
+tablo: {"baslik":"Bölge Ülkelerinin Enerji Önlemleri","sutunlar":["Ülke","Alınan Önlem"],"satirlar":[["Kırgızistan","Akaryakıt sübvansiyonu"],["Tacikistan","İthalat vergisi muafiyeti"],["Özbekistan","İhracat yasağı ve soruşturma"]]}
 why_matters: "Orta Asya'da kış aylarında yaşanan yakıt arzı sıkıntısı, bölge ülkelerinin enerji güvenliğini ve ekonomik istikrarını doğrudan etkileyerek enflasyonist baskıları artırıyor."
 key_points:
   - "Tacikistan'ın 2026 ilk yarısındaki petrol ithalatının yüzde 91'i Rusya'dan karşılandı."

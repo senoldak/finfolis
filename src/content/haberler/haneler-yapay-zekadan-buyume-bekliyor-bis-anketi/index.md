@@ -11,7 +11,7 @@ dizi:
   sira: 3
   toplam: 6
 uretim: yazi-isleri
-title: "BIS anketinde hanelerin çoğu yapay zekâdan büyüme bekliyor"
+title: "BIS Anketinde Hanelerin Çoğu Yapay Zekâdan Büyüme Bekliyor"
 description: "BIS raporundaki 31 ekonomilik ankete göre haneler yapay zekânın büyümeyi artırmasını bekliyor, istihdamda ise azalış diyenler daha kalabalık."
 category: "ekonomi"
 why_matters: "Hanelerin yapay zekâya bakışı, gelir, işsizlik ve enflasyon beklentileriyle birlikte değişiyor. Türkiye de anketin kapsadığı ekonomiler arasında."
@@ -25,7 +25,7 @@ Hanelerin çoğu yapay zekâdan büyüme bekliyor, istihdamda ise aynı iyimserl
 
 Fiyatlar konusunda en yaygın yanıt yapay zekânın enflasyonu etkilemeyeceği yönünde; etki bekleyenlerin çoğu artıştan söz ediyor. İnsanların 2026'daki kanaatini yansıtan bu yanıtlar bir ekonomik tahmin değil; yine de makaleye göre yapay zekâya ilişkin görüş, kişinin kendi geliri, işsizlik ve enflasyon hakkındaki beklentileriyle birlikte değişiyor.
 
-## Büyümede iyimserlik, istihdamda azalış beklentisi ağır basıyor
+## Büyümede İyimserlik, İstihdamda Azalış Beklentisi Ağır Basıyor
 
 Ankette katılımcılara yapay zekânın ekonomik büyümeyi, istihdamı ve enflasyonu nasıl etkileyeceği soruldu; yanıtlar “güçlü biçimde azaltır” ile “güçlü biçimde artırır” arasında uzanan beş basamaklı bir ölçekle alındı. Büyüme sorusunda olumsuz etki bekleyenler %13'te kalıyor, katılımcıların dörtte birinden biraz fazlası da (%26,1) hiçbir etki beklemiyor.
 
@@ -43,13 +43,13 @@ Büyümedeki iyimserlik ölçülü: %49,2'lik kesim “artırır” derken “g�
 
 Haneler teknolojinin kendisinden de çok şey bekliyor. Katılımcıların %68,8'i yapay zekânın 10 yıl içinde insan zekâsını geçeceğini düşünüyor, %29'u bu üstünlüğün çok belirgin olacağı görüşünde. İki zekânın benzer düzeyde kalacağını söyleyenler %18,4; yapay zekânın geride kalacağını düşünenler bundan da küçük bir grup. Teknolojinin gücüne inananların payı, büyümeyi artıracağına inananların payından yüksek.
 
-## Enflasyonda en yaygın yanıt “etkisi olmaz”
+## Enflasyonda En Yaygın Yanıt “Etkisi Olmaz”
 
 Enflasyon, katılımcıların artış ya da azalış yönünde en az görüş bildirdiği başlık. Yapay zekânın fiyat artışlarını etkilemeyeceğini söyleyenler %44,8 ile en kalabalık grubu oluşturuyor. Aynı yanıtın payı istihdamda %18,8'e iniyor, yani iş piyasasında şu ya da bu yönde bir etki bekleyenler çok daha kalabalık.
 
 Etki bekleyenler arasında ağırlık yukarı yönde. Enflasyonun artacağını düşünenler %39, azalacağını düşünenler ise verilerden hesapladığımız toplamla %16,2. Aradaki 22,8 puanlık fark, büyüme sorusundaki farkın yarısından az.
 
-## Yatırım talebi ile verimlilik enflasyonu ters yönlere çekebilir
+## Yatırım Talebi ile Verimlilik Enflasyonu Ters Yönlere Çekebilir
 
 Yapay zekânın enflasyona etkisi, makalenin yazarlarına göre çok tartışılan bir konu: Güçlü yatırım ve talep fiyatları yukarı itebilir, buna karşılık verimlilik kazancı ve genişleyen arz kapasitesi enflasyonu düşürebilir.
 
@@ -57,7 +57,7 @@ Yazarlar talep kanalını somut bir örnekle de anlatıyor: Yapay zekâ yatırı
 
 Aynı sınır istihdam için de geçerli: Yanıtların dağılımı, hanelerin hangi işlerin azalacağını düşündüğünü ya da kaybın ne kadar süreceğini göstermiyor.
 
-## Asya'da büyüme beklentisi euro bölgesindekinden yüksek
+## Asya'da Büyüme Beklentisi Euro Bölgesindekinden Yüksek
 
 Ülkeler arasındaki farkı görmek için makale her ekonomiye bir skor veriyor. Skor, ülkedeki yanıtların ortalaması: Sıfırın üstü artış, altı azalış beklentisinin ağır bastığını gösteriyor. Büyümede ve enflasyonda hiçbir ülke grubunun en düşük skoru sıfırın altına inmiyor. Ülkeler yönde birleşiyor, derecede ayrılıyor.
 
@@ -80,7 +80,7 @@ Yazarlara göre dağınıklık, gruptaki ülkelerin ekonomik yapılarının birb
 
 Enflasyon tarafında aynı grubun medyan skoru 0,09 ile bütün gruplar içinde en düşüğü. Gruptaki bir ülkede skor 0,01'e kadar iniyor, yani artış ve azalış yanıtları orada neredeyse dengeleniyor.
 
-## Verimliliği düşük ülkelerde beklenti daha yüksek
+## Verimliliği Düşük Ülkelerde Beklenti Daha Yüksek
 
 Makalenin ikinci karşılaştırması büyüme beklentisini ülkelerin verimlilik düzeyiyle yan yana koyuyor. Kullanılan ölçü toplam faktör verimliliği: emeğin ve sermayenin ne kadar etkin kullanıldığını anlatan, doğrudan gözlenemeyen bir büyüklük. Yazarlar, beklenti ile verimlilik arasında ters yönlü bir ilişki eğilimi olduğunu belirtiyor.
 
@@ -93,7 +93,7 @@ Tek tek noktalar da eğilimin gevşek olduğunu gösteriyor. Verimliliği en dü
 
 Yazarların açıklaması, verimliliğin görece düşük olduğu ekonomilerde hanelerin yapay zekâdan büyük kazanç ve günlük işlerde kolaylık bekleyebileceği yönünde. Örneklemde düşük gelirli gelişmekte olan ülke bulunmadığını da hatırlatıyorlar; o ülkelerde yapay zekânın büyümeye katkısı daha belirsiz olabilir.
 
-## Yapay zekâ görüşü kişisel beklentilerle birlikte değişiyor
+## Yapay Zekâ Görüşü Kişisel Beklentilerle Birlikte Değişiyor
 
 Makale, aynı kişilerin yapay zekâ görüşünü kendi ekonomik beklentileriyle de karşılaştırıyor. Yapay zekânın enflasyonu düşüreceğini düşünenlerin bir yıl sonrası için medyan [enflasyon beklentisi](/haber/piyasa-katilimcilari-anketi-enflasyon-beklentisi/) %5, artıracağını düşünenlerin %8. İki oran da ankete katılanların kendi beklentisi; makalenin enflasyon tahmini değil.
 
@@ -108,7 +108,7 @@ Makale bu eşleşmeleri birer korelasyon sayıyor: Yaş, ekonomik durum, bilgi d
 
 Ekonominin geneline ilişkin bu beklentilerden sonra sıradaki soru, çalışanların yapay zekâyı kendi işlerinde kolaylık mı, tehdit mi gördüğü.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Raporun basılı 17. sayfasını, 19. sayfadan 22. sayfanın sonuna kadar olan bölümünü ve makalenin grafik verilerini içeren dosyayı okuduk. Makaledeki görüşler yazarlarına ait; BIS'i ya da üye merkez bankalarını bağlamıyor. Anketi BIS ile Berlin'deki ESMT'nin Avrupa Beklentiler Merkezi tasarlayıp finanse etti; örneklem, nüfusun yaş ve cinsiyet dağılımını yansıtacak biçimde rastgele seçildi.
 

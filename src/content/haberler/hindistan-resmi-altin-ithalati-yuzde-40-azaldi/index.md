@@ -1,5 +1,5 @@
 ---
-title: "Hindistan'da resmi altın ithalatı yüzde 40 azaldı"
+title: "Hindistan'da Resmi Altın İthalatı Yüzde 40 Azaldı"
 description: "Hindistan'da resmi altın ithalatı, 2027 mali yılının ilk yedi ayında 25 milyar dolara geriledi. Kotak Institutional Equities, bu düşüşün kayıt dışı kanallara yönelimi artırdığını belirtiyor."
 date: 2026-12-16T06:51:13.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "6 milyar dolar"
   - etiket: "İthalat Vergisi"
     deger: "yüzde 15"
-tablo: {"baslik":"Dış finansman kalemleri (2024-2026)","sutunlar":["Kalem","Tutar (Milyar Dolar)"],"satirlar":[["Net altın ve değerli taş ithalatı","158"],["Yabancı yatırım girişleri","49"]]}
+tablo: {"baslik":"Dış Finansman Kalemleri (2024-2026)","sutunlar":["Kalem","Tutar (Milyar Dolar)"],"satirlar":[["Net altın ve değerli taş ithalatı","158"],["Yabancı yatırım girişleri","49"]]}
 why_matters: "Altın ithalatı, Hindistan'ın dış finansmanı ve ödemeler dengesi üzerinde baskı oluşturmakta olup, ülkeye giren doğrudan yabancı yatırımlardan daha yüksek bir sermaye çıkışına neden olmaktadır."
 key_points:
   - "Resmi altın ithalatı 2027 mali yılının ilk yedi ayında 25 milyar dolara geriledi."

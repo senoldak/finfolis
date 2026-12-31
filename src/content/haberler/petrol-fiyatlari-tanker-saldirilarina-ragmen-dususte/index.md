@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları tanker saldırılarına rağmen düşüşte"
+title: "Petrol Fiyatları Tanker Saldırılarına Rağmen Düşüşte"
 description: "Orta Doğu'daki jeopolitik gerilimler ve tanker saldırıları sürerken, petrol fiyatları haftalık bazda yüzde 5 değer kaybetti. Fiyatlardaki düşüşte, Körfez bölgesinden Asya'ya yönelik petrol akışının artması etkili oldu."
 date: 2026-11-20T17:11:05.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 60"
   - etiket: "Rafineri düşüşü"
     deger: "yüzde 40-45"
-tablo: {"baslik":"Petrol ve yakıt piyasası göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Brent Petrol (Varil)","91 dolar"],["Haftalık Değişim","Yüzde 5"],["Asya Benzin Marjı (Güncel)","1 dolar"],["Arz Kaybı","2,8 milyar varil"]]}
-grafik: {"baslik":"Singapur benzin marjı değişimi","simge":"sepet","birimEtiket":"dolar","birim":5,"satirlar":[{"etiket":"1 Ekim","metin":"50,5","deger":50.5},{"etiket":"20 Kasım","metin":"1","deger":1}]}
+tablo: {"baslik":"Petrol ve Yakıt Piyasası Göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Brent Petrol (Varil)","91 dolar"],["Haftalık Değişim","Yüzde 5"],["Asya Benzin Marjı (Güncel)","1 dolar"],["Arz Kaybı","2,8 milyar varil"]]}
+grafik: {"baslik":"Singapur Benzin Marjı Değişimi","simge":"sepet","birimEtiket":"dolar","birim":5,"satirlar":[{"etiket":"1 Ekim","metin":"50,5","deger":50.5},{"etiket":"20 Kasım","metin":"1","deger":1}]}
 why_matters: "Petrol fiyatlarındaki bu seyir, Orta Doğu'daki jeopolitik risklerin arz akışıyla nasıl dengelendiğini ve küresel enerji piyasalarının mevcut arz-talep dinamiklerini göstermesi açısından önem taşıyor."
 key_points:
   - "Brent petrol haftalık yüzde 5 düşüşle 91 dolara geriledi."

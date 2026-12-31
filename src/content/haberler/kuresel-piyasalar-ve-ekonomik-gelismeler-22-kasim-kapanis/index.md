@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve Ekonomik gelişmeler · 22 Kasım, kapanış"
+title: "Küresel Piyasalar ve Ekonomik Gelişmeler · 22 Kasım, Kapanış"
 description: "Küresel piyasalar merkez bankası kararlarını ve enflasyon verilerini takip ederken, şirket birleşmeleri ve hisse senedi piyasalarındaki gelişmeler gündemde yer alıyor. Yatırımcılar gelecekteki para politikası adımlarını değerlendiriyor."
 date: 2026-11-23T04:51:11.000Z
 category: "piyasalar"

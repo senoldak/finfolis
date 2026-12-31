@@ -1,5 +1,5 @@
 ---
-title: "Dangote halka arzı yoğun ilgi gördü"
+title: "Dangote Halka Arzı Yoğun İlgi Gördü"
 description: "Dangote Petrol Rafinerisi'nin halka arzı teklif büyüklüğünün yaklaşık üç katı talep topladı ve şirketin piyasa değeri yaklaşık 48,3 milyar dolar olarak hesaplandı."
 date: 2026-10-29T17:58:08.000Z
 category: "piyasalar"

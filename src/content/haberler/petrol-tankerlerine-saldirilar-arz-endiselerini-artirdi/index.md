@@ -1,5 +1,5 @@
 ---
-title: "Petrol tankerlerine saldırılar arz endişelerini artırdı"
+title: "Petrol Tankerlerine Saldırılar Arz Endişelerini Artırdı"
 description: "Şubat vadeli Brent petrolün varil fiyatı 90,12 dolar seviyesinde işlem görüyor. Küresel piyasalarda arz kesintisi endişeleri fiyatları destekliyor."
 date: 2026-12-21T11:00:33.000Z
 category: "piyasalar"

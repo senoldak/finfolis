@@ -1,5 +1,5 @@
 ---
-title: "Coinbase kripto destekli kredileri 2,3 milyar dolara ulaştı"
+title: "Coinbase Kripto Destekli Kredileri 2,3 Milyar Dolara Ulaştı"
 description: "Coinbase'in kripto destekli kredileri 17 Ekim 2026 itibarıyla 2,3 milyar dolara ulaştı. Bankalar ise tokenlaştırılmış mevduatları blokzincirlerine taşıyor."
 date: 2026-10-17T09:34:44.000Z
 category: "kripto"

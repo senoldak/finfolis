@@ -1,5 +1,5 @@
 ---
-title: "Microsoft yapay zekâ yöneticisi teknolojinin risklerine dikkat çekti"
+title: "Microsoft Yapay Zekâ Yöneticisi Teknolojinin Risklerine Dikkat Çekti"
 description: "Microsoft AI Üst Yöneticisi Mustafa Suleyman, yapay zekânın insanlığın karşılaştığı en büyük sınama olduğunu belirtti. Suleyman, 2027 yılına kadar teknolojinin kontrolünün zorlaşabileceği uyarısında bulundu."
 date: 2026-12-31T09:51:25.000Z
 category: "piyasalar"

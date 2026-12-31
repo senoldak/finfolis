@@ -1,5 +1,5 @@
 ---
-title: "Fed faiz artırımlarına ara vermeye hazırlanıyor"
+title: "Fed Faiz Artırımlarına Ara Vermeye Hazırlanıyor"
 description: "ABD Merkez Bankası, yüksek enflasyona rağmen faiz oranlarını sabit tutmaya hazırlanıyor. Karar, 28 Ekim 2026 tarihinde iki günlük toplantının ardından açıklanacak."
 date: 2026-10-26T01:44:05.000Z
 category: "piyasalar"

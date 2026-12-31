@@ -1,5 +1,5 @@
 ---
-title: "Finansal Yürütme Otoritesi 9 milyar sterlinlik araç finansman planını iptal etti"
+title: "Finansal Yürütme Otoritesi 9 Milyar Sterlinlik Araç Finansman Planını İptal Etti"
 description: "Düzenleyici kurum veri modellemesinde hatalar tespit ettiğini açıkladı. Planın iptali sonrası sektörde yeni bir belirsizlik dönemi başladı."
 date: 2026-12-16T03:05:00.000Z
 category: "piyasalar"

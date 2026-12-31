@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları haftalık bazda yükselişe geçti"
+title: "Altın Fiyatları Haftalık Bazda Yükselişe Geçti"
 description: "Ons altın, yatırımcıların düşük fiyatları fırsat bilerek alıma geçmesiyle son üç haftanın ilk haftalık kazancına yöneldi. Spot altın fiyatı haftalık bazda yaklaşık yüzde 3 artış kaydetti."
 date: 2026-11-28T03:52:36.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Gelecek ay"
   olay: "Fed'in enflasyon verileri sonrası faiz artırım kararı alması bekleniyor."
-tablo: {"baslik":"Değerli metallerde günlük ve haftalık görünüm","sutunlar":["Metal","Günlük Değişim","Fiyat (Ons)"],"satirlar":[["Spot Altın","yüzde 2,1","3.639,61 dolar"],["Gümüş","yüzde 4,7","43,44 dolar"],["Platin","yüzde 2,3","1.319,96 dolar"],["Paladyum","yüzde 1,8","889,01 dolar"]]}
+tablo: {"baslik":"Değerli Metallerde Günlük ve Haftalık Görünüm","sutunlar":["Metal","Günlük Değişim","Fiyat (Ons)"],"satirlar":[["Spot Altın","yüzde 2,1","3.639,61 dolar"],["Gümüş","yüzde 4,7","43,44 dolar"],["Platin","yüzde 2,3","1.319,96 dolar"],["Paladyum","yüzde 1,8","889,01 dolar"]]}
 why_matters: "Altın fiyatlarındaki toparlanma, Fed'in faiz politikaları ve güçlü dolar baskısı altında yatırımcıların güvenli liman arayışını ve fiziksel talebin gücünü yansıtıyor."
 key_points:
   - "Spot altın haftalık bazda yaklaşık yüzde 3 değer kazandı."

@@ -1,5 +1,5 @@
 ---
-title: "Altın ve gümüş fiyatları doların güçlenmesiyle geriledi"
+title: "Altın ve Gümüş Fiyatları Doların Güçlenmesiyle Geriledi"
 description: "ABD Merkez Bankası'nın faiz artırımı beklentileri ve doların değer kazanması değerli metallerde satış baskısı yarattı. 28 Aralık 2026 itibarıyla altın ve gümüş fiyatlarında düşüş gözlendi."
 date: 2026-12-28T17:23:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Aralık 2026"
   olay: "ABD Merkez Bankası aralık ayı toplantı tutanaklarının açıklanması"
-tablo: {"baslik":"Değerli metallerde günlük değişim","sutunlar":["Metal","Değişim (Yüzde)"],"satirlar":[["Spot Altın","-1,1"],["Spot Gümüş","-1,8"],["Platin","-0,2"],["Palladyum","+0,2"]]}
+tablo: {"baslik":"Değerli Metallerde Günlük Değişim","sutunlar":["Metal","Değişim (Yüzde)"],"satirlar":[["Spot Altın","-1,1"],["Spot Gümüş","-1,8"],["Platin","-0,2"],["Palladyum","+0,2"]]}
 why_matters: "Değerli metallerdeki bu hareket, ABD dolarının gücü ile merkez bankalarının faiz beklentilerinin yatırım kararlarını nasıl şekillendirdiğini gösteriyor."
 key_points:
   - "Spot altın yüzde 1,1 düşüşle ons başına 3.601,24 dolara geriledi."

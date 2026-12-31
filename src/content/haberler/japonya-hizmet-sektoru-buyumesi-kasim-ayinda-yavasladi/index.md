@@ -1,5 +1,5 @@
 ---
-title: "Japonya hizmet sektörü büyümesi kasım ayında yavaşladı"
+title: "Japonya Hizmet Sektörü Büyümesi Kasım Ayında Yavaşladı"
 description: "Japonya'da hizmet sektörü büyümesi kasım ayında 50,9 seviyesine gerileyerek son altı ayın en düşük düzeyine indi. Sektördeki genişleme sürse de işletmelerin gelecek döneme dair iyimserliği Ağustos 2020'den bu yana en düşük seviyeye ulaştı."
 date: 2026-12-03T00:35:34.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Aralık 2026"
   olay: "Japonya Merkez Bankası'nın para politikasını sıkılaştırması bekleniyor."
-tablo: {"baslik":"Japonya PMI verileri karşılaştırması","sutunlar":["Gösterge","Ekim","Kasım"],"satirlar":[["Hizmet PMI","51,7","50,9"],["Bileşik Endeks","52,1","51,7"]]}
+tablo: {"baslik":"Japonya PMI Verileri Karşılaştırması","sutunlar":["Gösterge","Ekim","Kasım"],"satirlar":[["Hizmet PMI","51,7","50,9"],["Bileşik Endeks","52,1","51,7"]]}
 why_matters: "Hizmet sektöründeki yavaşlama ve enflasyon verileri, Japonya Merkez Bankası'nın aralık ayındaki olası faiz kararları ve para politikası adımları açısından yakından izleniyor."
 key_points:
   - "Hizmet sektörü PMI 50,9 seviyesine geriledi."

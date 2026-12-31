@@ -1,5 +1,5 @@
 ---
-title: "SoftBank hisseleri milyar dolarlık zarara rağmen yükseldi"
+title: "SoftBank Hisseleri Milyar Dolarlık Zarara Rağmen Yükseldi"
 description: "Japon yatırım devi SoftBank'ın hisseleri yüzde 14 değer kazanırken, şirket veri merkezi maliyetleri nedeniyle 7 milyar dolar çeyreklik net zarar açıkladı."
 date: 2026-11-10T11:28:03.000Z
 category: "piyasalar"

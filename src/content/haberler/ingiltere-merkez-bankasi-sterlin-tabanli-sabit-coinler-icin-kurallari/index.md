@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası sterlin tabanlı sabit coinler için kuralları belirledi"
+title: "İngiltere Merkez Bankası Sterlin Tabanlı Sabit Coinler İçin Kuralları Belirledi"
 description: "İngiltere Merkez Bankası, sistemik öneme sahip sterlin destekli sabit coinler için nihai düzenleme çerçevesini yayımladı. Düzenleme kapsamında ihraçlara 40 milyar sterlinlik üst sınır getirilirken, rezervlerin en az yüzde 30'unun merkez bankasında tutulması zorunlu kılındı."
 date: 2026-12-15T20:44:48.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Likidite imkanı ve ortak düzenleme detaylarının açıklanması"
-tablo: {"baslik":"Sabit coin rezerv dağılımı","sutunlar":["Rezerv Türü","Oran"],"satirlar":[["Merkez bankası hesabı","Yüzde 30"],["Kısa vadeli devlet tahvili","Yüzde 70"]]}
+tablo: {"baslik":"Sabit Coin Rezerv Dağılımı","sutunlar":["Rezerv Türü","Oran"],"satirlar":[["Merkez bankası hesabı","Yüzde 30"],["Kısa vadeli devlet tahvili","Yüzde 70"]]}
 why_matters: "Sabit coin düzenlemeleri, finansal istikrarı korumak ve ticari bankaların kredi verme kapasitesini güvence altına almak için kritik bir öneme sahip."
 key_points:
   - "İhraç başına 40 milyar sterlinlik geçici üst sınır getirildi."

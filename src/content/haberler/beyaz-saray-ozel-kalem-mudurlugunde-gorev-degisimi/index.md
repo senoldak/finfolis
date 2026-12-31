@@ -1,5 +1,5 @@
 ---
-title: "Beyaz Saray özel kalem müdürlüğünde görev değişimi"
+title: "Beyaz Saray Özel Kalem Müdürlüğünde Görev Değişimi"
 description: "ABD Başkanı Donald Trump, Beyaz Saray Özel Kalem Müdürü Susie Wiles'ın görevinden ayrılacağını ve yerine Stephen Miller'ın getirileceğini duyurdu. Wiles'ın Trump'ın siyasi operasyonlarına geçiş yapacağı belirtildi."
 date: 2026-11-06T19:00:41.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Buğday fiyatları son dokuz ayın en düşük seviyesine geriledi"
+title: "Buğday Fiyatları Son Dokuz Ayın En Düşük Seviyesine Geriledi"
 description: "Buğday vadeli işlemleri kile başına 5,60 doların altına indi. Fiyatlardaki bu düşüşte Kanada ve Arjantin'deki üretim beklentileri etkili oldu."
 date: 2026-12-07T11:00:31.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "10 Aralık 2026"
   olay: "ABD Tarım Bakanlığı Dünya Tarımsal Arz ve Talep Tahminleri raporunun yayımlanması"
-grafik: {"baslik":"Üretim tahminlerindeki değişim","simge":"sepet","birimEtiket":"milyon ton","birim":2,"satirlar":[{"etiket":"Kanada 2026 Öngörüsü","metin":"37,3","deger":37.3},{"etiket":"Arjantin Hasat Tahmini","metin":"25","deger":25}]}
+grafik: {"baslik":"Üretim Tahminlerindeki Değişim","simge":"sepet","birimEtiket":"milyon ton","birim":2,"satirlar":[{"etiket":"Kanada 2026 Öngörüsü","metin":"37,3","deger":37.3},{"etiket":"Arjantin Hasat Tahmini","metin":"25","deger":25}]}
 why_matters: "Buğday fiyatlarındaki değişim, küresel gıda arzı ve lojistik risklerin piyasa üzerindeki etkisini yansıtmaktadır. Stok verileri ve jeopolitik gelişmeler, tarım ürünleri ticaretinde fiyatlama üzerinde belirleyici olmaktadır."
 key_points:
   - "Buğday fiyatı 7 Aralık 2026'da kile başına 5,60 doların altına indi."

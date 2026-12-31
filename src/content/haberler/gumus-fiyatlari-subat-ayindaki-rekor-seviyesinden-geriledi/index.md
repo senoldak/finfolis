@@ -1,5 +1,5 @@
 ---
-title: "Gümüş fiyatları şubat ayındaki rekor seviyesinden geriledi"
+title: "Gümüş Fiyatları Şubat Ayındaki Rekor Seviyesinden Geriledi"
 description: "Gümüş fiyatları, şubat ayında ons başına gördüğü yaklaşık 120 dolarlık rekor seviyeden 50 dolar civarına geriledi. Geojit'in emtia araştırmaları başkanı Hareesh V, düşüşün arka planını değerlendirdi."
 date: 2026-10-31T09:03:45.000Z
 category: "piyasalar"

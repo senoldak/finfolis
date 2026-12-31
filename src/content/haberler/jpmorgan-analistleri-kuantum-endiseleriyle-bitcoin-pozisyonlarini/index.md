@@ -1,5 +1,5 @@
 ---
-title: "JPMorgan analistleri kuantum endişeleriyle Bitcoin pozisyonlarını değerlendirdi"
+title: "JPMorgan Analistleri Kuantum Endişeleriyle Bitcoin Pozisyonlarını Değerlendirdi"
 description: "JPMorgan analistleri, kuantum bilgisayarların Bitcoin protokolüne yönelik oluşturabileceği riskler nedeniyle yatırımcıların temkinli yaklaştığını belirtti. Banka yönetimi, sistemleri için 1 Temmuz 2027'yi hedefledi."
 date: 2026-12-18T13:54:50.000Z
 category: "kripto"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "31 Ocak 2027"
   olay: "Bitcoin geliştiricilerinin kuantum dirençli imzalar için taslak önerilerini sunması bekleniyor."
-grafik: {"baslik":"Bitcoin fiyat değişimi","simge":"sepet","birimEtiket":"Dolar","birim":2500,"satirlar":[{"etiket":"17 Aralık Kapanış","metin":"44.770,85","deger":44770.85},{"etiket":"18 Aralık Düşük","metin":"43.773,67","deger":43773.67}]}
+grafik: {"baslik":"Bitcoin Fiyat Değişimi","simge":"sepet","birimEtiket":"Dolar","birim":2500,"satirlar":[{"etiket":"17 Aralık Kapanış","metin":"44.770,85","deger":44770.85},{"etiket":"18 Aralık Düşük","metin":"43.773,67","deger":43773.67}]}
 why_matters: "Kuantum bilgisayarların mevcut şifreleme yöntemlerini tehdit edebileceği endişesi, hem geleneksel bankacılık sistemlerini hem de Bitcoin gibi dijital varlıkların güvenlik protokollerini güncellenmeye zorluyor."
 key_points:
   - "JPMorgan'ın momentum göstergesi -2 seviyesinin altına inerek rekor kırdı."

@@ -1,5 +1,5 @@
 ---
-title: "Kripto varlıkları korumada bireysel saklama yöntemi"
+title: "Kripto Varlıkları Korumada Bireysel Saklama Yöntemi"
 description: "Kripto varlıkların borsalar yerine kişisel cüzdanlarda tutulması anlamına gelen bireysel saklama, kullanıcılara tam kontrol sağlarken tüm sorumluluğu da beraberinde getiriyor."
 date: 2026-11-26T21:01:03.000Z
 category: "kripto"

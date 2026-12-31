@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'da ucuz uçuşlar yakıt maliyeti baskısıyla karşı karşıya"
+title: "Avrupa'da Ucuz Uçuşlar Yakıt Maliyeti Baskısıyla Karşı Karşıya"
 description: "İran savaşının yol açtığı yakıt fiyatı artışları nedeniyle Ryanair, gelecek yıl bilet fiyatlarının yüzde 10 ila yüzde 20 oranında artabileceğini bildirdi."
 date: 2026-11-03T08:00:00.000Z
 category: "ekonomi"

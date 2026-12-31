@@ -1,5 +1,5 @@
 ---
-title: "Netflix yaklaşık 1.000 çalışanını işten çıkarıyor"
+title: "Netflix Yaklaşık 1.000 Çalışanını İşten Çıkarıyor"
 description: "Netflix, artan rekabet ortamı nedeniyle iş gücünün yüzde 6'sına denk gelen yaklaşık 1.000 kişiyi işten çıkaracağını duyurdu. Bu hamle, 2022 yılından bu yana şirketin gerçekleştirdiği en büyük işten çıkarma dalgası oldu."
 date: 2026-10-14T15:51:01.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Microsoft yazılımındaki hata küresel kesintiye yol açtı"
+title: "Microsoft Yazılımındaki Hata Küresel Kesintiye Yol Açtı"
 description: "Microsoft'un veri merkezlerinde temmuz ayından bu yana fark edilmeyen bir yazılım hatası, dünya genelinde birçok hizmetin durmasına neden oldu. Kesinti sırasında Outlook sunucularının yüzde 80'inden fazlası yanıt veremez hale geldi."
 date: 2026-11-16T22:11:14.000Z
 category: "ekonomi"

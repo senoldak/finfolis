@@ -1,5 +1,5 @@
 ---
-title: "Çin ham petrol talebinde tarihi düşüşle karşı karşıya"
+title: "Çin Ham Petrol Talebinde Tarihi Düşüşle Karşı Karşıya"
 description: "Sinopec değerlendirmelerine göre dünyanın en büyük petrol ithalatçısı Çin'de ham petrol talebinin 2026 yılında yüzde 8 düşmesi bekleniyor. Bu gerileme gerçekleştiği takdirde ülkede kayıtlara geçen en sert talep düşüşü olacak."
 date: 2026-12-10T08:30:00.000Z
 category: "piyasalar"

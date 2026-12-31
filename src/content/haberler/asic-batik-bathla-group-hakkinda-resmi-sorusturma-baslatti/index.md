@@ -1,5 +1,5 @@
 ---
-title: "ASIC batık Bathla Group hakkında resmi soruşturma başlattı"
+title: "ASIC Batık Bathla Group Hakkında Resmi Soruşturma Başlattı"
 description: "Avustralya Menkul Kıymetler ve Yatırımlar Komisyonu, ağustos ayında gönüllü idari yönetime giren ve en az 3,4 milyar dolar borcu bulunan Bathla Group hakkında resmi soruşturma başlattı. Soruşturmanın kapsamındaki özel davranışlar henüz açıklanmadı."
 date: 2026-11-09T18:00:00.000Z
 category: "ekonomi"

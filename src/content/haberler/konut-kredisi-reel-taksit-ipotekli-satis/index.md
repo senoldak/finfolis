@@ -11,7 +11,7 @@ dizi:
   sira: 3
   toplam: 6
 uretim: yazi-isleri
-title: "Konut kredisinin reel taksiti artarken ipotekli satış da arttı"
+title: "Konut Kredisinin Reel Taksiti Artarken İpotekli Satış da Arttı"
 description: "TCMB raporuna göre konut kredisinin enflasyondan arındırılmış aylık taksiti 2019–2022 döneminin yaklaşık iki katına çıktı."
 category: "ekonomi"
 why_matters: "Aylık taksitin genel fiyatlardan hızlı artması, konut kredisi kullanan hanenin bütçesinde öteki harcamalara kalan yeri etkiler. Taksitin hane gelirinin yüzde kaçını aldığını ise bu ölçü söylemiyor."
@@ -28,7 +28,7 @@ Reelleştirmek, tutarı tüketici fiyat endeksiyle (TÜFE) enflasyondan arındı
 ![Sütun grafik: İpotekli satışlar artarken toplam konut satışları azaldı: Değişim: İpotekli satış: %19,1, Toplam satış: %−9,4.](./graf-1.svg)
 *Ocak–Kasım 2026 satışları, bir önceki yılın aynı dönemine göre değişim, yüzde. Kaynak: TÜİK.*
 
-## Kredi faizi 2023'te basamak atladı, sonra eski düzeyine dönmedi
+## Kredi Faizi 2023'te Basamak Atladı, Sonra Eski Düzeyine Dönmedi
 
 Taksiti belirleyen bileşenlerden biri faiz. TCMB, bankaların her hafta açtığı konut kredilerinin ağırlıklı ortalama yıllık faizini yayımlıyor; bu seri [politika faizinden](/haber/tcmb-faiz-karari-ekim-2026-fonlama-maliyeti/) farklı bir oranı gösteriyor. Raporun kıyas noktası olan 2019–2022 döneminde, eylül ayının son haftalarına baktığımızda oran %13,06 ile %20,42 arasındaydı.
 
@@ -39,7 +39,7 @@ Yine de faiz bu süre boyunca düz bir çizgi izlemedi. Aralık 2025'te %37,21 o
 ![Dönemli çizgi grafik: Konut kredisi faizi kıyas döneminden sonra yükselip yüksek kaldı: Konut kredisi faizi: 2019 yılında %13,06, 2020 yılında %14,80, 2021 yılında %17,91, 2022 yılında %20,42, 2023 yılında %42,21, 2024 yılında %42,93, 2025 yılında %38,12, 2026 yılında %41,82.](./graf-2.svg)
 *Yeni konut kredilerinde yıllık ortalama faiz, eylül sonu haftaları, yüzde; gölgeli alan raporun kıyas dönemi. Kaynak: TCMB.*
 
-## Konut fiyatı yedi yılda TÜFE'yi geçti, son üç yılda geride kaldı
+## Konut Fiyatı Yedi Yılda TÜFE'yi Geçti, Son Üç Yılda Geride Kaldı
 
 TCMB'nin Konut Fiyat Endeksi Eylül 2019'dan Eylül 2026'ya 20,1 katına çıktı; aynı sürede TÜFE 10,2 katına ulaştı. Uzun dönemde konut, genel fiyat düzeyinden belirgin biçimde hızlı pahalandı.
 
@@ -49,7 +49,7 @@ Son veri de aynı yönde: TCMB'nin hesabıyla Kasım 2026'da konut fiyatları y�
 
 Reel taksitteki artışın ne kadarının faizden, ne kadarının fiyattan geldiğini bu serilerle ayıramıyoruz. Verilerin gösterdiği, Eylül 2019'a göre hem faizin hem de enflasyona oranla fiyatın daha yüksek bir yerde durduğu, son üç yılda ise iki göstergenin ayrıştığı.
 
-## Rapor, kira ile ipotekli konut sahipliğinin yükünü ortalama üzerinden kıyaslıyor
+## Rapor, Kira ile İpotekli Konut Sahipliğinin Yükünü Ortalama Üzerinden Kıyaslıyor
 
 Kira hesaba katılınca tablo değişiyor; raporun değerlendirmesi şöyle: “ortalamada kira yerine ipotekli konut sahibi olmanın geçmiş yıllara göre birey gelirine daha az reel yük getirdiğini ima etmektedir.” İlk bakışta bu cümle, taksitin ağırlaştığını söyleyen bulguyla çelişir gibi duruyor, ama iki bulgu farklı şeyleri ölçüyor: ilki taksiti kendi geçmişiyle, ikincisi ipotekli konut sahipliğini kiracılıkla kıyaslıyor. Taksit reel olarak artarken kira daha da hızlı artmışsa ikisi aynı anda doğru olabilir.
 
@@ -62,7 +62,7 @@ Karşılaştırmanın iki sınırı var. Endeks yeni kiracının karşılaştı�
 
 Kiradaki artış da hız kesiyor. Yeni kiracı kiralarının yıllık artışı Eylül 2025'te %42,9'du, Kasım 2026'da %24,9'a indi; enflasyon aynı ay %30,1 oldu. Konut fiyatlarındaki artışla kiradaki artış arasında hâlâ 5,4 puan var, fakat ikisi de enflasyonun altında.
 
-## İpotekli satışın payı ocaktan kasıma her ay bir yıl öncesini aştı
+## İpotekli Satışın Payı Ocaktan Kasıma Her Ay Bir Yıl Öncesini Aştı
 
 Türkiye İstatistik Kurumu (TÜİK) verilerinden hesapladığımıza göre ipotekli satışların toplam içindeki payı 2025'in ilk on bir ayında %14,5'ti, 2026'nın aynı döneminde %19,1'e çıktı. Başka bir deyişle bu yıl satılan her beş konuttan yaklaşık biri ipotekliydi.
 
@@ -77,7 +77,7 @@ En yüksek pay %22,9 ile, kredi faizinin %34,17'ye indiği haftayı da içeren M
 
 Satış sayısı kredinin büyüklüğünü göstermiyor: alıcı bedelin ister küçük ister büyük bir bölümünü krediyle karşılasın, işlem istatistikte bir ipotekli satış sayılıyor. Seri, artışın nedenine ilişkin bilgi de içermiyor.
 
-## Rapor, alternatif finansmana yönelimi kredi sınırlarına bağlıyor
+## Rapor, Alternatif Finansmana Yönelimi Kredi Sınırlarına Bağlıyor
 
 Banka kredisinin ne kadar kullanılabileceğini bir de kurallar belirliyor. Bankacılık Düzenleme ve Denetleme Kurumu'nun (BDDK) 29 Ocak 2026 tarihli kararında azami kredi oranı, konutun değerine ve enerji sınıfına göre değişiyor. Değeri 5 milyon TL'yi aşmayan, A ya da B enerji sınıfındaki konutta sınır %90; 20 milyon TL'nin üzerindeki aynı sınıf konutta %40. Enerji sınıfı düştükçe sınır da iniyor: ilk değer diliminde C sınıfı için %80, daha alttaki sınıflar için %70 uygulanıyor. Böylece aynı fiyattaki iki konuttan enerji sınıfı düşük olanda alıcının kendi kaynağından karşılaması gereken bölüm büyüyor.
 
@@ -94,7 +94,7 @@ Rapora göre bu şirketlerin payı toplam konut finansmanında %15'e yaklaştı,
 
 Bu alana da sınır geldi. BDDK'nın 1 Ekim 2026'da uygulanmaya başlayan kuralına göre bir tasarruf finansman şirketi, bir kişiyle ya da birlikte değerlendirilen risk grubuyla konut veya çatılı iş yeri için en çok bir sözleşme yapabiliyor; bu sözleşmenin tutarı da 62,5 milyon TL'yi aşamıyor.
 
-## Hanelerin çoğu konut masrafını yük sayıyor, anket taksiti ayrı göstermiyor
+## Hanelerin Çoğu Konut Masrafını Yük Sayıyor, Anket Taksiti Ayrı Göstermiyor
 
 Konut masrafının hanelere ne kadar yük getirdiği, TÜİK'in Yoksulluk ve Yaşam Koşulları İstatistikleri'nde de yer alıyor. 2025 yılı sonuçlarına göre hanelerin %12,9'u konut masraflarının çok yük getirdiğini, %71,8'i biraz yük getirdiğini söyledi. İkisini topladığımızda konut masrafını az ya da çok yük sayanların oranı %84,7'ye ulaşıyor.
 
@@ -107,7 +107,7 @@ Eldeki veriler bir araya geldiğinde iki parçalı bir tablo ortaya çıkıyor. 
 
 Taksitin reel olarak büyümesi, ödemelerin aksadığını tek başına göstermez; dizinin sonraki bölümü bireysel kredilerde geri ödenmeyen borçların payına bakıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Kasım 2026 tarihli Finansal İstikrar Raporu'nun 14. ve 15. sayfalarını okuduk. Reel taksit, kirayla kıyas ve tasarruf finansman şirketlerinin payı bu sayfalardan alındı. Rapor payları yaklaşma ve aşma ifadeleriyle verdiği için %15 ve %75 tam değer değil, yaklaşık sınır.
 

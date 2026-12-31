@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 50.000 dolar seviyesinin üzerine çıktı"
+title: "Bitcoin 50.000 Dolar Seviyesinin Üzerine Çıktı"
 description: "Yapay zekâ kaynaklı endişelerin azalması ve zorunlu satışların hafiflemesiyle Bitcoin, 9 Aralık'ta yüzde 8'e yakın değer kazandı. Kripto para birimi geçen hafta 41.000 doların altına gerilemişti."
 date: 2026-12-09T23:27:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Fed'in 50 baz puanlık ek faiz artışı öngörüsü"
-tablo: {"baslik":"Dijital varlık hazinesi şirketlerinin durumu","sutunlar":["Gösterge","Değer"],"satirlar":[["En büyük 10 şirketin gerçekleşmemiş zararı","36 milyar dolar"],["GameStop Bitcoin satış miktarı","3.858 adet"],["GameStop satış geliri","328,7 milyon dolar"]]}
+tablo: {"baslik":"Dijital Varlık Hazinesi Şirketlerinin Durumu","sutunlar":["Gösterge","Değer"],"satirlar":[["En büyük 10 şirketin gerçekleşmemiş zararı","36 milyar dolar"],["GameStop Bitcoin satış miktarı","3.858 adet"],["GameStop satış geliri","328,7 milyon dolar"]]}
 why_matters: "Bitcoin'in fiyat hareketi, dijital varlık piyasalarındaki kurumsal yatırımcıların borç ödeme kapasitesi ve kripto varlıkların teknolojik güvenliğine dair piyasa algısını yansıtması açısından önem taşıyor."
 key_points:
   - "Bitcoin 50.000 dolar seviyesinin üzerine çıktı."

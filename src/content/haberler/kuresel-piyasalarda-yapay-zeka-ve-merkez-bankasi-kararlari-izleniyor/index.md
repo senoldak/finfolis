@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda yapay zeka ve merkez bankası kararları izleniyor"
+title: "Küresel Piyasalarda Yapay Zeka ve Merkez Bankası Kararları İzleniyor"
 description: "Yatırımcılar bu hafta ABD'den gelecek büyük şirket bilançolarını ve Federal Rezerv'in faiz kararını takip ediyor. Yapay zeka hisselerindeki dalgalanmalar piyasalarda endişe yaratıyor."
 date: 2026-10-19T13:53:32.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda yapay zekâ endişeleri hafifledi"
+title: "Küresel Piyasalarda Yapay Zekâ Endişeleri Hafifledi"
 description: "Yapay zekâ harcamalarına yönelik yatırımcı tedirginliğinin azalmasıyla küresel borsalar üst üste üçüncü gün yükseliş kaydetti. Avrupa genelinde STOXX 600 endeksi 1 Aralık 2026 tarihinde yüzde 0,7 değer kazandı."
 date: 2026-12-01T19:05:27.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 1,8"
   - etiket: "Bank of Ireland artışı"
     deger: "yüzde 1,6"
-tablo: {"baslik":"İrlanda borsasında bazı şirketlerin günlük değişimleri","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["Kingspan","+2,18"],["AIB","+1,8"],["Bank of Ireland","+1,6"],["Cairn Homes","-1,2"],["Glenveagh Properties","-1,46"]]}
-grafik: {"baslik":"Seçili madencilik hisselerindeki değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Glencore","metin":"3,9","deger":3.9},{"etiket":"Antofagasta","metin":"2,7","deger":2.7},{"etiket":"Anglo American","metin":"2,5","deger":2.5}]}
+tablo: {"baslik":"İrlanda Borsasında Bazı Şirketlerin Günlük Değişimleri","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["Kingspan","+2,18"],["AIB","+1,8"],["Bank of Ireland","+1,6"],["Cairn Homes","-1,2"],["Glenveagh Properties","-1,46"]]}
+grafik: {"baslik":"Seçili Madencilik Hisselerindeki Değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Glencore","metin":"3,9","deger":3.9},{"etiket":"Antofagasta","metin":"2,7","deger":2.7},{"etiket":"Anglo American","metin":"2,5","deger":2.5}]}
 why_matters: "Piyasalardaki bu hareketlilik, yatırımcıların yapay zekâ sektörüne yönelik endişelerinin hafiflediğini ve enflasyon verilerinin piyasa beklentilerini etkilediğini göstermektedir."
 key_points:
   - "STOXX 600 endeksi yüzde 0,7 artarak 648,76 puana yükseldi."

@@ -1,5 +1,5 @@
 ---
-title: "Marston's 100'den fazla mekânı spor pub'ına dönüştürmeyi planlıyor"
+title: "Marston's 100'den Fazla Mekânı Spor Pub'ına Dönüştürmeyi Planlıyor"
 description: "Marston's, Dünya Kupası'nın karlarını artırmasının ardından 100'den fazla mekânı spor odaklı konsepte dönüştürme planı açıkladı. Şirketin yıllık gelirleri yüzde 1,6 düşüşle 883,4 milyon sterline geriledi."
 date: 2026-11-24T15:09:54.000Z
 category: "ekonomi"

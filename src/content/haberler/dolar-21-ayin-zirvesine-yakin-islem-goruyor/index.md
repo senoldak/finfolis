@@ -1,5 +1,5 @@
 ---
-title: "Dolar 21 ayın zirvesine yakın işlem görüyor"
+title: "Dolar 21 Ayın Zirvesine Yakın İşlem Görüyor"
 description: "Amerikan doları, Federal Reserve'ün faiz kararı öncesinde 21 ayın en yüksek seviyesine yakın seyrediyor. Yeni Zelanda Merkez Bankası ise politika faizini artırdı."
 date: 2026-12-09T02:05:08.000Z
 category: "piyasalar"

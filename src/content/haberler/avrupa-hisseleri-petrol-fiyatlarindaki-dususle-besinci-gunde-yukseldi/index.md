@@ -1,5 +1,5 @@
 ---
-title: "Avrupa hisseleri petrol fiyatlarındaki düşüşle beşinci günde yükseldi"
+title: "Avrupa Hisseleri Petrol Fiyatlarındaki Düşüşle Beşinci Günde Yükseldi"
 description: "Stoxx Europe 600 endeksi yüzde 1,2 değer kazandı. Artış 23 Aralık 2026 tarihinde gerçekleşti."
 date: 2026-12-23T18:17:25.000Z
 category: "ekonomi"

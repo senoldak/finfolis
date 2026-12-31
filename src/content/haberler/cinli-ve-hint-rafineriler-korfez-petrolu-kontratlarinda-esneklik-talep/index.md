@@ -1,5 +1,5 @@
 ---
-title: "Çinli ve Hint rafineriler Körfez petrolü kontratlarında esneklik talep ediyor"
+title: "Çinli ve Hint Rafineriler Körfez Petrolü Kontratlarında Esneklik Talep Ediyor"
 description: "Çinli ve Hint rafineriler, İran savaşı kaynaklı tedarik sorunları nedeniyle 2027 yılı petrol alım sözleşmelerini yeniden müzakere ediyor. Dünyanın en büyük petrol ithalatçıları, sözleşmelere cezasız iptal hakkı gibi yeni maddeler eklenmesini istiyor."
 date: 2026-12-18T11:32:05.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 13,6"
   - etiket: "Hindistan günlük ithalat"
     deger: "2 milyon varil"
-tablo: {"baslik":"Batı Asya petrol ithalatındaki değişim (2026)","sutunlar":["Ülke","İthalat Değişimi (yüzde)"],"satirlar":[["Çin","yüzde 26"],["Hindistan","yüzde 13,6"]]}
+tablo: {"baslik":"Batı Asya Petrol İthalatındaki Değişim (2026)","sutunlar":["Ülke","İthalat Değişimi (yüzde)"],"satirlar":[["Çin","yüzde 26"],["Hindistan","yüzde 13,6"]]}
 why_matters: "Petrol ithalatçısı dev ülkelerin sözleşme şartlarını değiştirmek istemesi, küresel enerji tedarik zincirindeki jeopolitik risklerin ve lojistik belirsizliklerin piyasa kuralları üzerindeki etkisini gösteriyor."
 key_points:
   - "Çin'in Batı Asya petrol ithalatı 2026'da yüzde 26 azaldı"

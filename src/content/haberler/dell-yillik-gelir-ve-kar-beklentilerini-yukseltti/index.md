@@ -1,5 +1,5 @@
 ---
-title: "Dell yıllık gelir ve kâr beklentilerini yükseltti"
+title: "Dell Yıllık Gelir ve Kâr Beklentilerini Yükseltti"
 description: "Yapay zekâ sunucularına yönelik artan talep sayesinde rekor bir çeyrek geçiren Dell Technologies, bu yıl üçüncü kez yıllık gelir ve kâr tahminlerini yukarı yönlü güncelledi. Şirket ayrıca 25 milyar dolarlık ek hisse geri alım programını onayladı."
 date: 2026-11-25T07:32:52.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "25 milyar dolar"
   - etiket: "PC birimi büyümesi"
     deger: "yüzde 3"
-grafik: {"baslik":"Dell üçüncü çeyrek gelirleri (milyar dolar)","simge":"lira","birimEtiket":"milyar dolar","birim":5,"satirlar":[{"etiket":"Toplam Gelir","metin":"54,94","deger":54.94},{"etiket":"Altyapı Çözümleri","metin":"41,97","deger":41.97},{"etiket":"Kişisel Bilgisayar","metin":"12,89","deger":12.89}]}
+grafik: {"baslik":"Dell Üçüncü Çeyrek Gelirleri (Milyar Dolar)","simge":"lira","birimEtiket":"milyar dolar","birim":5,"satirlar":[{"etiket":"Toplam Gelir","metin":"54,94","deger":54.94},{"etiket":"Altyapı Çözümleri","metin":"41,97","deger":41.97},{"etiket":"Kişisel Bilgisayar","metin":"12,89","deger":12.89}]}
 why_matters: "Dell'in verileri, kurumsal şirketlerin yapay zekâ altyapısına yaptığı yatırımların teknoloji sektöründeki büyümeyi nasıl şekillendirdiğini ve donanım talebinin yönünü göstermesi açısından önem taşıyor."
 key_points:
   - "Dell, yıllık gelir beklentisini 202 milyar dolara yükseltti."

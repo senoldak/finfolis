@@ -1,5 +1,5 @@
 ---
-title: "Snap ABD'deki genç güvenliği uzlaşması için 500 milyon dolar ödeyecek"
+title: "Snap ABD'deki Genç Güvenliği Uzlaşması İçin 500 Milyon Dolar Ödeyecek"
 description: "Şirket, platformunun genç kullanıcıları bağımlı hale getirdiği iddiaları üzerine 38 eyalet başsavcısıyla anlaştı. Bu kapsamda hisseler 5,76 dolardan işlem gördü."
 date: 2026-12-30T14:08:31.000Z
 category: "ekonomi"

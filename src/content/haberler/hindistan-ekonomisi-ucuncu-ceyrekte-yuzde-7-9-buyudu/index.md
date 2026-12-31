@@ -1,5 +1,5 @@
 ---
-title: "Hindistan ekonomisi üçüncü çeyrekte yüzde 7,9 büyüdü"
+title: "Hindistan Ekonomisi Üçüncü Çeyrekte Yüzde 7,9 Büyüdü"
 description: "Hindistan ekonomisi, tüketici harcamaları ve özel yatırımların etkisiyle temmuz-eylül döneminde yüzde 7,9 büyüme kaydetti. Açıklanan bu oran beklentilerin üzerinde gerçekleşti."
 date: 2026-11-30T12:50:00.000Z
 category: "ekonomi"

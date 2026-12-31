@@ -1,5 +1,5 @@
 ---
-title: "İngiltere yapay zeka güvenliğini artırmaya hazırlanıyor"
+title: "İngiltere Yapay Zeka Güvenliğini Artırmaya Hazırlanıyor"
 description: "İngiltere'nin yapay zeka bakanı, gelişmiş yapay zeka sistemleri geliştiren şirketlerin güvenlik çalışmalarını artırması gerektiğini bildirdi. Bu açıklama, ülkenin siber savunmasının güçlendirileceği duyurusuyla geldi."
 date: 2026-10-11T23:01:39.000Z
 category: "ekonomi"

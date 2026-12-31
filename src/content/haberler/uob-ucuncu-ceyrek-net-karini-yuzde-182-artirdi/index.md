@@ -1,5 +1,5 @@
 ---
-title: "UOB üçüncü çeyrek net kârını yüzde 182 artırdı"
+title: "UOB Üçüncü Çeyrek Net Kârını Yüzde 182 Artırdı"
 description: "UOB, kredi zararları için ayırdığı karşılıkların azalmasıyla üçüncü çeyrekte net kârını 1,25 milyar dolara yükseltti. Banka, geçen yılın aynı döneminde 443 milyon dolar net kâr açıklamıştı."
 date: 2026-11-04T00:06:56.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "733 milyon dolar"
   - etiket: "Yönetilen Varlıklar"
     deger: "204 milyar dolar"
-tablo: {"baslik":"UOB üçüncü çeyrek finansal göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Net kâr","1,25 milyar dolar"],["Net faiz geliri","2,28 milyar dolar"],["Net ücret geliri","733 milyon dolar"],["Yönetilen varlıklar","204 milyar dolar"]]}
+tablo: {"baslik":"UOB Üçüncü Çeyrek Finansal Göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Net kâr","1,25 milyar dolar"],["Net faiz geliri","2,28 milyar dolar"],["Net ücret geliri","733 milyon dolar"],["Yönetilen varlıklar","204 milyar dolar"]]}
 why_matters: "UOB'nin kredi karşılıklarını önemli ölçüde azaltması kârlılığı artırırken, sonuçlar bölgedeki varlık yönetimi ve ticari kredi talebinin seyrini yansıtıyor."
 key_points:
   - "Net kâr yıllık yüzde 182 artışla 1,25 milyar dolara yükseldi."

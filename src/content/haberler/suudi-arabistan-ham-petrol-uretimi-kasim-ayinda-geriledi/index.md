@@ -1,5 +1,5 @@
 ---
-title: "Suudi Arabistan'ın ham petrol üretimi kasım ayında geriledi"
+title: "Suudi Arabistan'ın Ham Petrol Üretimi Kasım Ayında Geriledi"
 description: "Suudi Arabistan'ın günlük ham petrol üretimi, Orta Doğu'daki tedarik zinciri aksaklıklarının etkisiyle kasım ayında düşüş kaydetti. Ülkenin günlük üretimi ekim ayındaki 10,563 milyon varilden 9,30 milyon varile geriledi."
 date: 2026-12-15T11:00:23.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "41,45 milyon varil"
   - etiket: "Gelecek yıl beklenen arz fazlası"
     deger: "2,5 milyon varil"
-grafik: {"baslik":"Kasım ayı ham petrol üretimi","simge":"sepet","birimEtiket":"milyon varil/gün","birim":2.5,"satirlar":[{"etiket":"Suudi Arabistan","metin":"9,30","deger":9.3},{"etiket":"OPEC+ toplamı","metin":"41,45","deger":41.45}]}
+grafik: {"baslik":"Kasım Ayı Ham Petrol Üretimi","simge":"sepet","birimEtiket":"milyon varil/gün","birim":2.5,"satirlar":[{"etiket":"Suudi Arabistan","metin":"9,30","deger":9.3},{"etiket":"OPEC+ toplamı","metin":"41,45","deger":41.45}]}
 why_matters: "Orta Doğu'daki çatışmaların petrol arzı ve lojistik hatları üzerindeki etkisi, küresel enerji piyasalarında yakından takip edilen bir risk faktörü oluşturuyor."
 key_points:
   - "Suudi Arabistan'ın günlük üretimi 9,30 milyon varile geriledi"

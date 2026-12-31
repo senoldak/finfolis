@@ -1,5 +1,5 @@
 ---
-title: "İkinci el konut satışları 2010 yılından bu yana en düşük seviyesine geriledi"
+title: "İkinci el Konut Satışları 2010 Yılından Bu Yana En Düşük Seviyesine Geriledi"
 description: "İkinci el konut satışları ekim ayında yüzde 5,5 düşerek 3,75 milyona geriledi ve 2010 yılından bu yana en yavaş temposunu kaydetti. Konut kredisi faizleri ekim ayında yüzde 7,33 oldu."
 date: 2026-11-16T14:51:30.000Z
 category: "ekonomi"

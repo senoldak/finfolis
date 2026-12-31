@@ -1,5 +1,5 @@
 ---
-title: "Kadın milyarderlerin sayısı 2026 yılında yüzde 20 arttı"
+title: "Kadın Milyarderlerin Sayısı 2026 Yılında Yüzde 20 Arttı"
 description: "Dünya genelinde kadın milyarderlerin toplam serveti 2,4 trilyon doları aştı. İsviçreli banka UBS'in yayımladığı rapora göre, bu artışta tüketim ve perakende sektörleri etkili oldu."
 date: 2026-12-04T09:40:22.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "2,4 trilyon dolar"
   - etiket: "ABD'deki milyarder sayısı"
     deger: "1.009"
-tablo: {"baslik":"Ülkelere göre milyarder sayıları","sutunlar":["Ülke","Milyarder Sayısı"],"satirlar":[["ABD","1.009"],["Çin","562"],["Almanya","193"]]}
+tablo: {"baslik":"Ülkelere Göre Milyarder Sayıları","sutunlar":["Ülke","Milyarder Sayısı"],"satirlar":[["ABD","1.009"],["Çin","562"],["Almanya","193"]]}
 why_matters: "Küresel servet dağılımındaki bu değişim, özellikle aile şirketlerinin devri ve yeni nesil teknoloji yatırımlarının milyarder profillerini nasıl dönüştürdüğünü göstermesi açısından önem taşıyor."
 key_points:
   - "Kadın milyarder sayısı 2026'da yüzde 20 arttı"

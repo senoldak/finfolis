@@ -1,5 +1,5 @@
 ---
-title: "Coinbase hisseleri Bitcoin'deki gerilemeyle yüzde 12 düştü"
+title: "Coinbase Hisseleri Bitcoin'deki Gerilemeyle Yüzde 12 Düştü"
 description: "Kripto para piyasalarında yaşanan sert satışların ardından Coinbase hisseleri 95,43 dolar seviyesine geriledi. Bitcoin ise gün içinde 51.000 doların altına inerek Eylül 2024'ten bu yana en düşük seviyesini gördü."
 date: 2026-12-03T17:35:15.000Z
 category: "piyasalar"

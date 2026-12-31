@@ -1,5 +1,5 @@
 ---
-title: "Euro Stoxx 50 son bir yılın zirvesinden yüzde 10'un üzerinde geriledi"
+title: "Euro Stoxx 50 Son Bir Yılın Zirvesinden Yüzde 10'un Üzerinde Geriledi"
 description: "Euro Stoxx 50, son 12 ayın en yüksek kapanışı olan 6.551,22 puan seviyesinin yüzde 10 altında; son kapanış 5.894,46 puan."
 date: 2026-11-24T21:00:00.000Z
 category: "borsa"

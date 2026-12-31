@@ -1,5 +1,5 @@
 ---
-title: "Ethereum son 3 yılın en düşük seviyesinde"
+title: "Ethereum Son 3 Yılın En Düşük Seviyesinde"
 description: "Ethereum, 5 Aralık 2026 kapanışında $1.327,89 ile son 3 yılın en düşük seviyesinde."
 date: 2026-12-04T21:00:00.000Z
 category: "kripto"

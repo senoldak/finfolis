@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'da konut kredisi faizleri 2026 yılında yükseldi"
+title: "Avrupa'da Konut Kredisi Faizleri 2026 Yılında Yükseldi"
 description: "Avrupa Merkez Bankası'nın 2026 yılındaki üç faiz artırımı, konut kredisi maliyetlerini etkiledi. Euro bölgesinde yeni konut kredisi faiz ortalaması Ekim 2026'da yüzde 3,71 seviyesine ulaştı."
 date: 2026-12-29T08:39:56.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Mart 2027"
   olay: "Avrupa Merkez Bankası'nın faiz toplantısı gerçekleştirilecek."
-tablo: {"baslik":"Ülkelere göre konut kredisi faiz oranları","sutunlar":["Ülke","Faiz Oranı (yüzde)"],"satirlar":[["Malta","1,86"],["Bulgaristan","2,43"],["Fransa","3,23"],["İtalya","3,72"],["Almanya","4,26"],["Letonya","4,55"]]}
+tablo: {"baslik":"Ülkelere Göre Konut Kredisi Faiz Oranları","sutunlar":["Ülke","Faiz Oranı (yüzde)"],"satirlar":[["Malta","1,86"],["Bulgaristan","2,43"],["Fransa","3,23"],["İtalya","3,72"],["Almanya","4,26"],["Letonya","4,55"]]}
 why_matters: "Avrupa Merkez Bankası'nın faiz kararları, konut kredisi maliyetlerini doğrudan etkileyerek hanehalkının borçlanma koşullarını ve gayrimenkul piyasasındaki hareketliliği şekillendiriyor."
 key_points:
   - "Euro bölgesinde ortalama konut kredisi faizi Ekim 2026'da yüzde 3,71 oldu."

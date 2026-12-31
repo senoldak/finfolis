@@ -1,5 +1,5 @@
 ---
-title: "Rusya ulusal rezervlerine bitcoin eklemeyecek"
+title: "Rusya Ulusal Rezervlerine Bitcoin Eklemeyecek"
 description: "Finans Bakanı Anton Siluanov, kripto varlıkların devlet parası için çok riskli ve piyango gibi olduğunu belirtti. Karar, Rusya'nın kripto para işlemlerini yasal borsalarda başlattığı gün açıklandı."
 date: 2026-12-01T19:45:41.000Z
 category: "kripto"

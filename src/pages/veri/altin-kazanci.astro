@@ -14,7 +14,7 @@ const son = seri.at(-1)!;
 const zirve = seri.reduce((max, cur) => (cur.kazanc_milyar_usd > max.kazanc_milyar_usd ? cur : max), seri[0]);
 
 const baslik = 'TCMB Altın Portföyü Kazancı (P/L)';
-const altBaslik = 'Küresel altın rallisinde Merkez Bankası kasasındaki kâr ve değerleme farkı nasıl değişti?';
+const altBaslik = 'Küresel Altın Rallisinde Merkez Bankası Kasasındaki Kâr ve Değerleme Farkı Nasıl Değişti?';
 
 const description = `TCMB net altın rezervi, Mart 2025'ten bu yana küresel ons altın rallisiyle güncelde +$${sayiYaz(son.kazanc_milyar_usd, 1)} milyar değerleme kazancına ulaştı (zirvede +$${sayiYaz(zirve.kazanc_milyar_usd, 1)} milyar). Güncel grafik ve analiz.`;
 

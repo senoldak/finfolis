@@ -56,7 +56,7 @@ const gruplarMal = [
 
 const tablo = satirlar.slice(-12).reverse();
 
-const baslik = 'Dış ticaret';
+const baslik = 'Dış Ticaret';
 const description = son
   ? `${ayAdi(son)} ayında ihracat ${milyar(son.ihracat)}, ithalat ${milyar(son.ithalat)}; dış ticaret dengesi ${milyarIsaretli(son.denge)}.${k12Ihracat != null ? ` Son 12 ayda ihracat ${milyar(k12Ihracat)}.` : ''} TÜİK verisi.`
   : 'İhracat, ithalat ve dış ticaret dengesi: TÜİK genel ticaret sistemi verisi.';
@@ -122,7 +122,7 @@ const anaBolumler = sektor ? sektor.sektorler.filter((s) => s.tur === 'bolum').s
 const ydSektor = (s: { son12: number; once12: number }) => (s.once12 > 0 ? `${s.son12 >= s.once12 ? '+' : ''}${yuzdeYaz((s.son12 / s.once12 - 1) * 100)}` : '–');
 ---
 
-<Base title={`Dış ticaret: ${son ? ayAdi(son) : 'TÜİK verisi'}`} description={description} noindex={!son}>
+<Base title={`Dış Ticaret: ${son ? ayAdi(son) : 'TÜİK verisi'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -162,7 +162,7 @@ const ydSektor = (s: { son12: number; once12: number }) => (s.once12 > 0 ? `${s.
           </p>
 
           <ZamanGrafik
-            baslik="12 aylık ihracat, ithalat ve denge"
+            baslik="12 Aylık İhracat, İthalat ve Denge"
             ipucu="Milyar ABD doları, her ay için önceki 12 ayın toplamı · Denge ihracat eksi ithalattır"
             kaynak="Kaynak: TÜİK, genel ticaret sistemi (TCMB EVDS). Denge ve 12 aylık toplam: finfolis hesaplaması."
             siklik="ay"
@@ -175,7 +175,7 @@ const ydSektor = (s: { son12: number; once12: number }) => (s.once12 > 0 ? `${s.
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 ay</h2>
+              <h2 class="bolum-baslik">Son 12 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -202,7 +202,7 @@ const ydSektor = (s: { son12: number; once12: number }) => (s.once12 > 0 ? `${s.
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Rakamlar TÜİK’in genel ticaret sistemine göre derlediği ihracat ve ithalattır. Dış ticaret dengesi, ihracat
                 ile ithalat arasındaki farktır; ithalat ihracattan büyükse denge eksi çıkar.
@@ -216,7 +216,7 @@ const ydSektor = (s: { son12: number; once12: number }) => (s.once12 > 0 ? `${s.
           </div>
 
           <ZamanGrafik
-            baslik="İthalatın mal grupları"
+            baslik="İthalatın Mal Grupları"
             ipucu="Milyar ABD doları, her ay için önceki 12 ayın toplamı · BEC sınıflaması"
             kaynak="Kaynak: TÜİK, genel ticaret sistemi (TCMB EVDS). 12 aylık toplam: finfolis hesaplaması."
             siklik="ay"
@@ -228,7 +228,7 @@ const ydSektor = (s: { son12: number; once12: number }) => (s.once12 > 0 ? `${s.
           />
           {ayrinti && sonEndeks && (
             <section class="bolum" id="endeksler">
-              <h2 class="bolum-baslik">Fiyat, miktar ve dış ticaret haddi</h2>
+              <h2 class="bolum-baslik">Fiyat, Miktar ve Dış Ticaret Haddi</h2>
               <dl class="veri-rakamlar">
                 <div>
                   <dt>Dış ticaret haddi</dt>
@@ -242,7 +242,7 @@ const ydSektor = (s: { son12: number; once12: number }) => (s.once12 > 0 ? `${s.
                 </div>
               </dl>
               <ZamanGrafik
-                baslik="Dış ticaret endeksleri"
+                baslik="Dış Ticaret Endeksleri"
                 ipucu="Endeks · Dış ticaret haddi, ihracat birim değer endeksinin ithalat birim değer endeksine oranının 100 katıdır, sayfada hesaplanır"
                 kaynak="Kaynak: TÜİK, dış ticaret endeksleri (TCMB EVDS)."
                 siklik="ay"
@@ -263,7 +263,7 @@ const ydSektor = (s: { son12: number; once12: number }) => (s.once12 > 0 ? `${s.
 
           {sektor && sektorToplam && (
             <section class="bolum">
-              <h2 class="bolum-baslik">Sektörlere göre ihracat, son 12 ay ({ayAdi(sektor.bas)} – {ayAdi(sektor.bit)})</h2>
+              <h2 class="bolum-baslik">Sektörlere Göre İhracat, Son 12 Ay ({ayAdi(sektor.bas)} – {ayAdi(sektor.bit)})</h2>
               <div class="tablo-sarma sektor-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>

@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Krallık'ta plak satışları artış eğiliminde"
+title: "Birleşik Krallık'ta Plak Satışları Artış Eğiliminde"
 description: "Birleşik Krallık'ta plak satışlarının bu yıl yüzde 10 artarak 8,3 milyon adede ulaşması bekleniyor. Sektör verileri, plakların gelecek yıl en çok satan fiziksel müzik formatı olabileceğine işaret ediyor."
 date: 2026-12-27T08:00:45.000Z
 category: "ekonomi"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "Gelecek yıl"
   olay: "Plakların en çok satan fiziksel müzik formatı haline gelmesi öngörülüyor"
-tablo: {"baslik":"Müzik formatlarında satış eğilimleri","sutunlar":["Format","Durum"],"satirlar":[["Plak","Yüzde 10 artış"],["CD","22 yıldır düşüş"]]}
-grafik: {"baslik":"Yıllık fiziksel müzik satışları tahmini","simge":"sepet","birimEtiket":"milyon adet","birim":0.5,"satirlar":[{"etiket":"Plak","metin":"8,3","deger":8.3},{"etiket":"CD","metin":"9","deger":9}]}
+tablo: {"baslik":"Müzik Formatlarında Satış Eğilimleri","sutunlar":["Format","Durum"],"satirlar":[["Plak","Yüzde 10 artış"],["CD","22 yıldır düşüş"]]}
+grafik: {"baslik":"Yıllık Fiziksel Müzik Satışları Tahmini","simge":"sepet","birimEtiket":"milyon adet","birim":0.5,"satirlar":[{"etiket":"Plak","metin":"8,3","deger":8.3},{"etiket":"CD","metin":"9","deger":9}]}
 why_matters: "Plakların dijital çağda yeniden en çok satan fiziksel format konumuna yaklaşması, müzik tüketim alışkanlıklarındaki değişimi ve fiziksel medyanın kalıcılığını göstermesi açısından önem taşıyor."
 key_points:
   - "Plak satışlarının 2025'e göre yüzde 10 artarak 8,3 milyon adede ulaşması bekleniyor."

@@ -1,5 +1,5 @@
 ---
-title: "Eli Lilly hissesi tüm zamanların en yüksek kapanışını gördü"
+title: "Eli Lilly Hissesi Tüm Zamanların En Yüksek Kapanışını Gördü"
 description: "Eli Lilly hissesi 20 Ekim 2026 tarihinde 1.283,66 dolarla tüm zamanların en yüksek günlük kapanışını gerçekleştirdi. Hissede bir yıllık değişim yüzde 58,7 oldu."
 date: 2026-10-19T21:00:00.000Z
 category: "borsa"

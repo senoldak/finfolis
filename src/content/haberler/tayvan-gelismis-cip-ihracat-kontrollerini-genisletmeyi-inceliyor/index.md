@@ -1,5 +1,5 @@
 ---
-title: "Tayvan gelişmiş çip ihracat kontrollerini genişletmeyi inceliyor"
+title: "Tayvan Gelişmiş Çip İhracat Kontrollerini Genişletmeyi İnceliyor"
 description: "Tayvan Ekonomi İşleri Bakanlığı, ABD ile iş birliği içinde yasa dışı çip sevkiyatlarını inceleyerek gelişmiş çiplere yönelik ihracat kısıtlamalarını genişletmeyi değerlendirdiğini duyurdu."
 date: 2026-12-07T06:09:33.000Z
 category: "ekonomi"

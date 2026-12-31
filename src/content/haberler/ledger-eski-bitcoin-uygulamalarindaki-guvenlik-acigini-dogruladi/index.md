@@ -1,5 +1,5 @@
 ---
-title: "Ledger eski Bitcoin uygulamalarındaki güvenlik açığını doğruladı"
+title: "Ledger Eski Bitcoin Uygulamalarındaki Güvenlik Açığını Doğruladı"
 description: "Donanım cüzdanı üreticisi Ledger, Taproot adreslerini etkileyen açık nedeniyle kullanıcıların yazılımlarını güncellemelerini ve fonlarını yeni adreslere taşımalarını istedi."
 date: 2026-12-11T10:01:56.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Cuma günü borsa piyasalarında takip edilecek gelişmeler"
+title: "Cuma Günü Borsa Piyasalarında Takip Edilecek Gelişmeler"
 description: "Cuma günü açıklanan ekim ayı istihdam raporu beklentilerin üzerinde gerçekleşirken borsalar ve piyasalar hareketli bir seyir izliyor. Nasdaq vadeli işlemleri toparlanma çabasında."
 date: 2026-11-06T14:01:45.000Z
 category: "piyasalar"

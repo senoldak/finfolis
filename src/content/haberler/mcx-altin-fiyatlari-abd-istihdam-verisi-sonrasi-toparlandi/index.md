@@ -1,5 +1,5 @@
 ---
-title: "MCX altın fiyatları ABD istihdam verisi sonrası toparlandı"
+title: "MCX Altın Fiyatları ABD İstihdam Verisi Sonrası Toparlandı"
 description: "ABD'de açıklanan istihdam verilerinin beklentilerin altında kalmasıyla dolar üzerindeki baskı arttı ve altın fiyatları gün içindeki kayıplarını telafi etti. MCX altın vadeli işlemleri, günün en düşük seviyesinden 3.331 rupi yükseliş kaydetti."
 date: 2026-12-04T19:24:50.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "Yüzde 4"
   - etiket: "Fed faiz artış olasılığı"
     deger: "Yüzde 88"
-grafik: {"baslik":"Fed faiz artış beklentisi","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Hafta başı","metin":"94","deger":94},{"etiket":"Veri sonrası","metin":"88","deger":88}]}
+grafik: {"baslik":"Fed Faiz Artış Beklentisi","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Hafta başı","metin":"94","deger":94},{"etiket":"Veri sonrası","metin":"88","deger":88}]}
 why_matters: "ABD istihdam verilerindeki zayıflık, doların değerini etkileyerek altın ve gümüş gibi değerli metallerin fiyatlarında toparlanmaya yol açtı ve Fed'in faiz politikasına dair beklentileri değiştirdi."
 key_points:
   - "MCX altın kontratları günün en düşük seviyesinden 3.331 rupi yükseldi."

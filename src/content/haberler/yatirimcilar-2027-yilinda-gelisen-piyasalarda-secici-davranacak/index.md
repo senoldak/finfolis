@@ -1,5 +1,5 @@
 ---
-title: "Yatırımcılar 2027 yılında gelişen piyasalarda seçici davranacak"
+title: "Yatırımcılar 2027 Yılında Gelişen Piyasalarda Seçici Davranacak"
 description: "ABD merkez bankasının politikaları ve güçlenen dolar, gelişen piyasa getirilerini baskı altında tutuyor. Pimco ve BlackRock gibi büyük yatırım firmaları 2027 için stratejilerini belirliyor."
 date: 2026-12-22T02:16:14.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Ethereum, kuantum güvenliği için doğrulayıcı sistemini değiştirmeyi tartışıyor"
+title: "Ethereum, Kuantum Güvenliği İçin Doğrulayıcı Sistemini Değiştirmeyi Tartışıyor"
 description: "Ethereum geliştiricileri, kuantum bilgisayarların oluşturabileceği risklere karşı ağın güvenlik altyapısını güncellemeyi planlıyor. PQ-Orbit adlı öneri, işlem onaylama süreçlerinde doğrulayıcıların rolünü yeniden düzenlemeyi hedefliyor."
 date: 2026-12-10T20:52:35.000Z
 category: "kripto"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027'nin ilk çeyreği"
   olay: "PQ-Orbit önerisinin uygulamaya konulması hedefleniyor."
-tablo: {"baslik":"PQ-Orbit öncesi ve sonrası ekonomik maliyet tahmini","sutunlar":["Durum","Maliyet (ETH)"],"satirlar":[["Mevcut","14,3 milyon"],["Öneri sonrası","8,8 milyon"]]}
-grafik: {"baslik":"İşlem kesinliğini tersine çevirme maliyeti","simge":"lira","birimEtiket":"milyon ETH","birim":1,"satirlar":[{"etiket":"Mevcut","metin":"14,3","deger":14.3},{"etiket":"Öneri Sonrası","metin":"8,8","deger":8.8}]}
+tablo: {"baslik":"PQ-Orbit Öncesi ve Sonrası Ekonomik Maliyet Tahmini","sutunlar":["Durum","Maliyet (ETH)"],"satirlar":[["Mevcut","14,3 milyon"],["Öneri sonrası","8,8 milyon"]]}
+grafik: {"baslik":"İşlem Kesinliğini Tersine Çevirme Maliyeti","simge":"lira","birimEtiket":"milyon ETH","birim":1,"satirlar":[{"etiket":"Mevcut","metin":"14,3","deger":14.3},{"etiket":"Öneri Sonrası","metin":"8,8","deger":8.8}]}
 why_matters: "Ethereum'un kuantum bilgisayarların getirdiği güvenlik risklerine karşı konsensüs mekanizmasını güncelleme çabası, ağın uzun vadeli güvenliğini ve işlem kesinliğini korumayı amaçlıyor."
 key_points:
   - "PQ-Orbit önerisi, kuantum saldırılarına karşı ağın imza verisi yükünü azaltmayı hedefliyor."

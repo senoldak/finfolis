@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatı 50.713 dolar seviyesinden toparlanma eğiliminde"
+title: "Bitcoin Fiyatı 50.713 Dolar Seviyesinden Toparlanma Eğiliminde"
 description: "Bitcoin, 28 ayın en düşük seviyesini gördükten sonra 3 Aralık'ta ABD piyasalarının açılmasıyla birlikte 55.000 dolar seviyesine doğru bir toparlanma kaydetti. Piyasalardaki satış baskısı, kripto varlıklar üzerindeki güvenlik endişelerinin hafiflemesiyle kısmen azaldı."
 date: 2026-12-03T16:54:43.000Z
 category: "kripto"

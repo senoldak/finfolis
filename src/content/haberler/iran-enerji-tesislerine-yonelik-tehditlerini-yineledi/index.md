@@ -1,5 +1,5 @@
 ---
-title: "İran enerji tesislerine yönelik tehditlerini yineledi"
+title: "İran Enerji Tesislerine Yönelik Tehditlerini Yineledi"
 description: "İran silahlı kuvvetleri, kendi enerji altyapısının hedef alınması durumunda bölgedeki tüm enerji tesislerini yok edeceği uyarısında bulundu. Bölgedeki çatışmaların yoğunluğu, yaz aylarından bu yana en yüksek seviyeye ulaştı."
 date: 2026-12-03T05:43:28.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "86,78 dolar"
   - etiket: "Denizci kaybı"
     deger: "26"
-grafik: {"baslik":"Petrol fiyatlarında günlük değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.02,"satirlar":[{"etiket":"Brent petrol","metin":"0,33","deger":0.33},{"etiket":"ABD tipi ham petrol","metin":"0,25","deger":0.25}]}
+grafik: {"baslik":"Petrol Fiyatlarında Günlük Değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.02,"satirlar":[{"etiket":"Brent petrol","metin":"0,33","deger":0.33},{"etiket":"ABD tipi ham petrol","metin":"0,25","deger":0.25}]}
 why_matters: "Bölgedeki çatışmalar, dünya enerji arzının önemli bir kısmının geçtiği Hürmüz Boğazı'ndaki ticari taşımacılığı ve küresel petrol fiyatlarını doğrudan etkileme potansiyeline sahip."
 key_points:
   - "İran, enerji tesislerine saldırı olması halinde bölgedeki tüm altyapıyı yok edeceğini açıkladı."

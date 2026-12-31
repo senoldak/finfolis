@@ -1,5 +1,5 @@
 ---
-title: "Acko 12,5 milyar rupi büyüklüğünde halka arz için başvurdu"
+title: "Acko 12,5 Milyar Rupi Büyüklüğünde Halka Arz İçin Başvurdu"
 description: "Amazon destekli Hint sigorta şirketi Acko, 2027'nin başlarında yapmayı planladığı halka arz için taslak belgelerini sundu ve yeni hisse ihracıyla 12,5 milyar rupi toplamayı hedefliyor."
 date: 2026-12-22T03:02:52.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027'nin başları"
   olay: "Acko'nun BSE ve NSE borsalarında listelenmesi"
-tablo: {"baslik":"Acko halka arz fon kullanımı","sutunlar":["Kullanım Alanı","Tutar (Milyar Rupi)"],"satirlar":[["Sigorta iştirakleri sermayesi","8"],["Teknoloji ve ürün ekipleri maaşları","1,5"]]}
+tablo: {"baslik":"Acko Halka Arz Fon Kullanımı","sutunlar":["Kullanım Alanı","Tutar (Milyar Rupi)"],"satirlar":[["Sigorta iştirakleri sermayesi","8"],["Teknoloji ve ürün ekipleri maaşları","1,5"]]}
 why_matters: "Hindistan sigorta sektöründeki büyüme ve dijitalleşme eğilimini yansıtan bu halka arz, ülkedeki sermaye piyasalarının hareketliliğini gösteren önemli bir örnek teşkil ediyor."
 key_points:
   - "12,5 milyar rupi (135,33 milyon dolar) yeni hisse ihracı hedefi"
@@ -30,13 +30,13 @@ coverAlt: "Asya · Acko 12,5 milyar rupi büyüklüğünde halka arz için başv
 coverSitede: false
 ---
 
-### Halka arz süreci başladı
+### Halka Arz Süreci Başladı
 Acko Technology & Services, Hindistan'ın sigorta pazarındaki genişleme stratejisi kapsamında halka arz sürecini resmen başlattı. Şirket, Hindistan'daki piyasa düzenleyicisine sunduğu taslak belgelerle, BSE ve National Stock Exchange (NSE) borsalarında işlem görmeyi planladığını duyurdu. Halka arzın, yeni hisse ihracı yoluyla 12,5 milyar rupi (135,33 milyon dolar) tutarında sermaye sağlaması hedefleniyor. Bu işleme ek olarak, mevcut yatırımcıların 19 milyon adede kadar hisse satışı yapması da planın bir parçası olarak belirtiliyor.
 
-### Kaynakların kullanımı
+### Kaynakların Kullanımı
 2016 yılında kurulan ve Varun Dua tarafından yönetilen Acko, elde edilecek gelirin kullanım alanlarını da netleştirdi. Şirketin paylaştığı verilere göre, halka arzdan sağlanacak kaynağın 8 milyar rupilik kısmı, sigorta iştiraklerinin sermaye yapısını güçlendirmek için kullanılacak. Kalan 1,5 milyar rupi ise ürün mühendisliği, yapay zekâ ve teknoloji geliştirme ekiplerinin maaş ödemeleri için ayrılacak. Şirket, General Atlantic, Accel ve Amazon.com gibi yatırımcıların desteğini alıyor.
 
-### Sektörel bağlam ve rekabet
+### Sektörel Bağlam ve Rekabet
 Acko, motorlu taşıt, sağlık ve hayat sigortası alanlarında faaliyet göstererek ICICI Lombard ve Go Digit gibi yerleşik oyuncularla rekabet ediyor. Hindistan sigorta sektörü; artan gelir seviyeleri, sigorta ürünlerine yönelik farkındalığın artması ve dijital finansal hizmetlerin daha geniş kitlelerce benimsenmesiyle büyüme eğilimini sürdürüyor.
 
 Hindistan piyasası, halka arzlar açısından hareketli bir dönemden geçiyor. Aralık ayı başı itibarıyla şirketler, 2025 yılındaki 22 milyar dolarlık rekor seviyenin ardından, yaklaşık 18 milyar dolar tutarında halka arz gerçekleştirdi. Acko'nun 2027 yılının başlarında borsaya kote olması beklenirken, Nisan ayında yansıyan bilgilere göre şirket, halka arz sürecinde 2 milyar dolar ile 2,5 milyar dolar arasında bir değerleme hedefliyor.

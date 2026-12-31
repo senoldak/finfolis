@@ -1,5 +1,5 @@
 ---
-title: "ABD'de Enerji izin süreçlerinde reform tasarısı"
+title: "ABD'de Enerji İzin Süreçlerinde Reform Tasarısı"
 description: "ABD Temsilciler Meclisi, enerji altyapı projelerinin onay süreçlerini değiştiren yasa tasarısını kabul etti. Tasarı, Başkan Donald Trump'ın imzasına sunulmak üzere onay sürecini tamamladı."
 date: 2026-12-02T18:00:45.000Z
 category: "piyasalar"

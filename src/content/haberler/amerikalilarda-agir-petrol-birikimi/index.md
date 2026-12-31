@@ -1,5 +1,5 @@
 ---
-title: "Amerikalılarda ağır petrol birikimi"
+title: "Amerikalılarda Ağır Petrol Birikimi"
 description: "Yüksek navlun fiyatları ihracatı engellediği için Amerika kıtasında ağır ham petrol birikiyor. Asya ve Avrupa ise varil bulmakta zorlanıyor."
 date: 2026-10-12T18:47:49.000Z
 category: "ekonomi"

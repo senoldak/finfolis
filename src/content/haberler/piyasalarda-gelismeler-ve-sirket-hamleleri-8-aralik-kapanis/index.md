@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda gelişmeler ve şirket hamleleri · 8 Aralık, kapanış"
+title: "Piyasalarda Gelişmeler ve Şirket Hamleleri · 8 Aralık, Kapanış"
 description: "Küresel piyasalarda teknoloji şirketleri, düzenleyici adımlar ve ekonomik veriler ön plana çıkıyor. ABD'de verimlilik verileri yukarı yönlü revize edilirken şirketler bazında önemli gelişmeler yaşanıyor."
 date: 2026-12-09T04:02:14.000Z
 category: "borsa"

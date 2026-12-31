@@ -1,5 +1,5 @@
 ---
-title: "Japonya Merkez Bankası faiz oranını yüzde 1,5 seviyesine yükseltti"
+title: "Japonya Merkez Bankası Faiz Oranını Yüzde 1,5 Seviyesine Yükseltti"
 description: "Japonya Merkez Bankası, gösterge faiz oranını 25 baz puan artırarak yüzde 1,5 seviyesine çıkardı. Kararın, Japon yeni üzerinden borçlanarak Bitcoin yatırımı yapanlar için finansman maliyetlerini etkileyebileceği belirtiliyor."
 date: 2026-12-18T12:30:46.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "21 Aralık 2026"
   olay: "Faiz artış kararının yürürlüğe girmesi"
-tablo: {"baslik":"Merkez bankaları faiz oranları","sutunlar":["Kurum","Faiz Oranı"],"satirlar":[["Japonya Merkez Bankası","yüzde 1,5"],["ABD Merkez Bankası (Fed)","yüzde 4,00-4,25"]]}
+tablo: {"baslik":"Merkez Bankaları Faiz Oranları","sutunlar":["Kurum","Faiz Oranı"],"satirlar":[["Japonya Merkez Bankası","yüzde 1,5"],["ABD Merkez Bankası (Fed)","yüzde 4,00-4,25"]]}
 why_matters: "Japonya'daki faiz artışı, düşük maliyetli yen borçlanmasıyla finanse edilen küresel varlık pozisyonlarını ve kripto piyasasındaki kaldıraçlı işlemleri etkileyebilecek bir gelişmedir."
 key_points:
   - "Japonya Merkez Bankası faiz oranını 25 baz puan artırarak yüzde 1,5 seviyesine çıkardı."

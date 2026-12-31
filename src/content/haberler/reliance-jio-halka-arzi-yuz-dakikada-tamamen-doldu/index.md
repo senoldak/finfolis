@@ -1,5 +1,5 @@
 ---
-title: "Reliance Jio halka arzı yüz dakikada tamamen doldu"
+title: "Reliance Jio Halka Arzı Yüz Dakikada Tamamen Doldu"
 description: "Reliance Industries Limited bünyesindeki Jio Platforms hisse senedi halka arzı, açılışından sonra yüz dakika içinde tamamen rezerve edildi. Halka arz kapsamında pay fiyatı 1.065 ila 1.119 rupi arasında belirlendi."
 date: 2026-10-21T07:38:06.000Z
 category: "piyasalar"

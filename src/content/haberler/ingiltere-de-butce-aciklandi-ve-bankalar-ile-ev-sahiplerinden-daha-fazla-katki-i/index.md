@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de bütçe açıklandı ve bankalar ile ev sahiplerinden daha fazla katkı istenmesi kararlaştırıldı"
+title: "İngiltere'de Bütçe Açıklandı ve Bankalar ile Ev Sahiplerinden Daha Fazla Katkı İstenmesi Kararlaştırıldı"
 description: "Şansölye John Healey, hayat pahalılığı krizine karşı bankalar, ev sahipleri ve kumar şirketlerinin daha fazla vergi ödeyeceğini duyurdu. Bütçe kapsamında hanelere 100 sterlin enerji ödemesi yapılması planlanıyor."
 date: 2026-10-29T03:00:00.000Z
 category: "ekonomi"

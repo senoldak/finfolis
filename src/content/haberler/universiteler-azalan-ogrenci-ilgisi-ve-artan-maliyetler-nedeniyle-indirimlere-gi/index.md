@@ -1,5 +1,5 @@
 ---
-title: "Üniversiteler azalan öğrenci ilgisi ve artan maliyetler nedeniyle indirimlere gidiyor"
+title: "Üniversiteler Azalan Öğrenci İlgisi ve Artan Maliyetler Nedeniyle İndirimlere Gidiyor"
 description: "Gen Z kuşağının üniversiteye olan ilgisinin azalması ve kayıt yaptıran öğrencilerin derslere katılmaması okulları fiyat indirimine yöneltiyor. Lisans derecesiyle ilgilenenlerin oranı 2025 yılındaki yüzde 79 seviyesinden yüzde 66'ya geriledi."
 date: 2026-11-16T07:57:00.000Z
 category: "ekonomi"

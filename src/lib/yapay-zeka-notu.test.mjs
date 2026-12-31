@@ -59,7 +59,7 @@ test('yazı işleri zinciri (uretim yazi-isleri): sahibin olmayan yazı zincir n
   assert.ok(!/sorumlu/i.test(ZINCIR_NOTU));
 });
 
-test('sahibin yazısı (açıklayıcı/referans, zincirden gelse de): "Bu yazı nasıl hazırlandı" satırları, çeviri yok', () => {
+test('sahibin yazısı (açıklayıcı/referans, zincirden gelse de): "Bu Yazı Nasıl Hazırlandı" satırları, çeviri yok', () => {
   for (const veri of [{ uretim: 'yazi-isleri', yaziTuru: 'aciklayici' }, { uretim: 'yazi-isleri', yaziTuru: 'referans', author: 'Şenol Dak' }]) {
     const n = yapayZekaNotu(veri, 'b', 'https://finfolis.com/haber/x/');
     assert.equal(n.metin, SAHIP_NOTU);

@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin'deki düşüş piyasalarda etkili oldu"
+title: "Bitcoin'deki Düşüş Piyasalarda Etkili Oldu"
 description: "Kripto para piyasasındaki gerileme, uzun süredir varlık tutanlar ile kurumsal yatırımcıları etkiledi. Bitcoin, 5 Aralık'ta 50.000 doların altına geriledi."
 date: 2026-12-04T20:23:15.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "74.600 dolar"
   - etiket: "Uzun Vadeli İşlem"
     deger: "37.600 Bitcoin"
-grafik: {"baslik":"ETF varlıklarının maliyete göre değer kaybı","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Tüm spot fonlar","metin":"30","deger":30},{"etiket":"iShares Bitcoin Trust","metin":"40","deger":40}]}
+grafik: {"baslik":"ETF Varlıklarının Maliyete Göre Değer Kaybı","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Tüm spot fonlar","metin":"30","deger":30},{"etiket":"iShares Bitcoin Trust","metin":"40","deger":40}]}
 why_matters: "Bitcoin'deki düşüş, hem bireysel hem de kurumsal yatırımcıların dijital varlıklara olan güvenini etkilerken, piyasadaki finansal baskının arttığını gösteriyor."
 key_points:
   - "Bitcoin, Cuma günü 50.000 doların altına geriledi."

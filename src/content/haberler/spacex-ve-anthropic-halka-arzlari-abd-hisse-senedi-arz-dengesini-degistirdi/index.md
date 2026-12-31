@@ -1,5 +1,5 @@
 ---
-title: "SpaceX ve Anthropic halka arzları ABD hisse senedi arz dengesini değiştirdi"
+title: "SpaceX ve Anthropic Halka Arzları ABD Hisse Senedi Arz Dengesini Değiştirdi"
 description: "İki büyük halka arz, ABD'de net hisse senedi ihracını pozitif bölgeye taşıdı. Analistler bu tür değişimlerin geçmişte zayıf piyasalardan önce geldiğini belirtiyor."
 date: 2026-11-30T07:43:40.000Z
 category: "borsa"

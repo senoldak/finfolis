@@ -1,5 +1,5 @@
 ---
-title: "Piyasalar faiz kararını bekliyor"
+title: "Piyasalar Faiz Kararını Bekliyor"
 description: "Merkez Bankasının 22 Ekim 2026 tarihindeki Para Politikası Kurulu toplantısı öncesinde ekonomistlerin çoğu politika faizinde 100 baz puanlık indirim bekliyor. Eylül ayında yıllık enflasyon yüzde 29,73 olarak açıklandı."
 date: 2026-10-18T08:16:48.000Z
 category: "ekonomi"

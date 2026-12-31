@@ -1,5 +1,5 @@
 ---
-title: "Küresel yatırımcılar dolar kuru koruma oranını 2014 yılından bu yana en düşük seviyeye indirdi"
+title: "Küresel Yatırımcılar Dolar Kuru Koruma Oranını 2014 Yılından Bu Yana En Düşük Seviyeye İndirdi"
 description: "Küresel yatırımcılar, Federal Reserve'ün para politikasında sıkılaşma beklentisiyle dolar kuru koruma oranını düşürdü. Oran, ekim ayında yüzde 44,5 seviyesine geriledi."
 date: 2026-11-02T10:46:37.000Z
 category: "piyasalar"

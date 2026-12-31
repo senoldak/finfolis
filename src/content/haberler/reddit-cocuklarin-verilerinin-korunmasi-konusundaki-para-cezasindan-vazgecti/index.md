@@ -1,5 +1,5 @@
 ---
-title: "Reddit çocukların verilerinin korunması konusundaki para cezasından vazgeçti"
+title: "Reddit Çocukların Verilerinin Korunması Konusundaki Para Cezasından Vazgeçti"
 description: "Şirket, İngiltere veri koruma otoritesinin verdiği cezaya yönelik yasal itirazını geri çektiğini duyurdu. Karar sonucunda Reddit 14,47 milyon sterlin tutarındaki cezayı ödemek durumunda kalacak."
 date: 2026-12-04T15:13:12.000Z
 category: "piyasalar"

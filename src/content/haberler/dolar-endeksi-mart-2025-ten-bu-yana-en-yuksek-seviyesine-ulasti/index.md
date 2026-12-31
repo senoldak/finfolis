@@ -1,5 +1,5 @@
 ---
-title: "Dolar endeksi Mart 2025'ten bu yana en yüksek seviyesine ulaştı"
+title: "Dolar Endeksi Mart 2025'ten Bu Yana En Yüksek Seviyesine Ulaştı"
 description: "ABD dolarının gücünü gösteren DXY endeksi, 3 Aralık 2026 tarihinde yaklaşık 105 seviyesine çıkarak Mart 2025'ten bu yana en yüksek noktayı gördü. Piyasalarda, ABD Merkez Bankası'nın aralık ayında faiz artırımına gideceğine yönelik beklentiler yüzde 91'in üzerine çıktı."
 date: 2026-12-03T20:56:21.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Aralık 2026"
   olay: "Fed faiz kararı"
-grafik: {"baslik":"Piyasa göstergeleri","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Kasım 2026 değer artışı","metin":"2","deger":2},{"etiket":"Fed faiz artış beklentisi","metin":"91","deger":91}]}
+grafik: {"baslik":"Piyasa Göstergeleri","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Kasım 2026 değer artışı","metin":"2","deger":2},{"etiket":"Fed faiz artış beklentisi","metin":"91","deger":91}]}
 why_matters: "Doların güçlenmesi, hem geleneksel piyasaları hem de Bitcoin gibi riskli varlıkların fiyatlamasını doğrudan etkileyen finansal koşulları değiştiriyor."
 key_points:
   - "DXY endeksi 3 Aralık 2026'da 105 seviyesine ulaştı."

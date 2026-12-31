@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'da banka siber olayları 2026 yılında iki katına çıktı"
+title: "Avrupa'da Banka Siber Olayları 2026 Yılında İki Katına Çıktı"
 description: "Avrupa Merkez Bankası yetkilileri yapay zekâ ve kripto risklerini değerlendirirken, bankalar 2026 yılında 90 siber olay bildirdi. Bankalar tarafından Avrupa Merkez Bankası'na bildirilen siber olaylar önceki yıla göre iki katına çıktı."
 date: 2026-12-21T23:08:15.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Varlık yöneticilerinin dolar yatırımları istihdam verisiyle sarsıldı"
+title: "Varlık Yöneticilerinin Dolar Yatırımları İstihdam Verisiyle Sarsıldı"
 description: "ABD'de kasım ayında tarım dışı istihdamın beklenmedik şekilde 6.000 kişi azalması, piyasalardaki güçlü dolar beklentilerini ve Fed'in faiz artırım rotasını tartışmaya açtı."
 date: 2026-12-07T11:01:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "86.000"
   - etiket: "ABD işsizlik oranı"
     deger: "yüzde 4"
-tablo: {"baslik":"ABD istihdam ve faiz beklentileri karşılaştırması","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["Tarım Dışı İstihdam","-6.000","86.000"],["İşsizlik Oranı","yüzde 4","yüzde 4,1"],["Fed Faiz Artış Olasılığı","yüzde 96,3","-"]]}
+tablo: {"baslik":"ABD İstihdam ve Faiz Beklentileri Karşılaştırması","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["Tarım Dışı İstihdam","-6.000","86.000"],["İşsizlik Oranı","yüzde 4","yüzde 4,1"],["Fed Faiz Artış Olasılığı","yüzde 96,3","-"]]}
 why_matters: "Varlık yöneticilerinin dolardaki yükseliş beklentisiyle aldıkları yoğun pozisyonlar, zayıf gelen istihdam verisi sonrası Fed'in faiz artırım hızını yavaşlatabileceği endişesiyle risk altına girdi."
 cover: kapak.png
 coverAlt: "Net uzun pozisyon sayısı 19.554"

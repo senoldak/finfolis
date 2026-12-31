@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları ABD'nin İran hamlesi sonrasında geriledi"
+title: "Petrol Fiyatları ABD'nin İran Hamlesi Sonrasında Geriledi"
 description: "Brent vadeli işlemleri 90,34 dolara düşerken, ABD Batı Teksas türü ham petrol ise 81,18 dolara geriledi."
 date: 2026-12-24T01:52:25.000Z
 category: "ekonomi"

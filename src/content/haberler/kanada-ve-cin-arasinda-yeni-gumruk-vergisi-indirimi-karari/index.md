@@ -1,5 +1,5 @@
 ---
-title: "Kanada ve Çin arasında yeni gümrük vergisi indirimi kararı"
+title: "Kanada ve Çin Arasında Yeni Gümrük Vergisi İndirimi Kararı"
 description: "Kanada Başbakanı Mark Carney ve Çin Devlet Başkanı Xi Jinping, iki ülke arasındaki ticareti genişletmek amacıyla yeni gümrük vergisi indirimleri üzerinde anlaştı. Görüşme, 17 Kasım 2026 tarihinde Shenzhen'de düzenlenen Asya-Pasifik Ekonomik İşbirliği (APEC) zirvesi sırasında gerçekleşti."
 date: 2026-11-17T06:45:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "285 milyon Kanada doları"
   - etiket: "İhracat artış hedefi"
     deger: "yüzde 50"
-grafik: {"baslik":"Yeni gümrük vergisi muafiyeti sağlanan ihracat kalemleri","simge":"sepet","birimEtiket":"milyon Kanada doları","birim":20,"satirlar":[{"etiket":"Dondurulmuş domuz eti","metin":"116","deger":116},{"etiket":"Balık ve deniz ürünleri","metin":"285","deger":285}]}
+grafik: {"baslik":"Yeni Gümrük Vergisi Muafiyeti Sağlanan İhracat Kalemleri","simge":"sepet","birimEtiket":"milyon Kanada doları","birim":20,"satirlar":[{"etiket":"Dondurulmuş domuz eti","metin":"116","deger":116},{"etiket":"Balık ve deniz ürünleri","metin":"285","deger":285}]}
 why_matters: "Bu anlaşma, Kanada'nın Amerika Birleşik Devletleri'ne olan ticari bağımlılığını azaltma çabası ve Çin ile yıllar süren diplomatik gerilimin ardından ticari ilişkileri normalleştirme stratejisi açısından önem taşıyor."
 key_points:
   - "Kanada, Çin ile gümrük vergisi indirimlerini genişletme kararı aldı."

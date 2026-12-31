@@ -1,5 +1,5 @@
 ---
-title: "Verizon ve UnitedHealth dahil dokuz şirket tokenlaştırılmış hisse planına itiraz etti"
+title: "Verizon ve UnitedHealth Dahil Dokuz Şirket Tokenlaştırılmış Hisse Planına İtiraz Etti"
 description: "Verizon, Broadcom ve UnitedHealth dahil dokuz şirket, planlanan OKXICE TSV platformunda hisselerinin işlem görmesine itiraz etti. Nasdaq da kendi hisselerini SEC muafiyetinin dışında tutacağını açıkladı."
 date: 2026-10-19T21:23:00.000Z
 category: "piyasalar"

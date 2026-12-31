@@ -1,5 +1,5 @@
 ---
-title: "İş dünyası maliyet avantajı nedeniyle açık ağırlıklı yapay zekâ modellerine yöneliyor"
+title: "İş Dünyası Maliyet Avantajı Nedeniyle Açık Ağırlıklı Yapay Zekâ Modellerine Yöneliyor"
 description: "Şirketler, maliyetleri düşürmek ve daha fazla kontrol sağlamak amacıyla açık ağırlıklı yapay zekâ modellerini tercih ediyor. Vercel verilerine göre, bu modellerin platform üzerindeki trafik payı geçen yıl yüzde 7'den yüzde 56'ya çıktı."
 date: 2026-11-26T08:00:00.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "2 Aralık 2026"
   olay: "Brainstorm Tech International etkinliği düzenlenecek"
-grafik: {"baslik":"Vercel platformunda açık ağırlıklı model trafik payı","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Geçen yıl","metin":"7","deger":7},{"etiket":"Ağustos 2026","metin":"56","deger":56}]}
+grafik: {"baslik":"Vercel Platformunda Açık Ağırlıklı Model Trafik Payı","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Geçen yıl","metin":"7","deger":7},{"etiket":"Ağustos 2026","metin":"56","deger":56}]}
 why_matters: "Şirketlerin yapay zekâ maliyetlerini yönetme çabası, açık kaynaklı modellere olan ilgiyi artırırken, bu durumun jeopolitik risklerle birleşmesi küresel teknoloji stratejilerini yeniden şekillendiriyor."
 key_points:
   - "Açık ağırlıklı modellerin Vercel üzerindeki trafik payı yüzde 56'ya ulaştı."

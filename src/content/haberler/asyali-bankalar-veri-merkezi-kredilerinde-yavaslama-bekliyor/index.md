@@ -1,5 +1,5 @@
 ---
-title: "Asyalı bankalar veri merkezi kredilerinde yavaşlama bekliyor"
+title: "Asyalı Bankalar Veri Merkezi Kredilerinde Yavaşlama Bekliyor"
 description: "ABD'nin çip kısıtlamaları, bölgedeki veri merkezi yatırımlarına yönelik finansman akışını yavaşlatıyor. CreditSights analistleri, 2027 mali yılında kredi büyümesinin orta tek haneli seviyelere gerileyeceğini öngörüyor."
 date: 2026-12-16T00:52:00.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Kredi büyüme oranlarının orta tek haneli seviyelere gerilemesi bekleniyor."
-tablo: {"baslik":"Singapurlu bankaların veri merkezi kredilerine bakışı","sutunlar":["Banka","Durum ve Açıklama"],"satirlar":[["UOB","Toplam kredilerin yüzde 2'sinden az"],["OCBC","Risklerin çoğu ABD'li müşterilerde"],["DBS","Geleneksel bulut kapasitesine odaklı"]]}
-grafik: {"baslik":"Veri merkezi kredilerinde pazar payı","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Güneydoğu Asyalı bankalar","metin":"33","deger":33},{"etiket":"Diğer bankalar","metin":"67","deger":67}]}
+tablo: {"baslik":"Singapurlu Bankaların Veri Merkezi Kredilerine Bakışı","sutunlar":["Banka","Durum ve Açıklama"],"satirlar":[["UOB","Toplam kredilerin yüzde 2'sinden az"],["OCBC","Risklerin çoğu ABD'li müşterilerde"],["DBS","Geleneksel bulut kapasitesine odaklı"]]}
+grafik: {"baslik":"Veri Merkezi Kredilerinde Pazar Payı","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Güneydoğu Asyalı bankalar","metin":"33","deger":33},{"etiket":"Diğer bankalar","metin":"67","deger":67}]}
 why_matters: "ABD'nin teknoloji kısıtlamaları, Güneydoğu Asya'daki bankaların veri merkezi yatırımlarına sağladığı finansmanı etkileyerek banka kârlılıkları ve prim sistemleri üzerinde baskı oluşturuyor."
 key_points:
   - "ABD'nin Kasım 2026'da getirdiği çip kısıtlamaları veri merkezi finansmanını yavaşlatıyor."

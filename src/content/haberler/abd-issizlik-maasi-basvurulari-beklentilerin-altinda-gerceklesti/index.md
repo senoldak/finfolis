@@ -1,5 +1,5 @@
 ---
-title: "ABD'de işsizlik maaşı başvuruları beklentilerin altında gerçekleşti"
+title: "ABD'de İşsizlik Maaşı Başvuruları Beklentilerin Altında Gerçekleşti"
 description: "Amerika Birleşik Devletleri'nde ilk kez işsizlik maaşı başvurusunda bulunanların sayısı 17 Aralık 2026 haftasında 181.000 seviyesine geriledi. Bu veri, piyasa beklentisi olan 195.000'in altında kalarak iş gücü piyasasındaki direnci gösterdi."
 date: 2026-12-17T18:00:37.000Z
 category: "piyasalar"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "İstihdam verilerinin yılın geri kalanında yakından izlenmeye devam edilmesi"
-grafik: {"baslik":"İşsizlik maaşı başvuruları (kişi)","simge":"sepet","birimEtiket":"kişi","birim":10000,"satirlar":[{"etiket":"Beklenti","metin":"195.000","deger":195000},{"etiket":"Gerçekleşen","metin":"181.000","deger":181000}]}
+grafik: {"baslik":"İşsizlik Maaşı Başvuruları (Kişi)","simge":"sepet","birimEtiket":"kişi","birim":10000,"satirlar":[{"etiket":"Beklenti","metin":"195.000","deger":195000},{"etiket":"Gerçekleşen","metin":"181.000","deger":181000}]}
 why_matters: "İşsizlik maaşı başvuruları, iş gücü piyasasının sağlığı ve genel ekonomik aktivite hakkında erken sinyaller verdiği için yakından takip ediliyor."
 key_points:
   - "İşsizlik maaşı başvuruları 181.000 seviyesine geriledi."

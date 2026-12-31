@@ -1,5 +1,5 @@
 ---
-title: "Deutsche bank üçüncü çeyrek karını açıkladı"
+title: "Deutsche Bank Üçüncü Çeyrek Karını Açıkladı"
 description: "Deutsche Bank'ın üçüncü çeyrek karı, beklentilerin aksine yüzde 2 oranında arttı. Şirket, net karını 1,59 milyar euro olarak duyurdu."
 date: 2026-10-28T07:50:49.000Z
 category: "ekonomi"

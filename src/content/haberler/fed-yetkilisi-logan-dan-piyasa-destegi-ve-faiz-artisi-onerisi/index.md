@@ -1,5 +1,5 @@
 ---
-title: "Fed yetkilisi Logan'dan piyasa desteği ve faiz artışı önerisi"
+title: "Fed Yetkilisi Logan'dan Piyasa Desteği ve Faiz Artışı Önerisi"
 description: "Dallas Fed Başkanı Lorie Logan, tahvil piyasalarını desteklemek için yeni araçlar önerirken faiz oranlarında artışın devam etmesi gerektiğini belirtti."
 date: 2026-11-15T12:50:56.000Z
 category: "kripto"

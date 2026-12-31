@@ -1,5 +1,5 @@
 ---
-title: "Bank of America üçüncü çeyrek bilançosunu açıklıyor"
+title: "Bank of America Üçüncü Çeyrek Bilançosunu Açıklıyor"
 description: "Bank of America, ABD Hazine Bakanlığının para cezasının ardından üçüncü çeyrek bilançosunu açıklamaya hazırlanıyor. ABD'nin aktif büyüklüğüne göre ikinci büyük bankası olan kurumun net kârı ceza nedeniyle hisse başına 17 sent azaldı."
 date: 2026-10-14T10:15:01.000Z
 category: "piyasalar"

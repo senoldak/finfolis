@@ -1,5 +1,5 @@
 ---
-title: "Üretici fiyatlarındaki artış enflasyon endişelerini artırdı"
+title: "Üretici Fiyatlarındaki Artış Enflasyon Endişelerini Artırdı"
 description: "Açıklanan yüksek üretici fiyat endeksi verisinin ardından ekonomistler, Federal Reserve'ün çalışmalarının henüz bitmediğini belirtiyor. Çekirdek kişisel tüketim harcamaları enflasyonunun eylül ayında yüzde 0,32 artması bekleniyor."
 date: 2026-10-15T15:37:59.000Z
 category: "piyasalar"

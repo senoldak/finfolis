@@ -1,5 +1,5 @@
 ---
-title: "Rus petrolünde fiyatlar 50 doların altına geriledi"
+title: "Rus Petrolünde Fiyatlar 50 Doların Altına Geriledi"
 description: "Brent petrol fiyatı 90 dolar seviyelerine yakın seyrederken, bazı Rus ham petrol türlerinin varil fiyatı 50 doların altına indi. Petrol ve doğal gaz gelirlerinin 2020'den bu yana en düşük seviyesine gerilediği belirtildi."
 date: 2026-12-29T17:30:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "Rusya'nın yıllık petrol ve doğal gaz gelirlerinin bütçe hedefinin altında tamamlanması bekleniyor."
-tablo: {"baslik":"Rusya petrol ihracat ve işleme verileri","sutunlar":["Veri Türü","Miktar / Oran"],"satirlar":[["Günlük Rafineri İşleme Hacmi","3,3 milyon varil"],["Baltık Limanı İhracat Artışı (Kasım)","yüzde 7,3"],["Çin ve Hindistan'ın İhracat Payı","yüzde 80"],["Denizdeki Toplam Stok","155 milyon varil"]]}
+tablo: {"baslik":"Rusya Petrol İhracat ve İşleme Verileri","sutunlar":["Veri Türü","Miktar / Oran"],"satirlar":[["Günlük Rafineri İşleme Hacmi","3,3 milyon varil"],["Baltık Limanı İhracat Artışı (Kasım)","yüzde 7,3"],["Çin ve Hindistan'ın İhracat Payı","yüzde 80"],["Denizdeki Toplam Stok","155 milyon varil"]]}
 why_matters: "Rusya'nın petrol gelirlerindeki düşüş ve rafineri kapasitesindeki azalma, ülke ekonomisinin bütçe hedeflerine ulaşmasını zorlaştırıyor."
 key_points:
   - "Bazı Rus ham petrol türlerinin varil fiyatı 50 doların altına geriledi."

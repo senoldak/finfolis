@@ -1,5 +1,5 @@
 ---
-title: "PRM Technology ve Youibot Hong Kong borsasında halka arz sürecini başlattı"
+title: "PRM Technology ve Youibot Hong Kong Borsasında Halka Arz Sürecini Başlattı"
 description: "Çinli teknoloji şirketleri PRM Technology ve Youibot, Hong Kong borsasında halka arz sürecini başlattı. Şirketlerin toplamda 110 milyon dolar ile 126 milyon dolar arasında kaynak toplaması hedefleniyor."
 date: 2026-12-21T02:14:19.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Aralık 2026"
   olay: "Şirketlerin borsada işlem görmeye başlaması"
-tablo: {"baslik":"Şirketlerin halka arz detayları","sutunlar":["Şirket","Hisse adedi","Hedeflenen tutar"],"satirlar":[["PRM Technology","11,4 milyon","54 milyon dolar"],["Youibot","34,7 milyon","72 milyon dolar"]]}
+tablo: {"baslik":"Şirketlerin Halka Arz Detayları","sutunlar":["Şirket","Hisse adedi","Hedeflenen tutar"],"satirlar":[["PRM Technology","11,4 milyon","54 milyon dolar"],["Youibot","34,7 milyon","72 milyon dolar"]]}
 why_matters: "Teknoloji sektöründe faaliyet gösteren iki şirketin halka arzı, sermaye piyasalarına yeni kaynak girişi ve yatırımcı ilgisi açısından takip ediliyor."
 key_points:
   - "Şirketlerin toplam hedefi 110 milyon dolar ile 126 milyon dolar arasında değişiyor."

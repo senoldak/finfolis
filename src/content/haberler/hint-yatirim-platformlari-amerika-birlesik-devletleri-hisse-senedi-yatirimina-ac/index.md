@@ -1,5 +1,5 @@
 ---
-title: "Hint yatırım platformları Amerika Birleşik Devletleri hisse senedi yatırımına açılıyor"
+title: "Hint Yatırım Platformları Amerika Birleşik Devletleri Hisse Senedi Yatırımına Açılıyor"
 description: "Groww ve Zerodha gibi Hindistan'ın büyük yatırım platformları, bireysel yatırımcılara ABD hisselerine erişim sunmaya başladı. Nifty 50 endeksi yıl başından bu yana yüzde 13'e yakın düşüş yaşadı."
 date: 2026-10-29T08:08:23.000Z
 category: "piyasalar"

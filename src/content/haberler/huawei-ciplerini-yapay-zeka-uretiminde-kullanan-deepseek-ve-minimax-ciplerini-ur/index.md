@@ -1,5 +1,5 @@
 ---
-title: "Huawei çiplerini yapay zekâ üretiminde kullanan DeepSeek ve MiniMax çiplerini üretime aldı"
+title: "Huawei Çiplerini Yapay Zekâ Üretiminde Kullanan DeepSeek ve MiniMax Çiplerini Üretime Aldı"
 description: "Çinli laboratuvarlar yerli silikon çiplerin büyük modellerde kullanılabileceğini gösterdi. Arz zinciri ve kârlılık soruları ise hâlâ yanıt bekliyor."
 date: 2026-12-05T23:06:57.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "17,60 dolar"
   - etiket: "Nvidia Blackwell Saatlik Gelir"
     deger: "47,50 dolar"
-tablo: {"baslik":"Çip gelir karşılaştırması","sutunlar":["Çip Modeli","Saatlik Gelir"],"satirlar":[["Ascend 950DT","17,60 dolar"],["Blackwell","47,50 dolar"]]}
+tablo: {"baslik":"Çip Gelir Karşılaştırması","sutunlar":["Çip Modeli","Saatlik Gelir"],"satirlar":[["Ascend 950DT","17,60 dolar"],["Blackwell","47,50 dolar"]]}
 why_matters: "Çinli laboratuvarların yerli Huawei çiplerini üretime alması, yerli silikonun büyük modellerde kullanılabileceğini kanıtlarken tedarik ve gelir dengelerinin önemini gösteriyor."
 key_points:
   - "DeepSeek, 1 Aralık 2026 tarihinde Ascend 950DT çipleri için DeepInfer çerçevesini açık kaynaklı hale getirdi."

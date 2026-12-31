@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatları 70.000 doların altında seyrediyor"
+title: "Bitcoin Fiyatları 70.000 Doların Altında Seyrediyor"
 description: "ABD'de üretici enflasyonunun beklentilerin altında kalmasına rağmen Bitcoin günlük yüzde 4 değer kaybederek 68.700 dolar seviyelerine geriledi."
 date: 2026-11-13T16:39:11.000Z
 category: "kripto"

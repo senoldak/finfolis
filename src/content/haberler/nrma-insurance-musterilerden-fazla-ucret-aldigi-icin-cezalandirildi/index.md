@@ -1,5 +1,5 @@
 ---
-title: "NRMA Insurance müşterilerden fazla ücret aldığı için cezalandırıldı"
+title: "NRMA Insurance Müşterilerden Fazla Ücret Aldığı İçin Cezalandırıldı"
 description: "NRMA Insurance, binlerce sürücüden trafik sigortası için yaklaşık 12,17 milyon dolar fazla ücret alması nedeniyle ceza aldı. Şirket, müşterilerine geri ödeme yapıyor."
 date: 2026-10-27T19:40:41.000Z
 category: "ekonomi"

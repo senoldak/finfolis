@@ -1,5 +1,5 @@
 ---
-title: "Bank of England faiz artırımına hazırlanıyor"
+title: "Bank of England Faiz Artırımına Hazırlanıyor"
 description: "Piyasa fiyatlamalarına göre Para Politikası Komitesi üyelerinin çoğunluğu faiz oranını yüzde 4,25'e yükseltecek. Bu karar, oranların Nisan 2023'ten bu yana ilk kez yüzde 4'ün üzerine çıkması anlamına gelecek."
 date: 2026-12-14T12:02:37.000Z
 category: "piyasalar"

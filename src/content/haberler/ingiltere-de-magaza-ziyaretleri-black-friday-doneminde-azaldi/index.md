@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de mağaza ziyaretleri Black Friday döneminde azaldı"
+title: "İngiltere'de Mağaza Ziyaretleri Black Friday Döneminde Azaldı"
 description: "İngiltere genelinde mağaza ziyaretleri Black Friday gününde geçen yılın aynı dönemine göre yüzde 9,9 geriledi. Söz konusu düşüş, alışveriş merkezleri ve ana caddelerdeki mağazaları kapsayan verilerle ortaya kondu."
 date: 2026-12-04T00:01:00.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 4"
   - etiket: "Ana cadde ziyaret düşüşü"
     deger: "yüzde 15"
-grafik: {"baslik":"Black Friday mağaza ziyaretleri değişimi","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Genel ziyaretçi düşüşü","metin":"9,9","deger":9.9},{"etiket":"Ana caddelerde düşüş","metin":"15","deger":15}]}
+grafik: {"baslik":"Black Friday Mağaza Ziyaretleri Değişimi","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Genel ziyaretçi düşüşü","metin":"9,9","deger":9.9},{"etiket":"Ana caddelerde düşüş","metin":"15","deger":15}]}
 why_matters: "Mağaza ziyaretlerindeki düşüş, perakende sektörünün fiziksel satışlardan çevrim içi kanallara kaydığını ve genel tüketici harcama alışkanlıklarının değiştiğini göstermesi açısından önem taşıyor."
 key_points:
   - "Black Friday günü mağaza ziyaretleri yüzde 9,9 azaldı"

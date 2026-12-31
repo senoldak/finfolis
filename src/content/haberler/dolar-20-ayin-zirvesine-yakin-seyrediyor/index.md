@@ -1,5 +1,5 @@
 ---
-title: "Dolar 20 ayın zirvesine yakın seyrediyor"
+title: "Dolar 20 Ayın Zirvesine Yakın Seyrediyor"
 description: "Amerikan doları, ABD istihdam verileri ile gelecek hafta yapılacak Federal Reserve toplantısı öncesinde 20 ayın en yüksek seviyesine yakın bir seyir izliyor. Dolar endeksi kasım ayında yüzde 2,4 artış kaydetti."
 date: 2026-12-01T02:06:57.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Federal Reserve toplantısı"
-grafik: {"baslik":"Kasım ayı dolar endeksi performansı","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Kasım 2026","metin":"2,4","deger":2.4},{"etiket":"Temmuz 2025","metin":"3,4","deger":3.4}]}
+grafik: {"baslik":"Kasım Ayı Dolar Endeksi Performansı","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Kasım 2026","metin":"2,4","deger":2.4},{"etiket":"Temmuz 2025","metin":"3,4","deger":3.4}]}
 why_matters: "ABD dolarındaki bu hareketlilik, Federal Reserve'ün faiz politikasına yönelik beklentiler ve küresel merkez bankalarının sıkılaşma adımları ile doğrudan bağlantılıdır."
 key_points:
   - "Dolar endeksi 104,59 ile son 20 ayın zirvesini gördü."

@@ -1,5 +1,5 @@
 ---
-title: "İran savaşı enerji ithalatçılarının faturasını artırdı"
+title: "İran Savaşı Enerji İthalatçılarının Faturasını Artırdı"
 description: "İran savaşı, 2026 yılında küresel enerji ithalat maliyetlerine tahmini 680 milyar dolar ekledi. En yüksek ek maliyeti Avrupa Birliği, Çin ve Hindistan üstlendi."
 date: 2026-12-29T21:00:00.000Z
 category: "piyasalar"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.kvQpK+8UcYJv/UHT.8iixbfbWXARcFPkIj4p+Vr0zO/AgnsfLUo58tcGs9ReAuGsVTJjGS3zOl7lX0tjqsARZkez8uEwP+ykM+MeuhhoIaKQr/Rme7QsNSatwryKvTYyUahAYR0eaRblFWHuUesjdG9zELL4iAHWi5p3fVfG5aqH+YrhovPnZDMNXtw9rykOvaHbIrgHiSkPYts9IFgvacSYr"
-tablo: {"baslik":"En yüksek ek ithalat maliyeti ödeyen bölgeler","sutunlar":["Bölge veya Ülke","Ek Maliyet"],"satirlar":[["Avrupa Birliği","80 milyar doların üzerinde"],["Çin","40 milyar doların üzerinde"],["Hindistan","20 milyar doların üzerinde"]]}
+tablo: {"baslik":"En Yüksek Ek İthalat Maliyeti Ödeyen Bölgeler","sutunlar":["Bölge veya Ülke","Ek Maliyet"],"satirlar":[["Avrupa Birliği","80 milyar doların üzerinde"],["Çin","40 milyar doların üzerinde"],["Hindistan","20 milyar doların üzerinde"]]}
 why_matters: "İran savaşının yol açtığı enerji arz şoku, ithalatçı ülkelerin maliyetlerini artırarak enflasyon ve ekonomik büyüme belirsizliklerini beraberinde getiriyor."
 cover: kapak.png
 coverAlt: "Küresel · İran savaşı enerji ithalatçılarının faturasını artırdı"

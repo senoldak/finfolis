@@ -1,5 +1,5 @@
 ---
-title: "Dolar Fed beklentileriyle haftalık düşüşe yöneldi"
+title: "Dolar Fed Beklentileriyle Haftalık Düşüşe Yöneldi"
 description: "Dolar, ABD Merkez Bankasının faiz artıracağına yönelik beklentilerin zayıflamasıyla haftalık düşüş yoluna girdi. Dolar endeksi 101,87 seviyesine geriledi."
 date: 2026-10-17T04:08:05.000Z
 category: "piyasalar"

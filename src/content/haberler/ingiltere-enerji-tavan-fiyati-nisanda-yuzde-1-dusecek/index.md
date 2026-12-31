@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de enerji tavan fiyatı nisanda yüzde 1 düşecek"
+title: "İngiltere'de Enerji Tavan Fiyatı Nisanda Yüzde 1 Düşecek"
 description: "Cornwall Insight tahminlerine göre, ocak ayındaki yüzde 26'lık artışın ardından ortalama hane halkı faturaları nisanda 2.148 sterline gerileyecek. Şebeke ve altyapı maliyetleri toptan satış fiyatlarındaki düşüşü neredeyse tamamen silecek."
 date: 2026-12-31T09:21:59.000Z
 category: "ekonomi"

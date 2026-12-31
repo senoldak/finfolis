@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji ve finans dünyasında halka arz hareketliliği · 10 Kasım, öğle"
+title: "Teknoloji ve Finans Dünyasında Halka Arz Hareketliliği · 10 Kasım, Öğle"
 description: "Teknoloji şirketleri halka arz süreçlerine hazırlanırken, küresel yatırımcıların ABD borsalarına olan ilgisi devam ediyor. Piyasalarda şirket yöneticileriyle ilgili gelişmeler ve sermaye akışları yakından takip ediliyor."
 date: 2026-11-10T13:20:29.000Z
 category: "piyasalar"

@@ -20,7 +20,7 @@ const kayitlar = (veri.revizyonlar ?? []) as Array<{
   tespit: string;
   kaynak: { ad: string; url: string } | null;
 }>;
-const baslik = 'Veri revizyonları';
+const baslik = 'Veri Revizyonları';
 const description =
   'TÜİK ve TCMB’nin daha önce yayımladığı bir dönemin rakamını sonradan değiştirdiği durumlar: tespit tarihi, gösterge, dönem, eski ve yeni değer.';
 const yol = [
@@ -32,7 +32,7 @@ const jsonLd = sayfaSemasi({ yol, ad: `${baslik} (TÜİK ve TCMB)`, aciklama: de
 const tespitGunu = (iso: string) => iso.slice(0, 10);
 ---
 
-<Base title={`${baslik}: TÜİK ve TCMB rakam düzeltmeleri`} description={description}>
+<Base title={`${baslik}: TÜİK ve TCMB Rakam Düzeltmeleri`} description={description}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -43,7 +43,7 @@ const tespitGunu = (iso: string) => iso.slice(0, 10);
 
     <div class="veri-izgara">
       <section class="bolum">
-        <h2 class="bolum-baslik">Son revizyonlar</h2>
+        <h2 class="bolum-baslik">Son Revizyonlar</h2>
         {
           kayitlar.length > 0 ? (
             <>
@@ -93,7 +93,7 @@ const tespitGunu = (iso: string) => iso.slice(0, 10);
       </section>
 
       <section class="bolum prose veri-aciklama">
-        <h2 class="bolum-baslik">Revizyon nedir, neden olur?</h2>
+        <h2 class="bolum-baslik">Revizyon Nedir, Neden Olur?</h2>
         <p>
           Revizyon, bir kurumun daha önce yayımladığı bir dönemin rakamını sonradan değiştirmesidir. Resmi istatistik kurumlarının
           olağan uygulamasıdır ve kimsenin bir hata yaptığı anlamına gelmez.

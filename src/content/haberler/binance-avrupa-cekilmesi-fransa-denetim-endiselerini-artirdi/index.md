@@ -1,5 +1,5 @@
 ---
-title: "Binance'in Avrupa'dan çekilmesi Fransa'da denetim endişelerini artırdı"
+title: "Binance'in Avrupa'dan Çekilmesi Fransa'da Denetim Endişelerini Artırdı"
 description: "Binance'in Avrupa operasyonlarını sonlandırması, Fransa'nın finansal istihbarat birimi Tracfin'in veri erişimini zorlaştırabileceği endişelerine yol açtı. 2025 yılında kripto hizmet sağlayıcıları Tracfin'e 4.850 şüpheli işlem bildirimi iletti."
 date: 2026-12-11T10:30:36.000Z
 category: "kripto"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "3.073"
   - etiket: "2024 Bilgi talebi"
     deger: "875"
-tablo: {"baslik":"Tracfin'in kripto sektörüyle ilgili işlemleri","sutunlar":["Yıl","Şüpheli İşlem Bildirimi","Bilgi Talebi"],"satirlar":[["2019","37","34"],["2024","3.073","875"]]}
-grafik: {"baslik":"Tracfin'e gelen şüpheli işlem bildirimleri","simge":"banka","birimEtiket":"adet","birim":200,"satirlar":[{"etiket":"2019","metin":"37","deger":37},{"etiket":"2024","metin":"3.073","deger":3073}]}
+tablo: {"baslik":"Tracfin'in Kripto Sektörüyle İlgili İşlemleri","sutunlar":["Yıl","Şüpheli İşlem Bildirimi","Bilgi Talebi"],"satirlar":[["2019","37","34"],["2024","3.073","875"]]}
+grafik: {"baslik":"Tracfin'e Gelen Şüpheli İşlem Bildirimleri","simge":"banka","birimEtiket":"adet","birim":200,"satirlar":[{"etiket":"2019","metin":"37","deger":37},{"etiket":"2024","metin":"3.073","deger":3073}]}
 why_matters: "Binance'in Avrupa'dan çekilmesi, Fransa'nın finansal istihbarat biriminin suçla mücadele için ihtiyaç duyduğu verilere erişimini kısıtlayarak denetim süreçlerini karmaşıklaştırabilir."
 key_points:
   - "2025 yılında kripto sağlayıcıları Tracfin'e 4.850 şüpheli işlem bildirimi yaptı."
@@ -28,15 +28,15 @@ coverAlt: "2025 Şüpheli işlem bildirimi 4.850"
 coverSitede: false
 ---
 
-### Yasal düzenlemeler ve denetim kaygıları
+### Yasal Düzenlemeler ve Denetim Kaygıları
 
 8 Aralık 2026 tarihinde Fransa'da sunulan bir kripto yasa tasarısı, anonim işlemler için hapis cezası öngörüyor. Bu adım, Binance'in Avrupa'daki faaliyetlerini azaltmasıyla birlikte, Fransız müfettişlerin finansal istihbarata erişiminin nasıl etkileneceğine dair endişeleri yansıtıyor. Yasa tasarısını hazırlayanlar, borsanın operasyonlarını küçültmesinin finansal müfettişlerin ihtiyaç duyduğu rapor akışını tehdit ettiğini belirtti.
 
-### Veri erişimi ve operasyonel riskler
+### Veri Erişimi ve Operasyonel Riskler
 
 Ekim ayında yayımlanan bir parlamento raporuna göre, Fransa'nın finansal istihbarat birimi Tracfin, Binance'in Fransa operasyonlarına doğrudan erişimini kaybederse, müfettişlerin daha az uyarı alabileceği ve müşteri kayıtlarına ulaşmak için daha uzun süre bekleyebileceği öngörülüyor. Bu durum, şüpheli transferlerin para hareket etmeden önce durdurulmasını zorlaştırabilir. Fransa'nın yeni önerisi, yetkililere hesaplar ve cüzdanlar hakkında daha fazla bilgi sağlamayı amaçlarken, Avrupa Birliği'nin ayrı bir taslağı müfettişlerin mevcut raporları paylaşmasına yardımcı olmayı hedefliyor.
 
-### Sektörel veriler ve artan iş yükü
+### Sektörel Veriler ve Artan İş Yükü
 
 2025 yılında kripto hizmet sağlayıcıları Tracfin'e 4.850 şüpheli işlem bildirimi gönderdi. Aynı dönemde kurum, sağlayıcılara 2.476 resmi bilgi talebi iletti. Ulusal Meclis'in vergi kaçakçılığı üzerine hazırladığı Ekim tarihli rapor, Binance Fransa'nın bu rakamların önemli bir kısmını oluşturduğunu ancak kesin payın belirtilmediğini ifade ediyor. Raporda, Binance'in Fransız iştirakinin 2025 yılı sonunda yaklaşık 1 milyon müşterisi olduğu bilgisi yer aldı.
 

@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de çiftçilere doğayı koruma ödemelerinde kesinti ihtimali"
+title: "İngiltere'de Çiftçilere Doğayı Koruma Ödemelerinde Kesinti İhtimali"
 description: "İngiltere'de doğayı ve toprağı koruyan çiftçilere yönelik sürdürülebilir tarım teşvik bütçesinde kesintiye gidilebileceği belirtiliyor. Hazine Bakanlığının bütçe için harcama karşılığı değer kanıtlanmasını istediği ifade ediliyor."
 date: 2026-12-05T17:00:31.000Z
 category: "ekonomi"

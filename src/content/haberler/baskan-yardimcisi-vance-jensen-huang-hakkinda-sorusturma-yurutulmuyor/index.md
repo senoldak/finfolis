@@ -1,5 +1,5 @@
 ---
-title: "Başkan Yardımcısı Vance: Jensen Huang hakkında soruşturma yürütülmüyor"
+title: "Başkan Yardımcısı Vance: Jensen Huang Hakkında Soruşturma Yürütülmüyor"
 description: "Başkan Yardımcısı JD Vance, Nvidia Üst Yöneticisi Jensen Huang'ın Adalet Bakanlığı tarafından soruşturulmadığını belirtti. Şirket yönetimi, hükümet yetkililerinden gelen bilgilendirmelerin ardından Huang'ın görevine iade edildiğini açıklamıştı."
 date: 2026-11-25T21:00:08.000Z
 category: "piyasalar"

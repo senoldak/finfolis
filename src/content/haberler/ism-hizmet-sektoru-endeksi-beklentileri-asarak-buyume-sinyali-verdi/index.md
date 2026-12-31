@@ -1,5 +1,5 @@
 ---
-title: "ISM hizmet sektörü endeksi beklentileri aşarak büyüme sinyali verdi"
+title: "ISM Hizmet Sektörü Endeksi Beklentileri Aşarak Büyüme Sinyali Verdi"
 description: "Tedarik Yönetim Enstitüsü (ISM) tarafından açıklanan imalat dışı Satın Alma Yöneticileri Endeksi (PMI), 3 Aralık 2026'da 55,8 değerine ulaşarak sektörde genişlemeye işaret etti."
 date: 2026-12-03T18:00:47.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "3 Aralık 2026"
   olay: "ISM İmalat Dışı PMI verilerinin açıklanmasıyla sektördeki büyüme ivmesi takip edilecek."
-tablo: {"baslik":"ISM imalat dışı PMI karşılaştırması","sutunlar":["Gösterge","Değer"],"satirlar":[["Gerçekleşen","55,8"],["Beklenti","54,5"],["Önceki Dönem","54,5"],["Eşik Değer (Büyüme)","50,0"]]}
+tablo: {"baslik":"ISM İmalat Dışı PMI Karşılaştırması","sutunlar":["Gösterge","Değer"],"satirlar":[["Gerçekleşen","55,8"],["Beklenti","54,5"],["Önceki Dönem","54,5"],["Eşik Değer (Büyüme)","50,0"]]}
 why_matters: "Hizmet ve inşaat gibi imalat dışı sektörlerin büyümesi, genel ekonomik istikrarın korunması ve para biriminin güçlenmesi açısından kritik bir sinyaldir."
 key_points:
   - "ISM imalat dışı PMI verisi 55,8 ile beklentilerin üzerinde açıklandı."

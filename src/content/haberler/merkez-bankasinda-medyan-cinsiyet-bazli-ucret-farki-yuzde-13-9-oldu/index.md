@@ -1,5 +1,5 @@
 ---
-title: "Merkez Bankasında medyan cinsiyet bazlı ücret farkı yüzde 13,9 oldu"
+title: "Merkez Bankasında Medyan Cinsiyet Bazlı Ücret Farkı Yüzde 13,9 Oldu"
 description: "Merkez Bankası, medyan cinsiyet bazlı ücret farkını 2026 raporunda yüzde 13,9 olarak açıkladı. Bu oran, erkek çalışanların ortalama her 1 euro kazancına karşılık kadın çalışanların 86,1 sent kazandığı anlamına geliyor."
 date: 2026-11-30T16:55:26.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Haziran 2026"
   olay: "Merkez Bankası iş gücü dağılımı verilerinin dönemi"
-grafik: {"baslik":"Cinsiyet bazlı ücret farkı yılları","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"2024","metin":"0,8","deger":0.8},{"etiket":"2025","metin":"9,3","deger":9.3},{"etiket":"2026","metin":"13,9","deger":13.9}]}
+grafik: {"baslik":"Cinsiyet Bazlı Ücret Farkı Yılları","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"2024","metin":"0,8","deger":0.8},{"etiket":"2025","metin":"9,3","deger":9.3},{"etiket":"2026","metin":"13,9","deger":13.9}]}
 why_matters: "Merkez Bankasının açıkladığı veriler, kurum içindeki kadro dağılımı ile ücret farkları arasındaki ilişkiyi ve bu alandaki yıllık değişimleri göstermesi açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Medyan ücret farkı %13,9"

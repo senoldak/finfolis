@@ -1,5 +1,5 @@
 ---
-title: "Hindistan hisseleri yapay zekâ yatırımlarındaki gerilemeyle yeniden yükselişe geçti"
+title: "Hindistan Hisseleri Yapay Zekâ Yatırımlarındaki Gerilemeyle Yeniden Yükselişe Geçti"
 description: "Yapay zekâ odaklı yatırımlardan çıkan küresel sermayenin Hindistan piyasasına yönelmesiyle hisseler yükseliş kaydetti. MSCI Hindistan endeksi ekim ayındaki düşük seviyesinden bu yana yüzde 11 artış gösterdi."
 date: 2026-11-15T01:30:00.000Z
 category: "ekonomi"

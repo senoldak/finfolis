@@ -1,5 +1,5 @@
 ---
-title: "Küresel borsalarda kasım ayı düşüşle kapandı"
+title: "Küresel Borsalarda Kasım Ayı Düşüşle Kapandı"
 description: "Yapay zekâ sektörüne yönelik endişeler piyasalarda dalgalanmaya yol açtı. MSCI Dünya Endeksi kasım ayında yüzde 3,8 değer kaybetti."
 date: 2026-11-30T09:15:52.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "30 Kasım 2026"
   olay: "İngiltere Merkez Bankası Para ve Kredi verileri açıklanacak."
-tablo: {"baslik":"Kasım ayı piyasa performansları","sutunlar":["Varlık","Değişim (Yüzde)"],"satirlar":[["MSCI Dünya Endeksi","-3,8"],["S&P 500","-3,73"],["Nasdaq Composite","-5,15"],["Brent Petrol","-18,5"]]}
-grafik: {"baslik":"Kasım ayı borsa endeks değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"MSCI Dünya Endeksi","metin":"3,8","deger":3.8},{"etiket":"S&P 500","metin":"3,73","deger":3.73},{"etiket":"Nasdaq Composite","metin":"5,15","deger":5.15}]}
+tablo: {"baslik":"Kasım Ayı Piyasa Performansları","sutunlar":["Varlık","Değişim (Yüzde)"],"satirlar":[["MSCI Dünya Endeksi","-3,8"],["S&P 500","-3,73"],["Nasdaq Composite","-5,15"],["Brent Petrol","-18,5"]]}
+grafik: {"baslik":"Kasım Ayı Borsa Endeks Değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"MSCI Dünya Endeksi","metin":"3,8","deger":3.8},{"etiket":"S&P 500","metin":"3,73","deger":3.73},{"etiket":"Nasdaq Composite","metin":"5,15","deger":5.15}]}
 why_matters: "Küresel piyasalardaki bu hareketlilik, teknoloji sektörüne yönelik beklentilerin ve genel piyasa istikrarının yatırımcılar tarafından yakından takip edildiğini gösteriyor."
 key_points:
   - "MSCI Dünya Endeksi kasım ayında yüzde 3,8 geriledi."

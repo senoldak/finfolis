@@ -1,5 +1,5 @@
 ---
-title: "Yatırımcılar teknoloji hisselerindeki pozisyonlarını azalttı"
+title: "Yatırımcılar Teknoloji Hisselerindeki Pozisyonlarını Azalttı"
 description: "Yatırımcılar, teknoloji sektöründeki hisse ağırlıklarını Haziran 2006'dan bu yana görülen en büyük oranda düşürdü. Bu eğilim, sermaye harcamalarında yavaşlama beklentisiyle öne çıkıyor."
 date: 2026-11-17T11:33:40.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Önümüzdeki altı ay"
   olay: "Büyük bir yapay zeka şirketinin sermaye harcamalarında kesintiye gitmesi bekleniyor."
-tablo: {"baslik":"2027 yılı için yatırımcı beklentileri","sutunlar":["Varlık türü","Beklenti oranı"],"satirlar":[["Uluslararası hisseler","yüzde 36"],["ABD hisseleri","yüzde 24"],["Altın","yüzde 17"]]}
-grafik: {"baslik":"2027 yılı için yatırımcı beklentileri","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Uluslararası hisse senetleri","metin":"36","deger":36},{"etiket":"ABD hisse senetleri","metin":"24","deger":24},{"etiket":"Altın","metin":"17","deger":17},{"etiket":"Japon yeni","metin":"42","deger":42}]}
+tablo: {"baslik":"2027 Yılı İçin Yatırımcı Beklentileri","sutunlar":["Varlık türü","Beklenti oranı"],"satirlar":[["Uluslararası hisseler","yüzde 36"],["ABD hisseleri","yüzde 24"],["Altın","yüzde 17"]]}
+grafik: {"baslik":"2027 Yılı İçin Yatırımcı Beklentileri","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Uluslararası hisse senetleri","metin":"36","deger":36},{"etiket":"ABD hisse senetleri","metin":"24","deger":24},{"etiket":"Altın","metin":"17","deger":17},{"etiket":"Japon yeni","metin":"42","deger":42}]}
 why_matters: "Teknoloji sektöründeki bu pozisyon değişikliği, piyasaların yapay zekâ yatırımlarının sürdürülebilirliğine dair artan şüphelerini ve sermaye harcamalarına yönelik temkinli bakış açısını yansıtıyor."
 key_points:
   - "Teknoloji hisselerindeki net ağırlık yüzde 37'den yüzde 12'ye geriledi."

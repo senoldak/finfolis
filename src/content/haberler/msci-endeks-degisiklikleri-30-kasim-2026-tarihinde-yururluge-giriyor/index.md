@@ -1,5 +1,5 @@
 ---
-title: "Msci endeks değişiklikleri 30 Kasım 2026 tarihinde yürürlüğe giriyor"
+title: "Msci Endeks Değişiklikleri 30 Kasım 2026 Tarihinde Yürürlüğe Giriyor"
 description: "MSCI Gelişen Piyasalar Endeksi'ndeki yeni ağırlık düzenlemeleri ve hisse değişiklikleri pasif fonların alım satım hareketlerini tetikleyecek. Hindistan'ın endeksteki ağırlığı yüzde 11,5'ten yüzde 11,7'ye yükselecek."
 date: 2026-11-29T05:48:09.000Z
 category: "piyasalar"

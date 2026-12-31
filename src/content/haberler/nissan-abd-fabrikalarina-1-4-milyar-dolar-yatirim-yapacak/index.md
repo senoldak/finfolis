@@ -1,5 +1,5 @@
 ---
-title: "Nissan ABD fabrikalarına 1,4 milyar dolar yatırım yapacak"
+title: "Nissan ABD Fabrikalarına 1,4 Milyar Dolar Yatırım Yapacak"
 description: "Japon otomobil üreticisi, yeni hibrit SUV ve kamyonet modelleri için 2030 yılına kadar bu kaynağı ayıracak."
 date: 2026-12-11T09:00:01.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Bank of America iş gücünün durma noktasına yakın olduğunu açıkladı"
+title: "Bank of America İş Gücünün Durma Noktasına Yakın Olduğunu Açıkladı"
 description: "Bank of America ekonomistleri, Amerika'nın yaşlanan nüfusu ve emekli olan bebek boomer kuşağı nedeniyle iş gücü büyümesinin neredeyse durma noktasına geldiğini belirtti. Kurum yayımladığı raporda bu duruma hızlı bir çözüm olmadığını vurguladı."
 date: 2026-12-04T16:11:30.000Z
 category: "ekonomi"

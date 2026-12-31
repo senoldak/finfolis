@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları ikinci haftalık düşüşe hazırlanıyor"
+title: "Petrol Fiyatları İkinci Haftalık Düşüşe Hazırlanıyor"
 description: "ABD'nin İran ablukasını sürdüreceğini açıklamasının ardından petrol fiyatları haftalık bazda ikinci düşüşüne yöneldi. Brent ham petrolünün varil fiyatı 95,41 dolar seviyesinde işlem görüyor."
 date: 2026-11-13T03:00:43.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Alphabet hisseleri yeni yapay zekâ modeliyle değer kazandı"
+title: "Alphabet Hisseleri Yeni Yapay Zekâ Modeliyle Değer Kazandı"
 description: "Google'ın yeni yapay zekâ modeli Gemini Helium, düşük işlem maliyeti sunuyor. Şirket hisseleri, bu teknolojik gelişme ve yeni savunma sözleşmesinin etkisiyle 21 Aralık'ta yüzde 2,72 değer kazandı."
 date: 2026-12-22T06:23:14.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "51,4 milyar dolar"
   - etiket: "ABD ordusu sözleşme artışı"
     deger: "395,9 milyon dolar"
-tablo: {"baslik":"Yapay zeka modelleri işlem maliyeti karşılaştırması","sutunlar":["Model","İşlem Maliyeti (Dolar)"],"satirlar":[["Gemini Helium","3,80"],["Claude Opus","11,99"]]}
+tablo: {"baslik":"Yapay Zeka Modelleri İşlem Maliyeti Karşılaştırması","sutunlar":["Model","İşlem Maliyeti (Dolar)"],"satirlar":[["Gemini Helium","3,80"],["Claude Opus","11,99"]]}
 why_matters: "Google'ın daha ucuz ve güçlü yeni yapay zekâ modeli, şirketin yapay zekâ pazarındaki rekabet gücünü artırırken arama ve reklam gelirlerini destekliyor."
 key_points:
   - "Gemini Helium işlem başına 3,80 dolar maliyete sahip."

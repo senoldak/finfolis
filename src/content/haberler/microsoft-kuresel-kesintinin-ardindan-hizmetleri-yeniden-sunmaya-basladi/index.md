@@ -1,5 +1,5 @@
 ---
-title: "Microsoft küresel kesintinin ardından hizmetleri yeniden sunmaya başladı"
+title: "Microsoft Küresel Kesintinin Ardından Hizmetleri Yeniden Sunmaya Başladı"
 description: "Microsoft, dünya genelinde milyonlarca kullanıcıyı etkileyen ve Outlook ile Teams gibi hizmetlerin kesilmesine yol açan küresel sorunu çözdüğünü duyurdu. Şirket hisseleri yüzde 1,1 düştü."
 date: 2026-11-13T17:41:15.000Z
 category: "ekonomi"

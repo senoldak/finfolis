@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları ABD seçim sonuçlarının ardından düştü"
+title: "Petrol Fiyatları ABD Seçim Sonuçlarının Ardından Düştü"
 description: "ABD'deki ara seçimlerde Demokratların elde ettiği zaferin ardından ham petrol fiyatları son beş işlem gününde yüzde 16'dan fazla geriledi. Ancak analistler, Orta Doğu'daki askeri gerginliğin ve çatışma riskinin yüksek kalmaya devam ettiğini belirtiyor."
 date: 2026-11-07T13:03:12.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "ABD borsa vadeli endeksleri geriledi"
+title: "ABD Borsa Vadeli Endeksleri Geriledi"
 description: "29 Aralık 2026 tarihinde ABD endeks vadelileri düşüş kaydederken, 10 yıllık ABD Hazine tahvili getirisi yüzde 5'in üzerine çıktı. Piyasalarda yapay zekâ yatırımlarına ilişkin endişeler ve jeopolitik gerilimler öne çıktı."
 date: 2026-12-29T13:09:14.000Z
 category: "piyasalar"

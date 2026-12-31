@@ -1,5 +1,5 @@
 ---
-title: "AMD ve PsiQuantum kuantum bilişim altyapısı için iş birliğini genişletiyor"
+title: "AMD ve PsiQuantum Kuantum Bilişim Altyapısı İçin İş Birliğini Genişletiyor"
 description: "Çip üreticisi AMD, PsiQuantum ile olan stratejik ortaklığını kuantum bilgisayar altyapısı geliştirmek üzere büyütüyor. Şirket, bu iş birliği kapsamında PsiQuantum'a sermaye yatırımı yapmayı da planlıyor."
 date: 2026-11-12T13:08:30.000Z
 category: "borsa"
@@ -26,7 +26,7 @@ coverSitede: false
 
 İş birliği kapsamında AMD, kendi donanım ve yazılım çözümlerini sürece dahil edecek. Şirket; işlemcileri (CPU), grafik işlem birimleri (GPU), programlanabilir çipleri (FPGA) ve ROCm yazılım platformu ile katkı sağlayacak. PsiQuantum ise hesaplama temeli olarak ışık parçacıklarını kullanan fotonik kuantum teknolojisini sisteme entegre edecek. Bu modelde amaç, farklı bilgisayar türlerinin bir problem üzerinde en verimli oldukları kısımları üstlenerek birleşik bir sistem olarak çalışmasını sağlamaktır. CPU'lar genel amaçlı işlem gücü sunarken, GPU'lar yoğun paralel iş yüklerini yönetiyor; FPGA'ler ise fabrikadan çıktıktan sonra özelleştirilmiş görevler için yeniden programlanabiliyor.
 
-### Ticari hedefler ve yatırım planı
+### Ticari Hedefler ve Yatırım Planı
 
 İş birliğinin ilk ticari uygulama alanları olarak ilaç araştırmaları ve yeni ilaç geliştirme süreçleri belirlendi. Moleküler davranışların simüle edilmesinin, kuantum makinelerinin yeteneklerine en uygun alanlardan biri olduğu ifade ediliyor. Şirketler ayrıca, Chicago'da bulunan Illinois Kuantum ve Mikroelektronik Parkı'nda bir merkez kurma konusunda görüşmeler yürütüyor; ancak bu konu henüz kesinleşmiş bir plan değil.
 

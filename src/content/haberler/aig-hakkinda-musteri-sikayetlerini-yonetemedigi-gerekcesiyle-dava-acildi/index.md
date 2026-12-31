@@ -1,5 +1,5 @@
 ---
-title: "AIG hakkında müşteri şikâyetlerini yönetemediği gerekçesiyle dava açıldı"
+title: "AIG Hakkında Müşteri Şikâyetlerini Yönetemediği Gerekçesiyle Dava Açıldı"
 description: "Denetleyici kurum ASIC, sigorta şirketi AIG'ye müşteri şikâyetlerini ele alma süreçlerindeki aksaklıklar nedeniyle dava açtı. ASIC, şirketin 534 vakada 30 günlük yasal sürede yanıt vermediğini iddia etti."
 date: 2026-11-26T04:06:54.000Z
 category: "ekonomi"

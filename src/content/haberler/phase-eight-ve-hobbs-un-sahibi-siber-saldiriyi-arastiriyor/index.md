@@ -1,5 +1,5 @@
 ---
-title: "Phase Eight ve Hobbs'un sahibi siber saldırıyı araştırıyor"
+title: "Phase Eight ve Hobbs'un Sahibi Siber Saldırıyı Araştırıyor"
 description: "Phase Eight, Hobbs ve Whistles markalarının sahibi TFG London, siber saldırı nedeniyle bazı bilgi işlem sistemlerinin etkilendiğini açıkladı. Şirket, müşteri verilerinin ele geçirilip geçirilmediğini inceliyor."
 date: 2026-10-13T10:11:46.000Z
 category: "ekonomi"

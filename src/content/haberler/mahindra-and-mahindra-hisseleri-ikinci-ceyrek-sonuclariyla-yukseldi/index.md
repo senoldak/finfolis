@@ -1,5 +1,5 @@
 ---
-title: "Mahindra and Mahindra hisseleri ikinci çeyrek sonuçlarıyla yükseldi"
+title: "Mahindra and Mahindra Hisseleri İkinci Çeyrek Sonuçlarıyla Yükseldi"
 description: "Mahindra and Mahindra, güçlü eylül çeyreği sonuçlarının ardından son iki işlem gününde yüzde 10 değer kazandı. Şirketin tek başına geliri yıllık bazda yüzde 26 artışla 424,77 milyar rupiye ulaştı."
 date: 2026-11-06T06:42:59.000Z
 category: "piyasalar"

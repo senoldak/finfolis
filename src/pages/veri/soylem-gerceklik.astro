@@ -9,7 +9,7 @@ import { TAHMINLER, TUR_ADLARI, belgeler, tahminKarsilastir } from '../../lib/so
 import { sayfaSemasi } from '../../lib/seo';
 import { jsonLdMetni } from '../../lib/json-ld.mjs';
 
-const baslik = 'Resmî enflasyon tahminleri ve gerçekleşen TÜFE';
+const baslik = 'Resmî Enflasyon Tahminleri ve Gerçekleşen TÜFE';
 const aciklama =
   "Orta Vadeli Program ve TCMB Enflasyon Raporu'ndaki yıl sonu enflasyon tahminleri, TÜİK'in açıkladığı Aralık ayı yıllık TÜFE ile yan yana.";
 
@@ -37,7 +37,7 @@ const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama });
         <span class="etiket">Karşılaştırma</span>
         <span class="etiket vurgu">TÜİK ve resmî belgeler</span>
       </div>
-      <h1>Resmî enflasyon tahminleri ve gerçekleşen TÜFE</h1>
+      <h1>Resmî Enflasyon Tahminleri ve Gerçekleşen TÜFE</h1>
       <p class="ozet">
         Orta Vadeli Program'da ve TCMB Enflasyon Raporu'nda yazan yıl sonu enflasyon tahminleri, TÜİK'in o yıl için
         açıkladığı Aralık ayı yıllık TÜFE ile aynı tabloda. Her satırda belgenin bağlantısı var.
@@ -51,12 +51,12 @@ const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama });
     />
 
     <section class="karsilastirma-alani">
-      <h2>Yıl yıl tahminler</h2>
+      <h2>Yıl Yıl Tahminler</h2>
 
       {yillar.map((y) => (
         <article class="yil-kart">
           <div class="yil-ust">
-            <h3>{y.yil} yıl sonu</h3>
+            <h3>{y.yil} Yıl Sonu</h3>
             {y.gerceklesen !== null ? (
               <p class="gerceklesen">
                 Gerçekleşen TÜFE (TÜİK, Aralık {y.yil}): <strong>{yuzde(y.gerceklesen)}</strong>
@@ -98,7 +98,7 @@ const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama });
     </section>
 
     <section class="metodoloji-notu">
-      <h2>Yöntem ve kaynaklar</h2>
+      <h2>Yöntem ve Kaynaklar</h2>
       <p>
         Gerçekleşen değer, TÜİK'in Aralık ayı için açıkladığı yıllık TÜFE değişimidir; site bu seriyi TCMB EVDS'den
         (TP.FG.J0) alır. Tahminler belgelerden elle alındı. OVP 2026-2028'deki değerler programın Grafik 10'undan,

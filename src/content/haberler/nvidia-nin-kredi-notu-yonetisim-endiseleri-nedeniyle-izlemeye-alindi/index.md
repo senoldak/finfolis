@@ -1,5 +1,5 @@
 ---
-title: "Nvidia'nın kredi notu yönetişim endişeleri nedeniyle izlemeye alındı"
+title: "Nvidia'nın Kredi Notu Yönetişim Endişeleri Nedeniyle İzlemeye Alındı"
 description: "S&P Global Ratings, Nvidia'nın kredi notunu yönetimsel riskler gerekçesiyle izlemeye aldı. Şirketin 2031 vadeli tahvilinin getirisi 8 Aralık 2026 itibarıyla yüzde 5,684 seviyesinde bulunuyor."
 date: 2026-12-08T21:17:10.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Perşembe"
   olay: "CEO Jensen Huang'ın Temsilciler Meclisi İstihbarat Daimi Seçilmiş Komitesi'nde ifade vermesi bekleniyor."
-grafik: {"baslik":"Nvidia CDS primi değişimi","simge":"banka","birimEtiket":"baz puan","birim":10,"satirlar":[{"etiket":"20 Kasım 2026","metin":"146","deger":146},{"etiket":"8 Aralık 2026","metin":"135,675","deger":135.675}]}
+grafik: {"baslik":"Nvidia CDS Primi Değişimi","simge":"banka","birimEtiket":"baz puan","birim":10,"satirlar":[{"etiket":"20 Kasım 2026","metin":"146","deger":146},{"etiket":"8 Aralık 2026","metin":"135,675","deger":135.675}]}
 why_matters: "Nvidia'nın kredi notundaki olası bir değişiklik ve finansal raporlama süreçlerine yönelik belirsizlikler, şirketin yapay zekâ ekosistemine sağladığı finansal desteği kısıtlayarak sektör genelinde riskleri artırabilir."
 key_points:
   - "S&P Global Ratings, Nvidia'nın kredi notunu 90 gün içinde düşürme riskiyle izlemeye aldı."

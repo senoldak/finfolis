@@ -1,5 +1,5 @@
 ---
-title: "Elon Musk, ABD'li çocuklara SpaceX hissesi vereceğini açıkladı"
+title: "Elon Musk, ABD'li Çocuklara SpaceX Hissesi Vereceğini Açıkladı"
 description: "Anthropic şirketinin hisselerinin yüzde 5'ini kamu yararı fonuna devredeceğini duyurmasının ardından Elon Musk, gelecek yıl Amerika Birleşik Devletleri'ndeki her çocuğa birer SpaceX hissesi vereceğini vadetti. Yaklaşık 72 milyon çocuğu kapsayan bu taahhüdün güncel fiyatlarla 10,5 milyar dolar değerinde olduğu hesaplanıyor."
 date: 2026-10-19T21:15:04.000Z
 category: "piyasalar"

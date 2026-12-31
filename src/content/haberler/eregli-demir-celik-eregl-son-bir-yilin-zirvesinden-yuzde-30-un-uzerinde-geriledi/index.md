@@ -1,5 +1,5 @@
 ---
-title: "Ereğli Demir Çelik (EREGL) son bir yılın zirvesinden yüzde 30'un üzerinde geriledi"
+title: "Ereğli Demir Çelik (EREGL) Son Bir Yılın Zirvesinden Yüzde 30'un Üzerinde Geriledi"
 description: "Ereğli Demir Çelik (EREGL), son 12 ayın en yüksek kapanışı olan 44,20 TL seviyesinin yüzde 30,2 altında; son kapanış 30,86 TL."
 date: 2026-10-25T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "İrlanda ekonomisinde büyüme hızı yavaşladı"
+title: "İrlanda Ekonomisinde Büyüme Hızı Yavaşladı"
 description: "İrlanda ekonomisi yılın üçüncü çeyreğinde yüzde 5,9 büyüyerek 159 milyar avroluk büyüklüğe ulaştı. Büyüme devam etse de, bir önceki çeyrekteki yüzde 10,2 ile kıyaslandığında hız kaybı yaşandı."
 date: 2026-12-04T13:37:11.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "75 milyar avro"
   - etiket: "Çalışan tazminat artışı"
     deger: "yüzde 3,4"
-grafik: {"baslik":"Sektörel büyüme oranları (3. çeyrek)","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"İletişim","metin":"14","deger":14},{"etiket":"Sanayi","metin":"7,1","deger":7.1},{"etiket":"Finans ve Sigorta","metin":"4,9","deger":4.9},{"etiket":"Tarım ve Balıkçılık","metin":"3,8","deger":3.8}]}
+grafik: {"baslik":"Sektörel Büyüme Oranları (3. Çeyrek)","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"İletişim","metin":"14","deger":14},{"etiket":"Sanayi","metin":"7,1","deger":7.1},{"etiket":"Finans ve Sigorta","metin":"4,9","deger":4.9},{"etiket":"Tarım ve Balıkçılık","metin":"3,8","deger":3.8}]}
 why_matters: "GSYH verileri, çok uluslu şirketlerin etkisi nedeniyle İrlanda ekonomisinin genel sağlığını anlamak için tek başına yeterli olmayabilir; bu nedenle iç talep ve sektörel veriler daha dengeli bir bakış açısı sunar."
 key_points:
   - "Ekonomi üçüncü çeyrekte yüzde 5,9 büyüdü."

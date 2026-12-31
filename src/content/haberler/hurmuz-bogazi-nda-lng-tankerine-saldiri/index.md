@@ -1,5 +1,5 @@
 ---
-title: "Hürmüz Boğazı'nda LNG tankerine saldırı"
+title: "Hürmüz Boğazı'nda LNG Tankerine Saldırı"
 description: "Hürmüz Boğazı'ndan geçen bir sıvılaştırılmış doğalgaz tankeri kimliği belirsiz bir cisimle vurularak yangın çıkmasına neden oldu. Olay, ABD'nin İran'a yönelik büyük muharebe operasyonları düşünmediğini açıklamasının ardından yaşandı."
 date: 2026-12-08T18:00:57.000Z
 category: "piyasalar"

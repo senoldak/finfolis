@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin ve borsalar Fed yetkilisinin faiz artışı açıklamasıyla geriledi"
+title: "Bitcoin ve Borsalar Fed Yetkilisinin Faiz Artışı Açıklamasıyla Geriledi"
 description: "Bitcoin fiyatı, Fed yönetim kurulu üyesi Christopher Waller'ın aralık ayı için 50 baz puanlık faiz artışı ihtimaline işaret etmesinin ardından 63.000 doların altına indi. ABD borsaları da enflasyon endişeleriyle güne düşüşle başladı."
 date: 2026-11-18T16:34:20.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "8,7 milyar dolar"
   - etiket: "Yılbaşından bu yana ETF çıkışı"
     deger: "2,1 milyar dolar"
-tablo: {"baslik":"Piyasa ve fon verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["S&P 500 günlük değişim","yüzde 0,3 düşüş"],["30 günlük net sermaye çıkışı","8,7 milyar dolar"],["Yılbaşından bu yana ETF çıkışı","2,1 milyar dolar"]]}
+tablo: {"baslik":"Piyasa ve Fon Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["S&P 500 günlük değişim","yüzde 0,3 düşüş"],["30 günlük net sermaye çıkışı","8,7 milyar dolar"],["Yılbaşından bu yana ETF çıkışı","2,1 milyar dolar"]]}
 why_matters: "Fed yetkililerinin faiz politikasına ilişkin açıklamaları, geleneksel piyasalarla birlikte kripto para birimlerinin fiyat hareketlerini ve piyasa eğilimlerini doğrudan etkiliyor."
 key_points:
   - "Bitcoin fiyatı 63.000 doların altına geriledi"

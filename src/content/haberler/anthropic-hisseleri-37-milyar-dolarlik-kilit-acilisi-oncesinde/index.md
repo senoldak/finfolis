@@ -1,5 +1,5 @@
 ---
-title: "Anthropic hisseleri 37 milyar dolarlık kilit açılışı öncesinde dalgalandı"
+title: "Anthropic Hisseleri 37 Milyar Dolarlık Kilit Açılışı Öncesinde Dalgalandı"
 description: "New York borsasında işlem gören yapay zekâ şirketi Anthropic, kısıtlı hisselerin satışa çıkacağı beklentisiyle hareketli bir gün geçirdi. Şirket hisseleri, 14 Aralık 2026 tarihinde gün ortasında 126,61 dolara ulaştı."
 date: 2026-12-14T16:33:04.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "5 Ocak 2027"
   olay: "303 milyon hisse daha satışa konu olabilecek"
-tablo: {"baslik":"Hisse kilit açılış takvimi","sutunlar":["Dönem","Hisse Adedi"],"satirlar":[["15 Aralık 2026","303 milyon"],["5 Ocak 2027","303 milyon"]]}
+tablo: {"baslik":"Hisse Kilit Açılış Takvimi","sutunlar":["Dönem","Hisse Adedi"],"satirlar":[["15 Aralık 2026","303 milyon"],["5 Ocak 2027","303 milyon"]]}
 why_matters: "Şirketin halka arz sonrası ilk büyük hisse kilidi açılışı, piyasada satış baskısı yaratma potansiyeli nedeniyle yatırımcılar tarafından izleniyor."
 key_points:
   - "Hisseler 14 Aralık 2026 tarihinde 126,61 dolara yükseldi"

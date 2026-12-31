@@ -1,5 +1,5 @@
 ---
-title: "VTB, Bitcoin alım satım işlemlerini başlattı"
+title: "VTB, Bitcoin Alım Satım İşlemlerini Başlattı"
 description: "Rus bankası VTB, müşterilerinin yatırım uygulaması üzerinden Bitcoin alıp satmasına olanak tanıyan sistemi devreye aldı. Adım, Rusya Merkez Bankası'nın kripto para işlemleri için gerekli olan bilgi testi kurallarını onaylamasının ardından geldi."
 date: 2026-11-27T17:06:12.000Z
 category: "kripto"

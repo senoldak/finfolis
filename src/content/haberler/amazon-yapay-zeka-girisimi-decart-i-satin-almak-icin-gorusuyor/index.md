@@ -1,5 +1,5 @@
 ---
-title: "Amazon yapay zeka girişimi Decart'ı satın almak için görüşüyor"
+title: "Amazon Yapay Zeka Girişimi Decart'ı Satın Almak İçin Görüşüyor"
 description: "Amazon, yapay zeka girişimi Decart'ı yaklaşık 7 milyar dolar karşılığında satın almak için görüşmelere başladı. Şirketin değeri mayıs ayında yaklaşık 4 milyar dolar olarak ölçülmüştü."
 date: 2026-10-11T23:26:00.000Z
 category: "ekonomi"

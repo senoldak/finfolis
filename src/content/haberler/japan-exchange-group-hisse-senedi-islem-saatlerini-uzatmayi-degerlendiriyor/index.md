@@ -1,5 +1,5 @@
 ---
-title: "Japan Exchange Group hisse senedi işlem saatlerini uzatmayı değerlendiriyor"
+title: "Japan Exchange Group Hisse Senedi İşlem Saatlerini Uzatmayı Değerlendiriyor"
 description: "Tokyo Menkul Kıymetler Borsası'nın çatı şirketi Japan Exchange Group, ABD'deki gelişmelerin ardından hisse senedi işlem saatlerini daha da uzatmayı değerlendiriyor. Şirket, olası bir değişiklik için piyasa katılımcılarıyla görüşmeler yürütüyor."
 date: 2026-11-30T06:42:59.000Z
 category: "piyasalar"

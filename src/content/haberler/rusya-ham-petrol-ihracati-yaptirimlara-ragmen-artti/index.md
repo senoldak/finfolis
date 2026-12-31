@@ -1,5 +1,5 @@
 ---
-title: "Rusya'nın ham petrol ihracatı yaptırımlara rağmen arttı"
+title: "Rusya'nın Ham Petrol İhracatı Yaptırımlara Rağmen Arttı"
 description: "Rusya'nın deniz yoluyla yaptığı ham petrol ihracatı Kasım ayında günlük 4 milyon varile yükseldi. Batılı ülkelerin yaptırımlarına rağmen, Rus petrolünün taşınmasında G7 ülkeleri dışındaki tankerlerin payı yüksek seyretmeye devam etti."
 date: 2026-12-14T22:00:55.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 76,8"
   - etiket: "Urals fiyatı (Kasım)"
     deger: "75,33 dolar"
-tablo: {"baslik":"Rusya'nın ham petrol ihracatı ve tanker payı karşılaştırması","sutunlar":["Dönem","İhracat (milyon varil/gün)","G7 Dışı Tanker Payı (%)"],"satirlar":[["Ekim 2026","3,75","75,8"],["Kasım 2026","4,00","76,8"]]}
+tablo: {"baslik":"Rusya'nın Ham Petrol İhracatı ve Tanker Payı Karşılaştırması","sutunlar":["Dönem","İhracat (milyon varil/gün)","G7 Dışı Tanker Payı (%)"],"satirlar":[["Ekim 2026","3,75","75,8"],["Kasım 2026","4,00","76,8"]]}
 why_matters: "Rusya'nın petrol ihracatındaki değişimler ve uygulanan yaptırımların piyasa üzerindeki etkileri, küresel enerji ticaretinin seyrini belirleyen unsurlar arasında yer alıyor."
 key_points:
   - "Kasım ayında Rusya'nın günlük ham petrol ihracatı 4 milyon varile ulaştı."

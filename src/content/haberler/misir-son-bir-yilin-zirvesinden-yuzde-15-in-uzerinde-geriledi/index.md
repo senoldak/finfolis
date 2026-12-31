@@ -1,5 +1,5 @@
 ---
-title: "Mısır son bir yılın zirvesinden yüzde 15'in üzerinde geriledi"
+title: "Mısır Son Bir Yılın Zirvesinden Yüzde 15'in Üzerinde Geriledi"
 description: "Mısır, son 12 ayın en yüksek kapanışı olan 543,00 sent seviyesinin yüzde 15,2 altında; son kapanış 460,50 sent."
 date: 2026-10-21T21:00:00.000Z
 category: "piyasalar"

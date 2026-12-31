@@ -1,5 +1,5 @@
 ---
-title: "CFTC kripto varlıkların sermaye karşılığı olarak kullanılmasına izin verdi"
+title: "CFTC Kripto Varlıkların Sermaye Karşılığı Olarak Kullanılmasına İzin Verdi"
 description: "ABD Emtia Vadeli İşlemler Komisyonu (CFTC), Bitcoin, Ether ve belirli sabit coinlerin piyasa işletmecileri tarafından sermaye karşılığı olarak kullanılabileceğini duyurdu. Bu varlıklar, işletmelerin faaliyet giderlerini karşılamak için tutmaları gereken finansal rezervlerin bir parçası sayılabilecek."
 date: 2026-11-23T22:25:40.000Z
 category: "kripto"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "10 Ekim 2026"
   olay: "Yeni piyasa verileri ve düzenleme takibi"
-grafik: {"baslik":"Kripto varlıklar için asgari iskonto oranları","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Bitcoin ve Ether","metin":"20","deger":20},{"etiket":"Ödeme amaçlı sabit coinler","metin":"2","deger":2}]}
+grafik: {"baslik":"Kripto Varlıklar İçin Asgari İskonto Oranları","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Bitcoin ve Ether","metin":"20","deger":20},{"etiket":"Ödeme amaçlı sabit coinler","metin":"2","deger":2}]}
 why_matters: "Bu gelişme, kripto varlıkların türev piyasa işletmecileri ve takas kuruluşlarının finansal kaynak gereksinimlerinde belirli şartlarla kullanılabilmesine yönelik resmi CFTC rehberini ortaya koyuyor."
 key_points:
   - "Bitcoin ve Ether için en az yüzde 20 iskonto oranı uygulanacak."

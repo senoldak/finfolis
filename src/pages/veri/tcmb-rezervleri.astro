@@ -23,7 +23,7 @@ const milyar = (milyon: number) => `${sayiYaz(milyon / 1000, 1)} milyar $`;
 const fark = son && birHaftaOnce ? son.toplam - birHaftaOnce.toplam : null;
 const farkYaz = (n: number) => `${n > 0 ? '+' : n < 0 ? '−' : ''}${milyar(Math.abs(n))}`;
 
-const baslik = 'TCMB rezervleri';
+const baslik = 'TCMB Rezervleri';
 const description = son
   ? `TCMB rezervleri ${gunYaz(son.tarih)} itibarıyla ${milyar(son.toplam)}: altın ${milyar(son.altin)}, döviz ${milyar(son.doviz)}. Son beş yılın haftalık serisi.`
   : 'TCMB rezervleri, altın ve döviz: haftalık seri.';
@@ -57,7 +57,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`TCMB rezervleri: ${son ? gunYaz(son.tarih) : 'haftalık veri'}`} description={description} noindex={!son}>
+<Base title={`TCMB Rezervleri: ${son ? gunYaz(son.tarih) : 'haftalık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -98,7 +98,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Rezervler: toplam, altın ve döviz"
+            baslik="Rezervler: Toplam, Altın ve Döviz"
             ipucu="Milyar ABD doları, haftalık · Serileri açıp kapatmak için adlarına dokunun"
             kaynak="Kaynak: TCMB, Merkez Bankası rezervleri (EVDS)."
             siklik="hafta"
@@ -111,7 +111,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 hafta</h2>
+              <h2 class="bolum-baslik">Son 12 Hafta</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -137,7 +137,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 TCMB, elindeki altın ve döviz rezervlerini her hafta ABD doları cinsinden yayımlar. Toplam, altın ile dövizin
                 toplamıdır. Altın rezervi dolar cinsinden ölçüldüğü için altın fiyatı değiştiğinde, TCMB altın almasa da

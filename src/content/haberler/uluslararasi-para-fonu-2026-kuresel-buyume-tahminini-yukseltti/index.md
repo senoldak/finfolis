@@ -1,5 +1,5 @@
 ---
-title: "Uluslararası Para Fonu 2026 küresel büyüme tahminini yükseltti"
+title: "Uluslararası Para Fonu 2026 Küresel Büyüme Tahminini Yükseltti"
 description: "Uluslararası Para Fonu, yapay zeka yatırımlarının desteğiyle 2026 yılı küresel büyüme tahminini yüzde 3,1'e çıkardı. Kurum, ekonomik dayanıklılığın sınırlarına yaklaştığı konusunda uyardı."
 date: 2026-10-13T04:10:49.000Z
 category: "ekonomi"

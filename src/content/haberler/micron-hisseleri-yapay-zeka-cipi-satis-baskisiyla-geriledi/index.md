@@ -1,5 +1,5 @@
 ---
-title: "Micron hisseleri yapay zeka çipi satış baskısıyla geriledi"
+title: "Micron Hisseleri Yapay Zeka Çipi Satış Baskısıyla Geriledi"
 description: "Micron Technology hisseleri, yapay zeka altyapı harcamalarına yönelik endişelerin derinleşmesiyle 5 Kasım 2026 tarihinde yüzde 17,46 oranında değer kaybetti. Şirket hisseleri 656,39 dolardan kapandı."
 date: 2026-11-06T05:44:39.000Z
 category: "piyasalar"

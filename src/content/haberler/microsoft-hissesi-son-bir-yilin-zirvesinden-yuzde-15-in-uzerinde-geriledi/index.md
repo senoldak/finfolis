@@ -1,5 +1,5 @@
 ---
-title: "Microsoft hissesi son bir yılın zirvesinden yüzde 15'in üzerinde geriledi"
+title: "Microsoft Hissesi Son Bir Yılın Zirvesinden Yüzde 15'in Üzerinde Geriledi"
 description: "Microsoft hissesi, son 12 ayın en yüksek kapanışı olan $555,80 seviyesinin yüzde 16 altında; son kapanış $467,11."
 date: 2026-12-02T21:00:00.000Z
 category: "borsa"

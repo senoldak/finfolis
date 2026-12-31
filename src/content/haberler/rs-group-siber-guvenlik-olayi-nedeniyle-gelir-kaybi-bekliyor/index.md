@@ -1,5 +1,5 @@
 ---
-title: "RS Group siber güvenlik olayı nedeniyle gelir kaybı bekliyor"
+title: "RS Group Siber Güvenlik Olayı Nedeniyle Gelir Kaybı Bekliyor"
 description: "Londra borsasında işlem gören şirket, siber olay nedeniyle 2027 mali yılında 100 milyon sterline kadar gelir kaybı yaşayabileceğini duyurdu."
 date: 2026-12-30T08:50:49.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Aralık 2026"
   olay: "Şirket siber güvenlik olayına dair finansal uyarıyı paylaştı."
-tablo: {"baslik":"Analist kâr tahminleri ve gerçekleşme beklentisi","sutunlar":["Kategori","Değer (Milyon £)"],"satirlar":[["Analist Alt Tahmini","242"],["Analist Üst Tahmini","286"],["Beklenen Seviye","Alt sınıra yakın"]]}
+tablo: {"baslik":"Analist Kâr Tahminleri ve Gerçekleşme Beklentisi","sutunlar":["Kategori","Değer (Milyon £)"],"satirlar":[["Analist Alt Tahmini","242"],["Analist Üst Tahmini","286"],["Beklenen Seviye","Alt sınıra yakın"]]}
 why_matters: "Büyük ölçekli siber saldırılar, küresel dağıtım ağlarına sahip şirketlerin operasyonlarını durdurarak milyonlarca sterlinlik gelir kaybına ve piyasa değerinde ani düşüşlere neden olabiliyor."
 key_points:
   - "Siber olayın 100 milyon sterline kadar gelir kaybına yol açabileceği açıklandı."

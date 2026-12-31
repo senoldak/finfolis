@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "Borç stoku 5,2 kat, GSYH 8,5 kat arttı; borç oranı %23,68'e indi"
 coverSitede: false
 uretim: yazi-isleri
-title: "Borç stoku 5,2 kat, GSYH 8,5 kat arttı; borç oranı %23,68'e indi"
+title: "Borç Stoku 5,2 Kat, GSYH 8,5 Kat Arttı; Borç Oranı %23,68'e İndi"
 description: "Oranın düşüşünü borç stoku ile GSYH'nin etkisine ayırdık: borç artışının etkisi +62,84 puan, GSYH artışının etkisi -78,07 puan çıktı. Aynı hesap 2001 yılından bu yana üç dönemi kapsıyor."
 category: ekonomi
 why_matters: "Borcun milli gelire oranı kamu maliyesi haberlerinde en sık geçen rakamlardan biri. Bu oranın düşmesi ya da yükselmesi, borcun kendisi kadar paydadaki milli gelirin nasıl büyüdüğüne de bağlı; rakamı okurken iki ucu birden görmek gerekiyor."
@@ -22,7 +22,7 @@ Türkiye'nin AB tanımlı genel yönetim borç stoku 2021 yılı sonunda 2,89 tr
 
 Hazine ve Maliye Bakanlığı (HMB) ile Türkiye İstatistik Kurumu (TÜİK) verileriyle 2001'den 2025'e kadar her yıl için borç stokundaki değişimin etkisini (pay etkisi) ve GSYH'deki değişimin etkisini (payda etkisi) ayrı ayrı hesapladık. Oran düştüğünde borcun azaldığı, yükseldiğinde borcun arttığı sonucu tek başına çıkmıyor; iki ucun hızına birlikte bakmak gerekiyor.
 
-## Bir oranın iki ucu
+## Bir Oranın İki Ucu
 
 Hesabın mantığı şöyle. Her yıl için önce şu soruyu sorduk: GSYH bir önceki yılın düzeyinde kalsaydı ve yalnız borç değişseydi oran ne olurdu? Bu varsayımsal oran ile bir önceki yılın gerçek oranı arasındaki fark pay etkisi. Ardından varsayımsal orandan o yılın gerçek oranına geçişi hesapladık; bu da payda etkisi. İkisinin toplamı, orandaki gerçek yıllık değişime birebir eşit.
 
@@ -68,7 +68,7 @@ Yıllık etkilere tek tek bakıldığında dört yılın en büyük iki etkisi 2
 
 2026 yılı için yalnız çeyreklik veri var. HMB'nin tablosuna göre borç stoku 2026'nın ikinci çeyreği sonunda 16,27 trilyon TL'ye çıktı, oran ise %22,28'e indi. Yani 2025 yılı sonundan bu yana borç TL olarak büyümeyi sürdürürken oran yine payda tarafından aşağı çekildi. Bakanlığın dipnotu bu rakamın nasıl hesaplandığını açıklıyor: “Çeyreklik dönemlere ilişkin oranlar, son dört çeyrekteki TL cinsinden GSYH verileri kullanılarak hesaplanmıştır.” Yıl sonu rakamlarıyla birebir karşılaştırılabilir değil; yıl tamamlanmadan dönem hesabına katmadık. Bir önceki çeyrekte, 2026'nın ilk çeyreğinde, oran %23,07 ve borç stoku 15,64 trilyon TL'ydi.
 
-## Oranın düşmesi borcun küçülmesi değil
+## Oranın Düşmesi Borcun Küçülmesi Değil
 
 Hesabın verdiği ilk ders, oranın yönü ile borcun yönünün ayrı şeyler olduğu. 2001–2025 arasında oran 51,89 puan düştü. Aynı çeyrek asırda borç stoku TL olarak 80 katına çıktı. GSYH ise 255,2 katına. Yıllık etkilerin toplamında borç artışının etkisi +189,24 puan, GSYH artışının etkisi -241,13 puan.
 
@@ -76,7 +76,7 @@ Bir başka okuma da hesabın kendisiyle ilgili. Pay ve payda etkisini ayırırke
 
 Üçüncü bir nokta, borç stokunun TL karşılığı. HMB'nin metaverisine göre döviz cinsi borçlar dönem sonundaki gösterge döviz satış kuruyla TL'ye çevriliyor. Pay etkisi bu yüzden yeni borçlanmayı da, mevcut borcun TL karşılığındaki değişimi de içeriyor. Tablo bu iki parçayı ayırmadığı için bu yazı da ayırmıyor.
 
-## Hangi borç, hangi tanım?
+## Hangi Borç, Hangi Tanım?
 
 Kamu borcu için tek bir rakam yok. Bu yazının ana serisi AB tanımlı genel yönetim borç stoku. HMB'nin metaverisine göre bu seri, Avrupa Birliği Antlaşması'nda (Maastricht) belirlenen kurallar, AB Konseyi'nin bu alandaki yönetmeliği ve Eurostat'ın Devlet Açığı ve Borcu Kılavuzu temel alınarak hesaplanıyor. Kapsamda merkezi yönetimin yanında yerel yönetimler ve sosyal güvenlik kurumları var; alt sektörlerin birbirine olan borçları düşülerek konsolide ediliyor. Metaveride değerleme şöyle tanımlanıyor: “Borç stokunun temel değerleme yöntemi yazılı değerdir.”
 
@@ -87,7 +87,7 @@ HMB ayrıca merkezi yönetim borç stokunu ayrı bir seri olarak yayımlıyor. B
 
 İki tanım farklı düzeyler verse de yön aynı. Merkezi yönetim serisinde oran 2021 yılında %36,96'ydı ve 2025 yılında %21,61'e indi; stok aynı dönemde 5 katına çıktı. Yerel yönetimlerin AB tanımlı borcu ise 2025 yılında 425,27 milyar TL ile GSYH'nin %0,67'si kadardı; 2021 yılında bu oran %1,73'tü. Sosyal güvenlik kurumlarının borcu tabloda çok küçük bir kalem olarak görünüyor. Genel yönetim toplamının ağırlığı, iki tanımda da merkezi yönetimde.
 
-## Rakamların oynayabileceği yerler
+## Rakamların Oynayabileceği Yerler
 
 Hem pay hem payda revize edilebilen veriler. HMB'nin tablosunda AB tanımlı borç stoku geçici olarak işaretli ve dipnot, dış borç verilerinde geriye dönük güncellemeler olabileceğini belirtiyor. GSYH tarafında TÜİK'in ulusal hesapları da yeni verilerle güncellenir. Bizim hesabımız EVDS'deki güncel GSYH serisiyle yapıldı; bulduğumuz oranlar HMB'nin tablosundaki oranlarla bütün yıllarda dördüncü ondalığa kadar aynı çıktı.
 
@@ -95,7 +95,7 @@ Oran nominal bir orandır: pay da payda da cari fiyatlarla, TL olarak ölçülü
 
 Son olarak, borç stoku brüt bir büyüklüktür; kamunun elindeki varlıklar düşülmez. HMB net borç için ayrı bir seri yayımlıyor; bu yazı brüt AB tanımlı borçla sınırlı.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Borç stokunu HMB'nin Avrupa Birliği Tanımlı Genel Yönetim Borç Stoku tablosundan, her yılın dördüncü çeyrek sütunundan aldık. Nominal GSYH için TÜİK'in harcama yöntemiyle cari fiyatlarla GSYH serisini EVDS'den çektik; dördüncü çeyrek gözleminde dört çeyreklik toplam, yıllık GSYH'yi verir. Tabloda milyon TL olan borç rakamlarını, GSYH ile aynı birimde olsun diye bin TL'ye çevirdik. Her yıl için oranı, bir önceki yılın GSYH'siyle hesaplanan varsayımsal oranı, pay etkisini ve payda etkisini ayrı kayıtlar olarak tuttuk; dönem toplamları bu yıllık etkilerin toplamıdır. Pay etkisi önce, payda etkisi sonra hesaplandı. Yıllık etkileri toplarken her dönemin başlangıç yılını dışarıda, bitiş yılını içeride tuttuk; örneğin 2021–2025 toplamı 2022–2025 arasındaki dört yılın etkilerinden oluşuyor. Bu yüzden ardışık dönemlerin toplamları birbirine eklenebiliyor ve 2001–2025 toplamına eşit oluyor. Hesabın her adımı kanıt dosyasında ayrı bir kayıt; okur aynı tabloları indirerek her rakamı yeniden bulabilir.
 

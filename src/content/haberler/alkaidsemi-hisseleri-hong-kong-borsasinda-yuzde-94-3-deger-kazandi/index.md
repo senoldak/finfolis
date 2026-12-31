@@ -1,5 +1,5 @@
 ---
-title: "Alkaidsemi hisseleri Hong Kong borsasında yüzde 94,3 değer kazandı"
+title: "Alkaidsemi Hisseleri Hong Kong Borsasında Yüzde 94,3 Değer Kazandı"
 description: "Çinli çip tasarımcısı Alkaidsemi ilk işlem gününü yükselişle tamamlarken, batarya malzemeleri üreticisi Kunlun yüzde 15,8 geriledi. İki şirket halka arzlarında toplam 903,4 milyon Hong Kong doları kaynak sağladı."
 date: 2026-12-29T01:57:28.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "903,4 milyon HKD"
   - etiket: "Alkaidsemi kapanış fiyatı"
     deger: "51,30 HKD"
-tablo: {"baslik":"Halka arz performansları","sutunlar":["Şirket","İlk gün değişimi","Kapanış fiyatı (HKD)"],"satirlar":[["Alkaidsemi","yüzde 94,3","51,30"],["Kunlun","yüzde -15,8","7,60"]]}
+tablo: {"baslik":"Halka Arz Performansları","sutunlar":["Şirket","İlk gün değişimi","Kapanış fiyatı (HKD)"],"satirlar":[["Alkaidsemi","yüzde 94,3","51,30"],["Kunlun","yüzde -15,8","7,60"]]}
 why_matters: "Hong Kong borsasındaki bu halka arzlar, teknoloji ve enerji malzemeleri sektöründeki şirketlerin piyasa değerlemelerine yönelik yatırımcı ilgisini ve ilk gün performanslarındaki ayrışmayı göstermesi açısından önem taşıyor."
 key_points:
   - "Alkaidsemi hisseleri ilk işlem gününde yüzde 94,3 değer kazandı."

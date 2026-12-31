@@ -1,5 +1,5 @@
 ---
-title: "USD/INR (Hindistan rupisi) üst üste 7 işlem günüdür yükseliyor"
+title: "USD/INR (Hindistan Rupisi) Üst Üste 7 İşlem Günüdür Yükseliyor"
 description: "USD/INR (Hindistan rupisi), üst üste 7 işlem günü yükselerek 92,93 seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 1 artış."
 date: 2026-12-25T21:00:00.000Z
 category: "doviz"

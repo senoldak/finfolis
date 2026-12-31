@@ -1,5 +1,5 @@
 ---
-title: "FTSE 100 endeksi 11.000 puanı aşarak rekor kırdı"
+title: "FTSE 100 Endeksi 11.000 Puanı Aşarak Rekor Kırdı"
 description: "Birleşik Krallık'ın en büyük şirketlerini kapsayan FTSE 100 endeksi, 4 Aralık 2026 tarihinde ilk kez 11.000 puan seviyesini geçerek tüm zamanların en yüksek gün içi değerine ulaştı."
 date: 2026-12-04T17:21:39.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "08 Aralık 2026"
   olay: "ABD Federal Açık Piyasa Komitesi (FOMC) toplantısı başlayacak."
-tablo: {"baslik":"Küresel endekslerin günlük performansı","sutunlar":["Endeks","Günlük Değişim","Kapanış Değeri"],"satirlar":[["FTSE 100","yüzde 0,5","10.976,26"],["FTSE 250","yüzde 0,4","24.476,71"],["Nasdaq Bileşik","yüzde -2,0","Veri Yok"],["S&P 500","yüzde -1,1","Veri Yok"],["Dax 40","yüzde 0,4","Veri Yok"],["Cac 40","yüzde -0,2","Veri Yok"]]}
+tablo: {"baslik":"Küresel Endekslerin Günlük Performansı","sutunlar":["Endeks","Günlük Değişim","Kapanış Değeri"],"satirlar":[["FTSE 100","yüzde 0,5","10.976,26"],["FTSE 250","yüzde 0,4","24.476,71"],["Nasdaq Bileşik","yüzde -2,0","Veri Yok"],["S&P 500","yüzde -1,1","Veri Yok"],["Dax 40","yüzde 0,4","Veri Yok"],["Cac 40","yüzde -0,2","Veri Yok"]]}
 why_matters: "Birleşik Krallık borsasının rekor seviyeye ulaşması, ABD teknoloji sektöründeki dalgalanmalara karşı yatırımcılar için alternatif bir güvenli liman ve çeşitlendirme imkânı sunduğunu gösteriyor."
 key_points:
   - "FTSE 100 endeksi 11.021,58 puan ile tüm zamanların gün içi rekorunu kırdı."

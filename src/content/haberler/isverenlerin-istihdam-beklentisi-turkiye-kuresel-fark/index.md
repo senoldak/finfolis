@@ -11,7 +11,7 @@ dizi:
   sira: 5
   toplam: 5
 uretim: yazi-isleri
-title: "İstihdam artışı bekleyen işveren payı Türkiye'de daha yüksek"
+title: "İstihdam Artışı Bekleyen İşveren Payı Türkiye'de Daha Yüksek"
 description: "Türkiye'deki işverenlerin %58'i 2032'ye kadar çalışan sayısının artmasını bekliyor, küresel oran %49. Fark iklim düzenlemesinde ve bazı mesleklerde açılıyor, eğitim planlarında daralıyor."
 category: "ekonomi"
 why_matters: "Rapor, Türkiye'deki işverenlerin 2032'ye kadar istihdam, meslekler ve eğitim için ne beklediğini küresel değerlerle yan yana koyuyor."
@@ -30,7 +30,7 @@ Yüksek faiz ile gümrük vergilerinin algılanışında ve bazı mesleklerde de
 ![Sapma grafik: Seçilen göstergelerde en büyük fark iklim düzenlemesinde: Fark: İklim düzenlemesi: 21, İstihdam artışı beklentisi: 9, Eğitim gerekmeyen: 4, Beceri değişimi: 2, Yapısal iş değişimi: −6, Yapay zekâ eğilimi: −8, İnsan kaynağı kısıtı: −12.](./graf-1.svg)
 *Türkiye eksi küresel değer, puan. Kaynak: Dünya Ekonomik Forumu.*
 
-## Artış bekleyen daha çok, değişecek iş daha az
+## Artış Bekleyen Daha Çok, Değişecek İş Daha Az
 
 İstihdam artışı beklentisinin yaygın olması, iş piyasasının daha çok çalkalanacağı biçiminde okunabilirdi. Rapordaki bir başka gösterge bu okumayı desteklemiyor. İşverenlerin yanıtlarına göre 2032'ye kadar Türkiye'deki işlerin %17'si yapısal olarak değişecek; küresel değer %23, yani Türkiye'dekinden yüksek.
 
@@ -38,7 +38,7 @@ Yüksek faiz ile gümrük vergilerinin algılanışında ve bazı mesleklerde de
 
 Bu ayrım, ilk rakamın nasıl okunacağını da belirliyor. Küçük bir artış bekleyen işveren ile büyük bir artış bekleyen işveren, payın içinde aynı ağırlıkla yer alabilir. Dolayısıyla 9 puanlık fark, Türkiye'de istihdamın dünyadan 9 puan hızlı büyüyeceği anlamında okunamaz.
 
-## İklim ve enerji düzenlemesi Türkiye'de daha sık seçiliyor
+## İklim ve Enerji Düzenlemesi Türkiye'de Daha Sık Seçiliyor
 
 Raporun Türkiye için verdiği eğilim listesinde ilk sırada üretken ve otonom yapay zekâ var; Türkiye'deki işverenlerin %52'si onu şirketleri en çok dönüştürecek etkenler arasında sayıyor. İlk sırada olması, Türkiye'nin bu konuda küresel tablonun önünde olduğunu düşündürebilir; oysa aynı eğilimi seçenlerin küresel payı %60, yani Türkiye'dekinden yüksek.
 
@@ -49,7 +49,7 @@ Raporun Türkiye için verdiği eğilim listesinde ilk sırada üretken ve otono
 
 Bir eğilimi seçmek, onu olumlu bulmak anlamına gelmiyor. Rapor bunun için ayrı bir ölçü veriyor: eğilimi seçen işverenler içinde etkiyi olumlu görenlerin payından olumsuz görenlerin payı çıkarılıyor. Sonuç artı ise olumlu görenler, eksi ise olumsuz görenler çoğunlukta. İklim ve enerji düzenlemesinde bu net fark Türkiye'de 0 puan, küresel olarak 12 puan. Başka bir deyişle Türkiye'de düzenlemeyi seçenler arasında olumlu ve olumsuz bakanlar birbirini dengeliyor, küresel tabloda olumlu görenler ağır basıyor.
 
-## Faize ve gümrük vergisine daha olumsuz, otomasyona biraz daha olumlu bakılıyor
+## Faize ve Gümrük Vergisine Daha Olumsuz, Otomasyona Biraz Daha Olumlu Bakılıyor
 
 Net fark ölçüsü seçtiğimiz öteki eğilimlere uygulandığında, Türkiye'nin küresel tablodan hangi yönde ayrıldığı başlığa göre değişiyor. Listenin ilk dört sırasına giren iki teknoloji başlığında Türkiye'deki işverenler küresel tablodan biraz daha olumlu. Üretken ve otonom yapay zekâda net fark 93 puan, küresel değer 86 puan. Fiziksel otomasyon ve robotikte de Türkiye, daha küçük bir farkla, küresel değerin üstünde.
 
@@ -62,7 +62,7 @@ Düşük ya da dengesiz küresel büyümede ise iki taraf neredeyse aynı yerde 
 ![Dağılım grafik: Fosil yakıtta Türkiye ile küresel görüşün yönü ters: Küresel: Yapay zekâ: 86, İklim düzenlemesi: 12, Faiz maliyeti: −62, Robotik: 87, Zayıf büyüme: −77, Devlet müdahalesi: −1, Gümrük vergisi: −74, Yaşlanan nüfus: −66, Piyasa yoğunlaşması: 7, Fosil yakıt: 37; Türkiye: Yapay zekâ: 93, İklim düzenlemesi: 0, Faiz maliyeti: −75, Robotik: 91, Zayıf büyüme: −79, Devlet müdahalesi: −33, Gümrük vergisi: −88, Yaşlanan nüfus: −100, Piyasa yoğunlaşması: −33, Fosil yakıt: −25.](./graf-3.svg)
 *Net olumlu eksi net olumsuz, puan; yatayda küresel, dikeyde Türkiye. Kaynak: Dünya Ekonomik Forumu.*
 
-## Fosil yakıtta küresel görüş olumlu, Türkiye'deki olumsuz
+## Fosil Yakıtta Küresel Görüş Olumlu, Türkiye'deki Olumsuz
 
 İncelediğimiz on eğilim içinde görüşlerin en çok ayrıldığı başlık fosil yakıt enerjisi. Petrol, doğal gaz ve kömür kullanımındaki artışı başlıca dönüşüm etkenleri arasında sayan işverenlerde net fark küresel olarak 37 puan, Türkiye'de eksi 25 puan.
 
@@ -72,7 +72,7 @@ Bu üç farkın ağırlığı aynı değil. Devlet müdahalesi Türkiye'de 7'nci
 
 Çalışma çağındaki nüfusun yaşlanıp azalması da alt sıralardaki başlıklardan biri, Türkiye'de 15'inci sırada seçiliyor. Buradaki net fark Türkiye'de eksi 100 puan, yani bu eğilimi seçenlerin tümü etkiyi olumsuz görüyor. Net fark yalnız eğilimi seçenlerin görüşünü yansıttığı için, alt sıralardaki değerler bütün işverenlerin kanısı sayılamaz.
 
-## Mesleklerde yön aynı, beklenen değişim Türkiye'de çoğunlukla daha büyük
+## Mesleklerde Yön Aynı, Beklenen Değişim Türkiye'de Çoğunlukla Daha Büyük
 
 Rapor, şirketlerin dönüşümünde öne çıkan altı meslek için 2032'ye kadar beklenen net büyümeyi veriyor. Bu ölçüde yaratılan iş sayısından ortadan kalkan iş sayısı çıkarılıyor, sonuç meslekteki bugünkü istihdama oranlanıyor. Altı mesleğin hepsinde Türkiye'deki beklenti küresel beklentiyle aynı yönde: üçünde büyüme, üçünde azalma bekleniyor.
 
@@ -87,7 +87,7 @@ Azalma beklenen mesleklerde de Türkiye'deki değerler daha olumsuz. Muhasebecil
 
 Genel müdürler ve operasyon yöneticileri bu düzenin dışında kalıyor: beklenen büyüme iki tarafta da küçük, Türkiye'deki değer küresel olanın 2 puan altında.
 
-## Eğitim planları birbirine yakın, insan kaynağı kaygısı daha seyrek
+## Eğitim Planları Birbirine Yakın, İnsan Kaynağı Kaygısı Daha Seyrek
 
 Çalışanların temel becerilerinin toplamda ne kadar değişeceği sorusunda Türkiye küresel tablodan az ayrılıyor: bugünkü çalışanların temel becerilerinin %42'sinin 2032'ye kadar değişmesi bekleniyor, küresel değer %40. Mesleklerde görülen geniş farklar, becerilerin toplam değişiminde ortaya çıkmıyor.
 
@@ -100,7 +100,7 @@ Türkiye sayfalarındaki bazı oranların küresel karşılığı rakamla yazıl
 
 İnsan kaynağı kısıtlarında iki taraf, eğitim planlarındaki kadar yakın değil. Bu kısıtlara yüksek ya da çok yüksek önem veren işverenlerin payı Türkiye'de %59, küresel olarak %71. Türkiye'de çalışan sayısının artmasını bekleyen işverenlerin payı küresel değerin üstündeyken, insan kaynağı kısıtlarını önemli görenlerin payı altında kalıyor. Farkların nedenini bilmiyoruz; bu iki göstergenin birlikte görülmesi de birinin ötekini açıkladığını kanıtlamıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Karşılaştırma, raporun Türkiye'ye ayrılan iki sayfasına dayanıyor (s. 217 ve s. 218). Üretken ve otonom yapay zekâyı seçenlerin küresel payı Türkiye sayfalarında yazıyla verilmediği için bu değeri başka bir ülkenin profilinden aldık (s. 219).
 

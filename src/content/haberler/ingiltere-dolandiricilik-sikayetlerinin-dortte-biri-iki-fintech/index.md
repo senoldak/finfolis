@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de dolandırıcılık şikâyetlerinin dörtte biri iki fintech şirketine ait"
+title: "İngiltere'de Dolandırıcılık Şikâyetlerinin Dörtte Biri İki Fintech Şirketine Ait"
 description: "Revolut ve Monzo, Eylül 2026'ya kadar olan 12 aylık dönemde İngiltere'deki banka dolandırıcılığı şikâyetlerinin yüzde 26'sını oluşturdu."
 date: 2026-12-26T11:31:09.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "26 Aralık 2026"
   olay: "Finansal kurumların dolandırıcılıkla mücadele verilerinin takibi devam edecek."
-tablo: {"baslik":"Banka müşteri sayısı ve şikayet karşılaştırması","sutunlar":["Banka","Müşteri Sayısı","Şikayet Sayısı"],"satirlar":[["Revolut","13.000.000","5.590"],["Monzo","16.000.000","3.228"],["Barclays","20.000.000","3.236"],["NatWest","20.000.000","2.439"],["Lloyds","28.000.000","2.075"]]}
+tablo: {"baslik":"Banka Müşteri Sayısı ve Şikayet Karşılaştırması","sutunlar":["Banka","Müşteri Sayısı","Şikayet Sayısı"],"satirlar":[["Revolut","13.000.000","5.590"],["Monzo","16.000.000","3.228"],["Barclays","20.000.000","3.236"],["NatWest","20.000.000","2.439"],["Lloyds","28.000.000","2.075"]]}
 why_matters: "Yeni nesil dijital bankaların geleneksel bankalara göre daha yüksek şikâyet oranlarına sahip olması, bu kurumların güvenlik sistemlerinin etkinliği ve müşteri güveni üzerindeki etkileri açısından önem taşıyor."
 key_points:
   - "Revolut ve Monzo, İngiltere'deki dolandırıcılık şikâyetlerinin yüzde 26'sını oluşturdu."

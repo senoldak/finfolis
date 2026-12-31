@@ -1,5 +1,5 @@
 ---
-title: "Dünya Denizcilik Konseyi: IMO görüşmelerinde emisyon anlaşması için ilerleme sağlandı"
+title: "Dünya Denizcilik Konseyi: IMO Görüşmelerinde Emisyon Anlaşması İçin İlerleme Sağlandı"
 description: "Dünya Denizcilik Konseyi, Uluslararası Denizcilik Örgütü görüşmelerinde küresel emisyon anlaşmasına ulaşılması için yapıcı bir zemin oluştuğunu belirtti. Sektör, anlaşmanın 2027 yılının ilk yarısında tamamlanmasını hedefliyor."
 date: 2026-12-04T22:00:47.000Z
 category: "piyasalar"

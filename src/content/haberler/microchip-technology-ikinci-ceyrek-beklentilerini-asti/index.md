@@ -1,5 +1,5 @@
 ---
-title: "Microchip technology ikinci çeyrek beklentilerini aştı"
+title: "Microchip Technology İkinci Çeyrek Beklentilerini Aştı"
 description: "Microchip Technology, mali ikinci çeyrekte kazanç ve gelir tahminlerini geride bıraktı. Hisse başına düzeltilmiş kazanç yıllık bazda yüzde 177 oranında arttı."
 date: 2026-11-05T21:26:06.000Z
 category: "borsa"

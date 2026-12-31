@@ -1,5 +1,5 @@
 ---
-title: "Woolworths siber saldırı nedeniyle 647 milyon dolar satış kaybetti"
+title: "Woolworths Siber Saldırı Nedeniyle 647 Milyon Dolar Satış Kaybetti"
 description: "Avustralyalı Woolworths, siber saldırıların ardından 8-30 Aralık 2026 tarihlerinde yaklaşık 1 milyar Avustralya doları tutarında satış kaybı yaşadı."
 date: 2026-12-31T09:15:35.000Z
 category: "ekonomi"

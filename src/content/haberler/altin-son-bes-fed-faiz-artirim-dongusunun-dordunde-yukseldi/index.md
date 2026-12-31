@@ -1,5 +1,5 @@
 ---
-title: "Altın son beş Fed faiz artırım döngüsünün dördünde yükseldi"
+title: "Altın Son Beş Fed Faiz Artırım Döngüsünün Dördünde Yükseldi"
 description: "Fed'in faiz artırımı beklentileriyle son dönemde bir yılı aşkın sürenin en düşük seviyesine gerileyen altın, tarihsel olarak faiz artırım dönemlerinin çoğunda değer kazandı. 1994 yılından bu yana gerçekleşen 5 sıkılaşma döngüsünün dördünde altının fiyatında artış kaydedildi."
 date: 2026-12-04T10:45:00.000Z
 category: "ekonomi"

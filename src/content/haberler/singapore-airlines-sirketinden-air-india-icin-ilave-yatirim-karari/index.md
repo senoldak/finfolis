@@ -1,5 +1,5 @@
 ---
-title: "Singapore Airlines şirketinden Air India için ilave yatırım kararı"
+title: "Singapore Airlines Şirketinden Air India İçin İlave Yatırım Kararı"
 description: "Singapore Airlines, Air India'daki payını korumak ve şirketin yeniden yapılanma sürecine destek olmak amacıyla ilave yatırım onayladı. Söz konusu kaynak, Air India'nın toplamda 300 milyar rupi tutarındaki sermaye artırım planının bir parçasını oluşturuyor."
 date: 2026-12-01T15:15:00.000Z
 category: "ekonomi"

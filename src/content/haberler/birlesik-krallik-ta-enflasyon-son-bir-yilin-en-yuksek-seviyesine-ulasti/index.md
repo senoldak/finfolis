@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Krallık'ta enflasyon son bir yılın en yüksek seviyesine ulaştı"
+title: "Birleşik Krallık'ta Enflasyon Son Bir Yılın En Yüksek Seviyesine Ulaştı"
 description: "Birleşik Krallık'ta tüketici fiyatları eylül ayına kadar olan bir yıllık süreçte yüzde 3,5 artarak son bir yılın en yüksek oranını gördü. Hazine Bakanı John Healey, gelecek hafta açıklayacağı bütçe ile işletmelere ve ailelere yaşam maliyeti konusunda bir miktar nefes aldıracaklarını belirtti."
 date: 2026-10-21T13:24:23.000Z
 category: "ekonomi"

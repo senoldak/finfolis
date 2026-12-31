@@ -1,5 +1,5 @@
 ---
-title: "Enflasyon piyasalarda tepe noktasını gördü ancak yüksek kalmaya devam edecek"
+title: "Enflasyon Piyasalarda Tepe Noktasını Gördü Ancak Yüksek Kalmaya Devam Edecek"
 description: "Tahmin piyasalarına göre enflasyon muhtemelen zirveyi gördü ancak yüksek seyretmeyi sürdürecek. Kalshi yatırımcıları, manşet TÜFE'nin bir önceki yıla göre yüzde 3,6 artmasını bekliyor."
 date: 2026-10-12T15:37:26.000Z
 category: "piyasalar"

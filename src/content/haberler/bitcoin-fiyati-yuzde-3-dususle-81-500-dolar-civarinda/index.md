@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatı yüzde 3 düşüşle 81.500 dolar civarında"
+title: "Bitcoin Fiyatı Yüzde 3 Düşüşle 81.500 Dolar Civarında"
 description: "Amerika Birleşik Devletleri hisse senetleri İran açıklamalarının ardından gerilerken, Bitcoin günlük kayıplarını yüzde 3 seviyesine taşıdı. Fiyatlar spot Bitcoin borsa yatırım fonları maliyet tabanı olan 81.500 dolar etrafında seyrediyor."
 date: 2026-10-22T16:20:35.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Hürmüz Boğazı'nda tankerlerin mayına çarptığı açıklandı"
+title: "Hürmüz Boğazı'nda Tankerlerin Mayına Çarptığı Açıklandı"
 description: "İran güçleri, Hürmüz Boğazı'nda üç petrol tankerinin mayına çarparak yangın çıkardığını duyurdu. ABD Hazine Bakanlığı ise yirmiden fazla İran bağlantılı kurum ve kişiye yönelik yaptırımları genişletti."
 date: 2026-11-24T05:05:08.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "24 Kasım 2026"
   olay: "ABD Hazine Bakanlığının yeni yaptırımları açıklaması"
-tablo: {"baslik":"Petrol fiyatları karşılaştırması","sutunlar":["Tür","Fiyat (Dolar)"],"satirlar":[["Brent petrol","89,2"],["Batı Teksas ham petrolü","80,1"]]}
+tablo: {"baslik":"Petrol Fiyatları Karşılaştırması","sutunlar":["Tür","Fiyat (Dolar)"],"satirlar":[["Brent petrol","89,2"],["Batı Teksas ham petrolü","80,1"]]}
 why_matters: "Hürmüz Boğazı'ndaki tanker saldırıları ve genişletilen yaptırımlar, küresel enerji sevkiyatlarını ve petrol fiyatlarını doğrudan etkilemektedir."
 key_points:
   - "Hürmüz Boğazı'nda üç petrol tankerinin mayına çarparak yangın çıkardığı açıklandı."

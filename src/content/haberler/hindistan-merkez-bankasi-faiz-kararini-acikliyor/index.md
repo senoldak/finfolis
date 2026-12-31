@@ -1,5 +1,5 @@
 ---
-title: "Hindistan Merkez Bankası faiz kararını açıklıyor"
+title: "Hindistan Merkez Bankası Faiz Kararını Açıklıyor"
 description: "Hindistan Merkez Bankası, 4 Aralık 2026 tarihinde gerçekleştirdiği Para Politikası Kurulu toplantısının sonuçlarını saat 10.00'da duyuracak. Piyasalar, enflasyon verileri ışığında faiz oranlarında bir artış beklentisi içinde."
 date: 2026-12-04T01:15:37.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "4 Aralık 2026"
   olay: "Para politikası kararının açıklanması"
-tablo: {"baslik":"Faiz artış beklentileri","sutunlar":["Kurum/Grup","Beklenen Artış"],"satirlar":[["Ekonomistlerin %90'ı","25 baz puan"],["Nomura, Deutsche Bank vb.","50 baz puan"]]}
+tablo: {"baslik":"Faiz Artış Beklentileri","sutunlar":["Kurum/Grup","Beklenen Artış"],"satirlar":[["Ekonomistlerin %90'ı","25 baz puan"],["Nomura, Deutsche Bank vb.","50 baz puan"]]}
 why_matters: "Enflasyonun tolerans sınırını aşması ve büyüme verileri, merkez bankasının faiz artırım hızını belirleyerek piyasa yönünü etkileme potansiyeli taşıyor."
 key_points:
   - "Repo faizi kararı bugün saat 10.00'da açıklanacak."

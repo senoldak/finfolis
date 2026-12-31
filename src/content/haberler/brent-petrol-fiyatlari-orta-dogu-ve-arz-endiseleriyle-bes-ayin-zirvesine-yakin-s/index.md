@@ -1,5 +1,5 @@
 ---
-title: "Brent petrol fiyatları Orta Doğu ve arz endişeleriyle beş ayın zirvesine yakın seyrediyor"
+title: "Brent Petrol Fiyatları Orta Doğu ve Arz Endişeleriyle Beş Ayın Zirvesine Yakın Seyrediyor"
 description: "Brent petrol fiyatları Orta Doğu'daki gelişmeler ve arz endişeleriyle varil başına 110,11 dolara yükseldi. Piyasalar bölgedeki çatışmalar ve düşen ABD stoklarını yakından takip ediyor."
 date: 2026-10-21T10:53:46.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "21 Ekim 2026"
   olay: "Hükümet stok verileri açıklanacak."
-tablo: {"baslik":"Petrol vadeli işlem fiyatları","sutunlar":["Petrol Türü","Değişim (Dolar)","Değişim (Yüzde)","Fiyat (Dolar)"],"satirlar":[["Brent ham petrol","1,32","yüzde 1,2","110,11"],["ABD WTI ham petrol","1,18","yüzde 1,2","99"]]}
+tablo: {"baslik":"Petrol Vadeli İşlem Fiyatları","sutunlar":["Petrol Türü","Değişim (Dolar)","Değişim (Yüzde)","Fiyat (Dolar)"],"satirlar":[["Brent ham petrol","1,32","yüzde 1,2","110,11"],["ABD WTI ham petrol","1,18","yüzde 1,2","99"]]}
 why_matters: "Orta Doğu'daki çatışmalar ve arz endişeleri petrol fiyatlarını beş ayın zirvesine taşıyor; bu durum küresel enerji maliyetlerini ve enflasyon beklentilerini etkiliyor."
 key_points:
   - "Brent ham petrol vadeli işlemleri 1,32 dolar artışla varil başına 110,11 dolara yükseldi."

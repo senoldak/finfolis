@@ -1,5 +1,5 @@
 ---
-title: "Amazon ve Lila Sciences yeni malzemeler için anlaştı"
+title: "Amazon ve Lila Sciences Yeni Malzemeler İçin Anlaştı"
 description: "Amazon, yapay zekâ girişimi Lila Sciences ile 100 milyon dolara varan bir anlaşma yaptı."
 date: 2026-12-01T21:43:15.000Z
 category: "ekonomi"

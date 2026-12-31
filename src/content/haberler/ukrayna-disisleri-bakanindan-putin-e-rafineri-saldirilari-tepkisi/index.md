@@ -1,5 +1,5 @@
 ---
-title: "Ukrayna dışişleri bakanından Putin'e rafineri saldırıları tepkisi"
+title: "Ukrayna Dışişleri Bakanından Putin'e Rafineri Saldırıları Tepkisi"
 description: "Ukrayna dışişleri bakanı, Rusya devlet başkanına rafineri saldırıları nedeniyle şikâyet etmeyi bırakma çağrısı yaptı. Açıklamada, Rusya'nın yakıt ikmal durumunun zorlu olduğu belirtildi."
 date: 2026-11-25T23:01:22.000Z
 category: "piyasalar"

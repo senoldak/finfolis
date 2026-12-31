@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore'nin çip ihracatı yapay zekâ harcamalarındaki yavaşlamadan etkilenebilir"
+title: "Güney Kore'nin Çip İhracatı Yapay Zekâ Harcamalarındaki Yavaşlamadan Etkilenebilir"
 description: "Güney Kore'nin yarı iletken ihracatı, ABD merkezli teknoloji firmalarının yapay zekâ harcamalarının yavaşlaması durumunda 50 milyar ila 100 milyar dolar düşebilir. Kore Merkez Bankası verilerine göre bu durum ülkenin ekonomik büyümesini etkileyebilir."
 date: 2026-10-27T03:18:00.000Z
 category: "ekonomi"

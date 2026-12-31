@@ -1,5 +1,5 @@
 ---
-title: "Türkiye ekonomisinin yarısından fazlası beş il tarafından üretildi"
+title: "Türkiye Ekonomisinin Yarısından Fazlası Beş İl Tarafından Üretildi"
 description: "Türkiye İstatistik Kurumu verilerine göre 2025 yılında ülkenin gayrisafi yurt içi hasılasının yüzde 52,7'si beş ilde gerçekleşti."
 date: 2026-12-09T10:44:22.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.1P7lw/JrkaHKaEBm.96yl0W7+Ljw0xChkorKNJdSwz6wZ7HAYWhX1UdY5miZmWsPoyz6oLZte7Hq/D1eYc7oC7muvJnH2M8Pp//LNgR1pTsSldKEhZfRLa/6yawr/4QZYmjbz7O6QV1sAFMpYAeovcBwyX/L/nON8aSCSDbyTMdg5tIToHSbu8JXdcnJ6WmW7UHmiQpSuBjoxURfDtU2+N2YqaBc3kDtW"
-tablo: {"baslik":"İllere göre gayri safi yurt içi hasıla payları","sutunlar":["İl","Pay"],"satirlar":[["İstanbul","yüzde 29,2"],["Ankara","yüzde 10,2"],["İzmir","yüzde 5,8"]]}
+tablo: {"baslik":"İllere Göre Gayri Safi Yurt İçi Hasıla Payları","sutunlar":["İl","Pay"],"satirlar":[["İstanbul","yüzde 29,2"],["Ankara","yüzde 10,2"],["İzmir","yüzde 5,8"]]}
 why_matters: "Beş ilin ulusal ekonominin yarısından fazlasını üretmesi ve iller arası kişi başına gelir farklarının büyük olması, ülkedeki bölgesel ekonomik dengesizlikleri ve üretim yoğunlaşmasını göstermesi açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Küresel · Türkiye ekonomisinin yarısından fazlası beş il tarafından üretildi"

@@ -1,5 +1,5 @@
 ---
-title: "Intel hissedarları şirkete dava açtı"
+title: "Intel Hissedarları Şirkete Dava Açtı"
 description: "Intel hisselerinin yüzde 29'a yakın değer kaybetmesinin ardından hissedarlar dava açtı. Şirket, zayıf satış tahminlerinin ardından tarihindeki en büyük günlük düşüşlerden birini yaşamıştı."
 date: 2026-11-16T14:19:50.000Z
 category: "ekonomi"

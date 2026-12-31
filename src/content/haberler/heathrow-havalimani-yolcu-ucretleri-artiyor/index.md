@@ -1,5 +1,5 @@
 ---
-title: "Heathrow Havalimanı'nda yolcu ücretleri artıyor"
+title: "Heathrow Havalimanı'nda Yolcu Ücretleri Artıyor"
 description: "Havacılık denetim kurumu, Heathrow Havalimanı için 2027-2031 dönemini kapsayan yeni yolcu ücreti tavanını açıkladı. Belirlenen rakam, mevcut seviyenin üzerinde yer alıyor."
 date: 2026-12-16T07:22:57.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Şubat"
   olay: "İkinci istişare sürecinin sona ermesi"
-tablo: {"baslik":"Yolcu başına ücret tavanı karşılaştırması","sutunlar":["Dönem/Durum","Ücret (Sterlin)"],"satirlar":[["Mevcut","28,40"],["Önceki öneri","28,80"],["Yeni plan (2027-2031)","29,32"]]}
-grafik: {"baslik":"Yolcu ücreti tavanı karşılaştırması","simge":"lira","birimEtiket":"sterlin","birim":2,"satirlar":[{"etiket":"Mevcut ücret","metin":"28,40","deger":28.4},{"etiket":"Mart önerisi","metin":"28,80","deger":28.8},{"etiket":"2027-2031 tavanı","metin":"29,32","deger":29.32}]}
+tablo: {"baslik":"Yolcu Başına Ücret Tavanı Karşılaştırması","sutunlar":["Dönem/Durum","Ücret (Sterlin)"],"satirlar":[["Mevcut","28,40"],["Önceki öneri","28,80"],["Yeni plan (2027-2031)","29,32"]]}
+grafik: {"baslik":"Yolcu Ücreti Tavanı Karşılaştırması","simge":"lira","birimEtiket":"sterlin","birim":2,"satirlar":[{"etiket":"Mevcut ücret","metin":"28,40","deger":28.4},{"etiket":"Mart önerisi","metin":"28,80","deger":28.8},{"etiket":"2027-2031 tavanı","metin":"29,32","deger":29.32}]}
 why_matters: "Heathrow'un dünyanın en pahalı havalimanı olması nedeniyle, belirlenen yeni ücret tavanı hem havalimanı işletmecisinin yatırım kapasitesini hem de havayolu şirketlerinin operasyonel maliyetlerini etkiliyor."
 key_points:
   - "2027-2031 dönemi için yolcu ücret tavanı 29,32 sterlin olarak belirlendi."

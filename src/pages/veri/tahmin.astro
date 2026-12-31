@@ -93,7 +93,7 @@ const halB = HAL?.bilgi;
 const halBilgi = halB
   ? `${ayYaz(halB.ay)}: İzmir hal bülteninin ${halB.bultenGunu} günü (${gunYaz(halB.ilkGun)} – ${gunYaz(halB.sonGun)}, ayın ilk ${halB.gunSiniri} günü), geçen ayla karşılaştırılan ${halB.urun?.toplam ?? '–'} ürün (${halB.urun?.sebze ?? '–'} sebze, ${halB.urun?.meyve ?? '–'} meyve). Kaynak: İzmir Büyükşehir Belediyesi açık verisi (CC BY 4.0).`
   : '';
-const baslik = 'Tahminler ve karneleri';
+const baslik = 'Tahminler ve Karneleri';
 const description =
   'finfolis’in enflasyon, cari denge, sanayi üretimi, PPK kararı ve hal fiyatlarından taze meyve-sebze için kurduğu modeller, örneklem dışı karneleriyle. Tabanını geçemeyen model rakam vermez. Model tahminidir, yatırım tavsiyesi değildir.';
 const yol2 = [
@@ -109,7 +109,7 @@ const durumYaz = (ad: string) =>
 ---
 
 
-<Base title="Tahminler ve karneleri" description={description}>
+<Base title="Tahminler ve Karneleri" description={description}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol2} />
@@ -144,7 +144,7 @@ const durumYaz = (ad: string) =>
               baslikSeviyesi={2}
               href="#guncel-baslik"
               kategori="Model tahminleri"
-              baslik="Tahminler ve karne"
+              baslik="Tahminler ve Karne"
               deger={`${yayinSayisi} / ${modelSayisi}`}
               birim="model yayında"
               degisim={
@@ -159,7 +159,7 @@ const durumYaz = (ad: string) =>
               baslikSeviyesi={2}
               href="/veri/enflasyon-yolu/"
               kategori="Hesap makinesi"
-              baslik="Enflasyon yolu"
+              baslik="Enflasyon Yolu"
               deger={yuzdeYaz(yolV.sonYillik, 2)}
               birim={`yıllık TÜFE, ${ayYaz(yolV.sonAy)}`}
               degisim={`PKA 12 ay sonrası beklentisi: ${yuzdeYaz(yolV.pka.ay12, 2)}`}
@@ -172,7 +172,7 @@ const durumYaz = (ad: string) =>
               baslikSeviyesi={2}
               href="/veri/taylor-kurali/"
               kategori="Ölçü"
-              baslik="Taylor kuralı bandı"
+              baslik="Taylor Kuralı Bandı"
               deger={`${yuzdeYaz(tay.son.alt, 1)} – ${yuzdeYaz(tay.son.ust, 1)}`}
               birim={`kural bandı, ${ayYaz(tay.son.ay)}`}
               degisim={`Politika faizi: %${oranYaz(tay.son.faiz)}`}
@@ -187,7 +187,7 @@ const durumYaz = (ad: string) =>
     }
 
     <section class="bolum" aria-labelledby="guncel-baslik">
-      <h2 id="guncel-baslik" class="bolum-baslik">Güncel tahminler</h2>
+      <h2 id="guncel-baslik" class="bolum-baslik">Güncel Tahminler</h2>
       {yayinda.length === 0 && !ppkYayinda && (
         <p class="tahmin-durum">Şu an kapıdan geçen ve tahmin edilecek ayı olan model yok.</p>
       )}
@@ -219,7 +219,7 @@ const durumYaz = (ad: string) =>
             {ad.startsWith('hal-') && <p class="veri-notu">{halBilgi} Hal fiyatındaki değişim: {yuzdeYaz(m.simdi.hal, 1)}.</p>}
             {ad === 'cari' && (
               <ZamanGrafik
-                baslik="Cari denge: tahmin ve gerçekleşen"
+                baslik="Cari Denge: Tahmin ve Gerçekleşen"
                 ipucu="Milyar dolar, aylık · Son 24 ayın tahmini, o aydan önceki verilerle kurulan modelden"
                 kaynak="Kaynak: TCMB ödemeler dengesi ve TÜİK dış ticaret verisi (EVDS); tahmin finfolis modeli."
                 siklik="ay"
@@ -237,7 +237,7 @@ const durumYaz = (ad: string) =>
       })}
       {ppkYayinda && (
         <div class="tahmin-kart">
-          <h3 class="tahmin-alt-baslik">PPK karar yönü, {gunYaz(ppk.simdi.tarih)} toplantısı</h3>
+          <h3 class="tahmin-alt-baslik">PPK Karar Yönü, {gunYaz(ppk.simdi.tarih)} Toplantısı</h3>
           <dl class="veri-rakamlar">
             <div>
               <dt>İndirim</dt>
@@ -311,7 +311,7 @@ const durumYaz = (ad: string) =>
     </section>
 
     <section class="bolum tahmin-model" aria-labelledby="ayrinti-baslik">
-      <h2 id="ayrinti-baslik" class="bolum-baslik">Modeller: karne ve yöntem</h2>
+      <h2 id="ayrinti-baslik" class="bolum-baslik">Modeller: Karne ve Yöntem</h2>
     {
       ekkModeller.map((ad) => {
         const m = M[ad];

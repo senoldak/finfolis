@@ -1,5 +1,5 @@
 ---
-title: "Amerikan doları euro karşısında sekizinci haftalık yükselişine hazırlanıyor"
+title: "Amerikan Doları Euro Karşısında Sekizinci Haftalık Yükselişine Hazırlanıyor"
 description: "Amerikan doları, yüksek faiz beklentileri ve riskli varlıklardaki satışlarla euro karşısında sekizinci haftasını da değer kazanarak kapatmaya hazırlanıyor. Dolar endeksi ise yedinci haftalık yükselişine yönelmiş durumda."
 date: 2026-12-11T13:12:53.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 71"
   - etiket: "Euro/Dolar"
     deger: "1,079"
-tablo: {"baslik":"Para birimlerinin haftalık performansı","sutunlar":["Para Birimi","Haftalık Durum"],"satirlar":[["Euro","8. haftalık kayıp"],["Dolar Endeksi","7. haftalık yükseliş"],["İsviçre Frangı","2. haftalık kayıp"],["İngiliz Sterlini","2. haftalık kayıp"]]}
+tablo: {"baslik":"Para Birimlerinin Haftalık Performansı","sutunlar":["Para Birimi","Haftalık Durum"],"satirlar":[["Euro","8. haftalık kayıp"],["Dolar Endeksi","7. haftalık yükseliş"],["İsviçre Frangı","2. haftalık kayıp"],["İngiliz Sterlini","2. haftalık kayıp"]]}
 why_matters: "Amerikan dolarındaki bu hareketlilik, Fed'in faiz politikalarına dair beklentilerin güçlendiğini ve küresel piyasalardaki risk iştahının seyrini yansıtıyor."
 key_points:
   - "Dolar, euro karşısında sekizinci haftalık yükselişine hazırlanıyor."

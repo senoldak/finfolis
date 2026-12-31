@@ -1,5 +1,5 @@
 ---
-title: "Piyasalar Avrupa Merkez Bankasından iki faiz artışı daha bekliyor"
+title: "Piyasalar Avrupa Merkez Bankasından İki Faiz Artışı Daha Bekliyor"
 description: "Piyasalar, petrol fiyatlarındaki düşüşe ve enflasyondaki iyileşmeye rağmen Avrupa Merkez Bankasının en az iki faiz artışı daha yapacağını fiyatlıyor. Yetkililer, yılın son toplantısında faiz oranını çeyrek puan artırarak yüzde 2,75 seviyesine çıkarmaya hazırlanıyor."
 date: 2026-11-15T06:00:00.000Z
 category: "ekonomi"

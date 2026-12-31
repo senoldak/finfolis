@@ -1,5 +1,5 @@
 ---
-title: "Citigroup lityum fiyat tahminlerini düşürdü"
+title: "Citigroup Lityum Fiyat Tahminlerini Düşürdü"
 description: "Citigroup Inc., batarya talebindeki büyümenin yavaşlaması nedeniyle önümüzdeki iki yıla ilişkin lityum fiyat tahminlerini aşağı çekti. Banka, üç aylık lityum karbonat fiyat hedefini ton başına 12.000 dolara indirdi."
 date: 2026-11-02T04:27:25.000Z
 category: "piyasalar"

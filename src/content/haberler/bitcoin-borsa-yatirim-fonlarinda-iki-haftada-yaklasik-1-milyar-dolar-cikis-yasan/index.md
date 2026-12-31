@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin borsa yatırım fonlarında iki haftada yaklaşık 1 milyar dolar çıkış yaşandı"
+title: "Bitcoin Borsa Yatırım Fonlarında İki Haftada Yaklaşık 1 Milyar Dolar Çıkış Yaşandı"
 description: "Amerika Birleşik Devletleri'ndeki spot Bitcoin borsa yatırım fonları bu hafta net 228,6 milyon dolar çıkış yaşadı. Fonlardan iki haftada yaklaşık 910 milyon dolar ayrıldı."
 date: 2026-10-18T15:01:04.000Z
 category: "kripto"

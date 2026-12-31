@@ -39,7 +39,7 @@ const gruplar = [
 const tablo = satirlar.slice(-24).reverse();
 const yuzde = (n: number) => `%${sayiYaz(n, 1)}`;
 
-const baslik = 'Kapasite kullanım oranı';
+const baslik = 'Kapasite Kullanım Oranı';
 const description = son
   ? `TCMB verisine göre imalat sanayi kapasite kullanım oranı ${ayAdi(son)} itibarıyla mevsimsellikten arındırılmış ${yuzde(son.arindirilmis)}. Mal gruplarına göre 2007’den bu yana aylık seri.`
   : 'İmalat sanayi kapasite kullanım oranı: TCMB verisi, aylık.';
@@ -74,7 +74,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Kapasite kullanım oranı: ${son ? ayAdi(son) : 'TCMB verisi'}`} description={description} noindex={!son}>
+<Base title={`Kapasite Kullanım Oranı: ${son ? ayAdi(son) : 'TCMB verisi'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -112,7 +112,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Kapasite kullanım oranı"
+            baslik="Kapasite Kullanım Oranı"
             ipucu="Yüzde, aylık · Genel oran ile mal grupları arasında geçin"
             kaynak="Kaynak: TCMB imalat sanayi kapasite kullanım oranı (EVDS)."
             siklik="ay"
@@ -125,7 +125,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 24 ay</h2>
+              <h2 class="bolum-baslik">Son 24 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -154,7 +154,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Kapasite kullanım oranı, imalat sanayindeki işyerlerinin üretim kapasitelerinin ne kadarını kullandığını
                 gösterir. TCMB bu oranı her ay İktisadi Yönelim Anketi kapsamında işyerlerinden derler.

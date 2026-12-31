@@ -1,5 +1,5 @@
 ---
-title: "Nifty smallcap 100 endeksi bir ayda yüzde 9 değer kaybetti"
+title: "Nifty Smallcap 100 Endeksi Bir Ayda Yüzde 9 Değer Kaybetti"
 description: "Küçük ölçekli şirket hisseleri şubat 2025'ten bu yana en sert haftalık düşüşünü yaşadı. Nifty Smallcap 100 endeksi son bir ayda yüzde 8,78 geriledi."
 date: 2026-10-26T12:17:42.000Z
 category: "piyasalar"

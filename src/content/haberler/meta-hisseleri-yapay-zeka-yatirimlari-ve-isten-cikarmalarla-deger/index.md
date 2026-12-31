@@ -1,5 +1,5 @@
 ---
-title: "Meta hisseleri yapay zekâ yatırımları ve işten çıkarmalarla değer kaybetti"
+title: "Meta Hisseleri Yapay Zekâ Yatırımları ve İşten Çıkarmalarla Değer Kaybetti"
 description: "Meta Platforms hisseleri, 29 Aralık 2026 tarihli piyasa öncesi işlemlerde yüzde 0,40 düştü. Şirket, yapay zekâ alanındaki harcamalarını artırırken iş gücünü yeniden yapılandırma sürecine devam ediyor."
 date: 2026-12-29T10:37:13.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 63"
   - etiket: "İşten çıkarılan çalışan sayısı"
     deger: "8.000"
-tablo: {"baslik":"Meta sermaye harcamaları (milyar dolar)","sutunlar":["Dönem","Harcama"],"satirlar":[["2025","72,2"],["2026","135-145"]]}
+tablo: {"baslik":"Meta Sermaye Harcamaları (Milyar Dolar)","sutunlar":["Dönem","Harcama"],"satirlar":[["2025","72,2"],["2026","135-145"]]}
 why_matters: "Meta'nın yapay zekâ yatırımları için yaptığı harcamalar, şirketin nakit akışını baskılarken, işten çıkarmaların bu maliyetleri dengeleyip dengeleyemeyeceği yatırımcılar tarafından yakından izleniyor."
 key_points:
   - "Meta hisseleri 29 Aralık 2026'da piyasa öncesi işlemlerde yüzde 0,40 düştü."

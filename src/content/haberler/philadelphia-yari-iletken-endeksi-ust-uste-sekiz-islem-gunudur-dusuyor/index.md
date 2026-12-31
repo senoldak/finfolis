@@ -1,5 +1,5 @@
 ---
-title: "Philadelphia yarı iletken endeksi üst üste sekiz işlem günüdür düşüyor"
+title: "Philadelphia Yarı İletken Endeksi Üst Üste Sekiz İşlem Günüdür Düşüyor"
 description: "Philadelphia yarı iletken endeksi 16 Ekim 2026 tarihinde 11.137,29 puan seviyesine geriledi. Endeks üst üste sekiz işlem günüdür düşüş kaydediyor."
 date: 2026-10-15T21:00:00.000Z
 category: "borsa"

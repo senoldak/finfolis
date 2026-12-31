@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 12 yılın en kötü ekim ayına ilerliyor"
+title: "Bitcoin 12 Yılın En Kötü Ekim Ayına İlerliyor"
 description: "Bitcoin, ABD hisse senetleri ve altındaki düşüşlerin etkisiyle 77.000 dolar seviyelerinde hareket ediyor. Kripto para biriminin ekim ayında yüzde 7,7 oranında gerilemesi bekleniyor."
 date: 2026-10-30T16:06:28.000Z
 category: "kripto"

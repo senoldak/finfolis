@@ -1,5 +1,5 @@
 ---
-title: "Çin'den bacaklı robotlara ihracat kontrolü"
+title: "Çin'den Bacaklı Robotlara İhracat Kontrolü"
 description: "Pekin yönetimi, ulusal güvenliği gerekçe göstererek belirli bacaklı robotlar ve ilgili teknolojiler için ihracat kontrolü getireceğini duyurdu. Bu kararın ardından robot üreticisi şirketlerin hisselerinde düşüş görüldü."
 date: 2026-12-01T04:54:12.000Z
 category: "borsa"

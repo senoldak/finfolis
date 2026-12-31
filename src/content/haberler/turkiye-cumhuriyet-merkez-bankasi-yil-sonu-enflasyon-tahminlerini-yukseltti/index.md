@@ -1,5 +1,5 @@
 ---
-title: "Türkiye Cumhuriyet Merkez Bankası yıl sonu enflasyon tahminlerini yükseltti"
+title: "Türkiye Cumhuriyet Merkez Bankası Yıl Sonu Enflasyon Tahminlerini Yükseltti"
 description: "Türkiye Cumhuriyet Merkez Bankası, Orta Doğu'daki gelişmeler ve artan enerji maliyetleri nedeniyle yıl sonu enflasyon tahminlerini yukarı yönlü revize etti. Banka, 2026 yılı sonu için enflasyon beklentisini yüzde 29,5 seviyesine çıkardı."
 date: 2026-11-12T09:26:07.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.DP1DmwBEtCg6oq7r.u2VT3IGsUYgkRmgoRyFXaiLfB4WoW2zj+fT4NxtkthsapvxvtEgHTEcBxXoE7tE0S+XUuUKVTBTaWwdSqi70mgOu8bH+ugs5mbC7SP8S+yZmrg65wxoWl6InbhWyEiAuOPxiOShtq+5dbREBIY74gfObUjbaXtGvSr8tH4CdRml6zZUrfMH2n+tx/9MbLzuLsoJrAbLAk3Unxxoc6wW6lU5dxNw6e6hTXbvFoNbz"
-tablo: {"baslik":"Yıllara göre enflasyon tahminleri","sutunlar":["Yıl","Tahmin (yüzde)"],"satirlar":[["2026","29,5"],["2027","21"],["2028","13,5"],["2029","9"]]}
+tablo: {"baslik":"Yıllara Göre Enflasyon Tahminleri","sutunlar":["Yıl","Tahmin (yüzde)"],"satirlar":[["2026","29,5"],["2027","21"],["2028","13,5"],["2029","9"]]}
 why_matters: "Merkez Bankası'nın enflasyon tahminlerini güncellemesi, fiyat istikrarına yönelik beklentilerin ve para politikası patikasının Orta Doğu'daki jeopolitik risklerden nasıl etkilendiğini göstermesi açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Küresel · Türkiye Cumhuriyet Merkez Bankası yıl sonu enflasyon tahminlerini yükseltti"

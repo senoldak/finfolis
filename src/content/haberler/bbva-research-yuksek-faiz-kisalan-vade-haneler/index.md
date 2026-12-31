@@ -11,7 +11,7 @@ dizi:
   sira: 1
   toplam: 5
 uretim: yazi-isleri
-title: "BBVA Research: Yüksek faiz ve kısalan vade haneleri zorluyor"
+title: "BBVA Research: Yüksek Faiz ve Kısalan Vade Haneleri Zorluyor"
 description: "BBVA Research, hanelerin borç ödeme baskısını yüksek faize ve kısalan ihtiyaç kredisi vadelerine bağlıyor. Resmî veriler bu iki etkeni ve takip oranlarını gösteriyor."
 category: ekonomi
 why_matters: "Faiz bir yıl öncesinin düzeyinde kalırken ödenmeyen ihtiyaç kredisi ve kart borcunun payı arttı. Rapor baskıyı, taksiti birlikte belirleyen iki etkene, faize ve vadeye bağlıyor."
@@ -27,7 +27,7 @@ BBVA Research, 14 Aralık 2026 tarihli Türkiye borç görünümü raporunda han
 
 Taksitle borç ödeyen bir hane için raporun iki nedeni aynı ödemede buluşuyor. Türkiye Cumhuriyet Merkez Bankası (TCMB) verileri faizin yüksek kaldığını, kısa vadeli kredinin payının da 2026'da arttığını gösteriyor. Ancak faiz 2025'in mayıs ayında gördüğü en yüksek düzeyin epey altında, kısa vadenin payı da Aralık 2024'tekinden düşük.
 
-## Rapora göre baskının nedeni faiz ile vadenin birleşmesi
+## Rapora Göre Baskının Nedeni Faiz ile Vadenin Birleşmesi
 
 Uluslararası Ödemeler Bankası (BIS), borç servisini faiz ödemeleriyle anapara geri ödemelerinin toplamı olarak tanımlıyor ve bu toplamı gelire oranlıyor. Faiz bu toplamın bir parçasını belirliyor, vade ise anaparanın kaç aya bölündüğünü. Raporun iki nedeni de bu tanımın içinde karşılık buluyor.
 
@@ -35,7 +35,7 @@ Rapora göre vade her kredi türünde kısalmıyor; kısalma yalnız ihtiyaç kr
 
 Raporun kurduğu bağ, yayıncının kendi değerlendirmesi. Resmî seriler faizi, vadeyi ve geciken borcu ayrı ayrı ölçüyor; takipteki artışın ne kadarının faizden, ne kadarının vadeden geldiğini göstermiyor.
 
-## İhtiyaç kredisi faizi 2025'teki en yüksek düzeyinden indi, bir yıl öncesine yakın
+## İhtiyaç Kredisi Faizi 2025'teki En Yüksek Düzeyinden İndi, Bir Yıl Öncesine Yakın
 
 TCMB'nin haftalık serisinde ihtiyaç kredisi faizi 2025'in en yüksek düzeyine 9 Mayıs 2025'te biten haftada, %74,59 ile çıktı. 18 Aralık 2026'da biten haftada oran %60,06 oldu, yani zirveden bu yana 14,53 puan indi. Bu seri yeni açılan TL kredileri ölçüyor ve kredili mevduat hesabını (KMH), yani hesaptaki para bitince kullanılan eksi bakiyeyi dışarıda bırakıyor.
 
@@ -50,7 +50,7 @@ KMH eklendiğinde düşüş daha belirgin: Dört haftalık ortalama %63,94'ten %
 
 Kart ve eksi bakiye tarafında da düzey benzer. TCMB'nin Finansal İstikrar Raporu'na göre Kasım 2026'da bireysel kredi kartı faizi %54, KMH faizi %63'tü. Kart tarafındaki oranın hangi kuralla değiştiği [kredi kartı faizinin referans oranı ve dilimleri](/haber/kredi-karti-faizi-nasil-belirlenir-referans-oran-dilimler/) sayfasında yer alıyor.
 
-## Kısa vadeli kredinin payı 2026'da yeniden yükseldi
+## Kısa Vadeli Kredinin Payı 2026'da Yeniden Yükseldi
 
 Vade tarafında TCMB'nin haftalık bakiye tablosu, ihtiyaç kredilerini bir yıla kadar vadeli olanlar ve daha uzun vadeliler diye ayırıyor. Bir yıla kadar vadeli kredilerin payını Aralık 2025 sonu için %66,6, 18 Aralık 2026 için %71,5 hesapladık. Artış 4,9 puan ve raporun sözünü ettiği kısalmayla aynı yönde.
 
@@ -61,7 +61,7 @@ Bu payın içinde KMH de var ve KMH hızlı büyüyor: Haziran 2024'te ihtiyaç 
 
 Daha uzun bir pencere tabloyu yumuşatıyor. KMH dışındaki kredilerde kısa vadenin payı Aralık 2024'te %63,7'ydi, Eylül 2025'te %48,5'e kadar indi. 2026'daki yükseliş bu düşüşün bir bölümünü geri aldı; vadeler Aralık 2024'tekinden hâlâ daha uzun.
 
-## Geciken borç, kredinin kendisinden hızlı büyüdü
+## Geciken Borç, Kredinin Kendisinden Hızlı Büyüdü
 
 Raporda takipteki kredi oranı ihtiyaç kredisinde %7, bireysel kredi kartında %6 dolayında. TCMB'nin 18 Aralık 2026'daki bakiyelerinden hesapladığımız oranlar buna yakın: ihtiyaç kredisinde %6,89, kartta %6,14. TCMB'nin Finansal İstikrar Raporu da Kasım 2026 için ihtiyaç kredisinde %6,6, kartta %5,9 oranını veriyor.
 
@@ -76,7 +76,7 @@ Kartta takip oranı daha önce bugünkünden yüksek bir düzeyi de gördü. Ban
 
 Rapora göre bundan sonra, fonlarla ilgili çalkantıdan etkilenen hanelerin ve şirketlerin tasarruflarındaki erime, takipteki kredi baskısını muhtemelen artıracak.
 
-## Hane borcu GSYH'ye göre düşük, yük eşit dağılmıyor
+## Hane Borcu GSYH'ye Göre Düşük, Yük Eşit Dağılmıyor
 
 Baskı sözcüğü, hanelerin toplamda çok borçlu olduğu izlenimini verebilir. TCMB'nin Kasım 2026 raporu ise hane borçluluğunun düşük kaldığını belirtiyor ve bunu uzun vadeli, teminatlı bireysel kredilerin GSYH'ye oranındaki düşüşle açıklıyor. Aynı rapordaki tabloda hanelerin toplam yükümlülükleri Eylül 2025'te GSYH'nin %9,6'sı, Eylül 2026'da %10,1'iydi.
 
@@ -84,7 +84,7 @@ Toplamın düşük olması, yükün eşit dağıldığını göstermiyor. TCMB v
 
 GSYH'ye oran borcun toplam büyüklüğünü ölçüyor, taksitlerin hangi hanede yoğunlaştığını ayırmıyor. Bu yüzden düşük borçluluk ile artan takip oranı aynı anda görülebiliyor: ilki ülke toplamını, ikincisi ödenmeyen kredilerin payını anlatıyor.
 
-## Borç servisi oranı zirvesinin altında, ama hanelere özgü değil
+## Borç Servisi Oranı Zirvesinin Altında, Ama Hanelere Özgü Değil
 
 BIS'in Türkiye için yayımladığı borç servisi oranı, haneleri ve finans dışı şirketleri birlikte kapsadığından hanelerin payını ayırmıyor. Bu ortak oran 2026'nın ikinci çeyreğinde %27,4 oldu. Bir önceki çeyreğe göre 1,7 puan yüksek, 2024'ün ikinci çeyreğindeki %34'e göre ise düşük. Bu oran, 2023'ün ilk çeyreğindeki düzeyin 2,3 katına denk geliyor.
 
@@ -93,7 +93,7 @@ BIS'in Türkiye için yayımladığı borç servisi oranı, haneleri ve finans d
 
 BIS, ülkelerin oranlarını düzey olarak yan yana koymak yerine zaman içindeki değişimlerine bakmanın daha anlamlı olduğunu belirtiyor. Zaman içindeki değişim burada iki yönlü: Yük 2024'teki düzeyinden uzaklaştı, 2026'nın ikinci çeyreğinde yeniden arttı. Seri aralık ayındaki takip oranlarını yakalayacak kadar güncel değil.
 
-## Aralık kararı bazı ihtiyaç kredilerinde azami vadeyi uzattı
+## Aralık Kararı Bazı İhtiyaç Kredilerinde Azami Vadeyi Uzattı
 
 BDDK Kurulu, raporun yayımlanmasından üç gün sonra, 17 Aralık 2026'da ihtiyaç kredilerinin vade sınırlarını değiştirdi. Tutarı 250 bin TL'yi aşmayan kredilerde sınır 36 ay oldu, bu tutarın üzerindekilerde ise azami vade 12 aydan 24 aya çıktı.
 
@@ -110,7 +110,7 @@ Kasımdaki bir başka değişiklik kredi kartının asgari ödemesiyle ilgili: B
 
 Vade sınırı bir tavan olduğundan, kredilerin gerçekte ne kadar uzayacağını göstermiyor. Kararın etkisi, kısa vadeli kredinin payı ile takip oranlarının sonraki haftalardaki seyrinden izlenebilir; bugünkü veriler karardan yalnız bir gün sonrasına uzanıyor. Dizinin sonraki yazısı ise hane borcunun bankalar dışındaki koluna, BBVA Research'e göre tasarruf finansman şirketlerinin neden büyüdüğüne bakıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Hane borcu için raporun şu sayfalarını okuduk: s. 2, s. 7, s. 8, s. 9 ve s. 14. Rapordaki faiz ve vade değerlendirmelerini TCMB'nin Elektronik Veri Dağıtım Sistemi'ndeki (EVDS) haftalık serilerle karşılaştırdık.
 

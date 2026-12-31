@@ -1,5 +1,5 @@
 ---
-title: "Hindistan Merkez Bankası para politikası toplantısı başladı"
+title: "Hindistan Merkez Bankası Para Politikası Toplantısı Başladı"
 description: "Para Politikası Kurulu'nun üç günlük toplantısı sürerken, faiz artışının boyutu merak ediliyor. Karar 4 Aralık 2026 tarihinde açıklanacak."
 date: 2026-12-02T12:46:01.000Z
 category: "piyasalar"

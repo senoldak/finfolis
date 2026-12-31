@@ -1,5 +1,5 @@
 ---
-title: "ASML dördüncü çeyrek ve yıl sonu satış tahminlerini açıkladı"
+title: "ASML Dördüncü Çeyrek ve Yıl Sonu Satış Tahminlerini Açıkladı"
 description: "ASML, bazı müşterilerinin 2029 ve 2030 yılları için sipariş vermeye ilgi gösterdiğini belirtti. Şirket, üçüncü çeyrekte beklentileri aşan bir kâr açıkladı."
 date: 2026-10-14T05:56:11.000Z
 category: "piyasalar"

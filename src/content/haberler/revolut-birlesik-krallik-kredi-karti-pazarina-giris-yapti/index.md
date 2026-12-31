@@ -1,5 +1,5 @@
 ---
-title: "Revolut Birleşik Krallık'ta kredi kartı pazarına giriş yaptı"
+title: "Revolut Birleşik Krallık'ta Kredi Kartı Pazarına Giriş Yaptı"
 description: "Finans teknolojileri şirketi Revolut, Birleşik Krallık'ta kredi kartı hizmetini kullanıma sundu. Şirket, yıllık yüzde 24,9 faiz oranıyla beş farklı kartı pazara sürdü."
 date: 2026-12-17T01:00:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "708 milyon sterlin"
   - etiket: "Şirket değerlemesi"
     deger: "115 milyar dolar"
-tablo: {"baslik":"Abonelik ve ödül programı gelir gelişimi","sutunlar":["Dönem","Gelir (milyon sterlin)","Yıllık değişim"],"satirlar":[["2025","708","Yüzde 67"]]}
+tablo: {"baslik":"Abonelik ve Ödül Programı Gelir Gelişimi","sutunlar":["Dönem","Gelir (milyon sterlin)","Yıllık değişim"],"satirlar":[["2025","708","Yüzde 67"]]}
 why_matters: "115 milyar dolar değerindeki finans teknolojileri devinin kredi kartı pazarına girmesi, Birleşik Krallık'taki geleneksel bankalar ve dijital rakipler arasındaki rekabeti hareketlendiriyor."
 key_points:
   - "Revolut, Birleşik Krallık'ta 5 farklı kredi kartı çıkardı."

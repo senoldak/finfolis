@@ -1,5 +1,5 @@
 ---
-title: "Haftalık piyasa karnesi · 2–6 Kasım 2026"
+title: "Haftalık Piyasa Karnesi · 2–6 Kasım 2026"
 description: "Geçen hafta en çok Gümüş yükseldi (+%6,4), en çok Brent petrol geriledi (−%16,4)."
 date: 2026-11-07T03:41:00.554Z
 category: "piyasalar"

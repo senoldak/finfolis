@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda günün gelişmeleri · 18 Kasım, kapanış"
+title: "Küresel Piyasalarda Günün Gelişmeleri · 18 Kasım, Kapanış"
 description: "Küresel piyasalarda halka arzlar ve merkez bankası politikaları öne çıkıyor. Ekonomik göstergeler yakından takip ediliyor."
 date: 2026-11-19T02:32:49.000Z
 category: "piyasalar"

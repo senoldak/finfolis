@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları tankerlere yönelik yeni taktikler ile yükseldi"
+title: "Petrol Fiyatları Tankerlere Yönelik Yeni Taktikler ile Yükseldi"
 description: "Suudi Arabistan'ın devlet petrol şirketinin merkezine düzenlenen saldırı ve İran'ın yeni taktikleri sonrasında petrol fiyatları arttı. Brent ham petrol vadeli işlemleri varil başına 105,83 dolara çıktı."
 date: 2026-10-14T01:27:35.000Z
 category: "ekonomi"

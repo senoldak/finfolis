@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de konut fiyatlarında son üç yılın en büyük yıllık düşüşü kaydedildi"
+title: "İngiltere'de Konut Fiyatlarında Son Üç Yılın En Büyük Yıllık Düşüşü Kaydedildi"
 description: "İngiltere'de konut fiyatları ekim ayında son üç yılın en sert yıllık düşüşünü yaşadı. Ortalama konut fiyatı 296.285 sterlin oldu."
 date: 2026-11-06T11:02:34.000Z
 category: "ekonomi"

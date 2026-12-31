@@ -1,5 +1,5 @@
 ---
-title: "Banka hisselerinde rekor düşüş serisi"
+title: "Banka Hisselerinde Rekor Düşüş Serisi"
 description: "Bankacılık sektörü hisseleri, verim eğrisindeki değişim ve siber güvenlik risklerinin etkisiyle 12 gün üst üste değer kaybetti. Sektör, zirve noktasından yüzde 20 ve üzeri düşüşü ifade eden ayı piyasasıyla karşı karşıya."
 date: 2026-12-16T17:37:36.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Yılın son haftaları"
   olay: "2 yıllık ve 10 yıllık tahvil getirileri arasındaki farkın 0,103 yüzde puanlık destek seviyesini test etmesi bekleniyor."
-grafik: {"baslik":"Banka hisselerinde kesintisiz düşüş süresi","simge":"banka","birimEtiket":"gün","birim":1,"satirlar":[{"etiket":"KBE","metin":"12","deger":12},{"etiket":"KRE","metin":"12","deger":12}]}
+grafik: {"baslik":"Banka Hisselerinde Kesintisiz Düşüş Süresi","simge":"banka","birimEtiket":"gün","birim":1,"satirlar":[{"etiket":"KBE","metin":"12","deger":12},{"etiket":"KRE","metin":"12","deger":12}]}
 why_matters: "Banka hisseleri ekonomiye duyarlı varlıklar olduğu için, sektördeki zayıflık genel piyasa sağlığı ve ekonomik görünüm açısından yakından izlenen bir göstergedir."
 key_points:
   - "KBE ve KRE hisseleri 12 gün üst üste değer kaybetti."

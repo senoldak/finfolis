@@ -1,5 +1,5 @@
 ---
-title: "Fed'in faiz kararı piyasalarda ve uzmanlar arasında tartışılıyor"
+title: "Fed'in Faiz Kararı Piyasalarda ve Uzmanlar Arasında Tartışılıyor"
 description: "ABD Merkez Bankası (Fed), temel faiz oranını yüzde 4 ile yüzde 4,25 aralığına yükseltti. Kararın ardından piyasalarda düşüş görüldü; uzmanlar ve iş dünyası temsilcileri arasında farklı görüşler dile getiriliyor."
 date: 2026-12-11T12:06:19.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Fed'in faiz oranlarını daha da artırması bekleniyor."
-tablo: {"baslik":"Piyasalardaki haftalık değişim","sutunlar":["Endeks","Değişim"],"satirlar":[["S&P 500","yüzde 4"],["Nasdaq","yüzde 3"]]}
+tablo: {"baslik":"Piyasalardaki Haftalık Değişim","sutunlar":["Endeks","Değişim"],"satirlar":[["S&P 500","yüzde 4"],["Nasdaq","yüzde 3"]]}
 why_matters: "Fed'in faiz kararları, sermaye maliyetlerini etkileyerek şirket yatırımlarını ve genel ekonomik büyüme hızını doğrudan şekillendirdiği için piyasalar tarafından yakından takip ediliyor."
 key_points:
   - "Fed, faiz oranını yüzde 4 ile yüzde 4,25 aralığına yükseltti."

@@ -1,5 +1,5 @@
 ---
-title: "Küresel bankaların Güneydoğu Asya veri merkezleri denetimi"
+title: "Küresel Bankaların Güneydoğu Asya Veri Merkezleri Denetimi"
 description: "Citigroup ve Standard Chartered, Amerika Birleşik Devletleri çip kısıtlamaları kapsamında Güneydoğu Asya'daki veri merkezlerinin denetimini artırdı. Amerika Birleşik Devletleri Sanayi ve Güvenlik Bürosu tarafından geçici bir nihai kural yayımlandı."
 date: 2026-11-25T13:06:56.000Z
 category: "ekonomi"

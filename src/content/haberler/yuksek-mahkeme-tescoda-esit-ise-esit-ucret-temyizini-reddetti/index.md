@@ -1,5 +1,5 @@
 ---
-title: "Yüksek mahkeme tescoda eşit işe eşit ücret temyizini reddetti"
+title: "Yüksek Mahkeme Tescoda Eşit İşe Eşit Ücret Temyizini Reddetti"
 description: "Yüksek mahkeme, Tesco'nun 16.000'den fazla mağaza çalışanını kapsayan eşit işe eşit ücret davasında temyiz başvurusunu reddetti. Dava süreci, İş Mahkemelerinin belirlediği yöntemle devam edecek."
 date: 2026-10-23T16:51:45.000Z
 category: "piyasalar"

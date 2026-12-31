@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Irak açıklarındaki tanker saldırılarıyla yükselişe geçti"
+title: "Petrol Fiyatları Irak Açıklarındaki Tanker Saldırılarıyla Yükselişe Geçti"
 description: "Brent petrolün varil fiyatı 16 Aralık 2026 tarihinde yüzde 4,18 artışla 86,65 dolara çıktı. Fiyatlardaki yükselişte Irak açıklarında tankerlere yönelik düzenlenen insansız hava aracı saldırıları ve ABD stoklarındaki düşüş etkili oldu."
 date: 2026-12-16T20:00:00.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 3,60"
   - etiket: "ABD ham petrol stok değişimi"
     deger: "-1,43 milyon varil"
-tablo: {"baslik":"Petrol fiyatlarındaki günlük değişim","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent","86,65","+4,18"],["WTI","78,82","+3,60"]]}
-grafik: {"baslik":"Petrol fiyatlarındaki günlük değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Brent Petrol","metin":"4,18","deger":4.18},{"etiket":"WTI Petrol","metin":"3,60","deger":3.6}]}
+tablo: {"baslik":"Petrol Fiyatlarındaki Günlük Değişim","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent","86,65","+4,18"],["WTI","78,82","+3,60"]]}
+grafik: {"baslik":"Petrol Fiyatlarındaki Günlük Değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Brent Petrol","metin":"4,18","deger":4.18},{"etiket":"WTI Petrol","metin":"3,60","deger":3.6}]}
 why_matters: "Bölgedeki jeopolitik gelişmeler ve arz verileri, küresel enerji piyasalarında fiyat hareketliliğine yol açıyor."
 key_points:
   - "Brent petrol yüzde 4,18 artışla 86,65 dolara yükseldi."

@@ -32,7 +32,7 @@ const yolGruplar = [
 const yolNoktalar = yol.seri.filter((s: any) => s.gercek != null).map((s: any) => [ayT(s.ay), s.gercek, s.beklenti]);
 const ppkAylik = (1 + yol.pka.ay12 / 100) ** (1 / 12) * 100 - 100;
 
-const baslik = 'Yıllık enflasyon yolu hesap makinesi';
+const baslik = 'Yıllık Enflasyon Yolu Hesap Makinesi';
 const description = `Aylık enflasyon varsayımına göre yıllık enflasyonun önümüzdeki 12 aydaki yolu, baz etkisiyle. Son veri ${ayYaz(yol.sonAy)}: yıllık ${yuzdeYaz(yol.sonYillik, 2)}. PKA beklentisi ve geçmiş hatasıyla.`;
 const yolu = [
   { ad: 'Anasayfa', href: '/' },
@@ -90,7 +90,7 @@ const jsonLd = sayfaSemasi({ yol: yolu, ad: baslik, aciklama: description, sayfa
     </section>
 
     <section class="bolum tahmin-model">
-      <h2 class="bolum-baslik">PKA beklentisi ve geçmiş hatası</h2>
+      <h2 class="bolum-baslik">PKA Beklentisi ve Geçmiş Hatası</h2>
       <p>
         PKA katılımcılarının {ayYaz(yol.pkaAralik.ay)} itibarıyla 12 ay sonrası için yıllık enflasyon beklentisi{' '}
         {yuzdeYaz(yol.pkaAralik.beklenti, 2)}. Geçmiş hatalara göre %80 aralık {yuzdeYaz(yol.pkaAralik.a80[0], 1)} –{' '}
@@ -107,7 +107,7 @@ const jsonLd = sayfaSemasi({ yol: yolu, ad: baslik, aciklama: description, sayfa
         {oran(yol.pkaKarne.kapsama80)}, %95 aralığın içinde {oran(yol.pkaKarne.kapsama95)} oranında kaldı.
       </p>
       <ZamanGrafik
-        baslik="PKA beklentisi ve gerçekleşen enflasyon"
+        baslik="PKA Beklentisi ve Gerçekleşen Enflasyon"
         ipucu="Yüzde · Her ayda, 12 ay önce anketin o ay için beklediği yıllık TÜFE ile gerçekleşen yıllık TÜFE"
         kaynak="Kaynak: TCMB Piyasa Katılımcıları Anketi (EVDS), TÜİK verisi."
         siklik="ay"

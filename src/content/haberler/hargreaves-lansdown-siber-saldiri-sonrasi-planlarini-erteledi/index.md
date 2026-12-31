@@ -1,5 +1,5 @@
 ---
-title: "Hargreaves Lansdown siber saldırı sonrası planlarını erteledi"
+title: "Hargreaves Lansdown Siber Saldırı Sonrası Planlarını Erteledi"
 description: "İngiltere'nin en büyük yatırım platformu, siber saldırının ardından en zengin müşterilerine yönelik hizmet planını erteledi. Şirket, saldırının etkileriyle ilgilenmek amacıyla araştırma faaliyetlerine ara verdi."
 date: 2026-12-15T11:10:16.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Goldman Sachs petrol fiyatlarında yukarı yönlü risk görüyor"
+title: "Goldman Sachs Petrol Fiyatlarında Yukarı Yönlü Risk Görüyor"
 description: "Brent petrolün Ekim ayından bu yana 30 dolar değer kaybetmesinin ardından Goldman Sachs, fiyatların adil değerin altında kaldığını belirtti. Kurum, piyasanın İran savaşının çözümüne dair beklentilerinin aşırı iyimser olabileceğine dikkat çekiyor."
 date: 2026-12-21T10:45:00.000Z
 category: "piyasalar"

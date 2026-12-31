@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arzı öncesi değerleme süreci ve yatırımcıların dikkat etmesi gerekenler"
+title: "Anthropic Halka Arzı Öncesi Değerleme Süreci ve Yatırımcıların Dikkat Etmesi Gerekenler"
 description: "Yapay zeka şirketi Anthropic'in halka arz sürecinde kasım ayı ortalarında hisse satışına başlaması beklenirken, uzmanlar değerleme metriklerindeki belirsizliklere dikkat çekiyor. Şirketin ilk altı ayda elde ettiği 16,3 milyar dolar gelire karşılık 80 milyar doları aşan net zararı bulunuyor."
 date: 2026-10-24T05:03:17.000Z
 category: "piyasalar"

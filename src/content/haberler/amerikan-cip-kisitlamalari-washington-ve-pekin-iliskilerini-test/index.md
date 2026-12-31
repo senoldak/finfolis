@@ -1,5 +1,5 @@
 ---
-title: "Amerikan çip kısıtlamaları Washington ve Pekin ilişkilerini test ediyor"
+title: "Amerikan Çip Kısıtlamaları Washington ve Pekin İlişkilerini Test Ediyor"
 description: "Çin'e yönelik çip ihracat kısıtlamalarını genişleten tasarı 1 Ocak 2026'da yürürlüğe giriyor. ABD Başkanı Donald Trump tasarıyı imzalamayı reddetti."
 date: 2026-12-29T04:42:42.000Z
 category: "piyasalar"

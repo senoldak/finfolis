@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka veri merkezi kiracıları günlük 5 milyon dolardan fazla gecikme cezası talep ediyor"
+title: "Yapay Zeka Veri Merkezi Kiracıları Günlük 5 Milyon Dolardan Fazla Gecikme Cezası Talep Ediyor"
 description: "Yapay zeka veri merkezi kiracıları, elektrik veya tesislerin zamanında teslim edilmemesi durumunda günlük 5 milyon dolardan fazla ceza talep etmeye başladı. Yıl başında bu rakam günlük yaklaşık 1 milyon dolar seviyesindeydi."
 date: 2026-10-25T15:47:23.000Z
 category: "borsa"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "2028"
   olay: "Project Jupiter kampüsünün planlanan açılış tarihi"
-grafik: {"baslik":"Gecikme cezalarının günlük maliyeti","simge":"lira","birimEtiket":"milyon dolar","birim":0.25,"satirlar":[{"etiket":"Yıl Başı","metin":"1","deger":1},{"etiket":"Ekim 2026","metin":"5","deger":5}]}
+grafik: {"baslik":"Gecikme Cezalarının Günlük Maliyeti","simge":"lira","birimEtiket":"milyon dolar","birim":0.25,"satirlar":[{"etiket":"Yıl Başı","metin":"1","deger":1},{"etiket":"Ekim 2026","metin":"5","deger":5}]}
 why_matters: "Yapay zeka veri merkezlerinin inşasında yaşanan enerji ve ekipman darboğazları, sözleşme şartlarını ve maliyetleri kökten değiştirerek geliştiriciler üzerindeki finansal riskleri artırıyor."
 key_points:
   - "Günlük gecikme cezası 1 milyon dolardan 5 milyon doların üzerine çıktı."

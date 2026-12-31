@@ -1,5 +1,5 @@
 ---
-title: "İrlanda enflasyonu enerji fiyatlarıyla yüzde 4 seviyesine ulaştı"
+title: "İrlanda Enflasyonu Enerji Fiyatlarıyla Yüzde 4 Seviyesine Ulaştı"
 description: "İrlanda'da enflasyon ekim ayında yüzde 4 oranına yükseldi. Artışın temel nedeni yükselen enerji fiyatları oldu."
 date: 2026-11-03T12:03:04.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Ekim 2026"
   olay: "Eurostat euro bölgesi geneli enflasyon tahminlerini yayımlayacak"
-grafik: {"baslik":"İrlanda enflasyon ve enerji fiyatı değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Yıllık enflasyon","metin":"4","deger":4},{"etiket":"Önceki ay yıllık enflasyon","metin":"3,8","deger":3.8},{"etiket":"Aylık enerji fiyatı artışı","metin":"4,5","deger":4.5},{"etiket":"Yıllık enerji fiyatı artışı","metin":"18","deger":18}]}
+grafik: {"baslik":"İrlanda Enflasyon ve Enerji Fiyatı Değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Yıllık enflasyon","metin":"4","deger":4},{"etiket":"Önceki ay yıllık enflasyon","metin":"3,8","deger":3.8},{"etiket":"Aylık enerji fiyatı artışı","metin":"4,5","deger":4.5},{"etiket":"Yıllık enerji fiyatı artışı","metin":"18","deger":18}]}
 why_matters: "Artan enerji maliyetleri ve enflasyon oranları, hanehalklarının kış aylarında ısınma ve yaşam masraflarını artırırken merkez bankalarının faiz kararlarını doğrudan etkiliyor."
 key_points:
   - "İrlanda enflasyonu ekim ayında yüzde 4 oldu"

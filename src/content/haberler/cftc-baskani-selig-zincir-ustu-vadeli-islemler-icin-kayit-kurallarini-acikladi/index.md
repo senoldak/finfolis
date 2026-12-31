@@ -1,5 +1,5 @@
 ---
-title: "CFTC başkanı Selig zincir üstü vadeli işlemler için kayıt kurallarını açıkladı"
+title: "CFTC Başkanı Selig Zincir Üstü Vadeli İşlemler İçin Kayıt Kurallarını Açıkladı"
 description: "ABD'de perakende yatırımcılara zincir üstü sürekli vadeli işlem sunan platformların borsa olarak kayıt yaptırması veya kayıtlı bir kurumla ortaklık kurması gerekiyor. CFTC Başkanı Michael Selig, blokzinciri üzerinde faaliyet göstermenin yasal yükümlülükleri değiştirmediğini belirtti."
 date: 2026-11-19T15:24:06.000Z
 category: "kripto"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.+wcnIIkB3RGgZxpM.8PL7pkT608BfhFwO8MJFGHJzGymRa1+JpRSV3cPuI9Bpy/7bT8GqtMpTmzjCFSIeX0wUVU3HnFUOXrlCk+xjgq5tpfTf2IHKrLZMmegrULdLzYS//JX3e83iukRa8NYAt3HZIc3SFql8XzTG7IxzHEGt3LmVjxfX3SsfV5Bceo4="
-tablo: {"baslik":"Backpack lisans onay tarihleri","sutunlar":["Lisans Türü","Onay Tarihi"],"satirlar":[["DCO (Türev Takas Kuruluşu)","13 Kasım 2026"],["DCM (Atanmış Sözleşme Piyasası)","16 Kasım 2026"]]}
+tablo: {"baslik":"Backpack Lisans Onay Tarihleri","sutunlar":["Lisans Türü","Onay Tarihi"],"satirlar":[["DCO (Türev Takas Kuruluşu)","13 Kasım 2026"],["DCM (Atanmış Sözleşme Piyasası)","16 Kasım 2026"]]}
 why_matters: "Bu gelişme, kripto türev piyasalarının ABD düzenlemelerine uyum sağlaması ve yatırımcı güvenliğinin artırılması açısından önemli bir adım olarak değerlendiriliyor. Geleneksel finansal standartların blokzinciri tabanlı platformlara uygulanması, sektörün yasal çerçeveye entegrasyonunu hızlandırıyor."
 cover: kapak.png
 coverAlt: "Küresel · CFTC başkanı Selig zincir üstü vadeli işlemler için kayıt kurallarını açıkladı"

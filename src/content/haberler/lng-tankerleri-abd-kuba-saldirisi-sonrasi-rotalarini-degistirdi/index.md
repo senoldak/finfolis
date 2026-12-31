@@ -1,5 +1,5 @@
 ---
-title: "LNG tankerleri ABD'nin Küba saldırısı sonrası rotalarını değiştirdi"
+title: "LNG Tankerleri ABD'nin Küba Saldırısı Sonrası Rotalarını Değiştirdi"
 description: "ABD'nin güvenlik gerekçesiyle Küba'ya düzenlediği saldırının ardından, Florida Boğazı'na doğru ilerleyen iki sıvılaştırılmış doğal gaz (LNG) tankeri rotasını değiştirdi. Bu gelişme, ABD'nin LNG ihracatının büyük bölümünün geçtiği bölgedeki deniz trafiğinin güvenliğine dair soru işaretlerini beraberinde getirdi."
 date: 2026-12-30T08:15:00.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "AB'nin Rusya'dan LNG ithalatı yasağının tam yürürlüğe girmesi"
-tablo: {"baslik":"Geçen hafta LNG tankeri geçiş sayıları","sutunlar":["Güzergah","Tanker Sayısı"],"satirlar":[["Florida Boğazı","71"],["Yucatan Kanalı","10"]]}
-grafik: {"baslik":"Haftalık LNG tankeri geçişleri","simge":"sepet","birimEtiket":"adet","birim":5,"satirlar":[{"etiket":"Florida Boğazı","metin":"71","deger":71},{"etiket":"Yucatan Kanalı","metin":"10","deger":10}]}
+tablo: {"baslik":"Geçen Hafta LNG Tankeri Geçiş Sayıları","sutunlar":["Güzergah","Tanker Sayısı"],"satirlar":[["Florida Boğazı","71"],["Yucatan Kanalı","10"]]}
+grafik: {"baslik":"Haftalık LNG Tankeri Geçişleri","simge":"sepet","birimEtiket":"adet","birim":5,"satirlar":[{"etiket":"Florida Boğazı","metin":"71","deger":71},{"etiket":"Yucatan Kanalı","metin":"10","deger":10}]}
 why_matters: "ABD'nin LNG ihracat rotalarındaki güvenlik endişeleri, Avrupa'nın enerji arz güvenliğini etkiliyor. Rusya'ya yönelik ithalat yasağının başlayacağı dönemde, sevkiyat sürelerinin uzaması ve maliyetlerin artması riski piyasalar tarafından izleniyor."
 key_points:
   - "ABD'nin LNG ihracatının yüzde 94'ü Küba yakınlarından geçiyor."

@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası faiz oranlarını yüzde 4 seviyesine yükseltti"
+title: "İngiltere Merkez Bankası Faiz Oranlarını Yüzde 4 Seviyesine Yükseltti"
 description: "İngiltere Merkez Bankası, üç yılı aşkın süredir ilk kez faiz oranlarını artırarak yüzde 3,75'ten yüzde 4 seviyesine çıkardı. Bu değişiklik, borçlanma maliyetleri, tasarruf getirileri ve istihdam piyasası üzerinde farklı etkiler yaratıyor."
 date: 2026-11-05T13:08:30.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 87"
   - etiket: "Değişken faizli kredi sahibi"
     deger: "500.000"
-tablo: {"baslik":"Mortgage kredi türlerine göre kullanıcı sayıları","sutunlar":["Kredi Türü","Kullanıcı Sayısı"],"satirlar":[["Değişken faizli (takip eden)","500.000"],["Standart değişken faizli","500.000"]]}
+tablo: {"baslik":"Mortgage Kredi Türlerine Göre Kullanıcı Sayıları","sutunlar":["Kredi Türü","Kullanıcı Sayısı"],"satirlar":[["Değişken faizli (takip eden)","500.000"],["Standart değişken faizli","500.000"]]}
 why_matters: "Faiz artışları, hem işletmelerin yatırım ve istihdam kararlarını hem de hanehalkının borçlanma maliyetleri ile tasarruf getirilerini doğrudan etkileyerek genel ekonomik aktiviteyi şekillendiriyor."
 key_points:
   - "İngiltere Merkez Bankası faiz oranlarını yüzde 3,75'ten yüzde 4 seviyesine yükseltti."

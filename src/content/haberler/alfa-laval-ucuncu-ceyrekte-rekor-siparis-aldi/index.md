@@ -1,5 +1,5 @@
 ---
-title: "Alfa Laval üçüncü çeyrekte rekor sipariş aldı"
+title: "Alfa Laval Üçüncü Çeyrekte Rekor Sipariş Aldı"
 description: "Alfa Laval, veri merkezi ve gemi inşası talebinin etkisiyle üçüncü çeyrekte rekor sipariş aldığını duyurdu. Şirketin sipariş alımı yüzde 36 artarak 23,23 milyar SEK seviyesine ulaştı."
 date: 2026-10-27T18:00:53.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "TSMC Arizona tesisinde beşinci aşama için temel attı"
+title: "TSMC Arizona Tesisinde Beşinci Aşama İçin Temel Attı"
 description: "Tayvan merkezli çip üreticisi TSMC, Phoenix'teki 265 milyar dolarlık üretim kampüsünün beşinci aşaması için 4 Aralık 2026 tarihinde temel attı. Törene Apple, AMD, Broadcom ve Qualcomm gibi teknoloji devlerinin üst yöneticileri katıldı."
 date: 2026-12-04T19:08:29.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Bakır fiyatları eylül ayından bu yana ilk haftalık kazancına hazırlanıyor"
+title: "Bakır Fiyatları Eylül Ayından Bu Yana İlk Haftalık Kazancına Hazırlanıyor"
 description: "Londra Metal Borsası'nda işlem gören bakır fiyatları, piyasalardaki risk iştahının artmasıyla yüzde 6,5 yükseldi. Bu artışla birlikte bakır, ekim başından bu yana ilk kez haftalık kazanca yöneldi."
 date: 2026-11-27T15:30:00.000Z
 category: "piyasalar"

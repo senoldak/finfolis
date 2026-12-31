@@ -1,5 +1,5 @@
 ---
-title: "S&P 500 endeksinde yapay zekâ kaynaklı satışlarla düzeltme dönemi"
+title: "S&P 500 Endeksinde Yapay Zekâ Kaynaklı Satışlarla Düzeltme Dönemi"
 description: "S&P 500 endeksi, 20 Kasım 2026'da yüzde 3,7 değer kaybederek Ekim ayındaki zirvesinden yüzde 10'dan fazla geriledi. Bu düşüş, endeksi teknik olarak düzeltme bölgesine soktu."
 date: 2026-12-01T02:02:54.000Z
 category: "borsa"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 5,28"
   - etiket: "S&P 500 kapanış"
     deger: "6.910,39"
-grafik: {"baslik":"Teknoloji endekslerinde günlük düşüş (20 Kasım 2026)","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Nasdaq Composite","metin":"5,28","deger":5.28},{"etiket":"S&P 500","metin":"3,7","deger":3.7}]}
+grafik: {"baslik":"Teknoloji Endekslerinde Günlük Düşüş (20 Kasım 2026)","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Nasdaq Composite","metin":"5,28","deger":5.28},{"etiket":"S&P 500","metin":"3,7","deger":3.7}]}
 why_matters: "Piyasanın büyük kısmının tek bir temaya (yapay zekâ) odaklanması, bu alandaki beklentilerin değişmesinin genel piyasa değerlemeleri üzerinde ciddi bir baskı oluşturduğunu gösteriyor."
 key_points:
   - "S&P 500 endeksi 20 Kasım 2026'da yüzde 3,7 değer kaybetti."

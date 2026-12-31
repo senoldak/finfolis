@@ -1,5 +1,5 @@
 ---
-title: "Drax yıllık kar beklentisini yükseltti"
+title: "Drax Yıllık Kar Beklentisini Yükseltti"
 description: "Elektrik üretim şirketi Drax, güçlü performansın ardından tam yıl sonuçlarının piyasa beklentilerinin belirgin şekilde üzerinde gerçekleşeceğini öngörerek yıllık hedeflerini yukarı yönlü revize etti. Enerji talebinin 2040 yılına kadar iki katına çıkması bekleniyor."
 date: 2026-11-23T09:08:28.000Z
 category: "ekonomi"

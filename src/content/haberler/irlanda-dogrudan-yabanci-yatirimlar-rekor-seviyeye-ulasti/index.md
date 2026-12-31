@@ -1,5 +1,5 @@
 ---
-title: "İrlanda'da doğrudan yabancı yatırımlar rekor seviyeye ulaştı"
+title: "İrlanda'da Doğrudan Yabancı Yatırımlar Rekor Seviyeye Ulaştı"
 description: "İrlanda'da doğrudan yabancı yatırımlar, yapay zekâ alanındaki gelişmelerin etkisiyle 2026 yılında rekor düzeye ulaştı. Yatırım Geliştirme Ajansı (IDA) yıl genelinde 335 yatırımı desteklediğini açıkladı."
 date: 2026-12-17T10:17:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Kamu ve sivil hizmet çalışanları için maaş artışlarının ve geriye dönük ödemelerin başlaması."
-tablo: {"baslik":"Önemli yatırım projeleri","sutunlar":["Şirket","Yatırım Tutarı"],"satirlar":[["Intel","5 milyar euro"],["Novo Nordisk","432 milyon euro"],["OpenText","105 milyon euro"]]}
+tablo: {"baslik":"Önemli Yatırım Projeleri","sutunlar":["Şirket","Yatırım Tutarı"],"satirlar":[["Intel","5 milyar euro"],["Novo Nordisk","432 milyon euro"],["OpenText","105 milyon euro"]]}
 why_matters: "Bu veriler, İrlanda'nın küresel teknoloji ve yapay zekâ yatırımları için bir merkez olma konumunu ve çok uluslu şirketlerin ülkeye olan ilgisini ortaya koyuyor."
 key_points:
   - "IDA 2026 yılında 335 yatırımı destekledi."

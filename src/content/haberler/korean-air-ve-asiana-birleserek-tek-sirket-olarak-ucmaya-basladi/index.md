@@ -1,5 +1,5 @@
 ---
-title: "Korean Air ve Asiana birleşerek tek şirket olarak uçmaya başladı"
+title: "Korean Air ve Asiana Birleşerek Tek Şirket Olarak Uçmaya Başladı"
 description: "İki hava yolu şirketinin birleşmesiyle yaklaşık 230 uçaklık bir filo oluşturuldu. Süreç, 17 Aralık 2026 tarihinde hayata geçirildi."
 date: 2026-12-17T04:20:00.000Z
 category: "ekonomi"

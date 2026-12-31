@@ -1,5 +1,5 @@
 ---
-title: "BAE Merkez Bankası baz faiz oranını yüzde 4,15 seviyesine yükseltti"
+title: "BAE Merkez Bankası Baz Faiz Oranını Yüzde 4,15 Seviyesine Yükseltti"
 description: "BAE Merkez Bankası, ABD Merkez Bankası'nın kararıyla uyumlu olarak baz faiz oranını 0,25 puan artışla yüzde 4,15'e çıkardı. 10 Aralık 2026 tarihinde yürürlüğe giren bu artış, değişken faizli kredi kullananları ve tasarruf sahiplerini etkiliyor."
 date: 2026-12-24T03:00:00.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "0,25 puan"
   - etiket: "Yürürlük tarihi"
     deger: "10 Aralık 2026"
-tablo: {"baslik":"Abu Dabi emlak piyasasında ipotekli işlemler (2026 ilk 9 ay)","sutunlar":["Kategori","Tutar (Milyar Dh)"],"satirlar":[["Toplam İşlem Hacmi","171,26"],["İpotekli İşlemler","45,92"]]}
+tablo: {"baslik":"Abu Dabi Emlak Piyasasında İpotekli İşlemler (2026 İlk 9 Ay)","sutunlar":["Kategori","Tutar (Milyar Dh)"],"satirlar":[["Toplam İşlem Hacmi","171,26"],["İpotekli İşlemler","45,92"]]}
 why_matters: "BAE Merkez Bankası'nın faiz kararı, değişken faizli kredi kullanan hanelerin aylık taksitlerini artırırken, işletmelerin borçlanma ve yatırım maliyetlerini doğrudan yükseltiyor. Aynı zamanda dolar çıpasına bağlı faiz adımları, ülkedeki tasarruf oranları ile petrol dışı ekonomik büyüme dinamiklerini de yakından şekillendiriyor ve etkiliyor."
 cover: kapak.png
 coverAlt: "Baz faiz oranı %4,15"

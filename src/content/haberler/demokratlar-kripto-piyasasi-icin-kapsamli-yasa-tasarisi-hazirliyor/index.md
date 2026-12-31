@@ -1,5 +1,5 @@
 ---
-title: "Demokratlar kripto piyasası için kapsamlı yasa tasarısı hazırlıyor"
+title: "Demokratlar Kripto Piyasası İçin Kapsamlı Yasa Tasarısı Hazırlıyor"
 description: "ABD ara seçimlerinin ardından Temsilciler Meclisi'ndeki Demokratların, SEC'in kripto piyasaları üzerindeki denetim yetkisini artıracak geniş kapsamlı bir yasa tasarısı üzerinde çalıştığı bildirildi. Tasarı, mevcut Kripto Yatırımcı Tüketici Hakları Bildirgesi'ni daha geniş bir piyasa yapısı düzenlemesine dönüştürmeyi hedefliyor."
 date: 2026-11-05T16:37:20.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Hürmüz savaşı Süveyş'in doğusundaki gemi yakıtı piyasalarını dönüştürdü"
+title: "Hürmüz Savaşı Süveyş'in Doğusundaki Gemi Yakıtı Piyasalarını Dönüştürdü"
 description: "Aralık ayında Süveyş'in doğusundaki üç ana merkezde VLSFO fiyatları ocak ayına göre yüzde 67 ila yüzde 79 daha yüksek seyretti. Bu değişim, Süveyş'in doğusundaki gemi yakıtı piyasalarını 2026 yılında yeniden şekillendirdi."
 date: 2026-12-22T22:00:51.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "ING Bank küresel arz fazlası beklerken Brent petrolün ortalama 77 dolar olacağını öngörüyor."
-tablo: {"baslik":"Limanların VLSFO fiyat karşılaştırması","sutunlar":["Liman","Ocak Fiyatı","Mart Fiyatı"],"satirlar":[["Singapore","448 dolar","923 dolar"],["Fujairah","441 dolar","978 dolar"]]}
+tablo: {"baslik":"Limanların VLSFO Fiyat Karşılaştırması","sutunlar":["Liman","Ocak Fiyatı","Mart Fiyatı"],"satirlar":[["Singapore","448 dolar","923 dolar"],["Fujairah","441 dolar","978 dolar"]]}
 why_matters: "Hürmüz savaşı sonucunda Süveyşin doğusundaki gemi yakıtı piyasalarında yaşanan arz sıkıntıları ve fiyat dalgalanmaları, küresel deniz ticaretini ve yakıt maliyetlerini doğrudan etkiledi."
 key_points:
   - "Süveyşin doğusundaki üç ana merkezde VLSFO fiyatları aralık ayında ocak ayına göre yüzde 67 ila yüzde 79 daha yüksek gerçekleşti."

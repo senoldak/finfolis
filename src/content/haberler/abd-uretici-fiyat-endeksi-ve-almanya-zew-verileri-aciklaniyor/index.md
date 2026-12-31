@@ -1,5 +1,5 @@
 ---
-title: "ABD Üretici Fiyat Endeksi ve Almanya ZEW verileri açıklanıyor"
+title: "ABD Üretici Fiyat Endeksi ve Almanya ZEW Verileri Açıklanıyor"
 description: "Piyasalar ABD'den gelecek Üretici Fiyat Endeksi (ÜFE) verisine ve Almanya'nın ZEW ekonomik görünüm raporuna odaklandı. ÜFE'nin yıllık bazda yüzde 5,9 gerçekleşmesi bekleniyor."
 date: 2026-12-15T07:24:24.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "BoE ve ECB'nin faiz toplantıları gerçekleştirilecek."
-tablo: {"baslik":"Ekonomik gösterge beklentileri","sutunlar":["Gösterge","Önceki","Beklenti"],"satirlar":[["ABD ÜFE (Yıllık)","6,5","5,9"],["Almanya ZEW","35,6","30,8"]]}
+tablo: {"baslik":"Ekonomik Gösterge Beklentileri","sutunlar":["Gösterge","Önceki","Beklenti"],"satirlar":[["ABD ÜFE (Yıllık)","6,5","5,9"],["Almanya ZEW","35,6","30,8"]]}
 why_matters: "Açıklanan enflasyon verileri ve merkez bankası faiz beklentileri, küresel piyasalardaki borçlanma maliyetlerini ve yatırımcıların risk iştahını doğrudan etkilediği için önem taşıyor."
 key_points:
   - "ABD'de yıllık ÜFE beklentisi yüzde 5,9 seviyesinde."

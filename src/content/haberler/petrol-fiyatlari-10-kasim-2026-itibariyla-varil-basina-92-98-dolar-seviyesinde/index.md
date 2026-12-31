@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları 10 Kasım 2026 itibarıyla varil başına 92,98 dolar seviyesinde"
+title: "Petrol Fiyatları 10 Kasım 2026 İtibarıyla Varil Başına 92,98 Dolar Seviyesinde"
 description: "Brent türü ham petrol, 10 Kasım 2026 tarihinde 7:15 itibarıyla varil başına 92,98 dolardan işlem gördü. Bu rakam dünkü seviyenin 4,67 dolar altında yer alıyor."
 date: 2026-11-10T12:30:00.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.EtOqjOqjpbCJE7jI.i6HsSUSpmcCszIomPyy+AcZaZcDm2tUctmLyxeCfBth2xQnoVeApwftL3NHQzTMqRMiwG94s2ZLPU2wAbr28Ms1LOYCo/LPx3yOrtShZv9WMAypeczZFmU6AKaQWcyw="
-tablo: {"baslik":"Petrol fiyatları karşılaştırması","sutunlar":["Dönem","Fiyat","Değişim"],"satirlar":[["Dün","97,65 dolar","yüzde -4,78"],["1 ay önce","107,28 dolar","yüzde -13,32"],["1 yıl önce","64,34 dolar","yüzde +44,51"]]}
+tablo: {"baslik":"Petrol Fiyatları Karşılaştırması","sutunlar":["Dönem","Fiyat","Değişim"],"satirlar":[["Dün","97,65 dolar","yüzde -4,78"],["1 ay önce","107,28 dolar","yüzde -13,32"],["1 yıl önce","64,34 dolar","yüzde +44,51"]]}
 why_matters: "Ham petrol fiyatları, akaryakıt pompa fiyatlarından sanayi maliyetlerine kadar geniş bir alanı etkileyerek küresel ekonominin geneline yansır."
 cover: kapak.png
 coverAlt: "Brent petrol son altı ay günlük kapanış grafiği: altı ayda −%12,2, son kapanış $92,76"

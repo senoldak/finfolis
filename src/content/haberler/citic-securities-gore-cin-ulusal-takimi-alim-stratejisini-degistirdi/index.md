@@ -1,5 +1,5 @@
 ---
-title: "Citic Securities'e göre Çin ulusal takımı alım stratejisini değiştirdi"
+title: "Citic Securities'e Göre Çin Ulusal Takımı Alım Stratejisini Değiştirdi"
 description: "Citic Securities analistlerine göre Çin ulusal takımı, pay piyasasını destekleme yönteminde değişikliğe giderek daha küçük ve sık alımlar yapmaya başladı. Bu yaklaşım değişikliği, Devlet Konseyinin 27 Kasım 2026 tarihinde yaptığı açıklamanın ardından görüldü."
 date: 2026-12-19T21:35:05.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Borsa İstanbul'da haftanın hisseleri · 9–13 Kasım 2026"
+title: "Borsa İstanbul'da Haftanın Hisseleri · 9–13 Kasım 2026"
 description: "Geçen hafta BIST'in büyük şirketlerinden 16 kalemden 15 tanesi yükseldi; en çok Pegasus (PGSUS) (+%9,7) kazandırdı, en çok Sabancı Holding (SAHOL) (−%2,4) kaybettirdi."
 date: 2026-11-15T05:41:12.095Z
 category: "borsa"

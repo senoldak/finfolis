@@ -1,5 +1,5 @@
 ---
-title: "Cevdet Yılmaz 2027 hedeflerini yineledi"
+title: "Cevdet Yılmaz 2027 Hedeflerini Yineledi"
 description: "Türkiye'nin 2027 yılı için yüzde 4,2 ekonomik büyüme ve yüzde 21 yıl sonu enflasyon hedefleri korundu. Bütçe görüşmeleri 7 Aralık 2026 tarihinde Meclis'te başladı."
 date: 2026-12-07T10:10:05.000Z
 category: "ekonomi"

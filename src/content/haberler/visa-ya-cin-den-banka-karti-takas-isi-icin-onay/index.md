@@ -1,5 +1,5 @@
 ---
-title: "Visa'ya Çin'den banka kartı takas işi için onay"
+title: "Visa'ya Çin'den Banka Kartı Takas İşi İçin Onay"
 description: "Visa, Çin'de yurt içi banka kartı takas işi kurmak için Çin Halk Bankasından onay aldı. Şirket, bu adımla ülkenin ödemeler piyasasına girmeye hazırlanıyor."
 date: 2026-10-13T06:20:55.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Brent petrol fiyatları Rusya ve Ukrayna ateşkesiyle düştü"
+title: "Brent Petrol Fiyatları Rusya ve Ukrayna Ateşkesiyle Düştü"
 description: "Şubat vadeli Brent petrol 89,98 dolara gerilerken WTI türü petrol 80,88 dolara indi. ABD'de ticari ham petrol stokları 18 Aralık ile biten haftada 0,8 milyon varil arttı."
 date: 2026-12-24T04:40:09.000Z
 category: "piyasalar"

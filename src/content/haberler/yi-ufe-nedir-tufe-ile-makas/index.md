@@ -6,7 +6,7 @@ cover: ./cover.png
 coverAlt: "Yİ-ÜFE nedir: üretici fiyatları ve TÜFE ile arasındaki makas"
 coverSitede: false
 uretim: yazi-isleri
-title: "Yİ-ÜFE nedir: üretici fiyatları ve TÜFE ile arasındaki makas"
+title: "Yİ-ÜFE Nedir: Üretici Fiyatları ve TÜFE ile Arasındaki Makas"
 description: "Kasım 2026'da yıllık Yİ-ÜFE %28,00, TÜFE %30,08 olurken üretici fiyatlarındaki artış ile tüketici fiyatlarındaki artış arasındaki fark eksi 2,08 puandı. Aynı makas Ekim 2022'de ters yönde 72,17 puandı."
 category: ekonomi
 why_matters: "Üretici fiyatları, fabrikadan ve madenden çıkan ürünlerin vergisiz satış fiyatını gösterir; tüketici fiyatları ise markette ve faturada ödenen tutarı. İkisi arasındaki fark, fiyat artışının zincirin hangi ucunda daha hızlı olduğunu gösterir."
@@ -19,13 +19,13 @@ key_points:
 
 Yurt İçi Üretici Fiyat Endeksi (Yİ-ÜFE) ürünün üreticiden çıktığı andaki vergisiz fiyatına, Tüketici Fiyat Endeksi (TÜFE) ise hane halkının kasada ödediği fiyata bakar. Bu yüzden iki endeks aynı ayda farklı hızlarda artabilir: Kasım 2026'da Yİ-ÜFE bir yıl önceye göre %28,00, TÜFE %30,08 yükseldi ve Yİ-ÜFE eksi TÜFE farkı eksi 2,08 puan oldu. Makas her zaman aynı yönde durmadı; iki endeksin uzun serisi, farkın kimi yıllarda üretici, kimi yıllarda tüketici tarafında açıldığını gösteriyor.
 
-## Endeksler fiyatı zincirin iki ucunda ölçüyor
+## Endeksler Fiyatı Zincirin İki Ucunda Ölçüyor
 
 Her iki endeksi de Türkiye İstatistik Kurumu (TÜİK) hesaplar, Türkiye Cumhuriyet Merkez Bankası (TCMB) da istatistik sayfalarında yayımlar. TCMB'nin Herkes İçin Ekonomi yayını farkı şöyle tanımlıyor: “Yİ-ÜFE olarak kısaltılan Yurt İçi Üretici Fiyat Endeksi, Türkiye’de üretilen ürünlerin vergiler hariç satış fiyatlarını kapsar. TÜFE hesaplanırken ise örnek bir hanehalkının tüketmek için satın aldığı mal ve hizmetlerin fiyatları dikkate alınır.”
 
 Tanımdaki fark iki noktada toplanır: TÜFE'nin sepetinde mallarla birlikte hizmetler de vardır, Yİ-ÜFE ise vergiyi fiyatın dışında tutar. Seriler de farklı taban yıllarıyla tutulur: Yİ-ÜFE 2003 yılını, TÜFE 2025 yılını taban alır. Bu yüzden endeks düzeyleri birbiriyle kıyaslanmaz; karşılaştırılabilen şey, iki endeksin aynı aydaki yıllık yüzde değişimidir ve aşağıdaki farklar bu değişimden hesaplandı.
 
-## Kur ve ithal girdi üretici fiyatını, KDV tüketici fiyatını etkiliyor
+## Kur ve İthal Girdi Üretici Fiyatını, KDV Tüketici Fiyatını Etkiliyor
 
 TCMB'nin aynı yayınına göre iki endeksi ayıran ilk etken maliyet tarafıdır: “İki veriden ÜFE, döviz kuru ve ithal girdi mallarının fiyatlarından kolay etkilenir.” Kurum bunun sonucunu da yazıyor: “Bu nedenle, ÜFE TÜFE’ye göre daha yüksek seviyelerde bulunur ve daha dalgalı bir şekilde hareket eder.”
 
@@ -33,7 +33,7 @@ TCMB'nin aynı yayınına göre iki endeksi ayıran ilk etken maliyet tarafıdı
 
 Kurumun 12 Kasım 2026'da yayımladığı dördüncü Enflasyon Raporu ise üretici fiyatlarındaki seyri emtia fiyatları ve döviz kuru üzerinden anlatıyor: “Başta enerji olmak üzere emtia fiyatlarındaki artışların üretici fiyatlarına yansımaları yakından takip edilmiştir. Döviz kurunun istikrarlı seyri ise maliyet baskılarını sınırlamıştır.”
 
-## Fark Ekim 2022'de 72,17 puan, Aralık 2023'te eksi 20,55 puandı
+## Fark Ekim 2022'de 72,17 Puan, Aralık 2023'te Eksi 20,55 Puandı
 
 Serinin ilk yıllarında fark kimi aralıkta artı, kimi aralıkta eksiydi: Aralık 2006'da yıllık Yİ-ÜFE %11,58, TÜFE %9,65 iken fark 1,92 puandı, Aralık 2012'de ise Yİ-ÜFE %2,45 ve TÜFE %6,16 ile fark eksi 3,71 puandı.
 
@@ -60,7 +60,7 @@ Aralık noktalarında yön 2022–2023 arasında değişti: Aralık 2022'de Yİ-
 
 TCMB'nin Herkes İçin Ekonomi yayını iki endeksin uzun dönemli ilişkisini şöyle özetliyor: “Kısa vadede farklılaşmalar gözlemlense de, uzun vadede TÜFE ve ÜFE birbiriyle uyumlu hareket eder.”
 
-## Son bir yılda üretici enflasyonu yükseldi, tüketici enflasyonu geriledi
+## Son Bir Yılda Üretici Enflasyonu Yükseldi, Tüketici Enflasyonu Geriledi
 
 Kasım 2025'te yıllık Yİ-ÜFE %27,23, TÜFE %31,07 idi ve Yİ-ÜFE eksi TÜFE farkı eksi 3,84 puandı. Kasım 2026'ya gelindiğinde Yİ-ÜFE'nin yıllık artışı 0,76 puan yükselerek %28,00'e çıktı, TÜFE'ninki 0,99 puan düşerek %30,08'e indi; iki endeks arasındaki fark eksi 2,08 puana daraldı.
 
@@ -69,7 +69,7 @@ Kasım 2025'te yıllık Yİ-ÜFE %27,23, TÜFE %31,07 idi ve Yİ-ÜFE eksi TÜFE
 
 Aylık değişimde ise üretici tarafı öndeydi: Kasım 2026'da Yİ-ÜFE bir önceki aya göre %1,31, TÜFE %1,11 arttı ve aylık üretici enflasyonu tüketici enflasyonunun 0,20 puan üstünde kaldı.
 
-## Ana sanayi gruplarında artış %13,38 ile %37,49 arasında
+## Ana Sanayi Gruplarında Artış %13,38 ile %37,49 Arasında
 
 Yİ-ÜFE'nin ana sanayi gruplarında yıllık artış Kasım 2026'da birbirinden ayrıştı. Madencilik ve taşocakçılığında fiyatlar bir yılda %37,49 artarken su temini, kanalizasyon ve atık yönetiminde artış %29,49, imalatta %29,14 oldu. Elektrik, gaz, buhar ve iklimlendirme üretimi ve dağıtımında ise yıllık artış %13,38'de kaldı.
 
@@ -78,7 +78,7 @@ Yİ-ÜFE'nin ana sanayi gruplarında yıllık artış Kasım 2026'da birbirinden
 
 Kırılım fiyat tarafını gösterir; aynı sanayi kollarında miktar tarafı için [sanayi üretiminin sektörlere göre seyri](/haber/sanayi-uretimi-eylul-2026-artan-azalan-sektorler/) okunabilir.
 
-## Bu ne demek?
+## Bu Ne Demek?
 
 Yİ-ÜFE fiyat zincirinin üretici ucunu, TÜFE hane halkının cüzdanına yansıyan ucunu anlatır. KDV değişikliği yalnız ikincisine yansır; TCMB'ye göre döviz kuru ve ithal girdi fiyatları ise ilkini kolay etkiler.
 

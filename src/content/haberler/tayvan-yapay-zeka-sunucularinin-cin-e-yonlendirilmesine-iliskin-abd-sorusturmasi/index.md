@@ -1,5 +1,5 @@
 ---
-title: "Tayvan, yapay zekâ sunucularının Çin'e yönlendirilmesine ilişkin ABD soruşturmasına katıldı"
+title: "Tayvan, Yapay Zekâ Sunucularının Çin'e Yönlendirilmesine İlişkin ABD Soruşturmasına Katıldı"
 description: "Tayvan hükümeti, gelişmiş yapay zekâ donanımlarının üçüncü ülkeler üzerinden Çin'e yasa dışı yollarla gönderilip gönderilmediğini belirlemek için ABD makamlarıyla ortak çalışma başlattı. Ekonomi Bakanlığı, bu girişimi yasa dışı faaliyetlere karşı yürütülen ortak bir denetim olarak tanımladı."
 date: 2026-12-07T02:24:32.000Z
 category: "borsa"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "510 milyon dolar"
   - etiket: "Ağustos ayı kaçırılan sunucu sayısı"
     deger: "74"
-tablo: {"baslik":"Yasa dışı yönlendirme iddiaları","sutunlar":["Dönem","İddia edilen durum"],"satirlar":[["Mart 2026","510 milyon dolar değerinde sunucu"],["Ağustos 2026","74 adet Supermicro sunucu"]]}
+tablo: {"baslik":"Yasa Dışı Yönlendirme İddiaları","sutunlar":["Dönem","İddia edilen durum"],"satirlar":[["Mart 2026","510 milyon dolar değerinde sunucu"],["Ağustos 2026","74 adet Supermicro sunucu"]]}
 why_matters: "Bu gelişme, küresel tedarik zincirindeki denetimlerin sıkılaşması ve çip üreticileri için yeni lisanslama gerekliliklerinin gündeme gelmesi açısından önem taşıyor."
 key_points:
   - "Tayvan ve ABD, yapay zekâ sunucularının Çin'e yasa dışı sevkiyatına karşı ortak soruşturma yürütüyor."

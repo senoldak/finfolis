@@ -1,5 +1,5 @@
 ---
-title: "Kongre olası hükümet kapanmasını önlemek için 10 güne sahip"
+title: "Kongre Olası Hükümet Kapanmasını Önlemek İçin 10 Güne Sahip"
 description: "Federal fonların sona ermesine 10 gün kala Kongre yeni bir bütçe müzakeresi yürütüyor. Hazine'nin borçlanma alanı günde yaklaşık 8 milyar dolar daralıyor."
 date: 2026-12-01T12:03:16.000Z
 category: "ekonomi"

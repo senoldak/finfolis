@@ -1,5 +1,5 @@
 ---
-title: "Demokratların kongre kontrolünü ele geçirmesi teknoloji milyarderlerini ve piyasaları etkiledi"
+title: "Demokratların Kongre Kontrolünü Ele Geçirmesi Teknoloji Milyarderlerini ve Piyasaları Etkiledi"
 description: "Demokratlar Kongre'nin kontrolünü ele geçirirken, seçim sonuçları teknoloji milyarderleri ve yapay zeka altyapı projeleri için darbe oldu. Dow vadeli işlemleri düştü ve S&P 500 vadeli işlemleri geriledi."
 date: 2026-11-04T07:03:48.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "İsrail'in Leviathan sahası yakınında yeni doğal gaz arama ruhsatları verildi"
+title: "İsrail'in Leviathan Sahası Yakınında Yeni Doğal Gaz Arama Ruhsatları Verildi"
 description: "İsrail Enerji Bakanlığı, Murphy Oil ve Ratio Energies ortaklığına altı offshore doğal gaz arama ruhsatı verdi. Ortaklar arama kuyusu açmak için 36 aya sahip."
 date: 2026-11-10T09:30:00.000Z
 category: "piyasalar"

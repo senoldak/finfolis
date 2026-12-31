@@ -1,5 +1,5 @@
 ---
-title: "Japon banka hisseleri artan fonlama maliyetleri nedeniyle risk altında"
+title: "Japon Banka Hisseleri Artan Fonlama Maliyetleri Nedeniyle Risk Altında"
 description: "Japon bankacılık hisseleri, artan faizlerin kârlılığa sağladığı desteğin azalması ve fonlama maliyetlerinin yükselmesiyle düşüş riskiyle karşı karşıya. Ekim ayında bankalardaki mevduat büyümesi yüzde 1,4 ile son sekiz ayın en zayıf seviyesine geriledi."
 date: 2026-11-27T01:08:49.000Z
 category: "piyasalar"

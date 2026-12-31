@@ -1,5 +1,5 @@
 ---
-title: "JPMorgan Chase dışarıdan gelen yapay zeka ajanlarının hesaplara erişimini engelliyor"
+title: "JPMorgan Chase Dışarıdan Gelen Yapay Zeka Ajanlarının Hesaplara Erişimini Engelliyor"
 description: "JPMorgan Chase, Muse ve Instinct gibi dış yapay zeka ajanlarının müşteri hesaplarına doğrudan erişmesine izin vermeyeceğini açıkladı. Banka, bu kararın risk oluşturabileceği gerekçesiyle alındığını bildirdi."
 date: 2026-10-13T20:48:37.000Z
 category: "piyasalar"

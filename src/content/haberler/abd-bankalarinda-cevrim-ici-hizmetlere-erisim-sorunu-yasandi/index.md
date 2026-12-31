@@ -1,5 +1,5 @@
 ---
-title: "ABD bankalarında çevrim içi hizmetlere erişim sorunu yaşandı"
+title: "ABD Bankalarında Çevrim İçi Hizmetlere Erişim Sorunu Yaşandı"
 description: "JPMorgan Chase kaynaklı teknik bir sorun nedeniyle birçok büyük ABD bankasında ve Zelle ödeme sisteminde işlem gecikmeleri meydana geldi. Chase yetkilileri, sorunun bir siber saldırıdan kaynaklanmadığını ve sistemlerin kademeli olarak normale döndüğünü açıkladı."
 date: 2026-11-16T22:01:40.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Kourtney Kardashian Barker markası Lemme için 1 milyar dolarlık anlaşma yaptı"
+title: "Kourtney Kardashian Barker Markası Lemme İçin 1 Milyar Dolarlık Anlaşma Yaptı"
 description: "Alman sağlık şirketi The Quality Group, dört yıllık markayı satın almak üzere anlaştı. Anlaşma şirkete 1 milyar dolar değer biçiyor."
 date: 2026-12-16T15:54:13.000Z
 category: "ekonomi"

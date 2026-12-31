@@ -1,5 +1,5 @@
 ---
-title: "İngiltere token fonları için vergi kurallarını açıkladı"
+title: "İngiltere Token Fonları İçin Vergi Kurallarını Açıkladı"
 description: "HM Revenue & Customs, token fonu transferlerinde yüzde 0,5 vergi muafiyeti şartlarını güncelledi. Düzenleme, blokzincir teknolojisinin finansal piyasalarda benimsenmesini kolaylaştırmayı amaçlıyor."
 date: 2026-12-28T11:56:31.000Z
 category: "kripto"

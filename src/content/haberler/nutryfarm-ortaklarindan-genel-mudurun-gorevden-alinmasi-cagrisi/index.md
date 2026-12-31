@@ -1,5 +1,5 @@
 ---
-title: "NutryFarm ortaklarından genel müdürün görevden alınması çağrısı"
+title: "NutryFarm Ortaklarından Genel Müdürün Görevden Alınması Çağrısı"
 description: "NutryFarm ortakları, genel müdür Niu Liming'in derhal görevden uzaklaştırılmasını ve yerine mali işler müdürünün getirilmesini talep etti. Şirket, talepleri incelediğini ve hukuki danışmanlık aldığını açıkladı."
 date: 2026-10-13T04:25:00.000Z
 category: "ekonomi"

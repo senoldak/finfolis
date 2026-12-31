@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hisseleri Jensen Huang hakkındaki yeni iddialarla değer kaybetti"
+title: "Nvidia Hisseleri Jensen Huang Hakkındaki Yeni İddialarla Değer Kaybetti"
 description: "Nvidia hisseleri, üst yönetici Jensen Huang'ın yeni ilişkilerine dair iddiaların ardından 15 Aralık Salı günü yüzde 3,6 düştü. Şirket, Ekim ayındaki zirve noktasından bu yana piyasa değerinin yarısını kaybetti."
 date: 2026-12-16T08:23:00.000Z
 category: "piyasalar"
@@ -26,15 +26,15 @@ cover: kapak.png
 coverAlt: "Nvidia hissesi son altı ay günlük kapanış grafiği: altı ayda −%41,8, son kapanış $123,62"
 ---
 
-### Piyasa değerinde büyük kayıp
+### Piyasa Değerinde Büyük Kayıp
 
 Nvidia hisseleri, 15 Aralık Salı günü yüzde 3,6 değer kaybederek 119,18 dolara geriledi. Şirket, Ekim ayında ulaştığı zirve noktasından bu yana piyasa değerinin yarısını kaybetti. Toplam piyasa kaybı yaklaşık 2,9 trilyon dolar (2,7 trilyon euro) seviyesine ulaştı. Bu gerileme, şirketin üst yöneticisi (CEO) Jensen Huang'ın geçen hafta Temsilciler Meclisi İstihbarat Komitesi'nde kapalı kapılar ardında verdiği ifadeye ilişkin haberlerin ardından geldi. Huang, ifadesinde daha önce kamuoyuna yansımayan, yabancı uyruklu kişilerle ilişkileri olduğunu kabul etti.
 
-### İncelemeler ve şirket yönetimi
+### İncelemeler ve Şirket Yönetimi
 
 Şirket yönetimi, Huang'ın 2023 yılı sonrasında başka bir yabancı uyruklu kişiyle ilişkisi olmadığı yönündeki önceki ifadelerinin geçerli olduğunu savundu. Ancak bu yeni açıklamalar, şirket üzerindeki incelemeleri artırdı. New York Başsavcılığı, Nvidia yönetim kurulunun ve üst düzey yöneticilerinin Huang'ın evlilik dışı ilişkileri ve şirketin bir müşterisiyle olan ticari işlemleri hakkında ne kadar bilgi sahibi olduğunu araştırıyor. Söz konusu müşteri, ABD yetkilileri tarafından yapay zekâ çiplerini Çin'e yasa dışı yollarla kaçırmakla suçlanıyor.
 
-### Analistlerin görüşleri ve siyasi süreç
+### Analistlerin Görüşleri ve Siyasi Süreç
 
 Yaşanan belirsizlikler, şirket hisseleri üzerindeki baskıyı artırıyor. Yorkville Ives & Co analisti Dan Ives, Jensen Huang'ın CEO görevini sürdürme ihtimalinin her geçen gün azaldığını söyledi. eToro analisti Josh Gilbert, Huang'ın geri dönüşüyle yaşanan yükselişin tamamen silindiğini ve piyasanın, CEO'nun geri getirilmesinin doğru bir karar olup olmadığını sorguladığını söyledi.
 

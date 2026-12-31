@@ -1,5 +1,5 @@
 ---
-title: "Almanya otomotiv sektöründe sipariş düşüşü"
+title: "Almanya Otomotiv Sektöründe Sipariş Düşüşü"
 description: "Almanya'da otomotiv sektörü siparişleri Ekim ayında bir önceki aya göre yüzde 7,9 geriledi. Bu düşüş, imalat sektörünün genelini de etkiledi."
 date: 2026-12-07T12:41:43.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2028 yılı ortası"
   olay: "Ford'un Köln fabrikasını kapatması"
-tablo: {"baslik":"İmalat sektöründe Ekim ayı sipariş değişimleri","sutunlar":["Sektör","Değişim (yüzde)"],"satirlar":[["Otomotiv","-7,9"],["Makine ve ekipman","-8,6"],["Genel fabrika üretimi","-3,1"]]}
+tablo: {"baslik":"İmalat Sektöründe Ekim Ayı Sipariş Değişimleri","sutunlar":["Sektör","Değişim (yüzde)"],"satirlar":[["Otomotiv","-7,9"],["Makine ve ekipman","-8,6"],["Genel fabrika üretimi","-3,1"]]}
 why_matters: "Almanya ekonomisinin önemli bir parçası olan otomotiv sektöründeki sipariş kaybı ve üretim maliyetlerine yönelik düzenlemeler, ülkenin imalat sanayindeki genel eğilimi yansıtıyor."
 key_points:
   - "Otomotiv siparişleri Ekim ayında yüzde 7,9 düştü."

@@ -1,5 +1,5 @@
 ---
-title: "Altria ve Japan Tobacco'dan Imperial Brands için 36,42 milyar dolarlık teklif"
+title: "Altria ve Japan Tobacco'dan Imperial Brands İçin 36,42 Milyar Dolarlık Teklif"
 description: "Altria ve Japan Tobacco, Imperial Brands için nakit teklifini 36,42 milyar dolara yükseltti. Yeni teklif, 25 Kasım'daki kapanış fiyatına göre yüzde 25,4 prim içeriyor."
 date: 2026-12-16T16:39:47.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "24 Aralık 2026"
   olay: "Kesin teklif sunma veya süreçten çekilme için son tarih"
-grafik: {"baslik":"Tekliflerin hisse başına değeri","simge":"lira","birimEtiket":"sterlin","birim":2,"satirlar":[{"etiket":"İlk Teklif","metin":"36,40","deger":36.4},{"etiket":"İkinci Teklif","metin":"37,40","deger":37.4},{"etiket":"Üçüncü Teklif","metin":"38,00","deger":38}]}
+grafik: {"baslik":"Tekliflerin Hisse Başına Değeri","simge":"lira","birimEtiket":"sterlin","birim":2,"satirlar":[{"etiket":"İlk Teklif","metin":"36,40","deger":36.4},{"etiket":"İkinci Teklif","metin":"37,40","deger":37.4},{"etiket":"Üçüncü Teklif","metin":"38,00","deger":38}]}
 why_matters: "Bu birleşme, tütün sektöründeki en büyük işlemlerden biri olma potansiyeli taşıyor ve İngiliz şirketlerine yönelik yabancı sermaye ilgisini göstermesi açısından önem arz ediyor."
 key_points:
   - "Teklif tutarı 36,42 milyar dolar seviyesine yükseltildi."

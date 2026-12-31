@@ -1,5 +1,5 @@
 ---
-title: "Centerbridge yeniden PTSB ile ilgileniyor"
+title: "Centerbridge Yeniden PTSB ile İlgileniyor"
 description: "Bawag'ın teklif süreci mahkeme engeline takılırken, New York merkezli yatırım firması seçeneklerini değerlendiriyor. Bu gelişme, bankanın satış sürecinde yeni bir hareketliliğe işaret ediyor."
 date: 2026-12-11T06:00:00.000Z
 category: "ekonomi"

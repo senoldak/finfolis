@@ -1,5 +1,5 @@
 ---
-title: "Philip Lane faiz artışı gerektiğini belirtti"
+title: "Philip Lane Faiz Artışı Gerektiğini Belirtti"
 description: "Avrupa Merkez Bankası baş ekonomisti Philip Lane, enflasyonun henüz zirveyi görmediğini ifade etti. Bu kapsamda bankanın bu ay faiz oranlarını artırması gerektiği bildirildi."
 date: 2026-12-02T17:00:30.000Z
 category: "ekonomi"

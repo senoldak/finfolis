@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin Haziran ayı dip seviyelerinin altına geriledi"
+title: "Bitcoin Haziran Ayı Dip Seviyelerinin Altına Geriledi"
 description: "Kripto para piyasasında Korku ve Açgözlülük Endeksi 9 seviyesine düşerken, Bitcoin Haziran ayındaki en düşük günlük kapanışının altına geriledi. Yaşanan bu düşüş Kasım ayında 2 milyar doları aşan fon çıkışlarıyla desteklendi."
 date: 2026-11-29T02:34:29.000Z
 category: "kripto"

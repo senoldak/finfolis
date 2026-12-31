@@ -1,5 +1,5 @@
 ---
-title: "Orta Doğu gerilimiyle petrol fiyatlarında yükseliş"
+title: "Orta Doğu Gerilimiyle Petrol Fiyatlarında Yükseliş"
 description: "Orta Doğu'da Suudi Arabistan ve İran destekli Husiler arasındaki çatışmaların tırmanmasıyla petrol fiyatları arttı. Uluslararası gösterge Brent petrolün varil fiyatı yüzde 0,61 artarak 106,33 dolara yükseldi."
 date: 2026-10-14T04:07:00.000Z
 category: "piyasalar"

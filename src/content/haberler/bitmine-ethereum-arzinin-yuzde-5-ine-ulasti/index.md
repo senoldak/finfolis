@@ -1,5 +1,5 @@
 ---
-title: "Bitmine, Ethereum arzının yüzde 5'ine ulaştı"
+title: "Bitmine, Ethereum Arzının Yüzde 5'ine Ulaştı"
 description: "Bitmine, 76 hafta süren alım sürecini 6,1 milyon adet Ethereum'a ulaşarak tamamladı. Şirket, toplam arzın yüzde 5'ini elinde bulunduruyor."
 date: 2026-12-22T13:06:49.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "15 Şubat 2026"
   olay: "Eclipse mainnet ağından Ethereum çekim işlemlerinin başlaması"
-tablo: {"baslik":"Bitmine Ethereum yatırım özeti","sutunlar":["Kalem","Değer"],"satirlar":[["Toplam Alım","6,1 milyon ETH"],["Ortalama Maliyet","3.303 dolar"],["Güncel Değer","9,1 milyar dolar"],["Tahmini Zarar","11,1 milyar dolar"]]}
+tablo: {"baslik":"Bitmine Ethereum Yatırım Özeti","sutunlar":["Kalem","Değer"],"satirlar":[["Toplam Alım","6,1 milyon ETH"],["Ortalama Maliyet","3.303 dolar"],["Güncel Değer","9,1 milyar dolar"],["Tahmini Zarar","11,1 milyar dolar"]]}
 why_matters: "Bitmine'ın 76 hafta süren düzenli alımları sona erdirerek stratejisini staking gelirlerine odaklaması, kurumsal bir yatırımcının piyasadaki birikim sürecinin tamamlandığını gösteriyor."
 key_points:
   - "Bitmine, 76 hafta süren alımların ardından toplam Ethereum arzının yüzde 5'ine ulaştı."

@@ -1,5 +1,5 @@
 ---
-title: "Cathay Pacific 5,1 milyar dolarlık Airbus anlaşması imzaladı"
+title: "Cathay Pacific 5,1 Milyar Dolarlık Airbus Anlaşması İmzaladı"
 description: "Cathay Pacific, 5,1 milyar dolar değerinde 11 adet Airbus yolcu uçağı siparişi verdi. Şirket ayrıca bütçe dostu hava yolu iştiraki HK Express için de üç ek dar gövdeli uçak alacağını duyurdu."
 date: 2026-11-11T05:53:00.000Z
 category: "ekonomi"

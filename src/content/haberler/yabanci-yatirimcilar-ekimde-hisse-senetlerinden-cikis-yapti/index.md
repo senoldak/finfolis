@@ -1,5 +1,5 @@
 ---
-title: "Yabancı yatırımcılar ekimde hisse senetlerinden çıkış yaptı"
+title: "Yabancı Yatırımcılar Ekimde Hisse Senetlerinden Çıkış Yaptı"
 description: "Yabancı portföy yatırımcıları ekim ayında hisse senetlerinden 348,43 milyar rupi çekti. Ay sonuna doğru ise yatırımcılar net alım tarafına geçerek yaklaşık 63 milyar rupi tutarında yatırım yaptı."
 date: 2026-11-01T06:25:21.000Z
 category: "piyasalar"

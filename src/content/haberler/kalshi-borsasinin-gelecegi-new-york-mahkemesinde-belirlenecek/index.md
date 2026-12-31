@@ -1,5 +1,5 @@
 ---
-title: "Kalshi borsasının geleceği New York mahkemesinde belirlenecek"
+title: "Kalshi Borsasının Geleceği New York Mahkemesinde Belirlenecek"
 description: "Tahmin piyasası operatörü Kalshi, borsasını ülke genelinde kapatabileceği belirtilen bir tedbir kararı nedeniyle New York mahkemesinde duruşmaya çıkıyor. Federal yargıç, Emtia Vadeli İşlemler Komisyonu'nun (CFTC) davayı durdurma talebini reddetti."
 date: 2026-11-21T21:20:43.000Z
 category: "borsa"

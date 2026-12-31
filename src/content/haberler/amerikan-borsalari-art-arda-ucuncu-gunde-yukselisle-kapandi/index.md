@@ -1,5 +1,5 @@
 ---
-title: "Amerikan borsaları art arda üçüncü günde yükselişle kapandı"
+title: "Amerikan Borsaları Art Arda Üçüncü Günde Yükselişle Kapandı"
 description: "New York borsasındaki endeksler 18 Aralık 2026 tarihinde yükseldi. S&P 500 hafta boyunca yüzde 3,33 değer kazandı."
 date: 2026-12-18T23:11:50.000Z
 category: "ekonomi"

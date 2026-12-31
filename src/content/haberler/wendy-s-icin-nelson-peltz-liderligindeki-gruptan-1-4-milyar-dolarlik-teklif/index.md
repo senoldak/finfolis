@@ -1,5 +1,5 @@
 ---
-title: "Wendy's için Nelson Peltz liderliğindeki gruptan 1,4 milyar dolarlık teklif"
+title: "Wendy's İçin Nelson Peltz Liderliğindeki Gruptan 1,4 Milyar Dolarlık Teklif"
 description: "Yatırım şirketi Trian Fund Management öncülüğündeki bir grup yatırımcı, hızlı servis restoran zinciri Wendy's'i satın almak için 1,4 milyar dolarlık nakit teklifinde bulundu. Teklifin ardından şirketin hisseleri piyasa açılışı öncesindeki işlemlerde yaklaşık yüzde 15 değer kazandı."
 date: 2026-10-28T13:21:49.000Z
 category: "piyasalar"

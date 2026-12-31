@@ -1,5 +1,5 @@
 ---
-title: "Indian Overseas Bank dış borçlanma planlıyor ve karını artırdı"
+title: "Indian Overseas Bank Dış Borçlanma Planlıyor ve Karını Artırdı"
 description: "Indian Overseas Bank, aralık sonuna kadar iki dilim halinde 500 milyon dolar dış borçlanma yapmayı planlıyor. Bankanın ikinci çeyrek net karı yüzde 56 artışla 19,12 milyar rupiye ulaştı."
 date: 2026-10-26T15:14:37.000Z
 category: "piyasalar"

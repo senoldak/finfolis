@@ -1,5 +1,5 @@
 ---
-title: "Airbnb 2026 gelir büyüme tahminini yükseltti"
+title: "Airbnb 2026 Gelir Büyüme Tahminini Yükseltti"
 description: "Airbnb, küresel seyahat talebinin güçlü seyretmesiyle 2026 yılı gelir büyüme tahminini artırdı. Şirket, yılın üçüncü çeyreğinde gelirini 4,87 milyar dolara çıkardı."
 date: 2026-11-06T02:00:00.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027 yılının ilk yarısı"
   olay: "Yapay zeka destekli seyahat planlama aracının kullanıma sunulması."
-tablo: {"baslik":"Üçüncü çeyrek finansal karşılaştırma","sutunlar":["Gösterge","2026","2025"],"satirlar":[["Gelir (milyar dolar)","4,87","-"],["Hisse başına kazanç (dolar)","3,16","2,21"]]}
-grafik: {"baslik":"Üçüncü çeyrek büyüme oranları","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Gelir Artışı","metin":"19","deger":19},{"etiket":"Rezervasyon Artışı","metin":"16","deger":16}]}
+tablo: {"baslik":"Üçüncü Çeyrek Finansal Karşılaştırma","sutunlar":["Gösterge","2026","2025"],"satirlar":[["Gelir (milyar dolar)","4,87","-"],["Hisse başına kazanç (dolar)","3,16","2,21"]]}
+grafik: {"baslik":"Üçüncü Çeyrek Büyüme Oranları","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Gelir Artışı","metin":"19","deger":19},{"etiket":"Rezervasyon Artışı","metin":"16","deger":16}]}
 why_matters: "Airbnb'nin gelir tahminini yukarı yönlü revize etmesi, küresel seyahat talebinin jeopolitik belirsizliklere rağmen dirençli kaldığını gösteren bir piyasa göstergesi olarak değerlendiriliyor."
 key_points:
   - "2026 yılı gelir büyüme tahmini yukarı yönlü revize edildi."

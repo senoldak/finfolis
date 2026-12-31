@@ -1,5 +1,5 @@
 ---
-title: "PepsiCo ABD yönetimini değiştiriyor ve tedarik zinciri planlarını durduruyor"
+title: "PepsiCo ABD Yönetimini Değiştiriyor ve Tedarik Zinciri Planlarını Durduruyor"
 description: "Şirket, Kuzey Amerika pazarındaki büyüme sürecinin beklenenden uzun sürmesi nedeniyle yönetim kadrosunu yeniliyor. Yılın üçüncü çeyreğinde tam yıl kazanç görünümü aşağı çekilmişti."
 date: 2026-12-09T19:05:14.000Z
 category: "piyasalar"

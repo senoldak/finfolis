@@ -1,5 +1,5 @@
 ---
-title: "Binance 15 milyar dolar değerinde Bitcoin'i SegWit adreslerine taşıdı"
+title: "Binance 15 Milyar Dolar Değerinde Bitcoin'i SegWit Adreslerine Taşıdı"
 description: "Borsa, eski cüzdan formatlarındaki 340.525,76 BTC'yi yeni adreslere aktardı. İşlem, 7 Aralık 2026 tarihinde Galaxy Research tarafından bildirildi."
 date: 2026-12-07T02:15:00.000Z
 category: "kripto"

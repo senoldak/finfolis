@@ -1,5 +1,5 @@
 ---
-title: "Wall Street'te 23 saatlik işlem dönemi başlıyor"
+title: "Wall Street'te 23 Saatlik İşlem Dönemi Başlıyor"
 description: "Nasdaq ve NYSE Arca, haftanın beş günü 23 saat işlem yapılmasına olanak tanıyan yeni bir sisteme geçiyor. Uygulama 6 Aralık 2026 tarihinde başlayacak."
 date: 2026-12-05T04:45:41.000Z
 category: "piyasalar"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "6 Aralık 2026"
   olay: "23 saatlik işlem sisteminin başlaması"
-grafik: {"baslik":"Gece ve gündüz seanslarında Alım-Satım farkı (karşılaştırmalı)","simge":"sepet","birimEtiket":"kat","birim":0.5,"satirlar":[{"etiket":"Gece Seansı","metin":"10","deger":10},{"etiket":"Normal Seans","metin":"1","deger":1}]}
+grafik: {"baslik":"Gece ve Gündüz Seanslarında Alım-Satım Farkı (Karşılaştırmalı)","simge":"sepet","birimEtiket":"kat","birim":0.5,"satirlar":[{"etiket":"Gece Seansı","metin":"10","deger":10},{"etiket":"Normal Seans","metin":"1","deger":1}]}
 why_matters: "ABD borsalarının işlem saatlerinin genişletilmesi, küresel yatırımcılar için erişilebilirliği artırırken, likidite ve piyasa güvenliği konusunda yeni operasyonel zorlukları beraberinde getiriyor."
 key_points:
   - "ABD borsalarında 23 saatlik işlem dönemi 6 Aralık 2026'da başlıyor."

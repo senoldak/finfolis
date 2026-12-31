@@ -1,5 +1,5 @@
 ---
-title: "Eli Lilly obezite hapı Foundayo son aşama deneyinde uyku apnesini hafifletti"
+title: "Eli Lilly Obezite Hapı Foundayo Son Aşama Deneyinde Uyku Apnesini Hafifletti"
 description: "Eli Lilly, Foundayo adlı obezite hapının son aşama deneyinde obstrüktif uyku apnesinin şiddetini önemli ölçüde azalttığını açıkladı. İlaç üreticisi, yıl sonuna kadar Amerika Birleşik Devletleri onayına başvurmayı planlıyor."
 date: 2026-11-09T14:30:01.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "Şirketin ABD onayı için başvuruda bulunması planlanıyor"
-grafik: {"baslik":"Foundayo uyku apnesi deneyi AHI olay azalması","simge":"sepet","birimEtiket":"olay","birim":2,"satirlar":[{"etiket":"PAP tedavisi almayan grup","metin":"21,1","deger":21.1},{"etiket":"Plasebo (PAP almayan)","metin":"4,8","deger":4.8},{"etiket":"PAP tedavisi alan grup","metin":"18,3","deger":18.3},{"etiket":"Plasebo (PAP alan)","metin":"5,5","deger":5.5}]}
+grafik: {"baslik":"Foundayo Uyku Apnesi Deneyi AHI Olay Azalması","simge":"sepet","birimEtiket":"olay","birim":2,"satirlar":[{"etiket":"PAP tedavisi almayan grup","metin":"21,1","deger":21.1},{"etiket":"Plasebo (PAP almayan)","metin":"4,8","deger":4.8},{"etiket":"PAP tedavisi alan grup","metin":"18,3","deger":18.3},{"etiket":"Plasebo (PAP alan)","metin":"5,5","deger":5.5}]}
 why_matters: "Obstrüktif uyku apnesi dünya genelinde milyonlarca insanı etkileyen ciddi bir solunum rahatsızlığıdır ve yeni ilaç tedavilerinin geliştirilmesi hastalar için alternatif seçenekler sunmaktadır."
 key_points:
   - "Eli Lilly, Foundayo obezite hapı için yıl sonuna kadar ABD onayı başvurusunda bulunmayı planlıyor."

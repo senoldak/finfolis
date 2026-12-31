@@ -1,5 +1,5 @@
 ---
-title: "ABD iş gücü piyasasında çalışanlar enflasyona karşı daha fazla mesaiye yöneliyor"
+title: "ABD İş Gücü Piyasasında Çalışanlar Enflasyona Karşı Daha Fazla Mesaiye Yöneliyor"
 description: "ADP Baş Ekonomisti Nela Richardson, iş piyasasındaki durgunluk nedeniyle çalışanların gelirlerini artırmak için iş değiştirmek yerine mevcut işlerinde daha uzun saatler çalışmayı tercih ettiğini belirtti. Bu durum, enflasyonun yarattığı baskıyı dengelemeye çalışan hane halkının hareket alanının daraldığını gösteriyor."
 date: 2026-12-04T11:47:14.000Z
 category: "ekonomi"
@@ -15,8 +15,8 @@ rakamlar:
 sirada:
   tarih: "4 Aralık 2026"
   olay: "Çalışma İstatistikleri Bürosu'nun iş gücü raporunun açıklanması"
-tablo: {"baslik":"Kasım ayı maaş artış oranları","sutunlar":["Çalışan Durumu","Yıllık Maaş Artışı"],"satirlar":[["İş değiştirenler","yüzde 4,8"],["Mevcut işinde kalanlar","yüzde 3"]]}
-grafik: {"baslik":"Yıllık maaş artış oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"İş Değiştirenler","metin":"4,8","deger":4.8},{"etiket":"Mevcut İşinde Kalanlar","metin":"3,0","deger":3}]}
+tablo: {"baslik":"Kasım Ayı Maaş Artış Oranları","sutunlar":["Çalışan Durumu","Yıllık Maaş Artışı"],"satirlar":[["İş değiştirenler","yüzde 4,8"],["Mevcut işinde kalanlar","yüzde 3"]]}
+grafik: {"baslik":"Yıllık Maaş Artış Oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"İş Değiştirenler","metin":"4,8","deger":4.8},{"etiket":"Mevcut İşinde Kalanlar","metin":"3,0","deger":3}]}
 why_matters: "Çalışanların iş değiştirme yerine mevcut işlerinde daha fazla mesaiye kalması, iş gücü piyasasındaki hareketliliğin azaldığını ve tüketici dayanıklılığının sınırlara ulaştığını gösteren bir gelişme olarak değerlendiriliyor."
 key_points:
   - "İş değiştirenlerin temel maaşlarında yıllık medyan yüzde 4,8 artış görüldü."

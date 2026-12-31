@@ -1,5 +1,5 @@
 ---
-title: "Savannah limanı ekim ayında konteyner hacmini yüzde 25 artırdı"
+title: "Savannah Limanı Ekim Ayında Konteyner Hacmini Yüzde 25 Artırdı"
 description: "Savannah Limanı, ekim ayında geçen yılın aynı dönemine göre yüzde 25 artışla 565.366 yirmi ayak eşdeğeri konteyner hacmine ulaştı. Bu performans, şirket tarihinin en yüksek ikinci aylık toplamı olarak kayıtlara geçti."
 date: 2026-11-18T18:00:43.000Z
 category: "piyasalar"

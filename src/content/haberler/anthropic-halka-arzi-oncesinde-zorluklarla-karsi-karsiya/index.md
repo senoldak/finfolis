@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arzı öncesinde zorluklarla karşı karşıya"
+title: "Anthropic Halka Arzı Öncesinde Zorluklarla Karşı Karşıya"
 description: "Yapay zekâ şirketi Anthropic, rekor düzeyde olması hedeflenen halka arz süreci öncesinde büyüme hızındaki yavaşlama ve artan maliyetlerle mücadele ediyor. Şirketin piyasa değeri beklentisi 1,3 trilyon dolar seviyesine çekildi."
 date: 2026-11-16T06:30:01.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "OpenAI'ın halka arz sürecini değerlendirmesi bekleniyor"
-tablo: {"baslik":"Anthropic büyüme oranları","sutunlar":["Dönem","Büyüme Oranı"],"satirlar":[["İkinci çeyrek","yüzde 145"],["Üçüncü çeyrek","yüzde 45"]]}
-grafik: {"baslik":"Yapay zeka metin işleme maliyetleri","simge":"lira","birimEtiket":"Dolar","birim":1,"satirlar":[{"etiket":"2024 sonu","metin":"17","deger":17},{"etiket":"Bugün","metin":"0,50","deger":0.5}]}
+tablo: {"baslik":"Anthropic Büyüme Oranları","sutunlar":["Dönem","Büyüme Oranı"],"satirlar":[["İkinci çeyrek","yüzde 145"],["Üçüncü çeyrek","yüzde 45"]]}
+grafik: {"baslik":"Yapay Zeka Metin İşleme Maliyetleri","simge":"lira","birimEtiket":"Dolar","birim":1,"satirlar":[{"etiket":"2024 sonu","metin":"17","deger":17},{"etiket":"Bugün","metin":"0,50","deger":0.5}]}
 why_matters: "Yapay zekâ sektöründeki yüksek maliyetler ve büyüme hızındaki değişimler, teknoloji şirketlerinin halka arz süreçlerini ve yatırımcıların sektöre bakışını etkiliyor."
 key_points:
   - "Piyasa değeri beklentisi 1,3 trilyon dolara geriledi"

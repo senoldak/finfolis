@@ -1,5 +1,5 @@
 ---
-title: "Mark Zuckerberg dünyanın en zengin üçüncü kişisi oldu"
+title: "Mark Zuckerberg Dünyanın En Zengin Üçüncü Kişisi Oldu"
 description: "Meta hisselerindeki yükselişin ardından Mark Zuckerberg, 232,7 milyar dolarlık servetiyle Larry Page'i geride bıraktı. Bu değişim, yatırımcıların iki büyük teknoloji şirketinin yapay zekâ yatırımlarını nasıl farklı fiyatlandırdığını gösteriyor."
 date: 2026-12-17T16:37:30.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 6"
   - etiket: "Alphabet nakit akışı"
     deger: "-9,1 milyar dolar"
-tablo: {"baslik":"Teknoloji kurucularının servet karşılaştırması","sutunlar":["İsim","Servet (Milyar Dolar)"],"satirlar":[["Mark Zuckerberg","232,7"],["Larry Page","221"]]}
-grafik: {"baslik":"Alphabet'in üçüncü çeyrek sermaye harcamaları","simge":"banka","birimEtiket":"milyar dolar","birim":5,"satirlar":[{"etiket":"2026 Üçüncü Çeyrek","metin":"51,4","deger":51.4},{"etiket":"2025 Üçüncü Çeyrek","metin":"24","deger":24}]}
+tablo: {"baslik":"Teknoloji Kurucularının Servet Karşılaştırması","sutunlar":["İsim","Servet (Milyar Dolar)"],"satirlar":[["Mark Zuckerberg","232,7"],["Larry Page","221"]]}
+grafik: {"baslik":"Alphabet'in Üçüncü Çeyrek Sermaye Harcamaları","simge":"banka","birimEtiket":"milyar dolar","birim":5,"satirlar":[{"etiket":"2026 Üçüncü Çeyrek","metin":"51,4","deger":51.4},{"etiket":"2025 Üçüncü Çeyrek","metin":"24","deger":24}]}
 why_matters: "Bu değişim, yatırımcıların iki büyük teknoloji şirketinin yapay zekâ stratejilerini nasıl farklı fiyatlandırdığını ve şirketlerin finansal performanslarının kurucuların servet sıralamasına etkisini ortaya koyuyor."
 key_points:
   - "Mark Zuckerberg'in serveti 232,7 milyar dolara ulaştı."

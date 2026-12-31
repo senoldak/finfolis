@@ -1,5 +1,5 @@
 ---
-title: "Anthropic üçüncü çeyrekte gelirini 12 kat artırdı"
+title: "Anthropic Üçüncü Çeyrekte Gelirini 12 Kat Artırdı"
 description: "Claude sohbet botunun üreticisi Anthropic, üçüncü çeyrekte gelirini 12 kat artırarak yaklaşık 17 milyar dolara ulaştırdı. Şirket gelecekteki altyapı ve bilişim maliyetleri için 895 milyar doların üzerinde harcama taahhüdünde bulundu."
 date: 2026-11-03T02:23:20.000Z
 category: "piyasalar"

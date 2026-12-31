@@ -1,5 +1,5 @@
 ---
-title: "Ford Otosan (FROTO) son 3 yılın en sert günlük yükselişini yaşadı"
+title: "Ford Otosan (FROTO) Son 3 Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "Ford Otosan (FROTO), 6 Kasım 2026 günü bir önceki kapanışa göre yüzde 7,8 yükselerek 73,15 TL seviyesinden kapandı."
 date: 2026-11-05T21:00:00.000Z
 category: "borsa"

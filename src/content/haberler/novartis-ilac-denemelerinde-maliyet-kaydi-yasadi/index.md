@@ -1,5 +1,5 @@
 ---
-title: "Novartis ilaç denemelerinde maliyet kaydı yaşadı"
+title: "Novartis İlaç Denemelerinde Maliyet Kaydı Yaşadı"
 description: "İsviçre merkezli ilaç grubu Novartis, geç aşama klinik araştırmalarda başarısız olan iki ilaç nedeniyle yaklaşık 2,2 milyar dolar tutarında yük kaydetti. Şirket, kanser ve multipl skleroz ilaçlarındaki talep artışının ardından tam yıl kâr beklentisini yukarı yönlü revize etti."
 date: 2026-10-27T16:25:03.000Z
 category: "ekonomi"

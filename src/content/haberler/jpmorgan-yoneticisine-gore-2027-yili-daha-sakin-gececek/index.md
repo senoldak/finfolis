@@ -1,5 +1,5 @@
 ---
-title: "JPMorgan yöneticisine göre 2027 yılı daha sakin geçecek"
+title: "JPMorgan Yöneticisine Göre 2027 Yılı Daha Sakin Geçecek"
 description: "JPMorgan küresel birleşme ve satınalmalar başkanı Charlie Bouckaert, 2027 yılının daha sakin bir seyir izleyeceğini ancak özel sermaye fonu çıkışlarında yukarı yönlü bir sürpriz olabileceğini belirtiyor. Satılmayan yatırımların sayısı 30 Eylül 2026 itibarıyla 33.853 seviyesine ulaştı."
 date: 2026-11-06T12:24:22.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "İsviçre Ulusal Bankası politika faizini yüzde 0 seviyesinde tuttu"
+title: "İsviçre Ulusal Bankası Politika Faizini Yüzde 0 Seviyesinde Tuttu"
 description: "İsviçre, küresel sıkılaştırma döngüsüne karşı durarak 2026 yılı aralık ayında faizini değiştirmedi ve yüzde 0 ile dünyanın en düşük politika faizine sahip ülkesi olmayı sürdürdü."
 date: 2026-12-10T12:23:25.000Z
 category: "piyasalar"

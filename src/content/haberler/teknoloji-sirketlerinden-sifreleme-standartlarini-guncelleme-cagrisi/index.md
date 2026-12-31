@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji şirketlerinden şifreleme standartlarını güncelleme çağrısı"
+title: "Teknoloji Şirketlerinden Şifreleme Standartlarını Güncelleme Çağrısı"
 description: "Amazon, Google ve Microsoft'un da yer aldığı teknoloji şirketleri, yapay zekâdaki gelişmeler nedeniyle yeni şifreleme standartlarına geçişin hızlandırılmasını istedi. Cloudflare ise bu geçiş hedefini 2029 yılından 2027 yılına çektiğini duyurdu."
 date: 2026-12-04T08:11:17.000Z
 category: "ekonomi"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "2027"
   - etiket: "Cloudflare mevcut kullanım oranı"
     deger: "yüzde 73"
-grafik: {"baslik":"Cloudflare geçiş hedefi","simge":"banka","birimEtiket":"yıl","birim":200,"satirlar":[{"etiket":"Eski hedef","metin":"2029","deger":2029},{"etiket":"Yeni hedef","metin":"2027","deger":2027}]}
+grafik: {"baslik":"Cloudflare Geçiş Hedefi","simge":"banka","birimEtiket":"yıl","birim":200,"satirlar":[{"etiket":"Eski hedef","metin":"2029","deger":2029},{"etiket":"Yeni hedef","metin":"2027","deger":2027}]}
 why_matters: "Yapay zekânın gelişimi, mevcut şifreleme yöntemlerinin gelecekte savunmasız kalabileceği endişesini artırarak, dijital güvenliğin güncellenmesini gündeme getiriyor."
 key_points:
   - "Teknoloji şirketleri kuantum sonrası şifreleme standartlarına geçiş çağrısı yaptı."

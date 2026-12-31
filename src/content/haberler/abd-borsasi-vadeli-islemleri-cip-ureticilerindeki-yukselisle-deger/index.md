@@ -1,5 +1,5 @@
 ---
-title: "ABD borsası vadeli işlemleri çip üreticilerindeki yükselişle değer kazandı"
+title: "ABD Borsası Vadeli İşlemleri Çip Üreticilerindeki Yükselişle Değer Kazandı"
 description: "ABD borsası vadeli işlemleri, yarı iletken şirketlerindeki artışın etkisiyle üst üste ikinci işlem gününde de yükseliş kaydetti. Yatırımcılar, piyasa kapanışının ardından açıklanacak Micron bilançosuna odaklandı."
 date: 2026-12-17T13:06:35.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "Micron şirketinin finansal sonuçlarının piyasa kapanışından sonra açıklanması"
-tablo: {"baslik":"Bazı şirketlerin piyasa öncesi hisse performansı","sutunlar":["Şirket","Değişim Oranı"],"satirlar":[["Nvidia","+%5,5"],["CarMax","+%6,2"],["Lennar","-%6,9"],["Intel","+%3,0"],["AMD","+%3,4"]]}
+tablo: {"baslik":"Bazı Şirketlerin Piyasa Öncesi Hisse Performansı","sutunlar":["Şirket","Değişim Oranı"],"satirlar":[["Nvidia","+%5,5"],["CarMax","+%6,2"],["Lennar","-%6,9"],["Intel","+%3,0"],["AMD","+%3,4"]]}
 why_matters: "Fed'in faiz politikası beklentileri ve çip sektöründeki şirketlerin finansal performansı, piyasa yönü ve yatırımcı kararları üzerinde belirleyici bir rol oynamaktadır."
 key_points:
   - "Nvidia hisseleri piyasa öncesi işlemlerde yüzde 5,5 değer kazandı."

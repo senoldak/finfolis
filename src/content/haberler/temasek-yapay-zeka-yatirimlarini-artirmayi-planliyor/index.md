@@ -1,5 +1,5 @@
 ---
-title: "Temasek yapay zekâ yatırımlarını artırmayı planlıyor"
+title: "Temasek Yapay Zekâ Yatırımlarını Artırmayı Planlıyor"
 description: "Temasek Singapore başkanı Png Chin Yee, yapay zekâ sektöründeki düşüşü yatırım için bir fırsat olarak değerlendirdiklerini belirtti. Şirket, Singapur dışındaki yapay zekâ yatırımlarını 2031 yılına kadar yüzde 15 oranına çıkarmayı hedefliyor."
 date: 2026-12-09T13:58:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Mart 2026"
   olay: "Portföy büyüklüğü hesaplama dönemi sona erdi"
-grafik: {"baslik":"Temasek yapay zeka yatırım oranı","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Mevcut Oran","metin":"8","deger":8},{"etiket":"2031 Hedefi","metin":"15","deger":15}]}
+grafik: {"baslik":"Temasek Yapay Zeka Yatırım Oranı","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Mevcut Oran","metin":"8","deger":8},{"etiket":"2031 Hedefi","metin":"15","deger":15}]}
 why_matters: "Küresel piyasalarda ABD teknoloji hisselerine ve yapay zekâya olan yoğun ilginin fonların risk profillerini ve uzun vadeli portföylerini nasıl etkilediğini gösteriyor."
 key_points:
   - "Temasek, Singapur dışındaki yapay zekâ yatırımlarını yüzde 15'e çıkarmayı hedefliyor."

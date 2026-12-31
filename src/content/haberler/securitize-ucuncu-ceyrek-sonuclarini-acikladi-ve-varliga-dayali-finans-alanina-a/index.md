@@ -1,5 +1,5 @@
 ---
-title: "Securitize üçüncü çeyrek sonuçlarını açıkladı ve varlığa dayalı finans alanına adım attı"
+title: "Securitize Üçüncü Çeyrek Sonuçlarını Açıkladı ve Varlığa Dayalı Finans Alanına Adım Attı"
 description: "Tokenizasyon platformu Securitize, üçüncü çeyrekte büyüme kaydederken varlığa dayalı finans şirketi River One'ı satın aldığını duyurdu. Şirket hisseleri seans sonrasında yüzde 10 yükseldi."
 date: 2026-11-09T21:24:13.000Z
 category: "piyasalar"

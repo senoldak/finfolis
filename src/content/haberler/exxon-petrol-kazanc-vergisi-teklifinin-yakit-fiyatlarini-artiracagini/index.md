@@ -1,5 +1,5 @@
 ---
-title: "Exxon, petrol kazanç vergisi teklifinin yakıt fiyatlarını artıracağını belirtti"
+title: "Exxon, Petrol Kazanç Vergisi Teklifinin Yakıt Fiyatlarını Artıracağını Belirtti"
 description: "Senatörlerin yüksek kârlar üzerine başlattığı incelemeye yanıt veren şirket, ek verginin yatırımları kısıtlayarak arzı düşüreceğini savundu. Exxon, 30 Eylül'de sona eren üç aylık dönemde 15,4 milyar dolar kâr açıklamıştı."
 date: 2026-12-15T10:00:01.000Z
 category: "piyasalar"

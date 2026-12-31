@@ -1,5 +1,5 @@
 ---
-title: "Xpeng Avrupa'da üretimini artırmayı planlıyor"
+title: "Xpeng Avrupa'da Üretimini Artırmayı Planlıyor"
 description: "Elektrikli araç üreticisi Xpeng, Avrupa'daki üretimini genişletmeyi planlıyor. Şirket yöneticisi Yeqing Zheng, mevcut Avusturya fabrikasındaki hacmin yeterli olmadığını belirtti."
 date: 2026-10-12T16:26:35.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Ekim 2026'da kripto tasfiyeleri 12,5 milyar dolara ulaştı"
+title: "Ekim 2026'da Kripto Tasfiyeleri 12,5 Milyar Dolara Ulaştı"
 description: "Ekim 2026'da toplam kripto tasfiyeleri 12,5 milyar doları bulurken, bu zararın büyük kısmı yükseliş bekleyen yatırımcılardan geldi. Uzun pozisyon alanlar 9,213 milyar dolar kaybetti."
 date: 2026-11-01T15:12:28.000Z
 category: "kripto"

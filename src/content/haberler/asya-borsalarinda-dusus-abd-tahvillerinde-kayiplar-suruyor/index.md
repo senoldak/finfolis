@@ -1,5 +1,5 @@
 ---
-title: "Asya borsalarında düşüş, ABD tahvillerinde kayıplar sürüyor"
+title: "Asya Borsalarında Düşüş, ABD Tahvillerinde Kayıplar Sürüyor"
 description: "Asya Pasifik hisse senedi endeksi yüzde 0,2 gerilerken, yatırımcılar ABD Merkez Bankası'nın gelecek dönemdeki faiz kararlarına odaklandı. Teknoloji sektöründeki düzenleme endişeleri ve jeopolitik gelişmeler piyasalardaki seyri etkiliyor."
 date: 2026-12-30T00:58:59.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Şubat 2027"
   olay: "Teknoloji ve yapay zeka şirketlerinin üst yöneticileri ABD Kongresi'nde ifade verecek"
-tablo: {"baslik":"Piyasa endekslerindeki günlük değişimler","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["MSCI Asya Pasifik","-0,2"],["Kospi","-1,4"],["S&P 500","-0,3"]]}
+tablo: {"baslik":"Piyasa Endekslerindeki Günlük Değişimler","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["MSCI Asya Pasifik","-0,2"],["Kospi","-1,4"],["S&P 500","-0,3"]]}
 why_matters: "Yapay zekâ sektöründeki düzenleme endişeleri ve jeopolitik gerilimlerin tetiklediği enflasyon beklentileri, küresel piyasalarda belirsizliği artırarak yatırımcıların Fed'in faiz politikalarına odaklanmasına neden oluyor."
 key_points:
   - "MSCI Asya Pasifik endeksi yüzde 0,2 geriledi."

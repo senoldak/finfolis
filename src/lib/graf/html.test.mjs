@@ -11,13 +11,13 @@ test('grafHtml: kart iskeleti', () => {
   assert.match(h, /<p class="g-under">Under<\/p>/);
   assert.match(h, /<p class="g-tall">5 %<small>sep\.<\/small><\/p>/);
   assert.match(h, /Kaynak: <a href="https:\/\/www\.ssb\.no\/">SSB<\/a>, tablo 13760/);
-  assert.match(h, /<summary>Rakamları göster<\/summary>/);
+  assert.match(h, /<summary>Rakamları Göster<\/summary>/);
   assert.match(h, /<script type="application\/json" data-graf-punkter>\{"modus":"element"/);
 });
 test('grafHtml: seçenekler', () => {
   const h = grafHtml(d, { id: 'g1', visTittel: false, tabell: false, bred: true, nivaa: 2 });
   assert.match(h, /class="g-kort g-bred"/);
   assert.match(h, /<h2 class="g-tittel sr-only">/);
-  assert.doesNotMatch(h, /Rakamları göster/);
+  assert.doesNotMatch(h, /Rakamları Göster/);
 });
 test('grafHtml: JSON içinde < kaçışlı', () => assert.doesNotMatch(grafHtml({ ...d, serier: [{ navn: 'A', punkter: [{ x: '</script>', y: 1 }] }] }, { id: 'g' }).split('data-graf-punkter>')[1], /<\/script>.*<\/script>/s));

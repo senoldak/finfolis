@@ -1,5 +1,5 @@
 ---
-title: "Bitget Avusturya'da MiCA lisansı alarak Avrupa'ya açılıyor"
+title: "Bitget Avusturya'da MiCA Lisansı Alarak Avrupa'ya Açılıyor"
 description: "Bitget, Avusturya'da kripto varlık saklama ve alım satım hizmetleri için MiCA lisansını aldı. Şirket, düzenleyici pasaport sürecini tamamladıktan sonra Avrupa Ekonomik Alanı genelinde hizmet vermeyi planlıyor."
 date: 2026-12-21T09:00:00.000Z
 category: "kripto"

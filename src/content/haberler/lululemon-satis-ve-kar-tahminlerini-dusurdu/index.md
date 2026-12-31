@@ -1,5 +1,5 @@
 ---
-title: "Lululemon satış ve kâr tahminlerini düşürdü"
+title: "Lululemon Satış ve Kâr Tahminlerini Düşürdü"
 description: "Lululemon, üst yöneticisinin 2027 yılını bir yenilenme yılı olarak tanımladığı dönemde satış ve kâr beklentilerini üçüncü kez aşağı yönlü revize etti. Şirket, pandemi döneminden bu yana en sert satış düşüşünü yaşadı."
 date: 2026-12-09T05:05:00.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027'nin ilk yarısı"
   olay: "Ayakkabı kategorisinden çıkışın tamamlanması"
-tablo: {"baslik":"Satışlardaki düşüş oranları","sutunlar":["Bölge/Kategori","Düşüş Oranı"],"satirlar":[["Genel","yüzde 13"],["ABD","yüzde 19"]]}
-grafik: {"baslik":"Üçüncü çeyrek satış düşüşü","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Genel Satışlar","metin":"13","deger":13},{"etiket":"ABD Satışları","metin":"19","deger":19}]}
+tablo: {"baslik":"Satışlardaki Düşüş Oranları","sutunlar":["Bölge/Kategori","Düşüş Oranı"],"satirlar":[["Genel","yüzde 13"],["ABD","yüzde 19"]]}
+grafik: {"baslik":"Üçüncü Çeyrek Satış Düşüşü","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Genel Satışlar","metin":"13","deger":13},{"etiket":"ABD Satışları","metin":"19","deger":19}]}
 why_matters: "Şirketin ürün stratejisini ve operasyonel odağını değiştirmesi, premium spor giyim sektöründeki rekabetin yoğunlaştığını ve markanın pazar payını korumak için yeniden yapılanma sürecine girdiğini gösteriyor."
 key_points:
   - "Satış ve kâr tahminleri üçüncü kez düşürüldü."

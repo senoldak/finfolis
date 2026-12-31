@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı milyarder Todd Boehly Lukoil'in uluslararası varlıklarını satın almak için anlaşma imzaladı"
+title: "Amerikalı Milyarder Todd Boehly Lukoil'in Uluslararası Varlıklarını Satın Almak İçin Anlaşma İmzaladı"
 description: "Amerikalı iş insanı Todd Boehly'nin liderliğindeki konsorsiyum, Rus petrol şirketi Lukoil'in uluslararası varlıklarını satın almak üzere bir anlaşma imzaladı. Anlaşmanın büyüklüğü 10 milyar dolar değerindeki hisse değişimiyle gerçekleşiyor."
 date: 2026-11-25T20:30:00.000Z
 category: "piyasalar"

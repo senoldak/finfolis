@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği Amazon ve Microsoft bulut birimlerini eşik bekçisi olarak adlandırmaya hazırlanıyor"
+title: "Avrupa Birliği Amazon ve Microsoft Bulut Birimlerini Eşik Bekçisi Olarak Adlandırmaya Hazırlanıyor"
 description: "Avrupa Komisyonu, AWS ve Azure bulut hizmetlerini Dijital Piyasalar Yasası kapsamına almaya hazırlanıyor. Kararın Aralık 2026 tarihinde açıklanması bekleniyor."
 date: 2026-12-01T01:53:40.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "18 Kasım 2025"
   olay: "Avrupa Komisyonu AWS ve Azure piyasa incelemelerini başlattı"
-grafik: {"baslik":"Küresel bulut piyasası payları","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"AWS","metin":"28","deger":28},{"etiket":"Microsoft Azure","metin":"21","deger":21},{"etiket":"Google Cloud","metin":"14","deger":14}]}
+grafik: {"baslik":"Küresel Bulut Piyasası Payları","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"AWS","metin":"28","deger":28},{"etiket":"Microsoft Azure","metin":"21","deger":21},{"etiket":"Google Cloud","metin":"14","deger":14}]}
 why_matters: "Avrupa Birliği'nin bulut hizmetlerini düzenleme kapsamına alması, dijital pazarlar yasasının tüketici platformlarından kurumsal altyapı ve yapay zekâ hizmetlerine genişlemesinin önemli bir testi olarak değerlendiriliyor."
 key_points:
   - "AWS, küresel bulut piyasasının yüzde 28 payına sahip."

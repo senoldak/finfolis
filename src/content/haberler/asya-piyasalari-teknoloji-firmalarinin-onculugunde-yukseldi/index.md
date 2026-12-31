@@ -1,5 +1,5 @@
 ---
-title: "Asya piyasaları teknoloji firmalarının öncülüğünde yükseldi"
+title: "Asya Piyasaları Teknoloji Firmalarının Öncülüğünde Yükseldi"
 description: "Asya hisseleri, yatırımcıların yapay zekâ sektörüne dönmesiyle 30 Kasım 2026 tarihinde yükseliş kaydetti. Piyasalar kasım ayını olumlu bir seyirle kapatmaya hazırlanıyor."
 date: 2026-11-30T05:15:05.000Z
 category: "ekonomi"

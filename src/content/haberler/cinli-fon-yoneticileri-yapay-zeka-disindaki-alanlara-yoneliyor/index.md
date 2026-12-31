@@ -1,5 +1,5 @@
 ---
-title: "Çinli fon yöneticileri yapay zekâ dışındaki alanlara yöneliyor"
+title: "Çinli Fon Yöneticileri Yapay Zekâ Dışındaki Alanlara Yöneliyor"
 description: "Yapay zekâ alanındaki dalgalanmaların ardından Çin'in en başarılı fon yöneticileri yatırımlarını çeşitlendirme kararı aldı. Karar 6 Aralık 2026 tarihinde duyuruldu."
 date: 2026-12-06T00:57:09.000Z
 category: "piyasalar"

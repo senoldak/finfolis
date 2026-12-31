@@ -1,5 +1,5 @@
 ---
-title: "Japonya veri merkezleri için ilk eylem planını açıkladı"
+title: "Japonya Veri Merkezleri İçin İlk Eylem Planını Açıkladı"
 description: "Hükümet, yapay zekâ yatırımlarını desteklemek amacıyla 2035 mali yılına kadar 20 gigavatlık ek kapasite hedefliyor. Plan, yerel halkın itirazlarını gidermek için yeni düzenlemeler içeriyor."
 date: 2026-12-18T09:37:39.000Z
 category: "ekonomi"

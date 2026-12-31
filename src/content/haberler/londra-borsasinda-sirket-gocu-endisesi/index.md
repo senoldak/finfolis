@@ -1,5 +1,5 @@
 ---
-title: "Londra borsasında şirket göçü endişesi"
+title: "Londra Borsasında Şirket Göçü Endişesi"
 description: "Londra borsasındaki şirketlerin ayrılmasını önlemek için hükümete çağrı yapıldı. Compass Group şirketinin New York'a taşınma planı tartışma yarattı."
 date: 2026-11-25T22:01:49.000Z
 category: "piyasalar"

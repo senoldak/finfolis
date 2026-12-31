@@ -1,5 +1,5 @@
 ---
-title: "Google'ın Gemini yapay zekâ modellerine ait kodlar çalındı"
+title: "Google'ın Gemini Yapay Zekâ Modellerine Ait Kodlar Çalındı"
 description: "Alphabet, bir siber saldırganın geçen hafta bulut test ortamına sızarak iki Gemini modelinin kodlarını ele geçirdiğini duyurdu."
 date: 2026-12-29T16:15:51.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Tata Sons halka arz planını Hindistan Merkez Bankası'na bildirmeye hazırlanıyor"
+title: "Tata Sons Halka Arz Planını Hindistan Merkez Bankası'na Bildirmeye Hazırlanıyor"
 description: "Tata Sons, hissedar onayının ardından altı ay içinde halka arz gerçekleştirmeyi planlıyor. Bu plan, Tata Investment ve Tata Chemicals hisselerini yatırımcıların odağına taşıyor."
 date: 2026-12-09T14:20:56.000Z
 category: "piyasalar"

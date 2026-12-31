@@ -1,5 +1,5 @@
 ---
-title: "Fitch Ratings küresel liman görünümünü nötr seviyeye getirdi"
+title: "Fitch Ratings Küresel Liman Görünümünü Nötr Seviyeye Getirdi"
 description: "Fitch Ratings, küresel limanlar sektör görünümünü jeopolitik risklere ve ticaret politikalarındaki belirsizliklere rağmen dirençli hacimler nedeniyle olumsuzdan nötr seviyeye revize etti. Yeni baz senaryoya göre dünya liman elleçlemesinin 2027 yılında yüzde 5 civarında toparlanması bekleniyor."
 date: 2026-12-16T22:00:55.000Z
 category: "piyasalar"

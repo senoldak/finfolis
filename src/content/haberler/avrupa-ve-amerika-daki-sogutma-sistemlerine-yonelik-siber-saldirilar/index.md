@@ -1,5 +1,5 @@
 ---
-title: "Avrupa ve Amerika'daki soğutma sistemlerine yönelik siber saldırılar"
+title: "Avrupa ve Amerika'daki Soğutma Sistemlerine Yönelik Siber Saldırılar"
 description: "Fransa'da yaklaşık 700 süpermarkette dondurucuların sıcaklığının siber saldırganlar tarafından yükseltilmesinin ardından soğuk zincir güvenliği gündeme geldi. Ekim ayında yaşanan olayda bazı üniteler 122°F sıcaklığa ulaştı."
 date: 2026-12-05T13:43:00.000Z
 category: "ekonomi"

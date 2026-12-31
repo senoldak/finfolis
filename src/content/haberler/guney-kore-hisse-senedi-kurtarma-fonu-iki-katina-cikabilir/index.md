@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore hisse senedi kurtarma fonu iki katına çıkabilir"
+title: "Güney Kore Hisse Senedi Kurtarma Fonu İki Katına Çıkabilir"
 description: "Güney Kore'nin hisse senedi kurtarma fonu, finans sektörünün taahhütlerini artırmayı değerlendirmesiyle yaklaşık 20 trilyon von seviyesine yükselebilir. Fonun mevcut taahhüt edilen sermayesi 10,76 trilyon von seviyesinde bulunuyor."
 date: 2026-11-29T07:15:59.000Z
 category: "piyasalar"

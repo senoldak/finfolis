@@ -1,5 +1,5 @@
 ---
-title: "Nippon Light Metal ve Kobe Steel alüminyum işlerini birleştiriyor"
+title: "Nippon Light Metal ve Kobe Steel Alüminyum İşlerini Birleştiriyor"
 description: "Nippon Light Metal ve Kobe Steel, Japonya'daki alüminyum ekstrüzyon faaliyetlerini birleştirmek için nihai anlaşmayı imzaladı. 24 Aralık 2026'da duyurulan anlaşma, şirketlerin rekabet gücünü artırıyor."
 date: 2026-12-24T09:09:35.000Z
 category: "ekonomi"
@@ -27,16 +27,16 @@ coverAlt: "Asya · Nippon Light Metal ve Kobe Steel alüminyum işlerini birleş
 coverSitede: false
 ---
 
-### Stratejik iş birliği ve hedefler
+### Stratejik İş Birliği ve Hedefler
 
 Nippon Light Metal Holdings ve Kobe Steel, Japonya içindeki alüminyum ekstrüzyon iş kollarını birleştirmek üzere kesin bir anlaşmaya vardı. 24 Aralık 2026'da duyurulan bu karar, şirketlerin 15 Haziran 2026'da açıkladıkları ön anlaşmanın devamını oluşturuyor. Bu adım, iki köklü sanayi kuruluşunun operasyonel yapılarını daha verimli hale getirme stratejisinin bir parçası olarak öne çıkıyor.
 
 Söz konusu birleşme, her iki şirketin teknoloji, yönetim kaynakları, müşteri tabanları ve üretim tesislerinin ortak bir havuzda toplanmasını amaçlıyor. Şirketler bu entegrasyon sayesinde, mevcut teknolojilerini birleştirerek yeni alaşımlar geliştirmeyi hedefliyor. Ayrıca, üretim süreçlerinde verimliliği artırarak sürdürülebilirliği desteklemek ve piyasadaki rekabet güçlerini güçlendirmek de temel amaçlar arasında yer alıyor.
 
-### Üretim ve operasyonel yapı
+### Üretim ve Operasyonel Yapı
 
 Ekstrüde alüminyum ürünleri, modern sanayide geniş kullanım alanına sahip. Bu ürünler, pencere çerçeveleri gibi yapı malzemelerinin yanı sıra otomobil ve demir yolu araçlarının yapısal bileşenlerinde yaygın olarak kullanılıyor. Birleşme süreci kapsamında, Nippon Light Metal'in iştiraki Nikkeikin Aluminium Core Technology (Nikkeikin ACT) ile Kobe Steel'in yeni kurulan iştiraki NACTEKX Chofu arasında bir hisse devri gerçekleştirilecek. Kobe Steel, entegrasyon öncesinde yurt içi alüminyum ekstrüzyon işini NACTEKX Chofu'ya devredecek.
 
-### Onay süreci ve takvim
+### Onay Süreci ve Takvim
 
 Ortak bir holding şirketi çatısı altında birleşmeyi öngören süreç, gerekli yasal izinlere tabi. Birleşmenin gerçekleşebilmesi için Japonya Adil Ticaret Komisyonu ve ilgili diğer otoritelerin onayı gerekiyor. Şirketler, tüm yasal süreçlerin tamamlanmasının ardından entegrasyonun 1 Nisan 2027 tarihinde resmi olarak tamamlanmasını planlıyor.

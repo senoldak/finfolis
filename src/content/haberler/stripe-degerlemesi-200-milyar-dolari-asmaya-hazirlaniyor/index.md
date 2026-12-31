@@ -1,5 +1,5 @@
 ---
-title: "Stripe değerlemesi 200 milyar doları aşmaya hazırlanıyor"
+title: "Stripe Değerlemesi 200 Milyar Doları Aşmaya Hazırlanıyor"
 description: "Ödeme sistemleri şirketi Stripe, çalışanlarına yönelik hisse geri alım programı kapsamında değerlemesini 200 milyar dolar seviyesinin üzerine taşımaya hazırlanıyor. Bu yeni rakam, şirketin yıl içindeki 159 milyar dolarlık değerlemesine göre yüzde 20'lik bir artışa işaret ediyor."
 date: 2026-11-24T18:01:57.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "24 Kasım 2026"
   olay: "Şirketin hisse geri alım programı ve değerleme süreci haberleri basında yer aldı."
-tablo: {"baslik":"Stripe değerleme gelişimi","sutunlar":["Dönem","Değerleme (Milyar Dolar)"],"satirlar":[["2023","50"],["Bu yılın başı","159"],["Beklenen","200"]]}
+tablo: {"baslik":"Stripe Değerleme Gelişimi","sutunlar":["Dönem","Değerleme (Milyar Dolar)"],"satirlar":[["2023","50"],["Bu yılın başı","159"],["Beklenen","200"]]}
 why_matters: "Stripe gibi küresel ölçekteki finans teknolojileri şirketlerinin değerleme süreçleri ve hisse geri alım hamleleri, yapay zekâ ve ödeme sistemleri piyasasındaki genel yatırım eğilimlerini yansıtması açısından takip ediliyor."
 key_points:
   - "Stripe değerlemesi 200 milyar doları (182 milyar avro) aşmaya hazırlanıyor."

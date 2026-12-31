@@ -1,5 +1,5 @@
 ---
-title: "Rusya'nın saldırıları sonrası Ukrayna'da elektrik kesintisi"
+title: "Rusya'nın Saldırıları Sonrası Ukrayna'da Elektrik Kesintisi"
 description: "Rusya'nın enerji altyapısına düzenlediği saldırılar sonucunda 600.000 kişi elektriksiz kaldı. Bu gelişme, Çarşamba günü sabah saatlerinde duyuruldu."
 date: 2026-10-14T07:07:56.000Z
 category: "piyasalar"

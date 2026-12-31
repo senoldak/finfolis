@@ -1,5 +1,5 @@
 ---
-title: "Anthropic CEO'su yapay zekâ modellerinin işleyişini tam çözemediklerini açıkladı"
+title: "Anthropic CEO'su Yapay Zekâ Modellerinin İşleyişini Tam Çözemediklerini Açıkladı"
 description: "Anthropic Üst Yöneticisi Dario Amodei, geliştirdikleri yapay zekâ modellerinin iç işleyişini tam olarak çözemediklerini ifade etti. Amodei, bu durumu bir köprü tasarımı yerine bitki yetiştirmeye benzetti."
 date: 2026-12-14T04:18:01.000Z
 category: "borsa"

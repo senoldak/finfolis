@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları 2013 yılından bu yana en büyük yıllık düşüşe hazırlanıyor"
+title: "Altın Fiyatları 2013 Yılından Bu Yana En Büyük Yıllık Düşüşe Hazırlanıyor"
 description: "Fed'in faiz artırımı sinyalleriyle gerileyen altın, ocak ayındaki rekor seviyesinin de altına indi. Değerli metal, yıl boyunca yüzde 18'den fazla değer kaybetti."
 date: 2026-12-31T01:59:43.000Z
 category: "piyasalar"

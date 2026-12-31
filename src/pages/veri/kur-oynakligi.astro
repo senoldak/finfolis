@@ -91,7 +91,7 @@ const gunAd = (g: number) => GUNLER[g];
 const pazartesiOnde = seriler.some((s) => s.id.endsWith('try') && s.gun.satirlar.some((r) => r.grup === 1 && r.anlamli && r.yon === 'yuksek'));
 const ayAnlamliSayisi = seriler.reduce((t, s) => t + s.ay.satirlar.filter((r) => r.anlamli).length, 0);
 
-const baslik = 'Kur oynaklığı';
+const baslik = 'Kur Oynaklığı';
 const description = usd
   ? `Dolar/TL’nin son 30 iş günlük gerçekleşmiş oynaklığı ${gunYaz(usd.son)} itibarıyla yıllık ${yuzde(usd.oynaklik.son30)} oldu; ${yildan(usd.ilk)} bu yanaki oynaklık ${yuzde(usd.oynaklik.uzun)}. Euro/TL, geniş dolar endeksi ve euro/dolar için de oynaklık, 21 iş günlük değişimlerin dağılımı, ay ve gün etkisi: geçmiş istatistik.`
   : 'Dolar/TL, euro/TL, geniş dolar endeksi ve euro/dolar için gerçekleşmiş oynaklık, geçmiş değişimlerin dağılımı ve ay etkisi: geçmiş istatistik.';
@@ -108,7 +108,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title="Kur oynaklığı: dolar/TL, euro/TL ve dolar endeksi" description={description} noindex={!usd}>
+<Base title="Kur Oynaklığı: Dolar/TL, Euro/TL ve Dolar Endeksi" description={description} noindex={!usd}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -143,7 +143,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Gerçekleşmiş oynaklık"
+            baslik="Gerçekleşmiş Oynaklık"
             ipucu="Son 30 ve 90 iş gününün günlük değişimlerinin standart sapması, yıllığa çevrilmiş · Kesik çizgi bütün dönemin oynaklığı"
             kaynak="Kaynak: TCMB (EVDS), Fed (FRED DTWEXBGS), ECB. Hesaplama: finfolis. Haftanın son iş günü gösterildi."
             siklik="hafta"
@@ -156,7 +156,7 @@ const jsonLd = sayfaSemasi({
           />
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Oynaklık özeti</h2>
+            <h2 class="bolum-baslik">Oynaklık Özeti</h2>
             <div class="tablo-sarma">
               <table class="cizelge veri-tablo">
                 <thead>
@@ -193,7 +193,7 @@ const jsonLd = sayfaSemasi({
           </section>
 
           <DagilimGrafik
-            baslik="21 iş günlük değişimlerin dağılımı"
+            baslik="21 İş Günlük Değişimlerin Dağılımı"
             ipucu="Geçmişteki her 21 iş günlük dönemin yüzde değişimi; çubuk o aralıktaki dönemlerin payı · Seri ve dönem seçin"
             kaynak="Kaynak: TCMB (EVDS), Fed (FRED DTWEXBGS), ECB. Hesaplama: finfolis. Dönemler örtüşür: her iş günü bir dönemin sonudur."
             gruplar={dagilimGruplari}
@@ -201,7 +201,7 @@ const jsonLd = sayfaSemasi({
           />
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Geçmiş 21 iş günlük değişimlerin dilimleri</h2>
+            <h2 class="bolum-baslik">Geçmiş 21 İş Günlük Değişimlerin Dilimleri</h2>
             <div class="tablo-sarma">
               <table class="cizelge veri-tablo">
                 <thead>
@@ -246,7 +246,7 @@ const jsonLd = sayfaSemasi({
           </section>
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Ay ve haftanın günü etkisi</h2>
+            <h2 class="bolum-baslik">Ay ve Haftanın Günü Etkisi</h2>
             <div class="tablo-sarma">
               <table class="cizelge veri-tablo">
                 <thead>
@@ -280,11 +280,11 @@ const jsonLd = sayfaSemasi({
 
             {seriler.map((s) => (
               <details class="etki-ayrinti">
-                <summary>{s.ad}: ay ve gün tablosu</summary>
+                <summary>{s.ad}: Ay ve Gün Tablosu</summary>
                 <div class="tablo-sarma">
                   <table class="cizelge veri-tablo">
                     <caption>
-                      Aylık değişim, {ayAdiDonem(s.ay.ilk)} ile {ayAdiDonem(s.ay.son)} arası. Bütün aylar için Kruskal-Wallis: p ={' '}
+                      Aylık Değişim, {ayAdiDonem(s.ay.ilk)} ile {ayAdiDonem(s.ay.son)} Arası. Bütün Aylar İçin Kruskal-Wallis: P ={' '}
                       {pYaz(s.ay.kruskalWallis.p)}, {s.ay.kruskalWallis.anlamli ? 'anlamlı' : 'anlamlı değil'}.
                     </caption>
                     <thead>
@@ -316,7 +316,7 @@ const jsonLd = sayfaSemasi({
                 <div class="tablo-sarma">
                   <table class="cizelge veri-tablo">
                     <caption>
-                      Günlük değişim, {gunYaz(s.ilk)} ile {gunYaz(s.son)} arası. Bütün günler için Kruskal-Wallis: p ={' '}
+                      Günlük Değişim, {gunYaz(s.ilk)} ile {gunYaz(s.son)} Arası. Bütün Günler İçin Kruskal-Wallis: P ={' '}
                       {pYaz(s.gun.kruskalWallis.p)}, {s.gun.kruskalWallis.anlamli ? 'anlamlı' : 'anlamlı değil'}.
                     </caption>
                     <thead>
@@ -350,7 +350,7 @@ const jsonLd = sayfaSemasi({
           </section>
 
           <section class="bolum prose veri-aciklama">
-            <h2 class="bolum-baslik">Bu rakamlar nasıl hesaplanıyor?</h2>
+            <h2 class="bolum-baslik">Bu Rakamlar Nasıl Hesaplanıyor?</h2>
             <p>
               Gerçekleşmiş oynaklık, son 30 ya da 90 iş gününün günlük logaritmik değişimlerinin standart sapmasıdır; bir yılda
               252 iş günü varsayılarak yıllığa çevrilir. Oynaklık kurun yönünü değil, günden güne ne kadar dalgalandığını ölçer.

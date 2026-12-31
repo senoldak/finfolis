@@ -1,5 +1,5 @@
 ---
-title: "Almanya imalat sektörü PMI verisi aralık ayında beklentinin altında kaldı"
+title: "Almanya İmalat Sektörü PMI Verisi Aralık Ayında Beklentinin Altında Kaldı"
 description: "Almanya'da aralık ayı öncü imalat PMI verisi 52,1 seviyesinde gerçekleşti. Piyasa beklentisi verinin 54,6 seviyesinde olması yönündeydi."
 date: 2026-12-16T08:30:04.000Z
 category: "ekonomi"
@@ -14,8 +14,8 @@ rakamlar:
     deger: "52,3"
   - etiket: "Bileşik PMI"
     deger: "53,1"
-tablo: {"baslik":"Almanya aralık ayı öncü PMI verileri","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["İmalat PMI","52,1","54,6"],["Hizmet PMI","52,3","54,5"],["Bileşik PMI","53,1","55,4"]]}
-grafik: {"baslik":"Aralık ayı PMI verileri","simge":"sepet","birimEtiket":"endeks değeri","birim":5,"satirlar":[{"etiket":"İmalat PMI","metin":"52,1","deger":52.1},{"etiket":"Hizmet PMI","metin":"52,3","deger":52.3},{"etiket":"Bileşik PMI","metin":"53,1","deger":53.1}]}
+tablo: {"baslik":"Almanya Aralık Ayı Öncü PMI Verileri","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["İmalat PMI","52,1","54,6"],["Hizmet PMI","52,3","54,5"],["Bileşik PMI","53,1","55,4"]]}
+grafik: {"baslik":"Aralık Ayı PMI Verileri","simge":"sepet","birimEtiket":"endeks değeri","birim":5,"satirlar":[{"etiket":"İmalat PMI","metin":"52,1","deger":52.1},{"etiket":"Hizmet PMI","metin":"52,3","deger":52.3},{"etiket":"Bileşik PMI","metin":"53,1","deger":53.1}]}
 why_matters: "Almanya ekonomisindeki yavaşlama ve fiyat baskılarının hafiflemesi, Avrupa Merkez Bankası'nın faiz politikası kararlarını etkileyebilecek bir gelişme olarak izleniyor."
 key_points:
   - "İmalat PMI 52,1 ile 54,6 olan beklentinin altında kaldı."

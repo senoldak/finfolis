@@ -1,5 +1,5 @@
 ---
-title: "Ethereum geliştiricileri Glamsterdam güncellemesi için test tarihi belirledi"
+title: "Ethereum Geliştiricileri Glamsterdam Güncellemesi İçin Test Tarihi Belirledi"
 description: "Ethereum kurucu ortağı Vitalik Buterin, Glamsterdam güncellemesinin aceleye getirilmemesi konusunda uyarıda bulundu. Geliştiriciler test aşaması için 15 Aralık 2026 tarihini hedefliyor."
 date: 2026-11-28T11:00:35.000Z
 category: "kripto"

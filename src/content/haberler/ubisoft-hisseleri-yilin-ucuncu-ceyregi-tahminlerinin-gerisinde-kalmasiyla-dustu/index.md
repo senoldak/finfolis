@@ -1,5 +1,5 @@
 ---
-title: "Ubisoft hisseleri yılın üçüncü çeyreği tahminlerinin gerisinde kalmasıyla düştü"
+title: "Ubisoft Hisseleri Yılın Üçüncü Çeyreği Tahminlerinin Gerisinde Kalmasıyla Düştü"
 description: "Ubisoft'un üçüncü çeyrek için beklenenden düşük rezervasyon tahmininde bulunması ve hisselerin gerilemesi piyasalarda yankı buldu. Şirket hisseleri bu yıl yüzde 42 oranında düşüş kaydetti."
 date: 2026-11-20T10:31:44.000Z
 category: "ekonomi"

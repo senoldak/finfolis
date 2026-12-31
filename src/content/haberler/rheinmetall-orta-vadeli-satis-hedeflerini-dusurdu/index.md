@@ -1,5 +1,5 @@
 ---
-title: "Rheinmetall orta vadeli satış hedeflerini düşürdü"
+title: "Rheinmetall Orta Vadeli Satış Hedeflerini Düşürdü"
 description: "Alman savunma şirketi Rheinmetall, yaşanan aksaklıklar ve iptal edilen sözleşmeler sonrasında orta vadeli satış beklentisini aşağı çekti. Şirket, 2030 yılı için satış tahminini 33 ila 37 milyar euro aralığına indirdi."
 date: 2026-11-27T11:27:20.000Z
 category: "piyasalar"

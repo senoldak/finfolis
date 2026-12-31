@@ -1,5 +1,5 @@
 ---
-title: "Singapur vergi tasarrufunda İrlanda'yı geride bıraktı"
+title: "Singapur Vergi Tasarrufunda İrlanda'yı Geride Bıraktı"
 description: "Amerikalı çokuluslu şirketler geçen yıl Singapur üzerinden en az 11,6 milyar dolar vergi tasarrufu sağladı ve Singapur, büyük ABD şirketleri için vergi indiriminde İrlanda ve İsviçre'yi geride bıraktı."
 date: 2026-12-09T07:56:36.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3,2 milyar dolar"
   - etiket: "Singapur büyüme"
     deger: "yüzde 6,1"
-grafik: {"baslik":"ABD'li şirketlerin vergi tasarrufları","simge":"lira","birimEtiket":"milyar dolar","birim":1,"satirlar":[{"etiket":"Singapur","metin":"11,6","deger":11.6},{"etiket":"İrlanda","metin":"9,3","deger":9.3},{"etiket":"İsviçre","metin":"3,2","deger":3.2}]}
+grafik: {"baslik":"ABD'li Şirketlerin Vergi Tasarrufları","simge":"lira","birimEtiket":"milyar dolar","birim":1,"satirlar":[{"etiket":"Singapur","metin":"11,6","deger":11.6},{"etiket":"İrlanda","metin":"9,3","deger":9.3},{"etiket":"İsviçre","metin":"3,2","deger":3.2}]}
 why_matters: "Küresel vergi kurallarının değiştiği bir dönemde çokuluslu şirketlerin kar ve yatırımlarını hangi ülkelerde tuttuğu, uluslararası vergi gelirleri ve ekonomik rekabet açısından yakından izleniyor."
 key_points:
   - "Singapur, ABD şirketleri için vergi tasarrufunda İrlanda ve İsviçre'yi geride bıraktı."

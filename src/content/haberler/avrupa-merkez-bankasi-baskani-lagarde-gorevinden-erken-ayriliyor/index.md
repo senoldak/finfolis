@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankası Başkanı Lagarde görevinden erken ayrılıyor"
+title: "Avrupa Merkez Bankası Başkanı Lagarde Görevinden Erken Ayrılıyor"
 description: "Avrupa Merkez Bankası (ECB) Başkanı Christine Lagarde, görev süresinin bitimine dokuz ay kala istifa edeceğini duyurdu. Bu gelişme, Avrupa Birliği liderlerine Fransa'daki seçimler öncesinde yeni bir başkan belirleme süreci için zaman tanıyor."
 date: 2026-10-29T14:57:40.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "Avrupa Birliği liderlerinin zirve toplantısı"
-tablo: {"baslik":"Avrupa Merkez Bankası başkanlığı için öne çıkan adaylar","sutunlar":["Aday","Unvan/Geçmiş"],"satirlar":[["Klaas Knot","Hollanda Merkez Bankası eski başkanı"],["Pablo Hernandez de Cos","Uluslararası Ödemeler Bankası genel müdürü"],["Joachim Nagel","Bundesbank başkanı"]]}
+tablo: {"baslik":"Avrupa Merkez Bankası Başkanlığı İçin Öne Çıkan Adaylar","sutunlar":["Aday","Unvan/Geçmiş"],"satirlar":[["Klaas Knot","Hollanda Merkez Bankası eski başkanı"],["Pablo Hernandez de Cos","Uluslararası Ödemeler Bankası genel müdürü"],["Joachim Nagel","Bundesbank başkanı"]]}
 why_matters: "ECB'nin para politikası kararları, 21 ülkenin borçlanma maliyetlerini ve ekonomik istikrarını doğrudan etkilediği için başkanlık değişimi yakından takip ediliyor."
 key_points:
   - "Christine Lagarde 7 Şubat 2027 tarihinde görevinden ayrılacak."

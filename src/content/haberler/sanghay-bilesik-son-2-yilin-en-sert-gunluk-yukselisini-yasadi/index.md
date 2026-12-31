@@ -1,5 +1,5 @@
 ---
-title: "Şanghay Bileşik son 2 yılın en sert günlük yükselişini yaşadı"
+title: "Şanghay Bileşik Son 2 Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "Şanghay Bileşik, 27 Kasım 2026 günü bir önceki kapanışa göre yüzde 3,7 yükselerek 3.606,49 puan seviyesinden kapandı."
 date: 2026-11-26T21:00:00.000Z
 category: "borsa"

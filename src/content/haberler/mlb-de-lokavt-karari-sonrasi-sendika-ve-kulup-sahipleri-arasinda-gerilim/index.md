@@ -1,5 +1,5 @@
 ---
-title: "MLB'de lokavt kararı sonrası sendika ve kulüp sahipleri arasında gerilim"
+title: "MLB'de Lokavt Kararı Sonrası Sendika ve Kulüp Sahipleri Arasında Gerilim"
 description: "Beyzbol liginde kulüp sahiplerinin maaş sınırı teklifini desteklemek amacıyla başlattığı lokavt, oyuncular birliği tarafından tepkiyle karşılandı. 2 Aralık 2026 tarihinde başlayan süreç, 24 Mart'ta planlanan sezon açılışını tehdit ediyor."
 date: 2026-12-02T20:22:48.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "24 Mart"
   olay: "Sezon açılışı"
-tablo: {"baslik":"MLB maaş düzenlemesi teklifi","sutunlar":["Kategori","Detay"],"satirlar":[["Maaş bütçesi sınırı (2028)","258,2 milyon dolar"],["Serbest oyuncu teklif sınırı","yüzde 15"]]}
+tablo: {"baslik":"MLB Maaş Düzenlemesi Teklifi","sutunlar":["Kategori","Detay"],"satirlar":[["Maaş bütçesi sınırı (2028)","258,2 milyon dolar"],["Serbest oyuncu teklif sınırı","yüzde 15"]]}
 why_matters: "Beyzbol ligindeki bu iş durdurma kararı, sporun ekonomik yapısını değiştirebilecek bir maaş sınırı tartışmasını beraberinde getirerek hem sezonun geleceğini hem de oyuncu sözleşmelerini belirsizliğe sürüklüyor."
 cover: kapak.png
 coverAlt: "İş durdurma sayısı 10"

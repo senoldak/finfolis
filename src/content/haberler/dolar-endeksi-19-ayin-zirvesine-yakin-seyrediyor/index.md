@@ -1,5 +1,5 @@
 ---
-title: "Dolar endeksi 19 ayın zirvesine yakın seyrediyor"
+title: "Dolar Endeksi 19 Ayın Zirvesine Yakın Seyrediyor"
 description: "ABD'de açıklanan perakende satış verileri ve yükselen ithalat fiyatları, Fed'in faiz artırımına gideceği beklentilerini güçlendirdi. Dolar endeksi, bu gelişmelerle birlikte 19 ayın en yüksek seviyelerine yakın bir noktada işlem görüyor."
 date: 2026-11-18T07:05:00.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "19 Kasım 2026"
   olay: "ABD merkez bankasının Ekim ayı toplantı tutanaklarının açıklanması ve Avustralya'da istihdam raporunun yayımlanması"
-tablo: {"baslik":"Para birimlerinin dolar karşısındaki değişimi","sutunlar":["Para Birimi","Değişim Oranı","Son Fiyat"],"satirlar":[["Euro","-%0,14","1,0982"],["Japon Yeni","+%0,08","159,25"],["İngiliz Sterlini","-%0,13","1,3191"],["Avustralya Doları","-%0,18","0,6719"]]}
-grafik: {"baslik":"Ekim ayı ABD ekonomik verileri","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"Perakende satış artışı","metin":"0,2","deger":0.2},{"etiket":"İthalat fiyat artışı","metin":"1,1","deger":1.1}]}
+tablo: {"baslik":"Para Birimlerinin Dolar Karşısındaki Değişimi","sutunlar":["Para Birimi","Değişim Oranı","Son Fiyat"],"satirlar":[["Euro","-%0,14","1,0982"],["Japon Yeni","+%0,08","159,25"],["İngiliz Sterlini","-%0,13","1,3191"],["Avustralya Doları","-%0,18","0,6719"]]}
+grafik: {"baslik":"Ekim Ayı ABD Ekonomik Verileri","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"Perakende satış artışı","metin":"0,2","deger":0.2},{"etiket":"İthalat fiyat artışı","metin":"1,1","deger":1.1}]}
 why_matters: "ABD Merkez Bankası'nın faiz politikasına dair beklentiler, küresel sermaye akışlarını ve para birimlerinin değerini doğrudan etkilediği için piyasalar tarafından yakından takip ediliyor."
 key_points:
   - "Dolar endeksi 103,67 seviyesine yükselerek 19 ayın zirvesine yakın seyretti."

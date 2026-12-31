@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Orta Doğu'daki gelişmelerle yükseldi"
+title: "Petrol Fiyatları Orta Doğu'daki Gelişmelerle Yükseldi"
 description: "Hürmüz Boğazı'ndaki saldırılar ve sevkiyat aksaklıkları petrol fiyatlarının varil başına 1 doların üzerinde artmasını sağladı. Brent ham petrolünün varil fiyatı 91,96 dolar seviyesine yükseldi."
 date: 2026-12-01T07:47:29.000Z
 category: "ekonomi"

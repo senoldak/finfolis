@@ -1,5 +1,5 @@
 ---
-title: "Yabancı yatırımcılar 11 Aralık haftasında hisse senedi alımı yaptı"
+title: "Yabancı Yatırımcılar 11 Aralık Haftasında Hisse Senedi Alımı Yaptı"
 description: "Yurt dışında yerleşik kişiler, 11 Aralık ile biten haftada 298,4 milyon dolarlık net hisse senedi alımı yaptı. Aynı dönemde borçlanma araçlarında net satış görüldü."
 date: 2026-12-17T11:56:34.862Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
     deger: "29,9 milyar dolar"
   - etiket: "Devlet borçlanma stoku"
     deger: "13,0 milyar dolar"
-tablo: {"baslik":"11 Aralık haftası portföy değişimleri (milyon dolar)","sutunlar":["Varlık Türü","Net Değişim"],"satirlar":[["Hisse Senedi","+298,4"],["Devlet İç Borçlanma","-235,5"],["Özel Sektör Borçlanma","-62,7"],["Toplam","-183,6"]]}
+tablo: {"baslik":"11 Aralık Haftası Portföy Değişimleri (Milyon Dolar)","sutunlar":["Varlık Türü","Net Değişim"],"satirlar":[["Hisse Senedi","+298,4"],["Devlet İç Borçlanma","-235,5"],["Özel Sektör Borçlanma","-62,7"],["Toplam","-183,6"]]}
 why_matters: "Yabancı yatırımcıların portföy hareketleri, Türkiye piyasalarına yönelik sermaye akışının yönünü ve yatırımcı iştahını anlamak açısından takip edilen temel göstergelerden biridir."
 key_points:
   - "11 Aralık haftasında 298,4 milyon dolarlık net hisse senedi alımı yapıldı."

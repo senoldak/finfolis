@@ -1,5 +1,5 @@
 ---
-title: "Merkez bankalarının altın alımları ekimde 7'nci ayına girdi"
+title: "Merkez Bankalarının Altın Alımları Ekimde 7'nci Ayına Girdi"
 description: "Dünya genelindeki merkez bankaları ekim ayında net 40 ton altın alarak üst üste yedinci ayda da alımlarını sürdürdü. Böylece yıl başından ekim sonuna kadar yapılan toplam altın alımı 268 tona ulaştı."
 date: 2026-12-07T07:12:26.000Z
 category: "piyasalar"

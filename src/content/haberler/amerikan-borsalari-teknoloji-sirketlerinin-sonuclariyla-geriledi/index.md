@@ -1,5 +1,5 @@
 ---
-title: "Amerikan borsaları teknoloji şirketlerinin sonuçlarıyla geriledi"
+title: "Amerikan Borsaları Teknoloji Şirketlerinin Sonuçlarıyla Geriledi"
 description: "Wall Street hisseleri, yapay zeka yatırımlarının getirilerine dair endişelerin artmasıyla cuma günü erken saatlerde düştü. Nasdaq endeksi yüzde 2,2'den fazla geriledi."
 date: 2026-10-30T14:18:00.000Z
 category: "ekonomi"

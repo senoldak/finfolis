@@ -1,5 +1,5 @@
 ---
-title: "JPMorgan, Strategy'nin düşen mNAV değerini Bitcoin teslim bayrağı olarak değerlendirdi"
+title: "JPMorgan, Strategy'nin Düşen mNAV Değerini Bitcoin Teslim Bayrağı Olarak Değerlendirdi"
 description: "JPMorgan analistleri, Strategy'nin piyasa net varlık değeri çarpanının rekor seviyede düşmesini Bitcoin piyasasında bir teslimiyet işareti olarak yorumladı. Bitcoin kâr/zarar arz oranı 11 yılın en düşük seviyesine geriledi."
 date: 2026-11-27T11:14:28.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Hindistan'da tüketici enflasyonu kasım ayında yüzde 6,17 oldu"
+title: "Hindistan'da Tüketici Enflasyonu Kasım Ayında Yüzde 6,17 Oldu"
 description: "Tüketici fiyatları kasım ayında ekim ayındaki yüzde 6,09 seviyesinden artış gösterdi. Gıda enflasyonu ise yüzde 9,04 düzeyine yükseldi."
 date: 2026-12-14T11:14:18.000Z
 category: "piyasalar"

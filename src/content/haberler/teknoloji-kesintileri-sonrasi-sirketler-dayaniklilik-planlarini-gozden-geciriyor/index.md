@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji kesintileri sonrası şirketler dayanıklılık planlarını gözden geçiriyor"
+title: "Teknoloji Kesintileri Sonrası Şirketler Dayanıklılık Planlarını Gözden Geçiriyor"
 description: "Yaşanan teknoloji kesintileri, kurumların bilgi işlem altyapılarını ve iş sürekliliği planlarını yeniden değerlendirmesine yol açtı. Federal Havacılık İdaresinin uçuşları durdurma kararı 1,5 milyondan fazla yolcuyu etkiledi."
 date: 2026-11-18T17:08:44.000Z
 category: "ekonomi"

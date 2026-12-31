@@ -1,5 +1,5 @@
 ---
-title: "Türkiye ve Ukrayna 10 milyar dolarlık ticaret hedefine odaklandı"
+title: "Türkiye ve Ukrayna 10 Milyar Dolarlık Ticaret Hedefine Odaklandı"
 description: "Türkiye ve Ukrayna arasındaki serbest ticaret anlaşması kapsamında gümrük vergisi düzenlemeleri 1 Ocak 2027 itibarıyla yürürlüğe giriyor. İki ülke, devam eden savaşa rağmen ikili ticaret hacmini 10 milyar dolara çıkarmayı hedefliyor."
 date: 2026-12-31T06:58:57.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Gümrük vergisi indirimlerinin yürürlüğe girmesi"
-tablo: {"baslik":"2026'nın ilk 10 ayında en çok ihraç edilen ürünler","sutunlar":["Ürün Grubu","Tutar (Milyon Dolar)"],"satirlar":[["Elektrikli makine ve teçhizat","736,8"],["Demir ve çelik","541,2"],["Gemi ve yüzer taşıtlar","347,4"]]}
+tablo: {"baslik":"2026'nın İlk 10 Ayında En Çok İhraç Edilen Ürünler","sutunlar":["Ürün Grubu","Tutar (Milyon Dolar)"],"satirlar":[["Elektrikli makine ve teçhizat","736,8"],["Demir ve çelik","541,2"],["Gemi ve yüzer taşıtlar","347,4"]]}
 why_matters: "Serbest ticaret anlaşması, iki ülke arasındaki gümrük vergisi düzenlemelerini değiştirerek ticari ilişkilerde yeni bir süreci başlatmayı amaçlıyor."
 key_points:
   - "İkili ticaret hacmi hedefi 10 milyar dolar olarak belirlendi."

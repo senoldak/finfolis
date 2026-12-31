@@ -1,5 +1,5 @@
 ---
-title: "Marks & Spencer üst yöneticisinden hükümete vergi eleştirisi"
+title: "Marks & Spencer Üst Yöneticisinden Hükümete Vergi Eleştirisi"
 description: "Marks & Spencer Üst Yöneticisi Stuart Machin, İşçi Partisi hükümetinin son üç bütçeyle yaklaşık 73 milyar sterlinlik ek vergi yükü getirdiğini savundu. Machin, bu durumu tarihin en büyük vergi gasplarından biri olarak nitelendirdi."
 date: 2026-11-04T10:14:09.000Z
 category: "piyasalar"

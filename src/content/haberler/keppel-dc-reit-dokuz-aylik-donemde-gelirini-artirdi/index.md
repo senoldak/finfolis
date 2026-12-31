@@ -1,5 +1,5 @@
 ---
-title: "Keppel DC Reit dokuz aylık dönemde gelirini artırdı"
+title: "Keppel DC Reit Dokuz Aylık Dönemde Gelirini Artırdı"
 description: "Keppel DC Reit, 30 Eylül ile sona eren dokuz aylık dönemde hisse başına dağıtımı yüzde 11,7 oranında artırarak 8,571 sente yükseltti. Şirket, bu dönemdeki dağıtılabilir gelirinin de yükseldiğini duyurdu."
 date: 2026-10-23T01:56:00.000Z
 category: "ekonomi"

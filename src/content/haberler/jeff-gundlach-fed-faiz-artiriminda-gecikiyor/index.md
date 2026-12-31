@@ -1,5 +1,5 @@
 ---
-title: "Jeff Gundlach: Fed faiz artırımında gecikiyor"
+title: "Jeff Gundlach: Fed Faiz Artırımında Gecikiyor"
 description: "DoubleLine Group Üst Yöneticisi Jeff Gundlach, ABD Merkez Bankası'nın faiz oranlarını sabit tutma kararını eleştirdi. Gundlach, bankanın mevcut ekonomik ortamda faiz artırmakta tereddüt etmesini sorguladı."
 date: 2026-10-28T19:40:49.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Aralık 2026"
   olay: "Fed'in bir sonraki faiz toplantısı"
-tablo: {"baslik":"Ekonomik göstergeler","sutunlar":["Gösterge","Oran"],"satirlar":[["Fed faiz aralığı","3,75% - 4%"],["2 yıllık Hazine tahvili","4,7%"],["Fed enflasyon hedefi","yüzde 2"]]}
+tablo: {"baslik":"Ekonomik Göstergeler","sutunlar":["Gösterge","Oran"],"satirlar":[["Fed faiz aralığı","3,75% - 4%"],["2 yıllık Hazine tahvili","4,7%"],["Fed enflasyon hedefi","yüzde 2"]]}
 why_matters: "Fed'in faiz kararları, borçlanma maliyetlerini ve küresel piyasalardaki yatırım iştahını doğrudan etkilediği için yakından takip ediliyor."
 key_points:
   - "Fed'in faizleri sabit tutma kararı"

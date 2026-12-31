@@ -1,5 +1,5 @@
 ---
-title: "Anduril çalışana hisse satış teklifiyle 90 milyar dolara değerleniyor"
+title: "Anduril Çalışana Hisse Satış Teklifiyle 90 Milyar Dolara Değerleniyor"
 description: "Savunma teknolojileri girişimi Anduril, çalışanların hisse satmasına olanak tanırken şirketin değerlemesini 90 milyar dolara taşıyor. Teklif 1,3 milyar dolarla sınırlı."
 date: 2026-10-14T20:24:13.000Z
 category: "piyasalar"

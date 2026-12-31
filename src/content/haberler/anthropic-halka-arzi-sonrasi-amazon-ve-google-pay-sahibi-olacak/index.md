@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arzı sonrası Amazon ve Google pay sahibi olacak"
+title: "Anthropic Halka Arzı Sonrası Amazon ve Google Pay Sahibi Olacak"
 description: "Yapay zekâ şirketi Anthropic, halka arz sürecinde 64,4 milyar dolara kadar sermaye toplamayı hedefliyor. Süreç sonunda Amazon ve Google'ın şirkette önemli oranda pay sahibi olması öngörülüyor."
 date: 2026-11-18T02:48:38.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "18 Kasım 2026"
   olay: "Halka arz fiyatının belirlenmesi"
-tablo: {"baslik":"Halka arz sonrası beklenen pay oranları","sutunlar":["Şirket","Beklenen Pay Oranı"],"satirlar":[["Amazon","Yüzde 15"],["Google","Yüzde 14"]]}
+tablo: {"baslik":"Halka Arz Sonrası Beklenen Pay Oranları","sutunlar":["Şirket","Beklenen Pay Oranı"],"satirlar":[["Amazon","Yüzde 15"],["Google","Yüzde 14"]]}
 why_matters: "Amazon ve Google'ın Anthropic'teki pay oranları, şirketler arasındaki yakın bağları ve yapay zekâ alanındaki ortaklıkları ortaya koyuyor."
 key_points:
   - "Halka arzda 64,4 milyar dolar hedef"

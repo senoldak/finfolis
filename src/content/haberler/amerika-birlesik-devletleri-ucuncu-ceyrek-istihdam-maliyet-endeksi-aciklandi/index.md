@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri üçüncü çeyrek istihdam maliyet endeksi açıklandı"
+title: "Amerika Birleşik Devletleri Üçüncü Çeyrek İstihdam Maliyet Endeksi Açıklandı"
 description: "Amerika Birleşik Devletleri'nde üçüncü çeyrek istihdam maliyet endeksi yüzde 0,8 arttı. Veriler, iş gücü maliyet baskılarının görece sınırlı kaldığını gösteriyor."
 date: 2026-10-30T12:30:08.000Z
 category: "ekonomi"

@@ -17,12 +17,12 @@ const description =
 const jsonLd = sayfaSemasi({ yol, ad: 'Mevduat getirisi hesaplama', aciklama: description });
 ---
 
-<Base title="Mevduat getirisi hesaplama" description={description}>
+<Base title="Mevduat Getirisi Hesaplama" description={description}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container hesap-sayfa">
     <Breadcrumb yol={yol} />
     <header class="sayfa-bas sayfa-bas-duz">
-      <h1>Mevduat getirisi hesaplama</h1>
+      <h1>Mevduat Getirisi Hesaplama</h1>
       <p>Brüt faiz, stopaj ve net getiri</p>
     </header>
 
@@ -79,7 +79,7 @@ const jsonLd = sayfaSemasi({ yol, ad: 'Mevduat getirisi hesaplama', aciklama: de
       </form>
 
       <section class="prose hesap-aciklama">
-        <h2>Nasıl hesaplanır?</h2>
+        <h2>Nasıl Hesaplanır?</h2>
         <p>Türk lirası vadeli mevduatta faiz, yılı 365 gün sayarak basit faizle hesaplanır:</p>
         <p class="formul">Brüt faiz = Anapara × (Yıllık faiz / 100) × (Gün / 365)</p>
         <p class="formul">Stopaj = Brüt faiz × (Stopaj oranı / 100)</p>

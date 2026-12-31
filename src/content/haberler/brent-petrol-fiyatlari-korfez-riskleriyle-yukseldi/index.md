@@ -1,5 +1,5 @@
 ---
-title: "Brent petrol fiyatları körfez riskleriyle yükseldi"
+title: "Brent Petrol Fiyatları Körfez Riskleriyle Yükseldi"
 description: "Petrol fiyatları, Körfez'deki artan riskler ve arz endişeleriyle yükseliş gösterdi. ICE Brent yüzde 4 artışla varil başına 113 doların hemen üzerinde kapandı."
 date: 2026-10-23T10:00:33.000Z
 category: "piyasalar"

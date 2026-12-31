@@ -1,5 +1,5 @@
 ---
-title: "Sosyal güvenlik yaşam maliyeti zammı 2027 için yüzde 3,5 ve yüzde 3,6 arasında bekleniyor"
+title: "Sosyal Güvenlik Yaşam Maliyeti Zammı 2027 İçin Yüzde 3,5 ve Yüzde 3,6 Arasında Bekleniyor"
 description: "Sosyal Güvenlik İdaresinin 2027 yılı yaşam maliyeti düzeltmesini çarşamba günü açıklaması bekleniyor. Uzman tahminlerine göre bu artış yüzde 3,5 ile yüzde 3,6 arasında değişebilir."
 date: 2026-10-13T18:51:08.000Z
 category: "piyasalar"

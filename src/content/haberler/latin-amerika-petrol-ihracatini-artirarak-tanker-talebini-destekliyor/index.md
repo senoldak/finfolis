@@ -1,5 +1,5 @@
 ---
-title: "Latin Amerika petrol ihracatını artırarak tanker talebini destekliyor"
+title: "Latin Amerika Petrol İhracatını Artırarak Tanker Talebini Destekliyor"
 description: "Bölgenin ham petrol ihracatı üçüncü çeyrekte günlük 5,8 milyon varile ulaştı. Yeni üretim alanları ve artan sevkiyatlar küresel enerji piyasalarını yeniden şekillendiriyor."
 date: 2026-12-13T22:00:59.000Z
 category: "piyasalar"

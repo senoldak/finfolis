@@ -1,5 +1,5 @@
 ---
-title: "Ukrayna, Rus enerji tesislerine saldırıları yeniden başlatacak"
+title: "Ukrayna, Rus Enerji Tesislerine Saldırıları Yeniden Başlatacak"
 description: "Ukrayna Devlet Başkanı Volodimir Zelenskiy, Rusya'nın ateşkes anlaşmasına uymaması nedeniyle enerji hedeflerine yönelik saldırılara yeniden başlayacaklarını açıkladı. Ülke, bu saldırıları üç gün süreyle durdurmuştu."
 date: 2026-10-15T07:46:30.000Z
 category: "piyasalar"

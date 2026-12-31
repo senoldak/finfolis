@@ -1,5 +1,5 @@
 ---
-title: "Kilo verme ilaçları İngiltere'de yılbaşı gıda satışlarını etkileyebilir"
+title: "Kilo Verme İlaçları İngiltere'de Yılbaşı Gıda Satışlarını Etkileyebilir"
 description: "Baringa danışmanlık şirketinin analizine göre, GLP-1 grubu kilo verme ilacı kullananların alışveriş alışkanlıklarındaki değişim, yılbaşı dönemi gıda satışlarını etkiliyor. Bu durumun toplam satışlarda yaklaşık 97,9 milyon sterlin azalmaya yol açabileceği öngörülüyor."
 date: 2026-12-12T06:00:29.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "12 Aralık 2026"
   olay: "Haberin yayınlanma tarihi"
-tablo: {"baslik":"Kategorilere göre beklenen harcama düşüşü","sutunlar":["Kategori","Düşüş (Milyon Sterlin)"],"satirlar":[["Alkol","21,2"],["Çikolata ve tatlılar","15,8"],["Et ürünleri","15,1"]]}
-grafik: {"baslik":"Kilo verme ilacı kullanıcılarının harcama azaltması beklenen kategoriler","simge":"sepet","birimEtiket":"milyon sterlin","birim":2,"satirlar":[{"etiket":"Alkol","metin":"21,2","deger":21.2},{"etiket":"Çikolata ve tatlı","metin":"15,8","deger":15.8},{"etiket":"Et ürünleri","metin":"15,1","deger":15.1}]}
+tablo: {"baslik":"Kategorilere Göre Beklenen Harcama Düşüşü","sutunlar":["Kategori","Düşüş (Milyon Sterlin)"],"satirlar":[["Alkol","21,2"],["Çikolata ve tatlılar","15,8"],["Et ürünleri","15,1"]]}
+grafik: {"baslik":"Kilo Verme İlacı Kullanıcılarının Harcama Azaltması Beklenen Kategoriler","simge":"sepet","birimEtiket":"milyon sterlin","birim":2,"satirlar":[{"etiket":"Alkol","metin":"21,2","deger":21.2},{"etiket":"Çikolata ve tatlı","metin":"15,8","deger":15.8},{"etiket":"Et ürünleri","metin":"15,1","deger":15.1}]}
 why_matters: "GLP-1 ilaçlarının yaygınlaşması, tüketici alışkanlıklarını değiştirerek gıda ve içecek sektöründeki harcama kalıplarını dönüştürüyor."
 key_points:
   - "Yılbaşı döneminde gıda satışlarında 97,9 milyon sterlinlik düşüş öngörülüyor"

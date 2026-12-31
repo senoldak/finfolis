@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri ulusal borcu ve Hazine piyasası"
+title: "Amerika Birleşik Devletleri Ulusal Borcu ve Hazine Piyasası"
 description: "Amerika Birleşik Devletleri'nin ulusal borç yükü 40 trilyon doları aşarken, uzmanlar piyasada olası bir kısır döngü riskine dikkat çekiyor. Borç-GSYH oranı yüzde 126 seviyesinde bulunuyor."
 date: 2026-10-19T14:13:04.000Z
 category: "ekonomi"

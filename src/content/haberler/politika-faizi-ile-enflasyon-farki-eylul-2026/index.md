@@ -6,7 +6,7 @@ coverAlt: "Politika faizi %37'de sabitken enflasyonla arasındaki fark Eylül 20
 coverSitede: false
 updated: 2026-10-22
 uretim: yazi-isleri
-title: "Politika faizi %37'de sabitken enflasyonla arasındaki fark Eylül 2026'da 7,27 puana çıktı"
+title: "Politika Faizi %37'de Sabitken Enflasyonla Arasındaki Fark Eylül 2026'da 7,27 Puana Çıktı"
 description: "Yıllık enflasyon Mayıs 2026'daki %32,61'den Eylül 2026'da %29,73'e indi. Piyasa katılımcılarının bir yıl sonrası için beklediği enflasyona göre hesaplanan fark ise 13,11 puan."
 category: piyasalar
 why_matters: "Politika faizi 23 Ocak–22 Ekim 2026 arasında değişmese de yıllık enflasyonla arasındaki fark her ay yeni enflasyon verisiyle değişti. Ocak–Eylül 2026'da bu fark 4,39 ile 7,27 puan arasında gidip geldi."
@@ -21,7 +21,7 @@ Türkiye Cumhuriyet Merkez Bankası (TCMB) politika faizini 23 Ocak 2026'dan iti
 
 **Güncelleme (22 Ekim 2026):** Para Politikası Kurulu 22 Ekim 2026'da politika faizini %37'den %36'ya indirdi. Yeni oran 23 Ekim'den geçerli. Eylül TÜFE'sine göre fark yeni faizle 6,27 puan, Ekim anketindeki bir yıl sonrası beklentiye göre 12,11 puan oluyor. Aşağıdaki aylık hesaplar Eylül sonuna kadar yürürlükte olan %37'yle yapıldı.
 
-## Ne değişti?
+## Ne Değişti?
 
 Faiz oranı aylarca aynı kaldı, ama enflasyona göre düzeyi her ay değişti. Şubat 2026'dan Eylül 2026'ya farkı belirleyen tek şey yıllık enflasyon oldu. Yıllık TÜFE Ocak'ta %30,65'ti; Mayıs'ta %32,61'e yükseldi, ardından dört ay üst üste geriledi ve Eylül'de %29,73'e indi.
 
@@ -44,7 +44,7 @@ Faiz oranı aylarca aynı kaldı, ama enflasyona göre düzeyi her ay değişti.
 
 Enflasyonun yükseldiği aylarda fark daraldı, gerilediği aylarda açıldı. Mayıs'tan Eylül'e yıllık enflasyon 2,88 puan düştü ve fark 4,39 puandan 7,27 puana çıktı.
 
-## Fark nasıl hesaplandı?
+## Fark Nasıl Hesaplandı?
 
 Burada en sade hesabı kullandık: politika faizinden yıllık TÜFE (tüketici fiyat endeksindeki yıllık değişim) çıkarılır, sonuç puan olarak okunur. Politika faizi, Para Politikası Kurulu'nun duyurularında bir hafta vadeli repo ihale faiz oranı olarak geçiyor.
 
@@ -55,7 +55,7 @@ Aynı çıkarma bir de TCMB'nin Piyasa Katılımcıları Anketi'ndeki bir yıl s
 
 Aynı faiz, hangi enflasyonla karşılaştırıldığına göre iki ayrı fark veriyor. Açıklanmış enflasyona göre fark kesinleşmiş veriye, beklentiye göre fark ise piyasa katılımcılarının tahminine dayanır ve tahmin değiştikçe o da değişir.
 
-## Bir yıl önceyle ve uzun dönemle karşılaştırma
+## Bir Yıl Önceyle ve Uzun Dönemle Karşılaştırma
 
 Eylül 2025 sonunda politika faizi %40,5, yıllık TÜFE %33,29'du; aradaki fark 7,21 puandı. Eylül 2026'da faiz daha düşüktü, ama yıllık enflasyon da 3,56 puan gerilediği için fark 7,27 puan oldu.
 
@@ -85,11 +85,11 @@ Aynı hesabı her yılın Aralık ayı için, yıl sonunda yürürlükte olan or
 
 *Yıl sonunda yürürlükteki bir hafta vadeli repo oranı ve Aralık ayı yıllık TÜFE, yüzde; fark puan. Kaynak: TCMB, TÜİK.*
 
-## Kurul ne diyor?
+## Kurul Ne Diyor?
 
 Kurul 22 Ekim duyurusunda gecelik borç verme faizini %40'tan %39'a, borçlanma faizini %35,5'ten %34,5'e indirdi. Duyuruda yaklaşım değişmedi: “Fiyat istikrarı sağlanana kadar sürdürülecek sıkı para politikası duruşu talep, kur ve beklenti kanalları üzerinden dezenflasyon sürecini güçlendirecektir.” Kurul, adımların büyüklüğünün ve zamanlamasının toplantı bazında belirleneceğini de yazdı.
 
-## Rakamlar neyi ölçüyor?
+## Rakamlar Neyi Ölçüyor?
 
 Bu fark yalnız politika faizi ile yıllık TÜFE arasındaki mesafeyi gösterir; mevduat getirisini ya da kredi maliyetini ölçmez. Onlar için ayrı bir hesap gerekir.
 

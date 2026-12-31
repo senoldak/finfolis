@@ -1,5 +1,5 @@
 ---
-title: "Ham petrol fiyatları arz endişeleriyle önümüzdeki hafta yükseliş eğilimini sürdürebilir"
+title: "Ham Petrol Fiyatları Arz Endişeleriyle Önümüzdeki Hafta Yükseliş Eğilimini Sürdürebilir"
 description: "Analistlere göre ham petrol fiyatları, arz endişelerinin rahatlatıcı önlemleri gölgede bırakmasıyla önümüzdeki hafta yükselişini sürdürmeye hazırlanıyor. Multi Commodity Exchange'de Kasım vadeli ham petrol kontratları geçen hafta yüzde 6,4 oranında artış kaydetti."
 date: 2026-10-18T11:29:36.000Z
 category: "piyasalar"

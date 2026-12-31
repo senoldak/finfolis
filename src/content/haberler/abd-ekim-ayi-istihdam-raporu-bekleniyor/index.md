@@ -1,5 +1,5 @@
 ---
-title: "ABD ekim ayı istihdam raporu bekleniyor"
+title: "ABD Ekim Ayı İstihdam Raporu Bekleniyor"
 description: "ABD ekonomisinde ekim ayında sınırlı bir istihdam artışı öngörülüyor. İşverenlerin işe alım konusunda isteksiz olduğu ancak mevcut çalışanları da çıkarmadığı bir dönemden geçiliyor."
 date: 2026-11-05T21:39:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "6 Kasım 2026"
   olay: "Ekim ayı tarım dışı istihdam verilerinin açıklanması"
-tablo: {"baslik":"İstihdam piyasası göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Eylül ayı istihdam artışı","29.000"],["Ekim ayı istihdam beklentisi","59.000"],["İşsizlik oranı","yüzde 4,2"],["İş gücüne katılım oranı","yüzde 61,8"]]}
+tablo: {"baslik":"İstihdam Piyasası Göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Eylül ayı istihdam artışı","29.000"],["Ekim ayı istihdam beklentisi","59.000"],["İşsizlik oranı","yüzde 4,2"],["İş gücüne katılım oranı","yüzde 61,8"]]}
 why_matters: "İstihdam verileri, işverenlerin işe alım iştahını ve ekonominin genel sağlığını yansıtarak, gelecekteki faiz artışlarının sayısı ve zamanlaması üzerinde etkili olabilir."
 key_points:
   - "Ekim ayı istihdam artışı beklentisi 59.000"

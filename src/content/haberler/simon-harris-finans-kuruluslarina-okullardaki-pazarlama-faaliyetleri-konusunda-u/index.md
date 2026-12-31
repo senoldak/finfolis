@@ -1,5 +1,5 @@
 ---
-title: "Simon Harris finans kuruluşlarına okullardaki pazarlama faaliyetleri konusunda uyarıda bulundu"
+title: "Simon Harris Finans Kuruluşlarına Okullardaki Pazarlama Faaliyetleri Konusunda Uyarıda Bulundu"
 description: "İrlanda Başbakan Yardımcısı ve Finans Bakanı Simon Harris, finansal hizmet sağlayıcılarına mektup göndererek okullardaki eğitim programlarının ürün satışı için kullanılmaması gerektiğini hatırlattı. Bakanlık, finansal eğitim kılavuzlarına uyum sürecini takip etmeye devam ediyor."
 date: 2026-12-07T00:00:00.000Z
 category: "ekonomi"

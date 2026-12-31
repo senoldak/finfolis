@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin ETF'leri haftayı net girişle kapattı"
+title: "Bitcoin ETF'leri Haftayı Net Girişle Kapattı"
 description: "Amerika Birleşik Devletleri'ndeki spot Bitcoin borsa yatırım fonları geçen hafta 301 milyon dolar net giriş kaydetti. Fonlar bu gelişmeyle iki haftalık para çıkışı serisini sonlandırdı."
 date: 2026-10-26T08:20:49.000Z
 category: "kripto"

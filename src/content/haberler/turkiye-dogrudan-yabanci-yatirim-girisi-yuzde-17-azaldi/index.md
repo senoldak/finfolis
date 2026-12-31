@@ -1,5 +1,5 @@
 ---
-title: "Türkiye'ye doğrudan yabancı yatırım girişi yüzde 17 azaldı"
+title: "Türkiye'ye Doğrudan Yabancı Yatırım Girişi Yüzde 17 Azaldı"
 description: "Uluslararası Yatırımcılar Derneği (YASED) verilerine göre, 2026'nın ilk 10 ayında doğrudan yabancı yatırım girişi 9,4 milyar dolara geriledi."
 date: 2026-12-13T09:35:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "970 milyon dolar"
   - etiket: "2003'ten Bu Yana Toplam"
     deger: "297,1 milyar dolar"
-tablo: {"baslik":"Ülkelere göre sermaye girişi payları (Ocak-Ekim 2026)","sutunlar":["Ülke","Yatırım Tutarı","Pay"],"satirlar":[["Hollanda","1,34 milyar dolar","yüzde 19"],["Almanya","Belirtilmedi","yüzde 18"],["ABD","Belirtilmedi","yüzde 11"],["İngiltere","Belirtilmedi","yüzde 10"],["Kazakistan","Belirtilmedi","yüzde 6"]]}
+tablo: {"baslik":"Ülkelere Göre Sermaye Girişi Payları (Ocak-Ekim 2026)","sutunlar":["Ülke","Yatırım Tutarı","Pay"],"satirlar":[["Hollanda","1,34 milyar dolar","yüzde 19"],["Almanya","Belirtilmedi","yüzde 18"],["ABD","Belirtilmedi","yüzde 11"],["İngiltere","Belirtilmedi","yüzde 10"],["Kazakistan","Belirtilmedi","yüzde 6"]]}
 why_matters: "Doğrudan yabancı yatırımlar, bir ekonominin uzun vadeli büyüme potansiyelini ve dış finansman kalitesini gösteren temel veriler arasında yer alır."
 key_points:
   - "Doğrudan yabancı yatırım girişleri 9,4 milyar dolara geriledi"

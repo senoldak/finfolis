@@ -1,5 +1,5 @@
 ---
-title: "ABD Federal İletişim Kurulu, TIM'in Sparkle biriminin satışına onay verdi"
+title: "ABD Federal İletişim Kurulu, TIM'in Sparkle Biriminin Satışına Onay Verdi"
 description: "ABD Federal İletişim Kurulu, Telecom Italia'nın deniz altı kablo birimi Sparkle'ın İtalyan devlet destekli bir konsorsiyuma satışını onayladı. Bu kararla birlikte satış sürecindeki son yasal engel aşılmış oldu."
 date: 2026-12-23T08:19:35.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "11 Ocak 2027"
   olay: "İşlemin tamamlanması için belirlenen son tarih."
-tablo: {"baslik":"Sparkle satışına ilişkin değerlemeler","sutunlar":["Değerleme Türü","Tutar (avro)"],"satirlar":[["Başlangıç değerlemesi","700 milyon"],["Güncel görüşme tutarı","560 milyon"]]}
+tablo: {"baslik":"Sparkle Satışına İlişkin Değerlemeler","sutunlar":["Değerleme Türü","Tutar (avro)"],"satirlar":[["Başlangıç değerlemesi","700 milyon"],["Güncel görüşme tutarı","560 milyon"]]}
 why_matters: "Bu satış, kritik bir telekomünikasyon altyapısının İtalyan devlet kontrolüne geçişini temsil etmesi ve uzun süredir beklenen bir işlemin tamamlanma aşamasına gelmesi nedeniyle önem taşıyor."
 key_points:
   - "ABD Federal İletişim Kurulu, Sparkle'ın satışına onay verdi."

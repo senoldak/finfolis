@@ -1,5 +1,5 @@
 ---
-title: "Chuck Schumer Senato çoğunluk lideri olarak yeniden seçildi"
+title: "Chuck Schumer Senato Çoğunluk Lideri Olarak Yeniden Seçildi"
 description: "Demokrat Partili senatörler, yapılan gizli oylama sonucunda Chuck Schumer'i lider olarak tutma kararı aldı. Bu seçimle birlikte Schumer, Ocak ayında başlayacak yeni dönemde Senato çoğunluk lideri görevini sürdürecek."
 date: 2026-12-01T19:28:57.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Yeni yasama döneminin başlaması ve Schumer'in çoğunluk lideri olarak görevine devam etmesi."
-tablo: {"baslik":"Senato liderlik seçimi sonuçları","sutunlar":["Aday","Oy Sayısı"],"satirlar":[["Chuck Schumer","38"],["Chris Van Hollen","12"]]}
+tablo: {"baslik":"Senato Liderlik Seçimi Sonuçları","sutunlar":["Aday","Oy Sayısı"],"satirlar":[["Chuck Schumer","38"],["Chris Van Hollen","12"]]}
 why_matters: "Bu seçim, Demokrat Parti'nin Kasım ayındaki ara seçimlerden sonra Senato'daki yönetim stratejisini ve parti içi güç dengelerini belirlemesi açısından önem taşıyor."
 key_points:
   - "Schumer, 38-12 oyla yeniden lider seçildi."

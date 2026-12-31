@@ -1,5 +1,5 @@
 ---
-title: "Avrupa doğal gaz fiyatları dördüncü haftalık düşüşüne yöneldi"
+title: "Avrupa Doğal Gaz Fiyatları Dördüncü Haftalık Düşüşüne Yöneldi"
 description: "Avrupa genelinde doğal gaz fiyatları, Washington ve Kudüs'teki siyasi gelişmelerin ardından jeopolitik risk priminin azalmasıyla düşüş eğilimini sürdürüyor. Gösterge fiyatlar 11 Aralık 2026 itibarıyla dördüncü haftalık kaybına hazırlanıyor."
 date: 2026-12-11T18:00:47.000Z
 category: "piyasalar"
@@ -14,8 +14,8 @@ rakamlar:
     deger: "191,34 pence"
   - etiket: "AB gaz stokları"
     deger: "yüzde 59"
-tablo: {"baslik":"Doğal gaz fiyatlarında günlük değişim","sutunlar":["Kontrat","Fiyat","Değişim"],"satirlar":[["Avrupa Gösterge","77,43 euro","-%0,9"],["İngiltere NBP","191,34 pence","-%0,7"]]}
-grafik: {"baslik":"Doğal gaz fiyatları karşılaştırması","simge":"sepet","birimEtiket":"fiyat","birim":10,"satirlar":[{"etiket":"Avrupa Gösterge (euro/MWh)","metin":"77,43","deger":77.43},{"etiket":"İngiltere NBP (pence/therm)","metin":"191,34","deger":191.34}]}
+tablo: {"baslik":"Doğal Gaz Fiyatlarında Günlük Değişim","sutunlar":["Kontrat","Fiyat","Değişim"],"satirlar":[["Avrupa Gösterge","77,43 euro","-%0,9"],["İngiltere NBP","191,34 pence","-%0,7"]]}
+grafik: {"baslik":"Doğal Gaz Fiyatları Karşılaştırması","simge":"sepet","birimEtiket":"fiyat","birim":10,"satirlar":[{"etiket":"Avrupa Gösterge (euro/MWh)","metin":"77,43","deger":77.43},{"etiket":"İngiltere NBP (pence/therm)","metin":"191,34","deger":191.34}]}
 why_matters: "Enerji fiyatlarındaki bu hareketlilik, bölgenin arz güvenliği ve jeopolitik risklere karşı hassasiyetini yansıtması bakımından önem taşıyor."
 key_points:
   - "Avrupa gösterge doğal gaz fiyatı 77,43 euroya geriledi."

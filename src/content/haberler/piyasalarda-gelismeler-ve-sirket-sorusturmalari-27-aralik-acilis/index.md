@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda gelişmeler ve şirket soruşturmaları · 27 Aralık, açılış"
+title: "Piyasalarda Gelişmeler ve Şirket Soruşturmaları · 27 Aralık, Açılış"
 description: "Türkiye'de gıda ve içecek sektöründeki 27 şirket hakkında soruşturma başlatıldı. Küresel piyasalarda ise 2027 yılına yönelik beklentiler ve şirket faaliyetleri öne çıktı."
 date: 2026-12-27T08:46:22.000Z
 category: "ekonomi"

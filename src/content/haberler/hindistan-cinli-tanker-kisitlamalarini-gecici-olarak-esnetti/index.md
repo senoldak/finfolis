@@ -1,5 +1,5 @@
 ---
-title: "Hindistan Çinli tanker kısıtlamalarını geçici olarak esnetti"
+title: "Hindistan Çinli Tanker Kısıtlamalarını Geçici Olarak Esnetti"
 description: "Hindistan, artan nakliye maliyetleri ve lojistik zorluklar nedeniyle Çin ve Hong Kong bayraklı tankerlere yönelik kısıtlamaları üç büyük devlet rafinerisi için geçici olarak kaldırdı. Karar 6 ay süreyle veya Orta Doğu'daki kriz sona erene kadar geçerli olacak."
 date: 2026-12-08T18:30:00.000Z
 category: "piyasalar"

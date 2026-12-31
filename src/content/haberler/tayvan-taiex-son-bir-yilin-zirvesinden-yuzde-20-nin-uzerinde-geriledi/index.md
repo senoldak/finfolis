@@ -1,5 +1,5 @@
 ---
-title: "Tayvan TAIEX son bir yılın zirvesinden yüzde 20'nin üzerinde geriledi"
+title: "Tayvan TAIEX Son Bir Yılın Zirvesinden Yüzde 20'nin Üzerinde Geriledi"
 description: "Tayvan TAIEX, son 12 ayın en yüksek kapanışı olan 49.822,55 puan seviyesinin yüzde 20,3 altında; son kapanış 39.701,64 puan."
 date: 2026-11-05T21:00:00.000Z
 category: "borsa"

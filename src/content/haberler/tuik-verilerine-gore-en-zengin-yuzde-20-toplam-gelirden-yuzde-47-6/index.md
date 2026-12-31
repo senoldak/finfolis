@@ -1,5 +1,5 @@
 ---
-title: "TÜİK verilerine göre en zengin yüzde 20 toplam gelirden yüzde 47,6 aldı"
+title: "TÜİK Verilerine Göre En Zengin Yüzde 20 Toplam Gelirden Yüzde 47,6 Aldı"
 description: "Türkiye'de en yüksek gelire sahip yüzde 20'lik kesim 2025 yılında toplam gelirin yüzde 47,6'sını aldı. Gini katsayısı 0,407 seviyesine geriledi."
 date: 2026-12-22T08:50:00.000Z
 category: "ekonomi"

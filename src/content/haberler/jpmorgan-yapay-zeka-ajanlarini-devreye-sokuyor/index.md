@@ -1,5 +1,5 @@
 ---
-title: "JPMorgan yapay zekâ ajanlarını devreye sokuyor"
+title: "JPMorgan Yapay Zekâ Ajanlarını Devreye Sokuyor"
 description: "Banka, varlık yönetimi danışmanlarının verimliliğini artırmak için 25'ten fazla yapay zekâ ajanı kullanmaya başlıyor. Sistem, yaklaşık 11.000 danışmana hizmet verecek."
 date: 2026-12-17T14:30:01.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "5,01 trilyon dolar"
   - etiket: "Varlık artış oranı"
     deger: "yüzde 15"
-tablo: {"baslik":"Varlık yönetimi operasyonel verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Danışman Sayısı","10.893"],["Müşteri Varlığı (Trilyon $)","5,01"],["Yıllık Artış Oranı","%15"]]}
+tablo: {"baslik":"Varlık Yönetimi Operasyonel Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Danışman Sayısı","10.893"],["Müşteri Varlığı (Trilyon $)","5,01"],["Yıllık Artış Oranı","%15"]]}
 why_matters: "Bankaların yapay zekâyı operasyonel verimliliği artırmak ve uzmanlık bilgisini kurum geneline yaymak için kullanması, finans sektöründe dijital dönüşümün ulaştığı boyutu göstermesi açısından önem taşıyor."
 key_points:
   - "10.893 danışmana 25'ten fazla yapay zekâ ajanı desteği sağlanıyor."

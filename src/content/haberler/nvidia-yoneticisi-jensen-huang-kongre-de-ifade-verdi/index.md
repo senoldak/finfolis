@@ -1,5 +1,5 @@
 ---
-title: "Nvidia yöneticisi Jensen Huang Kongre'de ifade verdi"
+title: "Nvidia Yöneticisi Jensen Huang Kongre'de İfade Verdi"
 description: "Nvidia yöneticisi Jensen Huang, özel hayatındaki ilişkisi ve şirketin ihracat politikaları üzerine ABD Kongresi'nde açıklamalarda bulundu. 1 Aralık 2026 tarihinde gerçekleşen oturumda Huang, hassas bilgi paylaşımı yapmadığını belirtti."
 date: 2026-12-01T14:47:04.000Z
 category: "ekonomi"

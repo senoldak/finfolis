@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği Çin menşeli ithalata yönelik kısıtlamalara hazırlanıyor"
+title: "Avrupa Birliği Çin Menşeli İthalata Yönelik Kısıtlamalara Hazırlanıyor"
 description: "Avrupa Birliği, yerli üreticileri korumak ve Çin ile olan ticaret açığını daraltmak amacıyla kimya, mobilya ve makine ithalatına kısıtlamalar getirmeye hazırlanıyor. Çin ile olan ticaret açığı 404 milyar dolar seviyesinde bulunuyor."
 date: 2026-10-26T19:00:00.000Z
 category: "piyasalar"

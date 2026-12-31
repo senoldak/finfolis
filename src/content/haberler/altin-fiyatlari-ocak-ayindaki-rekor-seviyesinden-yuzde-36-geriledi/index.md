@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları ocak ayındaki rekor seviyesinden yüzde 36 geriledi"
+title: "Altın Fiyatları Ocak Ayındaki Rekor Seviyesinden Yüzde 36 Geriledi"
 description: "Altın, 2026 yılı genelinde yüzde 17'den fazla değer kaybetti. Fiyatlar, yükselen faiz oranlarının etkisiyle ocak ayındaki 5.594,82 dolarlık rekor seviyesinden yüzde 36 aşağıda seyrediyor."
 date: 2026-12-30T06:25:10.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "5.594,82 dolar"
   - etiket: "Faiz artış ihtimali"
     deger: "Yüzde 85"
-tablo: {"baslik":"Değerli metallerde son durum","sutunlar":["Metal","Fiyat (ons)"],"satirlar":[["Altın","3.549,53 dolar"],["Gümüş","41,04 dolar"],["Platin","1.382,68 dolar"],["Paladyum","910,62 dolar"]]}
+tablo: {"baslik":"Değerli Metallerde Son Durum","sutunlar":["Metal","Fiyat (ons)"],"satirlar":[["Altın","3.549,53 dolar"],["Gümüş","41,04 dolar"],["Platin","1.382,68 dolar"],["Paladyum","910,62 dolar"]]}
 why_matters: "Yükselen faiz oranları ve merkez bankalarının politikaları, geleneksel güvenli liman olan altının fiyatını ve yatırımcı talebini doğrudan etkiliyor."
 key_points:
   - "Altın fiyatları ocak ayındaki rekor seviyesinden yüzde 36 geriledi."

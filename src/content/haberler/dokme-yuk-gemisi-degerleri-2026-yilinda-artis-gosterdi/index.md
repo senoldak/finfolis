@@ -1,5 +1,5 @@
 ---
-title: "Dökme yük gemisi değerleri 2026 yılında artış gösterdi"
+title: "Dökme Yük Gemisi Değerleri 2026 Yılında Artış Gösterdi"
 description: "Dökme yük piyasasında gemi değerleri, özellikle Capesize ve Panamax segmentlerinin öncülüğünde yıl genelinde yükseldi. 25 yaşındaki Panamax tipi gemiler yıllık bazda yüzde 50 oranında değer kazandı."
 date: 2026-12-27T22:00:58.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3.249"
   - etiket: "Sökülen gemi sayısı"
     deger: "73"
-tablo: {"baslik":"En büyük dökme yük gemisi sahibi ülkeler","sutunlar":["Ülke","Mevcut Filo","Sipariş"],"satirlar":[["Çin","3.249","505"],["Yunanistan","2.443","224"],["Japonya","1.951","105"],["Singapur","623","116"]]}
+tablo: {"baslik":"En Büyük Dökme Yük Gemisi Sahibi Ülkeler","sutunlar":["Ülke","Mevcut Filo","Sipariş"],"satirlar":[["Çin","3.249","505"],["Yunanistan","2.443","224"],["Japonya","1.951","105"],["Singapur","623","116"]]}
 why_matters: "Jeopolitik gerilimler ve değişen ticaret rotaları, küresel emtia maliyetlerini ve deniz taşımacılığı arzını doğrudan etkilediği için gemi değerleri deniz ticaretinin sağlığı açısından kritik bir gösterge oluşturuyor."
 key_points:
   - "25 yaşındaki Panamax gemiler yıllık bazda yüzde 50 değer kazandı."
@@ -29,10 +29,10 @@ coverSitede: false
 
 2026 yılında dökme yük piyasası, Hürmüz Boğazı'ndaki krizin de etkisiyle jeopolitik gerilimlerin gölgesinde kaldı. Orta Doğu'daki çatışmalar, bölgedeki dökme yük gemilerinin hareketliliğini kısıtlarken yakıt maliyetlerini artırdı. Buna rağmen, gemi değerleri hemen hemen tüm segmentlerde yıl boyunca güçlendi. Özellikle Capesize ve Panamax tipi gemiler, piyasadaki olumlu performanslarıyla dikkat çekti.
 
-### Eski gemilere ilgi arttı
+### Eski Gemilere İlgi Arttı
 Yeni gemi inşası maliyetlerinin 17 yılın zirvesine çıkması ve teslimat sürelerinin 2030 yılına kadar uzaması, alıcıları daha hızlı devreye alınabilecek eski gemilere yöneltti. Bu durum, özellikle Capesize ve Panamax filolarının yaşlı kesimlerinde değer artışlarını destekledi. Verilere göre, 25 yaşındaki Panamax tipi gemiler yıllık bazda yüzde 50 değer artışı kaydetti. Capesize segmentinde ise 25 yaşındaki gemilerin değeri yüzde 39,1 yükseldi. Supramax ve Handysize segmentleri de tüm yaş kategorilerinde değer kazandı; 15 yaşındaki Supramax gemileri yüzde 32,6, 10 yaşındaki Handysize gemileri ise yüzde 26,3 değerlendi.
 
-### Ticaret rotaları ve talep
+### Ticaret Rotaları ve Talep
 Çin'in demir cevheri ithalatındaki artış ve Gine'deki Simandou madeninden yapılan sevkiyatlar, Capesize gemilerine olan talebi artırarak bu segmentteki navlun oranlarının 2021'den bu yana en yüksek seviyeye ulaşmasını sağladı. Gine, Ekim ayında dünyanın üçüncü büyük deniz yoluyla demir cevheri ihracatçısı konumuna geldi. Öte yandan, Brezilya'dan yapılan rekor soya fasulyesi ihracatı, Panamax ve Supramax gemileri için istikrarlı bir iş hacmi sağladı. Gemi söküm faaliyetlerinde Handysize segmentinde söküm işlemleri yıllık bazda yüzde 54,5 artışla 34 gemiye ulaştı.
 
 ### Siparişlerde Düşüş

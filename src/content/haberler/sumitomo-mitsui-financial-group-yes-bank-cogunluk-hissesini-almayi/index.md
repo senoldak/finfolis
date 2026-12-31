@@ -1,5 +1,5 @@
 ---
-title: "Sumitomo Mitsui Financial Group, Yes Bank'te çoğunluk hissesini almayı planlıyor"
+title: "Sumitomo Mitsui Financial Group, Yes Bank'te Çoğunluk Hissesini Almayı Planlıyor"
 description: "Japon bankacılık grubu SMFG, Hindistan merkezli Yes Bank'teki payını yüzde 51'e çıkararak çoğunluk hissesine sahip olmayı hedefliyor. 27 Aralık 2026 itibarıyla duyurulan bu plan, bankanın iştiraki üzerinden gerçekleştirilecek."
 date: 2026-12-27T14:34:02.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Aralık 2026"
   olay: "Yes Bank yönetim kurulu toplantısı"
-tablo: {"baslik":"Yes Bank hisse yapısı planı","sutunlar":["Durum","Pay Oranı"],"satirlar":[["Mevcut","Yüzde 24,99"],["Hedeflenen","Yüzde 51"]]}
+tablo: {"baslik":"Yes Bank Hisse Yapısı Planı","sutunlar":["Durum","Pay Oranı"],"satirlar":[["Mevcut","Yüzde 24,99"],["Hedeflenen","Yüzde 51"]]}
 why_matters: "Bu girişim, Hindistan'ın finans sektöründe gerçekleşecek yılın en büyük sınır ötesi yatırımı olma potansiyelini taşıyor ve yabancı bankaların bölgedeki operasyonel genişleme stratejilerini yansıtıyor."
 key_points:
   - "SMFG, Yes Bank'teki payını yüzde 51'e çıkararak çoğunluk hissesini almayı planlıyor."
@@ -30,13 +30,13 @@ coverAlt: "Hedeflenen pay %51"
 coverSitede: false
 ---
 
-### Stratejik yatırım ve operasyonel birleşme
+### Stratejik Yatırım ve Operasyonel Birleşme
 
 Japonya merkezli Sumitomo Mitsui Financial Group (SMFG), Hindistan'ın özel bankalarından Yes Bank'teki mevcut ortaklık payını artırmayı planlıyor. Bankanın iştiraki Sumitomo Mitsui Banking Corporation (SMBC) aracılığıyla yürütülen plan kapsamında, Yes Bank'in yüzde 51 hissesinin satın alınması hedefleniyor. Bu işlem, SMBC'nin azınlık hissedarlardan yüzde 26 ek pay almasını içeren pay alım teklifi süreciyle gerçekleştirilecek. Satın alma işlemi tamamlandığında Yes Bank, Japon bankacılık grubunun iştiraki olacak.
 
 SMFG, Yes Bank'teki payını artırmak için toplamda 1,3 trilyon yen (yaklaşık 8 milyar dolar) yatırım öngörüyor. Eğer bu işlem tamamlanırsa, Hindistan'daki finansal kuruluşlara yönelik yılın en büyük sınır ötesi yatırımı olacak. Bu yatırım, Fairfax'in IDBI Bank'i satın almak için yaptığı 5 milyar dolarlık anlaşmayı geride bırakacak. Ayrıca SMBC'nin, Hindistan'daki şube ve kredi operasyonlarını Yes Bank ile birleştirerek tek bir yapı altında faaliyet göstermeyi planladığı ifade ediliyor.
 
-### Geçmiş dönem ve yasal süreçler
+### Geçmiş Dönem ve Yasal Süreçler
 
 SMBC, Mayıs 2025'te Yes Bank'in yüzde 20 hissesini 1,6 milyar dolara satın alarak Hindistan pazarına giriş yapmıştı. Daha sonra bu payı yüzde 24,99'a yükselten banka, Hindistan Merkez Bankası'ndan (RBI) gerekli onayları almıştı. Japon bankası ayrıca Ocak 2026'da ülkede yüzde 100 iştirak kurma izni de almıştı.
 

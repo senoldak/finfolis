@@ -1,5 +1,5 @@
 ---
-title: "Waymo ülke genelinde sürücüsüz otoyol sürüşlerini askıya aldı"
+title: "Waymo Ülke Genelinde Sürücüsüz Otoyol Sürüşlerini Askıya Aldı"
 description: "Kaliforniya düzenleyicilerinin güvenlik olayları nedeniyle otoyol izinlerini kısıtlamasının ardından Waymo, ülke genelinde sürücüsüz otoyol sürüşlerini gönüllü olarak askıya aldı. Şirket, haziran ayına kadar 270 milyon milden fazla yol kat ettiğini belirtiyor."
 date: 2026-11-18T20:53:12.000Z
 category: "ekonomi"

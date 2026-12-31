@@ -1,5 +1,5 @@
 ---
-title: "Volkswagen yönetiminde Çin yazılımı kullanımı tartışılıyor"
+title: "Volkswagen Yönetiminde Çin Yazılımı Kullanımı Tartışılıyor"
 description: "Otomobil üreticisi, maliyetleri düşürmek amacıyla Çin'de geliştirilen teknolojilerin Avrupa'da kullanılıp kullanılmayacağını değerlendiriyor. Şirket yönetimi, bu strateji konusunda farklı görüşlere sahip."
 date: 2026-12-08T14:18:00.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "280 dolar"
   - etiket: "Çin yazılım maliyeti (saat)"
     deger: "55-77 dolar"
-tablo: {"baslik":"Yazılım geliştirme maliyetleri (saatlik)","sutunlar":["Bölge veya Şirket","Maliyet (Dolar)"],"satirlar":[["Rivian","280"],["Çin","55-77"]]}
+tablo: {"baslik":"Yazılım Geliştirme Maliyetleri (Saatlik)","sutunlar":["Bölge veya Şirket","Maliyet (Dolar)"],"satirlar":[["Rivian","280"],["Çin","55-77"]]}
 why_matters: "Volkswagen'in Çin teknolojisine yönelmesi, şirketin maliyetleri düşürme çabaları ile Batılı ortaklıklar arasındaki stratejik dengeyi etkiliyor."
 key_points:
   - "Volkswagen, Çinli Xpeng ile geliştirilen yazılımın Avrupa'da kullanımını tartışıyor."

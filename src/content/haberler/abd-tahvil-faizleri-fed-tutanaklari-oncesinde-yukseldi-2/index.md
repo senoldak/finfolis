@@ -1,5 +1,5 @@
 ---
-title: "ABD tahvil faizleri Fed tutanakları öncesinde yükseldi"
+title: "ABD Tahvil Faizleri Fed Tutanakları Öncesinde Yükseldi"
 description: "Yatırımcılar, Fed'in Ocak ayında faiz artırımına gidip gitmeyeceğine dair ipuçlarını bekliyor. 10 yıllık ABD tahvil faizi 30 Aralık 2026 itibarıyla yüzde 5,0785 seviyesine çıktı."
 date: 2026-12-30T07:49:43.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "26 Ocak 2027"
   olay: "Federal Rezerv faiz toplantısı"
-tablo: {"baslik":"ABD tahvil faizleri","sutunlar":["Tahvil Türü","Faiz Oranı"],"satirlar":[["10 Yıllık","yüzde 5,0785"],["2 Yıllık","yüzde 4,8703"],["30 Yıllık","yüzde 5,4739"]]}
+tablo: {"baslik":"ABD Tahvil Faizleri","sutunlar":["Tahvil Türü","Faiz Oranı"],"satirlar":[["10 Yıllık","yüzde 5,0785"],["2 Yıllık","yüzde 4,8703"],["30 Yıllık","yüzde 5,4739"]]}
 why_matters: "Tahvil faizlerindeki değişimler, konut kredileri, otomobil kredileri ve kredi kartı borçları için temel bir referans noktası oluşturuyor. Ayrıca Fed'in para politikası kararlarına yönelik beklentiler, piyasalardaki genel fiyatlamaları doğrudan etkiliyor."
 cover: kapak.png
 coverAlt: "10 yıllık tahvil faizi %5,0785"

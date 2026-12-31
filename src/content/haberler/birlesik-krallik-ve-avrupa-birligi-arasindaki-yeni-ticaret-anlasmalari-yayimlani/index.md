@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Krallık ve Avrupa Birliği arasındaki yeni ticaret anlaşmaları yayımlanıyor"
+title: "Birleşik Krallık ve Avrupa Birliği Arasındaki Yeni Ticaret Anlaşmaları Yayımlanıyor"
 description: "Hükümet ve Avrupa Birliği, gıda ihracatı ve emisyon ticareti gibi konuları içeren yeni anlaşma metinlerini kamuoyuyla paylaşıyor. Gıda ihracatında yüzde 16 artış öngörülüyor."
 date: 2026-11-26T07:40:04.000Z
 category: "ekonomi"

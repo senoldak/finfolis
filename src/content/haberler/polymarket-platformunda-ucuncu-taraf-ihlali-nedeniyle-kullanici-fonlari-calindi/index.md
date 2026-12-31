@@ -1,5 +1,5 @@
 ---
-title: "Polymarket platformunda üçüncü taraf ihlali nedeniyle kullanıcı fonları çalındı"
+title: "Polymarket Platformunda Üçüncü Taraf İhlali Nedeniyle Kullanıcı Fonları Çalındı"
 description: "Tahmin piyasası platformu Polymarket'in uluslararası ağında, üçüncü taraf bir sağlayıcının ihlali sonucu bazı kullanıcıların fonları çalındı. Platform işlemleri geçici olarak durdurdu ve olayı İngiltere makamlarına bildirdi."
 date: 2026-10-30T01:46:36.000Z
 category: "piyasalar"

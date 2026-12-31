@@ -1,5 +1,5 @@
 ---
-title: "Nvidia yapay zeka finansmanı için ortaklık kurdu"
+title: "Nvidia Yapay Zeka Finansmanı İçin Ortaklık Kurdu"
 description: "Nvidia, yapay zeka altyapısı için 500 milyar doların üzerinde finansman sağlamak amacıyla finans sektörünün önde gelen isimleriyle bir araya geldi. Yapay zeka yarışında yeni dönemin sermaye ve kredi piyasaları üzerinden şekilleneceği belirtiliyor."
 date: 2026-10-18T21:00:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Avrupa hisseleri üçüncü günde de yükseldi"
+title: "Avrupa Hisseleri Üçüncü Günde de Yükseldi"
 description: "Küresel piyasalardaki toparlanma süreciyle birlikte pan-Avrupa Stoxx 600 endeksi yüzde 0,5 artış kaydetti. Veriler 21 Aralık 2026 tarihinde yayımlandı."
 date: 2026-12-21T18:26:06.000Z
 category: "ekonomi"

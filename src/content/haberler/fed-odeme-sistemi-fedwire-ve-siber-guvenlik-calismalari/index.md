@@ -1,5 +1,5 @@
 ---
-title: "Fed'in ödeme sistemi Fedwire ve siber güvenlik çalışmaları"
+title: "Fed'in Ödeme Sistemi Fedwire ve Siber Güvenlik Çalışmaları"
 description: "Bankaların para transferi için kullandığı Fedwire sistemi, yapay zekâ teknolojilerindeki gelişmelerle birlikte siber güvenlik tartışmalarının odağında yer alıyor. Sistem, günlük ortalama 5,15 trilyon dolarlık işlem hacmiyle finansal altyapının önemli bir parçası olarak görülüyor."
 date: 2026-12-17T12:00:01.000Z
 category: "piyasalar"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Fed Başkanı Kevin Warsh, sistemin güvenliği ve savunulması konusunda açıklamalarda bulundu."
-tablo: {"baslik":"Ödeme sistemlerinin günlük ortalama verileri","sutunlar":["Sistem","Günlük Hacim (Trilyon Dolar)","Günlük İşlem Sayısı"],"satirlar":[["Fedwire","5,15","919.000"],["CHIPS","2,3","668.000"]]}
-grafik: {"baslik":"Günlük ortalama ödeme hacmi","simge":"banka","birimEtiket":"trilyon dolar","birim":0.5,"satirlar":[{"etiket":"Fedwire","metin":"5,15","deger":5.15},{"etiket":"CHIPS","metin":"2,3","deger":2.3}]}
+tablo: {"baslik":"Ödeme Sistemlerinin Günlük Ortalama Verileri","sutunlar":["Sistem","Günlük Hacim (Trilyon Dolar)","Günlük İşlem Sayısı"],"satirlar":[["Fedwire","5,15","919.000"],["CHIPS","2,3","668.000"]]}
+grafik: {"baslik":"Günlük Ortalama Ödeme Hacmi","simge":"banka","birimEtiket":"trilyon dolar","birim":0.5,"satirlar":[{"etiket":"Fedwire","metin":"5,15","deger":5.15},{"etiket":"CHIPS","metin":"2,3","deger":2.3}]}
 why_matters: "Fedwire, ABD bankacılık sisteminin temel ödeme altyapısıdır; sistemdeki bir aksaklık, finansal işlemlerin aksamasına yol açabilir."
 key_points:
   - "Fedwire günlük ortalama 5,15 trilyon dolarlık işlem hacmine sahip."

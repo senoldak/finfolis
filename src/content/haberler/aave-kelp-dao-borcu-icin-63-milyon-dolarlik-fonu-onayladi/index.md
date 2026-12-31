@@ -1,5 +1,5 @@
 ---
-title: "Aave Kelp DAO borcu için 63 milyon dolarlık fonu onayladı"
+title: "Aave Kelp DAO Borcu İçin 63 Milyon Dolarlık Fonu Onayladı"
 description: "Aave'nin merkeziyetsiz otonom organizasyonu, Nisan ayında yaşanan Kelp DAO suistimalinden kalan borcu kapatmak için hazine fonlarının kullanılmasını yüzde 99,18 oyla kabul etti. Karar kapsamında sektör öncülüğündeki kurtarma girişimine 39.639 Ether'e kadar katkı sağlanacak."
 date: 2026-12-28T20:56:12.000Z
 category: "kripto"

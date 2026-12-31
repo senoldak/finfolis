@@ -1,5 +1,5 @@
 ---
-title: "Tayvan TAIEX son bir yılın en sert günlük düşüşünü yaşadı"
+title: "Tayvan TAIEX Son Bir Yılın En Sert Günlük Düşüşünü Yaşadı"
 description: "Tayvan TAIEX, 20 Kasım 2026 günü bir önceki kapanışa göre yüzde 6,9 gerileyerek 35.777,76 puan seviyesinden kapandı."
 date: 2026-11-19T21:00:00.000Z
 category: "borsa"

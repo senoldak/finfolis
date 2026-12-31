@@ -1,5 +1,5 @@
 ---
-title: "TÜİK verilerine göre bitkisel üretim 2026 yılında arttı"
+title: "TÜİK Verilerine Göre Bitkisel Üretim 2026 Yılında Arttı"
 description: "Türkiye İstatistik Kurumu, 2026 yılına ilişkin bitkisel üretim verilerini açıkladı. Tahıllar ve diğer bitkisel ürünlerin üretimi bir önceki yıla göre yüzde 17,1 artış gösterdi."
 date: 2026-12-25T08:11:55.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "25 Aralık 2026"
   olay: "TÜİK tarafından bitkisel üretim verilerinin açıklanması"
-tablo: {"baslik":"Ürün bazlı üretim değişimleri","sutunlar":["Ürün","Üretim (Milyon Ton)","Değişim (Yüzde)"],"satirlar":[["Buğday","24,8","37,9"],["Arpa","10","66,7"],["Mısır","8,1","-4,4"],["Ayçiçeği","2,4","21,8"]]}
+tablo: {"baslik":"Ürün Bazlı Üretim Değişimleri","sutunlar":["Ürün","Üretim (Milyon Ton)","Değişim (Yüzde)"],"satirlar":[["Buğday","24,8","37,9"],["Arpa","10","66,7"],["Mısır","8,1","-4,4"],["Ayçiçeği","2,4","21,8"]]}
 why_matters: "TÜİK verileri, 2026 yılında Türkiye'nin tarımsal üretim kapasitesindeki değişimleri ve ürün bazlı rekolte sonuçlarını göstermektedir."
 key_points:
   - "Tahıl ve tarla ürünleri üretimi yüzde 17,1 arttı."

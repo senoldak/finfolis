@@ -1,5 +1,5 @@
 ---
-title: "Galaxy Digital kurucusu Novogratz kredi piyasalarındaki endişenin zirveye ulaştığını söyledi"
+title: "Galaxy Digital Kurucusu Novogratz Kredi Piyasalarındaki Endişenin Zirveye Ulaştığını Söyledi"
 description: "Galaxy Digital üst yöneticisi Michael Novogratz, yapay zeka harcamaları nedeniyle küresel kredi piyasalarındaki endişenin hafifleme eşiğinde olduğunu belirtti. Şirket, üçüncü çeyrekte 323 milyon dolar net kâr açıkladı."
 date: 2026-10-27T20:28:03.000Z
 category: "piyasalar"

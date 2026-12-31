@@ -1,5 +1,5 @@
 ---
-title: "Hürmüz Boğazı'ndaki gelişmelerle petrol fiyatları yükseldi"
+title: "Hürmüz Boğazı'ndaki Gelişmelerle Petrol Fiyatları Yükseldi"
 description: "Hürmüz Boğazı'nda gemilerin hedef alınması ve İran'ın yeni taktikler uygulamasıyla petrol fiyatları arttı. Brent ham petrolünün varil fiyatı 106,03 dolara çıktı."
 date: 2026-10-14T01:27:35.000Z
 category: "ekonomi"

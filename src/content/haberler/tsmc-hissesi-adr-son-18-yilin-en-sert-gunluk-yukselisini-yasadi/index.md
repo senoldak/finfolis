@@ -1,5 +1,5 @@
 ---
-title: "TSMC hissesi (ADR) son 18 yılın en sert günlük yükselişini yaşadı"
+title: "TSMC Hissesi (ADR) Son 18 Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "TSMC hissesi (ADR), 23 Kasım 2026 günü bir önceki kapanışa göre yüzde 14,1 yükselerek $363,60 seviyesinden kapandı."
 date: 2026-11-22T21:00:00.000Z
 category: "borsa"

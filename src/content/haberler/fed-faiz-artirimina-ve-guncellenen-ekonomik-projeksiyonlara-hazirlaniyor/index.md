@@ -1,5 +1,5 @@
 ---
-title: "Fed faiz artırımına ve güncellenen ekonomik projeksiyonlara hazırlanıyor"
+title: "Fed Faiz Artırımına ve Güncellenen Ekonomik Projeksiyonlara Hazırlanıyor"
 description: "ABD merkez bankasının faiz oranlarını çeyrek puan artırması bekleniyor. Federal Reserve Başkanı Kevin Warsh'ın toplantı sonrası yapacağı basın toplantısı, yetkililerin enflasyonu düşürmek için gelecekte ne kadar sıkılaşma beklediğini gösterecek."
 date: 2026-12-09T11:23:46.000Z
 category: "ekonomi"

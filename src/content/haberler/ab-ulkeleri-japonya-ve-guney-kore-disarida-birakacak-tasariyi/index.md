@@ -1,5 +1,5 @@
 ---
-title: "AB ülkeleri Japonya ve Güney Kore'yi dışarıda bırakacak tasarıyı oylayacak"
+title: "AB Ülkeleri Japonya ve Güney Kore'yi Dışarıda Bırakacak Tasarıyı Oylayacak"
 description: "İrlanda, Avrupa Birliği'nin \"Made in Europe\" kuralları listesinden Japonya ve Güney Kore'yi çıkarmayı önerdi. Teklif, otomobil endüstrisinin emisyon hedefleri ve kamu fonları konusundaki tıkanıklığı aşmayı amaçlıyor."
 date: 2026-12-16T17:58:54.000Z
 category: "ekonomi"

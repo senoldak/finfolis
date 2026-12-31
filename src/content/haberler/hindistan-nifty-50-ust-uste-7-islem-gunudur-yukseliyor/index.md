@@ -1,5 +1,5 @@
 ---
-title: "Hindistan Nifty 50 üst üste 7 işlem günüdür yükseliyor"
+title: "Hindistan Nifty 50 Üst Üste 7 İşlem Günüdür Yükseliyor"
 description: "Hindistan Nifty 50, üst üste 7 işlem günü yükselerek 25.030,35 puan seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 10,3 artış."
 date: 2026-11-05T21:00:00.000Z
 category: "borsa"

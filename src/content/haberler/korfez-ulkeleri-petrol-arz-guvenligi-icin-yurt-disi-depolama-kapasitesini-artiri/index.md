@@ -1,5 +1,5 @@
 ---
-title: "Körfez ülkeleri petrol arz güvenliği için yurt dışı depolama kapasitesini artırıyor"
+title: "Körfez Ülkeleri Petrol Arz Güvenliği İçin Yurt Dışı Depolama Kapasitesini Artırıyor"
 description: "Körfez bölgesindeki petrol üreticileri, olası tedarik kesintilerine karşı tüketim merkezlerine yakın depolama alanlarını genişletmeyi planlıyor. Suudi Arabistan ve Birleşik Arap Emirlikleri, bu stratejiyle piyasadaki aksaklıkların etkisini azaltmayı hedefliyor."
 date: 2026-12-02T15:30:00.000Z
 category: "piyasalar"

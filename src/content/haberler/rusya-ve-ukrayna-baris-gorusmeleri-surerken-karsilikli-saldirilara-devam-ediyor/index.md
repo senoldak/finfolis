@@ -1,5 +1,5 @@
 ---
-title: "Rusya ve Ukrayna barış görüşmeleri sürerken karşılıklı saldırılara devam ediyor"
+title: "Rusya ve Ukrayna Barış Görüşmeleri Sürerken Karşılıklı Saldırılara Devam Ediyor"
 description: "Rusya ve Ukrayna barış müzakerelerinin ardından karşılıklı saldırılarını sürdürürken, Rus saldırıları sonucunda 500.000'den fazla kişinin elektriği kesildi. ABD'li özel temsilci Steve Witkoff'un St. Petersburg'da gerçekleştirdiği görüşmelerin ardından Rusya lideri Vladimir Putin, kasım ayında görüşmelere devam etmeye hazır olduklarını belirtti."
 date: 2026-10-23T11:16:30.000Z
 category: "piyasalar"

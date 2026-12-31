@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı yatırımcılar yoğun veri takvimine odaklandı"
+title: "Amerikalı Yatırımcılar Yoğun Veri Takvimine Odaklandı"
 description: "Amerikan piyasaları, ABD Merkez Bankasının aralık ayındaki para politikası kararı öncesinde istihdam verilerini ve şirket bilançolarını izliyor. Analistler Salesforce için hisse başına 3,45 dolar düzeltilmiş kâr bekliyor."
 date: 2026-11-28T17:15:02.000Z
 category: "piyasalar"

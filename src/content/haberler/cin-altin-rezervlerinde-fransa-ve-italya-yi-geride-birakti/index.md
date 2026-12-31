@@ -1,5 +1,5 @@
 ---
-title: "Çin altın rezervlerinde Fransa ve İtalya'yı geride bıraktı"
+title: "Çin Altın Rezervlerinde Fransa ve İtalya'yı Geride Bıraktı"
 description: "Çin'in resmi altın rezervleri kasım ayında 19,9 ton artarak 2.455,3 tona ulaştı. Bu artışla birlikte dünyanın en büyük ikinci ekonomisi, resmi altın varlıklarında İtalya ve Fransa'nın önüne geçerek üçüncü sıraya yerleşti."
 date: 2026-12-08T13:17:31.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "8.133,5 ton"
   - etiket: "Almanya Altın Rezervi"
     deger: "3.349,1 ton"
-tablo: {"baslik":"Ülkelere göre resmi Altın rezervleri","sutunlar":["Ülke/Kurum","Altın Rezervi (Ton)"],"satirlar":[["ABD","8.133,5"],["Almanya","3.349,1"],["IMF","2.814,0"],["Çin","2.455,3"],["İtalya","2.451,8"],["Fransa","2.437,0"]]}
+tablo: {"baslik":"Ülkelere Göre Resmi Altın Rezervleri","sutunlar":["Ülke/Kurum","Altın Rezervi (Ton)"],"satirlar":[["ABD","8.133,5"],["Almanya","3.349,1"],["IMF","2.814,0"],["Çin","2.455,3"],["İtalya","2.451,8"],["Fransa","2.437,0"]]}
 why_matters: "Çin'in altın rezervlerini 25 aydır kesintisiz artırması, küresel rezervlerde dolar bağımlılığını azaltma ve varlık çeşitlendirme stratejisinin bir göstergesi olarak kabul ediliyor."
 key_points:
   - "Çin'in altın rezervleri kasım ayında 19,9 ton artışla 2.455,3 tona yükseldi."

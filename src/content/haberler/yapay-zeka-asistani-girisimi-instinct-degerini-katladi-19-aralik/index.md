@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ asistanı girişimi Instinct değerini katladı · 19 Aralık, kapanış"
+title: "Yapay Zekâ Asistanı Girişimi Instinct Değerini Katladı · 19 Aralık, Kapanış"
 description: "Yapay zekâ asistanı girişimi Instinct değerlemesini yükseltirken, Amazon Web Services veri merkezi için yeni bir anlaşma imzaladı. Tokenize hisse senetleri ise merkeziyetsiz borsalarda işlem hacmini artırdı."
 date: 2026-12-20T02:21:41.000Z
 category: "piyasalar"

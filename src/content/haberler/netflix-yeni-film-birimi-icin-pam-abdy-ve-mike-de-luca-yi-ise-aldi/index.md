@@ -1,5 +1,5 @@
 ---
-title: "Netflix yeni film birimi için Pam Abdy ve Mike De Luca'yı işe aldı"
+title: "Netflix Yeni Film Birimi İçin Pam Abdy ve Mike De Luca'yı İşe Aldı"
 description: "Netflix, yeni kurulacak isimsiz film birimini yönetmek üzere deneyimli yapımcılar Pam Abdy ve Mike De Luca'yı transfer etti. İkili, her tür, büyüklük ve bütçede yılda beş film üretecek."
 date: 2026-11-30T19:28:24.000Z
 category: "piyasalar"

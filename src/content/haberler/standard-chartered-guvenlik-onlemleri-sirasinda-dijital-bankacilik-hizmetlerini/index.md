@@ -1,5 +1,5 @@
 ---
-title: "Standard Chartered güvenlik önlemleri sırasında dijital bankacılık hizmetlerini askıya aldı"
+title: "Standard Chartered Güvenlik Önlemleri Sırasında Dijital Bankacılık Hizmetlerini Askıya Aldı"
 description: "Banka, güvenlik kontrollerini artırmak amacıyla Asya ve Afrika'daki birçok piyasada internet ve mobil bankacılık hizmetlerini geçici olarak durdurdu. Kesinti hafta sonu boyunca sürerken, bazı pazarlarda mobil uygulamalar yeniden çalışmaya başladı."
 date: 2026-12-07T06:11:35.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Coinbase Avustralya'da bireysel yatırımcılar için vadeli işlem başlattı"
+title: "Coinbase Avustralya'da Bireysel Yatırımcılar İçin Vadeli İşlem Başlattı"
 description: "Kripto para borsası Coinbase, Avustralya'daki uygun bireysel yatırımcıların vadeli işlem sözleşmelerine erişimini sağladı. Bu hamle, kripto borsalarının geleneksel finans piyasalarına açılma stratejisinin bir parçası."
 date: 2026-12-18T01:45:14.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "5 kat"
   - etiket: "Emtia Kaldıraç"
     deger: "20 kat"
-tablo: {"baslik":"Varlık türlerine göre kaldıraç limitleri","sutunlar":["Varlık Türü","Kaldıraç Limiti"],"satirlar":[["Kripto","2 kat"],["Hisse Senedi","5 kat"],["Emtia","20 kat"]]}
+tablo: {"baslik":"Varlık Türlerine Göre Kaldıraç Limitleri","sutunlar":["Varlık Türü","Kaldıraç Limiti"],"satirlar":[["Kripto","2 kat"],["Hisse Senedi","5 kat"],["Emtia","20 kat"]]}
 why_matters: "Kripto borsalarının geleneksel finans ürünlerine yönelmesi, kripto ve geleneksel piyasalar arasındaki sınırların belirsizleştiğini ve borsaların gelir kaynaklarını çeşitlendirme stratejisi izlediğini gösteriyor."
 key_points:
   - "Coinbase, 18 Aralık 2026 itibarıyla Avustralya'da bireysel vadeli işlem ticaretini başlattı."

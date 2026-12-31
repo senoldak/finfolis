@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de ekim ayında konut fiyatlarında artış"
+title: "İngiltere'de Ekim Ayında Konut Fiyatlarında Artış"
 description: "Ekim ayında Britanya genelinde evlerin ortalama fiyat etiketi 3.575 sterlin arttı. Bu artışla ortalama ev fiyatı 371.015 sterline ulaştı."
 date: 2026-10-18T23:01:00.000Z
 category: "ekonomi"

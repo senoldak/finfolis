@@ -1,5 +1,5 @@
 ---
-title: "ABD'nin nadir toprak elementleri stratejik stok projesinde işleme kapasitesi sorunu"
+title: "ABD'nin Nadir Toprak Elementleri Stratejik Stok Projesinde İşleme Kapasitesi Sorunu"
 description: "ABD, savunma sanayii için 12 milyar dolarlık stratejik nadir toprak elementi stoğu oluşturuyor. Ancak bu malzemelerin işlenerek kullanılabilir hale getirilmesi konusunda yerli altyapı eksikliği bulunuyor."
 date: 2026-11-06T02:00:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Pentagon'un Çin menşeli nadir toprak malzemelerine yönelik yeni tedarik kısıtlamaları yürürlüğe girecek."
-tablo: {"baslik":"Project Vault finansman kaynakları","sutunlar":["Kaynak","Tutar"],"satirlar":[["ABD İhracat-İthalat Bankası","10 milyar dolar"],["Özel sektör (GM, Boeing, Google, Stellantis)","2 milyar dolar"]]}
+tablo: {"baslik":"Project Vault Finansman Kaynakları","sutunlar":["Kaynak","Tutar"],"satirlar":[["ABD İhracat-İthalat Bankası","10 milyar dolar"],["Özel sektör (GM, Boeing, Google, Stellantis)","2 milyar dolar"]]}
 why_matters: "ABD'nin savunma sanayii için kritik olan nadir toprak elementlerinde Çin'e olan bağımlılığı azaltma çabası, hem stratejik güvenlik hem de yerli üretim kapasitesinin geliştirilmesi açısından önem taşıyor."
 key_points:
   - "Project Vault, 12 milyar dolarlık bir stratejik stok projesi olarak Şubat 2026'da başlatıldı."

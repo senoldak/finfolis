@@ -1,5 +1,5 @@
 ---
-title: "Razorpay halka arz için güncellenmiş başvuru dosyasını sundu"
+title: "Razorpay Halka Arz İçin Güncellenmiş Başvuru Dosyasını Sundu"
 description: "Hindistan merkezli ödeme şirketi Razorpay, 27 milyar rupi değerinde yeni hisse ihracı planladığı halka arz süreci için güncellenmiş taslak belgelerini sundu. Şirket, bu başvuruyla halka arz detaylarını ilk kez kamuoyuna duyurdu."
 date: 2026-12-03T06:06:38.000Z
 category: "ekonomi"
@@ -14,8 +14,8 @@ rakamlar:
     deger: "306,4 milyon adet"
   - etiket: "Kuruluş yılı"
     deger: "2014"
-tablo: {"baslik":"Razorpay halka arz planı","sutunlar":["İşlem Türü","Miktar"],"satirlar":[["Yeni hisse ihracı","27 milyar rupi"],["Hissedar satışı","306,4 milyon adet"]]}
-grafik: {"baslik":"Hindistan'da yıllık halka arz hacmi","simge":"sepet","birimEtiket":"milyar dolar","birim":2,"satirlar":[{"etiket":"2025","metin":"22","deger":22},{"etiket":"2026","metin":"18","deger":18}]}
+tablo: {"baslik":"Razorpay Halka Arz Planı","sutunlar":["İşlem Türü","Miktar"],"satirlar":[["Yeni hisse ihracı","27 milyar rupi"],["Hissedar satışı","306,4 milyon adet"]]}
+grafik: {"baslik":"Hindistan'da Yıllık Halka Arz Hacmi","simge":"sepet","birimEtiket":"milyar dolar","birim":2,"satirlar":[{"etiket":"2025","metin":"22","deger":22},{"etiket":"2026","metin":"18","deger":18}]}
 why_matters: "Hindistan'ın dijital ödeme pazarındaki önemli oyunculardan biri olan Razorpay'in halka arz süreci, ülkenin hareketli birincil piyasasında teknoloji şirketlerine yönelik ilginin bir göstergesi olarak takip ediliyor."
 key_points:
   - "Şirket, 27 milyar rupi değerinde yeni hisse ihracı planlıyor."
@@ -28,11 +28,11 @@ coverSitede: false
 
 Hindistan merkezli dijital ödeme şirketi Razorpay, halka arz (IPO) sürecine yönelik güncellenmiş taslak belgelerini 3 Kasım tarihinde sundu. Şirket, Hindistan piyasa düzenleyicisinden gerekli onayları aldıktan sonra yaptığı bu başvuruyla, halka arz planlarına dair detayları ilk kez kamuoyuna açıkladı. Bengaluru merkezli şirket, halka arz kapsamında 27 milyar rupi değerinde yeni hisse ihracı yapmayı hedefliyor. Ayrıca, mevcut hissedarlar da 306,4 milyon adede kadar hisse satışı yapacak.
 
-### Süreç ve düzenleyici onaylar
+### Süreç ve Düzenleyici Onaylar
 Şirket, halka arz sürecine ilişkin ilk taslak belgelerini haziran ayında gizli olarak sunmuştu. Gizli başvurular, şirketlerin finansal ve ticari bilgilerini kamuoyuna açıklamadan düzenleyici kurumların incelemesine sunmasına olanak tanıyor. Razorpay, Hindistan Menkul Kıymetler ve Borsa Kurulu'ndan (SEBI) kasım ayı başında gerekli onayı aldı. Bu güncellenmiş dosya, şirketin halka arz detaylarını kamuoyuyla paylaştığı ilk resmi belgedir.
 
-### Kullanım alanları ve pazar rekabeti
+### Kullanım Alanları ve Pazar Rekabeti
 Razorpay, halka arzdan elde edilecek net geliri bulut altyapısını güçlendirmek, uluslararası ve sınır ötesi operasyonlarını işe alım ve iş gücü genişlemesi yoluyla büyütmek için kullanmayı planlıyor. Ayrıca fonlar, yapay zekâ ve diğer teknoloji araçlarına yönelik aboneliklerin finanse edilmesi ile şirket ve bağlı ortaklıkları genelinde marka bilinirliğini ve iş tanıtım girişimlerini desteklemek amacıyla kullanılacak. 2014 yılında kurulan ve Y Combinator ile Singapur devlet yatırım fonu GIC gibi yatırımcıların desteğini alan şirket, çevrim içi ödeme süreçlerini yöneten bir platform olarak hizmet veriyor. Şirket, Hindistan'ın hızla büyüyen dijital ödeme pazarında Paytm, PhonePe ve Cashfree gibi rakiplerle faaliyet gösteriyor.
 
-### Hindistan piyasasındaki hareketlilik
+### Hindistan Piyasasındaki Hareketlilik
 Razorpay'in bu adımı, Hindistan'ın birincil piyasasının oldukça hareketli olduğu bir döneme denk geldi. Ülke piyasası bu yıl, Mukesh Ambani'ye ait Jio Platforms ve ülkenin en büyük borsası NSE gibi önemli şirketlerin halka arzlarına ev sahipliği yaptı. Hindistan'daki şirketler, 2025 yılında kaydedilen yaklaşık 22 milyar dolarlık rekor seviyenin ardından, 2026 yılında şu ana kadar halka arzlar yoluyla yaklaşık 18 milyar dolar fon topladı.

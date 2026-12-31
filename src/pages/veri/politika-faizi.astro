@@ -27,7 +27,7 @@ const grafikNoktalari = gecmis.length
       return [t, ayinFaizi(gecmis, Math.floor(t / 12), (t % 12) + 1) as number | null];
     })
   : [];
-const baslik = 'Politika faizi';
+const baslik = 'Politika Faizi';
 const description = faiz
   ? `TCMB politika faizi ${oranYaz(faiz.oran)}. Bir hafta vadeli repo ihale faiz oranının TCMB'nin yayımladığı tüm değişiklikleri, ${satirlar.at(-1)?.tarih.slice(0, 4)}'dan bugüne.`
   : 'TCMB politika faizi ve geçmiş değişiklikleri.';
@@ -61,7 +61,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`${baslik}: TCMB güncel oran ve geçmiş`} description={description} noindex={!faiz}>
+<Base title={`${baslik}: TCMB Güncel Oran ve Geçmiş`} description={description} noindex={!faiz}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -99,7 +99,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Politika faizinin seyri"
+            baslik="Politika Faizinin Seyri"
             ipucu="Yüzde, ay sonu geçerli oran"
             kaynak="Kaynak: TCMB, bir hafta vadeli repo ihale faiz oranı."
             siklik="ay"
@@ -114,7 +114,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Faiz değişiklikleri</h2>
+              <h2 class="bolum-baslik">Faiz Değişiklikleri</h2>
               <table class="cizelge veri-tablo">
                 <thead>
                   <tr>
@@ -142,7 +142,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Politika faizi nedir?</h2>
+              <h2 class="bolum-baslik">Politika Faizi Nedir?</h2>
               <p>
                 Politika faizi, merkez bankasının para politikasını yönlendirmek için kullandığı temel faiz oranıdır. TCMB
                 politika faizi olarak bir hafta vadeli repo ihale faiz oranını kullanır: bankalar TCMB’den bir haftalık

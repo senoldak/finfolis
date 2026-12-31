@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri'nde ticaret açığı ve gümrük vergileri tartışmaları"
+title: "Amerika Birleşik Devletleri'nde Ticaret Açığı ve Gümrük Vergileri Tartışmaları"
 description: "Amerika Birleşik Devletleri yönetimi, 14 farklı ülkeden yapılan ithalata yüzde 15 ile yüzde 40 arasında değişen gümrük vergileri uygulanmasını önerdi. Bu adım, ticaret açığının ekonomik güvenliği tehdit ettiği görüşüne dayandırılıyor."
 date: 2026-12-04T00:19:54.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 1"
   - etiket: "Çin ticaret fazlası (Dünya GSYH)"
     deger: "yüzde 0,6"
-tablo: {"baslik":"Küresel ticaret dengesizlikleri","sutunlar":["Ülke","Ticaret dengesi (Dünya GSYH payı)"],"satirlar":[["Amerika Birleşik Devletleri","Yüzde 1 (Açık)"],["Çin","Yüzde 0,6 (Fazla)"]]}
+tablo: {"baslik":"Küresel Ticaret Dengesizlikleri","sutunlar":["Ülke","Ticaret dengesi (Dünya GSYH payı)"],"satirlar":[["Amerika Birleşik Devletleri","Yüzde 1 (Açık)"],["Çin","Yüzde 0,6 (Fazla)"]]}
 why_matters: "Ticaret dengesizlikleri, ulusal güç, istihdam, sanayi gücü ve mali politikalar gibi küresel ekonomideki birçok kritik alanla bağlantılı görülüyor."
 key_points:
   - "14 ülkeden yapılan ithalata yüzde 15 ile yüzde 40 arasında değişen gümrük vergisi önerildi."

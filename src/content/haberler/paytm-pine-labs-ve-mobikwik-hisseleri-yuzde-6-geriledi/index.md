@@ -1,5 +1,5 @@
 ---
-title: "Paytm, Pine Labs ve MobiKwik hisseleri yüzde 6 geriledi"
+title: "Paytm, Pine Labs ve MobiKwik Hisseleri Yüzde 6 Geriledi"
 description: "Maliye Bakanlığının UPI işlemlerinde üye işyeri iskonto oranının ertelendiğini açıklamasının ardından şirket hisseleri satış baskısıyla karşılaştı."
 date: 2026-12-24T04:42:52.000Z
 category: "piyasalar"

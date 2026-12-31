@@ -1,5 +1,5 @@
 ---
-title: "Federal Reserve verilerine göre ücret artışları enflasyonun gerisinde kaldı"
+title: "Federal Reserve Verilerine Göre Ücret Artışları Enflasyonun Gerisinde Kaldı"
 description: "Federal Reserve tutanaklarına göre, veri merkezi inşaatı veya ek iş gibi alanlarda çalışmayan tüketicilerin alım gücü geçen yıla kıyasla azaldı. Enflasyonun yüzde 3,7 seviyesinde seyrettiği son 12 ayda, ücret artışları fiyat artışlarının gerisinde kaldı."
 date: 2026-11-19T13:40:12.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "%2"
   - etiket: "FOMC toplantı bitiş tarihi"
     deger: "28 Ekim 2026"
-grafik: {"baslik":"Enflasyon ve Fed hedefi karşılaştırması","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Eylül 2026 enflasyonu","metin":"3,7","deger":3.7},{"etiket":"Fed enflasyon hedefi","metin":"2,0","deger":2}]}
+grafik: {"baslik":"Enflasyon ve Fed Hedefi Karşılaştırması","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Eylül 2026 enflasyonu","metin":"3,7","deger":3.7},{"etiket":"Fed enflasyon hedefi","metin":"2,0","deger":2}]}
 why_matters: "Enflasyonun hedefin üzerinde seyretmesi ve ücret artışlarının fiyat artışlarını karşılayamaması, hanehalkının alım gücünün zayıfladığını ve yaşam maliyetinin arttığını göstermesi açısından önem taşıyor."
 key_points:
   - "Eylül 2026 itibarıyla son 12 aylık enflasyon yüzde 3,7 olarak kaydedildi."

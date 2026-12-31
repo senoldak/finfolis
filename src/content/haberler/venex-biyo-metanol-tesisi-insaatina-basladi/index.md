@@ -1,5 +1,5 @@
 ---
-title: "Venex biyo-metanol tesisi inşaatına başladı"
+title: "Venex Biyo-Metanol Tesisi İnşaatına Başladı"
 description: "Çin'in Guangdong eyaletinde kurulan tesis, yılda 300.000 ton üretim kapasitesine sahip olacak."
 date: 2026-12-22T18:00:49.000Z
 category: "piyasalar"

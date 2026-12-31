@@ -1,5 +1,5 @@
 ---
-title: "Dünya ekonomisinin önde gelen liderleri Miami zirvesinde buluşuyor"
+title: "Dünya Ekonomisinin Önde Gelen Liderleri Miami Zirvesinde Buluşuyor"
 description: "Dünyanın en büyük ekonomilerinin liderleri 14-15 Aralık 2026 tarihlerinde Miami'de bir araya gelecek. Zirvenin ana gündeminde ticaret gerilimleri ve enerji güvenliği yer alıyor."
 date: 2026-12-13T07:10:37.000Z
 category: "piyasalar"

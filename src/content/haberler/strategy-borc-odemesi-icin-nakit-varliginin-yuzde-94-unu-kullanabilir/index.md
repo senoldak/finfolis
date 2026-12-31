@@ -1,5 +1,5 @@
 ---
-title: "Strategy borç ödemesi için nakit varlığının yüzde 94'ünü kullanabilir"
+title: "Strategy Borç Ödemesi İçin Nakit Varlığının Yüzde 94'ünü Kullanabilir"
 description: "Şirketin 1,01 milyar dolarlık dönüştürülebilir tahvil ödemesi, Eylül 2027'de mevcut 1,08 milyar dolarlık serbest nakit rezervinin neredeyse yüzde 94'ünü tüketebilir."
 date: 2026-12-28T08:20:28.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Reza Virasteh'in finans direktörü (CFO) olarak göreve başlaması"
-tablo: {"baslik":"Tahvil geri ödeme takvimi ve nakit etkisi","sutunlar":["Talep Tarihi","Tahvil Vadesi","Anapara Tutarı","Kalan Toplam Nakit"],"satirlar":[["15 Eylül 2027","2028","1,01 milyar $","2,822 milyar $"],["1 Mart 2028","2030B","2 milyar $","247 milyon $"],["1 Haziran 2028","2029","1,5 milyar $","1,569 milyar $ (Açık)"]]}
+tablo: {"baslik":"Tahvil Geri Ödeme Takvimi ve Nakit Etkisi","sutunlar":["Talep Tarihi","Tahvil Vadesi","Anapara Tutarı","Kalan Toplam Nakit"],"satirlar":[["15 Eylül 2027","2028","1,01 milyar $","2,822 milyar $"],["1 Mart 2028","2030B","2 milyar $","247 milyon $"],["1 Haziran 2028","2029","1,5 milyar $","1,569 milyar $ (Açık)"]]}
 why_matters: "Strategy'nin yüklü borç geri ödemeleri, şirketin Bitcoin satın alma kapasitesini sınırlayabilir ve mevcut nakit rezervlerinin yönetimi konusunda kritik bir dönemece işaret eder."
 cover: kapak.png
 coverAlt: "Küresel · Strategy borç ödemesi için nakit varlığının yüzde 94'ünü kullanabilir"

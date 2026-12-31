@@ -1,5 +1,5 @@
 ---
-title: "Türkiye'de göreli yoksulluk oranı 2026'da yüzde 13,3'e yükseldi"
+title: "Türkiye'de Göreli Yoksulluk Oranı 2026'da Yüzde 13,3'e Yükseldi"
 description: "Türkiye İstatistik Kurumu (TÜİK) verilerine göre, göreli yoksulluk oranı 0,3 puanlık artışla yüzde 13,3'e yükseldi. Nüfusun dörtte birinden fazlası yoksulluk veya sosyal dışlanma riski altında."
 date: 2026-12-29T09:31:01.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 12,5"
   - etiket: "Konut sahipliği"
     deger: "yüzde 57,5"
-grafik: {"baslik":"Eğitim düzeyine göre yoksulluk oranları","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Lise altı eğitim","metin":"13,5","deger":13.5},{"etiket":"Lise mezunu","metin":"7,6","deger":7.6},{"etiket":"Üniversite mezunu","metin":"2,4","deger":2.4}]}
+grafik: {"baslik":"Eğitim Düzeyine Göre Yoksulluk Oranları","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Lise altı eğitim","metin":"13,5","deger":13.5},{"etiket":"Lise mezunu","metin":"7,6","deger":7.6},{"etiket":"Üniversite mezunu","metin":"2,4","deger":2.4}]}
 why_matters: "Bu veriler, hanehalkı gelir dağılımı ve yaşam standartlarındaki değişimi yansıtarak, yoksullukla mücadele ve sosyal refah politikalarının değerlendirilmesinde temel gösterge niteliği taşıyor."
 key_points:
   - "Göreli yoksulluk oranı yüzde 13,3'e yükseldi."

@@ -1,5 +1,5 @@
 ---
-title: "Nissan, ABD'deki üç fabrikasına 1,4 milyar dolar yatırım yapacak"
+title: "Nissan, ABD'deki Üç Fabrikasına 1,4 Milyar Dolar Yatırım Yapacak"
 description: "Japon otomotiv üreticisi Nissan, ABD'deki üretim tesislerini genişletmek ve yeni nesil araçların montajını desteklemek için 1,4 milyar dolarlık yatırım planını duyurdu. Bu yatırımın 1.500 kişiye yeni istihdam sağlaması öngörülüyor."
 date: 2026-12-11T18:38:08.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2030"
   olay: "Nissan'ın ABD'de satılan araçların yerel montajını artırma stratejisi için öngörülen tarih."
-tablo: {"baslik":"Otomotiv şirketlerinin ABD yatırım planları","sutunlar":["Şirket","Yatırım Tutarı (milyar dolar)"],"satirlar":[["Nissan","1,4"],["Volkswagen (Audi)","4"],["Honda","3"],["Mercedes-Benz","4"]]}
+tablo: {"baslik":"Otomotiv Şirketlerinin ABD Yatırım Planları","sutunlar":["Şirket","Yatırım Tutarı (milyar dolar)"],"satirlar":[["Nissan","1,4"],["Volkswagen (Audi)","4"],["Honda","3"],["Mercedes-Benz","4"]]}
 why_matters: "Otomotiv üreticilerinin ABD'deki üretim kapasitelerini artırmaya yönelik bu yatırımları, sektördeki yerel montaj stratejilerini ve gümrük vergisi politikalarının etkilerini yansıtıyor."
 key_points:
   - "Nissan, ABD'deki üç fabrikasına 1,4 milyar dolar yatırım yapacak."

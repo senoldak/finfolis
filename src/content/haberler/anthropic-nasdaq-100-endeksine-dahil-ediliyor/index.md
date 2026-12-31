@@ -1,5 +1,5 @@
 ---
-title: "Anthropic Nasdaq-100 endeksine dahil ediliyor"
+title: "Anthropic Nasdaq-100 Endeksine Dahil Ediliyor"
 description: "Yapay zekâ şirketi Anthropic, Nasdaq-100 endeksine katılıyor. JPMorgan, endeks fonu yatırımcılarından 18,7 milyar dolarlık talep geleceğini öngörüyor."
 date: 2026-12-18T13:39:23.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "18,7 milyar dolar"
   - etiket: "Piyasa değeri"
     deger: "2,1 trilyon dolar"
-tablo: {"baslik":"Nasdaq-100 endeksindeki değişiklikler","sutunlar":["Şirket","Durum"],"satirlar":[["Anthropic","Dahil"],["General Motors","Dahil"],["Kimberly-Clark","Dahil"],["Hilton Hotels","Dahil"],["CoreWeave","Çıkarıldı"]]}
+tablo: {"baslik":"Nasdaq-100 Endeksindeki Değişiklikler","sutunlar":["Şirket","Durum"],"satirlar":[["Anthropic","Dahil"],["General Motors","Dahil"],["Kimberly-Clark","Dahil"],["Hilton Hotels","Dahil"],["CoreWeave","Çıkarıldı"]]}
 why_matters: "Nasdaq-100 endeksine giriş, büyük ölçekli yapay zekâ şirketlerinin piyasa değerlemeleri ve endeks fonlarından gelen sermaye akışları üzerindeki etkileri nedeniyle yakından izleniyor."
 key_points:
   - "Anthropic, 18 Aralık 2026 Cuma günü kapanış sonrası Nasdaq-100 endeksine giriyor."

@@ -1,5 +1,5 @@
 ---
-title: "Kripto para hırsızlıkları 9 milyar doları aştı"
+title: "Kripto Para Hırsızlıkları 9 Milyar Doları Aştı"
 description: "Piyasa araştırma şirketlerinin verilerine göre 2026 yılında dijital varlık hırsızlıkları rekor seviyeye ulaştı. Kayıplar bir önceki yıla kıyasla yüzde 210 arttı."
 date: 2026-12-18T02:13:28.000Z
 category: "ekonomi"

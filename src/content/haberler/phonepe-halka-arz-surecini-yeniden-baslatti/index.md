@@ -1,5 +1,5 @@
 ---
-title: "PhonePe halka arz sürecini yeniden başlattı"
+title: "PhonePe Halka Arz Sürecini Yeniden Başlattı"
 description: "Walmart destekli Hindistan merkezli finans teknolojisi şirketi PhonePe, 12 milyar ila 15 milyar dolar değerleme hedefiyle halka arz sürecini yeniden başlattı. Şirketin önümüzdeki yılın ilk üç ayında borsaya kote olması bekleniyor."
 date: 2026-11-25T11:26:08.000Z
 category: "ekonomi"

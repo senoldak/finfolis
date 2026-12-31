@@ -1,5 +1,5 @@
 ---
-title: "Astrazeneca hisseleri yeni yatırım hamlesiyle yükseldi"
+title: "Astrazeneca Hisseleri Yeni Yatırım Hamlesiyle Yükseldi"
 description: "Astrazeneca'nın hisseleri, şirketin iki milyar dolarlık ilaç boru hattı yatırımını duyurmasının ardından cuma günü erken işlemlerde artış kaydetti. Şirket, üçüncü çeyrekte gelirini yüzde yedi oranında artırarak 16,2 milyar dolara çıkardı."
 date: 2026-10-30T10:03:18.000Z
 category: "piyasalar"

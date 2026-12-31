@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'da gaz fiyatları kış arzı endişeleriyle dört yılın en yüksek seviyesine çıktı"
+title: "Avrupa'da Gaz Fiyatları Kış Arzı Endişeleriyle Dört Yılın En Yüksek Seviyesine Çıktı"
 description: "Avrupa'da toptan gaz fiyatları, kış aylarındaki arz endişeleri ve Orta Doğu'daki çatışmalar nedeniyle megavatsaat başına 97 euroya yükseldi. İngiltere'de ise gelecek ay vadeli sözleşme yüzde 4 artarak therm başına 240 pence oldu."
 date: 2026-10-26T10:35:24.000Z
 category: "ekonomi"

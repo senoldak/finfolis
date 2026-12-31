@@ -1,5 +1,5 @@
 ---
-title: "Warren Buffett vasiyetinde eski CFO Marc Hamburg'a 2 milyon dolar bıraktı"
+title: "Warren Buffett Vasiyetinde Eski CFO Marc Hamburg'a 2 Milyon Dolar Bıraktı"
 description: "Berkshire Hathaway'in eski finans direktörü Marc Hamburg, Buffett'ın vasiyetiyle 2 milyon dolar miras aldı. 40 yıldır şirkette çalışan Hamburg, 1 Haziran'da emekliye ayrılmaya hazırlanıyor."
 date: 2026-12-15T14:04:22.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "100 milyon dolar"
   - etiket: "Hisse değeri"
     deger: "153 milyar dolar"
-tablo: {"baslik":"Buffett'ın vasiyetindeki miras dağılımı","sutunlar":["Alıcı","Miktar"],"satirlar":[["Eşi Astrid Menks Buffett","100 milyon dolar"],["Çocuklar (kişi başı)","20 milyon dolar"],["Asistan Debbie Bosanek","3 milyon dolar"],["Eski CFO Marc Hamburg","2 milyon dolar"]]}
+tablo: {"baslik":"Buffett'ın Vasiyetindeki Miras Dağılımı","sutunlar":["Alıcı","Miktar"],"satirlar":[["Eşi Astrid Menks Buffett","100 milyon dolar"],["Çocuklar (kişi başı)","20 milyon dolar"],["Asistan Debbie Bosanek","3 milyon dolar"],["Eski CFO Marc Hamburg","2 milyon dolar"]]}
 why_matters: "Buffett'ın mirasının dağılımı, şirketin sadık çalışanlarına verdiği değeri ve Buffett'ın uzun süredir planladığı hayırseverlik stratejisinin devamlılığını gösteriyor."
 key_points:
   - "Marc Hamburg'a 2 milyon dolar miras bırakıldı"

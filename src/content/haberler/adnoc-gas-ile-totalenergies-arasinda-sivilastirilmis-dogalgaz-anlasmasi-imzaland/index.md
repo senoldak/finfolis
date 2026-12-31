@@ -1,5 +1,5 @@
 ---
-title: "Adnoc Gas ile TotalEnergies arasında sıvılaştırılmış doğalgaz anlaşması imzalandı"
+title: "Adnoc Gas ile TotalEnergies Arasında Sıvılaştırılmış Doğalgaz Anlaşması İmzalandı"
 description: "Adnoc Gas, Fransız enerji şirketi TotalEnergies ile beş yıllık bir sıvılaştırılmış doğalgaz tedarik anlaşması imzaladı. Anlaşma kapsamında en fazla 1,6 milyon ton sıvılaştırılmış doğalgaz sağlanacak."
 date: 2026-11-03T05:25:18.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji hisselerindeki düşüş serbest yatırım fonlarının kazançlarını sildi"
+title: "Teknoloji Hisselerindeki Düşüş Serbest Yatırım Fonlarının Kazançlarını Sildi"
 description: "Teknoloji öncülüğündeki küresel piyasa düşüşü serbest yatırım fonlarının yıllık kazançlarını eritti. Yaşanan kayıplar risklerin azaltılmasına ve ekiplerin küçülmesine yol açtı."
 date: 2026-11-06T07:01:43.000Z
 category: "ekonomi"

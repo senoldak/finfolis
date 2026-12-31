@@ -1,5 +1,5 @@
 ---
-title: "Turkcell (TCELL) son 9 ayın en sert günlük yükselişini yaşadı"
+title: "Turkcell (TCELL) Son 9 Ayın En Sert Günlük Yükselişini Yaşadı"
 description: "Turkcell (TCELL), 10 Kasım 2026 günü bir önceki kapanışa göre yüzde 6,1 yükselerek 97,75 TL seviyesinden kapandı."
 date: 2026-11-09T21:00:00.000Z
 category: "borsa"

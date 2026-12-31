@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatı 115 doların üzerine çıktı"
+title: "Petrol Fiyatı 115 Doların Üzerine Çıktı"
 description: "Orta Doğu'da tırmanan gerilim ve ABD'nin İran'a yönelik olası saldırı endişeleriyle Brent petrol 115 doların üzerine yükseldi. Bu seviye son beş aydan uzun sürenin en yüksek noktası oldu."
 date: 2026-10-23T13:27:04.000Z
 category: "ekonomi"

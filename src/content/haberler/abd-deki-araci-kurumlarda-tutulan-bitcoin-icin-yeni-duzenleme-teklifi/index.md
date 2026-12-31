@@ -1,5 +1,5 @@
 ---
-title: "ABD'deki aracı kurumlarda tutulan Bitcoin için yeni düzenleme teklifi"
+title: "ABD'deki Aracı Kurumlarda Tutulan Bitcoin İçin Yeni Düzenleme Teklifi"
 description: "ABD Menkul Kıymetler ve Borsa Komisyonu (SEC), aracı kurumlarda tutulan Bitcoin'lerin iflas durumunda daha güçlü yasal korumaya sahip olmasını sağlayacak bir düzenleme önerdi. 8 Aralık 2026 tarihinde açıklanan teklif, müşterilerin varlıkları üzerindeki haklarını netleştirmeyi amaçlıyor."
 date: 2026-12-10T01:10:08.000Z
 category: "kripto"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.rlTjkZ9GnJa0XCJ3.kxTOJC4tADUvpnsUi1eX0Y40462W0+yw209KeS8PFx45rw+IvAK5//9Wm4s9+cz73Izn4KyICKDtq2VN3Yr66O6C82WluwqjGVLuIx6Y2ZUqUsnZTQkM98SRp4vRh9eCMGmQvkms9tehZ6eTcMgmAkxbdwzqQaenWgYgqe6247VkB4zvBTKZvPCqxera/tCkWtLbMsg66glk0B0="
-tablo: {"baslik":"İflas durumunda Bitcoin geri kazanım senaryoları","sutunlar":["Durum","Sonuç"],"satirlar":[["Havuz yeterli","Taleplerin tamamı karşılanabilir"],["Havuz yetersiz","Kalan varlıklar orantılı paylaşılır"]]}
+tablo: {"baslik":"İflas Durumunda Bitcoin Geri Kazanım Senaryoları","sutunlar":["Durum","Sonuç"],"satirlar":[["Havuz yeterli","Taleplerin tamamı karşılanabilir"],["Havuz yetersiz","Kalan varlıklar orantılı paylaşılır"]]}
 why_matters: "Bu düzenleme, kripto varlıkların geleneksel finansal sistem içindeki yasal statüsünü netleştirerek, aracı kurumların iflası durumunda yatırımcıların varlıklarını geri alma süreçlerini düzenlemeyi amaçlıyor."
 cover: kapak.png
 coverAlt: "Küresel · ABD'deki aracı kurumlarda tutulan Bitcoin için yeni düzenleme teklifi"

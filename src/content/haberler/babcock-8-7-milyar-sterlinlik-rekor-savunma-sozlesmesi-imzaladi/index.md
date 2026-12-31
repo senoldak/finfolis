@@ -1,5 +1,5 @@
 ---
-title: "Babcock, 8,7 milyar sterlinlik rekor savunma sözleşmesi imzaladı"
+title: "Babcock, 8,7 Milyar Sterlinlik Rekor Savunma Sözleşmesi İmzaladı"
 description: "Savunma sanayisi şirketi Babcock, İngiltere'nin denizaltı ve caydırıcılık kapasitesini desteklemek amacıyla 8,7 milyar sterlin değerinde beş yıllık bir sözleşme kazandı. Başbakan Andy Burnham'ın desteğiyle imzalanan anlaşmanın, binlerce yeni istihdam yaratması öngörülüyor."
 date: 2026-11-26T07:45:56.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "8,9 milyar sterlin"
   - etiket: "Yılın ilk yarısı geliri"
     deger: "2,7 milyar sterlin"
-tablo: {"baslik":"Babcock finansal performans karşılaştırması","sutunlar":["Gösterge","Geçen Yıl","Bu Yıl"],"satirlar":[["Gelir (milyar sterlin)","2,5","2,7"],["Borç (milyon sterlin)","351","267"]]}
-grafik: {"baslik":"Babcock finansal göstergeler","simge":"lira","birimEtiket":"milyar sterlin","birim":0.5,"satirlar":[{"etiket":"Yılın ilk yarısı gelir","metin":"2,7","deger":2.7},{"etiket":"Sözleşme birikimi","metin":"8,9","deger":8.9}]}
+tablo: {"baslik":"Babcock Finansal Performans Karşılaştırması","sutunlar":["Gösterge","Geçen Yıl","Bu Yıl"],"satirlar":[["Gelir (milyar sterlin)","2,5","2,7"],["Borç (milyon sterlin)","351","267"]]}
+grafik: {"baslik":"Babcock Finansal Göstergeler","simge":"lira","birimEtiket":"milyar sterlin","birim":0.5,"satirlar":[{"etiket":"Yılın ilk yarısı gelir","metin":"2,7","deger":2.7},{"etiket":"Sözleşme birikimi","metin":"8,9","deger":8.9}]}
 why_matters: "Savunma harcamalarındaki artış ve büyük ölçekli sözleşmeler, hem şirketlerin finansal performansını hem de ulusal savunma stratejilerini doğrudan etkiliyor."
 key_points:
   - "8,7 milyar sterlin değerinde 5 yıllık savunma sözleşmesi imzalandı."

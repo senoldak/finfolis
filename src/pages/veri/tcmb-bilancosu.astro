@@ -82,7 +82,7 @@ const ozet = son
     ]
   : [];
 
-const baslik = 'TCMB bilançosu';
+const baslik = 'TCMB Bilançosu';
 const description = son
   ? `${gunYaz(son.tarih)} itibarıyla TCMB analitik bilançosunda aktif toplamı ${trilyonYaz(son.aktif)}, rezerv para ${trilyonYaz(son.rezervPara)}, emisyon ${trilyonYaz(son.emisyon)}. TCMB verisi.`
   : 'TCMB analitik bilançosunun ana kalemleri: dış ve iç varlıklar, rezerv para, emisyon, açık piyasa işlemleri.';
@@ -124,7 +124,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`TCMB bilançosu: ${son ? gunYaz(son.tarih) : 'analitik bilanço'}`} description={description} noindex={!son}>
+<Base title={`TCMB Bilançosu: ${son ? gunYaz(son.tarih) : 'analitik bilanço'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -164,7 +164,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="TCMB bilançosunun kalemleri"
+            baslik="TCMB Bilançosunun Kalemleri"
             ipucu="Trilyon TL, haftanın son iş günü · Grup düğmesiyle kalemler arasında geçilir"
             kaynak="Kaynak: TCMB, analitik bilanço (TCMB EVDS)."
             siklik="hafta"
@@ -178,7 +178,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Bilanço özeti, {gunYaz(son.tarih)}</h2>
+              <h2 class="bolum-baslik">Bilanço Özeti, {gunYaz(son.tarih)}</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -209,7 +209,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Rezerv para, dolaşımdaki banknot (emisyon) ile bankaların TCMB’de tuttuğu Türk lirası mevduatın toplamına yakındır.
                 Bankaların mevduatı, yasal olarak tutmaları gereken zorunlu karşılıklar ve serbest mevduat olarak ikiye ayrılır.
@@ -223,7 +223,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Son 12 hafta</h2>
+            <h2 class="bolum-baslik">Son 12 Hafta</h2>
             <div class="tablo-sarma">
               <table class="cizelge veri-tablo">
                 <thead>

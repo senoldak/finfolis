@@ -1,5 +1,5 @@
 ---
-title: "Kripto piyasalarında Bitcoin ve yapay zekâ kaygıları"
+title: "Kripto Piyasalarında Bitcoin ve Yapay Zekâ Kaygıları"
 description: "Bitcoin, Kasım ayında değerinin yaklaşık dörtte birini kaybetmesinin ardından 4 Aralık'ta iki yılın en düşük seviyesine geriledi. Yapay zekâdaki gelişmelerin kripto para birimlerinin dayandığı matematiği tehdit edebileceği endişeleri artıyor."
 date: 2026-12-04T01:33:07.000Z
 category: "piyasalar"

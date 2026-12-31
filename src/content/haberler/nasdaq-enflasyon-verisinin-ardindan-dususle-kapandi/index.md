@@ -1,5 +1,5 @@
 ---
-title: "Nasdaq enflasyon verisinin ardından düşüşle kapandı"
+title: "Nasdaq Enflasyon Verisinin Ardından Düşüşle Kapandı"
 description: "Beklentilerin üzerinde gelen ABD enflasyon verisi faiz artırımı endişelerini artırırken, Nasdaq endeksi 14 Ekim 2026 tarihinde geriledi. Oracle ve CoreWeave gibi yapay zeka hisseleri bu düşüşten etkilendi."
 date: 2026-10-14T20:45:32.000Z
 category: "ekonomi"

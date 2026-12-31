@@ -1,5 +1,5 @@
 ---
-title: "Asya'da yapay zekâ destekli siber saldırılar arttı"
+title: "Asya'da Yapay Zekâ Destekli Siber Saldırılar Arttı"
 description: "Noel döneminde finans kuruluşlarını, hastaneleri ve havalimanlarını hedef alan yapay zekâ destekli siber saldırılar, Asya-Pasifik genelinde güvenlik önlemlerinin artırılmasına neden oldu. Singapur'da 21 Aralık'ta siber tehdit seviyesi yükseltildi."
 date: 2026-12-31T09:57:38.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.zSisk/NMfH8My2YA.aOPoP+2Uf0Nbp+O/GEJJiFkvg0gOD0cE/i+aIzi3D+WB9ZC9evglKCYMyWK8dpVLAsIIEc4kAtbYh55ZQxdKf87RYjoIWAnDcHHoDBP1GWPT4hBPeLRjOx8oGG/kMTx/4g+r7n9QHQEJKOTWUV5u8i/Z555m+TfY0fYhNLNYDFhLGg=="
-tablo: {"baslik":"Asya'da öne çıkan siber saldırı verileri","sutunlar":["Kurum/Bölge","Olay/Etki","Tarih"],"satirlar":[["Maybank Singapur","138 hesapta 227.000 Singapur doları transfer","24 Aralık 2026"],["Hong Kong","30 günde 45 milyon saldırı girişimi","Aralık 2026 ortası"],["Güney Kore Gümrük","860.000 kişinin verisi açığa çıktı","25 Aralık 2026"]]}
+tablo: {"baslik":"Asya'da Öne Çıkan Siber Saldırı Verileri","sutunlar":["Kurum/Bölge","Olay/Etki","Tarih"],"satirlar":[["Maybank Singapur","138 hesapta 227.000 Singapur doları transfer","24 Aralık 2026"],["Hong Kong","30 günde 45 milyon saldırı girişimi","Aralık 2026 ortası"],["Güney Kore Gümrük","860.000 kişinin verisi açığa çıktı","25 Aralık 2026"]]}
 why_matters: "Yapay zekâ destekli siber saldırıların artan hızı ve ölçeği, finansal sistemlerin ve kritik altyapıların güvenliğini tehdit ederek şirketler ve devletler için operasyonel maliyetleri yükseltiyor."
 cover: kapak.png
 coverAlt: "ABD · Asya'da yapay zekâ destekli siber saldırılar arttı"

@@ -1,5 +1,5 @@
 ---
-title: "Lisa Nandy Sky'ın ITV'yi satın alma girişimine müdahale etti"
+title: "Lisa Nandy Sky'ın ITV'yi Satın Alma Girişimine Müdahale Etti"
 description: "İngiltere Kültür Bakanı Lisa Nandy, Sky'ın ITV'nin yayıncılık birimini 1,6 milyar sterline devralma teklifi hakkında kamu yararı incelemesi başlattı. Karar, medya çeşitliliği ve haber özgürlüğü üzerindeki olası etkileri incelemek amacıyla alındı."
 date: 2026-11-04T13:40:21.000Z
 category: "piyasalar"

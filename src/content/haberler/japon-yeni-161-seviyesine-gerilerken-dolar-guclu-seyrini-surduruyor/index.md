@@ -1,5 +1,5 @@
 ---
-title: "Japon yeni 161 seviyesine gerilerken dolar güçlü seyrini sürdürüyor"
+title: "Japon Yeni 161 Seviyesine Gerilerken Dolar Güçlü Seyrini Sürdürüyor"
 description: "Dolar, Federal Reserve'ün faiz artırımı beklentileriyle 21 aylık zirveye yakın seyrederken Japon yeni 161 seviyesinin altına geriledi. 2 Aralık 2026'da yayımlanan verilere göre piyasalar olası müdahalelere odaklandı."
 date: 2026-12-02T02:36:00.000Z
 category: "ekonomi"

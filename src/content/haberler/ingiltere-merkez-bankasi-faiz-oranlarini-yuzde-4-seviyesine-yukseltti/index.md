@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası faiz oranlarını yüzde 4 seviyesine yükseltti"
+title: "İngiltere Merkez Bankası Faiz Oranlarını Yüzde 4 Seviyesine Yükseltti"
 description: "İngiltere Merkez Bankası, politika faizini yüzde 4 seviyesine çıkardı. Banka, enflasyonla mücadele kapsamında gelecekte yeni faiz artışlarının olabileceğine işaret etti."
 date: 2026-11-05T13:17:10.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Şubat 2027"
   olay: "Beklenen yeni faiz artışı"
-grafik: {"baslik":"İngiltere ekonomisi büyüme oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.05,"satirlar":[{"etiket":"1. Çeyrek","metin":"0,6","deger":0.6},{"etiket":"2. Çeyrek","metin":"0,5","deger":0.5},{"etiket":"3. Çeyrek","metin":"0,7","deger":0.7}]}
+grafik: {"baslik":"İngiltere Ekonomisi Büyüme Oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.05,"satirlar":[{"etiket":"1. Çeyrek","metin":"0,6","deger":0.6},{"etiket":"2. Çeyrek","metin":"0,5","deger":0.5},{"etiket":"3. Çeyrek","metin":"0,7","deger":0.7}]}
 why_matters: "Faiz oranlarındaki artış, değişken faizli konut kredisi kullananlar için maliyetleri etkilerken, İngiltere ekonomisinin genel seyri ve enflasyon beklentileri üzerinde belirleyici bir rol oynuyor."
 key_points:
   - "Politika faizi yüzde 4 seviyesine yükseltildi."

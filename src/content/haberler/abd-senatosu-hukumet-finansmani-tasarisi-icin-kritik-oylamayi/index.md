@@ -1,5 +1,5 @@
 ---
-title: "ABD Senatosu hükümet finansmanı tasarısı için kritik oylamayı tamamladı"
+title: "ABD Senatosu Hükümet Finansmanı Tasarısı İçin Kritik Oylamayı Tamamladı"
 description: "ABD Senatosu, hükümetin 19 Mart 2026 tarihine kadar finansmanını sağlayacak tasarı için kritik bir usul oylamasını geride bıraktı. Bu adım, gece yarısı yaşanması muhtemel bir hükümet kapanması riskini azaltıyor."
 date: 2026-12-11T17:36:06.000Z
 category: "piyasalar"

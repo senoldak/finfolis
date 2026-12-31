@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları makroekonomik sinyallerle dalgalı seyrediyor"
+title: "Petrol Fiyatları Makroekonomik Sinyallerle Dalgalı Seyrediyor"
 description: "Petrol fiyatları, güçlü arz görünümü ve doların değer kazanmasıyla 81 dolar seviyelerinde dalgalı bir seyir izliyor. Yatırımcılar, Orta Doğu'daki gerilimin arzı kesintiye uğratacağı endişelerini makroekonomik verilerle dengeliyor."
 date: 2026-12-10T20:47:20.000Z
 category: "piyasalar"

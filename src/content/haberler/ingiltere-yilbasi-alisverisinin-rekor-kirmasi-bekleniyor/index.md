@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de yılbaşı alışverişinin rekor kırması bekleniyor"
+title: "İngiltere'de Yılbaşı Alışverişinin Rekor Kırması Bekleniyor"
 description: "Noel öncesi son hafta sonu harcamalarının 3,6 milyar sterline ulaşması öngörülüyor ve bu rakam geçen yılın aynı dönemine göre yüzde 4 daha yüksek."
 date: 2026-12-18T16:07:13.000Z
 category: "ekonomi"

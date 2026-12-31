@@ -1,5 +1,5 @@
 ---
-title: "Jaguar Land Rover 451 milyon sterlin üç aylık zarar açıkladı"
+title: "Jaguar Land Rover 451 Milyon Sterlin Üç Aylık Zarar Açıkladı"
 description: "Jaguar Land Rover, 4.000 kişilik işten çıkarma maliyetinin etkisiyle temmuz-eylül döneminde 451 milyon sterlin zarar bildirdi. Şirket yönetimi, Çinli üreticilerin rekabeti karşısında Birleşik Krallık ve Avrupa Birliği'ne iş birliği çağrısı yaptı."
 date: 2026-11-13T17:14:07.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Pentagon kritik mineraller ve mühimmat için yeni stok planını devreye soktu"
+title: "Pentagon Kritik Mineraller ve Mühimmat İçin Yeni Stok Planını Devreye Soktu"
 description: "Pentagon, olası çatışmalar ve siber saldırılara karşı Amerika Birleşik Devletleri topraklarında kritik mineral, yakıt ve mühimmat stoku oluşturmayı hedefleyen FORTRESS America girişimini başlattı. Programın ölçeğinin Soğuk Savaş dönemindeki çabalarla benzer seviyede olduğu belirtiliyor."
 date: 2026-11-08T16:46:01.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Federal kurallar gereği savunma yüklenicilerinin Çin, Rusya, İran ve Kuzey Kore'den nadir toprak elementleri, mıknatıs ve tungsten alımını durdurması gerekiyor."
-grafik: {"baslik":"Nadir toprak mıknatıs arza ve üretime genel bakış","simge":"sepet","birimEtiket":"metrik ton","birim":2500,"satirlar":[{"etiket":"Talep","metin":"48.000","deger":48000},{"etiket":"Yerli kaynak","metin":"300","deger":300},{"etiket":"Yıl sonu kapasite","metin":"5.000","deger":5000}]}
+grafik: {"baslik":"Nadir Toprak Mıknatıs Arza ve Üretime Genel Bakış","simge":"sepet","birimEtiket":"metrik ton","birim":2500,"satirlar":[{"etiket":"Talep","metin":"48.000","deger":48000},{"etiket":"Yerli kaynak","metin":"300","deger":300},{"etiket":"Yıl sonu kapasite","metin":"5.000","deger":5000}]}
 why_matters: "Pentagon'un başlattığı yeni stok programı, Amerika Birleşik Devletleri'nin tedarik zinciri bağımlılığını ve kritik mineral açıklarını gözler önüne seriyor."
 cover: kapak.png
 coverAlt: "ABD · Pentagon kritik mineraller ve mühimmat için yeni stok planını devreye soktu"

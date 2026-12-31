@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda bilanço ve enflasyon endişeleri · 28 Ekim, açılış"
+title: "Küresel Piyasalarda Bilanço ve Enflasyon Endişeleri · 28 Ekim, Açılış"
 description: "Küresel piyasalarda şirket bilançoları ve enflasyon baskıları öne çıkarken, yatırımcılar merkez bankalarının kararlarını bekliyor. Hindistan borsalarında ise Jio Platforms'un halka arzı ve şirket sıralamaları dikkat çekti."
 date: 2026-10-28T07:41:35.000Z
 category: "piyasalar"

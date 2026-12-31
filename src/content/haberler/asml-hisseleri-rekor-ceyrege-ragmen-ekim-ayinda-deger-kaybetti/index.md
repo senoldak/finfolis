@@ -1,5 +1,5 @@
 ---
-title: "ASML hisseleri rekor çeyreğe rağmen ekim ayında değer kaybetti"
+title: "ASML Hisseleri Rekor Çeyreğe Rağmen Ekim Ayında Değer Kaybetti"
 description: "Hollandalı çip ekipmanı üreticisi ASML, üçüncü çeyrekte beklentileri aşan finansal sonuçlar açıklamasına rağmen ekim ayında yüzde 12 değer kaybetti. Şirket hisselerindeki düşüş, yapay zeka ve yarı iletken sektörüne yönelik genel satış eğiliminin yaşandığı bir dönemde gerçekleşti."
 date: 2026-11-08T21:15:28.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "Yüzde 12"
   - etiket: "22 Ekim Düşüşü"
     deger: "Yüzde 6,9"
-tablo: {"baslik":"ASML 2026 üçüncü çeyrek finansal sonuçları","sutunlar":["Gösterge","Değer"],"satirlar":[["Net Satış","11,7 milyar avro"],["Net Kâr","5,0 milyar avro"],["EUV Satış Payı","yüzde 49"]]}
+tablo: {"baslik":"ASML 2026 Üçüncü Çeyrek Finansal Sonuçları","sutunlar":["Gösterge","Değer"],"satirlar":[["Net Satış","11,7 milyar avro"],["Net Kâr","5,0 milyar avro"],["EUV Satış Payı","yüzde 49"]]}
 why_matters: "Yatırımcıların yapay zeka ve yarı iletken sektöründeki genel satış eğilimlerine, şirket bazlı finansal verilerden daha fazla odaklandığı bir dönem yaşanıyor."
 key_points:
   - "Üçüncü çeyrekte 11,7 milyar avro net satış gerçekleşti."

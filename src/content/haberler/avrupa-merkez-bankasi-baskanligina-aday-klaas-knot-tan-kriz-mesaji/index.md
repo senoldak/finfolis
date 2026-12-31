@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankası başkanlığına aday Klaas Knot'tan kriz mesajı"
+title: "Avrupa Merkez Bankası Başkanlığına Aday Klaas Knot'tan Kriz Mesajı"
 description: "Avrupa Merkez Bankası başkanlığına aday gösterilen Klaas Knot, olası bir borç krizinde müdahale etmekten çekinmeyeceğini belirtti. Knot, gerektiği takdirde krizle mücadele için yeni araçlar geliştirmeye açık olduğunu ifade etti."
 date: 2026-11-09T17:37:07.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Kasım 2026 sonu"
   olay: "Avrupa liderlerinin yeni ECB başkanına karar vermesi bekleniyor."
-tablo: {"baslik":"ECB başkanlık adayları ve aday gösteren ülkeler","sutunlar":["Aday","Aday Gösteren Ülke"],"satirlar":[["Klaas Knot","Hollanda"],["Pablo Hernández de Cos","İspanya"]]}
-grafik: {"baslik":"Fransız tahvil piyasası verileri","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"10 yıllık tahvil faizi","metin":"5","deger":5},{"etiket":"Alman tahvili ile fark","metin":"1,75","deger":1.75}]}
+tablo: {"baslik":"ECB Başkanlık Adayları ve Aday Gösteren Ülkeler","sutunlar":["Aday","Aday Gösteren Ülke"],"satirlar":[["Klaas Knot","Hollanda"],["Pablo Hernández de Cos","İspanya"]]}
+grafik: {"baslik":"Fransız Tahvil Piyasası Verileri","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"10 yıllık tahvil faizi","metin":"5","deger":5},{"etiket":"Alman tahvili ile fark","metin":"1,75","deger":1.75}]}
 why_matters: "ECB başkanlığı, avro bölgesindeki para politikalarının ve kriz yönetimi stratejilerinin belirlenmesi açısından kritik bir öneme sahip."
 key_points:
   - "Klaas Knot, borç krizlerine karşı müdahale etmekten çekinmeyeceğini ve yeni araçlar geliştirebileceğini belirtti."

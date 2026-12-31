@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin opsiyonları Fed sonrası için 12.000 dolarlık bir aralık öngörüyor"
+title: "Bitcoin Opsiyonları Fed Sonrası İçin 12.000 Dolarlık Bir Aralık Öngörüyor"
 description: "Bitcoin opsiyon piyasasında yapılan bir modelleme, 11 Aralık'ta gerçekleşecek vade sonu için 38.848 dolar ile 50.512 dolar arasında bir fiyat aralığına işaret ediyor. Bu aralık, Fed kararı ve ABD enflasyon verisinin açıklanmasının ardından oluşan beklentileri yansıtıyor."
 date: 2026-12-06T15:10:12.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Federal Rezerv faiz kararı"
-tablo: {"baslik":"Fed haftası Bitcoin opsiyon vade aralıkları","sutunlar":["Vade Günü","Alt Sınır (USD)","Üst Sınır (USD)"],"satirlar":[["Çarşamba, 9 Aralık","40.153","49.209"],["Perşembe, 10 Aralık","39.386","49.954"],["Cuma, 11 Aralık","38.848","50.512"]]}
+tablo: {"baslik":"Fed Haftası Bitcoin Opsiyon Vade Aralıkları","sutunlar":["Vade Günü","Alt Sınır (USD)","Üst Sınır (USD)"],"satirlar":[["Çarşamba, 9 Aralık","40.153","49.209"],["Perşembe, 10 Aralık","39.386","49.954"],["Cuma, 11 Aralık","38.848","50.512"]]}
 why_matters: "Bu veriler, yatırımcıların Fed faiz kararı ve ABD enflasyon verisi gibi kritik ekonomik gelişmeler öncesinde Bitcoin fiyatındaki olası dalgalanmalara karşı nasıl bir koruma arayışında olduğunu gösteriyor."
 key_points:
   - "11 Aralık vade sonu için 38.848 - 50.512 dolar aralığı öngörülüyor."

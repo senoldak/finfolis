@@ -1,5 +1,5 @@
 ---
-title: "Euro bölgesi perakende satışları eylül ayında düştü"
+title: "Euro Bölgesi Perakende Satışları Eylül Ayında Düştü"
 description: "Euro bölgesinde perakende satışlar eylül ayında aylık bazda yüzde 0,7 oranında geriledi. Bu düşüş, tüketici talebinde zayıflama olduğuna işaret ediyor."
 date: 2026-11-06T10:20:45.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde -2,0"
   - etiket: "AB aylık"
     deger: "yüzde -0,6"
-tablo: {"baslik":"Eylül ayı perakende satış değişimleri","sutunlar":["Gösterge","Euro Bölgesi","AB"],"satirlar":[["Aylık değişim","-%0,7","-%0,6"],["Yıllık değişim","+%0,4","+%0,9"]]}
+tablo: {"baslik":"Eylül Ayı Perakende Satış Değişimleri","sutunlar":["Gösterge","Euro Bölgesi","AB"],"satirlar":[["Aylık değişim","-%0,7","-%0,6"],["Yıllık değişim","+%0,4","+%0,9"]]}
 why_matters: "Tüketici talebindeki zayıflama, yüksek faiz oranları ve enerji fiyatlarının hanehalkı üzerindeki etkisini göstermesi açısından takip ediliyor."
 key_points:
   - "Euro bölgesinde perakende satışlar eylül ayında aylık yüzde 0,7 düştü."

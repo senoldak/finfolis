@@ -1,5 +1,5 @@
 ---
-title: "Arm hisseleri yapay zekâ çip satışlarının derinleşmesiyle geriledi"
+title: "Arm Hisseleri Yapay Zekâ Çip Satışlarının Derinleşmesiyle Geriledi"
 description: "Yapay zekâ odaklı hisselerdeki genel satış dalgasıyla birlikte Arm hisseleri 7 Aralık 2026 tarihinde yüzde 4,7 düştü."
 date: 2026-12-07T19:29:47.000Z
 category: "borsa"

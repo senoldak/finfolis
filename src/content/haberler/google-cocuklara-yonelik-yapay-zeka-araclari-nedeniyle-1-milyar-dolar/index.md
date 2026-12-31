@@ -1,5 +1,5 @@
 ---
-title: "Google, çocuklara yönelik yapay zekâ araçları nedeniyle 1 milyar dolar ödeyecek"
+title: "Google, Çocuklara Yönelik Yapay Zekâ Araçları Nedeniyle 1 Milyar Dolar Ödeyecek"
 description: "Google, çocukları ebeveyn onayı olmadan yapay zekâ araçlarını kullanmaya zorladığı iddiasıyla ABD Federal Ticaret Komisyonu ile uzlaşmaya vardı. Şirket, 1998 tarihli Çocukların Çevrimiçi Gizliliğini Koruma Yasası kapsamında bugüne kadarki en yüksek ceza olan 1 milyar doları ödeyecek."
 date: 2026-12-16T21:15:58.000Z
 category: "ekonomi"

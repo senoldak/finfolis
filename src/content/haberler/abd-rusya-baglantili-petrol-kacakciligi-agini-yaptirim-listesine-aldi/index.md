@@ -1,5 +1,5 @@
 ---
-title: "ABD, Rusya bağlantılı petrol kaçakçılığı ağını yaptırım listesine aldı"
+title: "ABD, Rusya Bağlantılı Petrol Kaçakçılığı Ağını Yaptırım Listesine Aldı"
 description: "ABD Hazine Bakanlığı, İran petrolünü taşıyan uluslararası bir denizcilik ağını yaptırım kapsamına aldı. 8 Aralık 2026 tarihinde duyurulan kararla, Rusya bağlantılı bir şebekenin faaliyetleri hedef alındı."
 date: 2026-12-08T17:30:00.000Z
 category: "piyasalar"

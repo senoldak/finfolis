@@ -1,5 +1,5 @@
 ---
-title: "ABD imalat üretimi ekim ayında yüzde 0,3 arttı"
+title: "ABD İmalat Üretimi Ekim Ayında Yüzde 0,3 Arttı"
 description: "ABD'de imalat sanayi üretimi ekim ayında otomotiv sektöründeki toparlanma ve yapay zekâ altyapısına yönelik yatırımların etkisiyle yüzde 0,3 artış gösterdi. Bu oran ekonomistlerin yüzde 0,2'lik artış beklentisinin üzerinde gerçekleşti."
 date: 2026-11-17T18:00:37.000Z
 category: "piyasalar"

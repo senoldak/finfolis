@@ -1,5 +1,5 @@
 ---
-title: "Icon yeni yatırımlarla büyüyor"
+title: "Icon Yeni Yatırımlarla Büyüyor"
 description: "Üç boyutlu ev üreticisi Icon, 200 milyon dolarlık D serisi finansman turunu duyurdu. Bu yatırımla şirketin toplam fonlaması 700 milyon dolara ulaştı."
 date: 2026-10-13T12:18:44.000Z
 category: "piyasalar"

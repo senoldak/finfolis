@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arz sürecini başlattı"
+title: "Anthropic Halka Arz Sürecini Başlattı"
 description: "Claude yapay zekâ sohbet robotunun geliştiricisi Anthropic, halka arz sürecini başlattı. Şirket, 825 milyon hisse satışı ile 64,4 milyar dolara kadar fon toplamayı hedefliyor."
 date: 2026-11-13T07:41:56.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "19 Kasım 2026"
   olay: "Hisselerin Nasdaq'ta işlem görmeye başlaması"
-tablo: {"baslik":"Anthropic değerleme tahminleri","sutunlar":["Senaryo","Hisse Fiyatı","Değerleme"],"satirlar":[["Üst sınır","78 dolar","1,41 trilyon dolar"],["Orta nokta","74 dolar","1,33 trilyon dolar"]]}
+tablo: {"baslik":"Anthropic Değerleme Tahminleri","sutunlar":["Senaryo","Hisse Fiyatı","Değerleme"],"satirlar":[["Üst sınır","78 dolar","1,41 trilyon dolar"],["Orta nokta","74 dolar","1,33 trilyon dolar"]]}
 why_matters: "Anthropic'in halka arzı, yapay zekâ sektöründeki en büyük sermaye girişlerinden biri olması ve ulaştığı değerleme ile küresel piyasalarda dikkat çeken bir gelişme olarak öne çıkıyor."
 key_points:
   - "Halka arz ile 64,4 milyar dolara kadar fon hedefleniyor."

@@ -1,5 +1,5 @@
 ---
-title: "Core Scientific yapay zeka ortak yerleşimine geçiyor"
+title: "Core Scientific Yapay Zeka Ortak Yerleşimine Geçiyor"
 description: "Core Scientific, Bitcoin madenciliğinden çıkarak yapay zeka ortak yerleşimine odaklanıyor ve 1,8 milyar dolar yıllık gelir öngörüyor. Şirket, Q3 2026 sonuçlarını 5 Kasım 2026 tarihinde açıkladı."
 date: 2026-11-09T13:27:28.000Z
 category: "kripto"

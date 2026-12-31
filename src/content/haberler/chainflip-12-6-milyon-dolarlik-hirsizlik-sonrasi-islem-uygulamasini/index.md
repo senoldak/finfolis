@@ -1,5 +1,5 @@
 ---
-title: "Chainflip, 12,6 milyon dolarlık hırsızlık sonrası işlem uygulamasını açtı"
+title: "Chainflip, 12,6 Milyon Dolarlık Hırsızlık Sonrası İşlem Uygulamasını Açtı"
 description: "Chainflip, Kasım ayında yaşanan siber saldırı nedeniyle durdurduğu işlem uygulamasını 10 Aralık 2026 tarihinde SwapKit üzerinden yeniden kullanıma sundu. Platform, çalınan 12,6 milyon dolarlık varlığı telafi etmek amacıyla bir fon oluşturmayı planlıyor."
 date: 2026-12-11T01:50:54.000Z
 category: "kripto"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Belirsiz"
   olay: "Yerel para çekme işlemlerinin yeniden başlaması"
-tablo: {"baslik":"İşlem ücreti oranları","sutunlar":["İşlem Türü","Ücret Oranı"],"satirlar":[["Standart İşlem","Yüzde 0,35"],["Sabit Coin İşlemi","Yüzde 0,21"]]}
-grafik: {"baslik":"1 milyon dolarlık işlemde üretilen fon geliri","simge":"sepet","birimEtiket":"Dolar","birim":200,"satirlar":[{"etiket":"Standart işlem","metin":"3.500","deger":3500},{"etiket":"Sabit coin işlemi","metin":"2.100","deger":2100}]}
+tablo: {"baslik":"İşlem Ücreti Oranları","sutunlar":["İşlem Türü","Ücret Oranı"],"satirlar":[["Standart İşlem","Yüzde 0,35"],["Sabit Coin İşlemi","Yüzde 0,21"]]}
+grafik: {"baslik":"1 Milyon Dolarlık İşlemde Üretilen Fon Geliri","simge":"sepet","birimEtiket":"Dolar","birim":200,"satirlar":[{"etiket":"Standart işlem","metin":"3.500","deger":3500},{"etiket":"Sabit coin işlemi","metin":"2.100","deger":2100}]}
 why_matters: "Merkeziyetsiz finans platformlarının, siber saldırı sonrası oluşan zararları karşılamak için işlem ücretlerini bir fonlama mekanizmasına dönüştürme çabası önem taşıyor."
 key_points:
   - "Chainflip, 10 Aralık 2026 tarihinde SwapKit üzerinden işlem uygulamasını yeniden açtı."

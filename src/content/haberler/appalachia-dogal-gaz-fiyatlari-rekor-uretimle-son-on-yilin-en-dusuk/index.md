@@ -1,5 +1,5 @@
 ---
-title: "Appalachia doğal gaz fiyatları rekor üretimle son on yılın en düşük seviyesinde"
+title: "Appalachia Doğal Gaz Fiyatları Rekor Üretimle Son On Yılın En Düşük Seviyesinde"
 description: "Eastern Gas South noktasında aralık ayında nakit fiyatlar ortalama 1,34 dolar düzeyinde gerçekleşti. Bölgedeki bu düşük seviye 2015 yılından bu yana bir ilk olma özelliği taşıyor."
 date: 2026-12-14T18:00:45.000Z
 category: "piyasalar"

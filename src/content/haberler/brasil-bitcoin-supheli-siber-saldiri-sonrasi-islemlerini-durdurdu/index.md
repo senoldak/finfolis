@@ -1,5 +1,5 @@
 ---
-title: "Brasil Bitcoin şüpheli siber saldırı sonrası işlemlerini durdurdu"
+title: "Brasil Bitcoin Şüpheli Siber Saldırı Sonrası İşlemlerini Durdurdu"
 description: "Brezilya merkezli kripto para borsası Brasil Bitcoin, platformunda yaşanan güvenlik ihlali nedeniyle faaliyetlerine ara verdi. Blockchain güvenlik firmaları, saldırıda 15 farklı ağ üzerinden 6,7 milyon dolarlık şüpheli çıkış gerçekleştiğini tahmin ediyor."
 date: 2026-12-29T17:41:49.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "29 BTC"
   - etiket: "Ekim ayı varlık açığı"
     deger: "1,7 milyon dolar"
-tablo: {"baslik":"Ağlara göre tahmini varlık çıkışları","sutunlar":["Ağ","Tutar (Milyon Dolar)"],"satirlar":[["Tron","3,26"],["Bitcoin","1,4"],["Ethereum","1,2"]]}
+tablo: {"baslik":"Ağlara Göre Tahmini Varlık Çıkışları","sutunlar":["Ağ","Tutar (Milyon Dolar)"],"satirlar":[["Tron","3,26"],["Bitcoin","1,4"],["Ethereum","1,2"]]}
 why_matters: "Borsanın rezerv kanıtı raporundan kısa süre sonra gerçekleşen bu saldırı, müşteri varlıklarının güvenliği ve borsanın kayıpları karşılama kapasitesi konusunda soru işaretleri yaratıyor."
 key_points:
   - "15 farklı blockchain ağında 6,7 milyon dolarlık şüpheli çıkış gerçekleşti."

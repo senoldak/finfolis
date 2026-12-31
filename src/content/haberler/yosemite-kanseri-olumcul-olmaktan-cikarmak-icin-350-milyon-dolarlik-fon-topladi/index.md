@@ -1,5 +1,5 @@
 ---
-title: "Yosemite, kanseri ölümcül olmaktan çıkarmak için 350 milyon dolarlık fon topladı"
+title: "Yosemite, Kanseri Ölümcül Olmaktan Çıkarmak İçin 350 Milyon Dolarlık Fon Topladı"
 description: "Reed Jobs tarafından kurulan yatırım firması Yosemite, kanser tedavilerini desteklemek amacıyla 350 milyon dolarlık ikinci fonunu kapattı. Firma, kanseri tamamen yok etmek yerine, AIDS örneğinde olduğu gibi yönetilebilir ve ölümcül olmayan bir hastalık haline getirmeyi hedefliyor."
 date: 2026-11-04T11:53:01.000Z
 category: "ekonomi"
@@ -14,8 +14,8 @@ rakamlar:
     deger: "263 milyon dolar"
   - etiket: "Kuruluş yılı"
     deger: "2023"
-tablo: {"baslik":"Yosemite fon büyüklükleri","sutunlar":["Fon","Büyüklük (Dolar)"],"satirlar":[["Birinci Fon","263 milyon"],["İkinci Fon","350 milyon"]]}
-grafik: {"baslik":"Yosemite fon büyüklükleri","simge":"lira","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"İlk Fon (2024)","metin":"263","deger":263},{"etiket":"İkinci Fon (Ocak 2026)","metin":"200","deger":200},{"etiket":"İkinci Fon (Toplam)","metin":"350","deger":350}]}
+tablo: {"baslik":"Yosemite Fon Büyüklükleri","sutunlar":["Fon","Büyüklük (Dolar)"],"satirlar":[["Birinci Fon","263 milyon"],["İkinci Fon","350 milyon"]]}
+grafik: {"baslik":"Yosemite Fon Büyüklükleri","simge":"lira","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"İlk Fon (2024)","metin":"263","deger":263},{"etiket":"İkinci Fon (Ocak 2026)","metin":"200","deger":200},{"etiket":"İkinci Fon (Toplam)","metin":"350","deger":350}]}
 why_matters: "Kanser araştırmalarına yönelik bu yatırım modeli, geleneksel sermaye ile hayırseverlik hibelerini birleştirerek bilimsel süreçleri hızlandırmayı ve kanseri yönetilebilir bir hastalık haline getirmeyi amaçlıyor."
 key_points:
   - "Yosemite, kanser odaklı ikinci fonunu 350 milyon dolar büyüklüğe ulaştırdı."

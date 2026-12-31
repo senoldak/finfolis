@@ -1,5 +1,5 @@
 ---
-title: "Japonya 2027 mali yılı büyüme tahminini yüzde 1,4'e yükseltti"
+title: "Japonya 2027 Mali Yılı Büyüme Tahminini Yüzde 1,4'e Yükseltti"
 description: "Japon hükümeti, gıda ürünlerinde yapılacak vergi indirimi ve yeni yatırım teşviklerinin etkisiyle 2027 mali yılı büyüme beklentisini yükseltti. Ülkenin 2027 mali yılı için büyüme tahmini yüzde 1,4 olarak açıklandı."
 date: 2026-12-23T06:20:26.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 1,2"
   - etiket: "2027 Sermaye Harcaması"
     deger: "yüzde 3,5"
-tablo: {"baslik":"Ekonomik göstergeler tahminleri","sutunlar":["Gösterge","Mevcut Mali Yıl","2027 Mali Yıl"],"satirlar":[["Büyüme","yüzde 1,0","yüzde 1,4"],["Özel Tüketim","yüzde 0,3","yüzde 1,5"],["Sermaye Harcaması","yüzde 1,3","yüzde 3,5"]]}
+tablo: {"baslik":"Ekonomik Göstergeler Tahminleri","sutunlar":["Gösterge","Mevcut Mali Yıl","2027 Mali Yıl"],"satirlar":[["Büyüme","yüzde 1,0","yüzde 1,4"],["Özel Tüketim","yüzde 0,3","yüzde 1,5"],["Sermaye Harcaması","yüzde 1,3","yüzde 3,5"]]}
 why_matters: "Japonya'nın büyüme tahminini yukarı yönlü revize etmesi, gıda vergisi indirimi ve yatırım teşviklerinin iç talebi canlandırarak ekonomik aktiviteyi destekleyeceği beklentisini yansıtıyor."
 cover: kapak.png
 coverAlt: "2027 Büyüme Tahmini %1,4"

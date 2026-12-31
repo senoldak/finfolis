@@ -1,5 +1,5 @@
 ---
-title: "Wall Street vadeli işlemleri yapay zeka hisselerindeki düşüşle geriledi"
+title: "Wall Street Vadeli İşlemleri Yapay Zeka Hisselerindeki Düşüşle Geriledi"
 description: "Wall Street vadeli işlemleri, yapay zeka bağlantılı hisselerdeki sert satışlar ve telekomünikasyon hisselerindeki gerilemeyle birlikte cuma günü aşağı yönlü seyretti."
 date: 2026-10-23T10:44:11.000Z
 category: "ekonomi"

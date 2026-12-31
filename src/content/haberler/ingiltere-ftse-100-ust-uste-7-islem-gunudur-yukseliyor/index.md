@@ -1,5 +1,5 @@
 ---
-title: "İngiltere FTSE 100 üst üste 7 işlem günüdür yükseliyor"
+title: "İngiltere FTSE 100 Üst Üste 7 İşlem Günüdür Yükseliyor"
 description: "İngiltere FTSE 100, üst üste 7 işlem günü yükselerek 10.945,47 puan seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 4,3 artış."
 date: 2026-12-28T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "John Healey yapay zeka yatırımlarıyla bütçeyi güçlendireceğini açıkladı"
+title: "John Healey Yapay Zeka Yatırımlarıyla Bütçeyi Güçlendireceğini Açıkladı"
 description: "Hazine Şansölyesi John Healey, çarşamba günü açıklayacağı bütçede yapay zeka teknolojisini güvenliği artırmak için kullanmayı taahhüt etti. Hükümet bu amaçla yüz milyonlarca sterlinlik kaynak ayıracak."
 date: 2026-10-24T05:00:24.000Z
 category: "ekonomi"

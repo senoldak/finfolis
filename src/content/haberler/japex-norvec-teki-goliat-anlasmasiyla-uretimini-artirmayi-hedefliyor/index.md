@@ -1,5 +1,5 @@
 ---
-title: "JAPEX Norveç'teki Goliat anlaşmasıyla üretimini artırmayı hedefliyor"
+title: "JAPEX Norveç'teki Goliat Anlaşmasıyla Üretimini Artırmayı Hedefliyor"
 description: "Japan Petroleum Exploration, Norveç'teki Goliat petrol sahasından pay almak için Equinor ile anlaşmaya vardı. Şirket, bu hamleyle ülkedeki üretimini 2030'lu yıllarda günde 10.000 varil eşdeğerinin üzerine çıkarmayı hedefliyor."
 date: 2026-11-25T18:00:00.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Nifty 50 endeksi 26.000 puan seviyesini aşmakta zorlanıyor"
+title: "Nifty 50 Endeksi 26.000 Puan Seviyesini Aşmakta Zorlanıyor"
 description: "Nifty 50 endeksi, 26.000 puanlık teknik ve psikolojik direnci aşmakta zorlanarak 11 Aralık'ta 25.921,8 puandan kapandı. Analistler, 25.475 puanlık destek seviyesinin korunması durumunda endeksin yeni rekorlar test edebileceğini belirtiyor."
 date: 2026-12-11T15:09:56.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "29 Aralık 2026"
   olay: "Opsiyon sözleşmelerinin sona erme tarihi"
-tablo: {"baslik":"Nifty 50 endeksi için kritik seviyeler","sutunlar":["Seviye Tanımı","Puan"],"satirlar":[["Cuma Kapanışı","25.921,8"],["Kritik Direnç","26.000"],["Destek Seviyesi","25.475"],["Rekor Seviye","26.373,2"]]}
-grafik: {"baslik":"Endeksin kritik seviyeleri","simge":"sepet","birimEtiket":"puan","birim":2000,"satirlar":[{"etiket":"5 Ocak Rekor","metin":"26.373,2","deger":26373.2},{"etiket":"Cuma Kapanış","metin":"25.921,8","deger":25921.8},{"etiket":"Destek Seviyesi","metin":"25.475","deger":25475},{"etiket":"52 Haftalık Düşük","metin":"22.179,9","deger":22179.9}]}
+tablo: {"baslik":"Nifty 50 Endeksi İçin Kritik Seviyeler","sutunlar":["Seviye Tanımı","Puan"],"satirlar":[["Cuma Kapanışı","25.921,8"],["Kritik Direnç","26.000"],["Destek Seviyesi","25.475"],["Rekor Seviye","26.373,2"]]}
+grafik: {"baslik":"Endeksin Kritik Seviyeleri","simge":"sepet","birimEtiket":"puan","birim":2000,"satirlar":[{"etiket":"5 Ocak Rekor","metin":"26.373,2","deger":26373.2},{"etiket":"Cuma Kapanış","metin":"25.921,8","deger":25921.8},{"etiket":"Destek Seviyesi","metin":"25.475","deger":25475},{"etiket":"52 Haftalık Düşük","metin":"22.179,9","deger":22179.9}]}
 why_matters: "Nifty 50'nin 26.000 puan seviyesini aşamaması, piyasadaki teknik direncin ve yatırımcı psikolojisinin bir göstergesi olarak takip ediliyor."
 key_points:
   - "Nifty 50 endeksi 26.000 puanlık direnci aşmakta zorlanıyor."

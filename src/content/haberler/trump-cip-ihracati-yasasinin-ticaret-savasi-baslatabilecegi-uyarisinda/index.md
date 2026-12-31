@@ -1,5 +1,5 @@
 ---
-title: "Trump çip ihracatı yasasının ticaret savaşı başlatabileceği uyarısında bulundu"
+title: "Trump Çip İhracatı Yasasının Ticaret Savaşı Başlatabileceği Uyarısında Bulundu"
 description: "ABD Başkanı Donald Trump, çip ihracatına yönelik kısıtlamaların geniş çaplı bir ticaret savaşına yol açabileceğini belirtti. Uzmanlar, Güneydoğu Asya üzerinden yapılan çip sevkiyatlarını denetlemenin neredeyse imkânsız olduğunu belirtti."
 date: 2026-12-23T11:19:00.000Z
 category: "piyasalar"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "15 Şubat 2026"
   olay: "Gelişmiş teknoloji kiralama kısıtlamalarının yürürlüğe girmesi"
-tablo: {"baslik":"Yapay zeka çip sevkiyat verileri","sutunlar":["Öğe","Miktar"],"satirlar":[["Sunucu Rafı Çip Sayısı","72"],["Sunucu Rafı İşlemci Sayısı","36"],["Malezya'da El Konulan Sevkiyat","2"]]}
+tablo: {"baslik":"Yapay Zeka Çip Sevkiyat Verileri","sutunlar":["Öğe","Miktar"],"satirlar":[["Sunucu Rafı Çip Sayısı","72"],["Sunucu Rafı İşlemci Sayısı","36"],["Malezya'da El Konulan Sevkiyat","2"]]}
 why_matters: "ABD'nin teknoloji kısıtlamaları ve Trump'ın ticaret savaşı uyarısı, küresel yapay zekâ altyapı yatırımlarını ve Güneydoğu Asya'daki teknoloji merkezlerinin geleceğini doğrudan etkiliyor."
 key_points:
   - "Malezya'daki yabancı yatırımlar ekim ayına kadarki bir yıllık dönemde yüzde 40 arttı."

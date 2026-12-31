@@ -1,5 +1,5 @@
 ---
-title: "xStocks tokenlaştırılmış hisseleri zincir üstü piyasa değerinde 1 milyar dolara ulaştı"
+title: "xStocks Tokenlaştırılmış Hisseleri Zincir Üstü Piyasa Değerinde 1 Milyar Dolara Ulaştı"
 description: "xStocks aracılığıyla ihraç edilen tokenlaştırılmış hisseler zincir üstü piyasa değerinde 1 milyar dolara ulaştı. Platform, 30 Haziran 2025 tarihinde yaklaşık 60 tokenlaştırılmış ABD hissesi ve borsa yatırım fonuyla hayata geçirilmişti."
 date: 2026-10-25T20:29:12.000Z
 category: "kripto"

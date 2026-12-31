@@ -91,7 +91,7 @@ if (sonHesap && oncekiHesap) {
 }
 const bekleyenHesap = son && sonHesap && son.karar.tarih > sonHesap.toplantiTarihi ? son.karar.tarih : null;
 
-const baslik = 'ECB açıklama metni farkı';
+const baslik = 'ECB Açıklama Metni Farkı';
 const description = hazir
   ? `Avrupa Merkez Bankası’nın (ECB) para politikası kararı açıklamaları, bir öncekiyle cümle cümle karşılaştırılır: eklenen, silinen ve değişen cümleler. ${gunYaz(kararlar[0].tarih)} – ${gunYaz(son!.karar.tarih)} arası ${kararlar.length} karar açıklaması.`
   : 'ECB para politikası kararı açıklamalarının cümle düzeyinde karşılaştırması.';
@@ -124,7 +124,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`${baslik}: ECB kararları cümle cümle karşılaştırma`} description={description} noindex={!hazir}>
+<Base title={`${baslik}: ECB Kararları Cümle Cümle Karşılaştırma`} description={description} noindex={!hazir}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa ecb-sayfa">
     <Breadcrumb yol={yol} />
@@ -141,7 +141,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Son karar açıklaması: {gunYaz(son.karar.tarih)}</h2>
+            <h2 class="bolum-baslik">Son Karar Açıklaması: {gunYaz(son.karar.tarih)}</h2>
             <p class="veri-notu ecb-aciklama">
               {gunYaz(son.karar.tarih)} tarihli açıklama, {gunYaz(son.onceki.tarih)} tarihli metinle karşılaştırıldı.
               <ins class="ecb-ornek">Eklenen</ins>, <del class="ecb-ornek">silinen</del> ve değişen sözcükler işaretlidir; aynı kalan cümleler soluk gösterilir.
@@ -174,7 +174,7 @@ const jsonLd = sayfaSemasi({
           {
             aciklamaBolumu && sonAciklama && oncekiAciklama && (
               <section class="bolum">
-                <h2 class="bolum-baslik">Basın toplantısı açıklaması</h2>
+                <h2 class="bolum-baslik">Basın Toplantısı Açıklaması</h2>
                 <p class="veri-notu ecb-aciklama">
                   {gunYaz(sonAciklama.tarih)} tarihli basın toplantısının giriş metni, {gunYaz(oncekiAciklama.tarih)} tarihli metinle karşılaştırıldı. Karar açıklaması kısa olduğu için gerekçeler bu metinde yer alır. Soru-cevap bölümü alınmaz.
                 </p>
@@ -198,7 +198,7 @@ const jsonLd = sayfaSemasi({
                 <div class="ecb-fark" set:html={listeHtml(aciklamaBolumu.degisenler.slice(0, GORUNEN))} />
                 {aciklamaBolumu.degisenler.length > GORUNEN && (
                   <details class="ecb-digerleri">
-                    <summary>Kalan {aciklamaBolumu.degisenler.length - GORUNEN} değişiklik</summary>
+                    <summary>Kalan {aciklamaBolumu.degisenler.length - GORUNEN} Değişiklik</summary>
                     <div class="ecb-fark" set:html={listeHtml(aciklamaBolumu.degisenler.slice(GORUNEN))} />
                   </details>
                 )}
@@ -209,7 +209,7 @@ const jsonLd = sayfaSemasi({
           {
             hesapBolumu && sonHesap && oncekiHesap && (
               <section class="bolum">
-                <h2 class="bolum-baslik">Son toplantı hesabı</h2>
+                <h2 class="bolum-baslik">Son Toplantı Hesabı</h2>
                 <p class="veri-notu ecb-aciklama">
                   {sonHesap.toplantiAraligi} toplantısının hesabı ({gunYaz(sonHesap.tarih)} tarihli yayın), {oncekiHesap.toplantiAraligi} toplantısının hesabıyla karşılaştırıldı. Katılımcı listesi ve belge bağlantıları alınmaz.
                 </p>
@@ -240,7 +240,7 @@ const jsonLd = sayfaSemasi({
                   </p>
                 )}
                 <details class="ecb-hesaplar">
-                  <summary>Tüm hesaplar ({hesaplar.length})</summary>
+                  <summary>Tüm Hesaplar ({hesaplar.length})</summary>
                   <ul>
                     {[...hesaplar].reverse().map((t) => (
                       <li>
@@ -254,7 +254,7 @@ const jsonLd = sayfaSemasi({
           }
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Karar açıklaması arşivi</h2>
+            <h2 class="bolum-baslik">Karar Açıklaması Arşivi</h2>
             <p class="veri-notu ecb-aciklama">
               {gunYaz(kararlar[0].tarih)} tarihinden bugüne her karar açıklaması bir öncekiyle karşılaştırıldı. Bir satıra dokununca o açıklamanın farkı açılır.
             </p>
@@ -297,7 +297,7 @@ const jsonLd = sayfaSemasi({
           </section>
 
           <section class="bolum prose veri-aciklama">
-            <h2 class="bolum-baslik">Bu sayfa nasıl hazırlanıyor</h2>
+            <h2 class="bolum-baslik">Bu Sayfa Nasıl Hazırlanıyor</h2>
             <p>
               Karar açıklaması, basın toplantısı giriş metni ve toplantı hesabı, ECB’nin <a href="https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html" rel="noopener">para politikası kararları</a>,
               <a href="https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/html/index.en.html" rel="noopener">basın toplantısı metinleri</a> ve

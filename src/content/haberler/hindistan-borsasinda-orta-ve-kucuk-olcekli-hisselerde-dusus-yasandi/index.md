@@ -1,5 +1,5 @@
 ---
-title: "Hindistan borsasında orta ve küçük ölçekli hisselerde düşüş yaşandı"
+title: "Hindistan Borsasında Orta ve Küçük Ölçekli Hisselerde Düşüş Yaşandı"
 description: "Hindistan borsa endeksleri cuma günü genel bir düşüş yaşarken, kayıplar orta ve küçük ölçekli hisse senetlerinde yüzde 3,6'ya kadar ulaştı. Satış dalgasına yüksek değerlemeler ve küresel riskler etki etti."
 date: 2026-10-23T08:22:37.000Z
 category: "piyasalar"

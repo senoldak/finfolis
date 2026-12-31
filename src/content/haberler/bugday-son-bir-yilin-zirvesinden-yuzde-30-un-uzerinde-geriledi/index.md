@@ -1,5 +1,5 @@
 ---
-title: "Buğday son bir yılın zirvesinden yüzde 30'un üzerinde geriledi"
+title: "Buğday Son Bir Yılın Zirvesinden Yüzde 30'un Üzerinde Geriledi"
 description: "Buğday, son 12 ayın en yüksek kapanışı olan 767,00 sent seviyesinin yüzde 30,3 altında; son kapanış 534,75 sent."
 date: 2026-12-10T21:00:00.000Z
 category: "piyasalar"

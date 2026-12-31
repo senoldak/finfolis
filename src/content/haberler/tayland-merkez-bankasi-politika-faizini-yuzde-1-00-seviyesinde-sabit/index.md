@@ -1,5 +1,5 @@
 ---
-title: "Tayland Merkez Bankası politika faizini yüzde 1,00 seviyesinde sabit tuttu"
+title: "Tayland Merkez Bankası Politika Faizini Yüzde 1,00 Seviyesinde Sabit Tuttu"
 description: "Tayland Merkez Bankası, politika faizini üst üste beşinci toplantıda da yüzde 1,00 seviyesinde bıraktı. Banka, gelecek yıl ekonomik koşullara bağlı olarak faiz oranlarında değişiklik yapılabileceğini belirtti."
 date: 2026-12-23T07:28:00.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "3 Mart 2027"
   olay: "Bir sonraki para politikası toplantısı"
-tablo: {"baslik":"Ekonomik büyüme tahminleri","sutunlar":["Dönem","Eski Tahmin","Yeni Tahmin"],"satirlar":[["Bu yıl","yüzde 2,4","yüzde 2,5"],["2027","yüzde 2,1","yüzde 2,4"]]}
+tablo: {"baslik":"Ekonomik Büyüme Tahminleri","sutunlar":["Dönem","Eski Tahmin","Yeni Tahmin"],"satirlar":[["Bu yıl","yüzde 2,4","yüzde 2,5"],["2027","yüzde 2,1","yüzde 2,4"]]}
 why_matters: "Merkez bankasının faiz kararları ve büyüme tahminleri, ülkenin ekonomik toparlanma hızını ve enflasyonla mücadele stratejisini belirlemesi açısından önem taşıyor."
 key_points:
   - "Politika faizi yüzde 1,00 seviyesinde sabit tutuldu."
@@ -30,8 +30,8 @@ coverSitede: false
 
 Tayland Merkez Bankası, 23 Aralık 2026'da yaptığı para politikası toplantısında, bir günlük repo faiz oranını yüzde 1,00 seviyesinde sabit tuttu. Kurul üyeleri, bu kararı oy birliğiyle alarak üst üste beşinci toplantıda da faiz oranlarında değişikliğe gitmedi. Banka, Ekim 2024 ile Şubat 2026 arasında toplam 150 baz puanlık altı faiz indirimi yaptı. Bu geçmiş adımlar, iç talep ve hanehalkı borçluluğu gibi zorluklarla mücadele eden ekonomiyi desteklemeyi amaçlıyordu.
 
-### Ekonomik görünüm ve büyüme tahminleri
+### Ekonomik Görünüm ve Büyüme Tahminleri
 Merkez Bankası, ekonomik büyüme tahminlerini yukarı yönlü revize etti. Bankanın güncel verilerine göre, bu yıl için büyüme beklentisi yüzde 2,5, 2027 yılı için ise yüzde 2,4 seviyesine yükseltildi. Ekim ayında bu oranlar sırasıyla yüzde 2,4 ve yüzde 2,1 olarak açıklanmıştı. Enflasyon tarafında ise bu yıl yüzde 2,0, 2027 yılında ise yüzde 1,3 seviyesinde bir seyir öngörülüyor. Banka, mevcut para politikası duruşunun ekonomik toparlanmayı desteklediğini ve potansiyel büyüme seviyelerine kademeli bir dönüşü sağladığını değerlendiriyor.
 
-### Teknoloji ve İhracatın etkisi
+### Teknoloji ve İhracatın Etkisi
 Tayland ekonomisinin teknoloji ve yapay zekâ döngüsünden destek bulmaya devam ettiği belirtilirken, bu ivmenin zamanla yavaşlayabileceği uyarısı yapıldı. İhracatın bu yıl yüzde 22, gelecek yıl ise yüzde 16,5 artması bekleniyor. Turizm sektöründe ise bu yıl 31,5 milyon, 2027 yılında ise 33 milyon yabancı ziyaretçi tahmini yapıldı. Öte yandan, büyük kurumsal kredilerde artış gözlemlenirken, küçük ve orta ölçekli işletmelerin (KOBİ) kredi kullanımında daralma yaşandığı ve bu durumun yakından izlendiği ifade edildi. Banka, enflasyonun geçici olarak hedef aralığının üzerinde kalmaya devam edeceğini ancak arz yönlü faktörlerin etkisiyle gevşeyeceğini öngörüyor.

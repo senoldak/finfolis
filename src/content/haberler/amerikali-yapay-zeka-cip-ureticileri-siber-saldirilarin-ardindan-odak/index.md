@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı yapay zekâ çip üreticileri siber saldırıların ardından odak merkezinde"
+title: "Amerikalı Yapay Zekâ Çip Üreticileri Siber Saldırıların Ardından Odak Merkezinde"
 description: "Asya'daki yapay zekâ destekli siber saldırı raporları, Nvidia ve AMD gibi çip üreticilerini 28 Aralık 2026 tarihinde piyasaların odağında tutuyor. Sektördeki şirketler, artan siber güvenlik riskleriyle karşı karşıya."
 date: 2026-12-28T03:12:38.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "28 Aralık 2026"
   olay: "Yapay zeka çip hisselerinin piyasalarda odak noktası olması"
-tablo: {"baslik":"Yapay zeka çip üreticilerinin 24 Aralık 2026 kapanış fiyatları","sutunlar":["Şirket","Kapanış Fiyatı","Günlük Değişim"],"satirlar":[["Nvidia","141,83 dolar","yüzde 0,72 artış"],["AMD","481,10 dolar","yüzde 1,34 düşüş"],["Intel","57,07 dolar","yüzde 1,60 düşüş"],["Broadcom","398,38 dolar","yüzde 0,32 düşüş"],["Marvell Technology","160,61 dolar","yüzde 2,41 düşüş"]]}
+tablo: {"baslik":"Yapay Zeka Çip Üreticilerinin 24 Aralık 2026 Kapanış Fiyatları","sutunlar":["Şirket","Kapanış Fiyatı","Günlük Değişim"],"satirlar":[["Nvidia","141,83 dolar","yüzde 0,72 artış"],["AMD","481,10 dolar","yüzde 1,34 düşüş"],["Intel","57,07 dolar","yüzde 1,60 düşüş"],["Broadcom","398,38 dolar","yüzde 0,32 düşüş"],["Marvell Technology","160,61 dolar","yüzde 2,41 düşüş"]]}
 why_matters: "Asya'da yapay zekâ destekli siber saldırıların artması, şirketlerin siber güvenlik ve yapay zekâ altyapı harcamalarını hızlandırabileceği için çip üreticilerinin piyasadaki seyrini doğrudan etkiliyor."
 cover: kapak.png
 coverAlt: "Asya · Amerikalı yapay zekâ çip üreticileri siber saldırıların ardından odak merkezinde"

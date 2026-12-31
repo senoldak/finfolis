@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda gelişmeler ve şirket haberleri · 26 Aralık, kapanış"
+title: "Piyasalarda Gelişmeler ve Şirket Haberleri · 26 Aralık, Kapanış"
 description: "Küresel piyasalarda şirketlerin hisse hareketleri, siber olaylar ve emtia fiyatları öne çıkıyor. ABD'nin ambargo adımları ve veri güvenliği endişeleri gündemi şekillendiriyor."
 date: 2026-12-27T05:01:47.000Z
 category: "ekonomi"

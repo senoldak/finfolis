@@ -1,5 +1,5 @@
 ---
-title: "ABD Merkez Bankası (Fed) faiz oranlarını artırdı"
+title: "ABD Merkez Bankası (Fed) Faiz Oranlarını Artırdı"
 description: "ABD Merkez Bankası (Fed), Aralık ayı toplantısının sonunda politika faizini çeyrek puan artırarak yüzde 4 ile yüzde 4,25 aralığına yükseltti. Bu karar, kredi kartlarından konut kredilerine kadar pek çok borçlanma maliyetini etkileyecek."
 date: 2026-12-09T19:41:29.000Z
 category: "piyasalar"

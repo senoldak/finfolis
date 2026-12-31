@@ -60,7 +60,7 @@ const noktalar2 = satirlar.map((s) => [ayAnahtari(s), s.toplamYillik]);
 const tablo = satirlar.slice(-12).reverse();
 const ilSirali = [...(il?.iller ?? [])].sort((a, b) => b.toplam - a.toplam);
 
-const baslik = 'Konut satışları';
+const baslik = 'Konut Satışları';
 const description = son
   ? `${ayAdi(son)} ayında Türkiye genelinde ${sayiYaz(son.toplam, 0)} konut satıldı; bir yıl öncesinin aynı ayına göre ${yd(son.toplamYillik)}. TÜİK verisi.`
   : 'Konut ve iş yeri satışları: toplam, ilk el, ikinci el ve ipotekli satış, il bazında son ay, TÜİK verisi.';
@@ -105,7 +105,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Konut satışları: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
+<Base title={`Konut Satışları: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -139,7 +139,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Aylık konut satışları"
+            baslik="Aylık Konut Satışları"
             ipucu="Adet, aylık · Kesikli çizgi mevsim ve takvim etkilerinden arındırılmış seridir · Grup düğmesiyle seriler arasında geçilir"
             kaynak="Kaynak: TÜİK, konut satış istatistikleri (TCMB EVDS)."
             siklik="ay"
@@ -153,7 +153,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 ay</h2>
+              <h2 class="bolum-baslik">Son 12 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -187,7 +187,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 İlk el satış, müteahhitten ya da ilk kez satılan konutların satışıdır. İkinci el satış, daha önce satılmış bir
                 konutun yeniden satışıdır. İpotekli satış, konut kredisiyle, yani ipotek tesis edilerek yapılan satıştır.
@@ -200,7 +200,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <ZamanGrafik
-            baslik="Yıllık değişim"
+            baslik="Yıllık Değişim"
             ipucu="Yüzde, toplam konut satışı, bir yıl öncesinin aynı ayına göre · Sıfırın altı, satışın bir yıl öncesinden düşük olduğunu gösterir"
             kaynak="Kaynak: TÜİK, konut satış istatistikleri (TCMB EVDS)."
             siklik="ay"
@@ -213,7 +213,7 @@ const jsonLd = sayfaSemasi({
 
           {il ? (
             <section class="bolum">
-              <h2 class="bolum-baslik">İllere göre konut satışı, {ayAdi(il)}</h2>
+              <h2 class="bolum-baslik">İllere Göre Konut Satışı, {ayAdi(il)}</h2>
               <div class="tablo-sarma il-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>

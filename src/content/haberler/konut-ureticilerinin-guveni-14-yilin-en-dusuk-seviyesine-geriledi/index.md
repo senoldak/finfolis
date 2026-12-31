@@ -1,5 +1,5 @@
 ---
-title: "Konut üreticilerinin güveni 14 yılın en düşük seviyesine geriledi"
+title: "Konut Üreticilerinin Güveni 14 Yılın En Düşük Seviyesine Geriledi"
 description: "ABD'de konut üreticilerinin piyasaya olan güveni, yüksek mortgage faizleri ve artan maliyetler nedeniyle 14 yılın en düşük seviyesine indi. Ulusal Konut Üreticileri Birliği verilerine göre güven endeksi 25 puana geriledi."
 date: 2026-11-17T15:36:43.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "16"
   - etiket: "30 yıllık mortgage faizi"
     deger: "yüzde 7,51"
-tablo: {"baslik":"Bölgesel konut piyasası endeks puanları","sutunlar":["Bölge","Endeks Değeri"],"satirlar":[["Kuzeydoğu","34"],["Orta Batı","35"],["Güney","27"],["Batı","23"]]}
+tablo: {"baslik":"Bölgesel Konut Piyasası Endeks Puanları","sutunlar":["Bölge","Endeks Değeri"],"satirlar":[["Kuzeydoğu","34"],["Orta Batı","35"],["Güney","27"],["Batı","23"]]}
 why_matters: "Konut üreticilerinin güvenindeki düşüş ve artan fiyat indirimleri, yüksek mortgage faizleri ile maliyet baskılarının sektör üzerindeki yavaşlatıcı etkisini ortaya koyuyor."
 key_points:
   - "Konut piyasası güven endeksi 25 puana gerileyerek 14 yılın en düşük seviyesini gördü."

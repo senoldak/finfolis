@@ -1,5 +1,5 @@
 ---
-title: "Havayolu şirketlerinin kârlarında sert düşüş bekleniyor"
+title: "Havayolu Şirketlerinin Kârlarında Sert Düşüş Bekleniyor"
 description: "Uluslararası Hava Taşımacılığı Birliği (IATA), küresel havayolu sektörünün net kârının 2027 yılında yüzde 36 azalarak 13,9 milyar dolara gerileyeceğini öngörüyor."
 date: 2026-12-08T10:23:42.000Z
 category: "ekonomi"

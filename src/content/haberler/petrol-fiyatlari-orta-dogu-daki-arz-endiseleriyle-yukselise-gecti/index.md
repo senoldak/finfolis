@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Orta Doğu'daki arz endişeleriyle yükselişe geçti"
+title: "Petrol Fiyatları Orta Doğu'daki Arz Endişeleriyle Yükselişe Geçti"
 description: "Orta Doğu'daki jeopolitik gerilimler ve arz endişeleri petrol fiyatlarını haftanın düşük seviyelerinden yukarı taşıdı. Batı Teksas türü ham petrolün varil fiyatı haftalık bazda yüzde 0,72 arttı."
 date: 2026-11-26T12:46:49.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "29 Kasım 2026"
   olay: "OPEC+ bakanlarının 2027 üretim politikasını görüşmek üzere bir araya gelmesi bekleniyor."
-tablo: {"baslik":"Bazı petrol türlerinde fiyat hareketleri","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["WTI Ham Petrol","84,88","+1,43"],["Brent Ham Petrol","96,57","+2,07"],["Murban Ham Petrol","84,19","-0,94"]]}
+tablo: {"baslik":"Bazı Petrol Türlerinde Fiyat Hareketleri","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["WTI Ham Petrol","84,88","+1,43"],["Brent Ham Petrol","96,57","+2,07"],["Murban Ham Petrol","84,19","-0,94"]]}
 why_matters: "Orta Doğu'daki enerji altyapılarına yönelik saldırı iddiaları ve jeopolitik gerilimler, küresel arz fazlası beklentilerine rağmen petrol piyasalarında fiyat hareketliliğini etkilemektedir."
 key_points:
   - "Ocak vadeli Batı Teksas türü ham petrol 84,01 dolar seviyesinden işlem gördü."

@@ -1,5 +1,5 @@
 ---
-title: "Tamilnadu Petroproducts hisseleri ikinci çeyrek sonuçlarının ardından yükseldi"
+title: "Tamilnadu Petroproducts Hisseleri İkinci Çeyrek Sonuçlarının Ardından Yükseldi"
 description: "Tamilnadu Petroproducts hisseleri, güçlü ikinci çeyrek sonuçlarının ardından yüzde 7 oranında değer kazandı. Şirket yılın başından bu yana yüzde 37'lik bir artış kaydetti."
 date: 2026-11-03T04:32:55.000Z
 category: "piyasalar"

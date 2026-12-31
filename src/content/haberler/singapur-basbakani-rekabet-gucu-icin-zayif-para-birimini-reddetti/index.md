@@ -1,5 +1,5 @@
 ---
-title: "Singapur başbakanı rekabet gücü için zayıf para birimini reddetti"
+title: "Singapur Başbakanı Rekabet Gücü İçin Zayıf Para Birimini Reddetti"
 description: "Singapur Başbakanı Lawrence Wong, rekabet gücünü artırmak amacıyla para birimini zayıflatma fikrine karşı çıktı. Wong, ülkenin ekonomik gücüne güvenmesi gerektiğini belirtti."
 date: 2026-10-13T00:39:36.000Z
 category: "piyasalar"

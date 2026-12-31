@@ -1,5 +1,5 @@
 ---
-title: "Nasdaq teknoloji hisselerindeki toparlanmaya rağmen haftayı düşüşle kapattı"
+title: "Nasdaq Teknoloji Hisselerindeki Toparlanmaya Rağmen Haftayı Düşüşle Kapattı"
 description: "Teknoloji hisseleri 6 Kasım'da değer kazansa da Nasdaq endeksi üst üste dördüncü haftayı kayıpla tamamladı. Yatırımcılar, yapay zekâ odaklı hisselerdeki hareketliliği ve Fed'in olası faiz artırım beklentilerini değerlendiriyor."
 date: 2026-11-06T21:46:26.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 78"
   - etiket: "S&P 500 artış oranı"
     deger: "yüzde 0,32"
-tablo: {"baslik":"6 Kasım piyasa kapanış verileri","sutunlar":["Endeks","Değişim (yüzde)","Kapanış Puanı"],"satirlar":[["Nasdaq","+1,09","24.579,43"],["S&P 500","+0,32","7.376,92"],["Dow Jones","-0,46","51.286,21"]]}
+tablo: {"baslik":"6 Kasım Piyasa Kapanış Verileri","sutunlar":["Endeks","Değişim (yüzde)","Kapanış Puanı"],"satirlar":[["Nasdaq","+1,09","24.579,43"],["S&P 500","+0,32","7.376,92"],["Dow Jones","-0,46","51.286,21"]]}
 why_matters: "ABD istihdam verilerinin güçlü gelmesi, Fed'in faiz politikasına dair beklentileri değiştirerek teknoloji hisseleri ve piyasa genelindeki risk iştahını etkiliyor."
 key_points:
   - "Nasdaq endeksi üst üste dördüncü haftayı kayıpla kapattı."

@@ -1,5 +1,5 @@
 ---
-title: "SK Hynix yeni nesil yonga üretimini başlattı"
+title: "SK Hynix Yeni Nesil Yonga Üretimini Başlattı"
 description: "Şirket, yapay zekâ veri merkezleri için kritik bileşenler sağlayan sekiz katmanlı HBM4E yongalarının üretiminin 27 Aralık 2026 tarihinde başladığını duyurdu."
 date: 2026-12-27T01:23:00.000Z
 category: "ekonomi"

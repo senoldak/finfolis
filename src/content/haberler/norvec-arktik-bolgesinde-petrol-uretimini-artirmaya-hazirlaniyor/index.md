@@ -1,5 +1,5 @@
 ---
-title: "Norveç Arktik bölgesinde petrol üretimini artırmaya hazırlanıyor"
+title: "Norveç Arktik Bölgesinde Petrol Üretimini Artırmaya Hazırlanıyor"
 description: "Uluslararası Enerji Ajansı aralık ayı raporuna göre Norveç'in üretimi 2027 yılında günde 100.000 varil düşecek."
 date: 2026-12-23T11:00:29.000Z
 category: "piyasalar"

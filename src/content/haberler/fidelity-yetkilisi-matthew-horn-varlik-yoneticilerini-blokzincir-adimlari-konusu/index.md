@@ -1,5 +1,5 @@
 ---
-title: "Fidelity yetkilisi Matthew Horn varlık yöneticilerini blokzincir adımları konusunda uyardı"
+title: "Fidelity Yetkilisi Matthew Horn Varlık Yöneticilerini Blokzincir Adımları Konusunda Uyardı"
 description: "Fidelity'den Matthew Horn, varlık yöneticilerinin blokzincir geçişini geciktirmesinin gelir ve pazar erişimi kaybına yol açabileceğini belirtti. Tokenize gerçek dünya varlıklarına olan talep son otuz günde yüzde 41 arttı."
 date: 2026-11-29T19:21:03.000Z
 category: "kripto"

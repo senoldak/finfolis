@@ -1,5 +1,5 @@
 ---
-title: "Wall Street şirketlerin üç aylık sonuçlarına odaklanıyor"
+title: "Wall Street Şirketlerin Üç Aylık Sonuçlarına Odaklanıyor"
 description: "Yapay zeka bağlantılı hisselerdeki düşüşlerin ardından yatırımcı güveni sarsılırken, piyasanın gözü Meta Platforms gibi kritik şirketlerin bilançolarına çevrildi. S&P 500 endeksi haziran ayından bu yana en büyük haftalık düşüşünü yaşadı."
 date: 2026-10-17T03:59:31.000Z
 category: "piyasalar"

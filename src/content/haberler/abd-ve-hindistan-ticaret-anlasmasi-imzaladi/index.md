@@ -1,5 +1,5 @@
 ---
-title: "ABD ve Hindistan ticaret anlaşması imzaladı"
+title: "ABD ve Hindistan Ticaret Anlaşması İmzaladı"
 description: "ABD ve Hindistan, G20 zirvesi kapsamında 500 milyar dolar değerinde bir ticaret anlaşması imzaladı. Anlaşma, enerji, teknoloji ve havacılık ürünlerini kapsayan karşılıklı taahhütleri içeriyor."
 date: 2026-12-15T07:59:46.000Z
 category: "ekonomi"

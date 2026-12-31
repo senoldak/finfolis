@@ -1,5 +1,5 @@
 ---
-title: "Kering üst yöneticisi Gucci müşterileri hakkındaki sözleri için özür diledi"
+title: "Kering Üst Yöneticisi Gucci Müşterileri Hakkındaki Sözleri İçin Özür Diledi"
 description: "Luca de Meo, lüks markanın müşterileri ve çalışanları hakkındaki sözlerinin ardından özür diledi. Şirketin hisseleri 30 Aralık Çarşamba günü yüzde 3'ten fazla değer kaybetti."
 date: 2026-12-30T21:45:39.000Z
 category: "ekonomi"

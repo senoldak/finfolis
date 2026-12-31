@@ -1,5 +1,5 @@
 ---
-title: "Berkeley London konut piyasasında zayıflama olduğunu açıkladı"
+title: "Berkeley London Konut Piyasasında Zayıflama Olduğunu Açıkladı"
 description: "Londra ve Güneydoğu merkezli konut üreticisi Berkeley, vergi öncesi kârının 31 Ekim'e kadar olan altı aylık dönemde yüzde 30,1 azaldığını bildirdi."
 date: 2026-12-09T10:45:12.000Z
 category: "ekonomi"

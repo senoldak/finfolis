@@ -1,5 +1,5 @@
 ---
-title: "ABD ve Japonya arasında 550 milyar dolarlık yatırım gerginliği"
+title: "ABD ve Japonya Arasında 550 Milyar Dolarlık Yatırım Gerginliği"
 description: "ABD, Japonya'dan geçen yıl kararlaştırılan 550 milyar dolarlık yatırım anlaşması kapsamındaki ödemeleri yapmasını istedi. Japonya ise nükleer projelerdeki belirsizlikleri gerekçe göstererek bu talebe itiraz ediyor."
 date: 2026-12-09T12:30:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "25 Aralık 2026"
   olay: "ABD'nin Japonya'dan talep ettiği fon ödemeleri için öngörülen Noel mühleti"
-tablo: {"baslik":"ABD-Japonya anlaşması kapsamındaki yatırım planları","sutunlar":["Sektör / Proje","Yatırım Tutarı","Konum"],"satirlar":[["Küçük Modüler Reaktörler","40 milyar dolar","Tennessee ve Alabama"],["Doğal Gaz Üretim Tesisleri","33 milyar dolar","Pennsylvania ve Teksas"],["Yarı İletken Üretimi","21 milyar dolar","Malta, New York"]]}
+tablo: {"baslik":"ABD-Japonya Anlaşması Kapsamındaki Yatırım Planları","sutunlar":["Sektör / Proje","Yatırım Tutarı","Konum"],"satirlar":[["Küçük Modüler Reaktörler","40 milyar dolar","Tennessee ve Alabama"],["Doğal Gaz Üretim Tesisleri","33 milyar dolar","Pennsylvania ve Teksas"],["Yarı İletken Üretimi","21 milyar dolar","Malta, New York"]]}
 why_matters: "Bu gelişme, dünyanın en büyük iki ekonomisi arasındaki stratejik enerji ve teknoloji ortaklığının geleceğini ve küresel tedarik zinciri yatırımlarını doğrudan etkileyebilir."
 key_points:
   - "550 milyar dolarlık toplam yatırım taahhüdü"

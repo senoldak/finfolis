@@ -1,5 +1,5 @@
 ---
-title: "Ford Avrupa başkanı Türkiye'de üretilen araçların dışarıda bırakılmasına karşı çıktı"
+title: "Ford Avrupa Başkanı Türkiye'de Üretilen Araçların Dışarıda Bırakılmasına Karşı Çıktı"
 description: "Ford Avrupa Başkanı Jim Baumbick, Avrupa Birliği'nin \"Made in Europe\" kurallarından Türkiye'de üretilen araçların hariç tutulmasını eleştirdi. Baumbick, bu hamlenin o dönemki kurallara göre yapılan yatırımları cezalandıracağını söyledi."
 date: 2026-11-23T10:51:22.000Z
 category: "ekonomi"

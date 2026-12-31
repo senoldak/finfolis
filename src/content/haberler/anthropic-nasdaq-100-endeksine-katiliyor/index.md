@@ -1,5 +1,5 @@
 ---
-title: "Anthropic Nasdaq 100 endeksine katılıyor"
+title: "Anthropic Nasdaq 100 Endeksine Katılıyor"
 description: "Yapay zekâ şirketi, 21 Aralık'ta piyasa açılmadan önce endeksteki yerini alacak. Endeksi takip eden yatırım fonu sahipleri bu hisseye sahip olacak."
 date: 2026-12-21T13:15:01.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları kasım ayında dalgalı seyir izledi"
+title: "Altın Fiyatları Kasım Ayında Dalgalı Seyir İzledi"
 description: "Kasım ayında sert düşüş ve ardından güçlü bir toparlanma yaşayan altın fiyatlarında, Amerika Birleşik Devletleri Merkez Bankası'nın faiz kararı kritik bir belirleyici olacak. Çoklu Emtia Borsası'nda altın vadeli işlemleri kasım ayında yaklaşık yüzde 13 geriledi."
 date: 2026-11-29T07:31:19.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hisseleri zirveden yüzde 50 değer kaybetti"
+title: "Nvidia Hisseleri Zirveden Yüzde 50 Değer Kaybetti"
 description: "Şirket piyasa değerinden 2,9 trilyon dolar kaybetti. Hisseler 15 Aralık 2026 tarihinde 119,76 dolar ile son 52 haftanın en düşük seviyesine geriledi."
 date: 2026-12-16T05:39:52.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "119,76 dolar"
   - etiket: "Zirveden düşüş"
     deger: "yüzde 50"
-tablo: {"baslik":"Kurumların fiyat hedefi güncellemeleri","sutunlar":["Kurum","Eski Hedef","Yeni Hedef"],"satirlar":[["Bank of America","280 dolar","180 dolar"],["StoneX","270 dolar","200 dolar"],["Citigroup","240 dolar","190 dolar"],["UBS","220 dolar","170 dolar"]]}
+tablo: {"baslik":"Kurumların Fiyat Hedefi Güncellemeleri","sutunlar":["Kurum","Eski Hedef","Yeni Hedef"],"satirlar":[["Bank of America","280 dolar","180 dolar"],["StoneX","270 dolar","200 dolar"],["Citigroup","240 dolar","190 dolar"],["UBS","220 dolar","170 dolar"]]}
 why_matters: "Şirketin yaşadığı değer kaybı, yapay zekâ altyapısına yönelik harcamaların sürdürülebilirliği ve sektördeki düzenleyici baskılar konusunda piyasalardaki temkinli duruşu yansıtıyor."
 key_points:
   - "Piyasa değerinden 2,9 trilyon dolar silindi"

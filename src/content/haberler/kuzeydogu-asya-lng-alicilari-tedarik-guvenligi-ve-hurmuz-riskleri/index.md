@@ -1,5 +1,5 @@
 ---
-title: "Kuzeydoğu Asya'da LNG alıcıları tedarik güvenliği ve Hürmüz riskleri arasında"
+title: "Kuzeydoğu Asya'da LNG Alıcıları Tedarik Güvenliği ve Hürmüz Riskleri Arasında"
 description: "Orta Doğu'daki tedarik kesintileri, Japonya, Güney Kore ve Tayvan'daki alıcıları yeni kaynak arayışlarına yöneltiyor. Bölgedeki LNG fiyatları, kış talebi ve jeopolitik riskler ekseninde hareket ediyor."
 date: 2026-12-14T11:00:39.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Yeni LNG ile çalışan elektrik santrallerinin devreye alınması ve yeni dönem sözleşmelerinin başlaması."
-tablo: {"baslik":"Tayvan'ın yıllık doğal gaz talebi tahminleri","sutunlar":["Dönem","Talep (milyon m³)"],"satirlar":[["2026","19.744"],["2027","19.866"]]}
+tablo: {"baslik":"Tayvan'ın Yıllık Doğal Gaz Talebi Tahminleri","sutunlar":["Dönem","Talep (milyon m³)"],"satirlar":[["2026","19.744"],["2027","19.866"]]}
 why_matters: "Enerji arz güvenliği, bölgedeki sanayi üretimi ve enerji maliyetleri üzerinde doğrudan etkili olduğu için takip ediliyor."
 key_points:
   - "Platts JKM fiyatı 9 Aralık 2026 tarihinde 24,731 dolar/MMBtu seviyesinde gerçekleşti."

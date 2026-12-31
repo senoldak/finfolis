@@ -1,5 +1,5 @@
 ---
-title: "Küresel borsalar yükselirken euro 21 ayın en düşük seviyesine yakın seyrediyor"
+title: "Küresel Borsalar Yükselirken Euro 21 Ayın En Düşük Seviyesine Yakın Seyrediyor"
 description: "Merkez bankalarının toplantılarına hazırlanan piyasalarda küresel hisse senetleri haftaya yükselişle başladı. Euro ise ABD ve Euro Bölgesi arasındaki faiz politikası ayrışması nedeniyle 21 ayın en düşük seviyelerine yakın hareket ediyor."
 date: 2026-12-14T00:42:46.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 80"
   - etiket: "Stoxx 600 artışı"
     deger: "yüzde 0,25"
-tablo: {"baslik":"Piyasalardaki günlük değişimler","sutunlar":["Varlık","Değişim (yüzde)"],"satirlar":[["Stoxx 600","0,25"],["Avrupa Teknoloji Endeksi","0,80"],["S&P 500 Vadeli","0,55"],["Kospi","1,3"],["Brent Petrol","1,3"]]}
+tablo: {"baslik":"Piyasalardaki Günlük Değişimler","sutunlar":["Varlık","Değişim (yüzde)"],"satirlar":[["Stoxx 600","0,25"],["Avrupa Teknoloji Endeksi","0,80"],["S&P 500 Vadeli","0,55"],["Kospi","1,3"],["Brent Petrol","1,3"]]}
 why_matters: "Merkez bankalarının faiz kararları ve küresel liderlerin görüşmeleri, yatırımcıların risk iştahını ve para birimlerinin değerini doğrudan etkileyen temel unsurlar olarak öne çıkıyor."
 key_points:
   - "Euro 1,0762 dolar seviyesinde işlem görüyor"

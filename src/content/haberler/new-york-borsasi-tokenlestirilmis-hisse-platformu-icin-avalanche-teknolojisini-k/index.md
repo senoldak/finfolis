@@ -1,5 +1,5 @@
 ---
-title: "New York Borsası tokenleştirilmiş hisse platformu için Avalanche teknolojisini kullanacak"
+title: "New York Borsası Tokenleştirilmiş Hisse Platformu İçin Avalanche Teknolojisini Kullanacak"
 description: "New York Borsası, planladığı tokenleştirilmiş hisse senedi platformunun takas ve yerleşim süreçleri için Avalanche blokzinciri teknolojisini tercih etti. Bu adım, geleneksel piyasa altyapısının blokzinciri üzerine taşınması yönünde bir gelişme olarak değerlendiriliyor."
 date: 2026-11-09T15:49:22.000Z
 category: "kripto"

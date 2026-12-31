@@ -1,5 +1,5 @@
 ---
-title: "ABD borsaları teknoloji hisseleriyle yükseldi"
+title: "ABD Borsaları Teknoloji Hisseleriyle Yükseldi"
 description: "ABD borsaları, teknoloji hisselerindeki değer artışlarının etkisiyle günü yükselişle tamamladı. Yatırımcılar, açıklanan ekonomik verilerin ardından ABD Merkez Bankası'nın (Fed) gelecek ay faiz artırımına gideceği beklentisini fiyatlamaya devam ediyor."
 date: 2026-12-16T19:57:19.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Fed toplantısı"
-tablo: {"baslik":"Ana endekslerin günlük değişim oranları","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["Dow Jones","0,63"],["S&P 500","1,22"],["Nasdaq","1,54"]]}
+tablo: {"baslik":"Ana Endekslerin Günlük Değişim Oranları","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["Dow Jones","0,63"],["S&P 500","1,22"],["Nasdaq","1,54"]]}
 why_matters: "ABD borsalarındaki bu hareketlilik, teknoloji hisselerinin piyasa üzerindeki etkisini ve yatırımcıların Fed'in faiz politikasına dair beklentilerini yansıtması açısından önem taşıyor."
 key_points:
   - "S&P 500 teknoloji endeksi yüzde 2'nin üzerinde yükseldi."

@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Suudi Arabistan'daki saldırılarla yükseldi"
+title: "Petrol Fiyatları Suudi Arabistan'daki Saldırılarla Yükseldi"
 description: "Suudi Arabistan'daki tesislerin hedef alınması petrol fiyatlarını yukarı çekerken, artan enflasyon kaygıları altını baskıladı. Brent ham petrolünün varil fiyatı 113,93 dolar seviyesinde işlem gördü."
 date: 2026-10-23T05:47:22.000Z
 category: "ekonomi"

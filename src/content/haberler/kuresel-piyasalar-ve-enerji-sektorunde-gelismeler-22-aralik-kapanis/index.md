@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve Enerji sektöründe gelişmeler · 22 Aralık, kapanış"
+title: "Küresel Piyasalar ve Enerji Sektöründe Gelişmeler · 22 Aralık, Kapanış"
 description: "ABD borsaları, çip ihracatına yönelik yeni yasal düzenlemelerin ardından düşüşle açıldı. Enerji sektöründe ise Shell, ABD merkezli bir güneş enerjisi şirketindeki hisselerini satma kararı aldı."
 date: 2026-12-23T04:05:40.000Z
 category: "piyasalar"
@@ -21,7 +21,7 @@ rakamlar:
 sirada:
   tarih: "2027'nin ilk yarısı"
   olay: "Shell ve Silicon Ranch anlaşmasının tamamlanması."
-tablo: {"baslik":"ABD endekslerinde açılış verileri","sutunlar":["Endeks","Değer","Değişim (Yüzde)"],"satirlar":[["S&P 500","7.313,68","0,48"],["Nasdaq","24.737,407","1,12"],["Dow Jones","49.787,29","0,03"]]}
+tablo: {"baslik":"ABD Endekslerinde Açılış Verileri","sutunlar":["Endeks","Değer","Değişim (Yüzde)"],"satirlar":[["S&P 500","7.313,68","0,48"],["Nasdaq","24.737,407","1,12"],["Dow Jones","49.787,29","0,03"]]}
 why_matters: "ABD'deki yasal düzenlemelerin teknoloji hisseleri üzerindeki etkisi ve enerji sektöründeki varlık satışları, piyasalardaki güncel hareketliliğin temel unsurları arasında yer alıyor."
 key_points:
   - "S&P 500 endeksi 7.313,68 seviyesine geriledi."

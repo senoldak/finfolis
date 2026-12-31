@@ -72,7 +72,7 @@ const tablo = son
     ]
   : [];
 
-const baslik = 'Uluslararası yatırım pozisyonu';
+const baslik = 'Uluslararası Yatırım Pozisyonu';
 const description = son
   ? `${ceyrekAdi(son)} sonunda Türkiye’nin uluslararası yatırım pozisyonu ${milyarYaz(son.net)}: varlıklar ${milyarYaz(son.varlik)}, yükümlülükler ${milyarYaz(son.yukumluluk)}. TCMB verisi.`
   : 'Türkiye’nin yurt dışına karşı finansal varlıkları, yükümlülükleri ve net uluslararası yatırım pozisyonu, TCMB verisi.';
@@ -108,7 +108,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Uluslararası yatırım pozisyonu: ${son ? ceyrekAdi(son) : 'üç aylık veri'}`} description={description} noindex={!son}>
+<Base title={`Uluslararası Yatırım Pozisyonu: ${son ? ceyrekAdi(son) : 'üç aylık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -142,7 +142,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Varlıklar, yükümlülükler ve net pozisyon"
+            baslik="Varlıklar, Yükümlülükler ve Net Pozisyon"
             ipucu="Milyar ABD doları, çeyrek sonu · Grup düğmesiyle kalemler arasında geçilir · Sıfırın altı net yükümlülüktür"
             kaynak="Kaynak: TCMB, uluslararası yatırım pozisyonu (TCMB EVDS)."
             siklik="ceyrek"
@@ -157,7 +157,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Kalemler, {ceyrekAdi(son)} sonu</h2>
+              <h2 class="bolum-baslik">Kalemler, {ceyrekAdi(son)} Sonu</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -185,7 +185,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Uluslararası yatırım pozisyonu, Türkiye’de yerleşik kişi ve kurumların yurt dışındaki finansal varlıkları ile
                 yurt dışına olan finansal yükümlülüklerinin belli bir tarihteki stokudur. Net pozisyon, varlıklardan

@@ -1,5 +1,5 @@
 ---
-title: "Novatek Avrupa yasağı öncesinde Çin ile LNG görüşmeleri yürütüyor"
+title: "Novatek Avrupa Yasağı Öncesinde Çin ile LNG Görüşmeleri Yürütüyor"
 description: "Rusya'nın en büyük sıvılaştırılmış doğal gaz (LNG) üreticisi Novatek, Avrupa Birliği'nin 1 Ocak 2027 tarihinde başlayacak ithalat yasağı öncesinde rotasını Asya pazarına çevirdi."
 date: 2026-12-11T08:00:00.000Z
 category: "piyasalar"

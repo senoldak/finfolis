@@ -1,5 +1,5 @@
 ---
-title: "Emtia Vadeli İşlem Ticaret Komisyonu tahmin piyasası sözleşmeleri için yeni kuralları onayladı"
+title: "Emtia Vadeli İşlem Ticaret Komisyonu Tahmin Piyasası Sözleşmeleri İçin Yeni Kuralları Onayladı"
 description: "Emtia Vadeli İşlem Ticaret Komisyonu, belirli olay sözleşmelerinin kamu yararına aykırı olup olmadığını değerlendirmek için yeni bir çerçeve oluşturdu. Düzenleme, kurumun tahmin piyasaları üzerindeki yetki alanı konusunda eyaletlerle yaşadığı hukuki süreçlerin devam ettiği bir dönemde yayımlandı."
 date: 2026-12-04T21:05:59.000Z
 category: "piyasalar"

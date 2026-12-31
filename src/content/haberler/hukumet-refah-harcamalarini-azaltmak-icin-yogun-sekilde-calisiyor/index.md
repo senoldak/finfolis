@@ -1,5 +1,5 @@
 ---
-title: "Hükümet refah harcamalarını azaltmak için yoğun şekilde çalışıyor"
+title: "Hükümet Refah Harcamalarını Azaltmak İçin Yoğun Şekilde Çalışıyor"
 description: "Başbakan Andy Burnham, hükümetin artan refah harcamalarını düşürmek amacıyla yoğun bir şekilde çalıştığını belirtti. Bütçe sonrasında yapılan uyarılarda, hastalık ve engellilik yardımlarının maliyetinin on yılın sonundan önce yılda 100 milyar sterline ulaşabileceği kaydedildi."
 date: 2026-10-29T13:40:54.000Z
 category: "ekonomi"

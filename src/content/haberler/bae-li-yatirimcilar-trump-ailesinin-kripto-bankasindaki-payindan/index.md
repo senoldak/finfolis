@@ -1,5 +1,5 @@
 ---
-title: "Bae li yatırımcılar Trump ailesinin kripto bankasındaki payından çekildi"
+title: "Bae Li Yatırımcılar Trump Ailesinin Kripto Bankasındaki Payından Çekildi"
 description: "Şeyh Tahnoon bin Zayed Al Nahyan destekli yatırımcılar, banka dahil olmak üzere yüzde 49 hisselerini elden çıkardı."
 date: 2026-12-24T21:23:37.000Z
 category: "piyasalar"

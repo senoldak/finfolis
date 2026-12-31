@@ -1,5 +1,5 @@
 ---
-title: "Meta yapay zeka yatırımları için hisse ihracını artırdı"
+title: "Meta Yapay Zeka Yatırımları İçin Hisse İhracını Artırdı"
 description: "Meta Platforms, yapay zeka altyapısını genişletmek amacıyla hisse ihracı büyüklüğünü 97,5 milyar dolara çıkardı. Şirket, gelecekte yaklaşık 825 milyar dolar harcama taahhüdünde bulundu."
 date: 2026-10-27T07:22:15.000Z
 category: "ekonomi"

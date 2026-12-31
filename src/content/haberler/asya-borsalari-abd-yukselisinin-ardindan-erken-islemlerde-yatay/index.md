@@ -1,5 +1,5 @@
 ---
-title: "Asya borsaları ABD yükselişinin ardından erken işlemlerde yatay seyretti"
+title: "Asya Borsaları ABD Yükselişinin Ardından Erken İşlemlerde Yatay Seyretti"
 description: "MSCI Asya Pasifik endeksi yüzde 0,1 sınırlı bir artış kaydetti. ABD piyasalarındaki toparlanma süreci Asya seansına yansıdı."
 date: 2026-12-22T00:52:21.000Z
 category: "piyasalar"

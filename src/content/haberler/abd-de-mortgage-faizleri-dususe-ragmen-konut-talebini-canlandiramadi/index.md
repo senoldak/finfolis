@@ -1,5 +1,5 @@
 ---
-title: "ABD'de mortgage faizleri düşüşe rağmen konut talebini canlandıramadı"
+title: "ABD'de Mortgage Faizleri Düşüşe Rağmen Konut Talebini Canlandıramadı"
 description: "ABD'de 30 yıllık konut kredisi faizleri üst üste üçüncü haftada gerileyerek yüzde 7,3 seviyesine indi. Ancak faizlerdeki düşüşe rağmen konut alıcılarının piyasadan çekilmeye devam ettiği gözlemleniyor."
 date: 2026-11-05T16:37:52.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "-%60"
   - etiket: "Haftalık hacim"
     deger: "-%1,2"
-grafik: {"baslik":"30 yıllık mortgage faiz değişimi","simge":"banka","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Önceki hafta","metin":"7,37","deger":7.37},{"etiket":"Geçen hafta","metin":"7,30","deger":7.3}]}
+grafik: {"baslik":"30 Yıllık Mortgage Faiz Değişimi","simge":"banka","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Önceki hafta","metin":"7,37","deger":7.37},{"etiket":"Geçen hafta","metin":"7,30","deger":7.3}]}
 why_matters: "Faiz oranlarındaki düşüşe rağmen konut talebinin zayıf kalması, piyasadaki durgunluğun devam ettiğini ve yüksek borçlanma maliyetlerinin hanehalkı kararlarını etkilemeyi sürdürdüğünü gösteriyor."
 key_points:
   - "30 yıllık mortgage faizi yüzde 7,3'e geriledi"

@@ -1,5 +1,5 @@
 ---
-title: "Microsoft borçlanma piyasasından 25 milyar dolar topladı"
+title: "Microsoft Borçlanma Piyasasından 25 Milyar Dolar Topladı"
 description: "Microsoft, on ayrı dilimde gerçekleştirdiği 25 milyar dolarlık tahvil ihracıyla ABD borçlanma piyasasına döndü. Şirketin bu hamlesi yapay zeka altyapı yatırımlarını finanse etmeyi amaçlıyor."
 date: 2026-11-04T21:08:55.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "4 Kasım 2026"
   olay: "Tahvil ihracının kapanması"
-tablo: {"baslik":"Tahvil ihracı karşılaştırması","sutunlar":["Yıl","İhraç Tutarı (Milyar Dolar)"],"satirlar":[["2025","93,3"],["2026","182"]]}
+tablo: {"baslik":"Tahvil İhracı Karşılaştırması","sutunlar":["Yıl","İhraç Tutarı (Milyar Dolar)"],"satirlar":[["2025","93,3"],["2026","182"]]}
 why_matters: "Microsoft'un yapay zeka altyapısı için borçlanması, teknoloji sektöründeki büyük bulut sağlayıcılarının artan sermaye ihtiyacını ve borçlanma piyasalarını nasıl kullandıklarını gösteriyor."
 key_points:
   - "Tahvil ihracı 25 milyar dolar büyüklüğünde gerçekleşti."

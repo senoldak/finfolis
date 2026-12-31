@@ -1,5 +1,5 @@
 ---
-title: "Intel ve Broadcom CEO'larından yapay zeka ve sermaye uyarısı"
+title: "Intel ve Broadcom CEO'larından Yapay Zeka ve Sermaye Uyarısı"
 description: "Intel ve Broadcom yöneticileri, sermayeye erişimin yapay zeka büyümesinin önünde en büyük engel haline gelebileceğini belirtti. Yöneticiler, bu durumun yatırımlardan elde edilecek getiriler ve maliyetlerle yakından ilişkili olduğunu vurguladı."
 date: 2026-10-12T10:15:00.000Z
 category: "piyasalar"

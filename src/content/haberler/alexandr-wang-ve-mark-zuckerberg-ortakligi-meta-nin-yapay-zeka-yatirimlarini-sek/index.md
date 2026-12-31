@@ -1,5 +1,5 @@
 ---
-title: "Alexandr Wang ve Mark Zuckerberg ortaklığı Meta'nın yapay zeka yatırımlarını şekillendiriyor"
+title: "Alexandr Wang ve Mark Zuckerberg Ortaklığı Meta'nın Yapay Zeka Yatırımlarını Şekillendiriyor"
 description: "Meta, 2026 yılı sermaye harcamalarının 130 milyar dolar ile 145 milyar dolar arasında olmasını bekliyor. Şirket, Alexandr Wang liderliğinde yapay zeka alanında büyük bir yatırım süreci yürütüyor."
 date: 2026-10-17T11:55:00.000Z
 category: "ekonomi"

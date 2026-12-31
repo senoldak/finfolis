@@ -1,5 +1,5 @@
 ---
-title: "Japonya başkentinde çekirdek enflasyon 1,5 yılın zirvesine çıktı"
+title: "Japonya Başkentinde Çekirdek Enflasyon 1,5 Yılın Zirvesine Çıktı"
 description: "Aralık ayında yıllık bazda yüzde 3,1'e ulaşan enflasyon, Japonya Merkez Bankasının yeni faiz artırımlarına gideceği yönündeki beklentileri güçlendirdi."
 date: 2026-12-24T23:41:17.000Z
 category: "ekonomi"

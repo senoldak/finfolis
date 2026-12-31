@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arzı öncesinde piyasalarda yapay zekâ heyecanı"
+title: "Anthropic Halka Arzı Öncesinde Piyasalarda Yapay Zekâ Heyecanı"
 description: "Yapay zekâ şirketi Anthropic, halka arz sürecinde piyasa değeri hedefleyerek perşembe günü borsaya açılmaya hazırlanıyor. Şirketin halka arzıyla birlikte yapay zekâ hisse senedi patlamasının son aşamalarında olduğu belirtiliyor."
 date: 2026-11-17T04:05:00.000Z
 category: "ekonomi"

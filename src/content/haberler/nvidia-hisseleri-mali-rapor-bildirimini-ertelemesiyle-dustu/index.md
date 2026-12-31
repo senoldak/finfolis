@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hisseleri mali rapor bildirimini ertelemesiyle düştü"
+title: "Nvidia Hisseleri Mali Rapor Bildirimini Ertelemesiyle Düştü"
 description: "Nvidia hisseleri, şirketin üç aylık mali raporunu sunmak için ek süre istemesinin ardından yüzde 9 geriledi. 7 Aralık 2026 tarihinde gerçekleşen bu düşüş, şirketin iç raporlama kontrollerindeki zayıflıklara dayandırıldı."
 date: 2026-12-07T15:45:07.000Z
 category: "piyasalar"

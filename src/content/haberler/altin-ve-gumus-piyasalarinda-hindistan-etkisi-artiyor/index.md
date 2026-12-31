@@ -1,5 +1,5 @@
 ---
-title: "Altın ve gümüş piyasalarında Hindistan etkisi artıyor"
+title: "Altın ve Gümüş Piyasalarında Hindistan Etkisi Artıyor"
 description: "Küresel piyasalarda altın ve gümüşe olan talep yapısı değişirken, Hindistan'ın finansal altyapısı bu değerli metallerin ticaretinde önemli bir merkez haline geliyor. Ülke, geleneksel tüketici rolünden stratejik bir yatırımcı ve piyasa oyuncusu konumuna geçiş yapıyor."
 date: 2026-11-22T03:19:46.000Z
 category: "piyasalar"

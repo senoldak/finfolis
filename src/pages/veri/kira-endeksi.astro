@@ -33,7 +33,7 @@ const tablo = [...(kira?.bolgeTablosu.bolgeler ?? [])].sort((a, b) => b.yillik -
 const yuzde = (n: number) => `%${sayiYaz(n, 1)}`;
 const sonTufe = son ? tufe.get(ayAnahtari(son)) : undefined;
 
-const baslik = 'Kira endeksi';
+const baslik = 'Kira Endeksi';
 const description =
   son
     ? `TCMB Yeni Kiracı Kira Endeksi’ne göre yeni kiracıların ödediği kira ${ayAdi(son)} itibarıyla bir yılda ${yuzde(son.bolgeler.TR.yillik)} arttı; İstanbul’da ${yuzde(son.bolgeler.TR10.yillik)}. Bölgelere göre kira artışı, konut fiyatı ve enflasyonla karşılaştırma.`
@@ -69,7 +69,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Kira endeksi: ${son ? ayAdi(son) : 'TCMB verisi'}`} description={description} noindex={!son}>
+<Base title={`Kira Endeksi: ${son ? ayAdi(son) : 'TCMB verisi'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -110,7 +110,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Kira, konut fiyatı ve enflasyon"
+            baslik="Kira, Konut Fiyatı ve Enflasyon"
             ipucu="Yıllık değişim, aylık · Bölge seçin, serileri açıp kapatmak için adlarına dokunun"
             kaynak="Kaynak: TCMB Yeni Kiracı Kira Endeksi ve Konut Fiyat Endeksi; enflasyon TÜİK (TCMB EVDS)."
             siklik="ay"
@@ -124,7 +124,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Bölgelere göre yıllık kira artışı, {ayAdi(kira.bolgeTablosu)}</h2>
+              <h2 class="bolum-baslik">Bölgelere Göre Yıllık Kira Artışı, {ayAdi(kira.bolgeTablosu)}</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -147,7 +147,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Yeni Kiracı Kira Endeksi’ni TCMB her ay, Konut Fiyat Endeksi’yle aynı bültende yayımlar. Endeks yeni kiraya
                 verilen konutların kirasını izler ve 2023 yılı 100 kabul edilerek hesaplanır.

@@ -1,5 +1,5 @@
 ---
-title: "Samsung Heavy iki yeni gemi siparişi aldı"
+title: "Samsung Heavy İki Yeni Gemi Siparişi Aldı"
 description: "Şirket, Okyanusya ve Avrupa merkezli müşterilerinden toplam 535,4 milyar won değerinde iki gemi siparişi aldı. Bu anlaşmayla birlikte yıl içindeki toplam sipariş adedi 51 gemiye ulaştı."
 date: 2026-12-01T22:00:43.000Z
 category: "piyasalar"

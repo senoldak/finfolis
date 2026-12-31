@@ -1,5 +1,5 @@
 ---
-title: "Pfizer yıl sonu beklentisini yükseltti ve yeni finans direktörünü açıkladı"
+title: "Pfizer Yıl Sonu Beklentisini Yükseltti ve Yeni Finans Direktörünü Açıkladı"
 description: "Pfizer, üçüncü çeyrek sonuçlarının beklentileri aşmasının ardından yıl sonu gelir ve kâr beklentisini yukarı yönlü revize etti. Şirket, yeni ve satın alınan ürünlerinin satışlarındaki büyümenin bu kararda etkili olduğunu belirtti."
 date: 2026-11-03T13:24:00.000Z
 category: "piyasalar"

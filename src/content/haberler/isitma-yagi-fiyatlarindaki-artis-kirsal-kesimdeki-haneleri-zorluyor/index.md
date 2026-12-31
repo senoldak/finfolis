@@ -1,5 +1,5 @@
 ---
-title: "Isıtma yağı fiyatlarındaki artış kırsal kesimdeki haneleri zorluyor"
+title: "Isıtma Yağı Fiyatlarındaki Artış Kırsal Kesimdeki Haneleri Zorluyor"
 description: "İngiltere'de şebeke gazı kullanmayan ve ısıtma yağına bağımlı olan bir ila bir buçuk milyon kişi artan fiyatlarla karşı karşıya. Isıtma yağı fiyatı litre başına 111 peni seviyesinde seyrediyor."
 date: 2026-10-12T05:27:55.000Z
 category: "ekonomi"

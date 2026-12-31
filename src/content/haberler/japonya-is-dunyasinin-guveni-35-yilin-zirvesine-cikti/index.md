@@ -1,5 +1,5 @@
 ---
-title: "Japonya'da iş dünyasının güveni 35 yılın zirvesine çıktı"
+title: "Japonya'da İş Dünyasının Güveni 35 Yılın Zirvesine Çıktı"
 description: "Japonya Merkez Bankası'nın Tankan anketine göre büyük üreticilerin güven endeksi aralık ayında 27 seviyesine yükseldi. Bu veri, Mayıs 1991'den bu yana kaydedilen en yüksek seviye oldu."
 date: 2026-12-14T07:53:48.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "18 Aralık 2026"
   olay: "Japonya Merkez Bankası'nın iki günlük faiz toplantısının sona ermesi"
-tablo: {"baslik":"Japonya iş dünyası güven endeksi karşılaştırması","sutunlar":["Sektör","Eylül","Aralık"],"satirlar":[["Büyük üreticiler","24","27"],["Büyük hizmet sektörü","35","36"]]}
+tablo: {"baslik":"Japonya İş Dünyası Güven Endeksi Karşılaştırması","sutunlar":["Sektör","Eylül","Aralık"],"satirlar":[["Büyük üreticiler","24","27"],["Büyük hizmet sektörü","35","36"]]}
 why_matters: "Japonya'da iş dünyası güveninin 35 yılın zirvesine çıkması ve enflasyon beklentilerinin sürmesi, merkez bankasının faiz artış adımlarını hızlandırması açısından yakından izleniyor."
 key_points:
   - "Büyük üreticilerin güven endeksi aralık ayında 27 seviyesine yükseldi."

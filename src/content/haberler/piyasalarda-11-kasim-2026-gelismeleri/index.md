@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda 11 Kasım 2026 gelişmeleri"
+title: "Piyasalarda 11 Kasım 2026 Gelişmeleri"
 description: "Nasdaq vadeli işlemleri, teknoloji şirketlerinden gelen olumlu finansal sonuçların etkisiyle güne yükselişle başladı. Costco ise hisse başına 30 dolar özel temettü ödeyeceğini duyurdu."
 date: 2026-11-11T14:13:25.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "4 Aralık 2026"
   olay: "Costco özel temettü ödemesi"
-tablo: {"baslik":"Costco finansal duyuruları","sutunlar":["Öğe","Tutar"],"satirlar":[["Özel temettü (hisse başına)","30 dolar"],["Hisse geri alım programı","4 milyar dolar"]]}
+tablo: {"baslik":"Costco Finansal Duyuruları","sutunlar":["Öğe","Tutar"],"satirlar":[["Özel temettü (hisse başına)","30 dolar"],["Hisse geri alım programı","4 milyar dolar"]]}
 why_matters: "Bu gelişmeler, teknoloji ve perakende sektörlerindeki şirketlerin finansal performansları ve analistlerin gelecek beklentileri hakkında piyasa eğilimlerini yansıtmaktadır."
 key_points:
   - "Nasdaq vadeli işlemleri yüzde 2 yükseldi."

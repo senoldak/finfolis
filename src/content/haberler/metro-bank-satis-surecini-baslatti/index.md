@@ -1,5 +1,5 @@
 ---
-title: "Metro Bank satış sürecini başlattı"
+title: "Metro Bank Satış Sürecini Başlattı"
 description: "İngiltere merkezli Metro Bank, büyüme stratejileri kapsamında kendisini satışa çıkarma kararı aldı. FTSE 250 endeksinde yer alan banka, stratejik inceleme sürecini başlattı."
 date: 2026-11-12T12:43:49.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1 milyar sterlinin üzeri"
   - etiket: "Hisse artışı (erken işlemler)"
     deger: "yüzde 3,58"
-grafik: {"baslik":"Yıllara göre kâr ve zarar durumu","simge":"lira","birimEtiket":"Milyon Sterlin","birim":20,"satirlar":[{"etiket":"2024 Zarar","metin":"212,1","deger":212.1},{"etiket":"2025 Kâr","metin":"87,2","deger":87.2}]}
+grafik: {"baslik":"Yıllara Göre Kâr ve Zarar Durumu","simge":"lira","birimEtiket":"Milyon Sterlin","birim":20,"satirlar":[{"etiket":"2024 Zarar","metin":"212,1","deger":212.1},{"etiket":"2025 Kâr","metin":"87,2","deger":87.2}]}
 why_matters: "Bankanın satış süreci, İngiltere finans sektöründe son dönemde yaşanan şirket devralmaları serisinin bir parçası olarak dikkat çekiyor ve bankanın 2023'teki kurtarma sürecinden sonraki toparlanma çabalarını somutlaştırıyor."
 key_points:
   - "Metro Bank, büyüme stratejisi kapsamında satış sürecini başlattı."

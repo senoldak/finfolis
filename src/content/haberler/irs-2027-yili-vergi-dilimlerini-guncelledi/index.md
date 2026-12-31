@@ -1,5 +1,5 @@
 ---
-title: "IRS 2027 yılı vergi dilimlerini güncelledi"
+title: "IRS 2027 Yılı Vergi Dilimlerini Güncelledi"
 description: "ABD Gelir İdaresi (IRS), enflasyon düzeltmeleri kapsamında 2027 yılı federal gelir vergisi dilimlerini ve standart indirim tutarlarını yükseltti. Düzenlemeyle vergi mükellefleri için gelir eşikleri ve muafiyet sınırları yeniden belirlendi."
 date: 2026-11-06T01:21:08.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "15,48 milyon dolar"
   - etiket: "En yüksek vergi oranı"
     deger: "yüzde 37"
-tablo: {"baslik":"2026 ve 2027 standart indirim tutarları","sutunlar":["Beyanname Türü","2026 Tutarı","2027 Tutarı"],"satirlar":[["Evli (Ortak)","32.200 dolar","33.200 dolar"],["Tek","16.100 dolar","16.600 dolar"]]}
+tablo: {"baslik":"2026 ve 2027 Standart İndirim Tutarları","sutunlar":["Beyanname Türü","2026 Tutarı","2027 Tutarı"],"satirlar":[["Evli (Ortak)","32.200 dolar","33.200 dolar"],["Tek","16.100 dolar","16.600 dolar"]]}
 why_matters: "ABD'deki vergi dilimlerinin enflasyona göre güncellenmesi, yaşam maliyetlerindeki artışın vergi mükellefleri üzerindeki etkisini dengelemeyi amaçlamaktadır. Bu düzenleme, yatırımcıların sermaye kazancı planlarını ve bireylerin yıllık vergi yükümlülüklerini doğrudan etkilemektedir."
 key_points:
   - "Evli çiftler için standart indirim tutarı 33.200 dolara yükseldi."

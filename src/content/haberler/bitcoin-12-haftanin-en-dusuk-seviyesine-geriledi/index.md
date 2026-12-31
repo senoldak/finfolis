@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 12 haftanın en düşük seviyesine geriledi"
+title: "Bitcoin 12 Haftanın En Düşük Seviyesine Geriledi"
 description: "Bitcoin, ABD Merkez Bankası'nın faiz artırımına gidebileceği beklentileriyle 12 haftanın en düşük seviyesi olan 68.500 dolar civarına geriledi. Bu düşüşle birlikte kripto para birimi, yaz sonundaki kazanımlarının büyük kısmını kaybetti."
 date: 2026-11-13T17:22:54.000Z
 category: "kripto"

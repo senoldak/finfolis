@@ -1,5 +1,5 @@
 ---
-title: "Wall Street Fed'in geçmiş verilere dayalı faiz politikasından endişeli"
+title: "Wall Street Fed'in Geçmiş Verilere Dayalı Faiz Politikasından Endişeli"
 description: "Wall Street, ABD Merkez Bankası'nın (Fed) eski verilere dayanarak faiz artırmasının ekonomiyi olumsuz etkileyebileceği uyarısında bulunuyor. Fed'in önümüzdeki hafta yapacağı toplantıda faiz oranlarını tekrar yükseltmesi bekleniyor."
 date: 2026-12-06T22:55:13.000Z
 category: "ekonomi"

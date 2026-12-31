@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ heyecanı zayıflarken fon yöneticileri teknoloji yatırımlarını 2006 yılından bu yana en hızlı şekilde azalttı"
+title: "Yapay Zekâ Heyecanı Zayıflarken Fon Yöneticileri Teknoloji Yatırımlarını 2006 Yılından Bu Yana En Hızlı Şekilde Azalttı"
 description: "Küresel fon yöneticilerinin teknoloji hisselerindeki ağırlığı ekim ayındaki yüzde 37 seviyesinden kasım ayında yüzde 12 seviyesine geriledi. Bank of America anketine göre yapay zekâ harcamalarının boyutuna yönelik endişeler artıyor."
 date: 2026-11-17T15:00:07.000Z
 category: "piyasalar"

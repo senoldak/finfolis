@@ -1,5 +1,5 @@
 ---
-title: "Amerikan çip hisseleri 2008 yılından bu yana en uzun düşüş serisini yaşayarak yüzde 16 değer kaybetti"
+title: "Amerikan Çip Hisseleri 2008 Yılından Bu Yana En Uzun Düşüş Serisini Yaşayarak Yüzde 16 Değer Kaybetti"
 description: "Philadelphia Yarı İletken Endeksi sekiz seans üst üste düşerek 2008 Ekim ayından bu yana en uzun kayıp serisini kaydetti. Yapay zeka harcamaları, borç ve enflasyon endişeleri piyasaları etkiledi."
 date: 2026-10-18T04:54:12.000Z
 category: "borsa"

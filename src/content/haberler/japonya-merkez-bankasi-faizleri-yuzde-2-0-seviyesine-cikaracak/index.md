@@ -1,5 +1,5 @@
 ---
-title: "Japonya Merkez Bankası faizleri yüzde 2,0 seviyesine çıkaracak"
+title: "Japonya Merkez Bankası Faizleri Yüzde 2,0 Seviyesine Çıkaracak"
 description: "Eski merkez bankası kurulu üyesi Makoto Sakurai, faiz artışlarının ardından bankanın duraklamaya geçeceğini belirtti. Açıklamada, enflasyonun hedefi aşacağı ve oranların gelecek yıl temmuz civarında yüzde 2,0 düzeyine ulaşacağı ifade edildi."
 date: 2026-12-21T07:13:04.000Z
 category: "ekonomi"

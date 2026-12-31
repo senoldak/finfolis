@@ -1,5 +1,5 @@
 ---
-title: "AJ Bell rekor finansal sonuçlar açıkladı"
+title: "AJ Bell Rekor Finansal Sonuçlar Açıkladı"
 description: "Yatırım platformu AJ Bell, ABD hisselerine yönelik ilginin ve yeni müşteri sayısındaki artışın etkisiyle gelirlerini yüzde 20 artırarak 382,1 milyon sterline çıkardı. Şirket, 2026 mali yılında vergi öncesi kârını yüzde 18 yükseltti."
 date: 2026-12-03T08:08:48.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "796.000"
   - etiket: "İşlem ücretleri"
     deger: "69,3 milyon sterlin"
-tablo: {"baslik":"AJ Bell finansal göstergeler","sutunlar":["Gösterge","2026 Sonuçları","Değişim (Yüzde)"],"satirlar":[["Gelir","382,1 milyon sterlin","%20"],["Vergi öncesi kâr","164,6 milyon sterlin","%18"],["İşlem ücretleri","69,3 milyon sterlin","%31"],["Toplam müşteri","796.000","%24"]]}
+tablo: {"baslik":"AJ Bell Finansal Göstergeler","sutunlar":["Gösterge","2026 Sonuçları","Değişim (Yüzde)"],"satirlar":[["Gelir","382,1 milyon sterlin","%20"],["Vergi öncesi kâr","164,6 milyon sterlin","%18"],["İşlem ücretleri","69,3 milyon sterlin","%31"],["Toplam müşteri","796.000","%24"]]}
 why_matters: "Şirketin büyüme stratejisi ve artan müşteri sayısı, bireysel yatırımcıların küresel piyasalara erişim eğilimini ve dijital yatırım platformlarına olan talebi yansıtması açısından önem taşıyor."
 key_points:
   - "Gelirler yüzde 20 artışla 382,1 milyon sterline yükseldi"

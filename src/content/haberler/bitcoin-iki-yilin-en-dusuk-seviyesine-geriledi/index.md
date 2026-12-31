@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin iki yılın en düşük seviyesine geriledi"
+title: "Bitcoin İki Yılın En Düşük Seviyesine Geriledi"
 description: "Dünyanın en büyük kripto para birimi, perşembe günü yaklaşık yüzde 14 değer kaybederek Ağustos 2024'ten bu yana en düşük fiyatını gördü."
 date: 2026-12-03T16:58:47.000Z
 category: "kripto"

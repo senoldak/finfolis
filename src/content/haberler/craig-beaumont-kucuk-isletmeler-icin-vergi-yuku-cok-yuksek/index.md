@@ -1,5 +1,5 @@
 ---
-title: "Craig Beaumont: Küçük işletmeler için vergi yükü çok yüksek"
+title: "Craig Beaumont: Küçük İşletmeler İçin Vergi Yükü Çok Yüksek"
 description: "Küçük İşletmeler Federasyonu üst yöneticisi Craig Beaumont, hükümetin vergi yükünün yüksek olduğu konusunda kendileriyle aynı fikirde olduğunu belirtti. Beaumont, yaklaşan bütçe öncesinde vergi indirimleri ve düzenlemeler yapılmasını talep etti."
 date: 2026-10-25T07:00:49.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de enflasyon baskısı üç yılın zirvesinde"
+title: "İngiltere'de Enflasyon Baskısı Üç Yılın Zirvesinde"
 description: "İngiliz işletmeleri, artan enerji ve hammadde maliyetleri nedeniyle son üç yılın en yüksek enflasyon baskısıyla karşı karşıya kaldı. BDO'nun enflasyon endeksi eylülde 103,65 seviyesine yükseldi."
 date: 2026-10-12T07:52:16.000Z
 category: "ekonomi"

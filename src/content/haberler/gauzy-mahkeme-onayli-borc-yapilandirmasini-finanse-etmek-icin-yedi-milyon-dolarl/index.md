@@ -1,5 +1,5 @@
 ---
-title: "Gauzy mahkeme onaylı borç yapılandırmasını finanse etmek için yedi milyon dolarlık özel ihraç duyurdu"
+title: "Gauzy Mahkeme Onaylı Borç Yapılandırmasını Finanse Etmek İçin Yedi Milyon Dolarlık Özel İhraç Duyurdu"
 description: "Gauzy, mahkeme onaylı borç yapılandırmasını finanse etmek amacıyla yönetim ekibinin öncülük ettiği yedi milyon dolarlık bir hisse ihracı gerçekleştirdiğini açıkladı. Şirket, bu adımla birlikte geçmiş borç yükümlülüklerini çözüme kavuşturduğunu bildirdi."
 date: 2026-10-16T20:00:00.000Z
 category: "piyasalar"

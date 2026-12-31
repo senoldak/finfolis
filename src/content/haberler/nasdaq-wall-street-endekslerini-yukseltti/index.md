@@ -1,5 +1,5 @@
 ---
-title: "Nasdaq Wall Street endekslerini yükseltti"
+title: "Nasdaq Wall Street Endekslerini Yükseltti"
 description: "SpaceX ve Super Micro şirketlerinin çeyreklik sonuçları yapay zeka odaklı hisselere olan yatırımcı iştahını artırdı. Nasdaq, 21 Ekim 2026 tarihinde günü yükselişle kapattı."
 date: 2026-10-21T21:33:53.000Z
 category: "ekonomi"

@@ -17,10 +17,10 @@ export async function getStaticPaths() {
 const { h, onceki, sonraki } = Astro.props;
 const aralik = (x: { ilk: string; son: string }) =>
   x.ilk === x.son ? gunBasligi(x.ilk) : `${gunBasligi(x.ilk).replace(/ \d{4}$/, '')} – ${gunBasligi(x.son)}`;
-const baslik = `${h.no}. hafta`;
+const baslik = `${h.no}. Hafta`;
 ---
 
-<Base title={`${baslik} haberleri (${aralik(h)})`} description={`${aralik(h)} arasında yayımlanan ${h.sayi} haber.`} noindex>
+<Base title={`${baslik} Haberleri (${aralik(h)})`} description={`${aralik(h)} arasında yayımlanan ${h.sayi} haber.`} noindex>
   <div class="container">
     <article class="makale">
       <Breadcrumb yol={[{ ad: 'Anasayfa', href: '/' }, { ad: 'Arşiv', href: '/arsiv/' }, { ad: baslik }]} />

@@ -1,5 +1,5 @@
 ---
-title: "Elon Musk'ın borç uyarıları ve JPMorgan'ın Bitcoin tahmini"
+title: "Elon Musk'ın Borç Uyarıları ve JPMorgan'ın Bitcoin Tahmini"
 description: "Elon Musk ABD ekonomisinin geleceği hakkında endişelerini dile getirirken, JPMorgan Asset Management ilk kez Bitcoin için yıllık yüzde 10 getiri öngörüsünde bulundu. Musk'ın şirketleri Tesla ve SpaceX toplamda 30.221 Bitcoin tutuyor."
 date: 2026-11-07T12:37:53.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "11.509"
   - etiket: "SpaceX Bitcoin varlığı"
     deger: "18.712"
-grafik: {"baslik":"Tesla ve SpaceX Bitcoin varlıkları","simge":"lira","birimEtiket":"adet","birim":2000,"satirlar":[{"etiket":"Tesla","metin":"11.509","deger":11509},{"etiket":"SpaceX","metin":"18.712","deger":18712},{"etiket":"Toplam","metin":"30.221","deger":30221}]}
+grafik: {"baslik":"Tesla ve SpaceX Bitcoin Varlıkları","simge":"lira","birimEtiket":"adet","birim":2000,"satirlar":[{"etiket":"Tesla","metin":"11.509","deger":11509},{"etiket":"SpaceX","metin":"18.712","deger":18712},{"etiket":"Toplam","metin":"30.221","deger":30221}]}
 why_matters: "JPMorgan'ın Bitcoin'i uzun vadeli varlık varsayımlarına dahil etmesi, kripto paraların kurumsal portföylerde bir varlık sınıfı olarak kabul görmeye başladığını gösteriyor."
 key_points:
   - "ABD ulusal borcu 2026 yılı sonlarında 40 trilyon doları aştı."

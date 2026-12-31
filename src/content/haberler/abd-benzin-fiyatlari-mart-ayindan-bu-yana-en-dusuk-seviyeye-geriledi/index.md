@@ -1,5 +1,5 @@
 ---
-title: "ABD'de benzin fiyatları Mart ayından bu yana en düşük seviyeye geriledi"
+title: "ABD'de Benzin Fiyatları Mart Ayından Bu Yana En Düşük Seviyeye Geriledi"
 description: "Ülke genelinde ortalama benzin fiyatı 15 Aralık 2026 itibarıyla 3,40 dolar seviyesine indi. Bu rakam, 6 Mart'tan bu yana görülen en düşük seviye olarak kaydedildi."
 date: 2026-12-15T16:42:27.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "5,22 dolar"
   - etiket: "Petrol fiyat düşüşü"
     deger: "yüzde 25"
-tablo: {"baslik":"Yakıt fiyatları karşılaştırması","sutunlar":["Yakıt Türü","Fiyat (Dolar)"],"satirlar":[["Benzin","3,40"],["Dizel","5,22"]]}
+tablo: {"baslik":"Yakıt Fiyatları Karşılaştırması","sutunlar":["Yakıt Türü","Fiyat (Dolar)"],"satirlar":[["Benzin","3,40"],["Dizel","5,22"]]}
 why_matters: "Enerji fiyatlarındaki değişimler, ulaşım ve tarım gibi temel sektörlerin maliyetlerini doğrudan etkileyerek genel ekonomi üzerinde baskı oluşturmaya devam ediyor."
 cover: kapak.png
 coverAlt: "ABD · ABD'de benzin fiyatları Mart ayından bu yana en düşük seviyeye geriledi"

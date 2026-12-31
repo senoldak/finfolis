@@ -1,5 +1,5 @@
 ---
-title: "Dow Jones endeksi 2026 yılındaki tüm kazanımlarını kaybetti"
+title: "Dow Jones Endeksi 2026 Yılındaki Tüm Kazanımlarını Kaybetti"
 description: "Dow Jones Industrial Average, 15 Aralık 2026'da 786,04 puan düşüşle 47.713,51 seviyesine geriledi. Bu kayıpla birlikte endeks, 2026 yılındaki tüm kazançlarını silerek yılı negatif bölgeye taşıdı."
 date: 2026-12-16T02:41:46.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 3,56"
   - etiket: "S&P 500 düşüşü"
     deger: "yüzde 1,3"
-tablo: {"baslik":"ABD borsalarında günlük değişimler","sutunlar":["Endeks","Değişim Oranı"],"satirlar":[["Dow Jones","yüzde 1,62"],["S&P 500","yüzde 1,3"],["Nasdaq","yüzde 0,9"]]}
+tablo: {"baslik":"ABD Borsalarında Günlük Değişimler","sutunlar":["Endeks","Değişim Oranı"],"satirlar":[["Dow Jones","yüzde 1,62"],["S&P 500","yüzde 1,3"],["Nasdaq","yüzde 0,9"]]}
 why_matters: "ABD borsalarındaki bu genel düşüş, yatırımcıların enflasyonun kalıcılığına ve teknoloji sektöründeki finansman modellerine yönelik artan endişelerini yansıtıyor."
 cover: kapak.png
 coverAlt: "Dow Jones son altı ay günlük kapanış grafiği: altı ayda −%8,2, son kapanış 47.713,51"

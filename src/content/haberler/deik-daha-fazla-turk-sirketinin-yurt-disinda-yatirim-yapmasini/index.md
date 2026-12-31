@@ -1,5 +1,5 @@
 ---
-title: "DEİK daha fazla Türk şirketinin yurt dışında yatırım yapmasını hedefliyor"
+title: "DEİK Daha Fazla Türk Şirketinin Yurt Dışında Yatırım Yapmasını Hedefliyor"
 description: "Dış Ekonomik İlişkiler Kurulu, 2027 yılında şirketlerin küresel değer zincirlerine katılımını artırmayı amaçlıyor. Kurul Başkanı Nail Olpak, 2027 yılına ilişkin temkinli bir iyimserlik içinde olduklarını belirtti."
 date: 2026-12-14T16:56:29.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Federal Reserve yetkilileri aralık ayı faiz artışı konusunda farklı mesajlar veriyor"
+title: "Federal Reserve Yetkilileri Aralık Ayı Faiz Artışı Konusunda Farklı Mesajlar Veriyor"
 description: "Federal Reserve yetkilileri aralık ayında faiz artırmaya hazırlanırken artışın büyüklüğü konusunda farklı sinyaller veriyor. CME FedWatch aracına göre yatırımcılar aralık ayında çeyrek puanlık bir artış ihtimalini yüzde 98 olarak fiyatlıyor."
 date: 2026-11-23T01:04:59.000Z
 category: "piyasalar"

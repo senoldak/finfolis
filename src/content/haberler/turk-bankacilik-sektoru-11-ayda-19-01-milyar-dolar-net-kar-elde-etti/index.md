@@ -1,5 +1,5 @@
 ---
-title: "Türk bankacılık sektörü 11 ayda 19,01 milyar dolar net kâr elde etti"
+title: "Türk Bankacılık Sektörü 11 Ayda 19,01 Milyar Dolar Net Kâr Elde Etti"
 description: "Bankacılık Düzenleme ve Denetleme Kurumu verilerine göre sektör, 2026 yılının ilk 11 ayında 962,96 milyar lira net kâr açıkladı. Bu dönemde bankaların toplam varlıkları da yıl sonuna kıyasla artış gösterdi."
 date: 2026-12-30T06:44:18.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Türkiye ve AB arasında yetkilendirilmiş yükümlülerin karşılıklı tanınması yürürlüğe girecek."
-tablo: {"baslik":"Bankacılık sektörü temel göstergeleri","sutunlar":["Gösterge","Değer (Milyar Dolar)"],"satirlar":[["Krediler","586,87"],["Mevduatlar","650,58"],["Menkul değerler","162,52"],["Özkaynaklar","98,88"]]}
+tablo: {"baslik":"Bankacılık Sektörü Temel Göstergeleri","sutunlar":["Gösterge","Değer (Milyar Dolar)"],"satirlar":[["Krediler","586,87"],["Mevduatlar","650,58"],["Menkul değerler","162,52"],["Özkaynaklar","98,88"]]}
 why_matters: "Bankacılık sektörünün kâr, varlık, kredi ve mevduat verileri; ekonomik faaliyetlerin ve finansal istikrarın izlenmesi açısından önem taşır."
 key_points:
   - "Türk bankacılık sektörü Ocak-Kasım 2026 döneminde 962,96 milyar lira net kâr elde etti."

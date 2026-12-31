@@ -1,5 +1,5 @@
 ---
-title: "Bank of England faizi yüzde 4 seviyesinde sabit tuttu"
+title: "Bank of England Faizi Yüzde 4 Seviyesinde Sabit Tuttu"
 description: "Banka, gelecek yılın enflasyon tahminini yüzde 4 seviyesine düşürürken şubat ayında olası bir faiz artışına işaret etti. Karar, piyasa beklentilerinin aksine alındı."
 date: 2026-12-18T02:00:22.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Amerikan yönetimi Çin'de ticaret yapan şirketleri uyardı"
+title: "Amerikan Yönetimi Çin'de Ticaret Yapan Şirketleri Uyardı"
 description: "ABD yönetimi, Çin'in yeni kurallarının işletmeler için artan riskler taşıdığını açıkladı. Uyarı, 30 Kasım 2026 tarihinde yayımlanan ortak bir bildiriyle duyuruldu."
 date: 2026-12-01T01:55:03.000Z
 category: "piyasalar"

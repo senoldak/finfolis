@@ -1,5 +1,5 @@
 ---
-title: "Halogen Capital Malezya'nın ilk spot bitcoin borsa yatırım fonunu listeliyor"
+title: "Halogen Capital Malezya'nın İlk Spot Bitcoin Borsa Yatırım Fonunu Listeliyor"
 description: "Halogen Shariah Bitcoin ETF, Müslüman çoğunluklu ülkede bireysel yatırımcılara İslami kurallara uygun olarak işlem yapma imkânı tanıyacak. Fon ringgit ve ABD doları cinsinden işlem görecek."
 date: 2026-11-30T17:45:00.000Z
 category: "kripto"

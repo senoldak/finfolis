@@ -1,5 +1,5 @@
 ---
-title: "Asya borsaları ABD'deki düşüşün ardından geriledi"
+title: "Asya Borsaları ABD'deki Düşüşün Ardından Geriledi"
 description: "Asya piyasaları, ABD çip üreticilerindeki kayıpların derinleşmesiyle güne düşüşle başladı. Küresel gösterge Brent petrol ise barış sinyalleriyle geriledi."
 date: 2026-11-03T01:00:28.000Z
 category: "ekonomi"

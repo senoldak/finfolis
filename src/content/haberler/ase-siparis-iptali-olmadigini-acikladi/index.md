@@ -1,5 +1,5 @@
 ---
-title: "ASE sipariş iptali olmadığını açıkladı"
+title: "ASE Sipariş İptali Olmadığını Açıkladı"
 description: "Nvidia'nın sevkiyat durdurma kararına rağmen çip paketleme ve test şirketleri siparişlerinde bir değişiklik olmadığını bildirdi. ASE, 2026 yılı LEAP gelir hedefini 4 milyar doların üzerine çıkardı."
 date: 2026-11-26T23:19:21.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Arap Emirlikleri ekonomisi 2027 yılında yüzde 9,4 büyüyecek"
+title: "Birleşik Arap Emirlikleri Ekonomisi 2027 Yılında Yüzde 9,4 Büyüyecek"
 description: "Ülke, petrol üretimindeki artışla 2026'da yüzde 1,3 olan büyüme beklentisini aşmayı hedefliyor. Veriler, Birleşik Arap Emirlikleri Merkez Bankası tarafından açıklandı."
 date: 2026-12-29T15:30:00.000Z
 category: "piyasalar"

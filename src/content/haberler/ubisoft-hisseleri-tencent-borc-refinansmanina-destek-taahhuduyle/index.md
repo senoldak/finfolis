@@ -1,5 +1,5 @@
 ---
-title: "Ubisoft hisseleri Tencent'in borç refinansmanına destek taahhüdüyle yükseldi"
+title: "Ubisoft Hisseleri Tencent'in Borç Refinansmanına Destek Taahhüdüyle Yükseldi"
 description: "Fransız video oyunu şirketi Ubisoft, Tencent ile 448 milyon euro değerinde bağlayıcı bir anlaşma imzaladı. Şirket hisseleri erken işlemlerde yüzde 16,52 artış gösterdi."
 date: 2026-12-10T11:09:20.000Z
 category: "piyasalar"

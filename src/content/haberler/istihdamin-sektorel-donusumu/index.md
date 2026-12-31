@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "Tarımın istihdamdaki payı 2005–2025'te %25,5'ten %14,0'a indi"
 coverSitede: false
 uretim: yazi-isleri
-title: "Tarımın istihdamdaki payı 2005–2025'te %25,5'ten %14,0'a indi"
+title: "Tarımın İstihdamdaki Payı 2005–2025'te %25,5'ten %14,0'a İndi"
 description: "Aynı dönemde hizmetlerin payı %47,4'ten %59,0'a çıktı. Tarımdaki çalışan sayısı ise yalnız %7,8 azaldı; paydaki düşüşü asıl belirleyen toplam istihdamın büyümesiydi."
 category: ekonomi
 why_matters: "İnsanların hangi işlerde çalıştığı, gelirin nereden kazanıldığını ve işgücü piyasasındaki dalgalanmaların hangi kesimleri daha çok etkileyeceğini belirler."
@@ -25,7 +25,7 @@ Rakamlar ilk bakışta tarladan kente, tarımdan hizmetlere büyük bir göçü 
 ![Pay grafiği: Çalışanların yaklaşık beşte üçü hizmetlerde: 2025 yılında: Hizmetler: %59,0, Sanayi: %20,2, Tarım: %14,0, İnşaat: %6,8.](./graf-1.svg)
 *İstihdamın sektörlere dağılımı, on beş ve daha yukarı yaş, yüzde. Kaynak: TÜİK.*
 
-## İlk ipucu: payda büyüdü
+## İlk İpucu: Payda Büyüdü
 
 Toplam istihdam 2005 yılında 19,36 milyon kişiydi. 2025 yılında 32,57 milyon kişiye ulaştı. Yirmi yılda 13,21 milyon kişilik bir artış, oransal olarak %68,2. Böyle bir büyümede bir sektörün payının korunması için o sektörün de aynı hızda büyümesi gerekir.
 
@@ -35,7 +35,7 @@ Tarım bunu yapmadı. Tarımda çalışan sayısı 2005 yılında 4,95 milyon ki
 
 Tarımdaki kişi sayısı bu yirmi yılda düz bir çizgide de hareket etmedi. Sayı 2007 yılında 4,41 milyon kişiye indi, 2017 yılında 5,4 milyon kişiyle dönemin en yüksek düzeyine çıktı, sonra yeniden azaldı. Son yılda, 2024–2025 arasında, tarım istihdamı %5,5 azaldı.
 
-## Artışı kim üstlendi
+## Artışı Kim Üstlendi
 
 İstihdamdaki 13,21 milyon kişilik artışın nereden geldiğine baktığımızda ağırlık tek bir sektörde toplanıyor. Hizmetlerde çalışanların sayısı 9,18 milyondan 19,2 milyona çıktı; artış 10,03 milyon kişi, oransal olarak %109,3. Toplam artışın %75,9'u hizmetlerden geldi.
 
@@ -46,7 +46,7 @@ Sanayi 2,44 milyon kişi ekledi, toplam artışın %18,5'i. İnşaat 1,13 milyon
 
 Sanayinin durumu ilginç. Sanayide çalışan sayısı 4,14 milyondan 6,58 milyona çıktı, %58,9 artış. Bu güçlü bir büyüme, ama toplam istihdamın büyümesinden yavaş. Sonuçta sanayinin payı %21,4'ten %20,2'ye indi; 1,2 puanlık bir düşüş. Yani sanayi de mutlak olarak büyürken pay kaybedenler arasında. İnşaatta ise tersi oldu: çalışan sayısı %102,9 arttı, payı %5,7'den %6,8'e çıktı.
 
-## Payların yirmi yıllık yolu
+## Payların Yirmi Yıllık Yolu
 
 Dört sektörün 2005 yılı ve 2025 yılı paylarını yan yana koyduğumuzda tek kazanan büyük sektör hizmetler. Hizmetlerin payı 11,6 puan, inşaatın payı 1,1 puan arttı. Tarımın payı 11,5 puan azaldı, sanayinin payı da 1,2 puan azaldı.
 
@@ -66,7 +66,7 @@ Hizmetlerin payındaki yükseliş de düz değildi. Hizmetlerin payı 2008 yıl�
 
 Bu ara dönem dalgalanmaları, yirmi yıllık karşılaştırmanın uç yıllarına ne kadar duyarlı olduğunu da gösteriyor. 2021 yılını bitiş noktası alsaydık sanayinin payı 2005 yılına göre neredeyse aynı görünürdü; 2025 yılını aldığımızda 1,2 puanlık bir düşüş görüyoruz. Uzun dönemli yön için iki ucun yanında ara yılları da izlemek bu yüzden gerekiyor.
 
-## Kadın ve erkek istihdamında ayrı hikâyeler
+## Kadın ve Erkek İstihdamında Ayrı Hikâyeler
 
 Toplam rakamlar iki farklı değişimi bir arada gösteriyor. Kadınların istihdamı 2005 yılında 4,77 milyon kişiydi, 2025 yılında 10,76 milyon kişi. Artış %125,5. Erkeklerin istihdamı aynı dönemde %49,5 arttı. Sonuçta kadınların toplam istihdamdaki payı %24,7'den %33,1'e çıktı.
 
@@ -79,7 +79,7 @@ Erkeklerde tablo farklı bir mekanizmayla oluştu. Tarımda çalışan erkek say
 
 Aradaki fark, toplam tablodaki kaymanın önemli bir kısmının kadın istihdamının yapısındaki değişimden kaynaklandığını gösteriyor. Tarımda çalışan kadın sayısı 2,23 milyondan 1,87 milyona, yani %16,0 azaldı. Hizmetlerde çalışan kadın sayısı ise 1,73 milyondan 7,11 milyona çıktı.
 
-## İş değiştirme mi, yeni işler mi?
+## İş Değiştirme mi, Yeni İşler mi?
 
 Tarımın payındaki düşüş çoğu zaman insanların tarımı bırakıp başka işlere geçtiği biçiminde anlatılır. Veri bu anlatıyı tümüyle desteklemiyor. Tarımda çalışan sayısı yirmi yılda 385 bin kişi azaldı; bu, toplam istihdamdaki 13,21 milyonluk artışın yanında küçük bir hareket. Payın düşüşünün büyük kısmı, tarıma ek olarak öteki sektörlerde açılan işlerden geliyor.
 
@@ -87,7 +87,7 @@ Tarımın payındaki düşüş çoğu zaman insanların tarımı bırakıp başk
 
 Bir başka karşı okuma da sanayi için geçerli. Sanayinin payının düşmesi bir küçülme olarak okunabilir; oysa sanayide çalışan sayısı %58,9 arttı. Pay, bir sektörün kendi büyümesini değil, ötekilere göre hızını ölçer.
 
-## Serinin kırılma noktaları ve ölçüm sınırları
+## Serinin Kırılma Noktaları ve Ölçüm Sınırları
 
 Yirmi yıllık bir karşılaştırma, ölçümün yirmi yıl boyunca aynı kaldığını varsayar. TÜİK'in işgücü istatistiklerinde bu dönemde iki önemli düzenleme yapıldı ve ikisi de karşılaştırmayı etkiliyor.
 
@@ -103,7 +103,7 @@ Yeniden hesaplanmış seride düzenleme yıllarının sınırında belirgin bir 
 
 Son olarak araştırma bir örneklem araştırmasıdır. Rakamlar tahmindir ve her tahminin bir örneklem hatası vardır. Yıldan yıla küçük değişimleri, özellikle bir puanın altındaki pay hareketlerini, bu nedenle temkinle okumak gerekiyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Bütün rakamları TÜİK'in 2025 yılı İşgücü İstatistikleri bülteni ekindeki sektörlere göre istihdam tablosundan aldık (on beş ve daha yukarı yaş, yıllık). Sektör payları TÜİK'in tablodaki kendi oranlarıdır. Kişi sayısındaki değişimleri ve artışa katkıları kendimiz hesapladık: bir sektörün katkısı, o sektördeki kişi sayısı değişiminin toplam istihdam değişimine bölümüdür. Tarım 2005 yılı düzeyinde kalsaydı hesabı, 2005 yılı tarım istihdamının 2025 yılı toplam istihdamına bölünmesiyle bulunur. 2020 yılı için eski tanımlı rakamları TÜİK'in o yıla ait bülteninden aldık.
 

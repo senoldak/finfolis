@@ -1,5 +1,5 @@
 ---
-title: "Enerji politikalarında ters Nixon stratejisi izleniyor"
+title: "Enerji Politikalarında Ters Nixon Stratejisi İzleniyor"
 description: "Amerika Birleşik Devletleri Başkanı Donald Trump'ın enerji arzını kontrol etme ve Çin'in enerjiye erişimini kısıtlama stratejisi izlediği belirtiliyor. Hazine Bakanlığı, 10 Ekim 2026 tarihinde Rus dizelinin küresel piyasada satışına izin veren altı aylık bir muafiyet yayımladı."
 date: 2026-10-23T23:00:00.000Z
 category: "piyasalar"

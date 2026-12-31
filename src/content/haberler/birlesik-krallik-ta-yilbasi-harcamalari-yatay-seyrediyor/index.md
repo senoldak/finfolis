@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Krallık'ta yılbaşı harcamaları yatay seyrediyor"
+title: "Birleşik Krallık'ta Yılbaşı Harcamaları Yatay Seyrediyor"
 description: "PwC, Birleşik Krallık'ta yılbaşı dönemi harcamalarının 22,7 milyar sterlin seviyesinde kalacağını öngörüyor. İş gücü piyasasındaki zayıflama ise ikinci ayına girdi."
 date: 2026-12-07T00:45:51.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "18 Aralık 2026"
   olay: "Kasım ayı resmi perakende satış verileri açıklanacak"
-grafik: {"baslik":"Yılbaşı dönemi harcamaları (milyar sterlin)","simge":"lira","birimEtiket":"milyar sterlin","birim":2,"satirlar":[{"etiket":"2024","metin":"23,7","deger":23.7},{"etiket":"2025","metin":"22,6","deger":22.6},{"etiket":"2026 (Tahmin)","metin":"22,7","deger":22.7}]}
+grafik: {"baslik":"Yılbaşı Dönemi Harcamaları (Milyar Sterlin)","simge":"lira","birimEtiket":"milyar sterlin","birim":2,"satirlar":[{"etiket":"2024","metin":"23,7","deger":23.7},{"etiket":"2025","metin":"22,6","deger":22.6},{"etiket":"2026 (Tahmin)","metin":"22,7","deger":22.7}]}
 why_matters: "İş gücü piyasasındaki yavaşlama ve hane halkının harcama eğilimleri, İngiltere Merkez Bankası'nın enflasyonla mücadele politikaları ve ülkenin 2027 yılı ekonomik görünümü açısından kritik öneme sahip."
 key_points:
   - "PwC, 2026 yılı yılbaşı harcamalarını 22,7 milyar sterlin olarak öngörüyor."

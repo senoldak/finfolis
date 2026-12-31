@@ -1,5 +1,5 @@
 ---
-title: "Türkiye, MSCI ile piyasa reformu takvimini görüştü"
+title: "Türkiye, MSCI ile Piyasa Reformu Takvimini Görüştü"
 description: "Hazine ve Maliye Bakanı Mehmet Şimşek, piyasa suistimallerine karşı daha ağır yaptırımlar ve şeffaflık düzenlemelerini içeren planları MSCI yetkililerine sundu. Türkiye, söz konusu düzenleyici değişiklikleri yıl sonuna kadar tamamlamayı hedefliyor."
 date: 2026-12-02T11:35:35.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "%10"
   - etiket: "Gözden geçirme tarihi"
     deger: "Haziran 2027"
-tablo: {"baslik":"Sermaye piyasası düzenlemeleri","sutunlar":["Düzenleme","Detay"],"satirlar":[["Doğrudan pay açıklama eşiği","%3"],["Dolaylı pay açıklama sınırı","%10"]]}
+tablo: {"baslik":"Sermaye Piyasası Düzenlemeleri","sutunlar":["Düzenleme","Detay"],"satirlar":[["Doğrudan pay açıklama eşiği","%3"],["Dolaylı pay açıklama sınırı","%10"]]}
 why_matters: "MSCI'ın Türkiye'ye yönelik kısıtlamaları, endeks ağırlıklarını ve fonların yatırım kararlarını doğrudan etkilediği için piyasa düzenlemelerine yönelik bu adımlar önem taşıyor."
 cover: kapak.png
 coverAlt: "Doğrudan pay açıklama eşiği %3"

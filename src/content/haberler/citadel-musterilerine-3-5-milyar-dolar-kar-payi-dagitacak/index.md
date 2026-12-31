@@ -1,5 +1,5 @@
 ---
-title: "Citadel müşterilerine 3,5 milyar dolar kâr payı dağıtacak"
+title: "Citadel Müşterilerine 3,5 Milyar Dolar Kâr Payı Dağıtacak"
 description: "Ken Griffin tarafından yönetilen Citadel, güçlü getirilerle geçen bir yılın ardından yatırımcılarına 3,5 milyar dolar tutarında kâr iadesi yapmaya hazırlanıyor. Fonun amiral gemisi, 2026 yılının eylül ve ekim aylarını kapsayan dönemde ücretler sonrası yüzde 15,3 getiri sağladı."
 date: 2026-11-25T18:40:06.000Z
 category: "borsa"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "25 Kasım 2026"
   olay: "Risk Magazine tarafından Citadel'e ödül verilmesi"
-tablo: {"baslik":"Fonların eylül-ekim dönemi performans karşılaştırması","sutunlar":["Fon adı","Net getiri oranı"],"satirlar":[["Citadel","yüzde 15,3"],["Millennium","yüzde 5,7"]]}
+tablo: {"baslik":"Fonların Eylül-Ekim Dönemi Performans Karşılaştırması","sutunlar":["Fon adı","Net getiri oranı"],"satirlar":[["Citadel","yüzde 15,3"],["Millennium","yüzde 5,7"]]}
 why_matters: "Dünyanın en büyük serbest yatırım fonlarından birinin yüksek getiriler sonrası sermaye iadesi yapması, kurumsal yatırım yönetimi başarısını ve piyasadaki nakit akışını göstermesi açısından önem taşıyor."
 key_points:
   - "Citadel müşterilerine bu yıl 3,5 milyar dolar kâr iadesi yapmayı planlıyor."

@@ -1,5 +1,5 @@
 ---
-title: "Asya'daki rafinerilerin kârlılığı yüksek navlun maliyetleri nedeniyle eriyor"
+title: "Asya'daki Rafinerilerin Kârlılığı Yüksek Navlun Maliyetleri Nedeniyle Eriyor"
 description: "Yükselen tanker ücretleri Asyalı rafinerilerin kâr marjlarını baskılıyor. Suudi Arabistan'dan Singapur'a ham petrol taşımanın maliyeti varil başına 29 doları aştı."
 date: 2026-12-09T00:00:00.000Z
 category: "piyasalar"

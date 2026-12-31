@@ -1,5 +1,5 @@
 ---
-title: "Otomatik yenilenen aboneliklerde haklar"
+title: "Otomatik Yenilenen Aboneliklerde Haklar"
 description: "Otomatik yenilenen aboneliklerle ilgili tüketici hakları ele alındı. Konu iş dünyası ve ekonomi kapsamında değerlendirildi."
 date: 2026-10-12T17:08:32.000Z
 category: "ekonomi"

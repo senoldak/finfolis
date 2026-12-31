@@ -1,5 +1,5 @@
 ---
-title: "Amerikan Menkul Kıymetler ve Borsa Komisyonu kripto varlıklar için aracı kurum kurallarında değişiklik önerdi"
+title: "Amerikan Menkul Kıymetler ve Borsa Komisyonu Kripto Varlıklar İçin Aracı Kurum Kurallarında Değişiklik Önerdi"
 description: "Öneri, kripto varlık saklama ve sermaye kurallarını hisse senedi ve tahvil gibi menkul kıymetlerinkine daha uyumlu hâle getirmeyi amaçlıyor. Değişiklikler 8 Aralık 2026 tarihinde duyuruldu."
 date: 2026-12-08T16:18:59.000Z
 category: "ekonomi"

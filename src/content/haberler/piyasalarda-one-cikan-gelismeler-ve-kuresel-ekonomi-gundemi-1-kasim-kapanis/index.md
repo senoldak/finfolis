@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda öne çıkan gelişmeler ve küresel ekonomi gündemi · 1 Kasım, kapanış"
+title: "Piyasalarda Öne Çıkan Gelişmeler ve Küresel Ekonomi Gündemi · 1 Kasım, Kapanış"
 description: "Küresel piyasalarda kripto platformlarının güvenlik adımları, değerli metallerdeki değişimler ve şirket ortaklıkları takip ediliyor. Yatırımcılar enerji fiyatları ve faiz beklentilerini değerlendiriyor."
 date: 2026-11-01T20:33:21.000Z
 category: "piyasalar"

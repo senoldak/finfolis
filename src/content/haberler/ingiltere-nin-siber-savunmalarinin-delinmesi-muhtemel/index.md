@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'nin siber savunmalarının delinmesi muhtemel"
+title: "İngiltere'nin Siber Savunmalarının Delinmesi Muhtemel"
 description: "İngiltere'nin yapay zeka bakanı, ülkenin siber savunmalarının bir noktada delinmesinin muhtemel olduğunu belirtti. Bakan Kanishka Narayan, hükümetin bu tehdide karşı gelişmiş yapay zekayı devreye sokmayı planladığını açıkladı."
 date: 2026-10-12T15:03:42.000Z
 category: "ekonomi"

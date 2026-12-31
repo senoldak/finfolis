@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda yapay zekâ endişeleri ve veri takvimleri · 4 Aralık, kapanış"
+title: "Küresel Piyasalarda Yapay Zekâ Endişeleri ve Veri Takvimleri · 4 Aralık, Kapanış"
 description: "Piyasalarda yapay zekâ sektörüne yönelik endişeler ve bilanço takvimleri öne çıkarken döviz ve tüketici güveni verileri takip edildi. Küresel hisse senedi piyasalarında hareketlilik yaşandı."
 date: 2026-12-05T02:02:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Havalimanı saldırıları havacılık sektörünü hedef alıyor"
+title: "Havalimanı Saldırıları Havacılık Sektörünü Hedef Alıyor"
 description: "Suudi Arabistan'daki havalimanına düzenlenen saldırılar havacılık sektörünü jeopolitik çatışmaların merkezine yerleştirdi. Olaylarda en az 13 kişi hayatını kaybetti."
 date: 2026-10-13T18:33:42.000Z
 category: "piyasalar"

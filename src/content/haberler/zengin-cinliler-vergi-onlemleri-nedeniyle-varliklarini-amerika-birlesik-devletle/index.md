@@ -1,5 +1,5 @@
 ---
-title: "Zengin Çinliler vergi önlemleri nedeniyle varlıklarını Amerika Birleşik Devletleri bankalarına taşıyor"
+title: "Zengin Çinliler Vergi Önlemleri Nedeniyle Varlıklarını Amerika Birleşik Devletleri Bankalarına Taşıyor"
 description: "Pekin'in yurt dışındaki varlıklar için vergi uygulamalarını genişletmesinin ardından varlıklı Çinliler ABD bankalarına yöneliyor. Temmuz ayında açıklanan yeni düzenlemeyle birlikte denizaşırı tröstlerden elde edilen gelirler yüzde 20 oranında vergilendirilmeye başlandı."
 date: 2026-10-23T04:55:59.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka bulut hisselerinde düşüş ve opsiyon hareketleri"
+title: "Yapay Zeka Bulut Hisselerinde Düşüş ve Opsiyon Hareketleri"
 description: "Yapay zeka altyapısı sağlayan şirketlerin hisseleri, borç getirilerinin artmasıyla düşüş yaşadı. Yatırımcılar CoreWeave hisselerinde düşüş beklentisiyle yoğun işlem yaptı."
 date: 2026-10-14T17:10:59.000Z
 category: "piyasalar"

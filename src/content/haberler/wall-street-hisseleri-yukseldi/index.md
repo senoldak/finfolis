@@ -1,5 +1,5 @@
 ---
-title: "Wall Street hisseleri yükseldi"
+title: "Wall Street Hisseleri Yükseldi"
 description: "Wall Street borsaları yapay zekâ hisselerinin öncülüğünde 30 Kasım'da yükseliş kaydetti. S&P 500 endeksi yüzde 0,73 arttı."
 date: 2026-11-30T19:33:00.000Z
 category: "piyasalar"

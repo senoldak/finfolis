@@ -1,5 +1,5 @@
 ---
-title: "ABD'nin en büyük şirketlerinde haftanın karnesi · 30 Kasım – 4 Aralık 2026"
+title: "ABD'nin En Büyük Şirketlerinde Haftanın Karnesi · 30 Kasım – 4 Aralık 2026"
 description: "Geçen hafta ABD'nin en büyük şirketlerinden 16 kalemden 9 tanesi yükseldi; en çok AMD (+%6,3) kazandırdı, en çok Microsoft (−%8,7) kaybettirdi."
 date: 2026-12-05T21:41:00.117Z
 category: "borsa"

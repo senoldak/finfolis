@@ -1,5 +1,5 @@
 ---
-title: "Payward, ABD'de ulusal güven bankası kurmak için şartlı onay aldı"
+title: "Payward, ABD'de Ulusal Güven Bankası Kurmak İçin Şartlı Onay Aldı"
 description: "Kripto borsası Kraken'in ana şirketi Payward, ABD Para Birimi Denetleme Ofisi'nden (OCC) ulusal güven bankası kurmak için şartlı onay aldı. Bu adım, şirketin dijital varlıklar için federal düzeyde denetlenen saklama hizmetleri sunma hedefine yönelik ilerleme sağlıyor."
 date: 2026-12-06T14:08:00.000Z
 category: "kripto"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "43 milyar dolar"
   - etiket: "Fonlanmış hesap sayısı"
     deger: "7,1 milyon"
-tablo: {"baslik":"Payward finansal hizmet yapısı","sutunlar":["Kurum","Denetleyici","Tür"],"satirlar":[["Kraken Financial","Fed","Özel Amaçlı Mevduat"],["Payward National Trust","OCC","Ulusal Güven Bankası"]]}
+tablo: {"baslik":"Payward Finansal Hizmet Yapısı","sutunlar":["Kurum","Denetleyici","Tür"],"satirlar":[["Kraken Financial","Fed","Özel Amaçlı Mevduat"],["Payward National Trust","OCC","Ulusal Güven Bankası"]]}
 why_matters: "Bu gelişme, kripto varlık platformlarının federal düzeyde denetlenen bankacılık yapılarına entegre olma ve kurumsal müşterilere daha geniş hizmet sunma kapasitelerini artırma eğilimini yansıtıyor."
 key_points:
   - "Payward, Payward National Trust Company için şartlı onay aldı."

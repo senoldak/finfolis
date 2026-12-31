@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı yatırımcıları hedef alan kripto dolandırıcılığı"
+title: "Amerikalı Yatırımcıları Hedef Alan Kripto Dolandırıcılığı"
 description: "İki kripto firması, yatırımcıları kandırmak için Amerika Birleşik Devletleri Menkul Kıymetler ve Borsa Komisyonunun dosyalama sistemini kullandı. Olayda 130 milyon doların üzerinde fon toplandı."
 date: 2026-11-01T20:00:49.000Z
 category: "kripto"

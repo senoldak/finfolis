@@ -1,5 +1,5 @@
 ---
-title: "Çin mahkemesi veri egemenliğini gerekçe göstererek ABD'li şirketin tazminat talebini reddetti"
+title: "Çin Mahkemesi Veri Egemenliğini Gerekçe Göstererek ABD'li Şirketin Tazminat Talebini Reddetti"
 description: "Şanghay'daki bir mahkeme, veri egemenliği ilkesini temel alarak ABD merkezli bir şirketin kazandığı 70 milyon dolarlık tahkim kararının uygulanmasını engelledi. Bu karar, sınır ötesi teknoloji anlaşmazlıklarında emsal teşkil edebilecek nitelikte bir gelişme olarak değerlendiriliyor."
 date: 2026-12-04T12:00:14.000Z
 category: "ekonomi"
@@ -24,14 +24,14 @@ coverAlt: "Asya · Çin mahkemesi veri egemenliğini gerekçe göstererek ABD'li
 coverSitede: false
 ---
 
-### Hukuki süreçte veri egemenliği vurgusu
+### Hukuki Süreçte Veri Egemenliği Vurgusu
 
 Şanghay 1 Numaralı Orta Dereceli Halk Mahkemesi tarafından verilen ve Yüksek Halk Mahkemesi tarafından da incelenen karar, Şanghay merkezli bir yapay zekâ şirketini koruma altına aldı. Mahkeme, söz konusu yerel şirketin, önde gelen bir ABD'li robotik süreç otomasyonu şirketine ödemesi gereken 70 milyon dolarlık tazminatı, veri egemenliği kurallarını gerekçe göstererek durdurdu. Kamuoyuna yansıyan ilk örnek olan karar, sınır ötesi teknoloji uyuşmazlıkları için emsal teşkil ediyor.
 
-### Anlaşmazlığın geçmişi ve kaynak kod tartışması
+### Anlaşmazlığın Geçmişi ve Kaynak Kod Tartışması
 
 Söz konusu hukuki süreç, 2020 yılına kadar uzanan bir geçmişe dayanıyor. O dönemde Amerika Birleşik Devletleri'nde ticari sırların ihlali iddiasıyla karşı karşıya kalan Çinli girişim, bir uzlaşma metni imzalamıştı. Bu metin kapsamında şirket, temel ürününün kaynak kodlarını inceleme yapması için üçüncü bir tarafa sunmayı kabul etmişti. Ancak mahkemenin Ekim 2026'da verdiği bu son karar, veri egemenliği vurgusuyla bu tür bir uygulamanın önünü kapatmış oldu.
 
-### Uluslararası tahkim ve yerel yasalar
+### Uluslararası Tahkim ve Yerel Yasalar
 
 Bu gelişme, özellikle teknoloji şirketlerinin sınır ötesi faaliyetlerinde veri güvenliği ve egemenliği konularının nasıl bir hukuki engele dönüşebileceğini göstermesi açısından dikkat çekiyor. Çinli mahkemenin aldığı bu karar, uluslararası tahkim süreçlerinin yerel veri yasalarıyla nasıl çatışabileceğine dair somut bir örnek oluşturuyor. Mahkemenin veri egemenliğini gerekçe göstererek yabancı bir tahkim kararının uygulanmasını engellemesi, teknoloji sektöründeki sınır ötesi uyuşmazlıkların çözümünde yerel düzenlemelerin ağırlığını artırıyor.

@@ -1,5 +1,5 @@
 ---
-title: "Wall Street endeksleri yapay zekâ endişeleriyle yüzde 1'den fazla geriledi"
+title: "Wall Street Endeksleri Yapay Zekâ Endişeleriyle Yüzde 1'den Fazla Geriledi"
 description: "ABD borsalarındaki üç ana endeks, teknoloji ve yapay zekâ bağlantılı hisselerdeki satış baskısıyla 14 Aralık 2026 tarihinde yüzde 1'in üzerinde değer kaybetti. Nvidia ve çip üreticileri, piyasadaki düşüşe öncülük eden sektörler arasında yer aldı."
 date: 2026-12-14T22:23:10.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "ABD Ticaret Bakanı Howard Lutnick, Nvidia'nın yapay zeka çiplerinin Çin'e erişimi konusunda senatörlere açıklama yapacak."
-grafik: {"baslik":"14 Aralık 2026 endeks düşüşleri","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"Nasdaq Bileşik","metin":"1,18","deger":1.18},{"etiket":"S&P 500","metin":"1,15","deger":1.15},{"etiket":"Dow Jones","metin":"1,01","deger":1.01}]}
+grafik: {"baslik":"14 Aralık 2026 Endeks Düşüşleri","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"Nasdaq Bileşik","metin":"1,18","deger":1.18},{"etiket":"S&P 500","metin":"1,15","deger":1.15},{"etiket":"Dow Jones","metin":"1,01","deger":1.01}]}
 why_matters: "Yapay zekâ odaklı teknoloji hisselerindeki satış baskısı, piyasanın genel momentumunu ve yatırımcıların sektördeki risk algısını doğrudan etkiliyor."
 key_points:
   - "S&P 500 endeksi 14 Aralık'ta yüzde 1,15 değer kaybetti."

@@ -1,5 +1,5 @@
 ---
-title: "Hanwha Ocean tarihinin en büyük tekil ticari gemi sözleşmesini imzaladı"
+title: "Hanwha Ocean Tarihinin En Büyük Tekil Ticari Gemi Sözleşmesini İmzaladı"
 description: "Şirket, Amerika kıtasındaki bir gemi sahibinden 3,22 trilyon won (2,4 milyar dolar) değerinde 10 adet sıvılaştırılmış doğal gaz (LNG) taşıyıcısı siparişi aldı. Bu gelişme, 10 Aralık 2026 tarihinde duyuruldu."
 date: 2026-12-09T22:00:41.000Z
 category: "piyasalar"

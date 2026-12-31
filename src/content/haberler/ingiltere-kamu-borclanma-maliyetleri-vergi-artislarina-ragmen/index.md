@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de kamu borçlanma maliyetleri vergi artışlarına rağmen yükseliyor"
+title: "İngiltere'de Kamu Borçlanma Maliyetleri Vergi Artışlarına Rağmen Yükseliyor"
 description: "İşçi Partisi hükümetinin 125 milyar sterlinlik vergi artışına rağmen, kamu borçlanma maliyetlerinin önümüzdeki on yılda 80 milyar sterlin artması bekleniyor. Ekonomik ve Sosyal Araştırmalar Ulusal Enstitüsü (NIESR), mevcut harcama planlarının borç yükünü artırabileceği uyarısında bulundu."
 date: 2026-12-11T00:01:00.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2029"
   olay: "İngiltere'nin G7 ülkeleri arasında en düşük borçlanma oranına ulaşma hedefi"
-tablo: {"baslik":"Borç faiz ödemelerinin GSYH'ye oranı tahminleri","sutunlar":["Kurum","Tahmin (Yüzde)"],"satirlar":[["OBR","3,8"],["NIESR","5,4"]]}
-grafik: {"baslik":"Borç faiz ödemelerinin GSYH'ye oranı (10 yıl sonra)","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"OBR tahmini","metin":"4,9","deger":4.9},{"etiket":"NIESR tahmini","metin":"5,4","deger":5.4}]}
+tablo: {"baslik":"Borç Faiz Ödemelerinin GSYH'ye Oranı Tahminleri","sutunlar":["Kurum","Tahmin (Yüzde)"],"satirlar":[["OBR","3,8"],["NIESR","5,4"]]}
+grafik: {"baslik":"Borç Faiz Ödemelerinin GSYH'ye Oranı (10 Yıl Sonra)","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"OBR tahmini","metin":"4,9","deger":4.9},{"etiket":"NIESR tahmini","metin":"5,4","deger":5.4}]}
 why_matters: "Kamu borçlanma maliyetlerinin artması, hükümetin bütçe üzerinde daha az hareket alanına sahip olması ve gelecek nesillerin vergi yükünün artması riskini beraberinde getiriyor."
 key_points:
   - "Kamu borçlanma maliyetlerinin önümüzdeki on yılda 80 milyar sterlin artması bekleniyor."

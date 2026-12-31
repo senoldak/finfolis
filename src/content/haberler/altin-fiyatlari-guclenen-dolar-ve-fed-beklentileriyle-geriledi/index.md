@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları güçlenen dolar ve Fed beklentileriyle geriledi"
+title: "Altın Fiyatları Güçlenen Dolar ve Fed Beklentileriyle Geriledi"
 description: "Ons altın 1 Aralık 2026 tarihinde yüzde 0,7 düşerek 3.602,00 dolara geriledi. Kasım ayında ise yüzde 6,4 aylık düşüş kaydetti."
 date: 2026-12-01T03:41:10.000Z
 category: "piyasalar"

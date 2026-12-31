@@ -1,5 +1,5 @@
 ---
-title: "Poundland kayyuma devredilme eşiğinde"
+title: "Poundland Kayyuma Devredilme Eşiğinde"
 description: "Poundland'in sahibi Gordon Brothers ile potansiyel alıcılar arasındaki görüşmeler sürerken şirket kayyuma devredilmek üzere saatler sayıyor. Sürece yakın kaynaklara göre yönetimin mahkemelerin kapanacağı 25 Kasım 2026 Çarşamba günü saat 4.30'a kadar süresi bulunuyor."
 date: 2026-11-25T15:31:57.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "McDonald's büyüme için tavuk ve içeceklere odaklanıyor"
+title: "McDonald's Büyüme İçin Tavuk ve İçeceklere Odaklanıyor"
 description: "McDonald's, büyüme stratejisini tavuk ve içecek kategorilerine dayandırırken yeni veriler bu alanda sert bir rekabetle karşı karşıya olduğunu gösteriyor. Şirket, eylül ayındaki yatırımcı gününde bu alanlarda pazar payını artırmayı hedeflediğini açıkladı."
 date: 2026-10-12T14:56:42.000Z
 category: "piyasalar"

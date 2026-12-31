@@ -1,5 +1,5 @@
 ---
-title: "Küçük işletmeler 2026 yılını yüksek maliyet ve düşük kârla kapatıyor"
+title: "Küçük İşletmeler 2026 Yılını Yüksek Maliyet ve Düşük Kârla Kapatıyor"
 description: "Küçük işletmelerin yüzde 79'u son üç ayda giderlerinin arttığını belirtiyor. Artan gümrük vergileri ve maliyetler, işletmelerin kârlılığını baskı altına alıyor."
 date: 2026-12-18T17:29:26.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 82"
   - etiket: "Ek gümrük vergisi ödemesi"
     deger: "25.000 dolar"
-tablo: {"baslik":"Küçük işletmelerde maliyet ve gelir görünümü","sutunlar":["Gösterge","Oran"],"satirlar":[["Gider artışı yaşayan işletmeler","yüzde 79"],["Geliri düşen veya sabit kalanlar","yüzde 82"]]}
+tablo: {"baslik":"Küçük İşletmelerde Maliyet ve Gelir Görünümü","sutunlar":["Gösterge","Oran"],"satirlar":[["Gider artışı yaşayan işletmeler","yüzde 79"],["Geliri düşen veya sabit kalanlar","yüzde 82"]]}
 why_matters: "Küçük işletmelerin yatırım ve istihdamı kısma kararları, genel ekonomi üzerinde baskı oluşturarak 2027 yılı için ekonomik büyüme üzerinde bir engel teşkil edebilir."
 cover: kapak.png
 coverAlt: "İyimserlik Endeksi 95,2"

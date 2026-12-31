@@ -1,5 +1,5 @@
 ---
-title: "Warren Buffett 96 yaşında yaşamını yitirdi"
+title: "Warren Buffett 96 Yaşında Yaşamını Yitirdi"
 description: "Berkshire Hathaway'in yönetim kurulu başkanı ve CEO'su Warren Buffett, 1 Aralık 2026 tarihinde 96 yaşında vefat etti. Yatırım dünyasının en tanınmış isimlerinden biri olan Buffett, arkasında 1,1 trilyon dolarlık bir şirket mirası bıraktı."
 date: 2026-12-11T12:30:00.000Z
 category: "ekonomi"

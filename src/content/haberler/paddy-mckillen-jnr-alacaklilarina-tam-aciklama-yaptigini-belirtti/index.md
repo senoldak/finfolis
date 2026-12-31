@@ -1,5 +1,5 @@
 ---
-title: "Paddy McKillen jnr alacaklılarına tam açıklama yaptığını belirtti"
+title: "Paddy McKillen Jnr Alacaklılarına Tam Açıklama Yaptığını Belirtti"
 description: "Kişisel borçları sebebiyle icra düzenlemesi talep eden iş insanı, finansal durumu hakkında eksiksiz bilgi verdiğini vurguladı. Açıklanan borç tutarı 27,8 milyon euro."
 date: 2026-12-04T20:34:43.000Z
 category: "ekonomi"

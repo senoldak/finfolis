@@ -1,5 +1,5 @@
 ---
-title: "Vedanta Aluminium kârını iki katından fazla artırdı"
+title: "Vedanta Aluminium Kârını İki Katından Fazla Artırdı"
 description: "Hindistan merkezli Vedanta Aluminium, 30 Eylül 2026'da sona eren çeyrekte net kârını bir önceki yılın aynı dönemine göre iki kattan fazla artırarak 51,67 milyar rupiye çıkardı. Şirketin gelirleri, yüksek alüminyum fiyatları ve rekor üretim seviyeleri sayesinde yüzde 40 artış gösterdi."
 date: 2026-10-28T12:30:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Eylül 2026"
   olay: "İkinci çeyrek mali döneminin sona ermesi ve finansal sonuçların kesinleşmesi."
-tablo: {"baslik":"Operasyonel veriler ve fiyat değişimleri","sutunlar":["Veri Türü","Miktar / Değişim"],"satirlar":[["Alüminyum Üretimi","649.000 metrik ton"],["Spot Fiyat Yıllık Değişim","yüzde 23"],["Net Kâr Marjı","yüzde 29"],["Tek Seferlik Gider","4,85 milyar rupi"]]}
+tablo: {"baslik":"Operasyonel Veriler ve Fiyat Değişimleri","sutunlar":["Veri Türü","Miktar / Değişim"],"satirlar":[["Alüminyum Üretimi","649.000 metrik ton"],["Spot Fiyat Yıllık Değişim","yüzde 23"],["Net Kâr Marjı","yüzde 29"],["Tek Seferlik Gider","4,85 milyar rupi"]]}
 why_matters: "Orta Doğu'daki jeopolitik gerilimlerin arz zincirini etkilemesiyle yükselen emtia fiyatlarının, büyük üreticilerin kârlılığı üzerindeki doğrudan etkisini göstermektedir."
 key_points:
   - "Net kâr 23,73 milyar rupiden 51,67 milyar rupiye yükseldi."

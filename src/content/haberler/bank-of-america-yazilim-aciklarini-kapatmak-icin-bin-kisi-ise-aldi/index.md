@@ -1,5 +1,5 @@
 ---
-title: "Bank of America yazılım açıklarını kapatmak için bin kişi işe aldı"
+title: "Bank of America Yazılım Açıklarını Kapatmak İçin Bin Kişi İşe Aldı"
 description: "Bank of America, Anthropic'in Mythos adlı sisteminin ortaya çıkardığı yazılım açıklarını kapatmak için bin dış kaynaklı danışman işe aldı. CEO Brian Moynihan, bu harcamaların geçici olduğunu belirtti."
 date: 2026-10-14T20:21:00.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Tatil yemeği tasarısı ve bakanın değişiklik önerileri"
+title: "Tatil Yemeği Tasarısı ve Bakanın Değişiklik Önerileri"
 description: "Kampanyacılar, eğitim bakanının çocukların gıda masraflarına destek olmayı amaçlayan tatil yemeği tasarısını zayıflatmaya çalıştığını öne sürdü. Tasarının departmanına yılda 20 milyon sterlin maliyet getireceği belirtiliyor."
 date: 2026-10-12T05:23:34.000Z
 category: "ekonomi"

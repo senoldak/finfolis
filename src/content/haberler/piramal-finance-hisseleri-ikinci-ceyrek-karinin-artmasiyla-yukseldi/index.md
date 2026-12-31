@@ -1,5 +1,5 @@
 ---
-title: "Piramal Finance hisseleri ikinci çeyrek karının artmasıyla yükseldi"
+title: "Piramal Finance Hisseleri İkinci Çeyrek Karının Artmasıyla Yükseldi"
 description: "Piramal Finance hisseleri, ikinci çeyrek net karının yüzde 67 artarak 5,45 milyar rupiye ulaştığı dönemin ardından yükseliş kaydetti. Net faiz geliri de aynı dönemde yüzde 35 artış gösterdi."
 date: 2026-10-21T06:34:16.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği mahkemesi danışmanı yapay zeka davasında yayımcıları destekledi"
+title: "Avrupa Birliği Mahkemesi Danışmanı Yapay Zeka Davasında Yayımcıları Destekledi"
 description: "Avrupa Birliği'nin en yüksek mahkemesinin bir danışmanı, yayıncıların Google'ın Gemini sohbet botuna karşı açtığı şikayette yayıncıları destekledi. Gelişme 3 Kasım 2026 tarihinde duyuruldu."
 date: 2026-11-03T19:41:00.000Z
 category: "ekonomi"

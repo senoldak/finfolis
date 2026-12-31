@@ -1,5 +1,5 @@
 ---
-title: "Danimarka siber tehditlere karşı fon ayırdı"
+title: "Danimarka Siber Tehditlere Karşı Fon Ayırdı"
 description: "Danimarka hükümeti 15 Aralık 2026 tarihinde 822 milyon Danimarka kronu değerinde yeni bir hazırlık paketi açıkladı. Bu paket, ülkenin karşılaştığı en ciddi siber tehdide karşı önlem almayı amaçlıyor."
 date: 2026-12-22T09:23:27.000Z
 category: "piyasalar"

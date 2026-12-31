@@ -1,5 +1,5 @@
 ---
-title: "Oracle geliri yapay zekâ talebiyle yüzde 38 arttı"
+title: "Oracle Geliri Yapay Zekâ Talebiyle Yüzde 38 Arttı"
 description: "Oracle, 2027 mali yılının ikinci çeyreğinde gelirini 22,1 milyar dolara yükseltti. Şirketin büyümesinde yapay zekâ altyapısına yönelik güçlü talep etkili oldu."
 date: 2026-12-15T05:45:40.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "14,3 milyar dolar"
   - etiket: "Sözleşme yükümlülüğü"
     deger: "638 milyar dolar"
-tablo: {"baslik":"Oracle gelir kalemleri (yıllık değişim)","sutunlar":["Gelir Kalemi","Tutar (Milyar $)","Artış (%)"],"satirlar":[["Toplam Gelir","22,1","38"],["Toplam Bulut","14,3","80"],["Bulut Altyapı (IaaS)","10,0","146"],["Bulut Uygulama (SaaS)","4,3","10"]]}
-grafik: {"baslik":"Bulut gelirleri (milyar dolar)","simge":"sepet","birimEtiket":"milyar dolar","birim":1,"satirlar":[{"etiket":"Toplam Bulut","metin":"14,3","deger":14.3},{"etiket":"Bulut Altyapı (IaaS)","metin":"10","deger":10},{"etiket":"Bulut Uygulamaları (SaaS)","metin":"4,3","deger":4.3}]}
+tablo: {"baslik":"Oracle Gelir Kalemleri (Yıllık Değişim)","sutunlar":["Gelir Kalemi","Tutar (Milyar $)","Artış (%)"],"satirlar":[["Toplam Gelir","22,1","38"],["Toplam Bulut","14,3","80"],["Bulut Altyapı (IaaS)","10,0","146"],["Bulut Uygulama (SaaS)","4,3","10"]]}
+grafik: {"baslik":"Bulut Gelirleri (Milyar Dolar)","simge":"sepet","birimEtiket":"milyar dolar","birim":1,"satirlar":[{"etiket":"Toplam Bulut","metin":"14,3","deger":14.3},{"etiket":"Bulut Altyapı (IaaS)","metin":"10","deger":10},{"etiket":"Bulut Uygulamaları (SaaS)","metin":"4,3","deger":4.3}]}
 why_matters: "Oracle'ın yapay zekâ altyapısına yönelik yatırımları ve bu alandaki sözleşmeleri, şirketin bulut bilişim pazarındaki büyüme hızını ve gelecekteki nakit akışı beklentilerini doğrudan etkiliyor."
 key_points:
   - "Oracle geliri yıllık yüzde 38 artışla 22,1 milyar dolara ulaştı."

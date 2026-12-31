@@ -1,5 +1,5 @@
 ---
-title: "Fransa parlamentosu 2027 bütçesini onayladı"
+title: "Fransa Parlamentosu 2027 Bütçesini Onayladı"
 description: "Fransa parlamentosu, kripto para takas vergisi ve cüzdan bildirim zorunluluğunu içermeyen 2027 bütçe yasa tasarısını kabul etti."
 date: 2026-12-18T20:49:01.000Z
 category: "kripto"

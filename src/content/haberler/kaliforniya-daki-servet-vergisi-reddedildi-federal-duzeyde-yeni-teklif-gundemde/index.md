@@ -1,5 +1,5 @@
 ---
-title: "Kaliforniya'daki servet vergisi reddedildi, federal düzeyde yeni teklif gündemde"
+title: "Kaliforniya'daki Servet Vergisi Reddedildi, Federal Düzeyde Yeni Teklif Gündemde"
 description: "Kaliforniya'da milyarderlere yönelik vergi teklifinin reddedilmesinin ardından federal düzeyde yıllık yüzde 5 servet vergisi önerisi tartışılıyor. Uzmanlar, teklifin yasalaşma sürecindeki anayasal ve idari zorluklara dikkat çekiyor."
 date: 2026-12-06T08:44:00.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "2026 seçimlerinde çoğunluğu kazanan Demokratlar göreve başlayacak."
-tablo: {"baslik":"Kaliforniya'daki vergi teklifi oylama sonuçları","sutunlar":["Teklif","Oy Oranı"],"satirlar":[["Proposition 40 (Reddedilen)","yüzde 52,8"],["Proposition 40 (Desteklenen)","yüzde 47,2"]]}
-grafik: {"baslik":"Kaliforniya oylama sonuçları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Reddedilen Teklif","metin":"52,8","deger":52.8},{"etiket":"Kabul Edilen Karşı Öneri","metin":"47,2","deger":47.2}]}
+tablo: {"baslik":"Kaliforniya'daki Vergi Teklifi Oylama Sonuçları","sutunlar":["Teklif","Oy Oranı"],"satirlar":[["Proposition 40 (Reddedilen)","yüzde 52,8"],["Proposition 40 (Desteklenen)","yüzde 47,2"]]}
+grafik: {"baslik":"Kaliforniya Oylama Sonuçları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Reddedilen Teklif","metin":"52,8","deger":52.8},{"etiket":"Kabul Edilen Karşı Öneri","metin":"47,2","deger":47.2}]}
 why_matters: "Bu girişim, ABD'de en zengin kesimin vergilendirilmesi konusundaki siyasi tartışmaların eyalet düzeyinden federal düzeye taşınması ve vergi sisteminin yeniden şekillendirilmesi potansiyeli taşıması açısından önem arz ediyor."
 key_points:
   - "Kaliforniya'daki servet vergisi teklifi yüzde 52,8 oyla reddedildi."

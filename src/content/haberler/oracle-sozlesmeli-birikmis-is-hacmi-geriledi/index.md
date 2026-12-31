@@ -1,5 +1,5 @@
 ---
-title: "Oracle sözleşmeli birikmiş iş hacmi geriledi"
+title: "Oracle Sözleşmeli Birikmiş İş Hacmi Geriledi"
 description: "Şirket yeni dönemde 42 milyar dolar değerinde yeni anlaşma imzaladı. Kalan performans yükümlülükleri ise 638 milyar dolara düştü."
 date: 2026-12-15T00:00:00.000Z
 category: "ekonomi"

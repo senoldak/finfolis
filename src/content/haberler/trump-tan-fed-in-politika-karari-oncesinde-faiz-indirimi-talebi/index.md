@@ -1,5 +1,5 @@
 ---
-title: "Trump'tan Fed'in politika kararı öncesinde faiz indirimi talebi"
+title: "Trump'tan Fed'in Politika Kararı Öncesinde Faiz İndirimi Talebi"
 description: "Amerika Birleşik Devletleri Başkanı Donald Trump, ülkenin dünyadaki en düşük faiz oranına sahip olması gerektiğini söyledi. Açıklamalar, 9 Aralık 2026'da yapılan değerlendirmeler ve 10 Aralık 2026'da açıklanacak Merkez Bankası para politikası kararı öncesinde geldi."
 date: 2026-12-09T03:15:59.000Z
 category: "ekonomi"

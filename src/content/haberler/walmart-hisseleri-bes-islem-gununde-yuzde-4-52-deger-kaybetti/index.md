@@ -1,5 +1,5 @@
 ---
-title: "Walmart hisseleri beş işlem gününde yüzde 4,52 değer kaybetti"
+title: "Walmart Hisseleri Beş İşlem Gününde Yüzde 4,52 Değer Kaybetti"
 description: "Walmart hisseleri, ABD piyasalarındaki genel satış dalgası ve 2,9 milyar dolarlık gümrük vergisi iadesi davasıyla beş gündür geriliyor. 15 Aralık'taki seansta 120,36 dolardan kapanan hisseler, son iki haftada yüzde 9,41 değer kaybetti."
 date: 2026-12-16T03:43:59.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "2,9 milyar dolar"
   - etiket: "Üçüncü çeyrek geliri"
     deger: "188,8 milyar dolar"
-tablo: {"baslik":"ABD piyasalarındaki günlük değişimler","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["Dow Jones","-1,62"],["S&P 500","-1,30"],["Nasdaq","-0,87"]]}
+tablo: {"baslik":"ABD Piyasalarındaki Günlük Değişimler","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["Dow Jones","-1,62"],["S&P 500","-1,30"],["Nasdaq","-0,87"]]}
 why_matters: "ABD piyasalarındaki genel satış dalgası ve enflasyon verileri, yatırımcıların temkinli hareket etmesine neden olurken, Walmart'ın karşı karşıya olduğu dava süreci şirket hisseleri üzerindeki baskıyı artırıyor."
 key_points:
   - "Walmart hisseleri beş günde yüzde 4,52 değer kaybetti."
@@ -27,15 +27,15 @@ coverAlt: "Hisse düşüşü (5 gün) %4,52"
 coverSitede: false
 ---
 
-### Piyasalarda satış baskısı
+### Piyasalarda Satış Baskısı
 
 Walmart hisseleri, 15 Aralık'taki seansta yüzde 1,83 düşüşle 120,36 dolardan kapandı. Bu düşüşle birlikte şirket hisseleri, beş işlem günüdür süren bir değer kaybı dönemine girdi. Beş günlük süreçteki toplam kayıp yüzde 4,52 seviyesinde gerçekleşirken, son iki haftalık periyotta hisselerdeki düşüş yüzde 9,41'i buldu. Söz konusu değer kaybı, Wall Street genelinde yaşanan satış dalgasıyla aynı döneme denk geldi.
 
-### Gümrük vergisi iadesi davası
+### Gümrük Vergisi İadesi Davası
 
 Şirket üzerindeki baskıyı artıran bir diğer unsur ise 2,9 milyar dolarlık gümrük vergisi iadesiyle ilgili açılan dava oldu. İki müşterinin açtığı toplu davada, Walmart'ın gümrük vergisi maliyetlerini fiyatlara yansıttığı ancak devletten aldığı iadeleri elinde tuttuğu iddia ediliyor. Walmart Üst Yöneticisi (CEO) John Furner, daha önce yaptığı açıklamada, iadelerin üçte ikisinin nakliye ve yakıt maliyetlerini karşılamak için kullanıldığını, kalan kısmın ise fiyat indirimlerine aktarıldığını belirtmişti.
 
-### Enflasyon ve Fed beklentileri
+### Enflasyon ve Fed Beklentileri
 
 Yatırımcılar, ABD Merkez Bankası'nın (Fed) faiz politikasına dair beklentileri, enflasyon verileri ve yapay zekâ yatırımlarından elde edilen getirileri değerlendiriyor. Bu ortamda Dow Jones endeksi yüzde 1,62, S&P 500 endeksi yüzde 1,30 ve Nasdaq endeksi yüzde 0,87 geriledi. ABD Çalışma İstatistikleri Bürosu'nun verilerine göre, üretici fiyat endeksi (ÜFE) kasım ayında yüzde 0,1 düşüş gösterdi ve yıllık toptan eşya enflasyonu yüzde 5,7 oldu. Gıda ve enerji hariç tutulduğunda ise çekirdek ÜFE, piyasa beklentisi olan yüzde 0,2'nin iki katı kadar, yani yüzde 0,4 artış kaydetti.
 

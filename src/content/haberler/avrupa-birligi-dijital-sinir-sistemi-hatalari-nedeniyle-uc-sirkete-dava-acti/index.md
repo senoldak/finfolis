@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği dijital sınır sistemi hataları nedeniyle üç şirkete dava açtı"
+title: "Avrupa Birliği Dijital Sınır Sistemi Hataları Nedeniyle Üç Şirkete Dava Açtı"
 description: "Avrupa Birliği, dijital giriş-çıkış sistemindeki teknik aksaklıklar nedeniyle IBM ve iki şirkete dava açtı. Hatalı kayıtlar nedeniyle bazı Birleşik Krallık vatandaşları, Avrupa'da kalış sürelerini aştıkları gerekçesiyle 10.000 euroya varan para cezası ve seyahat yasağı riskiyle karşı karşıya."
 date: 2026-11-10T07:00:32.000Z
 category: "ekonomi"

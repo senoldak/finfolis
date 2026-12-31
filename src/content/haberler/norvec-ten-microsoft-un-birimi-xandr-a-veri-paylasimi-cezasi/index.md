@@ -1,5 +1,5 @@
 ---
-title: "Norveç'ten Microsoft'un birimi Xandr'a veri paylaşımı cezası"
+title: "Norveç'ten Microsoft'un Birimi Xandr'a Veri Paylaşımı Cezası"
 description: "Norveç veri koruma otoritesi, Microsoft'un reklam teknolojisi birimi Xandr'a, Grindr kullanıcılarının hassas verilerini paylaştığı gerekçesiyle 9,61 milyon dolar para cezası verdi. Bu karar, makamların bugüne kadar verdiği en büyük ceza olma özelliği taşıyor."
 date: 2026-10-12T10:56:38.000Z
 category: "ekonomi"

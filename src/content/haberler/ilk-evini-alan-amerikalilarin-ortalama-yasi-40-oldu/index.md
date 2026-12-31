@@ -1,5 +1,5 @@
 ---
-title: "İlk evini alan Amerikalıların ortalama yaşı 40 oldu"
+title: "İlk Evini Alan Amerikalıların Ortalama Yaşı 40 Oldu"
 description: "National Association of Realtors verilerine göre ilk kez konut alanların ortalama yaşı rekor seviyede kaldı. Tekrar ev alanların yüzde 30'u ise konut bedelini peşin ödüyor."
 date: 2026-12-07T16:15:19.000Z
 category: "ekonomi"

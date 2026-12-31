@@ -1,5 +1,5 @@
 ---
-title: "Şişecam (SISE) üst üste 8 işlem günüdür düşüyor"
+title: "Şişecam (SISE) Üst Üste 8 İşlem Günüdür Düşüyor"
 description: "Şişecam (SISE), üst üste 8 işlem günü gerileyerek 31,22 TL seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 13,3 düşüş."
 date: 2026-11-23T21:00:00.000Z
 category: "borsa"

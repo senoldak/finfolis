@@ -1,5 +1,5 @@
 ---
-title: "Orta Doğu'daki çatışmalar toptan elektrik fiyatlarını yüzde 47 artırdı"
+title: "Orta Doğu'daki Çatışmalar Toptan Elektrik Fiyatlarını Yüzde 47 Artırdı"
 description: "İrlanda Merkezi İstatistik Ofisi (CSO) verilerine göre, toptan elektrik fiyatları Kasım ayında yüzde 46,7 yükseldi. Ülke, ithal doğal gaza olan bağımlılığı nedeniyle küresel enerji fiyatlarındaki değişimlerden etkileniyor."
 date: 2026-12-22T14:05:31.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "LVMH ve Hermès varisi Nicolas Puech hisse davasında uzlaştı"
+title: "LVMH ve Hermès Varisi Nicolas Puech Hisse Davasında Uzlaştı"
 description: "Fransız lüks tüketim grubu LVMH ve Hermès ailesinin varisi Nicolas Puech, milyarlarca dolar değerindeki kayıp hisseler üzerine süren hukuki anlaşmazlığı sonlandırdı."
 date: 2026-12-31T08:50:06.000Z
 category: "ekonomi"

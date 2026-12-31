@@ -74,7 +74,7 @@ const gruplar2 = [
 ];
 const noktalar2 = finans.map((s) => [ayAnahtari(s), s.endeks, s.talepGelecek3, s.isDurumu]);
 
-const baslik = 'Reel kesim güveni';
+const baslik = 'Reel Kesim Güveni';
 const description = son
   ? `${ayAdi(son)} ayında reel kesim güven endeksi (mevsimsellikten arındırılmış) ${sayiYaz(son.endeks, 1)}${once ? `, bir önceki aya göre ${fark(son.endeks, once.endeks)}` : ''}. Alt endeksler ve finansal hizmetler güveni. TCMB verisi.`
   : 'Reel kesim güven endeksi, alt endeksleri ve finansal hizmetler güven endeksi, TCMB verisi.';
@@ -110,7 +110,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Reel kesim güveni: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
+<Base title={`Reel Kesim Güveni: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -151,7 +151,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Reel kesim güven endeksi"
+            baslik="Reel Kesim Güven Endeksi"
             ipucu="Endeks, mevsimsellikten arındırılmış · 100’ün üstü iyimser, altı kötümser · Grup düğmesiyle alt endekslere geçilir"
             kaynak="Kaynak: TCMB, İktisadi Yönelim Anketi (TCMB EVDS)."
             siklik="ay"
@@ -166,7 +166,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Alt endeksler, {ayAdi(son)}</h2>
+              <h2 class="bolum-baslik">Alt Endeksler, {ayAdi(son)}</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -191,7 +191,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Reel kesim güven endeksi, TCMB’nin her ay imalat sanayi firmalarına yaptığı İktisadi Yönelim Anketi’nden
                 hesaplanır. Firmalar sipariş, üretim, istihdam ve yatırım konusundaki durumlarını ve beklentilerini bildirir.
@@ -206,7 +206,7 @@ const jsonLd = sayfaSemasi({
 
           {finans.length > 0 && (
             <ZamanGrafik
-              baslik="Finansal hizmetler güven endeksi"
+              baslik="Finansal Hizmetler Güven Endeksi"
               ipucu="Endeks · 100’ün üstü iyimser, altı kötümser · Mayıs 2012’den"
               kaynak="Kaynak: TCMB, Finansal Hizmetler Anketi (TCMB EVDS)."
               siklik="ay"

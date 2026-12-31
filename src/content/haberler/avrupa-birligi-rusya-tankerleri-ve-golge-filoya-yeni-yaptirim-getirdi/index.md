@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği Rusya tankerleri ve gölge filoya yeni yaptırım getirdi"
+title: "Avrupa Birliği Rusya Tankerleri ve Gölge Filoya Yeni Yaptırım Getirdi"
 description: "Avrupa Konseyi tarafından açıklanan 22. yaptırım paketiyle Rusya bağlantılı 74 yeni gölge filo gemisi listeye eklendi. Yaptırımların süresi 36 ay uzatıldı."
 date: 2026-12-18T22:00:45.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "Aralık 2029"
   olay: "Ekonomik yaptırımların geçerlilik süresinin sonu"
-grafik: {"baslik":"Rusya yaptırım paketindeki gölge filo gemileri","simge":"sepet","birimEtiket":"gemi","birim":50,"satirlar":[{"etiket":"Eklenen yeni gölge filo gemileri","metin":"74","deger":74},{"etiket":"Listeden çıkarılan gemiler","metin":"11","deger":11},{"etiket":"Yaptırım uygulanan toplam gemi","metin":"735","deger":735}]}
+grafik: {"baslik":"Rusya Yaptırım Paketindeki Gölge Filo Gemileri","simge":"sepet","birimEtiket":"gemi","birim":50,"satirlar":[{"etiket":"Eklenen yeni gölge filo gemileri","metin":"74","deger":74},{"etiket":"Listeden çıkarılan gemiler","metin":"11","deger":11},{"etiket":"Yaptırım uygulanan toplam gemi","metin":"735","deger":735}]}
 why_matters: "Avrupa Birliği'nin kabul ettiği yeni yaptırım paketi, Rusya'nın enerji sevkiyatlarını ve gölge filosunu hedef alarak ekonomik baskıyı artırıyor."
 key_points:
   - "AB, Rusya'ya karşı 22. yaptırım paketini kabul etti"

@@ -1,5 +1,5 @@
 ---
-title: "DRAM üreticilerine yönelik kartel davası devam edecek"
+title: "DRAM Üreticilerine Yönelik Kartel Davası Devam Edecek"
 description: "San Jose'deki bir federal yargıç, Samsung, SK Hynix ve Micron'a karşı açılan DRAM fiyat sabitleme davasının düşürülmesi talebini reddetti. Bu kararla birlikte dava, şirket içi yazışmaların inceleneceği keşif aşamasına geçiyor."
 date: 2026-11-16T03:00:17.000Z
 category: "borsa"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "7 Aralık 2026"
   olay: "Şirketlerin davaya ilişkin resmi yanıtlarını sunmaları için son tarih"
-tablo: {"baslik":"İddia edilen üretim kısıntısı takvimi","sutunlar":["Şirket","Tarih"],"satirlar":[["SK Hynix","26 Ekim 2022"],["Micron","Kasım 2022"],["Samsung","Nisan 2023"]]}
+tablo: {"baslik":"İddia Edilen Üretim Kısıntısı Takvimi","sutunlar":["Şirket","Tarih"],"satirlar":[["SK Hynix","26 Ekim 2022"],["Micron","Kasım 2022"],["Samsung","Nisan 2023"]]}
 why_matters: "Bu dava, teknoloji sektöründeki dev şirketlerin üretim stratejilerinin ve fiyatlandırma politikalarının, antitröst yasaları kapsamında yargı denetimine girmesi açısından önem taşıyor."
 key_points:
   - "Dava, 17 tüketici ve küçük işletme tarafından 25 Haziran 2026'da açıldı."

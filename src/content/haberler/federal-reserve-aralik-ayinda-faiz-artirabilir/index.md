@@ -1,5 +1,5 @@
 ---
-title: "Federal Reserve aralık ayında faiz artırabilir"
+title: "Federal Reserve Aralık Ayında Faiz Artırabilir"
 description: "Federal Reserve'ün 2026 yılının son toplantısında faiz oranını artırması bekleniyor. Bu hamle, yeni yıla girerken tüketici kredilerinin maliyetini yükseltebilir."
 date: 2026-12-07T16:23:00.000Z
 category: "piyasalar"

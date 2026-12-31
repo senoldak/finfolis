@@ -1,5 +1,5 @@
 ---
-title: "Dubai Finans Piyasası yıl başından bu yana yaklaşık 65.973 yeni yatırımcı çekti"
+title: "Dubai Finans Piyasası Yıl Başından Bu Yana Yaklaşık 65.973 Yeni Yatırımcı Çekti"
 description: "Dubai Finans Piyasası yıl başından bu yana 65.973 yeni yatırımcı çekerken bunların yüzde 74'ünün Birleşik Arap Emirlikleri dışından geldiği açıklandı. Yabancı yatırımcıların borsaya yatırdığı para 2021 yılından bu yana 93 milyar dirhemden 214 milyar dirheme yükseldi."
 date: 2026-12-08T16:09:15.000Z
 category: "ekonomi"

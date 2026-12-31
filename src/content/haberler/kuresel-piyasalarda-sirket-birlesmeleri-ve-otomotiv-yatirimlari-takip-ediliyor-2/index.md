@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda şirket birleşmeleri ve otomotiv yatırımları takip ediliyor · 25 Ekim, kapanış"
+title: "Küresel Piyasalarda Şirket Birleşmeleri ve Otomotiv Yatırımları Takip Ediliyor · 25 Ekim, Kapanış"
 description: "Tesla ve SpaceX olası bir birleşme için görüşmeler yürütürken, Audi Georgia eyaletinde yeni bir fabrika kuracağını duyurdu. Hindistan borsalarında ise Nifty endeksi gerileme kaydetti."
 date: 2026-10-25T21:08:11.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Asya borsaları yapay zekâ odaklı yükselişle değer kazandı"
+title: "Asya Borsaları Yapay Zekâ Odaklı Yükselişle Değer Kazandı"
 description: "Asya piyasaları, ABD'deki yarı iletken hisselerindeki artışın etkisiyle beşinci gününde de yükseliş kaydetti. MSCI Asya Pasifik endeksi yüzde 0,4 değer kazandı."
 date: 2026-12-02T01:20:59.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Federal Rezerv toplantısı"
-tablo: {"baslik":"S&P 500 en çok değer kazananlar","sutunlar":["Hisse","Değer Değişimi"],"satirlar":[["Quanta Services","9,42%"],["Corning","8,81%"],["Norwegian Cruise Line","8,73%"],["Advanced Micro Devices","8,40%"]]}
+tablo: {"baslik":"S&P 500 En Çok Değer Kazananlar","sutunlar":["Hisse","Değer Değişimi"],"satirlar":[["Quanta Services","9,42%"],["Corning","8,81%"],["Norwegian Cruise Line","8,73%"],["Advanced Micro Devices","8,40%"]]}
 why_matters: "Yapay zekâ odaklı hisse senedi yükselişi finansal koşulları gevşetirken, ABD'den gelen güçlü ekonomik veriler Fed'in faiz artırım beklentilerini canlı tutarak piyasalarda bir çekişme yaratıyor."
 key_points:
   - "MSCI Asya Pasifik endeksi yüzde 0,4 yükseldi."

@@ -1,5 +1,5 @@
 ---
-title: "Türkiye elektrik şebekelerine 100 milyar dolar yatırım planlıyor"
+title: "Türkiye Elektrik Şebekelerine 100 Milyar Dolar Yatırım Planlıyor"
 description: "Türkiye, Ulusal Enerji 2040 stratejisi kapsamında elektrik iletim ve dağıtım şebekelerine yaklaşık 100 milyar dolar yatırım öngörüyor. Açıklamayı Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar 26 Ekim 2026 tarihinde yaptı."
 date: 2026-10-26T13:48:07.000Z
 category: "ekonomi"

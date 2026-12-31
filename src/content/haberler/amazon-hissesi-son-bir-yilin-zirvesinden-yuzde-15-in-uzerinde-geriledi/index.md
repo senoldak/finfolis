@@ -1,5 +1,5 @@
 ---
-title: "Amazon hissesi son bir yılın zirvesinden yüzde 15'in üzerinde geriledi"
+title: "Amazon Hissesi Son Bir Yılın Zirvesinden Yüzde 15'in Üzerinde Geriledi"
 description: "Amazon hissesi, son 12 ayın en yüksek kapanışı olan $284,02 seviyesinin yüzde 15,4 altında; son kapanış $240,35."
 date: 2026-10-29T21:00:00.000Z
 category: "borsa"

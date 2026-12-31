@@ -1,5 +1,5 @@
 ---
-title: "Citigroup yapay zekâ altyapı tahminini yükseltti"
+title: "Citigroup Yapay Zekâ Altyapı Tahminini Yükseltti"
 description: "Citigroup, büyük teknoloji şirketlerinin yapay zekâ altyapı harcama tahminini 2029 yılına kadar 2,8 trilyon dolara çıkardı. Bankanın daha önceki tahmini 2,3 trilyon dolar seviyesindeydi."
 date: 2026-11-22T17:18:35.000Z
 category: "borsa"

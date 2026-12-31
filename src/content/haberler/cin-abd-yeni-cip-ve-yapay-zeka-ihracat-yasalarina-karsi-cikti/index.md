@@ -1,5 +1,5 @@
 ---
-title: "Çin, ABD'nin yeni çip ve yapay zekâ ihracat yasalarına karşı çıktı"
+title: "Çin, ABD'nin Yeni Çip ve Yapay Zekâ İhracat Yasalarına Karşı Çıktı"
 description: "Çin, ABD Kongresi tarafından kabul edilen ve çip ile yapay zekâ teknolojilerine kısıtlama getiren yasaların ikili ilişkilere zarar vereceğini açıkladı. ABD Başkanı Donald Trump, yasaları imzalamayacağını ancak veto da etmeyeceğini söyledi."
 date: 2026-12-28T19:07:32.000Z
 category: "ekonomi"

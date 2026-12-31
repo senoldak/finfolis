@@ -1,5 +1,5 @@
 ---
-title: "SPCXb tokenize SpaceX hisseleri arasında piyasa değeriyle lider konumda"
+title: "SPCXb Tokenize SpaceX Hisseleri Arasında Piyasa Değeriyle Lider Konumda"
 description: "SPCXb adlı token, 113 milyon doları aşan piyasa değeriyle tokenize SpaceX hisseleri arasında ilk sırada yer alıyor. Tokenize SpaceX hisse pazarının büyüklüğü 285,4 milyon doları buluyor."
 date: 2026-11-20T16:59:56.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "20 Kasım 2026"
   olay: "Vivien Nguyen tarafından tokenize SpaceX hisseleri piyasa verileri yayımlandı"
-grafik: {"baslik":"Tokenize SpaceX hisselerinin Pazar payları","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Spcxb","metin":"44","deger":44},{"etiket":"Spcx","metin":"30","deger":30}]}
+grafik: {"baslik":"Tokenize SpaceX Hisselerinin Pazar Payları","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Spcxb","metin":"44","deger":44},{"etiket":"Spcx","metin":"30","deger":30}]}
 why_matters: "Geleneksel borsa saatleri dışında işlem görmeyi sağlayan tokenize hisseler, blokzincir ve merkeziyetsiz finans ekosisteminde yeni bir varlık sınıfı oluşturuyor."
 key_points:
   - "Spcxb piyasa değeri yaklaşık 113 milyon dolara ulaştı"

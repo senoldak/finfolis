@@ -1,5 +1,5 @@
 ---
-title: "Suriye ekonomisinde yeni liraya rağmen enflasyon yüzde 38 oldu"
+title: "Suriye Ekonomisinde Yeni Liraya Rağmen Enflasyon Yüzde 38 Oldu"
 description: "Suriye'nin para biriminden iki sıfır atmasının üzerinden yaklaşık bir yıl geçerken fiyatlar artıyor ve yeni lira zayıflıyor. Ekim 2026 verilerine göre enflasyon yüzde 38 seviyesine ulaştı."
 date: 2026-12-24T15:05:43.000Z
 category: "ekonomi"

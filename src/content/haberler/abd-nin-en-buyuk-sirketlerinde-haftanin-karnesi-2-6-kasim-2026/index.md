@@ -1,5 +1,5 @@
 ---
-title: "ABD'nin en büyük şirketlerinde haftanın karnesi · 2–6 Kasım 2026"
+title: "ABD'nin En Büyük Şirketlerinde Haftanın Karnesi · 2–6 Kasım 2026"
 description: "Geçen hafta ABD'nin en büyük şirketlerinden 16 kalemden 7 tanesi yükseldi; en çok Amazon (+%7,9) kazandırdı, en çok Exxon Mobil (−%11,4) kaybettirdi."
 date: 2026-11-07T21:41:02.087Z
 category: "borsa"

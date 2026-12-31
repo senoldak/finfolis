@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore emeklilik fonu hisse senetlerindeki düşüşle değer kaybetti"
+title: "Güney Kore Emeklilik Fonu Hisse Senetlerindeki Düşüşle Değer Kaybetti"
 description: "Güney Kore'nin ana emeklilik fonu, Samsung Electronics ve SK Hynix hisselerindeki düşüşün ardından 182 trilyon wonluk değer kaybı yaşadı. Bu gerileme fonun piyasa dalgalanmalarına karşı duyarlılığını gözler önüne serdi."
 date: 2026-10-19T04:06:13.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "15 Ekim 2026"
   olay: "Fon değerlerinin FnGuide verileriyle açıklandığı tarih"
-grafik: {"baslik":"Emeklilik fonu varlık değeri değişimi","simge":"lira","birimEtiket":"trilyon won","birim":50,"satirlar":[{"etiket":"Haziran Sonu","metin":"515,93","deger":515.93},{"etiket":"15 Ekim 2026","metin":"333,53","deger":333.53}]}
+grafik: {"baslik":"Emeklilik Fonu Varlık Değeri Değişimi","simge":"lira","birimEtiket":"trilyon won","birim":50,"satirlar":[{"etiket":"Haziran Sonu","metin":"515,93","deger":515.93},{"etiket":"15 Ekim 2026","metin":"333,53","deger":333.53}]}
 why_matters: "Dünyanın en büyük emeklilik fonlarından birinin teknoloji hisselerindeki dalgalanmalardan büyük ölçüde etkilenmesi, fonun maruz kaldığı riskleri ve politik tartışmaları beraberinde getiriyor."
 key_points:
   - "National Pension Service 182 trilyon won değer kaybı yaşadı"

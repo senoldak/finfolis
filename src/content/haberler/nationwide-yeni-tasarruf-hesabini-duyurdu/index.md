@@ -1,5 +1,5 @@
 ---
-title: "Nationwide yeni tasarruf hesabını duyurdu"
+title: "Nationwide Yeni Tasarruf Hesabını Duyurdu"
 description: "Nationwide, 19 milyondan fazla üyesi için yüzde 5,3 faiz oranına sahip yeni bir tasarruf hesabı başlattı. Bu oran piyasada dikkat çeken bir seviyede sunuluyor."
 date: 2026-11-07T07:00:05.000Z
 category: "ekonomi"

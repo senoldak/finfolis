@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de sanayi için elektrik fiyatlarında reform çağrısı"
+title: "İngiltere'de Sanayi İçin Elektrik Fiyatlarında Reform Çağrısı"
 description: "İngiltere'deki imalatçılar, sanayiyi canlandırmak ve enflasyonu düşürmek için elektrik fiyatlarında köklü bir reform talep ediyor. Yapılan analizler, politika maliyetlerinin genel vergiye kaydırılmasının hane halkı faturalarını düşürebileceğini gösteriyor."
 date: 2026-11-29T14:00:12.000Z
 category: "ekonomi"

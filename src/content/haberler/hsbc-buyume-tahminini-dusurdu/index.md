@@ -1,5 +1,5 @@
 ---
-title: "Hsbc büyüme tahminini düşürdü"
+title: "Hsbc Büyüme Tahminini Düşürdü"
 description: "Hsbc, potansiyel vergi tehdidine ve İngiltere büyüme tahmininin aşağı çekilmesine rağmen Andy Burnham'ın gündeminden çok memnun olduklarını açıkladı. Banka, 2027 yılı İngiltere büyüme tahminini yüzde 1,1'e düşürdü."
 date: 2026-10-27T10:56:48.000Z
 category: "piyasalar"

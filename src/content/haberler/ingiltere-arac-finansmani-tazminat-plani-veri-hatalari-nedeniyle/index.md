@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de araç finansmanı tazminat planı veri hataları nedeniyle durduruldu"
+title: "İngiltere'de Araç Finansmanı Tazminat Planı Veri Hataları Nedeniyle Durduruldu"
 description: "İngiltere Finansal Yürütme Otoritesi (FCA), 9,1 milyar sterlinlik araç finansmanı tazminat planını yasal itirazlar karşısında savunmayacağını açıkladı. Kurum, tazminat hesaplamalarında tespit edilen veri hataları nedeniyle merkezi planı sonlandırarak bireysel şikâyet yönetimine geçiş yapılacağını duyurdu."
 date: 2026-12-15T09:37:23.000Z
 category: "ekonomi"

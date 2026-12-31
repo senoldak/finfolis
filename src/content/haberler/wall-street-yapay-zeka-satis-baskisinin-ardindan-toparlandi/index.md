@@ -1,5 +1,5 @@
 ---
-title: "Wall Street yapay zeka satış baskısının ardından toparlandı"
+title: "Wall Street Yapay Zeka Satış Baskısının Ardından Toparlandı"
 description: "ABD borsaları, en son haftalık düşüşün ardından yükselişe geçerken Nasdaq yüzde 3,4 oranında değer kazandı. Nvidia hisseleri üst yönetici Jensen Huang hakkındaki iddialar nedeniyle yüzde 9 geriledi."
 date: 2026-11-09T15:49:00.000Z
 category: "piyasalar"

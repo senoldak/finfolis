@@ -1,5 +1,5 @@
 ---
-title: "Asya piyasaları ve ABD hisseleri enflasyon verisinin ardından geriledi"
+title: "Asya Piyasaları ve ABD Hisseleri Enflasyon Verisinin Ardından Geriledi"
 description: "Amerika Birleşik Devletleri'nde enflasyonun eylül ayında yüzde 3,7'ye yükselmesinin ardından Asya piyasaları ve Wall Street hisseleri düştü. Veri, Merkez Bankası'nın faiz artırımlarına devam edeceği beklentilerini güçlendirdi."
 date: 2026-10-15T08:24:20.000Z
 category: "piyasalar"

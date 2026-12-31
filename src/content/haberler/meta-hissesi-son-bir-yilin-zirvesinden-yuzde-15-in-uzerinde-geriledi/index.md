@@ -1,5 +1,5 @@
 ---
-title: "Meta hissesi son bir yılın zirvesinden yüzde 15'in üzerinde geriledi"
+title: "Meta Hissesi Son Bir Yılın Zirvesinden Yüzde 15'in Üzerinde Geriledi"
 description: "Meta hissesi, son 12 ayın en yüksek kapanışı olan $777,59 seviyesinin yüzde 16,6 altında; son kapanış $648,85."
 date: 2026-10-21T21:00:00.000Z
 category: "borsa"

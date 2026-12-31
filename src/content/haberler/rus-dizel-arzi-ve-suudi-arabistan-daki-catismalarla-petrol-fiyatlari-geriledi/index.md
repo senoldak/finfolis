@@ -1,5 +1,5 @@
 ---
-title: "Rus dizel arzı ve Suudi Arabistan'daki çatışmalarla petrol fiyatları geriledi"
+title: "Rus Dizel Arzı ve Suudi Arabistan'daki Çatışmalarla Petrol Fiyatları Geriledi"
 description: "Yatırımcıların Rus dizel arzı beklentilerini değerlendirmesiyle petrol fiyatları salı günü düştü. Brent petrol vadeli işlemleri yüzde 1,48 azalarak 105,05 dolara geriledi."
 date: 2026-10-13T03:49:23.000Z
 category: "piyasalar"

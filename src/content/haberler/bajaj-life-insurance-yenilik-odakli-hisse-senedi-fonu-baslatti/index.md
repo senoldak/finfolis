@@ -1,5 +1,5 @@
 ---
-title: "Bajaj Life Insurance yenilik odaklı hisse senedi fonu başlattı"
+title: "Bajaj Life Insurance Yenilik Odaklı Hisse Senedi Fonu Başlattı"
 description: "Bajaj Life Insurance, birim bağlantılı sigorta planları (ULIP) kapsamında yenilik odaklı yeni bir hisse senedi fonunu kullanıma sundu. Fon için yeni fon teklifi süreci 16 Kasım 2026 tarihinde başladı."
 date: 2026-11-16T10:42:15.000Z
 category: "piyasalar"

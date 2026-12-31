@@ -45,7 +45,7 @@ const gruplar = [
 const tablo = satirlar.slice(-24).reverse();
 const yuzde = (n: number | null) => (n == null ? '—' : yuzdeYaz(n));
 
-const baslik = 'Reel faiz';
+const baslik = 'Reel Faiz';
 const description = son
   ? `${ayAdi(son)} itibarıyla TCMB politika faizi ${yuzde(son.politika)}, 12 ay enflasyon beklentisi ${yuzde(son.beklenti)}; beklentiye göre reel faiz ${yuzde(son.ileri)}. Politika faizinin reel karşılığı, finfolis hesaplaması.`
   : 'TCMB politika faizinin enflasyon beklentisine ve gerçekleşen enflasyona göre reel karşılığı.';
@@ -62,7 +62,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Reel faiz: ${son ? ayAdi(son) : 'politika faizi'}`} description={description} noindex={!son}>
+<Base title={`Reel Faiz: ${son ? ayAdi(son) : 'politika faizi'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -101,7 +101,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Politika faizi ve reel karşılığı"
+            baslik="Politika Faizi ve Reel Karşılığı"
             ipucu="Yüzde, aylık · Sıfırın altı negatif reel faizdir"
             kaynak="Kaynak: TCMB politika faizi ve Piyasa Katılımcıları Anketi; enflasyon TÜİK. Hesaplama: finfolis."
             siklik="ay"
@@ -116,7 +116,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 24 ay</h2>
+              <h2 class="bolum-baslik">Son 24 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -147,7 +147,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar nasıl hesaplanıyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Nasıl Hesaplanıyor?</h2>
               <p>
                 Reel faiz, faizin enflasyondan arındırılmış hâlidir. Hesapta Fisher denklemi kullanılır: reel faiz,
                 (1 + politika faizi) bölü (1 + enflasyon) eksi 1’dir. Faizden enflasyonu doğrudan çıkarmaya yakın sonuç

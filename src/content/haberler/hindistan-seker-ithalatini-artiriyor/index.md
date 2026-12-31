@@ -1,5 +1,5 @@
 ---
-title: "Hindistan şeker ithalatını artırıyor"
+title: "Hindistan Şeker İthalatını Artırıyor"
 description: "Dünyanın en büyük şeker tüketicisi olan Hindistan, yerel üretimdeki düşüş ve küresel fiyatlardaki gerileme nedeniyle ithalata yöneldi. Ülkenin 2026-27 sezonundaki toplam ithalatının 3 milyon tona ulaşabileceği öngörülüyor."
 date: 2026-12-29T22:00:33.000Z
 category: "piyasalar"

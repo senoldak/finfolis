@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka düzenlemeleri"
+title: "Yapay Zeka Düzenlemeleri"
 description: "Microsoft başkanı, yapay zekanın süt ve çamaşır makinelerinden daha az denetlendiğini söyledi. Küresel güvenlik kuralları getirilmesi çağrısında bulundu."
 date: 2026-10-11T23:07:35.000Z
 category: "ekonomi"

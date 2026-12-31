@@ -1,5 +1,5 @@
 ---
-title: "AD Depository, uluslararası piyasalara erişimi kolaylaştırmak için Euroclear'a katıldı"
+title: "AD Depository, Uluslararası Piyasalara Erişimi Kolaylaştırmak İçin Euroclear'a Katıldı"
 description: "Abu Dabi Menkul Kıymetler Borsası'nın (ADX) merkezi menkul kıymet saklama kuruluşu AD Depository, uluslararası yatırımcıların Abu Dabi piyasalarına erişimini kolaylaştırmak amacıyla Euroclear ile iş birliği yaptı. 8 Aralık 2026'da duyurulan bu adım, sınır ötesi yatırım fırsatlarını desteklemeyi amaçlıyor."
 date: 2026-12-08T16:35:26.000Z
 category: "ekonomi"

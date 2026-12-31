@@ -1,5 +1,5 @@
 ---
-title: "Metro Bank satış sürecini başlattı"
+title: "Metro Bank Satış Sürecini Başlattı"
 description: "Metro Bank, son yıllardaki toparlanma sürecinin ardından resmi bir satış süreci başlattığını duyurdu. Banka, Morgan Stanley'yi bu süreci denetlemesi için görevlendirdi."
 date: 2026-11-12T07:49:58.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "12 Kasım 2026"
   olay: "Metro Bank satış süreci haberi yayımlandı"
-tablo: {"baslik":"Metro Bank 2026 yılı ilk yarı performansı","sutunlar":["Gösterge","Değer"],"satirlar":[["Vergi öncesi kâr","60,7 milyon sterlin"],["Kâr artış oranı","yüzde 41"],["Çekirdek kredi portföyü","6,2 milyar sterlin"],["Kredi portföyü büyümesi","yüzde 43"]]}
+tablo: {"baslik":"Metro Bank 2026 Yılı İlk Yarı Performansı","sutunlar":["Gösterge","Değer"],"satirlar":[["Vergi öncesi kâr","60,7 milyon sterlin"],["Kâr artış oranı","yüzde 41"],["Çekirdek kredi portföyü","6,2 milyar sterlin"],["Kredi portföyü büyümesi","yüzde 43"]]}
 why_matters: "Bankanın satış süreci, yıllar süren finansal zorluklar ve kapsamlı bir yeniden yapılandırma döneminin ardından, kurumun gelecekteki stratejik yönünü belirlemek adına kritik bir adım olarak değerlendiriliyor."
 key_points:
   - "Metro Bank, stratejik inceleme kapsamında resmi satış sürecini başlattı."
@@ -30,14 +30,14 @@ coverAlt: "Yarı yıl vergi öncesi kâr artışı %41"
 coverSitede: false
 ---
 
-### Stratejik inceleme ve satış süreci
+### Stratejik İnceleme ve Satış Süreci
 
 Metro Bank, büyümesini hızlandırmak ve hissedar getirilerini artırmak amacıyla stratejik bir inceleme kapsamında resmi satış sürecini başlattığını 12 Kasım 2026 tarihinde duyurdu. Londra borsasında işlem gören banka, bu süreci yönetmesi için Morgan Stanley ile anlaştı. Banka yönetimi, potansiyel alıcıları şirket için ilgi beyanında bulunmaya davet etti. Ancak kurum, şu an için herhangi bir alıcıyla görüşme halinde olmadığını ve kendisine ulaşan bir devralma teklifi bulunmadığını belirtti.
 
-### Yeniden yapılandırma ve kârlılık
+### Yeniden Yapılandırma ve Kârlılık
 
 Bu karar, bankanın yıllar süren finansal zorlukların ardından gerçekleştirdiği kapsamlı yeniden yapılandırma sürecinin bir sonucu olarak öne çıkıyor. 2023 yılından bu yana ana akım kredilendirme faaliyetlerinden uzaklaşan Metro Bank, stratejisini daha yüksek marjlı ticari ve uzmanlık gerektiren kredi alanlarına kaydırdı. Bu dönüşümün bir parçası olarak, kurumsal krediler, küçük işletme kredileri ve uzman ipoteklerini içeren çekirdek kredi portföyü, yılın ilk yarısında yıllık bazda yüzde 43 artışla 6,2 milyar sterline yükseldi. Banka, Ağustos ayında açıkladığı verilere göre, Haziran ayında sona eren altı aylık dönemde vergi öncesi kârını yüzde 41 artırarak 60,7 milyon sterline ulaştırdı ve tarihinin en kârlı yarı yılını kaydetti.
 
-### Gelecek hedefleri ve yönetim
+### Gelecek Hedefleri ve Yönetim
 
 Banka, fiziksel şube ağını genişletmeye devam ediyor. Sektör genelinde şube kapatma eğilimi sürerken, Metro Bank bu yıl Newcastle, Leeds ve Nottingham'da yeni şubeler için kira sözleşmeleri imzaladı. İngiltere genelinde 78 şubesi bulunan bankada yönetim değişikliği de yaşandı. Yönetim kurulu başkanı Robert Sharpe, altı yıllık görevinin ardından Ekim ayı sonunda ayrıldı. Bu göreve, düzenleyici onayına tabi olmak üzere, geçici olarak Catherine Brown getirildi. Banka yönetimi, mevcut büyüme stratejisini korurken, somut özkaynak kârlılığının 2026 yılının son çeyreğinde yüzde 13'ün, 2027 yılında yüzde 15'in ve 2028 yılında yüzde 18'in üzerinde olacağını öngörüyor. Yönetim kurulu üyeleri, satış sürecini keşfetmenin hissedarlar için değer yaratma fırsatlarını en üst düzeye çıkaracağı görüşünde birleşti.

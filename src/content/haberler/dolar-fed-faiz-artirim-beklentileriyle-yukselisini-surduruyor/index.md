@@ -1,5 +1,5 @@
 ---
-title: "Dolar, Fed'in faiz artırım beklentileriyle yükselişini sürdürüyor"
+title: "Dolar, Fed'in Faiz Artırım Beklentileriyle Yükselişini Sürdürüyor"
 description: "ABD doları, Fed'in gelecek yıl daha fazla sıkılaşmaya gideceği beklentileriyle değer kazandı. Dolar endeksi 16 Aralık 2026 itibarıyla 106,28 seviyesine çıkarak Mart 2025'ten bu yana en yüksek düzeye ulaştı."
 date: 2026-12-16T09:36:34.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "26 Ocak 2026"
   olay: "ABD Merkez Bankası'nın iki günlük toplantısı"
-tablo: {"baslik":"Para birimlerinin dolar karşısındaki değişimi","sutunlar":["Para Birimi","Değişim Oranı"],"satirlar":[["İsveç kronu","yüzde -0,9"],["İngiliz sterlini","yüzde -0,5"],["Euro","yüzde -0,4"]]}
-grafik: {"baslik":"Dolar karşısında bazı para birimleri ve endeks","simge":"sepet","birimEtiket":"değer","birim":10,"satirlar":[{"etiket":"Dolar Endeksi","metin":"106,28","deger":106.28},{"etiket":"Japon Yeni","metin":"162,06","deger":162.06},{"etiket":"İngiliz Sterlini","metin":"1,2774","deger":1.2774},{"etiket":"Euro","metin":"1,1071","deger":1.1071}]}
+tablo: {"baslik":"Para Birimlerinin Dolar Karşısındaki Değişimi","sutunlar":["Para Birimi","Değişim Oranı"],"satirlar":[["İsveç kronu","yüzde -0,9"],["İngiliz sterlini","yüzde -0,5"],["Euro","yüzde -0,4"]]}
+grafik: {"baslik":"Dolar Karşısında Bazı Para Birimleri ve Endeks","simge":"sepet","birimEtiket":"değer","birim":10,"satirlar":[{"etiket":"Dolar Endeksi","metin":"106,28","deger":106.28},{"etiket":"Japon Yeni","metin":"162,06","deger":162.06},{"etiket":"İngiliz Sterlini","metin":"1,2774","deger":1.2774},{"etiket":"Euro","metin":"1,1071","deger":1.1071}]}
 why_matters: "Fed'in para politikası kararları ve buna dair beklentiler, küresel piyasalardaki para birimlerinin değerini doğrudan etkiliyor."
 key_points:
   - "Dolar endeksi 106,28 seviyesine ulaşarak Mart 2025'ten bu yana en yüksek düzeye çıktı."

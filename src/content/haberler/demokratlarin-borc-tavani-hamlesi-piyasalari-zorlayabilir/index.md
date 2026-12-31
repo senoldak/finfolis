@@ -1,5 +1,5 @@
 ---
-title: "Demokratların borç tavanı hamlesi piyasaları zorlayabilir"
+title: "Demokratların Borç Tavanı Hamlesi Piyasaları Zorlayabilir"
 description: "Demokratlar, Başkan Donald Trump'tan taviz koparmak için bir sonraki borç tavanı artışını kullanmaya hazırlanıyor. Hazine Bakanlığı 2027 yılında borçlanma sınırına ulaşabilir."
 date: 2026-11-04T17:32:26.000Z
 category: "piyasalar"

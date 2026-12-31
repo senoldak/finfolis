@@ -1,5 +1,5 @@
 ---
-title: "Polymarket hesapları Küba saldırısı öncesi bahis yaptı"
+title: "Polymarket Hesapları Küba Saldırısı Öncesi Bahis Yaptı"
 description: "Analitik firması BETINT raporuna göre, yeni açılan hesaplar ABD'nin Küba'ya yönelik askeri saldırısından önce kazançlı bahisler yaptı."
 date: 2026-12-28T19:10:00.000Z
 category: "piyasalar"

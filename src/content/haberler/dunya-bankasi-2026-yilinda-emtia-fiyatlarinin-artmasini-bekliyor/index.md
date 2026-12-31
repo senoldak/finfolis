@@ -1,5 +1,5 @@
 ---
-title: "Dünya Bankası 2026 yılında emtia fiyatlarının artmasını bekliyor"
+title: "Dünya Bankası 2026 Yılında Emtia Fiyatlarının Artmasını Bekliyor"
 description: "Dünya Bankası, Orta Doğu'daki savaş ve diğer şoklar nedeniyle küresel emtia fiyatlarının 2026 yılında yüzde 23 artacağını bildirdi. Artan enerji maliyetleri ve ticaret aksaklıklarının enflasyon riskini tetikleyebileceği belirtildi."
 date: 2026-10-28T13:37:07.000Z
 category: "ekonomi"

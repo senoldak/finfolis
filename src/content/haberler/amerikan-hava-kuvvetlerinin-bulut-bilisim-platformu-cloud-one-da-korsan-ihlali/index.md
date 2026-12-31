@@ -1,5 +1,5 @@
 ---
-title: "Amerikan Hava Kuvvetlerinin bulut bilişim platformu Cloud One'da korsan ihlali"
+title: "Amerikan Hava Kuvvetlerinin Bulut Bilişim Platformu Cloud One'da Korsan İhlali"
 description: "Amerikan Hava Kuvvetlerinin bulut bilişim platformu Cloud One'da bir ihlal tespit edildi ve bu durum operasyonlarda aksamalara yol açtı. İhlal, sistemin yükseltme çalışmaları sırasında ortaya çıktı."
 date: 2026-11-27T17:10:49.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Ödeme platformu Coinflow 42 milyon dolar yatırım aldı"
+title: "Ödeme Platformu Coinflow 42 Milyon Dolar Yatırım Aldı"
 description: "Coinflow, yapay zekâ destekli alışverişlerde ödeme süreçlerini hızlandırmak için 42 milyon dolar yatırım aldı. Temmuz ayında tamamlanan turla birlikte şirketin toplam fon büyüklüğü 70 milyon doları aştı."
 date: 2026-12-16T13:30:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "500 milyon dolar"
   - etiket: "Çalışan sayısı"
     deger: "100"
-grafik: {"baslik":"Yapay zeka destekli alışveriş verileri","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Alışverişte yapay zeka kullanımı","metin":"53","deger":53},{"etiket":"Satın alma kararına etki","metin":"29","deger":29}]}
+grafik: {"baslik":"Yapay Zeka Destekli Alışveriş Verileri","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Alışverişte yapay zeka kullanımı","metin":"53","deger":53},{"etiket":"Satın alma kararına etki","metin":"29","deger":29}]}
 why_matters: "Yapay zekâ destekli alışverişlerin yaygınlaşması, geleneksel ödeme sistemlerinin hız ihtiyacını artırıyor. Coinflow, bu alanda finansal işlem sürelerini kısaltmayı hedefliyor."
 key_points:
   - "42 milyon dolar yatırım"

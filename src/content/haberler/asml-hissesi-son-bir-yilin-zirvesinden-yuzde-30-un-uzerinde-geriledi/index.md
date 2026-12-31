@@ -1,5 +1,5 @@
 ---
-title: "ASML hissesi son bir yılın zirvesinden yüzde 30'un üzerinde geriledi"
+title: "ASML Hissesi Son Bir Yılın Zirvesinden Yüzde 30'un Üzerinde Geriledi"
 description: "ASML hissesi, son 12 ayın en yüksek kapanışı olan €1.721,40 seviyesinin yüzde 30,2 altında; son kapanış €1.201,20."
 date: 2026-11-23T21:00:00.000Z
 category: "borsa"

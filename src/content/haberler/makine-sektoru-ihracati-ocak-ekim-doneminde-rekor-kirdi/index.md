@@ -1,5 +1,5 @@
 ---
-title: "Makine sektörü ihracatı ocak-ekim döneminde rekor kırdı"
+title: "Makine Sektörü İhracatı Ocak-Ekim Döneminde Rekor Kırdı"
 description: "Türkiye'nin makine ihracatı, yılın ilk on ayında 23,7 milyar dolara ulaşarak tüm zamanların en yüksek seviyesine çıktı. İhracat hacmindeki düşüşe rağmen birim fiyatlardaki artış bu rekorun kırılmasında etkili oldu."
 date: 2026-11-22T07:48:48.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.q7AQMcBxZ7FKDag8.8LdIWFmULtTEUZTj8AXc9/p/6ULh7V4FLc/DwB3o0v1yWBUIxy90qXJxlsZipHOaYEsAwENe1lVJXClS5LotOGxwiw0mT8gHW97Q89Me8iIntr/AP/IiCpN6CXnaKsNksAQQgjTzB+sNrxYAwReMmifODYxosCGi+BNfnMRVETVioDcBaMXmdmmmV3/KL7AON2L2kk+UwWvs/LuA5wifVl0Ck72wO4ixEN8JNec="
-tablo: {"baslik":"Makine ihracatında öne çıkan ürün grupları","sutunlar":["Ürün Grubu","İhracat Değeri (Milyar Dolar)"],"satirlar":[["İçten yanmalı motorlar ve aksamları","2,1"],["İnşaat ve madencilik makineleri","1,9"],["Pompa ve kompresörler","1,4"]]}
+tablo: {"baslik":"Makine İhracatında Öne Çıkan Ürün Grupları","sutunlar":["Ürün Grubu","İhracat Değeri (Milyar Dolar)"],"satirlar":[["İçten yanmalı motorlar ve aksamları","2,1"],["İnşaat ve madencilik makineleri","1,9"],["Pompa ve kompresörler","1,4"]]}
 why_matters: "Makine sektörü, Türkiye'nin dış ticaret dengesi ve sanayi üretimi için kritik bir öneme sahiptir. Sektörün ihracat performansı ve Avrupa Birliği'nin yeni karbon düzenlemelerine uyum süreci, Türkiye'nin küresel rekabet gücünü doğrudan etkilemektedir."
 cover: kapak.png
 coverAlt: "Küresel · Makine sektörü ihracatı ocak-ekim döneminde rekor kırdı"

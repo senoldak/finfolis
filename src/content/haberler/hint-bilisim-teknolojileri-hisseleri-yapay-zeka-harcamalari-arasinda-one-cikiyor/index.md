@@ -1,5 +1,5 @@
 ---
-title: "Hint bilişim teknolojileri hisseleri yapay zeka harcamaları arasında öne çıkıyor"
+title: "Hint Bilişim Teknolojileri Hisseleri Yapay Zeka Harcamaları Arasında Öne Çıkıyor"
 description: "Yapay zeka altyapı maliyetlerinin küresel teknoloji devleri üzerindeki baskıyı artırmasıyla birlikte Hint bilişim teknolojileri hisseleri güvenli bir liman olarak öne çıkıyor. Aracı kurum Anand Rathi, Tech Mahindra, LTIMindtree ve Mphasis şirketlerini en iyi tercihler arasında gösteriyor."
 date: 2026-11-06T11:34:08.000Z
 category: "piyasalar"

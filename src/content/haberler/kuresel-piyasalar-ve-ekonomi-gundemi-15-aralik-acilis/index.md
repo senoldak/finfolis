@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve ekonomi gündemi · 15 Aralık, açılış"
+title: "Küresel Piyasalar ve Ekonomi Gündemi · 15 Aralık, Açılış"
 description: "Küresel piyasalarda ekonomik veriler ve şirket gelişmeleri takip ediliyor. Çin'in kasım ayına ilişkin ekonomik verileri beklentilerin altında kaldı."
 date: 2026-12-15T09:19:55.000Z
 category: "piyasalar"

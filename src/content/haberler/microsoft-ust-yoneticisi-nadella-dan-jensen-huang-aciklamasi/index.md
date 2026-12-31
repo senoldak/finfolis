@@ -1,5 +1,5 @@
 ---
-title: "Microsoft üst yöneticisi Nadella'dan Jensen Huang açıklaması"
+title: "Microsoft Üst Yöneticisi Nadella'dan Jensen Huang Açıklaması"
 description: "Microsoft Üst Yöneticisi Satya Nadella, eski Nvidia Üst Yöneticisi Jensen Huang hakkında değerlendirmelerde bulundu. Nadella, Huang'ın yeniden göreve dönüp dönmeyeceğinin Nvidia yönetim kurulunun kararı olduğunu belirtti."
 date: 2026-11-17T19:58:45.000Z
 category: "ekonomi"

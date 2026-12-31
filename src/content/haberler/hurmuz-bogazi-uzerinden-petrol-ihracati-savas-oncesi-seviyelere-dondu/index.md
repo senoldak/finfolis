@@ -1,5 +1,5 @@
 ---
-title: "Hürmüz Boğazı üzerinden petrol ihracatı savaş öncesi seviyelere döndü"
+title: "Hürmüz Boğazı Üzerinden Petrol İhracatı Savaş Öncesi Seviyelere Döndü"
 description: "Körfez ülkeleri, artan tanker saldırılarına rağmen mekik taşımacılığı ve gemiden gemiye transfer yöntemleriyle petrol sevkiyatını yeniden artırdı. Orta Doğu'dan Çin'e giden süper tankerlerin navlun ücretleri, 2025 yılı ortalamasının 12,6 katına ulaştı."
 date: 2026-12-21T00:00:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "2,5 milyon varil"
   - etiket: "Rystad Energy arz fazlası tahmini (günlük)"
     deger: "5 milyon varil"
-tablo: {"baslik":"Petrol piyasası arz fazlası tahminleri (2027)","sutunlar":["Kurum","Günlük Arz Fazlası (Varil)"],"satirlar":[["Uluslararası Enerji Ajansı (IEA)","2,5 milyon"],["Rystad Energy","5 milyon"]]}
+tablo: {"baslik":"Petrol Piyasası Arz Fazlası Tahminleri (2027)","sutunlar":["Kurum","Günlük Arz Fazlası (Varil)"],"satirlar":[["Uluslararası Enerji Ajansı (IEA)","2,5 milyon"],["Rystad Energy","5 milyon"]]}
 why_matters: "Hürmüz Boğazı'ndaki risklerin sürmesi, ihracat hacmi artsa bile yüksek navlun maliyetleri ve jeopolitik primler nedeniyle küresel enerji fiyatlarının yüksek kalmasına neden oluyor."
 key_points:
   - "Fujairah'taki ham petrol yüklemeleri şubat-kasım döneminde 6 kat arttı."

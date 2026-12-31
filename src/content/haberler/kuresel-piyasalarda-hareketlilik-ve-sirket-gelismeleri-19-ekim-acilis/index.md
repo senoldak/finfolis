@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda hareketlilik ve şirket gelişmeleri · 19 Ekim, açılış"
+title: "Küresel Piyasalarda Hareketlilik ve Şirket Gelişmeleri · 19 Ekim, Açılış"
 description: "Küresel piyasalarda borsa ve kripto varlıklar yükselirken, bazı şirketler kâr artışlarıyla gündeme geldi. Fransa'daki olaylar ekonomi üzerindeki baskıları artırdı."
 date: 2026-10-19T05:12:40.000Z
 category: "piyasalar"

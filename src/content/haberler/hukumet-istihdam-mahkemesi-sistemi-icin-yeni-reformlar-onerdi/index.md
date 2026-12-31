@@ -1,5 +1,5 @@
 ---
-title: "Hükümet istihdam mahkemesi sistemi için yeni reformlar önerdi"
+title: "Hükümet İstihdam Mahkemesi Sistemi İçin Yeni Reformlar Önerdi"
 description: "Adalet Bakanlığı tarafından duyurulan istişare süreci 11 Şubat 2027 tarihine kadar açık kalacak. Eylül sonu itibarıyla bekleyen dava sayısı 77.000 seviyesine ulaştı."
 date: 2026-12-16T11:40:50.000Z
 category: "piyasalar"

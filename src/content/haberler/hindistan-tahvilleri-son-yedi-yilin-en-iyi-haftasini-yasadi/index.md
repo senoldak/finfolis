@@ -1,5 +1,5 @@
 ---
-title: "Hindistan tahvilleri son yedi yılın en iyi haftasını yaşadı"
+title: "Hindistan Tahvilleri Son Yedi Yılın En İyi Haftasını Yaşadı"
 description: "Hindistan devlet tahvilleri, ham petrol fiyatlarındaki düşüşün etkisiyle bu hafta gelişen Asya piyasalarına öncülük etti. Gösterge 10 yıllık tahvil verimi, ekim 2019'dan bu yana en keskin haftalık düşüşünü kaydetti."
 date: 2026-11-06T12:02:52.000Z
 category: "piyasalar"

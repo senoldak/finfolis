@@ -1,5 +1,5 @@
 ---
-title: "Venezuela muhalefeti enerji sektörüne 200 milyar dolar yatırım hedefliyor"
+title: "Venezuela Muhalefeti Enerji Sektörüne 200 Milyar Dolar Yatırım Hedefliyor"
 description: "Venezuela'da muhalefet lideri Maria Corina Machado, önümüzdeki on yıl içinde enerji sektörüne 200 milyar dolarlık yatırım çekmeyi planladıklarını açıkladı. Bu kapsamda sektörde kapsamlı reformlar ve bağımsız düzenleyici kurumların oluşturulması hedefleniyor."
 date: 2026-12-02T23:00:00.000Z
 category: "piyasalar"

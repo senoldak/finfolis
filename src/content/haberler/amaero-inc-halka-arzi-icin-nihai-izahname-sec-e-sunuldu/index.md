@@ -1,5 +1,5 @@
 ---
-title: "Amaero Inc. halka arzı için nihai izahname SEC'e sunuldu"
+title: "Amaero Inc. Halka Arzı İçin Nihai İzahname SEC'e Sunuldu"
 description: "Amaero Inc. hisse başına 4,25 dolar fiyatla ilk halka arz izahnamesini Menkul Kıymetler ve Borsa Komisyonu'na sundu. Şirket, Nasdaq Capital Market'te \"AMRO\" koduyla işlem görmek üzere onay aldı."
 date: 2026-10-15T12:34:47.000Z
 category: "borsa"

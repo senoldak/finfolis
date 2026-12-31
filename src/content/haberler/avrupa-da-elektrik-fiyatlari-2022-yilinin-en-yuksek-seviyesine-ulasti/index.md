@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'da elektrik fiyatları 2022 yılının en yüksek seviyesine ulaştı"
+title: "Avrupa'da Elektrik Fiyatları 2022 Yılının En Yüksek Seviyesine Ulaştı"
 description: "Avrupa'da rüzgar ve güneş enerjisi üretiminin azalmasıyla elektrik fiyatları 2022 yılından bu yana görülen en yüksek seviyelere çıktı. Fransa'da bir günlük elektrik fiyatları megavatsaat başına 374 dolar (334 euro) olarak belirlendi."
 date: 2026-11-09T16:30:00.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "10 Ekim 2026"
   olay: "Haftanın ilk işlem gününde elektrik piyasası verileri takip ediliyor."
-grafik: {"baslik":"Pazartesi günü elektrik fiyatları","simge":"sepet","birimEtiket":"dolar / megavatsaat","birim":50,"satirlar":[{"etiket":"Fransa","metin":"374","deger":374},{"etiket":"Almanya","metin":"386","deger":386},{"etiket":"Almanya zirve","metin":"672","deger":672}]}
+grafik: {"baslik":"Pazartesi Günü Elektrik Fiyatları","simge":"sepet","birimEtiket":"dolar / megavatsaat","birim":50,"satirlar":[{"etiket":"Fransa","metin":"374","deger":374},{"etiket":"Almanya","metin":"386","deger":386},{"etiket":"Almanya zirve","metin":"672","deger":672}]}
 why_matters: "Yenilenebilir enerji üretimindeki düşüş, Avrupa'da elektrik fiyatlarının 2022 zirvelerine çıkmasına yol açıyor."
 key_points:
   - "Fransa'da bir günlük elektrik fiyatları megavatsaat başına 374 dolar (334 euro) oldu."

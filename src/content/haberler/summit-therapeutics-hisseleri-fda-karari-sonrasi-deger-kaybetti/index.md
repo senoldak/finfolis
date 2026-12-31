@@ -1,5 +1,5 @@
 ---
-title: "Summit Therapeutics hisseleri FDA kararı sonrası değer kaybetti"
+title: "Summit Therapeutics Hisseleri FDA Kararı Sonrası Değer Kaybetti"
 description: "ABD Gıda ve İlaç Dairesi'nin (FDA) Summit Therapeutics'in akciğer kanseri ilacına onay vermemesi üzerine şirketin hisseleri yüzde 14 düştü. Kurum, ilacın ileri evre çalışmalarda beklenen sağkalım faydasını sağlayamadığını belirtti."
 date: 2026-11-16T15:48:04.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Uluslararası Mücevherat Enstitüsü hisseleri ikinci çeyrekte yükseldi"
+title: "Uluslararası Mücevherat Enstitüsü Hisseleri İkinci Çeyrekte Yükseldi"
 description: "Uluslararası Mücevherat Enstitüsü hisseleri yüzde 10 artarak üst devre kesiciye ulaştı. Şirketin net kârı yıl bazında yüzde 43 oranında arttı."
 date: 2026-10-22T06:30:25.000Z
 category: "piyasalar"

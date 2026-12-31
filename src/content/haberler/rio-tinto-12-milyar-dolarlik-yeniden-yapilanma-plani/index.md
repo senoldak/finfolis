@@ -1,5 +1,5 @@
 ---
-title: "Rio Tinto'dan 12 milyar dolarlık yeniden yapılanma planı"
+title: "Rio Tinto'dan 12 Milyar Dolarlık Yeniden Yapılanma Planı"
 description: "Madencilik şirketi Rio Tinto, portföyünü sadeleştirmek ve bakır üretimine odaklanmak amacıyla 12 milyar dolara (9,3 milyar sterlin) kadar kaynak yaratmayı hedefleyen bir plan açıkladı. Şirket, bu kapsamda bazı varlıklarını elden çıkararak hissedarlarına 2 milyar dolar geri ödeme yapmayı planlıyor."
 date: 2026-12-14T11:07:45.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Şirketin varlıklardan daha fazla verim almayı hedeflediği dönem."
-tablo: {"baslik":"Rio Tinto'nun yeniden yapılanma kapsamındaki finansal işlemleri","sutunlar":["İşlem","Tutar (Milyar Dolar)"],"satirlar":[["Varlık satışı hedefi","12"],["Enerji altyapısı satışı","3,5"],["Bakır yatırımı","4"],["Hissedar geri ödemesi","2"],["Gümüş üretimi anlaşması","2,75"]]}
+tablo: {"baslik":"Rio Tinto'nun Yeniden Yapılanma Kapsamındaki Finansal İşlemleri","sutunlar":["İşlem","Tutar (Milyar Dolar)"],"satirlar":[["Varlık satışı hedefi","12"],["Enerji altyapısı satışı","3,5"],["Bakır yatırımı","4"],["Hissedar geri ödemesi","2"],["Gümüş üretimi anlaşması","2,75"]]}
 why_matters: "Rio Tinto'nun bu adımı, madencilik sektöründe yapay zekâ ve elektrifikasyon kaynaklı bakır talebini karşılamaya yönelik stratejik bir dönüşümü temsil ediyor. Şirketin portföyünü sadeleştirme çabası, operasyonel verimliliği artırma hedefiyle ilişkilendiriliyor."
 key_points:
   - "Rio Tinto, varlık satışlarıyla 12 milyar dolara (9,3 milyar sterlin) kadar kaynak yaratmayı hedefliyor."

@@ -1,5 +1,5 @@
 ---
-title: "Nvidia gelir büyüme tahminini yükseltti"
+title: "Nvidia Gelir Büyüme Tahminini Yükseltti"
 description: "Yapay zekâ çipi üreticisi Nvidia, üçüncü çeyrekte gelirini yüzde 103 artırarak 115,84 milyar dolara çıkardı. Şirket, gelecek mali yıl için gelir büyüme beklentisini de yukarı yönlü revize etti."
 date: 2026-11-18T01:18:41.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 74,9"
   - etiket: "Hisse geri alımı"
     deger: "22 milyar dolar"
-tablo: {"baslik":"Nvidia 2027 üçüncü çeyrek sonuçları","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["Gelir (milyar dolar)","115,84","109,11"],["Hisse başı kâr (dolar)","2,68","2,48"],["Brüt kâr marjı","yüzde 74,9","yüzde 74,27"]]}
+tablo: {"baslik":"Nvidia 2027 Üçüncü Çeyrek Sonuçları","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["Gelir (milyar dolar)","115,84","109,11"],["Hisse başı kâr (dolar)","2,68","2,48"],["Brüt kâr marjı","yüzde 74,9","yüzde 74,27"]]}
 why_matters: "Şirketin liderlik değişikliğine rağmen büyüme hedeflerini yükseltmesi ve güçlü finansal sonuçlar açıklaması, yapay zekâ çip pazarındaki talebin devamlılığına dair piyasa beklentilerini şekillendiriyor."
 key_points:
   - "Gelir yıllık bazda yüzde 103 artışla 115,84 milyar dolara ulaştı."

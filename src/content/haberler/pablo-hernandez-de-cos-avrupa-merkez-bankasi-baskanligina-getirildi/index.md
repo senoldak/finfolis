@@ -1,5 +1,5 @@
 ---
-title: "Pablo Hernández de Cos Avrupa Merkez Bankası başkanlığına getirildi"
+title: "Pablo Hernández de Cos Avrupa Merkez Bankası Başkanlığına Getirildi"
 description: "İspanya Merkez Bankası eski başkanı Pablo Hernández de Cos, Avrupa Merkez Bankası'nın yeni başkanı olarak onaylandı. 55 yaşındaki ekonomist, kurumun yönetim konseyinde daha önce de görev yapmıştı."
 date: 2026-11-27T05:00:52.000Z
 category: "ekonomi"

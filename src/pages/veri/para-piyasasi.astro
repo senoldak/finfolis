@@ -66,7 +66,7 @@ const noktalar2 = satirlar.map((s) => [gunAnahtari(s.tarih), milyar(s.net), mily
 
 const tablo = satirlar.slice(-12).reverse();
 
-const baslik = 'Para piyasası';
+const baslik = 'Para Piyasası';
 const description = son
   ? `${gunYaz(son.tarih)} itibarıyla TCMB bir haftalık repo faizi ${oranYaz(son.repo)}, faiz koridoru ${yuzdeYaz(son.borcAlma)}–${yuzdeYaz(son.borcVerme)}, ağırlıklı ortalama fonlama maliyeti ${yuzdeYaz(son.aofm)}. TCMB net fonlaması ${milyarYaz(son.net)}.`
   : 'TCMB faiz koridoru, ağırlıklı ortalama fonlama maliyeti (AOFM), bankalararası gecelik faiz ve TCMB net fonlaması.';
@@ -108,7 +108,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Para piyasası: ${son ? gunYaz(son.tarih) : 'TCMB verisi'}`} description={description} noindex={!son}>
+<Base title={`Para Piyasası: ${son ? gunYaz(son.tarih) : 'TCMB verisi'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -152,7 +152,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Faiz koridoru ve fonlama maliyeti"
+            baslik="Faiz Koridoru ve Fonlama Maliyeti"
             ipucu="Yüzde, haftalık ortalama · Kesikli çizgiler koridorun alt ve üst sınırıdır · Dikey işaretler PPK kararlarıdır"
             kaynak="Kaynak: TCMB, piyasa verileri (TCMB EVDS)."
             siklik="hafta"
@@ -166,7 +166,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 hafta</h2>
+              <h2 class="bolum-baslik">Son 12 Hafta</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -199,7 +199,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 TCMB, bankalara gecelik vadede borç verdiği ve onlardan borç aldığı iki faizle bir koridor çizer. Bir haftalık
                 repo faizi politika faizidir. Ağırlıklı ortalama fonlama maliyeti (AOFM), TCMB’nin o gün bütün yollarla verdiği
@@ -214,7 +214,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <ZamanGrafik
-            baslik="TCMB net fonlaması"
+            baslik="TCMB Net Fonlaması"
             ipucu="Milyar TL, haftalık ortalama · Sıfırın altı, TCMB’nin piyasaya verdiğinden fazla Türk lirası çektiğini gösterir"
             kaynak="Kaynak: TCMB, net fonlama (TCMB EVDS)."
             siklik="hafta"

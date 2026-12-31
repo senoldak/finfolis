@@ -1,5 +1,5 @@
 ---
-title: "İsviçre küresel kripto vergi raporlama ağına dahil oluyor"
+title: "İsviçre Küresel Kripto Vergi Raporlama Ağına Dahil Oluyor"
 description: "İsviçre Federal Konseyi, otomatik kripto vergi bilgisi değişimi için 57 potansiyel ortağı onayladı. Düzenlemelerin 2028 yılında başlaması planlanıyor."
 date: 2026-11-27T11:22:42.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Dallas Fed enerji sektörü büyümesinde yavaşlama rapor etti"
+title: "Dallas Fed Enerji Sektörü Büyümesinde Yavaşlama Rapor Etti"
 description: "Enerji firmalarının faaliyet koşullarını ölçen iş faaliyeti endeksi, 2026 yılının dördüncü çeyreğinde geriledi. Maliyet baskılarının yüksek seyrettiği belirtildi."
 date: 2026-12-16T15:30:00.000Z
 category: "ekonomi"

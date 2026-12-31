@@ -1,5 +1,5 @@
 ---
-title: "Marvell, Lumentum'u 115 milyar dolara satın alıyor"
+title: "Marvell, Lumentum'u 115 Milyar Dolara Satın Alıyor"
 description: "Marvell Technology, veri merkezi bileşeni üreticisi Lumentum'u borçlar dâhil 115 milyar dolarlık hisse karşılığı anlaşmayla satın alacağını açıkladı. 2 Kasım 2026 tarihinde duyurulan işlem, yapay zekâ harcama patlamasının en büyük kurumsal hamleleri arasında yer alıyor."
 date: 2026-11-02T13:15:54.000Z
 category: "piyasalar"

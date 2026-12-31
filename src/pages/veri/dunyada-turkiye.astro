@@ -38,7 +38,7 @@ const kartlar = sonuclar.map((s) => {
   return { s, g, cubuklar, sifir, notlar, indir: `/kartlar/dunyada-turkiye/${slug(s.k)}.png` };
 });
 
-const baslik = 'Türkiye dünyada kaçıncı?';
+const baslik = 'Türkiye Dünyada Kaçıncı?';
 const trTufe = sonuclar.find((x) => x.k === 'tufe');
 const description = `Türkiye'nin büyüme, enflasyon, işsizlik, faiz ve reel faizde 23 ekonomi arasındaki sırası${trTufe?.uygun ? `; yıllık enflasyonda ${trTufe.n} ekonomi arasında ${trTufe.yon} ${trTufe.yonSira}.` : '.'} Kaynak OECD ve BIS; paylaşılabilir kartlarla.`;
 const yol = [
@@ -69,7 +69,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`${baslik} Büyüme, enflasyon ve faizde sıralama`} description={description}>
+<Base title={`${baslik} Büyüme, Enflasyon ve Faizde Sıralama`} description={description}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -135,7 +135,7 @@ const jsonLd = sayfaSemasi({
           )}
           {notlar.length > 0 && <p class="veri-notu dt-not">{notlar.join(' ')}</p>}
           <details class="dt-detay">
-            <summary>Tam sıralama</summary>
+            <summary>Tam Sıralama</summary>
             <table class="cizelge veri-tablo">
               <thead>
                 <tr>

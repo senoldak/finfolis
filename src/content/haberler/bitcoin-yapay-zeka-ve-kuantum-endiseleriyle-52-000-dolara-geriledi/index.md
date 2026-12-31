@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin yapay zekâ ve kuantum endişeleriyle 52.000 dolara geriledi"
+title: "Bitcoin Yapay Zekâ ve Kuantum Endişeleriyle 52.000 Dolara Geriledi"
 description: "Bitcoin, yapay zekâ ve kuantum güvenlik kaygılarının tetiklediği satışlarla 28 ayın en düşük seviyesine geriledi. Toplam kripto para piyasasından yaklaşık 200 milyar dolar silindi."
 date: 2026-12-03T12:02:13.000Z
 category: "kripto"

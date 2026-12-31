@@ -1,5 +1,5 @@
 ---
-title: "Microsoft mali yılın ilk çeyrek sonuçlarını açıklayacak"
+title: "Microsoft Mali Yılın İlk Çeyrek Sonuçlarını Açıklayacak"
 description: "Microsoft, çarşamba günü piyasa kapanışının ardından yayımlayacağı raporla ilk kez Azure bulut gelirlerini dolar cinsinden paylaşacak. Analistler, şirketin 90,69 milyar dolar gelir ve hisse başına 4,73 dolar kâr açıklamasını bekliyor."
 date: 2026-10-28T16:00:01.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "32,32 milyar dolar"
   - etiket: "Sermaye harcaması beklentisi"
     deger: "50,67 milyar dolar"
-tablo: {"baslik":"Microsoft ve piyasa performans karşılaştırması","sutunlar":["Gösterge","Yıl başından bu yana değişim"],"satirlar":[["Microsoft hisseleri","yüzde 10"],["S&P 500 endeksi","yüzde 13"]]}
+tablo: {"baslik":"Microsoft ve Piyasa Performans Karşılaştırması","sutunlar":["Gösterge","Yıl başından bu yana değişim"],"satirlar":[["Microsoft hisseleri","yüzde 10"],["S&P 500 endeksi","yüzde 13"]]}
 why_matters: "Microsoft'un yapay zeka yatırımları için harcadığı yüksek tutarlara rağmen nakit akışını nasıl yönettiği ve bulut birimi Azure'un büyüme hızı, teknoloji sektörünün genel sağlığı açısından kritik bir gösterge kabul ediliyor."
 key_points:
   - "Analistlerin çeyreklik gelir beklentisi 90,69 milyar dolar"

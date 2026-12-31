@@ -1,5 +1,5 @@
 ---
-title: "Avustralya'nın sıvılaştırılmış doğal gaz geliri altın ihracatını geçecek"
+title: "Avustralya'nın Sıvılaştırılmış Doğal Gaz Geliri Altın İhracatını Geçecek"
 description: "Avustralya hükümetinin projeksiyonlarına göre, 2026-2027 döneminde sıvılaştırılmış doğal gaz (LNG) ihracat gelirinin 76 milyar Avustralya dolarına ulaşması bekleniyor. Bu artışla birlikte LNG, ülkenin en büyük ikinci ihraç kalemi haline gelerek altın gelirlerini geride bırakacak."
 date: 2026-12-21T15:30:00.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "67 milyar AUS$"
   - etiket: "LNG geliri (2030-31 tahmini)"
     deger: "42 milyar AUS$"
-tablo: {"baslik":"Avustralya'nın 2026-2027 ihracat gelir tahminleri","sutunlar":["İhraç Kalemi","Gelir (Milyar AUS$)"],"satirlar":[["Sıvılaştırılmış Doğal Gaz (LNG)","76"],["Altın","67"]]}
+tablo: {"baslik":"Avustralya'nın 2026-2027 İhracat Gelir Tahminleri","sutunlar":["İhraç Kalemi","Gelir (Milyar AUS$)"],"satirlar":[["Sıvılaştırılmış Doğal Gaz (LNG)","76"],["Altın","67"]]}
 why_matters: "Enerji fiyatlarındaki ani yükselişlerin, ülkelerin ihracat gelir yapısını ve ekonomik dengelerini kısa vadede nasıl değiştirebileceğini göstermesi açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Küresel · Avustralya'nın sıvılaştırılmış doğal gaz geliri altın ihracatını geçecek"

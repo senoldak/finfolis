@@ -1,5 +1,5 @@
 ---
-title: "Ripple final OCC approval for trust bank"
+title: "Ripple Final OCC Approval for Trust Bank"
 description: "Ripple, Ripple National Trust Bank'ı kurmak için OCC'den nihai onay aldı. Banka, 2,6 milyar dolarlık RLUSD stablecoin'in rezervlerini yönetecek."
 date: 2026-10-27T10:16:46.000Z
 category: "kripto"

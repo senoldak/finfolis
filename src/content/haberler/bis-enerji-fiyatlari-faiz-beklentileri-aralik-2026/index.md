@@ -11,7 +11,7 @@ dizi:
   sira: 1
   toplam: 6
 uretim: yazi-isleri
-title: "BIS'e göre enerji fiyatları faiz beklentilerini yukarı çekti"
+title: "BIS'e Göre Enerji Fiyatları Faiz Beklentilerini Yukarı Çekti"
 description: "BIS'in Aralık 2026 raporuna göre enerji fiyatlarındaki dalgalanma enflasyon görünümünü bulanıklaştırdı, piyasalar daha sıkı bir para politikası fiyatladı."
 category: "piyasalar"
 why_matters: "BIS'e göre enerji fiyatlarındaki dalgalanma enflasyon görünümünü bulanıklaştırdı ve piyasaları daha sıkı bir politika patikası fiyatlamaya yöneltti."
@@ -25,7 +25,7 @@ Brent petrolün ortalama fiyatı Kasım 2026'da bir önceki aya göre %22,8 dü�
 
 Merkez bankası faizinin önümüzdeki yıllarda izleyeceği düşünülen yola politika patikası deniyor; bu yol piyasa fiyatlarından okunur, bir karar değildir. Enerjiden bu patikaya uzanan zincirin halkaları aynı sağlamlıkta değil. Euro bölgesinde enflasyon petrolle aynı dönemde yükselip geriledi, ABD'de tablo daha karışık; enflasyondan kısa vadeli faiz beklentisine geçişi BIS doğrudan kuruyor. Uzun vadeli faizlere gelindiğinde ise rapor başka etkenleri de sayıyor. Türkiye'deki okur için ayrıca bir yön farkı var: gelişmiş ekonomilerde politika faizi yükselirken Türkiye'de geriledi.
 
-## Petrol geriledi, doğal gaz ve motorin yüksek kaldı
+## Petrol Geriledi, Doğal Gaz ve Motorin Yüksek Kaldı
 
 Petrol sonbaharda iki yönlü hareket etti. Hesapladığımız aylık değişimlere göre Brent'in ortalama fiyatı ağustostan ekime %36,1 arttı, kasımda bu artışın büyük bölümünü geri verdi. Yine de kasım ortalaması, Şubat 2026'daki düzeyin %34,9 üzerindeydi; Avrupa Merkez Bankası (ECB) de enerji şokunun martta başladığını ve son aylarda daha kalıcı hâle geldiğini belirtiyor.
 
@@ -38,7 +38,7 @@ Yalnız ham petrole bakmak tabloyu eksik bırakır. BIS'e göre doğal gaz fiyat
 
 Rapor bu ayrımı, tüketici fiyatlarını ölçen sepetlere akaryakıt ve doğal gaz doğrudan girdiği, ham petrol ise girmediği için yapıyor. Petrolün kasımdaki düşüşü bu yüzden hanenin ödediği enerji fiyatına aynı ölçüde yansımayabilir.
 
-## Enflasyon tahmini euro bölgesinde daha çok yükseldi
+## Enflasyon Tahmini Euro Bölgesinde Daha Çok Yükseldi
 
 BIS'e göre büyük gelişmiş ekonomilerde enflasyon hızlandı ve 2027 yılı tahminleri yukarı çekildi, ama revizyonun büyüklüğü ülkeden ülkeye belirgin biçimde değişti. Merkez bankalarının kendi projeksiyonları bu farkı gösteriyor.
 
@@ -56,7 +56,7 @@ ABD'de tablo daha karışık. Hesabımıza göre tüketici fiyatlarındaki enerj
 ![Eğim grafiği: ABD'de enerji artışı yavaşlarken genel enflasyon hızlandı: Ağu 2026: Genel enflasyon: %3,4, Enerji: %16,3; Kas 2026: Genel enflasyon: %3,7, Enerji: %13,9.](./graf-3.svg)
 *Tüketici fiyatlarında yıllık değişim, yüzde. Kaynak: BLS (FRED).*
 
-## Beklenti ABD ve Birleşik Krallık'ta euro bölgesindekinden çok arttı
+## Beklenti ABD ve Birleşik Krallık'ta Euro Bölgesindekinden Çok Arttı
 
 Rapora göre piyasalar, Japonya dışındaki büyük gelişmiş ekonomilerde daha hızlı bir sıkılaşma fiyatladı. 2027'nin sonu için beklenen politika faizindeki artış Birleşik Krallık'ta yaklaşık 35 baz puanla en yüksek; euro bölgesinde ise yaklaşık 8 baz puanda kaldı.
 
@@ -71,7 +71,7 @@ Buna göre pahalı enerji faiz beklentisini tek yöne itmiyor. BIS'in anlattığ
 
 Birleşik Krallık bu okumaya tam oturmuyor. Orası da ABD dışındaki gelişmiş ekonomilerden biri, ama beklenti orada ABD'dekinden de fazla arttı. Tutanak ekim sonunda yapılan toplantıya, BIS'in ölçümü ise kasım sonuna kadar uzanan döneme ait; iki belge aynı dönemi kapsamıyor.
 
-## Fed yetkililerinin tahmini de piyasayla aynı yönde yükseldi
+## Fed Yetkililerinin Tahmini de Piyasayla Aynı Yönde Yükseldi
 
 Piyasanın 2027'nin sonu için ABD politika faizi beklentisi, BIS'e göre %4,5'e yaklaştı. Fed yetkililerinin Eylül 2026'da yayımlanan projeksiyonunda aynı yıl için en yüksek tahmin %4,4, medyan ise %4,1'di. Piyasa, kasım sonunda eylüldeki bütün Fed tahminlerinin üzerinde bir faiz fiyatlıyordu.
 
@@ -84,7 +84,7 @@ Ekim toplantısının tutanağında da enerji anılıyor: katılımcıların bü
 
 Euro bölgesinde de ECB, 17 Aralık 2026'da faizlerini 25 baz puan artırdı ve mevduat faizi %2,75 oldu. Kurum, kararın yüksek enerji fiyatlarının daha geniş enflasyona geçişini sınırlamaya yardımcı olacağını belirtiyor.
 
-## Uzun vadeli faizde enerjinin payı daha az görünür
+## Uzun Vadeli Faizde Enerjinin Payı Daha Az Görünür
 
 Kısa vadeli beklentilerde enerji BIS'in anlatımının merkezinde dururken daha uzak yıllara bakıldığında açıklama değişiyor. Rapora göre beş yıl sonrası için piyasadan okunan kısa vadeli faiz, yakın dönem politika patikasındaki değişimlere görece az duyarlı. Bu faiz de yükseldiği için BIS, yatırımcıların, faizin eninde sonunda yerleşeceği düzeyi yeniden değerlendirmiş olabileceğini söylüyor.
 
@@ -94,7 +94,7 @@ Tahvil faizlerinde de benzer bir tablo var. BIS'in aktardığına göre uzun vad
 
 Dönemin başı ile sonu karşılaştırıldığında ülkeler ayrı yönlere gidiyor. Uzun vadeli devlet tahvili faizi ABD'de 15 baz puan yukarıda, Almanya'da 7 baz puan, Japonya'da 28 baz puan aşağıdaydı. Enerji şoku ortak olduğu hâlde uzun vadeli faizlerin farklı yönlere gitmesi, enerjinin tek başına yeterli bir açıklama olmadığını düşündürüyor.
 
-## Türkiye'de akaryakıt hızlandı, politika faizi indi
+## Türkiye'de Akaryakıt Hızlandı, Politika Faizi İndi
 
 Türkiye'de de akaryakıt fiyatlarının yıllık artışı sonbaharda hızlandı, genel enflasyon ise aynı dönemde yavaşladı. Kişisel araçlarda kullanılan yakıt ve yağların yıllık fiyat artışı Ağustos 2026'da %42 iken ekimde %63,2'ye çıktı, kasımda %54,7'ye geriledi. Aynı kalemdeki artış, enerji şokundan önceki son ay olan Şubat 2026'da %20,2 düzeyindeydi.
 
@@ -109,7 +109,7 @@ TCMB'nin aynı tarihli duyurusunda enerji hem gerileyen fiyat hem de süren risk
 
 Türkiye için BIS'in ölçtüğüne benzer bir piyasa beklentisi serisi elimizde yok; bu yüzden karşılaştırma beklentiyle değil, gerçekleşen politika faiziyle yapıldı. Seriler, aynı dönemde faizlerin farklı yönlere gittiğini gösteriyor; Türkiye'deki indirimin enerji fiyatlarıyla ilişkisini ya da iki hareket arasında bir neden-sonuç bağı bulunup bulunmadığını göstermiyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 BIS'in 7 Aralık 2026 tarihli raporunun 3. sayfasındaki rakamları ve bu sayfanın yer aldığı bölümün anlatımını temel aldık. Raporun faiz beklentisi rakamları yaklaşık değerlerdir ve 4 Eylül ile 27 Kasım 2026 arasındaki net değişimi gösterir; aradaki iniş çıkışlar bu rakamlarda görünmez. Bu nedenle petrolün ekimdeki tepesinde beklentinin nerede olduğunu ve kasımdaki düşüşe ne kadar karşılık verdiğini bu rakamlardan çıkarmak mümkün değil. Piyasadan okunan beklenti, kurumların kendi tahminlerinden ayrı bir ölçüdür. Tek bir sayı olarak verilen beklenti, yatırımcılar arasındaki görüş ayrılığını da göstermez.
 

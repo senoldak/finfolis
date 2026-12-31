@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka çip hisselerinde sert düşüş"
+title: "Yapay Zeka Çip Hisselerinde Sert Düşüş"
 description: "Yapay zeka çip hisseleri, artan tahvil faizleri ve dalgalanmanın etkisiyle 13 Ekim 2026 tarihinde geriledi. KOSPI endeksi yüzde 6'dan fazla düşüş kaydetti."
 date: 2026-10-13T18:06:37.000Z
 category: "piyasalar"

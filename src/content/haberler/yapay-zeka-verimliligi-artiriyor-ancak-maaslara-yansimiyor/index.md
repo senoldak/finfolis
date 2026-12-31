@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ verimliliği artırıyor ancak maaşlara yansımıyor"
+title: "Yapay Zekâ Verimliliği Artırıyor Ancak Maaşlara Yansımıyor"
 description: "Anthropic ekonomik endeksine göre yapay zekânın yoğun olduğu sektörlerde verimlilik artışı hızlandı ancak çalışanların ücretleri durgun kaldı."
 date: 2026-12-16T20:18:17.000Z
 category: "ekonomi"

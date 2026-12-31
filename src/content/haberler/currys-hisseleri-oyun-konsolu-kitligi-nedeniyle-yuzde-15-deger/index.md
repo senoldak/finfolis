@@ -1,5 +1,5 @@
 ---
-title: "Currys hisseleri oyun konsolu kıtlığı nedeniyle yüzde 15 değer kaybetti"
+title: "Currys Hisseleri Oyun Konsolu Kıtlığı Nedeniyle Yüzde 15 Değer Kaybetti"
 description: "Elektronik perakendecisi Currys, oyun konsolu tedarikindeki küresel sıkıntılar ve zayıf dizüstü bilgisayar talebi nedeniyle satış büyümesinin yavaşladığını açıkladı. Şirket hisseleri, bu gelişmelerin ardından gün içinde yüzde 15'e varan düşüş kaydetti."
 date: 2026-12-18T06:00:49.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "34 milyon sterlin"
   - etiket: "Toplam satış"
     deger: "4,5 milyar sterlin"
-tablo: {"baslik":"Bölgesel satış büyüme oranları","sutunlar":["Bölge","Büyüme Oranı"],"satirlar":[["İngiltere ve İrlanda","yüzde 5"],["İskandinav Ülkeleri","yüzde 6"]]}
+tablo: {"baslik":"Bölgesel Satış Büyüme Oranları","sutunlar":["Bölge","Büyüme Oranı"],"satirlar":[["İngiltere ve İrlanda","yüzde 5"],["İskandinav Ülkeleri","yüzde 6"]]}
 why_matters: "Currys'in yaşadığı tedarik sorunu, yapay zekâ sektörünün donanım bileşenlerine olan yoğun talebin tüketici elektroniği üzerindeki dolaylı etkisini ve hane halkı harcamalarındaki hassasiyeti göstermesi açısından önem taşıyor."
 key_points:
   - "Currys hisseleri oyun konsolu tedarik sorunları nedeniyle yüzde 15 değer kaybetti."

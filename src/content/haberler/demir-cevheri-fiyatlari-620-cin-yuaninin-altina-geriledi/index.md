@@ -1,5 +1,5 @@
 ---
-title: "Demir cevheri fiyatları 620 Çin yuanının altına geriledi"
+title: "Demir Cevheri Fiyatları 620 Çin Yuanının Altına Geriledi"
 description: "Demir cevheri vadeli işlemleri, inşaat çeliğine olan talebin azalması ve Çin'deki fabrikaların bakım dönemine girmesiyle düşüş gösterdi. Fiyatlar ton başına 620 Çin yuanının altına inerek Kasım 2021'den bu yana en düşük seviyelerine yaklaştı."
 date: 2026-12-14T11:00:37.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "2,27 milyon ton"
   - etiket: "Beklenti farkı"
     deger: "380.000 ton"
-tablo: {"baslik":"Demir cevheri ve çelik piyasası verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Kasım çelik alımı düşüşü","yüzde 9,1"],["Günlük sıcak metal üretimi","2,27 milyon ton"],["Beklentinin altında kalan alım","380.000 ton"]]}
+tablo: {"baslik":"Demir Cevheri ve Çelik Piyasası Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Kasım çelik alımı düşüşü","yüzde 9,1"],["Günlük sıcak metal üretimi","2,27 milyon ton"],["Beklentinin altında kalan alım","380.000 ton"]]}
 why_matters: "Demir cevheri, küresel inşaat ve sanayi üretimi için temel bir hammadde olduğundan, fiyatındaki değişimler dünya genelindeki ekonomik aktivitenin seyrine dair önemli ipuçları sunar."
 key_points:
   - "Demir cevheri vadeli işlemleri ton başına 620 Çin yuanının altına geriledi."

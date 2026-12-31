@@ -1,5 +1,5 @@
 ---
-title: "Baby boomer kuşağı ABD'deki konut piyasasında arzı kısıtlıyor"
+title: "Baby Boomer Kuşağı ABD'deki Konut Piyasasında Arzı Kısıtlıyor"
 description: "ABD'de 65 yaş ve üzerindeki 1,2 milyon kişi, öne çıkan 10 konut piyasasında 476 milyar dolar değerinde konuta sahip. Bu bölgelerde konut arzı 2019 seviyelerinin yüzde 45 altında seyrediyor."
 date: 2026-12-09T11:00:00.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 45"
   - etiket: "65 yaş üstü ev sahibi sayısı"
     deger: "1,2 milyon"
-tablo: {"baslik":"65 yaş üstü ev sahipliği oranları","sutunlar":["Bölge","Oran (yüzde)"],"satirlar":[["Pittsburgh","38,7"],["New Haven","38,1"],["Rochester","37,3"],["Ulusal Ortalama","35,8"]]}
-grafik: {"baslik":"65 yaş üzeri ev sahipliği oranı","simge":"banka","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Pittsburgh","metin":"38,7","deger":38.7},{"etiket":"New Haven","metin":"38,1","deger":38.1},{"etiket":"Rochester","metin":"37,3","deger":37.3},{"etiket":"Ulusal Ortalama","metin":"35,8","deger":35.8}]}
+tablo: {"baslik":"65 Yaş Üstü Ev Sahipliği Oranları","sutunlar":["Bölge","Oran (yüzde)"],"satirlar":[["Pittsburgh","38,7"],["New Haven","38,1"],["Rochester","37,3"],["Ulusal Ortalama","35,8"]]}
+grafik: {"baslik":"65 Yaş Üzeri Ev Sahipliği Oranı","simge":"banka","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Pittsburgh","metin":"38,7","deger":38.7},{"etiket":"New Haven","metin":"38,1","deger":38.1},{"etiket":"Rochester","metin":"37,3","deger":37.3},{"etiket":"Ulusal Ortalama","metin":"35,8","deger":35.8}]}
 why_matters: "Bu piyasalarda konut arzının kısıtlı kalması ve baby boomer kuşağının mülklerini elinde tutması, fiyatların ulusal ortalamanın üzerinde artmasına neden oluyor."
 key_points:
   - "1,2 milyon ev sahibi 476 milyar dolar değerinde konuta sahip."

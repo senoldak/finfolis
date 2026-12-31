@@ -1,5 +1,5 @@
 ---
-title: "Koreli gemi üreticileri artan çelik maliyetleri ve Çin rekabetiyle karşı karşıya"
+title: "Koreli Gemi Üreticileri Artan Çelik Maliyetleri ve Çin Rekabetiyle Karşı Karşıya"
 description: "Güney Koreli gemi üreticileri, yılın ilk dokuz ayında 7,05 trilyon won faaliyet kârı elde etmesine rağmen üretim maliyetlerindeki artış ve Çinli rakiplerin fiyat baskısıyla mücadele ediyor."
 date: 2026-12-07T11:00:47.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "245 milyon dolar"
   - etiket: "Çin'in LNG sipariş payı"
     deger: "yüzde 42"
-tablo: {"baslik":"LNG taşıyıcı sipariş payları (ilk 10 ay)","sutunlar":["Ülke","Sipariş Sayısı","Pazar Payı"],"satirlar":[["Güney Kore","44","yüzde 58"],["Çin","32","yüzde 42"]]}
+tablo: {"baslik":"LNG Taşıyıcı Sipariş Payları (İlk 10 Ay)","sutunlar":["Ülke","Sipariş Sayısı","Pazar Payı"],"satirlar":[["Güney Kore","44","yüzde 58"],["Çin","32","yüzde 42"]]}
 why_matters: "Gemi inşa sektörü, küresel ticaretin önemli bir parçası olup, artan üretim maliyetleri ve değişen pazar payları Kore ekonomisi için kritik bir gösterge niteliği taşıyor."
 key_points:
   - "Koreli gemi üreticilerinin ilk 9 aydaki faaliyet kârı 7,05 trilyon wonu aştı."

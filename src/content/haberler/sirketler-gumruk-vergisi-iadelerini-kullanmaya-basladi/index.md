@@ -1,5 +1,5 @@
 ---
-title: "Şirketler gümrük vergisi iadelerini kullanmaya başladı"
+title: "Şirketler Gümrük Vergisi İadelerini Kullanmaya Başladı"
 description: "ABD yönetimi, mahkeme kararıyla iptal edilen gümrük vergileri kapsamında şirketlere milyarlarca dolarlık iade ödemesi yapıyor. 5 Kasım itibarıyla onaylanan toplam iade tutarı 128,4 milyar dolara ulaştı."
 date: 2026-12-04T09:35:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "51,7 milyon dolar"
   - etiket: "e.l.f. Beauty faizi"
     deger: "2,1 milyon dolar"
-tablo: {"baslik":"e.l.f. Beauty gümrük vergisi iadesi","sutunlar":["Kalem","Tutar"],"satirlar":[["Vergi iadesi","51,7 milyon dolar"],["Faiz ödemesi","2,1 milyon dolar"]]}
+tablo: {"baslik":"e.l.f. Beauty Gümrük Vergisi İadesi","sutunlar":["Kalem","Tutar"],"satirlar":[["Vergi iadesi","51,7 milyon dolar"],["Faiz ödemesi","2,1 milyon dolar"]]}
 why_matters: "Şirketlerin mahkeme kararıyla geri aldıkları milyarlarca dolarlık vergi iadelerini fiyat indirimleri veya yatırımlar için kullanması, tüketici harcamaları ve şirket kârlılıkları üzerinde doğrudan etkili oluyor."
 key_points:
   - "Toplam iade tutarı 128,4 milyar dolar"

@@ -1,5 +1,5 @@
 ---
-title: "ABD sanayi üretimi kasım ayında yüzde 0,1 geriledi"
+title: "ABD Sanayi Üretimi Kasım Ayında Yüzde 0,1 Geriledi"
 description: "ABD Merkez Bankası verilerine göre sanayi üretimi kasım ayında beklentilerin altında kalarak yüzde 0,1 azaldı. Üretimdeki bu düşüş, bir önceki ay kaydedilen yüzde 0,4'lük gerilemenin ardından geldi."
 date: 2026-12-16T14:20:39.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "76,7%"
   - etiket: "Önceki ay sanayi üretimi"
     deger: "-0,4%"
-tablo: {"baslik":"Kasım ayı sanayi verileri","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["Sanayi üretimi","-0,1%","+0,1%"],["İmalat üretimi","-0,2%","+0,2%"],["Kapasite kullanım oranı","76,7%","76,8%"]]}
+tablo: {"baslik":"Kasım Ayı Sanayi Verileri","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["Sanayi üretimi","-0,1%","+0,1%"],["İmalat üretimi","-0,2%","+0,2%"],["Kapasite kullanım oranı","76,7%","76,8%"]]}
 why_matters: "Sanayi üretimi verileri, ABD ekonomisinin genel durumunu, GSYH büyümesini ve iş döngüsünü anlamak için kritik bir gösterge olarak takip ediliyor."
 cover: kapak.png
 coverAlt: "Sanayi üretimi -0,1%"

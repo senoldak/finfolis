@@ -1,5 +1,5 @@
 ---
-title: "ABD'nin en büyük şirketlerinde haftanın karnesi · 14–18 Aralık 2026"
+title: "ABD'nin En Büyük Şirketlerinde Haftanın Karnesi · 14–18 Aralık 2026"
 description: "Geçen hafta ABD'nin en büyük şirketlerinden 16 kalemden 11 tanesi yükseldi; en çok AMD (+%22,0) kazandırdı, en çok Eli Lilly (−%4,4) kaybettirdi."
 date: 2026-12-19T21:41:10.814Z
 category: "borsa"

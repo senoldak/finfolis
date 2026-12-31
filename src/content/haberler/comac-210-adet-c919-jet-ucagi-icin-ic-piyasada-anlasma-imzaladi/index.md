@@ -1,5 +1,5 @@
 ---
-title: "Comac, 210 adet C919 jet uçağı için iç piyasada anlaşma imzaladı"
+title: "Comac, 210 Adet C919 Jet Uçağı İçin İç Piyasada Anlaşma İmzaladı"
 description: "Çinli uçak üreticisi Comac, Zhuhai kentindeki havacılık fuarında iç piyasadan çok sayıda uçak siparişi aldı. Şirket 7 Aralık 2026 tarihinde 210 adet C919 ve 10 adet C909 uçağı için kesin anlaşmalar imzaladı."
 date: 2026-12-07T08:33:00.000Z
 category: "ekonomi"

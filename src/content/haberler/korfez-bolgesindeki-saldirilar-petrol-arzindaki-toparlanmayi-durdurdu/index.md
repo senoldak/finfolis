@@ -1,5 +1,5 @@
 ---
-title: "Körfez bölgesindeki saldırılar petrol arzındaki toparlanmayı durdurdu"
+title: "Körfez Bölgesindeki Saldırılar Petrol Arzındaki Toparlanmayı Durdurdu"
 description: "Uluslararası Enerji Ajansı'na göre, Körfez bölgesindeki saldırılar nedeniyle küresel petrol arzı kasım ayında günlük 2,3 milyon varil azaldı. Bu düşüş, bir önceki ay yaşanan arz toparlanmasını büyük ölçüde geri çevirdi."
 date: 2026-12-11T09:00:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "9,25 milyon varil"
   - etiket: "BAE petrol arzı"
     deger: "4,6 milyon varil"
-tablo: {"baslik":"Seçili ülkelerin günlük petrol üretim miktarları","sutunlar":["Ülke","Üretim (milyon varil)"],"satirlar":[["Suudi Arabistan","9,25"],["BAE","4,6"],["Irak","4,71"]]}
+tablo: {"baslik":"Seçili Ülkelerin Günlük Petrol Üretim Miktarları","sutunlar":["Ülke","Üretim (milyon varil)"],"satirlar":[["Suudi Arabistan","9,25"],["BAE","4,6"],["Irak","4,71"]]}
 why_matters: "Körfez bölgesindeki petrol altyapısı ve tanker rotalarına yönelik saldırılar, küresel enerji arzını ve üretim tahminlerini doğrudan kısıtlayarak piyasada arz açığı riskini gündemde tutuyor."
 cover: kapak.png
 coverAlt: "Küresel · Körfez bölgesindeki saldırılar petrol arzındaki toparlanmayı durdurdu"

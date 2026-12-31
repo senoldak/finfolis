@@ -1,5 +1,5 @@
 ---
-title: "Wall Street ABD tahvil ihraçlarında olası değişikliklere hazırlanıyor"
+title: "Wall Street ABD Tahvil İhraçlarında Olası Değişikliklere Hazırlanıyor"
 description: "Hazine Bakanı Scott Bessent'in piyasaya müdahaleleri sonrasında Wall Street, ABD tahvil ihraç rehberliğinde değişiklik beklentisine girdi. Piyasalar, üç aylık politika açıklamasında olası adımları izliyor."
 date: 2026-11-01T20:28:03.000Z
 category: "piyasalar"

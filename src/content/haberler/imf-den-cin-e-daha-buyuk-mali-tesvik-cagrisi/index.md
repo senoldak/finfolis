@@ -1,5 +1,5 @@
 ---
-title: "IMF'den Çin'e daha büyük mali teşvik çağrısı"
+title: "IMF'den Çin'e Daha Büyük Mali Teşvik Çağrısı"
 description: "Uluslararası Para Fonu (IMF), zayıf iç talep nedeniyle ekonominin deflasyon eşiğinde olduğunu belirterek Çin'in daha büyük mali teşvikler uygulaması gerektiğini bildirdi. IMF, Çin'in büyümesinin 2025'teki yüzde 5'ten 2026'da yüzde 4,5'e gerilemesini bekliyor."
 date: 2026-10-15T05:00:00.000Z
 category: "ekonomi"

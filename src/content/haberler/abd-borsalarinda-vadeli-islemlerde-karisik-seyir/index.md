@@ -1,5 +1,5 @@
 ---
-title: "ABD borsalarında vadeli işlemlerde karışık seyir"
+title: "ABD Borsalarında Vadeli İşlemlerde Karışık Seyir"
 description: "ABD borsa vadeli işlemleri, Merkez Bankasının para politikası toplantısı tutanaklarının değerlendirilmesiyle birlikte karışık bir seyir izledi. Nasdaq vadeli işlemleri yüzde 0,08 yükselirken, Dow vadeli işlemleri yüzde 0,25 düştü."
 date: 2026-12-31T05:49:54.000Z
 category: "piyasalar"

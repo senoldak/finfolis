@@ -1,5 +1,5 @@
 ---
-title: "OpenAI üst yöneticisi Sam Altman şifreleme denetimini ABD hükümetinin üstleneceğini belirtti"
+title: "OpenAI Üst Yöneticisi Sam Altman Şifreleme Denetimini ABD Hükümetinin Üstleneceğini Belirtti"
 description: "OpenAI üst yöneticisi Sam Altman, ABD hükümetinin yapay zekâ şirketlerinin şifreleme çalışmalarını denetlemek isteyeceğini açıkladı. Açıklama 7 Aralık 2026 tarihinde yayımlandı."
 date: 2026-12-07T01:48:00.000Z
 category: "ekonomi"

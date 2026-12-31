@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı şirketler gümrük vergisi iadesi için dava açtı"
+title: "Amerikalı Şirketler Gümrük Vergisi İadesi İçin Dava Açtı"
 description: "İki Amerikan şirketi, gümrük makamlarının 31 milyar dolar tutarındaki vergileri iade etmesi için dava açtı. Söz konusu vergi, Mayıs ayında mahkeme tarafından hukuka aykırı bulunmuştu."
 date: 2026-12-04T06:31:21.000Z
 category: "ekonomi"

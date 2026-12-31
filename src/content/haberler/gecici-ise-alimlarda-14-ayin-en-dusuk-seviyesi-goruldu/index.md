@@ -1,5 +1,5 @@
 ---
-title: "Geçici işe alımlarda 14 ayın en düşük seviyesi görüldü"
+title: "Geçici İşe Alımlarda 14 Ayın En Düşük Seviyesi Görüldü"
 description: "Kasım ayında geçici işe alımlar Eylül 2025'ten bu yana en hızlı düşüşünü kaydetti. İş arayan sayısındaki artış ve açık pozisyonların azalması, maaş artış hızının yavaşlamasına neden oldu."
 date: 2026-12-07T00:01:00.000Z
 category: "ekonomi"

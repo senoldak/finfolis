@@ -1,5 +1,5 @@
 ---
-title: "TotalEnergies ve NextDecade, Rio Grande LNG projesi için anlaşma imzaladı"
+title: "TotalEnergies ve NextDecade, Rio Grande LNG Projesi İçin Anlaşma İmzaladı"
 description: "TotalEnergies ve NextDecade, Teksas'taki Rio Grande LNG tesisinde üç yeni üretim hattı geliştirmek için stratejik bir çerçeve anlaşması imzaladı. Anlaşma kapsamında TotalEnergies, projede yüzde 25 ortak olacak ve NextDecade'deki hissesini yüzde 22,8'e çıkaracak."
 date: 2026-12-21T18:00:43.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "21,2 milyon"
   - etiket: "Hat kapasitesi"
     deger: "6 Mtpa"
-tablo: {"baslik":"Rio Grande LNG projesi ve hisse yapısı","sutunlar":["Gösterge","Değer"],"satirlar":[["TotalEnergies ortaklık payı","yüzde 25"],["TotalEnergies toplam hisse oranı","yüzde 22,8"],["Yeni hat kapasitesi (hat başı)","6 Mtpa"],["Hisse alım miktarı","21,2 milyon"]]}
+tablo: {"baslik":"Rio Grande LNG Projesi ve Hisse Yapısı","sutunlar":["Gösterge","Değer"],"satirlar":[["TotalEnergies ortaklık payı","yüzde 25"],["TotalEnergies toplam hisse oranı","yüzde 22,8"],["Yeni hat kapasitesi (hat başı)","6 Mtpa"],["Hisse alım miktarı","21,2 milyon"]]}
 why_matters: "Bu anlaşma, ABD'nin LNG ihracat kapasitesini artırarak küresel enerji piyasalarında arz çeşitliliğini desteklemeyi ve uzun vadeli enerji tedarik stratejilerini güçlendirmeyi amaçlıyor."
 cover: kapak.png
 coverAlt: "Ortaklık payı %25"

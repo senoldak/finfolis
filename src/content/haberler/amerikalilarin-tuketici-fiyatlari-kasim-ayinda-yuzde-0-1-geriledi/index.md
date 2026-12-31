@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların tüketici fiyatları kasım ayında yüzde 0,1 geriledi"
+title: "Amerikalıların Tüketici Fiyatları Kasım Ayında Yüzde 0,1 Geriledi"
 description: "Çalışma İstatistikleri Bürosuna göre tüketici fiyatları kasım ayında aylık bazda yüzde 0,1 azaldı. Yıllık enflasyon oranı ise yüzde 3,7 oldu."
 date: 2026-12-10T16:46:10.000Z
 category: "piyasalar"

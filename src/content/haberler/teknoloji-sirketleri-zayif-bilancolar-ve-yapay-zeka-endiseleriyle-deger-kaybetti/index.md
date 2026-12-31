@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji şirketleri zayıf bilançolar ve yapay zeka endişeleriyle değer kaybetti"
+title: "Teknoloji Şirketleri Zayıf Bilançolar ve Yapay Zeka Endişeleriyle Değer Kaybetti"
 description: "Wall Street devlerinin beklentilerin altında kalan bilanço açıklamaları teknoloji şirketlerinde yeni bir düşüşe yol açtı. Nasdaq endeksi yüzde 1'den fazla geriledi."
 date: 2026-10-30T09:36:52.000Z
 category: "ekonomi"

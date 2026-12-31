@@ -1,5 +1,5 @@
 ---
-title: "Konut kredisi faizleri ikinci haftasında da geriledi"
+title: "Konut Kredisi Faizleri İkinci Haftasında da Geriledi"
 description: "Konut kredisi faizleri üst üste ikinci haftasında da düşüş kaydetti ancak borçlular daha riskli kredilere yöneldi. Toplam başvuru hacmi bir önceki haftaya göre yüzde 3,4 arttı."
 date: 2026-10-28T11:33:43.000Z
 category: "piyasalar"

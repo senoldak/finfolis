@@ -1,5 +1,5 @@
 ---
-title: "BitMine 9,3 milyar dolarlık Ethereum'a karşın 211 milyon dolar nakit tutuyor"
+title: "BitMine 9,3 Milyar Dolarlık Ethereum'a Karşın 211 Milyon Dolar Nakit Tutuyor"
 description: "Şirket, Ethereum arzının yüzde 5'ine ulaşma hedefini tamamladı. 21 Aralık 2026 itibarıyla BitMine'ın elinde 6,1 milyon adet Ethereum bulunuyor."
 date: 2026-12-21T21:30:18.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "206 milyon dolar"
   - etiket: "Geri alınan hisse adedi"
     deger: "10.276"
-tablo: {"baslik":"BitMine staking geliri ve imtiyazlı hisse temettüleri","sutunlar":["Kalem","Yıllık Tutar (Dolar)"],"satirlar":[["Mevcut staking geliri tahmini","206 milyon"],["Tam staking senaryosu tahmini","240 milyon"],["Orijinal imtiyazlı hisse temettüleri","33,25 milyon"]]}
+tablo: {"baslik":"BitMine Staking Geliri ve İmtiyazlı Hisse Temettüleri","sutunlar":["Kalem","Yıllık Tutar (Dolar)"],"satirlar":[["Mevcut staking geliri tahmini","206 milyon"],["Tam staking senaryosu tahmini","240 milyon"],["Orijinal imtiyazlı hisse temettüleri","33,25 milyon"]]}
 why_matters: "BitMine'ın Ethereum birikim hedefini tamamlaması ve staking gelirleri ile hisse geri alımları üzerinden sermaye yönetimine odaklanması, kurumsal varlık yönetiminde yeni bir süreci temsil ediyor."
 key_points:
   - "BitMine'ın elinde 9,3 milyar dolar değerinde 6,1 milyon adet Ethereum bulunuyor."

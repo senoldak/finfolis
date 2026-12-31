@@ -1,5 +1,5 @@
 ---
-title: "Euro bölgesi enflasyonu kasım ayında geriledi"
+title: "Euro Bölgesi Enflasyonu Kasım Ayında Geriledi"
 description: "Euro bölgesinde yıllık enflasyon kasım ayında yüzde 3,7'ye geriledi. Piyasalar aralık ayında faiz artışı ihtimalini fiyatlamaya devam ediyor."
 date: 2026-12-01T11:23:18.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Aralık 2026"
   olay: "Eurostat kasım ayı enflasyon verilerini açıkladı."
-grafik: {"baslik":"Euro Bölgesi ülke enflasyon oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Bulgaristan","metin":"6","deger":6},{"etiket":"Belçika","metin":"5,1","deger":5.1},{"etiket":"Fransa","metin":"3,2","deger":3.2},{"etiket":"Almanya","metin":"2,7","deger":2.7}]}
+grafik: {"baslik":"Euro Bölgesi Ülke Enflasyon Oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Bulgaristan","metin":"6","deger":6},{"etiket":"Belçika","metin":"5,1","deger":5.1},{"etiket":"Fransa","metin":"3,2","deger":3.2},{"etiket":"Almanya","metin":"2,7","deger":2.7}]}
 why_matters: "Enflasyondaki yavaşlamaya rağmen enerji maliyetleri ve kış faturaları üzerindeki baskı, Avrupa Merkez Bankası'nın olası faiz artışı kararlarını şekillendiriyor."
 key_points:
   - "Euro bölgesinde enflasyon kasım ayında yüzde 3,7'ye geriledi"

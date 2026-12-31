@@ -1,5 +1,5 @@
 ---
-title: "Nvidia CEO'su Jensen Huang istifa etti"
+title: "Nvidia CEO'su Jensen Huang İstifa Etti"
 description: "Nvidia'nın kurucusu Jensen Huang, 12 Kasım 2026'da görevinden ayrıldı. Analistler, bu gelişmenin şirketin yapay zekâ faaliyetleri üzerinde kısa vadede etkisinin sınırlı kalacağını öngörüyor."
 date: 2026-11-13T14:00:00.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "12 Kasım 2026"
   olay: "Jensen Huang'ın istifasının ardından Nvidia yönetim kurulu yeni bir teknik lider arayışına başladı"
-tablo: {"baslik":"Teknoloji şirketlerinin piyasa değerleri","sutunlar":["Şirket","Piyasa Değeri"],"satirlar":[["Apple","5,16 trilyon dolar"],["Microsoft","3,88 trilyon dolar"]]}
+tablo: {"baslik":"Teknoloji Şirketlerinin Piyasa Değerleri","sutunlar":["Şirket","Piyasa Değeri"],"satirlar":[["Apple","5,16 trilyon dolar"],["Microsoft","3,88 trilyon dolar"]]}
 why_matters: "Yapay zekâ çipi pazarının yüzde 90'ını kontrol eden Nvidia'daki lider değişimi, küresel teknoloji stratejilerini ve pazar rekabetini doğrudan etkileme potansiyeline sahiptir."
 key_points:
   - "Jensen Huang 12 Kasım 2026 tarihinde istifa etti"

@@ -1,5 +1,5 @@
 ---
-title: "AMD hissesi son 6 ayın en sert günlük yükselişini yaşadı"
+title: "AMD Hissesi Son 6 Ayın En Sert Günlük Yükselişini Yaşadı"
 description: "AMD hissesi, 9 Kasım 2026 günü bir önceki kapanışa göre yüzde 13,3 yükselerek $508,58 seviyesinden kapandı."
 date: 2026-11-08T21:00:00.000Z
 category: "borsa"

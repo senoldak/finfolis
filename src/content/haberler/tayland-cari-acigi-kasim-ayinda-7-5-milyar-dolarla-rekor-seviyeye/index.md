@@ -1,5 +1,5 @@
 ---
-title: "Tayland cari açığı kasım ayında 7,5 milyar dolarla rekor seviyeye ulaştı"
+title: "Tayland Cari Açığı Kasım Ayında 7,5 Milyar Dolarla Rekor Seviyeye Ulaştı"
 description: "Tayland Merkez Bankası verilerine göre, kasım ayında kaydedilen 7,5 milyar dolarlık cari açık, ülke tarihindeki en yüksek seviye oldu. Bu durum, veri merkezi sektöründeki yeni yatırımların tetiklediği bir yatırım döngüsünden kaynaklandı."
 date: 2026-12-29T10:14:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "Yüzde 41,6"
   - etiket: "Politika faizi"
     deger: "Yüzde 1,00"
-tablo: {"baslik":"Kasım ayı dış ticaret değişimleri","sutunlar":["Gösterge","Değişim Oranı"],"satirlar":[["İhracat","Yüzde 35"],["İthalat","Yüzde 41,6"]]}
+tablo: {"baslik":"Kasım Ayı Dış Ticaret Değişimleri","sutunlar":["Gösterge","Değişim Oranı"],"satirlar":[["İhracat","Yüzde 35"],["İthalat","Yüzde 41,6"]]}
 why_matters: "Tayland'daki rekor cari açık, veri merkezi yatırımlarının ekonomide yarattığı hareketliliği ve dış ticaret dengesindeki değişimi göstermesi açısından önem taşıyor."
 key_points:
   - "Kasım ayında 7,5 milyar dolarlık rekor cari açık gerçekleşti."

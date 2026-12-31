@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Orta Doğu tedarik endişeleriyle yükseldi"
+title: "Petrol Fiyatları Orta Doğu Tedarik Endişeleriyle Yükseldi"
 description: "Yemenli Husilerin Suudi Arabistan'daki hedeflere yönelik yeni saldırıları ve Hürmüz Boğazı'ndaki tanker sorunları, petrol fiyatlarının düşüş eğilimini tersine çevirdi. Brent petrolün varil fiyatı 92,67 dolar, Batı Teksas türü ham petrolün varil fiyatı ise 83,06 dolar seviyesinde işlem gördü."
 date: 2026-11-20T05:51:00.000Z
 category: "piyasalar"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "19 Kasım 2026"
   olay: "Petrol fiyatları Orta Doğu tedarik endişeleriyle yeniden yükselişe geçti"
-tablo: {"baslik":"Petrol fiyatı beklentileri (2027)","sutunlar":["Kurum","Tahmin (USD)"],"satirlar":[["Goldman Sachs (Ortalama)","88"],["Goldman Sachs (Yıl Sonu)","78"]]}
+tablo: {"baslik":"Petrol Fiyatı Beklentileri (2027)","sutunlar":["Kurum","Tahmin (USD)"],"satirlar":[["Goldman Sachs (Ortalama)","88"],["Goldman Sachs (Yıl Sonu)","78"]]}
 why_matters: "Orta Doğu'daki jeopolitik riskler petrol arzını tehdit ederken, piyasa analistleri küresel çapta arz fazlası oluşabileceğine dair beklentilerini koruyor; bu durum fiyatların yönü üzerinde belirleyici oluyor."
 key_points:
   - "Brent petrol 92,67 dolar, Batı Teksas türü ham petrol 83,06 dolar seviyesinde işlem gördü."

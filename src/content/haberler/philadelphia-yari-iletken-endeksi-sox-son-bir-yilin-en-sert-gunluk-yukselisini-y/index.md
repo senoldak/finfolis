@@ -1,5 +1,5 @@
 ---
-title: "Philadelphia yarı iletken endeksi (SOX) son bir yılın en sert günlük yükselişini yaşadı"
+title: "Philadelphia Yarı İletken Endeksi (SOX) Son Bir Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "Philadelphia yarı iletken endeksi (SOX), 23 Kasım 2026 günü bir önceki kapanışa göre yüzde 14 yükselerek 9.588,05 puan seviyesinden kapandı."
 date: 2026-11-22T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Trump yönetiminden nüfus sayımı planı"
+title: "Trump Yönetiminden Nüfus Sayımı Planı"
 description: "Trump yönetiminin 2030 yılındaki Amerika Birleşik Devletleri nüfus sayımından bazı yabancı uyrukluları hariç tutma önerisi, Kongre haritalarını değiştirebilir ve federal yardımları azaltabilir. Kurala karşı çıkanlar yasal bir mücadeleye hazırlanıyor."
 date: 2026-10-13T10:00:01.000Z
 category: "piyasalar"

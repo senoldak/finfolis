@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka yatırım endişeleri küresel borsalarda düşüşe yol açtı"
+title: "Yapay Zeka Yatırım Endişeleri Küresel Borsalarda Düşüşe Yol Açtı"
 description: "Demokratların seçim zaferinin ABD'deki yapay zeka yatırımlarını yavaşlatabileceği endişesi Asya ve Avrupa piyasalarına yayılan bir satış dalgasına yol açtı. Nasdaq 100 endeksi 5 Kasım 2026 tarihinde yüzde 6,4 düştü."
 date: 2026-11-07T06:04:22.000Z
 category: "ekonomi"

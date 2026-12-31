@@ -1,5 +1,5 @@
 ---
-title: "Yeni Kongre döneminde Washington'da beklentilerden farklı bir tablo oluşabileceği belirtiliyor"
+title: "Yeni Kongre Döneminde Washington'da Beklentilerden Farklı Bir Tablo Oluşabileceği Belirtiliyor"
 description: "One Strategy Group üst yöneticisi David Meadvin'e göre 2026 seçimi Washington'daki tıkanıklık dinamiklerini değiştirdi. Hazine ekim ayında haftada 100 milyar dolardan fazla borçlandı."
 date: 2026-11-11T12:30:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "İngiltere enflasyonu kasım ayında yüzde 3,6 oldu"
+title: "İngiltere Enflasyonu Kasım Ayında Yüzde 3,6 Oldu"
 description: "Tren ve otobüs biletlerindeki fiyat artışlarının yavaşlaması ve akaryakıt fiyatlarının düşmesi, gıda ile giyim maliyetlerindeki yükselişi dengeledi. Ulusal İstatistik Ofisi verilerine göre manşet enflasyon ekim ayında olduğu gibi kasım ayında da yüzde 3,6 seviyesinde kaldı."
 date: 2026-12-16T11:21:43.000Z
 category: "ekonomi"

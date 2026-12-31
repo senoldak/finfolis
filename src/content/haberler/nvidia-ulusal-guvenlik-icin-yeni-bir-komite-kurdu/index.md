@@ -1,5 +1,5 @@
 ---
-title: "Nvidia ulusal güvenlik için yeni bir komite kurdu"
+title: "Nvidia Ulusal Güvenlik İçin Yeni Bir Komite Kurdu"
 description: "Nvidia yönetim kurulu, 17 Kasım 2026 tarihinde ulusal güvenlik politikalarını ve ihracat risklerini denetlemek üzere bir komite oluşturdu. Bu adım, şirketin kurucu üst yöneticisinin ayrılmasının ardından geldi."
 date: 2026-12-12T12:30:00.000Z
 category: "ekonomi"

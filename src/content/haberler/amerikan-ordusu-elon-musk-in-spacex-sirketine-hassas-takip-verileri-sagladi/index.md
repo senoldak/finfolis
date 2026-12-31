@@ -1,5 +1,5 @@
 ---
-title: "Amerikan ordusu Elon Musk'ın SpaceX şirketine hassas takip verileri sağladı"
+title: "Amerikan Ordusu Elon Musk'ın SpaceX Şirketine Hassas Takip Verileri Sağladı"
 description: "Amerika Birleşik Devletleri ordusu, Elon Musk'ın şirketi SpaceX'e kısıtlı uzay takip verilerine erişim izni verdi. Bu hamle, ulusal güvenlik endişelerini ve uzay endüstrisindeki kontrol tartışmalarını artırdı."
 date: 2026-10-25T12:00:05.000Z
 category: "ekonomi"

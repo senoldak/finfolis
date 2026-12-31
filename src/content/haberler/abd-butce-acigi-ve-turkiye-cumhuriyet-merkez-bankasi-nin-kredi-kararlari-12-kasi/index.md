@@ -1,5 +1,5 @@
 ---
-title: "ABD bütçe açığı ve Türkiye Cumhuriyet Merkez Bankası'nın kredi kararları · 12 Kasım, kapanış"
+title: "ABD Bütçe Açığı ve Türkiye Cumhuriyet Merkez Bankası'nın Kredi Kararları · 12 Kasım, Kapanış"
 description: "ABD'de ekim ayı bütçe açığı verileri ve Türkiye Cumhuriyet Merkez Bankası'nın kredi büyüme sınırlarına ilişkin güncellemeleri öne çıkıyor. Ayrıca ABD tahvil ihaleleri ve teknoloji şirketlerinin finansal sonuçları piyasaların takibinde."
 date: 2026-11-12T21:33:44.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "18,5 milyar dolar"
   - etiket: "Cerebras Çekirdek Geliri"
     deger: "230,9 milyon dolar"
-tablo: {"baslik":"ABD ekim ayı bütçe verileri (milyar dolar)","sutunlar":["Kalem","2025","2026"],"satirlar":[["Harcamalar","689","773"],["Gelirler","404","369"],["Bütçe Açığı","284","404"]]}
+tablo: {"baslik":"ABD Ekim Ayı Bütçe Verileri (Milyar Dolar)","sutunlar":["Kalem","2025","2026"],"satirlar":[["Harcamalar","689","773"],["Gelirler","404","369"],["Bütçe Açığı","284","404"]]}
 why_matters: "ABD'nin bütçe verileri ve tahvil ihaleleri piyasalardaki borçlanma maliyetleri hakkında fikir verirken, merkez bankasının kredi düzenlemeleri finansal sistemin işleyişini etkiliyor."
 key_points:
   - "ABD'de ekim ayı bütçe açığı 404 milyar dolara ulaştı."

@@ -1,5 +1,5 @@
 ---
-title: "Canva iş gücünde yeniden yapılandırmaya gidiyor"
+title: "Canva İş Gücünde Yeniden Yapılandırmaya Gidiyor"
 description: "Sydney merkezli tasarım şirketi Canva, iş gücünün yüzde 22'sini etkileyecek bir yeniden yapılandırma sürecini duyurdu. Şirket, ayrılan çalışanlarına en az altı aylık maaş ödemesi yapacağını belirtti."
 date: 2026-11-06T15:34:04.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 20"
   - etiket: "Maaş desteği"
     deger: "6 ay"
-tablo: {"baslik":"Gelir büyüme tahmini (Ağustos 2026)","sutunlar":["Dönem","Tahmin"],"satirlar":[["Eski tahmin","yüzde 30"],["Yeni tahmin","yüzde 20"]]}
+tablo: {"baslik":"Gelir Büyüme Tahmini (Ağustos 2026)","sutunlar":["Dönem","Tahmin"],"satirlar":[["Eski tahmin","yüzde 30"],["Yeni tahmin","yüzde 20"]]}
 why_matters: "Şirketlerin büyüme yavaşlaması dönemlerinde organizasyonel yapılarını değiştirmeleri ve çalışan haklarına yönelik yaklaşımları, sektördeki piyasa algısını şekillendirebiliyor."
 key_points:
   - "Canva, iş gücünün yüzde 22'sini etkileyen bir yeniden yapılandırma sürecine girdi."

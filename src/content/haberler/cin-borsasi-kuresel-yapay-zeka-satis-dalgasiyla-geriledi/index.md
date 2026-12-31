@@ -1,5 +1,5 @@
 ---
-title: "Çin borsası küresel yapay zeka satış dalgasıyla geriledi"
+title: "Çin Borsası Küresel Yapay Zeka Satış Dalgasıyla Geriledi"
 description: "Çin'in CSI300 endeksi küresel yapay zeka hisselerindeki satış dalgasıyla bir yılın en düşük seviyesine gerileyerek kayıp serisini 12 haftaya çıkardı. Endeks 12 haftada yüzde 14 değer kaybetti."
 date: 2026-10-30T05:59:52.000Z
 category: "piyasalar"

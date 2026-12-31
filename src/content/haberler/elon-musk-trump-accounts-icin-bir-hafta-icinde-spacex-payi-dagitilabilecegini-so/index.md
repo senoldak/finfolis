@@ -1,5 +1,5 @@
 ---
-title: "Elon Musk Trump Accounts için bir hafta içinde SpaceX payı dağıtılabileceğini söyledi"
+title: "Elon Musk Trump Accounts İçin Bir Hafta İçinde SpaceX Payı Dağıtılabileceğini Söyledi"
 description: "CEO Elon Musk, çocukların tasarruf hesaplarına SpaceX paylarının yaklaşık bir hafta içinde ulaşabileceğini belirtti. Hesapların sahiplerine ulaştırılması için ebeveynlere çağrıda bulunuldu."
 date: 2026-12-07T18:22:14.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Çin insansı robot pazarında küresel üstünlüğü elinde tutuyor"
+title: "Çin İnsansı Robot Pazarında Küresel Üstünlüğü Elinde Tutuyor"
 description: "Amerika Birleşik Devletleri ile Çin arasındaki teknoloji rekabeti insansı robotlara sıçradı. Çin sanayi bakanlığı, ülkenin 2026 yılında 100.000'den fazla insansı robot üreteceğini bildirdi."
 date: 2026-12-05T18:00:00.000Z
 category: "ekonomi"

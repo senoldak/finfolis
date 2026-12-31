@@ -1,5 +1,5 @@
 ---
-title: "Nvidia üst yöneticisi Huang Kazakistan'ı ziyaret etti"
+title: "Nvidia Üst Yöneticisi Huang Kazakistan'ı Ziyaret Etti"
 description: "Nvidia üst yöneticisi Jensen Huang, Kazakistan'ın yapay zeka üssü olabileceğini belirtti. Firebird.ai, Kazakhtelecom veri merkezi için 45.000 Nvidia Grace Blackwell grafik işlemcisi için ihracat lisansı aldı."
 date: 2026-10-27T17:00:00.000Z
 category: "piyasalar"

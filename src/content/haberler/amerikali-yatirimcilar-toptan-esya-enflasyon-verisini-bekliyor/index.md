@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı yatırımcılar toptan eşya enflasyon verisini bekliyor"
+title: "Amerikalı Yatırımcılar Toptan Eşya Enflasyon Verisini Bekliyor"
 description: "Amerika Birleşik Devletleri vadeli hisse senedi kontratları yüzde 1'in üzerinde artış kaydetti. Kasım ayı üretici fiyat endeksi raporu yatırımcıların odağında yer alıyor."
 date: 2026-12-15T11:12:32.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ jeton kullanımı artarken harcamalar dengede kalıyor"
+title: "Yapay Zekâ Jeton Kullanımı Artarken Harcamalar Dengede Kalıyor"
 description: "Açıklanan verilere göre OpenRouter üzerinde ücretli yapay zekâ jeton kullanımı bu yılın başından bu yana 44 kat artarken harcamalar ekim ayından bu yana yatay seyrediyor. Bu durum yapay zekâ altyapı yatırımlarına dair soru işaretlerini beraberinde getiriyor."
 date: 2026-11-28T18:01:02.000Z
 category: "ekonomi"

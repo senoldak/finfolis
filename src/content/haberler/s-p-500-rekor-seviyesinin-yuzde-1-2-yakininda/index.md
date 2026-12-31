@@ -1,5 +1,5 @@
 ---
-title: "S&P 500 rekor seviyesinin yüzde 1,2 yakınında"
+title: "S&P 500 Rekor Seviyesinin Yüzde 1,2 Yakınında"
 description: "S&P 500 endeksi hisselerin çoğunun düşmesine rağmen yapay zeka hisselerinin etkisiyle rekor seviyesinin yüzde 1,2 yakınına geldi. Endeks salı günü yüzde 0,6 oranında artış kaydetti."
 date: 2026-10-28T15:53:03.000Z
 category: "ekonomi"

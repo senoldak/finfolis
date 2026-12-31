@@ -1,5 +1,5 @@
 ---
-title: "GLP-1 ilaçlarının Medicare maliyeti 107 milyar doları bulabilir"
+title: "GLP-1 İlaçlarının Medicare Maliyeti 107 Milyar Doları Bulabilir"
 description: "Oxford Economics tarafından hazırlanan rapora göre, kilo verme amaçlı GLP-1 ilaçlarının Medicare'e maliyeti Kongre Bütçe Ofisi tahmininin yaklaşık üç katına ulaşabilir; bu maliyet artışının 2026 ile 2034 yılları arasındaki dönemi kapsayacağı belirtiliyor."
 date: 2026-12-06T08:46:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Temmuz"
   olay: "Medicare GLP-1 Köprüsü programı kapsamında uygun sigortalılar kilo verme ilaçlarına erişmeye başladı."
-grafik: {"baslik":"GLP-1 İlaç maliyeti tahminleri","simge":"banka","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"Oxford Economics","metin":"107","deger":107},{"etiket":"Kongre Bütçe Ofisi","metin":"35","deger":35}]}
+grafik: {"baslik":"GLP-1 İlaç Maliyeti Tahminleri","simge":"banka","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"Oxford Economics","metin":"107","deger":107},{"etiket":"Kongre Bütçe Ofisi","metin":"35","deger":35}]}
 why_matters: "GLP-1 ilaçlarının federal bütçeye ve vergi mükelleflerine getirdiği yüksek maliyet, ABD ekonomisinde geniş yankı uyandırıyor ve ilaç fiyatları ile tedavi sürelerinin geleceğini kritik hale getiriyor."
 key_points:
   - "GLP-1 ilaçlarının 2026-2034 döneminde Medicare'e maliyetinin 107 milyar doları bulması bekleniyor."

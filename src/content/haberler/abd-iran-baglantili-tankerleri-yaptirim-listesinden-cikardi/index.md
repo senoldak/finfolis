@@ -1,5 +1,5 @@
 ---
-title: "ABD, İran bağlantılı tankerleri yaptırım listesinden çıkardı"
+title: "ABD, İran Bağlantılı Tankerleri Yaptırım Listesinden Çıkardı"
 description: "ABD Hazine Bakanlığı, aralarında İran bağlantılı programlar kapsamındaki yedi geminin de bulunduğu sekiz eski tankeri yaptırım listesinden çıkardı. Karar, eskiyen kayıtların temizlenmesi amacıyla atılan adımların bir parçası olarak 8 Aralık 2026 tarihinde duyuruldu."
 date: 2026-12-08T08:19:34.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "8 Aralık 2026"
   olay: "Hazine Bakanı Scott Bessent'in Washington'da basın toplantısı düzenlemesi bekleniyor."
-grafik: {"baslik":"Aframax navlun oranları (ton başına)","simge":"lira","birimEtiket":"Dolar","birim":5,"satirlar":[{"etiket":"12 Kasım","metin":"35,73","deger":35.73},{"etiket":"7 Aralık","metin":"59,92","deger":59.92}]}
+grafik: {"baslik":"Aframax Navlun Oranları (Ton Başına)","simge":"lira","birimEtiket":"Dolar","birim":5,"satirlar":[{"etiket":"12 Kasım","metin":"35,73","deger":35.73},{"etiket":"7 Aralık","metin":"59,92","deger":59.92}]}
 why_matters: "ABD'nin yaptırım listesini güncellemesi, küresel petrol ticareti ve tanker navlun piyasasının işleyişi açısından önem taşıyor."
 key_points:
   - "ABD Hazine Bakanlığı 8 tanker dahil 63 kaydı yaptırım listesinden çıkardı."

@@ -1,5 +1,5 @@
 ---
-title: "Çinli yapay zeka model geliştiricilerinin hisselerinde düşüş sürüyor"
+title: "Çinli Yapay Zeka Model Geliştiricilerinin Hisselerinde Düşüş Sürüyor"
 description: "Çinli yapay zeka model geliştiricilerinin hisselerindeki düşüş, rekabetin artmasıyla birlikte devam ediyor ve piyasa değeri 150 milyar dolar azaldı."
 date: 2026-10-23T00:53:56.000Z
 category: "piyasalar"

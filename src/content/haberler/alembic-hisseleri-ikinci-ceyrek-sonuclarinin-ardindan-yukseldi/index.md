@@ -1,5 +1,5 @@
 ---
-title: "Alembic hisseleri ikinci çeyrek sonuçlarının ardından yükseldi"
+title: "Alembic Hisseleri İkinci Çeyrek Sonuçlarının Ardından Yükseldi"
 description: "Alembic hisseleri ikinci çeyrek finansal sonuçlarının ardından yüzde 15'ten fazla değer kazandı. Şirket, eylül çeyreğinde konsolide net kârını 675,7 milyon rupi olarak açıkladı."
 date: 2026-11-09T08:27:12.000Z
 category: "piyasalar"

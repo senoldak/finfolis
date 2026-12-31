@@ -1,5 +1,5 @@
 ---
-title: "C3.ai gelirlerinde yüzde 29 düşüş açıkladı ve yıllık beklentilerini geri çekti"
+title: "C3.ai Gelirlerinde Yüzde 29 Düşüş Açıkladı ve Yıllık Beklentilerini Geri Çekti"
 description: "Yapay zekâ yazılım şirketi, tüketim tabanlı iş modeline geçişin ardından 2027 mali yılı ikinci çeyreğinde gelirlerinin azaldığını duyurdu. Şirket, geleceğe yönelik yıllık öngörülerini de geri çekti."
 date: 2026-12-06T13:24:54.000Z
 category: "borsa"

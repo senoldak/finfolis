@@ -1,5 +1,5 @@
 ---
-title: "OPEC+ üretim kapasitesi kararını erteledi"
+title: "OPEC+ Üretim Kapasitesi Kararını Erteledi"
 description: "Opec+ üyeleri, piyasadaki belirsizlikler nedeniyle tartışmalı üretim kapasitesi seviyeleri hakkındaki kararı erteledi ve yeni karar 6 Haziran 2027'de veya pazar koşullarının elvermesi hâlinde daha erken alınacak."
 date: 2026-11-30T01:45:00.000Z
 category: "ekonomi"

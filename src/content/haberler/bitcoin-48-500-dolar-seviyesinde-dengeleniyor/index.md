@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Fed faiz kararı beklentisi"
-tablo: {"baslik":"Piyasa endekslerindeki değişim","sutunlar":["Endeks","Değişim Oranı"],"satirlar":[["S&P 500","yüzde 0,5"],["Nasdaq Composite","yüzde 0,8"]]}
+tablo: {"baslik":"Piyasa Endekslerindeki Değişim","sutunlar":["Endeks","Değişim Oranı"],"satirlar":[["S&P 500","yüzde 0,5"],["Nasdaq Composite","yüzde 0,8"]]}
 grafik: {"baslik":"Piyasa Değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"S&P 500","metin":"0,5","deger":0.5},{"etiket":"Nasdaq Composite","metin":"0,8","deger":0.8},{"etiket":"Bitcoin","metin":"1,5","deger":1.5},{"etiket":"DOGE","metin":"3,20","deger":3.2}]}
 why_matters: "Jeopolitik gelişmeler ve para politikasına ilişkin beklentiler, piyasalardaki oynaklığı etkileyen faktörler arasında yer alıyor."
 key_points:

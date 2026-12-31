@@ -1,5 +1,5 @@
 ---
-title: "Anthropic yeni gelir rakamlarını açıklamaya hazırlanıyor"
+title: "Anthropic Yeni Gelir Rakamlarını Açıklamaya Hazırlanıyor"
 description: "Yapay zeka şirketi Anthropic, olası halka arz süreci öncesinde üçüncü çeyrek finansal verilerini kurumsal yatırımcılarla paylaşacak. Bu gelişme, sektördeki finansal verilerin piyasalarda yakından takip edildiği bir dönemde yaşanıyor."
 date: 2026-10-13T21:02:52.000Z
 category: "piyasalar"

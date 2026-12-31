@@ -1,5 +1,5 @@
 ---
-title: "Küresel ham petrol fiyatları Orta Doğu saldırılarıyla mayıs ayından bu yana en yüksek seviyeye çıktı"
+title: "Küresel Ham Petrol Fiyatları Orta Doğu Saldırılarıyla Mayıs Ayından Bu Yana En Yüksek Seviyeye Çıktı"
 description: "Küresel ham petrol fiyatları, Orta Doğu'daki saldırıların etkisiyle mayıs ayından bu yana en yüksek seviyeye ulaştı. Brent petrolün varil fiyatı 114 dolar seviyesinde işlem görüyor."
 date: 2026-10-23T09:23:49.000Z
 category: "ekonomi"

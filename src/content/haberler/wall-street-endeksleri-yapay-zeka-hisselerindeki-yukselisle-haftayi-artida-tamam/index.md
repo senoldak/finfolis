@@ -1,5 +1,5 @@
 ---
-title: "Wall Street endeksleri yapay zekâ hisselerindeki yükselişle haftayı artıda tamamladı"
+title: "Wall Street Endeksleri Yapay Zekâ Hisselerindeki Yükselişle Haftayı Artıda Tamamladı"
 description: "Wall Street'in ana endeksleri 27 Kasım 2026 tarihinde yükselerek haftalık kazançlarla kapandı. Yatırımcıların Şükran Günü tatilinin ardından yapay zekâyla bağlantılı hisselere yöneldiği belirtildi."
 date: 2026-11-27T19:35:32.000Z
 category: "ekonomi"

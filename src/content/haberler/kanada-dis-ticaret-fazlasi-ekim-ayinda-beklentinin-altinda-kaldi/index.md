@@ -1,5 +1,5 @@
 ---
-title: "Kanada dış ticaret fazlası ekim ayında beklentinin altında kaldı"
+title: "Kanada Dış Ticaret Fazlası Ekim Ayında Beklentinin Altında Kaldı"
 description: "Kanada'nın dış ticaret fazlası ekim ayında 4,55 milyar Kanada doları seviyesinde gerçekleşti. Piyasa beklentisi ise fazlanın 4,9 milyar Kanada doları olması yönündeydi."
 date: 2026-12-08T13:30:29.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Kanada Merkez Bankası faiz kararı"
-tablo: {"baslik":"Kanada dış ticaret dengesi (milyar Kanada doları)","sutunlar":["Dönem","Ticaret Fazlası"],"satirlar":[["Eylül (Revize)","5,72"],["Ekim","4,55"]]}
-grafik: {"baslik":"Ekim ayı ticaret dengesi (milyar Kanada doları)","simge":"lira","birimEtiket":"milyar Kanada doları","birim":0.25,"satirlar":[{"etiket":"Gerçekleşen","metin":"4,55","deger":4.55},{"etiket":"Beklenti","metin":"4,90","deger":4.9}]}
+tablo: {"baslik":"Kanada Dış Ticaret Dengesi (Milyar Kanada Doları)","sutunlar":["Dönem","Ticaret Fazlası"],"satirlar":[["Eylül (Revize)","5,72"],["Ekim","4,55"]]}
+grafik: {"baslik":"Ekim Ayı Ticaret Dengesi (Milyar Kanada Doları)","simge":"lira","birimEtiket":"milyar Kanada doları","birim":0.25,"satirlar":[{"etiket":"Gerçekleşen","metin":"4,55","deger":4.55},{"etiket":"Beklenti","metin":"4,90","deger":4.9}]}
 why_matters: "Dış ticaret verileri, Kanada ekonomisinin ihracat ve ithalat hacimleri üzerinden büyüme performansına dair önemli bir gösterge sunuyor. Bu veriler, Kanada Merkez Bankası'nın gelecekteki para politikası kararları için takip edilen ekonomik göstergeler arasında yer alıyor."
 key_points:
   - "Kanada'nın mal ticareti fazlası ekim ayında 4,55 milyar Kanada doları oldu."

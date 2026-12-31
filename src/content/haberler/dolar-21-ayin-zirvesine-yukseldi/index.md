@@ -1,5 +1,5 @@
 ---
-title: "Dolar 21 ayın zirvesine yükseldi"
+title: "Dolar 21 Ayın Zirvesine Yükseldi"
 description: "ABD doları, yatırımcıların ekonomik verileri beklemesiyle 16 Aralık 2026 tarihinde 106,38 seviyesine çıkarak Mart 2025'ten bu yana en yüksek değerine ulaştı. İsveç kronu ise merkez bankası kararlarının ardından değer kaybetti."
 date: 2026-12-16T09:36:34.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "18 Aralık 2026"
   olay: "Japonya Merkez Bankası'nın faiz kararı bekleniyor."
-tablo: {"baslik":"Para birimlerinin dolar karşısındaki değişimi","sutunlar":["Para Birimi","Değişim Oranı"],"satirlar":[["İsveç Kronu","Yüzde -0,9"],["İngiliz Sterlini","Yüzde -0,8"],["Euro","Yüzde -0,6"]]}
+tablo: {"baslik":"Para Birimlerinin Dolar Karşısındaki Değişimi","sutunlar":["Para Birimi","Değişim Oranı"],"satirlar":[["İsveç Kronu","Yüzde -0,9"],["İngiliz Sterlini","Yüzde -0,8"],["Euro","Yüzde -0,6"]]}
 why_matters: "ABD dolarındaki bu güçlenme, Fed'in gelecek yılki faiz politikalarına dair beklentilerin ve küresel ekonomik verilerin piyasalar üzerindeki etkisini yansıtıyor."
 key_points:
   - "Dolar endeksi 106,38 seviyesine yükselerek Mart 2025'ten bu yana en yüksek değerine ulaştı."

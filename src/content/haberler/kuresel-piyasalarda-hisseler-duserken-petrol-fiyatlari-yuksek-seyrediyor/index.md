@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda hisseler düşerken petrol fiyatları yüksek seyrediyor"
+title: "Küresel Piyasalarda Hisseler Düşerken Petrol Fiyatları Yüksek Seyrediyor"
 description: "Avrupa hisseleri, ham petrol fiyatlarındaki artışın etkisiyle salı günü üst üste ikinci gün geriledi. Pan-Avrupa STOXX 600 endeksi yüzde 0,6 oranında düşüş kaydetti."
 date: 2026-10-20T02:12:19.000Z
 category: "ekonomi"

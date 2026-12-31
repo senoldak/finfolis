@@ -126,7 +126,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Yıllık değişim"
+            baslik="Yıllık Değişim"
             ipucu="Yüzde, bir yıl öncesinin aynı ayına göre, iki ayda da fiyatı olan ürünlerin ortalaması · Toptan fiyat, İzmir hali"
             kaynak="Kaynak: İzmir Büyükşehir Belediyesi hal fiyatları (açık veri), finfolis hesabı."
             siklik="ay"
@@ -138,7 +138,7 @@ const jsonLd = sayfaSemasi({
           />
 
           <ZamanGrafik
-            baslik="Aylık değişim"
+            baslik="Aylık Değişim"
             ipucu="Yüzde, geçen aya göre · Taze meyve ve sebze mevsime göre çok oynar; aynı ayları yıllar arasında karşılaştırmak daha anlamlıdır"
             kaynak="Kaynak: İzmir Büyükşehir Belediyesi hal fiyatları (açık veri), finfolis hesabı."
             siklik="ay"
@@ -151,7 +151,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 13 ay</h2>
+              <h2 class="bolum-baslik">Son 13 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -185,7 +185,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum">
-              <h2 class="bolum-baslik">{ayYaz(son.ay)}: ürünlerin dağılımı</h2>
+              <h2 class="bolum-baslik">{ayYaz(son.ay)}: Ürünlerin Dağılımı</h2>
               <p>
                 Geçen aya göre {dAylik.n} üründen {dAylik.artan} tanesinin fiyatı arttı, {dAylik.azalan} tanesininki düştü;
                 ortanca değişim {yd(dAylik.medyan)}. Bir yıl öncesine göre {dYillik.n} üründen {dYillik.artan} tanesi daha
@@ -193,7 +193,7 @@ const jsonLd = sayfaSemasi({
               </p>
               <div class="iki-liste">
                 <div>
-                  <h3>Geçen aya göre en çok artan</h3>
+                  <h3>Geçen Aya Göre En Çok Artan</h3>
                   <ul>
                     {artanlar.map((r) => (
                       <li>
@@ -203,7 +203,7 @@ const jsonLd = sayfaSemasi({
                   </ul>
                 </div>
                 <div>
-                  <h3>Geçen aya göre en çok düşen</h3>
+                  <h3>Geçen Aya Göre En Çok Düşen</h3>
                   <ul>
                     {dusenler.map((r) => (
                       <li>
@@ -218,7 +218,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Ürün fiyatları, {ayYaz(son.ay)}</h2>
+            <h2 class="bolum-baslik">Ürün Fiyatları, {ayYaz(son.ay)}</h2>
             <div class="tablo-sarma urun-sarma">
               <table class="cizelge veri-tablo">
                 <thead>
@@ -253,7 +253,7 @@ const jsonLd = sayfaSemasi({
           </section>
 
           <section class="bolum prose veri-aciklama">
-            <h2 class="bolum-baslik">Gösterge nasıl hesaplanıyor?</h2>
+            <h2 class="bolum-baslik">Gösterge Nasıl Hesaplanıyor?</h2>
             <p>
               <strong>Kapsam.</strong> İzmir Büyükşehir Belediyesi sebze ve meyve halinin günlük fiyat bülteni. Bültendeki
               bütün taze meyve ve sebzeler girer; ithal ürünler girmez. Fiyat, bültenin her ürün için verdiği günlük ortalama

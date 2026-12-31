@@ -1,5 +1,5 @@
 ---
-title: "Asya borsaları Wall Street'teki yükselişin ardından güne artışla başladı"
+title: "Asya Borsaları Wall Street'teki Yükselişin Ardından Güne Artışla Başladı"
 description: "Yapay zekâ projelerine ilişkin haberlerin etkisiyle Asya borsaları haftaya yükselişle başladı. MSCI Asya Pasifik endeksi yüzde 0,6 değer kazandı."
 date: 2026-12-21T00:49:54.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "21 Aralık 2026"
   olay: "Anthropic PBC'nin Nasdaq 100 Endeksi'ne dahil olması"
-tablo: {"baslik":"S&P 500 en çok değer kazananlar","sutunlar":["Şirket","Değer","Değişim"],"satirlar":[["AppLovin","491,71","yüzde 9,25"],["Norwegian Cruise Line","19,51","yüzde 6,96"],["Carnival","31,25","yüzde 6,51"]]}
+tablo: {"baslik":"S&P 500 En Çok Değer Kazananlar","sutunlar":["Şirket","Değer","Değişim"],"satirlar":[["AppLovin","491,71","yüzde 9,25"],["Norwegian Cruise Line","19,51","yüzde 6,96"],["Carnival","31,25","yüzde 6,51"]]}
 why_matters: "Teknoloji sektöründeki gelişmeler ve ABD'nin ihracat kısıtlamaları, küresel piyasalardaki yatırımcı duyarlılığını ve merkez bankalarının politika beklentilerini etkiliyor."
 key_points:
   - "MSCI Asya Pasifik endeksi yüzde 0,6 oranında yükseldi."

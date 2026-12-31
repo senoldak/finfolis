@@ -1,5 +1,5 @@
 ---
-title: "Çinli teknoloji markaları küresel pazarda öne geçiyor"
+title: "Çinli Teknoloji Markaları Küresel Pazarda Öne Geçiyor"
 description: "Çinli teknoloji markaları aksiyon kameralarından elektrikli araçlara kadar birçok alanda Batılı rakiplerini geride bırakıyor. Küresel akıllı el kamerası satışlarının yüzde 90'ından fazlasını Çinli markalar oluşturuyor."
 date: 2026-10-15T08:45:00.000Z
 category: "ekonomi"

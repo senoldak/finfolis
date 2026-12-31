@@ -1,5 +1,5 @@
 ---
-title: "Nvidia'da yeni uyum yöneticisi doğrudan Üst Yönetici Huang'a bağlı çalışacak"
+title: "Nvidia'da Yeni Uyum Yöneticisi Doğrudan Üst Yönetici Huang'a Bağlı Çalışacak"
 description: "Nvidia, yeni uyum yöneticisi ile diğer iki yeni rolün doğrudan Üst Yönetici Jensen Huang ve kurula bağlı olacağını duyurdu. Bu adım, şirkette kurumsal yönetim kaygılarını artırdı."
 date: 2026-12-01T07:41:23.000Z
 category: "ekonomi"

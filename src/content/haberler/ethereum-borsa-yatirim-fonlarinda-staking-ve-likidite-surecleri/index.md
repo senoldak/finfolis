@@ -1,5 +1,5 @@
 ---
-title: "Ethereum borsa yatırım fonlarında staking ve likidite süreçleri"
+title: "Ethereum Borsa Yatırım Fonlarında Staking ve Likidite Süreçleri"
 description: "Ethereum borsa yatırım fonları staking yoluyla ek gelir sağlasa da, fondan çıkış süreçlerinde likidite yönetimi maliyet yaratabiliyor. Fonların nakit rezervlerinin tükendiği durumlarda devreye giren finansman yöntemleri, hisse satış fiyatlarını etkileyebiliyor."
 date: 2026-11-29T08:30:14.000Z
 category: "kripto"
@@ -12,8 +12,8 @@ rakamlar:
     deger: "yüzde 49,1"
   - etiket: "Grayscale ETHE (Staking dışı)"
     deger: "yüzde 19,5"
-tablo: {"baslik":"30 Eylül 2026 itibarıyla fonların staking dışı Ethereum oranları","sutunlar":["Fon Adı","Staking Dışı Ethereum (%)"],"satirlar":[["21Shares TETH","49,1"],["Morgan Stanley MSSE","30"],["BlackRock ETHB","23,6"],["Grayscale ETHE","19,5"]]}
-grafik: {"baslik":"Fonların staking dışında tuttuğu Ethereum oranları","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"21Shares TETH","metin":"49,1","deger":49.1},{"etiket":"Morgan Stanley MSSE","metin":"30","deger":30},{"etiket":"BlackRock ETHB","metin":"23,6","deger":23.6},{"etiket":"Grayscale ETHE","metin":"19,5","deger":19.5}]}
+tablo: {"baslik":"30 Eylül 2026 İtibarıyla Fonların Staking Dışı Ethereum Oranları","sutunlar":["Fon Adı","Staking Dışı Ethereum (%)"],"satirlar":[["21Shares TETH","49,1"],["Morgan Stanley MSSE","30"],["BlackRock ETHB","23,6"],["Grayscale ETHE","19,5"]]}
+grafik: {"baslik":"Fonların Staking Dışında Tuttuğu Ethereum Oranları","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"21Shares TETH","metin":"49,1","deger":49.1},{"etiket":"Morgan Stanley MSSE","metin":"30","deger":30},{"etiket":"BlackRock ETHB","metin":"23,6","deger":23.6},{"etiket":"Grayscale ETHE","metin":"19,5","deger":19.5}]}
 why_matters: "Staking Ethereum fonlarındaki likidite yönetimi ve geri alım süreçleri, yatırımcıların çıkış maliyetlerini ve hisse fiyatlarını etkileyebildiği için önem taşıyor."
 key_points:
   - "Fonların nakit rezervi tükendiğinde, likidite sağlayıcılar nakit desteği karşılığında gecikmeli teslimat ücreti alabiliyor."

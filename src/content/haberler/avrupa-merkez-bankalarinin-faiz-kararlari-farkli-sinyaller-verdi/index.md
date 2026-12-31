@@ -1,5 +1,5 @@
 ---
-title: "Avrupa merkez bankalarının faiz kararları farklı sinyaller verdi"
+title: "Avrupa Merkez Bankalarının Faiz Kararları Farklı Sinyaller Verdi"
 description: "BCA Research'e göre 20 Aralık 2026'da açıklanan üç Avrupa merkez bankası kararı farklı politikaları işaret etti ve küresel enerji şokunun etkisini yitirdiği bir dönemde alındı."
 date: 2026-12-20T18:00:42.000Z
 category: "piyasalar"

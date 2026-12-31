@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları doların güçlenmesiyle yüzde 2 değer kaybetti"
+title: "Altın Fiyatları Doların Güçlenmesiyle Yüzde 2 Değer Kaybetti"
 description: "Ons altın fiyatı, güçlü dolar ve enerji maliyetlerindeki artışın ABD Merkez Bankası'nın (Fed) faiz artırım beklentilerini desteklemesiyle 3.663,18 dolara geriledi."
 date: 2026-12-14T19:20:06.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "16 Aralık 2026"
   olay: "ABD üretici fiyat endeksi (ÜFE) verileri açıklanacak."
-tablo: {"baslik":"Değerli metallerde günlük değişim","sutunlar":["Metal","Fiyat (Ons)","Günlük Değişim"],"satirlar":[["Spot Altın","3.663,18 dolar","-%1,8"],["Spot Gümüş","41,99 dolar","-%4,1"],["Platin","1.280,93 dolar","-%2,0"],["Paladyum","886,45 dolar","-%2,9"]]}
+tablo: {"baslik":"Değerli Metallerde Günlük Değişim","sutunlar":["Metal","Fiyat (Ons)","Günlük Değişim"],"satirlar":[["Spot Altın","3.663,18 dolar","-%1,8"],["Spot Gümüş","41,99 dolar","-%4,1"],["Platin","1.280,93 dolar","-%2,0"],["Paladyum","886,45 dolar","-%2,9"]]}
 why_matters: "Güçlü dolar ve yüksek enerji maliyetleri, Fed'in faizleri yüksek tutacağı beklentisini artırarak faiz getirisi olmayan altının fiyatını baskılıyor."
 key_points:
   - "Spot altın fiyatı yüzde 2 düşüşle 3.663,18 dolara geriledi."

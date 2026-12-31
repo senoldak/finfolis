@@ -1,5 +1,5 @@
 ---
-title: "Trump'ın Rusya ile yaptığı dizel anlaşması"
+title: "Trump'ın Rusya ile Yaptığı Dizel Anlaşması"
 description: "Uzmanlara göre Donald Trump ile Vladimir Putin arasındaki dizel anlaşmasının ABD'deki akaryakıt fiyatlarına etkisi sınırlı olacak. ABD'deki dizel fiyatları savaşın başlamasından bu yana yüzde 70 arttı."
 date: 2026-10-11T15:56:25.000Z
 category: "ekonomi"

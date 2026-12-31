@@ -1,5 +1,5 @@
 ---
-title: "Google Cloud blokzinciri düğüm hizmetlerini sonlandırıyor"
+title: "Google Cloud Blokzinciri Düğüm Hizmetlerini Sonlandırıyor"
 description: "Teknoloji devi, kurumsal finans altyapısına odaklanma stratejisi kapsamında Blockchain Node Engine ve Blockchain RPC hizmetlerini 15 Aralık 2026 itibarıyla kapatıyor. Bu kararla birlikte, ilgili uygulamaların alternatif altyapılara taşınması gerekiyor."
 date: 2026-12-15T17:38:26.000Z
 category: "kripto"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "15 Aralık 2026"
   - etiket: "AWS hizmet sonu"
     deger: "29 Eylül 2027"
-tablo: {"baslik":"Bulut sağlayıcılarının blokzinciri hizmet kararları","sutunlar":["Kurum","Hizmet","Kapanış Tarihi"],"satirlar":[["Google Cloud","Blockchain Node Engine","15 Aralık 2026"],["Amazon Web Services","Amazon Managed Blockchain","29 Eylül 2027"]]}
+tablo: {"baslik":"Bulut Sağlayıcılarının Blokzinciri Hizmet Kararları","sutunlar":["Kurum","Hizmet","Kapanış Tarihi"],"satirlar":[["Google Cloud","Blockchain Node Engine","15 Aralık 2026"],["Amazon Web Services","Amazon Managed Blockchain","29 Eylül 2027"]]}
 why_matters: "Bu gelişme, büyük bulut sağlayıcılarının kripto odaklı genel hizmetlerden ziyade, finansal kurumlar için özelleştirilmiş blokzinciri altyapılarına yöneldiğini gösteriyor."
 key_points:
   - "Google Cloud, 15 Aralık 2026'da blokzinciri düğüm hizmetlerini kapatıyor."

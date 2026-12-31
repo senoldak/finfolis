@@ -1,5 +1,5 @@
 ---
-title: "Ben Carlson 72 kuralını ve hisse senedi piyasası verilerini inceledi"
+title: "Ben Carlson 72 Kuralını ve Hisse Senedi Piyasası Verilerini İnceledi"
 description: "Yatırımın ikiye katlanma süresi tarihsel verilere göre değişiklik gösteriyor. Yazı 20 Aralık 2026 tarihinde yayımlandı."
 date: 2026-12-21T03:36:06.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri antrasit kömür ithalatına yüzde 100 ek vergi getirdi"
+title: "Amerika Birleşik Devletleri Antrasit Kömür İthalatına Yüzde 100 Ek Vergi Getirdi"
 description: "Amerika Birleşik Devletleri Başkanı Donald Trump tarafından imzalanan yeni kararname, antrasit kömür ithalatına yüzde 100 vergi getirilmesini öngörüyor."
 date: 2026-12-25T02:02:14.000Z
 category: "piyasalar"

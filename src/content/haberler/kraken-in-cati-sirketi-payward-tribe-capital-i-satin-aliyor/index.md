@@ -1,5 +1,5 @@
 ---
-title: "Kraken'in çatı şirketi Payward Tribe Capital'ı satın alıyor"
+title: "Kraken'in Çatı Şirketi Payward Tribe Capital'ı Satın Alıyor"
 description: "Kripto para borsası Kraken'in sahibi Payward, girişim sermayesi ve varlık yönetimi sağlayıcısı Tribe Capital'ı satın alıyor. Satın almanın finansal koşulları açıklanmadı."
 date: 2026-11-19T19:06:50.000Z
 category: "piyasalar"

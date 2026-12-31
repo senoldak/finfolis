@@ -1,5 +1,5 @@
 ---
-title: "Emeklilik hesaplarında yapay zekâ etkisi artıyor"
+title: "Emeklilik Hesaplarında Yapay Zekâ Etkisi Artıyor"
 description: "Küçük işletmelerde emeklilik planlarına katılım artarken, bu hesapların yapay zekâ odaklı teknoloji şirketlerine olan bağımlılığı artıyor. 2019 yılında yüzde 19 olan küçük işletmelerin emeklilik planı sunma oranı, 2026'da yüzde 31'e yükseldi."
 date: 2026-12-10T09:51:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 13"
   - etiket: "En zengin yüzde 10'un hisse sahipliği"
     deger: "yüzde 87"
-tablo: {"baslik":"Küçük işletmelerde emeklilik planı değişimi","sutunlar":["Gösterge","2019","Güncel"],"satirlar":[["Emeklilik planı sunan küçük işletmeler","yüzde 19","yüzde 31"],["Planı olan saatlik çalışanlar","yüzde 21","yüzde 38"]]}
+tablo: {"baslik":"Küçük İşletmelerde Emeklilik Planı Değişimi","sutunlar":["Gösterge","2019","Güncel"],"satirlar":[["Emeklilik planı sunan küçük işletmeler","yüzde 19","yüzde 31"],["Planı olan saatlik çalışanlar","yüzde 21","yüzde 38"]]}
 why_matters: "Emeklilik fonlarının teknoloji şirketlerine yoğunlaşması, piyasalardaki dalgalanmaların bireysel tasarruflar üzerindeki etkisini artırıyor."
 cover: kapak.png
 coverAlt: "Küçük işletme emeklilik planı oranı %31"

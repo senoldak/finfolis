@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "İşsizlik oranı %8,3, atıl işgücü oranı %29,7: iki resmî ölçü"
 coverSitede: false
 uretim: yazi-isleri
-title: "İşsizlik oranı %8,3, atıl işgücü oranı %29,7: iki resmî ölçü"
+title: "İşsizlik Oranı %8,3, Atıl İşgücü Oranı %29,7: İki Resmî Ölçü"
 description: "TÜİK'in tamamlayıcı göstergesi işsizlere eksik çalışanları ve potansiyel işgücünü de ekliyor; 2021–2025 arasında işsizlik oranı düşerken atıl işgücü oranı yükseldi."
 category: ekonomi
 why_matters: "İşsizlik oranı yalnız iş arayan ve hemen başlayabilecek işsizleri sayar; TÜİK'in tamamlayıcı ölçüsü buna daha fazla çalışmak isteyen çalışanları ve çalışmaya hazır olup işsizlik tanımına girmeyenleri de ekler."
@@ -25,7 +25,7 @@ Bu ayrım önemli: işsizlik oranı iş arayıp bulamayanları ölçer. Atıl i�
 ![Eğim grafiği: Atıl işgücü oranı yükselirken işsizlik oranı geriledi: 2014 yılında: İşsizlik oranı: %9,9, Eksik istihdam ve işsizler: %11,9, İşsizler ve potansiyel işgücü: %15,5, Atıl işgücü oranı: %17,4; 2025 yılında: İşsizlik oranı: %8,3, Eksik istihdam ve işsizler: %19,6, İşsizler ve potansiyel işgücü: %19,9, Atıl işgücü oranı: %29,7.](./graf-1.svg)
 *TÜİK'in temel ve tamamlayıcı işgücü göstergeleri, yüzde. Kaynak: TÜİK.*
 
-## İki oran neyi sayıyor
+## İki Oran Neyi Sayıyor
 
 İşsizlik oranının tanımı TÜİK'in metaverisinde açık. İşsiz, kurumun ifadesiyle, “Referans haftasında istihdamda olmayan, son dört hafta içerisinde aktif olarak iş arayan, iş bulduğu takdirde 2 hafta içinde işbaşı yapabilecek durumda olan kişilerden oluşmaktadır.” Üç koşul birlikte aranıyor: çalışmıyor olmak, iş aramak ve kısa sürede başlayabilecek durumda olmak.
 
@@ -37,7 +37,7 @@ Atıl işgücü oranı bu üç grubu bir araya getiriyor. TÜİK'in tablosundaki
 
 TÜİK bu iki grubu ayrı ayrı gösteren iki ara ölçü de yayımlıyor. Zamana bağlı eksik istihdam ve işsizlerin bütünleşik oranı 2025 yılında %19,6, işsiz ve potansiyel işgücünün bütünleşik oranı %19,9 oldu.
 
-## Fark yıllar içinde nasıl değişti
+## Fark Yıllar İçinde Nasıl Değişti
 
 İki ölçünün arasındaki mesafe sabit değil. 2014 yılında işsizlik oranı %9,9, atıl işgücü oranı %17,4'tü; fark 7,5 puan. 2018 yılında fark 5,6 puana kadar daraldı. 2020 yılında ise 12,3 puana sıçradı. 2025 yılında fark 21,4 puan oldu.
 
@@ -50,7 +50,7 @@ En dikkat çekici dönem 2021–2025. Bu dört yılda işsizlik oranı %12,0'dan
 
 Yükseliş 2022 yılından sonra hızlandı. Oran 2022 yılında %21,3 iken 2025 yılına kadar 8,4 puan arttı. Bu artışın kaynağını bulmak için oranın bileşenlerine tek tek bakmak gerekiyor.
 
-## Farkı ne büyüttü
+## Farkı Ne Büyüttü
 
 İlk bileşen zamana bağlı eksik istihdam. TÜİK'in iki oranı aynı paydayı, yani işgücünü kullanıyor: işsizlik oranı ve zamana bağlı eksik istihdam ile işsizlerin bütünleşik oranı. Bu yüzden ikisinin farkı, doğrudan zamana bağlı eksik istihdamın işgücüne oranını veriyor. Hesapladığımız bu oran 2014 yılında 2,0 puandı. 2019 yılında 1,1 puana indi. 2020 yılında 3,9 puana, 2023 yılında 6,0 puana, 2025 yılında 11,3 puana çıktı.
 
@@ -68,7 +68,7 @@ Potansiyel işgücünün içinde en büyük grup iş bulma ümidi olmayanlar. T�
 
 Potansiyel işgücü atıl işgücü oranının paydasına da girdiği için etkisi iki yönlü. İşgücü ile potansiyel işgücünün toplamı içinde potansiyel işgücünün payı 2021 yılında %9,1 iken 2025 yılında %12,6 oldu.
 
-## Kadın ve erkek arasındaki mesafe
+## Kadın ve Erkek Arasındaki Mesafe
 
 İki ölçü arasındaki fark kadınlarda çok daha geniş. 2025 yılında kadınlarda işsizlik oranı %11,3, atıl işgücü oranı %39,1 oldu; fark 27,8 puan. Erkeklerde işsizlik oranı %6,8, atıl işgücü oranı %24,0; fark 17,2 puan.
 
@@ -79,7 +79,7 @@ Fark iki grupta da 2014 yılından bu yana büyüdü. Kadınlarda 2014 yılında
 
 Kadınlarda farkın büyük olmasının bir nedeni potansiyel işgücü. İşsiz ve potansiyel işgücünün bütünleşik oranı kadınlarda 2025 yılında %29,7, erkeklerde %14,0 oldu. Zamana bağlı eksik istihdam ve işsizlerin bütünleşik oranı ise kadınlarda %23,1, erkeklerde %17,7. Kadınlarda iki ara ölçü arasındaki açıklık, potansiyel işgücünün bu grupta daha belirleyici olduğunu gösteriyor.
 
-## Karşı okuma: hangisi doğru sorusu yanlış bir soru
+## Karşı Okuma: Hangisi Doğru Sorusu Yanlış Bir Soru
 
 Bu tür karşılaştırmalar kolayca "asıl oran hangisi" tartışmasına dönüşebilir. Veri bu tartışmayı desteklemiyor. İki oran da TÜİK'in resmî istatistiğidir ve aynı araştırmadan, aynı tanım setiyle üretilir. İşsizlik oranı araştırmanın temel göstergesidir. Tamamlayıcı göstergeler ise TÜİK'in metaverisine göre ILO'nun Çalışma İstatistikçileri Konferansı kararları kapsamında tanımlanmış ve 2021 yılından itibaren yayımlanmaya başlanmıştır. Kurum bu göstergelerin işlevini şöyle tarif ediyor: “Temel işgücü göstergelerine ek olarak işgücü piyasasındaki gelişmelerin daha iyi takip edilebilmesini sağlamaktadır.”
 
@@ -89,7 +89,7 @@ Ocak 2021 bülteninde TÜİK, “AB İstatistik Ofisi (Eurostat) tarafından yay
 
 En güncel aylık veriler de aynı tabloyu veriyor. TÜİK'in Ağustos 2026 bülteninde mevsim etkisinden arındırılmış işsizlik oranı %7,8, mevsim ve takvim etkilerinden arındırılmış atıl işgücü oranı %31,0 oldu. Aylık rakamlar yıllık rakamlarla doğrudan karşılaştırılamaz; ama iki ölçü arasındaki mesafe aylık veride de 23,2 puan.
 
-## Ölçümün sınırları
+## Ölçümün Sınırları
 
 Tamamlayıcı göstergeler 2021 yılından bu yana yayımlanıyor. TÜİK'in tablosundaki nota göre “2014-2020 dönem sonuçları model ile tahmin edilmiştir.” Yani 2014–2020 rakamları o yıllarda sahada bu tanımlarla ölçülmüş değerler değil, sonradan yeni tanımlara göre geriye doğru tahmin edilmiş değerler. 2020 yılı sıçramasını ve 2014 yılı ile yapılan karşılaştırmaları bu yüzden temkinle okumak gerekiyor.
 
@@ -99,7 +99,7 @@ Ayrıca rakamlar bir örneklem araştırmasından gelen tahminlerdir. Küçük g
 
 Kendi hesaplarımızın da sınırları var. Potansiyel işgücünün bileşenlerine ait sayıları yalnız 2021–2025 için kullandık; bu yüzden potansiyel işgücündeki artışı daha önceki yıllarla karşılaştırmadık. Zamana bağlı eksik istihdamdaki kişi sayısını doğrudan veren bir tablo da kullanmadık; bu grubun büyüklüğünü yalnız işgücüne oranı olarak, iki TÜİK oranının farkından okuduk. Bu fark, bir ondalık basamağa yuvarlanmış iki oranın farkı olduğu için küçük bir yuvarlama payı taşıyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Yıllık oranları TÜİK'in 2025 yılı İşgücü İstatistikleri bülteni ekindeki tamamlayıcı göstergeler tablosundan, işgücü ve işsiz sayılarını temel işgücü göstergeleri tablosundan, potansiyel işgücü bileşenlerini işgücüne dahil olmama nedenleri tablosundan aldık. Zamana bağlı eksik istihdamın işgücüne oranını, aynı paydayı kullanan iki TÜİK oranının farkı olarak hesapladık: zamana bağlı eksik istihdam ve işsizlerin bütünleşik oranı eksi işsizlik oranı. Potansiyel işgücünü üç bileşeninin toplamı olarak, payını da işgücü ile potansiyel işgücünün toplamına bölerek bulduk. Aylık rakamlar Ağustos 2026 bülteninin metninden. Hiçbir oranı yeniden tanımlamadık ya da düzeltmedik.
 

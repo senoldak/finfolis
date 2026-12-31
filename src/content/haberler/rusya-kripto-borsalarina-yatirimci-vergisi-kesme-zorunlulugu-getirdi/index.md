@@ -1,5 +1,5 @@
 ---
-title: "Rusya kripto borsalarına yatırımcı vergisi kesme zorunluluğu getirdi"
+title: "Rusya Kripto Borsalarına Yatırımcı Vergisi Kesme Zorunluluğu Getirdi"
 description: "Rusya Devlet Başkanı Vladimir Putin, kripto para borsalarının ve aracı kurumların yatırımcı kârlarından vergi kesmesini öngören yasayı imzaladı. Uygulama, 2028 yılından itibaren yürürlüğe girecek."
 date: 2026-12-29T10:35:56.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "2,4 milyon ruble"
   - etiket: "USDT muafiyet tarihi"
     deger: "1 Eylül 2026"
-tablo: {"baslik":"Kademeli gelir vergisi oranları","sutunlar":["Gelir Düzeyi","Vergi Oranı"],"satirlar":[["2,4 milyon rubleye kadar","Yüzde 13"],["50 milyon ruble üzeri","Yüzde 22"]]}
+tablo: {"baslik":"Kademeli Gelir Vergisi Oranları","sutunlar":["Gelir Düzeyi","Vergi Oranı"],"satirlar":[["2,4 milyon rubleye kadar","Yüzde 13"],["50 milyon ruble üzeri","Yüzde 22"]]}
 why_matters: "Rusya'nın kripto para piyasasını geleneksel finansal sistemle entegre etme ve vergilendirme sürecini netleştirme adımı, dijital varlıkların yasal statüsünü güçlendiriyor."
 cover: kapak.png
 coverAlt: "Vergi oranı %13-22"

@@ -1,5 +1,5 @@
 ---
-title: "Reserve Bank of India aralık ayında faiz artırabilir"
+title: "Reserve Bank of India Aralık Ayında Faiz Artırabilir"
 description: "SBI Research tarafından yayımlanan rapora göre Reserve Bank of India aralık ayındaki para politikası toplantısında 50 baz puanlık bir faiz artışına gidebilir. Enflasyonun yüzde 6 seviyesine ulaşması bu kararda etkilidir."
 date: 2026-11-29T09:34:44.000Z
 category: "piyasalar"

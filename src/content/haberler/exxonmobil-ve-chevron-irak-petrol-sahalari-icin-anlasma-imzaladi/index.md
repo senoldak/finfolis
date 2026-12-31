@@ -1,5 +1,5 @@
 ---
-title: "ExxonMobil ve Chevron Irak petrol sahaları için anlaşma imzaladı"
+title: "ExxonMobil ve Chevron Irak Petrol Sahaları İçin Anlaşma İmzaladı"
 description: "İki Amerikan şirketi, günlük toplam 1,77 milyon varil üretim kapasitesini hedefleyen dev sahaların geliştirilmesi için geçtiğimiz hafta Irak yönetimiyle sözleşme imzaladı."
 date: 2026-12-27T00:00:00.000Z
 category: "piyasalar"

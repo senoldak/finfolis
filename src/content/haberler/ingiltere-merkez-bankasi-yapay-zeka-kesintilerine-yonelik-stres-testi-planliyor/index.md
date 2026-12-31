@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası yapay zekâ kesintilerine yönelik stres testi planlıyor"
+title: "İngiltere Merkez Bankası Yapay Zekâ Kesintilerine Yönelik Stres Testi Planlıyor"
 description: "İngiltere Merkez Bankası, gelişmiş yapay zekâ kesintilerinin ülkedeki finans sektörünü nasıl etkileyeceğini görmek amacıyla 2027 yılında gönüllü bir stres testi düzenlemeyi planlıyor."
 date: 2026-11-27T14:40:56.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027 yaz ayları"
   olay: "Uygun katılımcıların testlere davet edilmesi"
-grafik: {"baslik":"Teknoloji sağlayıcılarının piyasa payı oranları","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Bulut ve bilişim sağlayıcıları","metin":"79","deger":79},{"etiket":"Model erişimi ve barındırma","metin":"54","deger":54},{"etiket":"Yapay zeka aracıları kullananlar","metin":"80","deger":80},{"etiket":"Geniş otonomiye sahip aracı kullananlar","metin":"2","deger":2}]}
+grafik: {"baslik":"Teknoloji Sağlayıcılarının Piyasa Payı Oranları","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Bulut ve bilişim sağlayıcıları","metin":"79","deger":79},{"etiket":"Model erişimi ve barındırma","metin":"54","deger":54},{"etiket":"Yapay zeka aracıları kullananlar","metin":"80","deger":80},{"etiket":"Geniş otonomiye sahip aracı kullananlar","metin":"2","deger":2}]}
 why_matters: "Ortak sağlayıcılardaki olası zafiyetler birden fazla finansal kuruluşu aynı anda etkileyebileceğinden, sistem genelindeki dayanıklılığın ve kurtarma planlarının uyum içinde çalışıp çalışmadığının test edilmesi hayati önem taşıyor."
 key_points:
   - "İngiltere Merkez Bankası 2027 yılında gönüllü yapay zekâ stres testi düzenleyecek."

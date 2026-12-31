@@ -1,5 +1,5 @@
 ---
-title: "Ultratech Cement net kârını yüzde 21 artırdı"
+title: "Ultratech Cement Net Kârını Yüzde 21 Artırdı"
 description: "Ultratech Cement, 2027 mali yılının ikinci çeyreğinde net kârını yıllık bazda yüzde 21 artırarak 14,94 milyar rupiye çıkardı. Şirketin operasyonlardan elde ettiği gelir ise aynı dönemde yüzde 19 artış kaydetti."
 date: 2026-10-19T08:32:25.000Z
 category: "piyasalar"

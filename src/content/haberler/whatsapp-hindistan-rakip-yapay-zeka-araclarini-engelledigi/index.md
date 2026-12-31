@@ -1,5 +1,5 @@
 ---
-title: "WhatsApp, Hindistan'da rakip yapay zekâ araçlarını engellediği için incelemede"
+title: "WhatsApp, Hindistan'da Rakip Yapay Zekâ Araçlarını Engellediği İçin İncelemede"
 description: "Hindistan'ın rekabet kurumu, Meta'nın WhatsApp üzerinden rakip yapay zekâ ajanlarını engellemesine yönelik iddiaları incelemeye aldı. Şirketin Hindistan'da 500 milyondan fazla kullanıcısı bulunuyor."
 date: 2026-12-22T08:40:00.000Z
 category: "ekonomi"

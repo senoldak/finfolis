@@ -1,5 +1,5 @@
 ---
-title: "Aptos son otuz günde yüz binlerce yerli token yok etti"
+title: "Aptos Son Otuz Günde Yüz Binlerce Yerli Token Yok Etti"
 description: "Aptos ağı, son otuz günde 174.100 APT yok ederken ana ağın kurulduğu tarihten bu yana toplam yakım miktarı 1,9 milyona ulaştı. Ancak staking ödülleri yeni token üretmeye devam ediyor."
 date: 2026-10-17T03:03:47.000Z
 category: "kripto"

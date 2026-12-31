@@ -1,5 +1,5 @@
 ---
-title: "Hindistan rupisinde haftalık bazda değer kaybı"
+title: "Hindistan Rupisinde Haftalık Bazda Değer Kaybı"
 description: "Hindistan rupisi, petrol fiyatlarındaki hareketlilik ve kurumsal döviz talebiyle haftalık bazda yüzde 0,7 değer kaybetti. Bu oran, eylül ayı ortasından bu yana kaydedilen en sert haftalık düşüş oldu."
 date: 2026-12-24T12:43:01.000Z
 category: "piyasalar"

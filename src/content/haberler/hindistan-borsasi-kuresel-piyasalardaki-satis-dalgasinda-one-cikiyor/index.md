@@ -1,5 +1,5 @@
 ---
-title: "Hindistan borsası küresel piyasalardaki satış dalgasında öne çıkıyor"
+title: "Hindistan Borsası Küresel Piyasalardaki Satış Dalgasında Öne Çıkıyor"
 description: "Küresel piyasalarda yapay zeka odaklı hisselerde yaşanan düşüşler, yatırımcıların Hindistan piyasasına ilgisini artırıyor. Yabancı yatırımcılar son dört günde Hindistan piyasalarına 2,3 milyar doların üzerinde giriş yaptı."
 date: 2026-11-06T06:02:36.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "6 Kasım 2026"
   olay: "Küresel piyasalardaki satış dalgası ve Hindistan borsasının ayrışan performansı izleniyor."
-grafik: {"baslik":"Yabancı yatırımcı işlemleri","simge":"lira","birimEtiket":"milyar dolar","birim":2,"satirlar":[{"etiket":"Yılbaşından Ekim'e Net Satış","metin":"31","deger":31},{"etiket":"Son Dört Gün Net Alım","metin":"2,3","deger":2.3}]}
+grafik: {"baslik":"Yabancı Yatırımcı İşlemleri","simge":"lira","birimEtiket":"milyar dolar","birim":2,"satirlar":[{"etiket":"Yılbaşından Ekim'e Net Satış","metin":"31","deger":31},{"etiket":"Son Dört Gün Net Alım","metin":"2,3","deger":2.3}]}
 why_matters: "Küresel yatırımcıların yapay zeka odaklı hisselerden çıkarak Hindistan gibi piyasalara yönelmesi, sermaye akışlarında bölgesel bir değişime işaret ediyor."
 key_points:
   - "Yabancı yatırımcılar son dört günde 2,3 milyar dolar net alım yaptı."

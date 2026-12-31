@@ -1,5 +1,5 @@
 ---
-title: "Berkshire Hathaway hisse geri alımını artırdı"
+title: "Berkshire Hathaway Hisse Geri Alımını Artırdı"
 description: "Berkshire Hathaway, üst yönetici Greg Abel yönetiminde 2026 yılının üçüncü çeyreğinde yaklaşık 9,6 milyar dolar tutarında kendi hissesini geri aldı. Abel, sermayeyi Buffett'ın son yılına kıyasla daha hızlı kullanıyor."
 date: 2026-11-27T14:50:12.000Z
 category: "borsa"

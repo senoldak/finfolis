@@ -1,5 +1,5 @@
 ---
-title: "LG Energy Solution siber saldırı nedeniyle üretimi durdurdu"
+title: "LG Energy Solution Siber Saldırı Nedeniyle Üretimi Durdurdu"
 description: "Güney Koreli batarya üreticisi, siber saldırı tespit etmesinin ardından dünya genelindeki tüm tesislerinde faaliyetlerini askıya aldı. Şirket, sistem güvenliğini sağlamak için ağlarını önleyici olarak kapattığını duyurdu."
 date: 2026-12-07T01:53:55.000Z
 category: "ekonomi"
@@ -14,8 +14,8 @@ rakamlar:
     deger: "yüzde 1,3"
   - etiket: "Günlük tahmini gelir kaybı"
     deger: "44 milyar won"
-tablo: {"baslik":"Piyasa etkileri","sutunlar":["Varlık","Değişim (yüzde)"],"satirlar":[["LG Energy Solution","5,5"],["KOSPI Endeksi","1,3"]]}
-grafik: {"baslik":"Hisse senedi piyasası tepkisi","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"LG Energy Solution","metin":"5,5","deger":5.5},{"etiket":"KOSPI Endeksi","metin":"1,3","deger":1.3}]}
+tablo: {"baslik":"Piyasa Etkileri","sutunlar":["Varlık","Değişim (yüzde)"],"satirlar":[["LG Energy Solution","5,5"],["KOSPI Endeksi","1,3"]]}
+grafik: {"baslik":"Hisse Senedi Piyasası Tepkisi","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"LG Energy Solution","metin":"5,5","deger":5.5},{"etiket":"KOSPI Endeksi","metin":"1,3","deger":1.3}]}
 why_matters: "Şirketin küresel çapta üretimi durdurması, siber saldırıların sadece veri güvenliğini değil, üretim süreçlerini ve tedarik zincirlerini de doğrudan kesintiye uğratabileceğini gösteriyor."
 key_points:
   - "LG Energy Solution dünya genelindeki tüm tesislerinde üretimi durdurdu"

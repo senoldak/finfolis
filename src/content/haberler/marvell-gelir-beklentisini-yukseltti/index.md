@@ -1,5 +1,5 @@
 ---
-title: "Marvell gelir beklentisini yükseltti"
+title: "Marvell Gelir Beklentisini Yükseltti"
 description: "Marvell Technology, yapay zekâ veri merkezi ürünlerine yönelik güçlü talep nedeniyle 2028 mali yılı gelir tahminini 22 milyar doların üzerine çıkardı. Şirket hisseleri, Lumentum satın alımına yönelik endişelerle mesai sonrası işlemlerde yüzde 6 geriledi."
 date: 2026-12-01T21:12:02.000Z
 category: "ekonomi"

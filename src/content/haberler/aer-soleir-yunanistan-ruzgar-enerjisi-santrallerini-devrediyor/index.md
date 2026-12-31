@@ -1,5 +1,5 @@
 ---
-title: "Aer Soléir, Yunanistan'daki rüzgâr enerjisi santrallerini devrediyor"
+title: "Aer Soléir, Yunanistan'daki Rüzgâr Enerjisi Santrallerini Devrediyor"
 description: "Dublin merkezli yeşil enerji şirketi Aer Soléir, Yunanistan'daki 403 megavatlık rüzgâr enerjisi portföyünü İspanyol Iberdrola'ya satmak üzere anlaştı. Anlaşmanın, öz sermaye ve borçlar dahil 500 milyon euroyu aşan bir kurumsal değer üzerinden gerçekleştiği belirtiliyor."
 date: 2026-12-21T06:00:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Avrupa Merkez Bankası'nın faiz artış beklentisi"
-grafik: {"baslik":"Aer Soléir proje kapasiteleri","simge":"sepet","birimEtiket":"gigavat","birim":0.2,"satirlar":[{"etiket":"Toplam Portföy","metin":"2,5","deger":2.5},{"etiket":"Yunanistan Portföyü","metin":"0,403","deger":0.403}]}
+grafik: {"baslik":"Aer Soléir Proje Kapasiteleri","simge":"sepet","birimEtiket":"gigavat","birim":0.2,"satirlar":[{"etiket":"Toplam Portföy","metin":"2,5","deger":2.5},{"etiket":"Yunanistan Portföyü","metin":"0,403","deger":0.403}]}
 why_matters: "Bu satış, yenilenebilir enerji sektöründeki konsolidasyonu ve Avrupa'nın net sıfır karbon emisyonu hedeflerine ulaşmak için gereken büyük ölçekli yatırımları yansıtması açısından önem taşıyor."
 key_points:
   - "403 megavatlık rüzgâr enerjisi portföyü satıldı"

@@ -1,5 +1,5 @@
 ---
-title: "Accenture'ın ikinci çeyrek gelir beklentisi piyasa tahminlerinin altında kaldı"
+title: "Accenture'ın İkinci Çeyrek Gelir Beklentisi Piyasa Tahminlerinin Altında Kaldı"
 description: "Accenture, piyasalardaki dalgalanma nedeniyle ikinci çeyrek gelir tahminini analist beklentilerinin altında açıkladı. Şirket, ilk çeyrekte hisse başına 4,06 dolar kâr elde etti."
 date: 2026-12-17T12:00:13.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "4,06 dolar"
   - etiket: "Yıllık Hisse Kaybı"
     deger: "yüzde 17"
-grafik: {"baslik":"Gelir beklentileri (milyar dolar)","simge":"sepet","birimEtiket":"Milyar Dolar","birim":1,"satirlar":[{"etiket":"Alt Sınır","metin":"17,85","deger":17.85},{"etiket":"Üst Sınır","metin":"18,50","deger":18.5},{"etiket":"Analist Beklentisi","metin":"18,66","deger":18.66}]}
+grafik: {"baslik":"Gelir Beklentileri (Milyar Dolar)","simge":"sepet","birimEtiket":"Milyar Dolar","birim":1,"satirlar":[{"etiket":"Alt Sınır","metin":"17,85","deger":17.85},{"etiket":"Üst Sınır","metin":"18,50","deger":18.5},{"etiket":"Analist Beklentisi","metin":"18,66","deger":18.66}]}
 why_matters: "Şirketin gelir tahminlerini düşürmesi ve piyasa belirsizliğine vurgu yapması, danışmanlık sektöründeki harcama eğilimleri ve yapay zekânın iş modelleri üzerindeki etkileri açısından takip ediliyor."
 key_points:
   - "İkinci çeyrek gelir tahmini 17,85 milyar dolar ile 18,50 milyar dolar arasında açıklandı."

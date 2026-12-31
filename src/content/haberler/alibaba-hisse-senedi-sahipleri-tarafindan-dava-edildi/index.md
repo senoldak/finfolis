@@ -1,5 +1,5 @@
 ---
-title: "Alibaba hisse senedi sahipleri tarafından dava edildi"
+title: "Alibaba Hisse Senedi Sahipleri Tarafından Dava Edildi"
 description: "Alibaba hissedarları, şirketin Nvidia skandalına bağlantılarını gizleyerek hisse fiyatını şişirdiği iddiasıyla New York'ta dava açtı. Dava dilekçesinde, şirketin hisselerinin dört günde yüzde 14 düştüğü belirtildi."
 date: 2026-11-20T02:47:00.000Z
 category: "ekonomi"

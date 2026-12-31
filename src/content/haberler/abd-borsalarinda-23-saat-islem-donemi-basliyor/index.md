@@ -1,5 +1,5 @@
 ---
-title: "ABD borsalarında 23 saat işlem dönemi başlıyor"
+title: "ABD Borsalarında 23 Saat İşlem Dönemi Başlıyor"
 description: "Beş ABD borsası, 6 Aralık 2026 tarihinden itibaren haftanın beş günü, günde 23 saat işlem yapılmasına olanak tanıyan yeni bir sisteme geçiyor. Uygulama, uluslararası yatırımcıların ABD piyasalarına erişimini kolaylaştırmayı hedefliyor."
 date: 2026-12-05T07:54:08.000Z
 category: "piyasalar"

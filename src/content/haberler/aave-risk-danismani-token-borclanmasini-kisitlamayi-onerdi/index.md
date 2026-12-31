@@ -1,5 +1,5 @@
 ---
-title: "Aave risk danışmanı token borçlanmasını kısıtlamayı önerdi"
+title: "Aave Risk Danışmanı Token Borçlanmasını Kısıtlamayı Önerdi"
 description: "LlamaRisk, likidite sağlayıcılarını batık borç riskinden korumak için bazı kripto paraların yeni borçlandırılmasını durdurma teklifinde bulundu. Öneri, 15 Aralık 2026 tarihinde yayımlandı."
 date: 2026-12-15T21:10:26.000Z
 category: "kripto"

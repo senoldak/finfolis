@@ -51,12 +51,12 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title="Kişisel enflasyon hesaplama: sizin enflasyonunuz" description={description}>
+<Base title="Kişisel Enflasyon Hesaplama: Sizin Enflasyonunuz" description={description}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container hesap-sayfa">
     <Breadcrumb yol={yol} />
     <header class="sayfa-bas sayfa-bas-duz">
-      <h1>Kişisel enflasyon hesaplama</h1>
+      <h1>Kişisel Enflasyon Hesaplama</h1>
       <p>Harcama dağılımınıza göre yıllık enflasyon, TÜİK verisiyle</p>
     </header>
 
@@ -91,7 +91,7 @@ const jsonLd = sayfaSemasi({
         </fieldset>
 
         <details class="ke-kolay">
-          <summary>Kolay başlangıç: üç soru ile hazır dağılım</summary>
+          <summary>Kolay Başlangıç: Üç Soru ile Hazır Dağılım</summary>
           <p class="ke-not">
             Başlangıç TÜİK’in {veri.agirlikYili} ana grup ağırlıklarıdır. Aşağıdaki kutuyu boşaltırsanız yalnız o grup sıfırlanır,
             kalan gruplar TÜİK ağırlıklarının oranında büyütülerek toplam %100’e tamamlanır. Başka bir değişiklik yapılmaz; sonra
@@ -150,14 +150,14 @@ const jsonLd = sayfaSemasi({
         </noscript>
 
         <section class="ke-detay" id="ke-detay" aria-labelledby="ke-katki-baslik" hidden>
-          <h2 id="ke-katki-baslik">Katkı: hangi grup enflasyonunuzu ne kadar artırdı?</h2>
+          <h2 id="ke-katki-baslik">Katkı: Hangi Grup Enflasyonunuzu Ne Kadar Artırdı?</h2>
           <p class="ke-not">
             Yüzde puan. Gruplar toplamı kişisel yıllık enflasyonunuza eşittir. Katkı, harcama payınız ile grubun son 12 aydaki fiyat
             değişiminin çarpımıdır.
           </p>
           <ul class="ke-katki" id="ke-katki" role="list"></ul>
 
-          <h2>Son 12 ayda kişisel enflasyonunuz</h2>
+          <h2>Son 12 Ayda Kişisel Enflasyonunuz</h2>
           <p class="ke-not">Her ay için, o ayın bir yıl öncesine göre fiyat değişimi; sabit dağılımınızla.</p>
           <ul class="ke-lejant" aria-hidden="true">
             <li><span class="ke-kare ke-kare-sen"></span> Sizin dağılımınız</li>
@@ -165,7 +165,7 @@ const jsonLd = sayfaSemasi({
           </ul>
           <div id="ke-grafik" class="ke-grafik"></div>
           <details class="hesap-plan">
-            <summary>Aylık değerler (tablo)</summary>
+            <summary>Aylık Değerler (Tablo)</summary>
             <div class="tablo-kaydir">
               <table class="cizelge veri-tablo" id="ke-tablo">
                 <thead>
@@ -189,7 +189,7 @@ const jsonLd = sayfaSemasi({
       </form>
 
       <section class="prose hesap-aciklama">
-        <h2>Nasıl hesaplanır?</h2>
+        <h2>Nasıl Hesaplanır?</h2>
         <p>
           Resmî TÜFE, ortalama bir hanenin sepetine göre hesaplanır. Sizin sepetiniz farklıysa enflasyonunuz da farklıdır: kirası
           yüksek olan konut grubundan, çocuğu okula giden eğitim grubundan daha çok etkilenir. Burada her ana grubun payı sizin
@@ -203,7 +203,7 @@ const jsonLd = sayfaSemasi({
           oranıdır.
         </p>
 
-        <h2>TÜİK’in hesabından farkı</h2>
+        <h2>TÜİK’in Hesabından Farkı</h2>
         <p>
           TÜİK TÜFE’yi <strong>zincirleme</strong> hesaplar: ağırlıklar her yıl yenilenir ve bir önceki yılın Aralık ayına bağlanır.
           Yıllık değişim yıl sınırını aşarsa iki ayrı ağırlık setiyle hesaplanan iki parçanın birleşimidir. Bu sayfada ise payınız 12

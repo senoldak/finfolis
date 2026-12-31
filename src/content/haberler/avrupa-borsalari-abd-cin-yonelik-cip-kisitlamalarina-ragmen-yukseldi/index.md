@@ -1,5 +1,5 @@
 ---
-title: "Avrupa borsaları ABD'nin Çin'e yönelik çip kısıtlamalarına rağmen yükseldi"
+title: "Avrupa Borsaları ABD'nin Çin'e Yönelik Çip Kısıtlamalarına Rağmen Yükseldi"
 description: "Avrupa'nın ana borsaları, yatırımcıların ABD Başkanı Donald Trump'ın yeni çip kısıtlamalarını yasalaştırmayabileceğine dair beklentileriyle 23 Aralık 2026 tarihinde yükseliş kaydetti. Almanya'nın DAX endeksi yüzde 0,9, Fransa'nın CAC 40 endeksi yüzde 0,7 ve İngiltere'nin FTSE 100 endeksi yüzde 0,6 değer kazandı."
 date: 2026-12-23T12:15:33.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "23 Aralık 2026"
   olay: "ABD enflasyon verilerinin açıklanması bekleniyor."
-grafik: {"baslik":"Avrupa borsalarında günlük değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.05,"satirlar":[{"etiket":"DAX (Almanya)","metin":"0,9","deger":0.9},{"etiket":"CAC 40 (Fransa)","metin":"0,7","deger":0.7},{"etiket":"FTSE 100 (İngiltere)","metin":"0,6","deger":0.6}]}
+grafik: {"baslik":"Avrupa Borsalarında Günlük Değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.05,"satirlar":[{"etiket":"DAX (Almanya)","metin":"0,9","deger":0.9},{"etiket":"CAC 40 (Fransa)","metin":"0,7","deger":0.7},{"etiket":"FTSE 100 (İngiltere)","metin":"0,6","deger":0.6}]}
 why_matters: "Bu gelişme, ABD'nin teknoloji ihracat kısıtlamalarının küresel tedarik zincirleri ve müttefik ülkelerin piyasaları üzerindeki olası etkilerini göstermesi açısından önem taşıyor."
 key_points:
   - "Almanya'nın DAX endeksi yüzde 0,9 yükseldi."

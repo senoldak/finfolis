@@ -1,5 +1,5 @@
 ---
-title: "Hindistan'ın dizel ihracatı ekim ayında son bir yılın en yüksek seviyesine ulaştı"
+title: "Hindistan'ın Dizel İhracatı Ekim Ayında Son Bir Yılın En Yüksek Seviyesine Ulaştı"
 description: "Küresel dizel açığının etkisiyle Hindistan'ın ihracatı ekim ayında 12 ayın zirvesine çıktı. Günlük sevkiyatlar 700.000 varile yükseldi."
 date: 2026-10-30T08:00:41.000Z
 category: "piyasalar"

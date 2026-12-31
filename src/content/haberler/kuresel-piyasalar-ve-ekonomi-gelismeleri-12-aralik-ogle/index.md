@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve ekonomi gelişmeleri · 12 Aralık, öğle"
+title: "Küresel Piyasalar ve Ekonomi Gelişmeleri · 12 Aralık, Öğle"
 description: "ABD Merkez Bankasının politikaları küresel ekonomik belirsizlikleri artırırken, Mısır Uluslararası Para Fonundan yeni kredi aldı. Federal fon oranı yükseltildi."
 date: 2026-12-12T11:02:10.000Z
 category: "ekonomi"

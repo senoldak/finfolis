@@ -1,5 +1,5 @@
 ---
-title: "Trump yönetimi metan gazı emisyonu kurallarını kaldırmaya hazırlanıyor"
+title: "Trump Yönetimi Metan Gazı Emisyonu Kurallarını Kaldırmaya Hazırlanıyor"
 description: "Çevre Koruma Ajansı, Biden döneminde yürürlüğe konulan metan süper yayıcı programının kaldırılmasını teklif etti. Kararın önümüzdeki 25 yılda milyonlarca ton ek emisyona yol açabileceği hesaplanıyor."
 date: 2026-12-24T13:00:25.000Z
 category: "ekonomi"

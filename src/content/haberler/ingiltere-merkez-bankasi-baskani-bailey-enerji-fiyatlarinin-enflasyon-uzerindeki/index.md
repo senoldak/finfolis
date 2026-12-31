@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası Başkanı Bailey enerji fiyatlarının enflasyon üzerindeki etkisini değerlendirdi"
+title: "İngiltere Merkez Bankası Başkanı Bailey Enerji Fiyatlarının Enflasyon Üzerindeki Etkisini Değerlendirdi"
 description: "İngiltere Merkez Bankası Başkanı Andrew Bailey, enerji fiyatlarının mevcut seviyelerde kalması durumunda enflasyonun zirve noktasının beklenenden düşük olabileceğini belirtti. Banka, enflasyonun gelecek yılın ikinci çeyreğinde yüzde 5 seviyesinde zirve yapacağını öngörmüştü."
 date: 2026-11-25T15:51:09.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "Banka'nın bir sonraki faiz kararı toplantısı"
-tablo: {"baslik":"Enerji fiyatlarındaki değişimler","sutunlar":["Enerji Türü","Değişim Oranı"],"satirlar":[["Ham petrol","yüzde 10 düşüş"],["Doğal gaz","yüzde 4 düşüş"],["Enerji fiyat tavanı (1 Ocak)","yüzde 26 artış"]]}
+tablo: {"baslik":"Enerji Fiyatlarındaki Değişimler","sutunlar":["Enerji Türü","Değişim Oranı"],"satirlar":[["Ham petrol","yüzde 10 düşüş"],["Doğal gaz","yüzde 4 düşüş"],["Enerji fiyat tavanı (1 Ocak)","yüzde 26 artış"]]}
 why_matters: "Enerji fiyatlarındaki değişimler ve merkez bankasının faiz adımları, hanehalklarının geçim maliyetini ve enflasyonun hedeflenen yüzde 2 seviyesine dönüşünü doğrudan etkiliyor."
 key_points:
   - "Enflasyonun gelecek yılın ikinci çeyreğinde yüzde 5'e ulaşması bekleniyordu."

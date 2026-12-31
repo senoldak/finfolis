@@ -1,5 +1,5 @@
 ---
-title: "New York mahkemesinden tek hisseli sürekli işlemler için durdurma kararı"
+title: "New York Mahkemesinden Tek Hisseli Sürekli İşlemler İçin Durdurma Kararı"
 description: "Bir federal yargıç, Kalshi ve Binomial platformlarında tek hisseli sürekli vadeli işlem ticaretinin durdurulmasına hükmetti. Karar, Emtia Vadeli İşlemler Ticaret Komisyonu'nun (CFTC) Kasım ayındaki onayını tersine çevirdi."
 date: 2026-12-30T13:25:09.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 120"
   - etiket: "Hyperliquid hisse günlük düşüş"
     deger: "yüzde 8,5"
-tablo: {"baslik":"Varlıkların yıllık performansı","sutunlar":["Varlık","Yıllık Değişim (Yüzde)"],"satirlar":[["HYPE Token","160"],["Hyperliquid Strategies Hissesi","120"]]}
+tablo: {"baslik":"Varlıkların Yıllık Performansı","sutunlar":["Varlık","Yıllık Değişim (Yüzde)"],"satirlar":[["HYPE Token","160"],["Hyperliquid Strategies Hissesi","120"]]}
 why_matters: "Bu karar, yüksek kaldıraçlı türev ürünlerin ticaretine yönelik yasal denetim süreçlerini ve piyasa yapısını etkiliyor."
 key_points:
   - "Mahkeme, tek hisseli sürekli vadeli işlem ticaretinin durdurulmasına karar verdi."

@@ -24,7 +24,7 @@ export function grafHtml(d, o = {}) {
     t.nokkel ? `<p class="g-nokkel">${t.nokkel.map((n) => `<span class="${n.klasse}">${esc(n.navn)}</span>`).join('')}</p>` : '',
     bildetekst ? '' : `<p class="g-kilde">Kaynak: ${d.kilde.url ? `<a href="${esc(d.kilde.url)}">${esc(d.kilde.navn)}</a>` : esc(d.kilde.navn)}${d.kilde.tabell ? `, tablo ${esc(d.kilde.tabell)}` : ''}</p>`,
     tabell
-      ? `<details class="g-tabell"><summary>Rakamları göster</summary><div class="g-tabell-rull"><table><thead><tr>${t.tabell.kolonner.map((k) => `<th scope="col">${esc(k)}</th>`).join('')}</tr></thead><tbody>${t.tabell.rader.map((r) => `<tr>${r.map((c, i) => (i === 0 ? `<th scope="row">${esc(c)}</th>` : `<td>${esc(c)}</td>`)).join('')}</tr>`).join('')}</tbody></table></div></details>`
+      ? `<details class="g-tabell"><summary>Rakamları Göster</summary><div class="g-tabell-rull"><table><thead><tr>${t.tabell.kolonner.map((k) => `<th scope="col">${esc(k)}</th>`).join('')}</tr></thead><tbody>${t.tabell.rader.map((r) => `<tr>${r.map((c, i) => (i === 0 ? `<th scope="row">${esc(c)}</th>` : `<td>${esc(c)}</td>`)).join('')}</tr>`).join('')}</tbody></table></div></details>`
       : '',
     `<script type="application/json" data-graf-punkter>${json}</script>`,
     bildetekst ? `<p class="g-bildetekst"><em>${esc(bildetekst)}</em></p>` : '',

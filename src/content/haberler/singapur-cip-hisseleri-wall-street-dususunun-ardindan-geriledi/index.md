@@ -1,5 +1,5 @@
 ---
-title: "Singapur çip hisseleri Wall Street düşüşünün ardından geriledi"
+title: "Singapur Çip Hisseleri Wall Street Düşüşünün Ardından Geriledi"
 description: "Wall Street piyasalarındaki düşüşün ardından Singapur teknoloji ve çip şirketlerinin hisseleri 30 Ekim 2026 tarihinde değer kaybetti. Yerli yarı iletken çözümleri şirketi AEM hisseleri yüzde 8,6 düşüşle 7,45 dolardan kapandı."
 date: 2026-10-30T05:40:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Ekim 2026"
   olay: "Piyasalardaki gelişmeler ve şirketlerin hisse hareketleri izlenmeye devam ediyor."
-grafik: {"baslik":"Singapur çip hisselerindeki değişim","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"AEM","metin":"8,6","deger":8.6},{"etiket":"Mi Material","metin":"16","deger":16},{"etiket":"UMS Integration","metin":"7","deger":7},{"etiket":"PC Partner","metin":"4","deger":4}]}
+grafik: {"baslik":"Singapur Çip Hisselerindeki Değişim","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"AEM","metin":"8,6","deger":8.6},{"etiket":"Mi Material","metin":"16","deger":16},{"etiket":"UMS Integration","metin":"7","deger":7},{"etiket":"PC Partner","metin":"4","deger":4}]}
 why_matters: "Küresel teknoloji devlerindeki hisse satışları ve artan maliyetler, Asya piyasalarındaki çip üreticilerini ve yatırımcı eğilimlerini doğrudan etkiliyor."
 key_points:
   - "AEM hisseleri 30 Ekim 2026 tarihinde yüzde 8,6 düşüşle 7,45 dolardan kapandı."

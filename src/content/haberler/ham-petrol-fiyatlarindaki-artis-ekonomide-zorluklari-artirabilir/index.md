@@ -1,5 +1,5 @@
 ---
-title: "Ham petrol fiyatlarındaki artış ekonomide zorlukları artırabilir"
+title: "Ham Petrol Fiyatlarındaki Artış Ekonomide Zorlukları Artırabilir"
 description: "Suudi Arabistan ile Husiler arasındaki gerilim nedeniyle brent petrol varil fiyatı 120 dolara yaklaşıyor. Bu durumun ekonomi üzerinde olumsuz etkiler yaratması bekleniyor ancak bazı destekleyici unsurlar da bulunuyor."
 date: 2026-10-25T10:46:26.000Z
 category: "piyasalar"

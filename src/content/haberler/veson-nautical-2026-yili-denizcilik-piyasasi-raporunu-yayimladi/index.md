@@ -1,5 +1,5 @@
 ---
-title: "Veson Nautical 2026 yılı denizcilik piyasası raporunu yayımladı"
+title: "Veson Nautical 2026 Yılı Denizcilik Piyasası Raporunu Yayımladı"
 description: "Hürmüz Boğazı'ndaki krizin tanker sektörünü dönüştürdüğü belirtilen rapora göre, jeopolitik belirsizlikler ve piyasa oynaklığı sektöre yön verdi. 17 Aralık 2026 tarihinde yayımlanan rapor, son 12 aylık dönemi kapsıyor."
 date: 2026-12-16T22:00:58.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Gelecek yılın sonuna kadar yaklaşık yüzde 6'lık ek filo büyümesi bekleniyor."
-grafik: {"baslik":"Tanker sipariş ve satış artış oranları","simge":"sepet","birimEtiket":"yüzde","birim":10,"satirlar":[{"etiket":"Tanker yeni inşa siparişleri","metin":"136","deger":136},{"etiket":"15 yaşındaki VLCC değer artışı","metin":"187","deger":187},{"etiket":"Teslimat öncesi tanker satışları","metin":"42","deger":42}]}
+grafik: {"baslik":"Tanker Sipariş ve Satış Artış Oranları","simge":"sepet","birimEtiket":"yüzde","birim":10,"satirlar":[{"etiket":"Tanker yeni inşa siparişleri","metin":"136","deger":136},{"etiket":"15 yaşındaki VLCC değer artışı","metin":"187","deger":187},{"etiket":"Teslimat öncesi tanker satışları","metin":"42","deger":42}]}
 why_matters: "Orta Doğu'daki krizin deniz ticaret yollarını ve tanker arzını nasıl etkilediğini ortaya koyan bu rapor, 2027 yılına girerken küresel denizcilik piyasasının arz ve talep dengesini gösteriyor."
 key_points:
   - "Hürmüz Boğazı'ndaki kapanma tanker kazançlarını ve değerlerini artırdı."

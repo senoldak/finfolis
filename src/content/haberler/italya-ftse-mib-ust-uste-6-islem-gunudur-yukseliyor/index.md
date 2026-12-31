@@ -1,5 +1,5 @@
 ---
-title: "İtalya FTSE MIB üst üste 6 işlem günüdür yükseliyor"
+title: "İtalya FTSE MIB Üst Üste 6 İşlem Günüdür Yükseliyor"
 description: "İtalya FTSE MIB, üst üste 6 işlem günü yükselerek 51.396,54 puan seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 6,5 artış."
 date: 2026-12-27T21:00:00.000Z
 category: "borsa"

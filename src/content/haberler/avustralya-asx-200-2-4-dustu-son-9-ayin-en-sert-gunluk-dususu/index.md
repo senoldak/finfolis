@@ -1,5 +1,5 @@
 ---
-title: "Avustralya ASX 200 %2,4 düştü, son 9 ayın en sert günlük düşüşü"
+title: "Avustralya ASX 200 %2,4 Düştü, Son 9 Ayın En Sert Günlük Düşüşü"
 description: "Avustralya ASX 200, 11 Aralık 2026 günü bir önceki kapanışa göre yüzde 2,4 gerileyerek 8.874,80 puan seviyesinden kapandı."
 date: 2026-12-10T21:00:00.000Z
 category: "borsa"

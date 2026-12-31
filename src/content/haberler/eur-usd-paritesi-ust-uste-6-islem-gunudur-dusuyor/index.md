@@ -1,5 +1,5 @@
 ---
-title: "EUR/USD paritesi üst üste 6 işlem günüdür düşüyor"
+title: "EUR/USD Paritesi Üst Üste 6 İşlem Günüdür Düşüyor"
 description: "EUR/USD paritesi, üst üste 6 işlem günü gerileyerek 1,0993 seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 2 düşüş."
 date: 2026-11-17T21:00:00.000Z
 category: "doviz"

@@ -1,5 +1,5 @@
 ---
-title: "Core Scientific yapay zekâ veri merkezi genişlemesi için kredi sağladı"
+title: "Core Scientific Yapay Zekâ Veri Merkezi Genişlemesi İçin Kredi Sağladı"
 description: "Core Scientific, yapay zekâ veri merkezi genişlemesini finanse etmek amacıyla 1,125 milyar dolarlık bir kredi imkânı sağladı. Şirket, bu kaynağın 925 milyon dolarını veri merkezi geliştirme çalışmaları için çekti."
 date: 2026-11-30T13:56:04.000Z
 category: "kripto"

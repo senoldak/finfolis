@@ -1,5 +1,5 @@
 ---
-title: "Bumi Atsiri Prima hisseleri halka arzda yüzde 25 değer kazandı"
+title: "Bumi Atsiri Prima Hisseleri Halka Arzda Yüzde 25 Değer Kazandı"
 description: "Endonezya borsasında beş aydır süren halka arz durgunluğu, Bumi Atsiri Prima'nın 9 Aralık 2026 tarihindeki ilk işlem günüyle sona erdi. Şirket, MSCI'ın piyasa notu düşürme uyarısından bu yana gerçekleşen ilk halka arz olma özelliğini taşıyor."
 date: 2026-12-09T06:35:00.000Z
 category: "ekonomi"

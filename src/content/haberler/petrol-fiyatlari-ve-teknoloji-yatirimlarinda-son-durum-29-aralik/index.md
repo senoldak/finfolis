@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları ve Teknoloji yatırımlarında son durum · 29 Aralık, kapanış"
+title: "Petrol Fiyatları ve Teknoloji Yatırımlarında Son Durum · 29 Aralık, Kapanış"
 description: "Petrol fiyatları Hürmüz Boğazı'ndaki gerilimin gölgesinde 90 doların altına geriledi. Teknoloji sektöründe ise yapay zekâ yatırımlarının 2027 yılında artış göstereceği öngörülüyor."
 date: 2026-12-29T22:00:49.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "14 Ocak 2027"
   olay: "TSMC'nin bir sonraki kazanç toplantısı gerçekleştirilecek."
-grafik: {"baslik":"Bazı enerji ürünlerinin fiyatları","simge":"sepet","birimEtiket":"dolar","birim":5,"satirlar":[{"etiket":"Brent Petrol","metin":"89,98","deger":89.98},{"etiket":"Murban Ham Petrol","metin":"85,08","deger":85.08},{"etiket":"WTI Ham Petrol","metin":"79,66","deger":79.66}]}
+grafik: {"baslik":"Bazı Enerji Ürünlerinin Fiyatları","simge":"sepet","birimEtiket":"dolar","birim":5,"satirlar":[{"etiket":"Brent Petrol","metin":"89,98","deger":89.98},{"etiket":"Murban Ham Petrol","metin":"85,08","deger":85.08},{"etiket":"WTI Ham Petrol","metin":"79,66","deger":79.66}]}
 why_matters: "Enerji fiyatlarındaki dalgalanmalar ve yapay zekâ alanındaki büyük ölçekli yatırımlar, küresel ekonomik görünüm ve şirketlerin gelecek dönem stratejileri üzerinde belirleyici rol oynuyor."
 key_points:
   - "Brent petrol varil başına 89 dolar seviyesinde kapandı."

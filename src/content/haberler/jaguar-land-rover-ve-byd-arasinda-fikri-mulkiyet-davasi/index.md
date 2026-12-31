@@ -1,5 +1,5 @@
 ---
-title: "Jaguar Land Rover ve BYD arasında fikri mülkiyet davası"
+title: "Jaguar Land Rover ve BYD Arasında Fikri Mülkiyet Davası"
 description: "Jaguar Land Rover adına hareket eden icra memurları, Çinli otomobil üreticisi BYD'nin Hollanda'daki ofislerinde arama yaptı. Şirket, Ti7 modelinin Land Rover Defender'ın fikri mülkiyet haklarını ihlal ettiği iddiasıyla mahkemelik oldu."
 date: 2026-11-08T16:50:58.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Holcim yıl sonu büyüme beklentisini yukarı yönlü revize etti"
+title: "Holcim Yıl Sonu Büyüme Beklentisini Yukarı Yönlü Revize Etti"
 description: "Holcim, sürdürülebilir yapı malzemelerine olan güçlü talep nedeniyle yıl sonu beklentisini ikinci kez artırdı. Şirketin üçüncü çeyrekteki faiz ve vergi öncesi kârı yüzde 17 oranında arttı."
 date: 2026-10-26T04:42:15.000Z
 category: "piyasalar"

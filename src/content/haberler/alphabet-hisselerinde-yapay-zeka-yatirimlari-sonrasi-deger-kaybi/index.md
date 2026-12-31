@@ -1,5 +1,5 @@
 ---
-title: "Alphabet hisselerinde yapay zeka yatırımları sonrası değer kaybı"
+title: "Alphabet Hisselerinde Yapay Zeka Yatırımları Sonrası Değer Kaybı"
 description: "Alphabet hisseleri, üçüncü çeyrek sonuçlarının beklentilerin altında kalmasıyla yüzde 13'ten fazla değer kaybetti. Şirketin piyasa değerinde 500 milyar doların üzerinde bir azalma yaşandı."
 date: 2026-10-29T15:18:48.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1 trilyon dolar"
   - etiket: "Google Cloud kârı"
     deger: "11,1 milyar dolar"
-grafik: {"baslik":"Üçüncü çeyrek gelir beklentileri ve gerçekleşenler (milyar dolar)","simge":"lira","birimEtiket":"milyar dolar","birim":5,"satirlar":[{"etiket":"Toplam Hizmet Geliri (Tahmin)","metin":"98,4","deger":98.4},{"etiket":"Toplam Hizmet Geliri (Gerçekleşen)","metin":"96,3","deger":96.3},{"etiket":"Cloud Geliri (Tahmin)","metin":"29,1","deger":29.1},{"etiket":"Cloud Geliri (Gerçekleşen)","metin":"30,7","deger":30.7}]}
+grafik: {"baslik":"Üçüncü Çeyrek Gelir Beklentileri ve Gerçekleşenler (Milyar Dolar)","simge":"lira","birimEtiket":"milyar dolar","birim":5,"satirlar":[{"etiket":"Toplam Hizmet Geliri (Tahmin)","metin":"98,4","deger":98.4},{"etiket":"Toplam Hizmet Geliri (Gerçekleşen)","metin":"96,3","deger":96.3},{"etiket":"Cloud Geliri (Tahmin)","metin":"29,1","deger":29.1},{"etiket":"Cloud Geliri (Gerçekleşen)","metin":"30,7","deger":30.7}]}
 why_matters: "Alphabet'in yaşadığı bu değer kaybı, teknoloji devlerinin yapay zeka altyapısına yaptığı devasa harcamaların, kısa vadede temel iş kollarındaki kârlılıkla dengelenip dengelenemeyeceğine dair piyasa endişelerini yansıtıyor."
 key_points:
   - "Alphabet piyasa değerinde 500 milyar doların üzerinde kayıp yaşandı."

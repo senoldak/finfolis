@@ -1,5 +1,5 @@
 ---
-title: "Tether üçüncü çeyrekte 1,5 milyar dolar kâr açıkladı"
+title: "Tether Üçüncü Çeyrekte 1,5 Milyar Dolar Kâr Açıkladı"
 description: "Sabit coin ihraççısı Tether, 2026 yılının üçüncü çeyreğinde 1,5 milyar dolar kâr elde ettiğini duyurdu. Şirketin fazla rezervleri ise 30 Eylül 2026 itibarıyla yaklaşık 7,95 milyar dolara yükseldi."
 date: 2026-10-30T17:06:16.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "191,5 milyar dolar"
   - etiket: "USDT İhracı"
     deger: "184 milyar dolar"
-tablo: {"baslik":"Tether fazla rezerv gelişimi (milyar dolar)","sutunlar":["Dönem","Rezerv Miktarı"],"satirlar":[["1. Çeyrek 2026","8,23"],["2. Çeyrek 2026","4,11"],["3. Çeyrek 2026","7,95"]]}
+tablo: {"baslik":"Tether Fazla Rezerv Gelişimi (Milyar Dolar)","sutunlar":["Dönem","Rezerv Miktarı"],"satirlar":[["1. Çeyrek 2026","8,23"],["2. Çeyrek 2026","4,11"],["3. Çeyrek 2026","7,95"]]}
 why_matters: "Tether'in rezerv yönetimi ve kârlılığı, sabit coin piyasasının likidite kapasitesi ve ABD Hazine tahvilleri piyasasındaki varlığı açısından önem taşıyor."
 key_points:
   - "Tether, üçüncü çeyrekte 1,5 milyar dolar net faaliyet kârı elde etti."

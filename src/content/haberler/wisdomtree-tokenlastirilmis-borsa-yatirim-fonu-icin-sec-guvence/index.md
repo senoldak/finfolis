@@ -1,5 +1,5 @@
 ---
-title: "WisdomTree'nin tokenlaştırılmış borsa yatırım fonu için SEC'den güvence"
+title: "WisdomTree'nin Tokenlaştırılmış Borsa Yatırım Fonu İçin SEC'den Güvence"
 description: "WisdomTree, bir borsa yatırım fonunun tokenlaştırılması süreci için ABD Menkul Kıymetler ve Borsa Komisyonu'ndan (SEC) yaptırım uygulamayacağına dair bir mektup aldı. 15 Aralık 2026 tarihinde duyurulan bu gelişme, fon paylarının blokzincir üzerinde işlem görmesine yönelik yasal bir adım niteliğinde."
 date: 2026-12-16T03:40:23.000Z
 category: "piyasalar"

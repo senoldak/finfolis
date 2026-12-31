@@ -1,5 +1,5 @@
 ---
-title: "Hindistan borsaları 2026 yılını düşüşle kapatıyor"
+title: "Hindistan Borsaları 2026 Yılını Düşüşle Kapatıyor"
 description: "Hindistan borsası, jeopolitik gerilimler ve küresel ekonomik baskılar nedeniyle on yılı aşkın süredir ilk kez yıllık bazda değer kaybetti. BSE Sensex endeksi yıl genelinde yüzde 3,56 geriledi."
 date: 2026-12-30T08:30:28.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "RoDTEP ve RoSCTL ihracat teşviklerinin sona ermesi bekleniyor."
-tablo: {"baslik":"Endekslerin 2026 yıllık performansı","sutunlar":["Endeks","Puan Değişimi","Yüzde Değişim"],"satirlar":[["BSE Sensex","-3.038,62","-3,56"],["NSE Nifty","-854,75","-3,27"]]}
+tablo: {"baslik":"Endekslerin 2026 Yıllık Performansı","sutunlar":["Endeks","Puan Değişimi","Yüzde Değişim"],"satirlar":[["BSE Sensex","-3.038,62","-3,56"],["NSE Nifty","-854,75","-3,27"]]}
 why_matters: "Hindistan borsasındaki bu yıllık düşüş, küresel jeopolitik gerilimlerin ve sermaye akışlarının gelişmekte olan piyasalar üzerindeki etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "BSE Sensex endeksi yıl genelinde yüzde 3,56 oranında değer kaybetti."

@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hisseleri Jensen Huang'ın dönüşüyle gelen kazanımları kaybetti"
+title: "Nvidia Hisseleri Jensen Huang'ın Dönüşüyle Gelen Kazanımları Kaybetti"
 description: "Şirket hisseleri, üst yönetici Jensen Huang'ın 23 Kasım'da göreve dönmesinin ardından yaşanan yükselişi geri verdi. Nvidia hisseleri dördüncü çeyrekte yaklaşık yüzde 45 değer kaybetti."
 date: 2026-12-10T21:03:54.000Z
 category: "piyasalar"

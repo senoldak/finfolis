@@ -1,5 +1,5 @@
 ---
-title: "Oracle hisseleri borç endişeleriyle geriledi"
+title: "Oracle Hisseleri Borç Endişeleriyle Geriledi"
 description: "Oracle hisseleri, OpenAI'ın gelir hedeflerinin gerisinde kaldığına dair haberlerin ardından değer kaybetti. Şirketin borçlanma maliyetlerini gösteren kredi risk primleri ise yükseldi."
 date: 2026-12-04T20:23:42.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Aralık ayı ortası"
   olay: "İkinci çeyrek finansal sonuçlarının açıklanması"
-tablo: {"baslik":"Oracle tahvil getirileri","sutunlar":["Vade","Getiri"],"satirlar":[["2031","yüzde 8,47"],["2036","yüzde 8,91"],["2050","yüzde 8,729"]]}
-grafik: {"baslik":"Oracle tahvil getirileri","simge":"lira","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"2031 Vadeli","metin":"8,47","deger":8.47},{"etiket":"2036 Vadeli","metin":"8,91","deger":8.91},{"etiket":"2050 Vadeli","metin":"8,729","deger":8.729}]}
+tablo: {"baslik":"Oracle Tahvil Getirileri","sutunlar":["Vade","Getiri"],"satirlar":[["2031","yüzde 8,47"],["2036","yüzde 8,91"],["2050","yüzde 8,729"]]}
+grafik: {"baslik":"Oracle Tahvil Getirileri","simge":"lira","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"2031 Vadeli","metin":"8,47","deger":8.47},{"etiket":"2036 Vadeli","metin":"8,91","deger":8.91},{"etiket":"2050 Vadeli","metin":"8,729","deger":8.729}]}
 why_matters: "Oracle'ın OpenAI ile olan iş ortaklığı ve bu ortaklığın finansmanı için kullanılan borçlanma yöntemleri, şirketin piyasa değerini ve kredi riskini etkiliyor."
 key_points:
   - "Oracle hisseleri yüzde 9,48 değer kaybetti."

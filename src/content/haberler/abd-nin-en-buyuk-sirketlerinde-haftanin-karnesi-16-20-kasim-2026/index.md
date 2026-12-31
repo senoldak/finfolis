@@ -1,5 +1,5 @@
 ---
-title: "ABD'nin en büyük şirketlerinde haftanın karnesi · 16–20 Kasım 2026"
+title: "ABD'nin En Büyük Şirketlerinde Haftanın Karnesi · 16–20 Kasım 2026"
 description: "Geçen hafta ABD'nin en büyük şirketlerinden 16 kalemin hepsi geriledi; en az Walmart (−%0,1), en çok Nvidia (−%22,9)."
 date: 2026-11-21T21:41:00.842Z
 category: "borsa"

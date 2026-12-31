@@ -1,5 +1,5 @@
 ---
-title: "Singapore Airlines net kârında düşüş"
+title: "Singapore Airlines Net Kârında Düşüş"
 description: "Singapore Airlines, 2027 mali yılının ilk yarısında net kârının yüzde 43,9 azalarak 134 milyon dolara gerilediğini açıkladı. Şirket, kârdaki düşüşün temel nedeni olarak artan yakıt maliyetlerini işaret etti."
 date: 2026-11-11T14:21:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Mart 2027"
   olay: "Riyad uçuşlarının başlaması"
-tablo: {"baslik":"İlk yarı finansal sonuçları","sutunlar":["Gösterge","Değer"],"satirlar":[["Net kâr","134 milyon dolar"],["Toplam gelir","11,3 milyar dolar"],["Gelir artışı","yüzde 16,8"]]}
+tablo: {"baslik":"İlk Yarı Finansal Sonuçları","sutunlar":["Gösterge","Değer"],"satirlar":[["Net kâr","134 milyon dolar"],["Toplam gelir","11,3 milyar dolar"],["Gelir artışı","yüzde 16,8"]]}
 why_matters: "Havayolu sektöründeki yüksek yakıt maliyetlerinin, güçlü yolcu talebine rağmen şirket kârlılıklarını nasıl baskıladığını ve jeopolitik risklerin operasyonel planlamaları nasıl etkilediğini göstermesi açısından önemlidir."
 key_points:
   - "Net kâr yüzde 43,9 azalarak 134 milyon dolara geriledi."

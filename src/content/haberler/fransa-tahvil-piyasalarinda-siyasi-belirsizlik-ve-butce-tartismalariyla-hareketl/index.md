@@ -1,5 +1,5 @@
 ---
-title: "Fransa tahvil piyasalarında siyasi belirsizlik ve bütçe tartışmalarıyla hareketlilik yeniden başladı"
+title: "Fransa Tahvil Piyasalarında Siyasi Belirsizlik ve Bütçe Tartışmalarıyla Hareketlilik Yeniden Başladı"
 description: "Fransa'nın 10 yıllık tahvil getirisi, eylül ayından bu yana ilk kez yüzde 4,5'in altına geriledi. Tahvil piyasalarındaki bu hareketlilik, 2027 yılındaki cumhurbaşkanlığı seçim yarışındaki olası değişimler ve bütçe görüşmeleri sürerken yaşandı."
 date: 2026-12-09T11:39:59.000Z
 category: "piyasalar"

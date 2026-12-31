@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları ABD enflasyonu ve faiz artışı beklentileriyle geriledi"
+title: "Altın Fiyatları ABD Enflasyonu ve Faiz Artışı Beklentileriyle Geriledi"
 description: "Altın, ABD'de enflasyonun yüksek seyretmesi ve Fed'in faiz artıracağına dair beklentilerin güçlenmesiyle değer kaybetti. Değerli metal, ons başına 3.685 dolar civarında işlem görüyor."
 date: 2026-12-10T23:58:49.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Federal Rezerv'in öngörülen ek faiz artışları"
-tablo: {"baslik":"Değerli metallerde günlük değişim","sutunlar":["Metal","Değişim"],"satirlar":[["Altın","yüzde 4"],["Gümüş","yüzde 0,2"]]}
+tablo: {"baslik":"Değerli Metallerde Günlük Değişim","sutunlar":["Metal","Değişim"],"satirlar":[["Altın","yüzde 4"],["Gümüş","yüzde 0,2"]]}
 why_matters: "ABD Merkez Bankası'nın faiz kararları ve enflasyon verileri, altın gibi getiri sağlamayan varlıkların fiyatlarını doğrudan etkileyerek piyasa eğilimlerini şekillendiriyor."
 key_points:
   - "Altın, bir önceki seansta yaklaşık yüzde 4 değer kaybetti."

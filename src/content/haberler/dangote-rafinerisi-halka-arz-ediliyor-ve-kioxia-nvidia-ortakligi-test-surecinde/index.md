@@ -1,5 +1,5 @@
 ---
-title: "Dangote Rafinerisi halka arz ediliyor ve Kioxia-NVIDIA ortaklığı test sürecinde · 28 Kasım, açılış"
+title: "Dangote Rafinerisi Halka Arz Ediliyor ve Kioxia-NVIDIA Ortaklığı Test Sürecinde · 28 Kasım, Açılış"
 description: "Küresel piyasalarda Dangote Rafinerisi'nin halka arzı ve Kioxia ile NVIDIA'nın bellek kapasitesini artırma testleri öne çıkıyor. Altın ve gümüş fiyatları ise sert bir toparlanma kaydetti."
 date: 2026-11-28T07:50:03.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin'in ilk madencilerinden biri 714 milyon dolarlık varlık taşıdı"
+title: "Bitcoin'in İlk Madencilerinden Biri 714 Milyon Dolarlık Varlık Taşıdı"
 description: "Bitcoin ağının ilk dönemlerinde madencilik yapan bir kullanıcı, 2009 ve 2010 yıllarından kalan 15.400 adet Bitcoin'i 2 Aralık 2026'dan itibaren harekete geçirdi. Varlıkların güncel piyasa değeri yaklaşık 714 milyon dolar."
 date: 2026-12-07T22:31:03.000Z
 category: "kripto"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Bitcoin fiyat tahmin piyasasının kapanışı"
-tablo: {"baslik":"Harekete geçen Bitcoin varlıklarının dağılımı","sutunlar":["Kategori","Miktar (BTC)"],"satirlar":[["Toplam hareket eden","43.079"],["Borsalara giren","4.181"],["Custody hizmetlerine giren","681"]]}
+tablo: {"baslik":"Harekete Geçen Bitcoin Varlıklarının Dağılımı","sutunlar":["Kategori","Miktar (BTC)"],"satirlar":[["Toplam hareket eden","43.079"],["Borsalara giren","4.181"],["Custody hizmetlerine giren","681"]]}
 why_matters: "Uzun süredir hareketsiz olan büyük miktardaki Bitcoin'lerin yeniden dolaşıma girmesi, piyasa katılımcıları tarafından varlıkların satılıp satılmayacağı veya yeniden düzenlenip düzenlenmediği açısından yakından takip ediliyor."
 key_points:
   - "15.400 adet Bitcoin (714 milyon dolar) 2 Aralık 2026'dan itibaren harekete geçti."

@@ -1,5 +1,5 @@
 ---
-title: "Bakır fiyatları yapay zeka yatırımları endişesiyle dördüncü günde de geriledi"
+title: "Bakır Fiyatları Yapay Zeka Yatırımları Endişesiyle Dördüncü Günde de Geriledi"
 description: "Bakır fiyatları teknoloji hisselerindeki düşüş ve yapay zeka yatırımlarına yönelik endişeler nedeniyle üst üste dördüncü seansta da geriledi. Londra Metal Borsası'nda üç aylık bakırın tonu yüzde 0,8 düşüşle 13.738 dolara indi."
 date: 2026-11-06T11:24:17.000Z
 category: "piyasalar"

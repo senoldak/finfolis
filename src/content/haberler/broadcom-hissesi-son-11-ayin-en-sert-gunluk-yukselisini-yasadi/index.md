@@ -1,5 +1,5 @@
 ---
-title: "Broadcom hissesi son 11 ayın en sert günlük yükselişini yaşadı"
+title: "Broadcom Hissesi Son 11 Ayın En Sert Günlük Yükselişini Yaşadı"
 description: "Broadcom hissesi, 9 Kasım 2026 günü bir önceki kapanışa göre yüzde 8,8 yükselerek $319,48 seviyesinden kapandı."
 date: 2026-11-08T21:00:00.000Z
 category: "borsa"

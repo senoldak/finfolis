@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği KuCoin ve 16 şirketi yaptırım listesine almayı planlıyor"
+title: "Avrupa Birliği KuCoin ve 16 Şirketi Yaptırım Listesine Almayı Planlıyor"
 description: "Avrupa Komisyonu, Rusya'ya yönelik kısıtlamaları ihlal ettiği gerekçesiyle kripto borsası KuCoin ve diğer finansal kuruluşları yaptırım kapsamına almayı teklif etti. Bu adım, birliğin Rusya'ya karşı hazırladığı 22. yaptırım paketinin bir parçası."
 date: 2026-12-08T11:39:29.000Z
 category: "kripto"

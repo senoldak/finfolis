@@ -1,5 +1,5 @@
 ---
-title: "Çatıcı dolandırıcılar ev sahiplerini binlerce sterlin dolandırıyor"
+title: "Çatıcı Dolandırıcılar Ev Sahiplerini Binlerce Sterlin Dolandırıyor"
 description: "Tüketici danışma kurumu Citizens Advice verilerine göre, sahte çatı işçileri ev sahiplerinden haksız kazanç sağlıyor. Çatı işleri, en yaygın şikayet türü haline geldi."
 date: 2026-10-11T23:19:49.000Z
 category: "ekonomi"

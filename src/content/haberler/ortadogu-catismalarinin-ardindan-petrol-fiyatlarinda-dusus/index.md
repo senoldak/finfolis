@@ -1,5 +1,5 @@
 ---
-title: "Ortadoğu çatışmalarının ardından petrol fiyatlarında düşüş"
+title: "Ortadoğu Çatışmalarının Ardından Petrol Fiyatlarında Düşüş"
 description: "Ortadoğu'daki genişleyen çatışmaların ardından petrol fiyatları üç günlük artışın ardından geriledi. Brent ham petrolü 106 ABD dolarının altında işlem gördü."
 date: 2026-10-13T01:30:00.000Z
 category: "ekonomi"

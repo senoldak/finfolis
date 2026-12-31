@@ -1,5 +1,5 @@
 ---
-title: "Avrupa kasım ayında ABD sıvılaştırılmış doğal gazının ana adresi oldu"
+title: "Avrupa Kasım Ayında ABD Sıvılaştırılmış Doğal Gazının Ana Adresi Oldu"
 description: "Avrupa ve Türkiye, kasım ayında ABD'den gönderilen toplam 177 kargonun 104'ünü alarak sevkiyatların yüzde 59'unu oluşturdu. Bölgedeki kışlık arz rekabeti, sevkiyatların üst üste dördüncü ayda da Avrupa'ya yönelmesini sağladı."
 date: 2026-12-06T22:00:40.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Aralık 2026"
   olay: "ABD'den Avrupa'ya LNG sevkiyatlarının devam etmesi bekleniyor."
-tablo: {"baslik":"Kasım ayında ABD LNG ithal eden başlıca ülkeler","sutunlar":["Ülke","Kargo Sayısı"],"satirlar":[["Birleşik Krallık","19"],["Hollanda","17"],["İtalya","13"],["İspanya","13"],["Almanya","11"]]}
-grafik: {"baslik":"Kasım ayı ABD LNG sevkiyat payları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Avrupa ve Türkiye","metin":"59","deger":59},{"etiket":"Asya-Pasifik","metin":"26","deger":26}]}
+tablo: {"baslik":"Kasım Ayında ABD LNG İthal Eden Başlıca Ülkeler","sutunlar":["Ülke","Kargo Sayısı"],"satirlar":[["Birleşik Krallık","19"],["Hollanda","17"],["İtalya","13"],["İspanya","13"],["Almanya","11"]]}
+grafik: {"baslik":"Kasım Ayı ABD LNG Sevkiyat Payları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Avrupa ve Türkiye","metin":"59","deger":59},{"etiket":"Asya-Pasifik","metin":"26","deger":26}]}
 why_matters: "Avrupa'nın kış öncesi enerji arzını güvence altına alma çabası, küresel LNG ticaret akışlarını ve fiyat dengelerini doğrudan etkileyerek ABD'den gelen sevkiyatların yönünü belirliyor."
 key_points:
   - "Avrupa ve Türkiye, kasım ayında ABD'den gelen 177 LNG kargosunun 104'ünü teslim aldı."

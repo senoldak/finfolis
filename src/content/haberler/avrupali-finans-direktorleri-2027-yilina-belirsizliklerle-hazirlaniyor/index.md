@@ -1,5 +1,5 @@
 ---
-title: "Avrupalı finans direktörleri 2027 yılına belirsizliklerle hazırlanıyor"
+title: "Avrupalı Finans Direktörleri 2027 Yılına Belirsizliklerle Hazırlanıyor"
 description: "Avrupa'nın en büyük şirketlerinin gelirleri liste kapsamında 15,5 trilyon dolara ulaştı ancak kâr marjları yüzde 7,1'den yüzde 6,5'e geriledi. Finans yöneticileri, enerji şokları ve faiz artışlarının ardından yeni yılda senaryo bazlı bütçeler hazırlıyor."
 date: 2026-12-17T08:00:00.000Z
 category: "ekonomi"
@@ -26,11 +26,11 @@ coverSitede: false
 
 Avrupalı şirketlerin finans liderleri, enerji şokları ve faiz artışlarıyla geçen bir yılın ardından 2027 yılına daha fazla belirsizlik ve riskle giriyor. Körfezdeki çatışmalar gaz tedarikini sekteye uğratıp enerji fiyatlarını yukarı iterken, Avrupa Merkez Bankası enflasyonu dizginlemek için faizleri iki kez artırmak zorunda kaldı. Avrupa listesindeki şirketlerin gelirleri 15,5 trilyon dolara ulaşarak rekor kırsa da, kâr marjları önceki listedeki yüzde 7,1 seviyesinden yüzde 6,5'e geriledi. Şirketler, karşılaştıkları maliyet şoklarının yalnızca bir kısmını fiyatlarına yansıtabildi.
 
-### Belirsizliğe karşı senaryo planlaması
+### Belirsizliğe Karşı Senaryo Planlaması
 
 Yeni yılda enerji depolarının son on yıldan uzun sürenin en düşük seviyesinde bulunması ve uluslararası ticaret tarifeleri gibi etkenler riskleri canlı tutuyor. Novo Holdings CFO'su Nigel Govett, geçmişte krizlerin geçici kesintiler olarak görüldüğünü ancak mevcut jeopolitik şokların artık sistemik değişimlere dönüştüğünü belirtiyor. Bu durum, finans ekiplerinin çalışma yöntemlerini de değiştiriyor. Unilever Personal Care CFO'su Javier Tena Unna, tek bir yıllık bütçe yerine farklı senaryolara dayanan planlar yaptıklarını, en büyük değişkenleri stres testine tabi tutarak nakit ve sermaye dağılımında disiplini korumayı hedeflediklerini ifade ediyor.
 
-### Maliyet baskısı ve yapay zekâ
+### Maliyet Baskısı ve Yapay Zekâ
 
 Imperial College Business School'dan Danielle Lyssimachou, maliyetlerin satış hacminden daha hızlı artmasının şirketler üzerinde baskı yarattığını vurguluyor. Lyssimachou, şirketlerin fiyatlama gücünün sınırlı olduğu alanlarda bu baskının daha zor yönetileceğini belirtiyor. Öte yandan şirketler, yapay zekâ yatırımlarından somut karşılıklar beklemeye başladı. Finans liderleri, 2027 yılında yapay zekâ harcamalarını ortalama yüzde 15 ile yüzde 16 oranında artırmayı planlıyor. Kuruluşların yüzde 88'i, yapay zekâ yatırımlarından iki yıl içinde tam karşılık almayı bekliyor.
 

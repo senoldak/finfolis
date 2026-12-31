@@ -1,5 +1,5 @@
 ---
-title: "BHP, Güney Avustralya'daki bakır üretimini 2040 yılına kadar iki katına çıkarma planını açıkladı"
+title: "BHP, Güney Avustralya'daki Bakır Üretimini 2040 Yılına Kadar İki Katına Çıkarma Planını Açıkladı"
 description: "Dünyanın en büyük madencilik şirketi BHP, Güney Avustralya'daki bakır üretimini 2040 yılına kadar iki katına çıkarmak için 17,4 milyar dolara kadar harcama yapmayı planlıyor. Şirket, nihai yatırım kararının 2027 yılının ilk yarısında alınacağını bildirdi."
 date: 2026-11-23T07:33:19.000Z
 category: "ekonomi"

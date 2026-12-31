@@ -1,5 +1,5 @@
 ---
-title: "Federal Reserve faiz kararı için toplanıyor"
+title: "Federal Reserve Faiz Kararı İçin Toplanıyor"
 description: "Federal Reserve bu hafta faiz kararı için toplanacak ve ekonomistler gösterge faizin yüzde 3,75 ila yüzde 4 arasında sabit bırakılmasını bekliyor. Karar 28 Ekim 2026 Çarşamba günü açıklanacak."
 date: 2026-10-26T20:10:30.000Z
 category: "ekonomi"

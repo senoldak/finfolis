@@ -1,5 +1,5 @@
 ---
-title: "Japon otomobil üreticileri geliştirme sürelerini kısaltıyor"
+title: "Japon Otomobil Üreticileri Geliştirme Sürelerini Kısaltıyor"
 description: "Japon otomobil üreticileri, Çinli rakipleriyle rekabet edebilmek amacıyla yeni araç geliştirme sürelerini kısaltmaya hazırlanıyor. Çinli şirketler yeni modellerini iki yıldan kısa sürede piyasaya sürüyor."
 date: 2026-10-25T04:10:00.000Z
 category: "ekonomi"

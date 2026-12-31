@@ -1,5 +1,5 @@
 ---
-title: "Vance: Jensen Huang'ın ifadesi ihracat kontrollerinin güçlendirilmesi gerektiğini gösteriyor"
+title: "Vance: Jensen Huang'ın İfadesi İhracat Kontrollerinin Güçlendirilmesi Gerektiğini Gösteriyor"
 description: "ABD Başkan Yardımcısı JD Vance, Nvidia CEO'su Jensen Huang'ın Kongre'deki ifadelerinin ardından ihracat kontrollerinin sıkılaştırılması çağrısında bulundu. Vance, yönetimin bu kontrolleri hâlihazırda agresif bir şekilde uyguladığını belirtti."
 date: 2026-12-07T19:41:33.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Piyasa bülteni · 4 Kasım 2026, öğle"
+title: "Piyasa Bülteni · 4 Kasım 2026, Öğle"
 description: "Önceki bültenden bu yana öne çıkan gelişmeler, bölge bölge."
 date: 2026-11-04T10:21:35.323Z
 category: "piyasalar"

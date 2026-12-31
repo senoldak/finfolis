@@ -1,5 +1,5 @@
 ---
-title: "L'Oreal'in üçüncü çeyrek satışları tahminleri aştı"
+title: "L'Oreal'in Üçüncü Çeyrek Satışları Tahminleri Aştı"
 description: "Fransız kozmetik grubu L'Oreal'in temmuz-eylül dönemi satışları yüzde 7,7 oranında arttı. Şirket, tüketicilerin daha pahalı saç ve cilt bakım ürünlerine yönelmesiyle büyüme kaydetti."
 date: 2026-10-23T08:50:34.000Z
 category: "ekonomi"

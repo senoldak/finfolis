@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları ABD seçimlerinin etkisiyle düştü"
+title: "Petrol Fiyatları ABD Seçimlerinin Etkisiyle Düştü"
 description: "Aralık vadeli WTI ham petrolü, ABD ara seçim sonuçlarının ardından haftalık bazda belirgin bir gerileme yaşadı. Piyasalar, İran ile olası bir çatışmanın hafifleyeceği beklentisiyle risk primini azalttı."
 date: 2026-11-06T12:30:00.000Z
 category: "piyasalar"

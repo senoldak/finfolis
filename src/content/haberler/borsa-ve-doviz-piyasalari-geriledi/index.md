@@ -1,5 +1,5 @@
 ---
-title: "Borsa ve döviz piyasaları geriledi"
+title: "Borsa ve Döviz Piyasaları Geriledi"
 description: "BSE Sensex 82.181,98 puana gerilerken rupi altı haftanın en düşük seviyesini gördü."
 date: 2026-12-29T15:20:09.000Z
 category: "piyasalar"

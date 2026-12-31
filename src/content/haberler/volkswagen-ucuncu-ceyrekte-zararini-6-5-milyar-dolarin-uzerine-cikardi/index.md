@@ -1,5 +1,5 @@
 ---
-title: "Volkswagen üçüncü çeyrekte zararını 6,5 milyar doların üzerine çıkardı"
+title: "Volkswagen Üçüncü Çeyrekte Zararını 6,5 Milyar Doların Üzerine Çıkardı"
 description: "Volkswagen, üçüncü çeyrekte 5,9 milyar euro işletme zararı açıkladı. Satış gelirleri yüzde 6 azalarak 75,3 milyar euro oldu."
 date: 2026-10-29T08:11:25.000Z
 category: "ekonomi"

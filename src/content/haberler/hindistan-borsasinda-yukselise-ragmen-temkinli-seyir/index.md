@@ -1,5 +1,5 @@
 ---
-title: "Hindistan borsasında yükselişe rağmen temkinli seyir"
+title: "Hindistan Borsasında Yükselişe Rağmen Temkinli Seyir"
 description: "Hindistan borsası kasım ayında yüzde 11'in üzerinde değer kazanarak küresel piyasalar arasında en yüksek artışı kaydetti. Ancak artan opsiyon işlemleri, yatırımcıların olası düşüşlere karşı korunma arayışında olduğunu gösteriyor."
 date: 2026-11-29T07:54:38.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "7 Aralık 2026"
   olay: "Revize edilmiş kapanış müzayede kurallarının yürürlüğe girmesi"
-tablo: {"baslik":"Borsa işlem hacmi değişimleri","sutunlar":["Borsa","Dönem","Değişim"],"satirlar":[["BSE","Ekim","yüzde 51 artış"],["BSE","Kasım","yüzde 5,6 düşüş"]]}
+tablo: {"baslik":"Borsa İşlem Hacmi Değişimleri","sutunlar":["Borsa","Dönem","Değişim"],"satirlar":[["BSE","Ekim","yüzde 51 artış"],["BSE","Kasım","yüzde 5,6 düşüş"]]}
 why_matters: "Bu gelişme, Hindistan piyasalarındaki düzenleyici değişikliklerin ve yatırımcıların riskten korunma stratejilerinin, küresel çapta dikkat çeken bir borsa performansını nasıl şekillendirdiğini göstermesi açısından önemlidir."
 key_points:
   - "Hindistan borsası kasım ayında yüzde 11'in üzerinde değer kazandı."
@@ -28,13 +28,13 @@ coverAlt: "Kasım ayı borsa artışı %11"
 coverSitede: false
 ---
 
-### Rekor yükseliş ve piyasa dinamikleri
+### Rekor Yükseliş ve Piyasa Dinamikleri
 Hindistan hisse piyasaları, kasım ayında yüzde 11'i aşan artışla küresel piyasalar arasında en yüksek aylık yükselişi kaydetti. Bu toparlanma, yabancı yatırımcıların piyasaya yeniden giriş yapması ve kısa pozisyonların kapatılması gibi faktörlerle desteklendi. Ancak bu yükselişin altında, yatırımcıların temkinli duruşunu yansıtan bir dizi gelişme bulunuyor.
 
-### Türev piyasalarında artan hareketlilik
+### Türev Piyasalarında Artan Hareketlilik
 Piyasalardaki bu iyimser havaya rağmen, türev piyasalarındaki artan hareketlilik yatırımcıların temkinli olduğunu gösteriyor. ChartAnalytics kurucusu Foram Chheda'ya göre, yabancı kurumsal yatırımcı akışındaki ani değişim keskin bir kısa pozisyon sıkışmasını tetiklerken, perakende katılımı ve fırsatı kaçırma korkusu Nifty endeksindeki yükselişi hızlandırdı. Chheda, yatırımcıların yükseliş fırsatlarını kovalarken keskin bir geri dönüş riskine karşı aşağı yönlü koruma satın aldığını söylüyor. Bu durum, Ulusal Hindistan Borsası'ndaki (NSE) Nifty 50 Endeksi ile Hindistan NSE Volatilite Endeksi'nin Aralık 2023'ten bu yana görülmemiş bir uyumla hareket etmesine yol açarak opsiyon fiyatlarını yukarı taşıdı.
 
-### İşlem hacimleri ve düzenleyici çevre
+### İşlem Hacimleri ve Düzenleyici Çevre
 Ulusal Hindistan Borsası verilerine göre, vadeli işlem ve opsiyon piyasalarındaki günlük ortalama işlem hacmi, kasım ayında cuma gününe kadar 280 trilyon rupiye (3 trilyon dolar) ulaştı. Bu veri, ağustos ayında yeni kapanış müzayede sisteminin getirdiği belirsizliklerin ardından art arda üçüncü aylık yükselişi temsil ediyor. Daha küçük ölçekli borsa olan BSE Ltd.'de ise opsiyon işlemleri ekim ayındaki yüzde 51'lik artışın ardından kasım ayında yüzde 5,6 geriledi. Piyasa, 2024 yılı sonunda spekülasyonu dizginlemek için başlatılan düzenlemelerin ardından zorlu bir süreçten geçiyordu. Şubat ayında hisse senedi türevleri üzerindeki işlem vergilerinin artırılması ve temmuz ayında banka teminatlarına getirilen sıkı kurallar, işlem maliyetlerini yükseltmişti.
 
 ### Gelecek Beklentileri

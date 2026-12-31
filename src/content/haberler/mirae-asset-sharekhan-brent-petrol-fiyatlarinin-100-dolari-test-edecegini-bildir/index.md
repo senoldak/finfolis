@@ -1,5 +1,5 @@
 ---
-title: "Mirae Asset Sharekhan brent petrol fiyatlarının 100 doları test edeceğini bildirdi"
+title: "Mirae Asset Sharekhan Brent Petrol Fiyatlarının 100 Doları Test Edeceğini Bildirdi"
 description: "Mirae Asset Sharekhan, artan jeopolitik gerilimler ve sevkiyat kesintileri nedeniyle Brent petrol fiyatlarının 100 doları test etmesini bekliyor. Brent petrol perşembe öğleden sonra 96,53 dolara yükseldi."
 date: 2026-11-30T11:00:25.000Z
 category: "piyasalar"

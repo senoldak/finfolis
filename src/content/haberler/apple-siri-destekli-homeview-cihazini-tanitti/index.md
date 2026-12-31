@@ -1,5 +1,5 @@
 ---
-title: "Apple siri destekli homeview cihazını tanıttı"
+title: "Apple Siri Destekli Homeview Cihazını Tanıttı"
 description: "Apple, Siri'nin yapay zeka yeteneklerini sergilemek amacıyla HomeView isimli yeni akıllı ev merkezini duyurdu. Cihazın başlangıç fiyatı 299 dolar olarak açıklandı."
 date: 2026-10-13T19:23:39.000Z
 category: "piyasalar"

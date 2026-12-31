@@ -1,5 +1,5 @@
 ---
-title: "Alan Vallance: Britanya daha iyi bir ekonomiyi tek bir bütçeyle inşa edemez"
+title: "Alan Vallance: Britanya Daha İyi Bir Ekonomiyi Tek Bir Bütçeyle İnşa Edemez"
 description: "İngiltere ve Galler Yeminli Muhasebeler Enstitüsü üst yöneticisi Alan Vallance, sürdürülebilir büyüme için vergi istikrarı ve düzenleyici reform gerektiğini belirtti. Bütçe öncesi yapılan ankette işletmelerin üçte ikisinden fazlası vergi kesinliğinin yatırımı artıracağını bildirdi."
 date: 2026-10-27T18:15:29.000Z
 category: "piyasalar"

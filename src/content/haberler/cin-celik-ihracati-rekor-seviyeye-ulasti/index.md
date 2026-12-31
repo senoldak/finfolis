@@ -1,5 +1,5 @@
 ---
-title: "Çin çelik ihracatı rekor seviyeye ulaştı"
+title: "Çin Çelik İhracatı Rekor Seviyeye Ulaştı"
 description: "Küresel deniz yoluyla çelik sevkiyatları büyümesini sürdürürken, Çin'in ihracatı 2026 yılının ilk 10 ayında önemli bir artış kaydetti. Banchero Costa verilerine göre Çin, küresel çelik ürünleri ihracatında ilk sırada yer aldı."
 date: 2026-12-11T22:00:59.000Z
 category: "piyasalar"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.ZWKw0U3R13esjjlA.3PmXgs7PWnbc72rsKu+u1fej74rL+bxojbu321ouYB7HkVokWqwTWRvavCmZ/J6gWMXiH5gs01yVeki9HXzwekIiz20xbmGDqiT9lvqcD8VH4mvWksjH118ipx27O6wd440uRJBiA5J8nk7ASMnjDlKaQ7VLzmKfh7FzKs1SfrzjW+fIB4W8OigaPMfvu9EWmRgJ+FVSi2k8ep6cCQ4kdWGrz09AtggOnkplcx/hFg=="
-tablo: {"baslik":"2026 yılı ilk 10 ayında başlıca çelik ihracatçıları","sutunlar":["Ülke","Pay","İhracat Miktarı"],"satirlar":[["Çin","yüzde 48,0","103,3 milyon ton"],["Japonya","yüzde 9,2","19,8 milyon ton"],["Güney Kore","yüzde 9,0","19,5 milyon ton"],["Avrupa Birliği","yüzde 7,2","15,6 milyon ton"],["Rusya","yüzde 4,2","9,1 milyon ton"]]}
+tablo: {"baslik":"2026 Yılı İlk 10 Ayında Başlıca Çelik İhracatçıları","sutunlar":["Ülke","Pay","İhracat Miktarı"],"satirlar":[["Çin","yüzde 48,0","103,3 milyon ton"],["Japonya","yüzde 9,2","19,8 milyon ton"],["Güney Kore","yüzde 9,0","19,5 milyon ton"],["Avrupa Birliği","yüzde 7,2","15,6 milyon ton"],["Rusya","yüzde 4,2","9,1 milyon ton"]]}
 why_matters: "Çin'in çelik ihracatındaki rekor artış, küresel deniz yoluyla kuru yük ticareti ve taşımacılık pazarlarının yönünü belirleyen temel unsurlar arasında yer alıyor."
 cover: kapak.png
 coverAlt: "Küresel · Çin çelik ihracatı rekor seviyeye ulaştı"

@@ -1,5 +1,5 @@
 ---
-title: "21Shares ABD'deki dokuz kripto borsa yatırım fonunu kapatıyor"
+title: "21Shares ABD'deki Dokuz Kripto Borsa Yatırım Fonunu Kapatıyor"
 description: "Varlık yöneticisi 21Shares, ürün yelpazesinde yaptığı rutin inceleme sonucunda dokuz kripto borsa yatırım fonunun faaliyetlerini sonlandırma kararı aldı. Kapatılan fonlar arasında Ethereum, Solana ve Dogecoin tabanlı ürünler bulunuyor."
 date: 2026-12-30T05:04:37.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "28 Ocak 2027"
   olay: "21Shares'in üç kripto ETF'sinin işlem görmeyi bırakması"
-tablo: {"baslik":"Kripto ETF performans karşılaştırması","sutunlar":["Fon","Net Giriş (Milyon Dolar)"],"satirlar":[["Bitwise Solana Staking","1.100"],["Fidelity Solana Staking","211,9"],["21Shares Dogecoin","1"],["Grayscale Dogecoin","14,8"]]}
+tablo: {"baslik":"Kripto ETF Performans Karşılaştırması","sutunlar":["Fon","Net Giriş (Milyon Dolar)"],"satirlar":[["Bitwise Solana Staking","1.100"],["Fidelity Solana Staking","211,9"],["21Shares Dogecoin","1"],["Grayscale Dogecoin","14,8"]]}
 why_matters: "Kripto ETF piyasasındaki yoğun rekabet ve bazı ürünlerin sınırlı yatırımcı ilgisi, sektörde fonların kapanmasıyla sonuçlanan bir konsolidasyon sürecini beraberinde getiriyor."
 key_points:
   - "21Shares, ürün yelpazesindeki inceleme sonrası 9 kripto ETF'sini kapatıyor."

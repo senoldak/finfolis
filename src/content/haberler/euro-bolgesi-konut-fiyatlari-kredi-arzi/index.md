@@ -11,7 +11,7 @@ dizi:
   sira: 2
   toplam: 5
 uretim: yazi-isleri
-title: "ECB: Euro bölgesinde konut fiyatlarını kredi arzı ayrıştırıyor"
+title: "ECB: Euro Bölgesinde Konut Fiyatlarını Kredi Arzı Ayrıştırıyor"
 description: "Avrupa Merkez Bankası'nın Kasım 2026 raporuna göre euro bölgesinde konut fiyatları hızlı ve yavaş artan ülkeler arasındaki farka en büyük katkı kredi arzından geliyor; para politikasının da payı var."
 category: "ekonomi"
 why_matters: "Ortak para politikası her ülkenin konut piyasasında aynı sonucu vermiyor. ECB'nin raporu, fiyatları hızlı ve yavaş artan ülkeler arasındaki farkta kredi arzının ve para politikasının payını gösteriyor."
@@ -27,13 +27,13 @@ Rapora göre para politikası iki grupta da fiyatları aşağı çekti; bu etki 
 
 ECB'nin açıklamasını Avrupa Birliği istatistik ofisi Eurostat'ın ülke verileriyle yan yana koyduğumuzda ikisi genel yönüyle birbirini tutuyor. Bazı ülkeler ise tek bir özellikle açıklanamıyor.
 
-## ECB'ye göre farktaki en büyük pay kredi arzının
+## ECB'ye Göre Farktaki En Büyük Pay Kredi Arzının
 
 Rapor, konut fiyatı artışı yüksek ve düşük olan iki ülke grubunu karşılaştırıp aradaki farkı etkenlerine ayırıyor. En büyük katkının nereden geldiğini de şu sözlerle anlatıyor: “mortgage supply shocks contributing most to the difference between the two groups”. Yani iki grup arasındaki farka en büyük katkıyı konut kredisi arzındaki şoklar yapıyor.
 
 Buradaki arz krediyi anlatıyor, konut inşaatı bu tanımın parçası değil. ECB bu başlık altında, konut kredisinin fiyatında ya da erişilebilirliğinde görülen ve para politikasının duruşundaki değişimle doğrudan ilgili olmayan değişimleri topluyor; para politikasının etkisi ayrı bir kalem olarak ölçülüyor.
 
-## Para politikası iki grubu eşit frenlemedi
+## Para Politikası İki Grubu Eşit Frenlemedi
 
 Rapora göre para politikası iki ülke grubunda da konut fiyatlarını baskıladı, ancak fiyatların daha yavaş arttığı grupta bu baskı öteki gruptakinin yaklaşık iki katıydı. Bu nedenle ayrışmanın bir bölümü, aynı politikanın farklı piyasalarda farklı güçte hissedilmesiyle ilgili.
 
@@ -41,7 +41,7 @@ Rapor, para politikasının etkisindeki bu farklılığı bir esneklik hesabıyl
 
 Esneklik hesabı 2021'in dördüncü çeyreğinden 2025'in üçüncü çeyreğine uzanıyor ve euro bölgesinden 20 ülkeyi kapsıyor. Bulgaristan bu hesabın dışında, çünkü konut arzını ölçen değişken bu ülke için bulunmuyor.
 
-## 2021'in sonunda Almanya'da artış Portekiz'dekinden hızlıydı
+## 2021'in Sonunda Almanya'da Artış Portekiz'dekinden Hızlıydı
 
 Yıllık seyrini izlediğimiz beş ülkenin hepsinde konut fiyatları 2021'in dördüncü çeyreğinde yükseliyordu. Almanya'daki %12,7'lik artış, Portekiz'deki %11,6'yı geçiyordu. O dönemde yalnız yıllık değişime bakan biri, iki ülkenin yollarının ayrılacağını bu rakamlardan çıkaramazdı.
 
@@ -61,7 +61,7 @@ Fransa'da endeks dört yılın sonunda başladığı düzeye döndü. Almanya'da
 
 Euro bölgesi ortalaması 2023'ün dördüncü çeyreğinde geriledikten sonra yeniden yükseldi; 2025'in dördüncü çeyreğinde yıllık artış %5,1'di. Bu toparlanmaya her ülke katılmadı: Finlandiya'da fiyatlar 2025'in son çeyreğinde de bir yıl öncesinin altındaydı.
 
-## Ortalama 2026'da yavaşladı, ülkeler arası makas açık kaldı
+## Ortalama 2026'da Yavaşladı, Ülkeler Arası Makas Açık Kaldı
 
 En yeni karşılaştırma 2026'nın ikinci çeyreğine ait: euro bölgesinde yıllık artış bu çeyrekte %4,0'a indi. Ülkeler ise bu ortalamanın iki yanına geniş biçimde dağılıyor.
 
@@ -83,7 +83,7 @@ Konut kredilerinin büyüme hızı da fiyatlar gibi ülkeden ülkeye değişiyor
 
 Bu karşılaştırma ECB'nin bulgusunu tek başına ne doğruluyor ne çürütüyor. Kredi büyümesi serisi verilen kredinin hacmindeki değişimi ölçüyor; ECB'nin arz tanımındaki fiyat ve erişilebilirlik koşullarını ayrı göstermiyor.
 
-## ECB faiz duyarlılığını piyasa yapısına göre karşılaştırıyor
+## ECB Faiz Duyarlılığını Piyasa Yapısına Göre Karşılaştırıyor
 
 Raporda ülkeler beş yapısal özelliğe göre ayrılıyor; her özellik için bir eşik belirleniyor ve fiyatların faize duyarlılığı, bu sınırların iki yanında kalan ülkeler arasında karşılaştırılıyor. İlk ikisi, alıcının krediye ne kadar bağlı olduğu ve konut sahipliğinin yaygınlığı. Kredisiz alımların payı için eşik %30, konut sahipliği için %70.
 
@@ -94,7 +94,7 @@ Raporda ülkeler beş yapısal özelliğe göre ayrılıyor; her özellik için 
 
 Dördüncü özellik, fiyatların başlangıç noktası. Rapor 2022'nin ikinci çeyreğini fiyat döngüsünün zirvesi sayıyor ve konut fiyatlarının gelire oranının o dönemde kendi ortalamasını %25'ten fazla aşıp aşmadığına bakıyor. Beşinci ve son özellik mevcut kredilerin faiz yapısı: ECB, faizi değişken olan ya da izleyen yıl yeniden belirlenecek kredilerin stoktaki payına bakıyor ve eşik olarak %20'yi alıyor.
 
-## Sahiplik oranı yakın iki ülkede fiyatlar ters yöne gitti
+## Sahiplik Oranı Yakın İki Ülkede Fiyatlar Ters Yöne Gitti
 
 Konut sahipliği, ECB'nin eşiğiyle Eurostat verisinin yan yana konabildiği özelliklerden biri. 2025 yılında kendi evinde yaşayanların payı Portekiz'de %71,2, İspanya'da %73,6. İkisi de %70 eşiğinin üzerinde ve ikisinde de fiyatlar dört yılda belirgin biçimde yükseldi.
 
@@ -106,7 +106,7 @@ Finlandiya ve Hollanda ise bu düzene o kadar kolay uymuyor. Sahiplik oranları 
 
 Kredilerin faiz yapısında da Finlandiya ayrı duruyor. Ekim 2026'da yeni konut kredilerinin %96,1'i değişken faizliydi ya da faizi en çok bir yıl için sabitlenmişti; euro bölgesinde bu pay %16,4. Hesabımızdaki ülkeler içinde en büyük birikimli düşüş de bu ülkede, ancak yan yana duran bu iki rakam aralarında bir bağ olduğunu göstermiyor. Üstelik bu pay yeni kredilere, ECB'nin %20'lik eşiği ise kredi stokuna ait; Finlandiya'nın eşiğin hangi yanında kaldığı buradan okunamaz.
 
-## Raporda hangi ülkenin hangi grupta olduğu yazmıyor
+## Raporda Hangi Ülkenin Hangi Grupta Olduğu Yazmıyor
 
 Kredi arzı ve para politikası katkıları iki ülke grubu üzerinden anlatılıyor, ama grupların üyeleri ülke adıyla sayılmıyor. ECB'nin modelindeki dokuz ülkede yıllık artışın medyanını, yani sıralamanın tam ortasındaki değeri, 2025'in dördüncü çeyreği için Eurostat verisiyle %4,0 olarak hesapladık. Portekiz %18,9'luk artışla bu değerin çok üzerinde, fiyatların gerilediği Finlandiya ise altında kalıyor.
 
@@ -114,7 +114,7 @@ Kullanılan verilerin kesinliği de aynı değil: kredisiz alımların payı ulu
 
 Fiyat değişimlerinin hepsi nominal; enflasyondan arındırılmış fark bu rakamlardan okunamaz. Türkiye verilerinin enflasyonla nasıl kıyaslandığı, [ticari gayrimenkul fiyatlarının enflasyonla karşılaştırması](/haber/ticari-gayrimenkul-fiyat-endeksi-enflasyonun-gerisinde/) ile [politika faizi ve enflasyon arasındaki fark](/haber/politika-faizi-ile-enflasyon-farki-eylul-2026/) yazılarında iki örnekle görülebilir.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 ECB'nin Kasım 2026 tarihli Finansal İstikrar Raporu'nun basılı sayfa numarasına göre 29. sayfasını ve 32. sayfasından 34. sayfasına kadar olan bölümünü okuduk. Kredi arzı ve para politikası bulguları 32. sayfadaki kutudan, piyasa yapısına ilişkin bulgular 33. sayfadan, eşikler 34. sayfadaki grafik notlarından alındı. Bulgular ECB'ye ait.
 

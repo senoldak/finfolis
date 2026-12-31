@@ -1,5 +1,5 @@
 ---
-title: "VIX endeksi 40 yılın en hızlı düşüşlerinden birini kaydetti"
+title: "VIX Endeksi 40 Yılın En Hızlı Düşüşlerinden Birini Kaydetti"
 description: "Piyasalarda korku göstergesi olarak bilinen VIX endeksi, altı işlem gününde 40 seviyesinden 19'un altına geriledi. Bu durum, endeks tarihinde sadece ikinci kez gerçekleşen nadir bir hareket olarak kayıtlara geçti."
 date: 2026-12-02T21:20:04.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 4,1"
   - etiket: "1 yıllık ortalama getiri"
     deger: "yüzde 17"
-tablo: {"baslik":"VIX düşüşleri sonrası piyasa getirileri","sutunlar":["Dönem","Büyük düşüş sonrası","Diğer dönemler"],"satirlar":[["3 ay","yüzde 4,1","yüzde 3"],["1 yıl","yüzde 17","yüzde 13"]]}
+tablo: {"baslik":"VIX Düşüşleri Sonrası Piyasa Getirileri","sutunlar":["Dönem","Büyük düşüş sonrası","Diğer dönemler"],"satirlar":[["3 ay","yüzde 4,1","yüzde 3"],["1 yıl","yüzde 17","yüzde 13"]]}
 why_matters: "VIX endeksindeki bu nadir ve hızlı düşüş, piyasa yapıcıların riskten korunma pozisyonlarını hızla kapattığını ve hisse senedi piyasasında genel bir toparlanma eğiliminin desteklendiğini gösteriyor."
 cover: kapak.png
 coverAlt: "VIX oynaklık endeksi son altı ay günlük kapanış grafiği: altı ayda +%14,4, son kapanış 18,38"

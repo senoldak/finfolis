@@ -1,5 +1,5 @@
 ---
-title: "ABD Senatosu çip ihracatına yönelik yeni kontrol yasasını onayladı"
+title: "ABD Senatosu Çip İhracatına Yönelik Yeni Kontrol Yasasını Onayladı"
 description: "ABD Senatosu, Çin'in ileri teknolojiye erişimini kısıtlamayı amaçlayan ihracat kontrol yasa tasarısını 20 Aralık 2026'da kabul etti. Tasarı, Nvidia ve çip ekipmanı üreticilerinin Çin'e yönelik satışlarına yeni kısıtlamalar getirmeyi hedefliyor."
 date: 2026-12-21T09:21:32.000Z
 category: "ekonomi"

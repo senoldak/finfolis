@@ -1,5 +1,5 @@
 ---
-title: "Çin'in ham petrol stokları kasım ayında arttı"
+title: "Çin'in Ham Petrol Stokları Kasım Ayında Arttı"
 description: "Çin, kasım ayında başlayan süreçle 13 Aralık itibarıyla 19 milyon varillik stok birikimi kaydetti. Yaklaşık altı aydır süren stok azalışı, kasım ayındaki güçlü petrol girişleriyle sona erdi."
 date: 2026-12-15T11:00:27.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Çin'in yapısal stok genişletme döneminin başlaması ve yeni depolama kapasitesi projelerinin devreye girmesi."
-tablo: {"baslik":"Depolama tesisi kullanım oranları","sutunlar":["Tesis Türü","Mevcut Kullanım","Zirve Dönemi"],"satirlar":[["Devlet","yüzde 55","Mayıs (yüzde 60+)"],["Özel","yüzde 45","Nisan (yüzde 53)"]]}
+tablo: {"baslik":"Depolama Tesisi Kullanım Oranları","sutunlar":["Tesis Türü","Mevcut Kullanım","Zirve Dönemi"],"satirlar":[["Devlet","yüzde 55","Mayıs (yüzde 60+)"],["Özel","yüzde 45","Nisan (yüzde 53)"]]}
 why_matters: "Çin'in ham petrol stoklarındaki değişimler, küresel enerji talebinin seyri ve tedarik zinciri güvenliği açısından takip ediliyor."
 key_points:
   - "13 Aralık itibarıyla 19 milyon varillik stok birikimi gerçekleşti."

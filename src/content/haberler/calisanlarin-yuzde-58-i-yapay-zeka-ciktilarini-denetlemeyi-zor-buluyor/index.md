@@ -1,5 +1,5 @@
 ---
-title: "Çalışanların yüzde 58'i yapay zekâ çıktılarını denetlemeyi zor buluyor"
+title: "Çalışanların Yüzde 58'i Yapay Zekâ Çıktılarını Denetlemeyi Zor Buluyor"
 description: "EY tarafından yapılan araştırmaya göre, çalışanların büyük bir kısmı yapay zekâ araçlarının ürettiği işleri kontrol etmenin, görevi bizzat yapmaktan daha fazla çaba gerektirdiğini belirtiyor. Bu durum, yapay zekâ kullanımının doğrudan verimlilik artışı sağlayacağı yönündeki genel kanıyı sorgulatıyor."
 date: 2026-12-13T19:29:09.000Z
 category: "borsa"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 61-64"
   - etiket: "İş güvenliği endişesi"
     deger: "yüzde 56-65"
-tablo: {"baslik":"Çalışanların yapay zeka deneyimleri","sutunlar":["Kategori","Oran"],"satirlar":[["Denetim zorluğu","yüzde 58"],["Yapay zeka kaynaklı bunalma","yüzde 61-64"],["İş güvenliği endişesi","yüzde 56-65"]]}
-grafik: {"baslik":"Yapay zeka kullanımına dair çalışan görüşleri","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Denetim zorluğu","metin":"58","deger":58},{"etiket":"Bunalmış hissetme","metin":"64","deger":64},{"etiket":"İş güvenliği endişesi","metin":"65","deger":65},{"etiket":"Yönetişim hatası bildiren kurumlar","metin":"99","deger":99}]}
+tablo: {"baslik":"Çalışanların Yapay Zeka Deneyimleri","sutunlar":["Kategori","Oran"],"satirlar":[["Denetim zorluğu","yüzde 58"],["Yapay zeka kaynaklı bunalma","yüzde 61-64"],["İş güvenliği endişesi","yüzde 56-65"]]}
+grafik: {"baslik":"Yapay Zeka Kullanımına Dair Çalışan Görüşleri","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Denetim zorluğu","metin":"58","deger":58},{"etiket":"Bunalmış hissetme","metin":"64","deger":64},{"etiket":"İş güvenliği endişesi","metin":"65","deger":65},{"etiket":"Yönetişim hatası bildiren kurumlar","metin":"99","deger":99}]}
 why_matters: "Yapay zekâ araçlarının verimliliği artıracağı varsayımı, hem denetim yükü hem de yöntemsel tekdüzelik nedeniyle sorgulanıyor; bu durum iş süreçlerinde insan müdahalesinin önemini artırıyor."
 key_points:
   - "Çalışanların yüzde 58'i yapay zekâ çıktılarını denetlemenin işi yapmaktan daha zor olduğunu belirtiyor."

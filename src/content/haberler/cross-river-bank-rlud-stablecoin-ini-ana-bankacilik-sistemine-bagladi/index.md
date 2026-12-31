@@ -1,5 +1,5 @@
 ---
-title: "Cross river bank, rlud stablecoin'ini ana bankacılık sistemine bağladı"
+title: "Cross River Bank, Rlud Stablecoin'ini Ana Bankacılık Sistemine Bağladı"
 description: "Cross River Bank, Ripple'ın RLUSD stablecoin'ini XRP Ledger desteğiyle ana bankacılık platformuna eklediğini duyurdu. RLUSD'nin piyasa değeri 16 Ekim 2026 itibarıyla yaklaşık 2,4 milyar dolar seviyesinde bulunuyor."
 date: 2026-10-16T22:30:17.000Z
 category: "kripto"

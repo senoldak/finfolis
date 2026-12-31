@@ -1,5 +1,5 @@
 ---
-title: "Trump yönetiminin Nvidia kararlarına müdahalesi tepki çekiyor"
+title: "Trump Yönetiminin Nvidia Kararlarına Müdahalesi Tepki Çekiyor"
 description: "Nvidia Yönetim Kurulu, ABD Başkanı Donald Trump'ın devreye girmesinin ardından istifa eden üst yönetici Jensen Huang'ı oy birliğiyle yeniden göreve getirdi. Bu kararın alındığı gün şirketin hisseleri yüzde 30'dan fazla değer kazandı."
 date: 2026-11-28T08:32:00.000Z
 category: "ekonomi"

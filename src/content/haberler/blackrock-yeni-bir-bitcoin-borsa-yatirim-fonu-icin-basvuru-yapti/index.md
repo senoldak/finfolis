@@ -1,5 +1,5 @@
 ---
-title: "BlackRock yeni bir Bitcoin borsa yatırım fonu için başvuru yaptı"
+title: "BlackRock Yeni Bir Bitcoin Borsa Yatırım Fonu İçin Başvuru Yaptı"
 description: "BlackRock, yatırımcıların olası kayıplarını sınırlarken kazançlarını da belirli bir üst sınırla kısıtlayacak yeni bir fon için SEC'e başvurdu. Fonun başvuru yaptığı gün IBIT fonu 665,2 milyon dolar net giriş elde etti."
 date: 2026-10-20T09:13:30.000Z
 category: "kripto"

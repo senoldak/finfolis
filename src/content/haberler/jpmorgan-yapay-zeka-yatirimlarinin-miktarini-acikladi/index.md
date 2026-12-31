@@ -1,5 +1,5 @@
 ---
-title: "JPMorgan yapay zekâ yatırımlarının miktarını açıkladı"
+title: "JPMorgan Yapay Zekâ Yatırımlarının Miktarını Açıkladı"
 description: "Banka, dev teknoloji şirketlerinin 2027 ve 2028 yıllarında yapay zekâ için 2,4 trilyon dolar harcayacağını öngörüyor."
 date: 2026-12-09T12:38:22.000Z
 category: "borsa"

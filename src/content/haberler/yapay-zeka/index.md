@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ"
+title: "Yapay Zekâ"
 description: "Yapay zekâ destekli siber saldırıların maliyetleri artarken, şirket yöneticileri sorumluluğun kimde olması gerektiğini tartışıyor. Bilgi teknolojileri ve sigorta sektöründeki gelişmeler, 5 Aralık 2026 tarihinde ele alındı."
 date: 2026-12-05T16:01:02.000Z
 category: "borsa"

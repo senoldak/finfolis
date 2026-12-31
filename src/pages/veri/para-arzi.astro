@@ -108,7 +108,7 @@ const bilesenler = son
     ]
   : [];
 
-const baslik = 'Para arzı';
+const baslik = 'Para Arzı';
 const description = son
   ? `${gunYaz(son.tarih)} itibarıyla M2 para arzı ${trilyonYaz(son.m2)}, bir yıl öncesine göre ${yd(son.m2Yillik)}; M3 ${trilyonYaz(son.m3)}, ${yd(son.m3Yillik)}. TCMB haftalık verisi.`
   : 'M1, M2 ve M3 para arzı, bileşenleri ve yıllık değişimi, TCMB haftalık verisi.';
@@ -149,7 +149,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Para arzı: ${son ? gunYaz(son.tarih) : 'haftalık veri'}`} description={description} noindex={!son}>
+<Base title={`Para Arzı: ${son ? gunYaz(son.tarih) : 'haftalık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -192,7 +192,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Para arzının yıllık değişimi"
+            baslik="Para Arzının Yıllık Değişimi"
             ipucu="Yüzde, bir yıl önceki aynı haftaya göre · Kesikli çizgi haftanın ayına ait yıllık enflasyondur (TÜİK)"
             kaynak="Kaynak: TCMB, haftalık para ve banka istatistikleri (TCMB EVDS); enflasyon TÜİK."
             siklik="hafta"
@@ -204,7 +204,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 hafta</h2>
+              <h2 class="bolum-baslik">Son 12 Hafta</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -233,7 +233,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 M1 dolaşımdaki para ile vadesiz mevduattır. M2, M1’e vadeli mevduatın eklenmesiyle bulunur. M3 ise M2’ye repo,
                 para piyasası fonları ve bankaların ihraç ettiği menkul kıymetleri ekler. Mevduatlar Türk lirası ve yabancı
@@ -247,7 +247,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <ZamanGrafik
-            baslik="Reel M2 ve yabancı para mevduat payı"
+            baslik="Reel M2 ve Yabancı Para Mevduat Payı"
             ipucu="Yüzde · Reel M2, M2’nin yıllık değişiminin enflasyondan arındırılmış hâlidir · Grup düğmesiyle seriler arasında geçilir"
             kaynak="Kaynak: TCMB (TCMB EVDS), TÜİK; reel değişim ve pay sayfada hesaplanır."
             siklik="hafta"
@@ -260,7 +260,7 @@ const jsonLd = sayfaSemasi({
           />
 
           <ZamanGrafik
-            baslik="Para arzı ve mevduat"
+            baslik="Para Arzı ve Mevduat"
             ipucu="Trilyon TL, cuma stoku · Grup düğmesiyle seriler arasında geçilir"
             kaynak="Kaynak: TCMB, haftalık para ve banka istatistikleri (TCMB EVDS)."
             siklik="hafta"

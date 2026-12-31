@@ -1,5 +1,5 @@
 ---
-title: "Amerikan doları 19 ayın zirvesine yakın seyrediyor"
+title: "Amerikan Doları 19 Ayın Zirvesine Yakın Seyrediyor"
 description: "Amerikan doları Federal Rezerv yetkililerinin açıklamalarıyla 19 ayın zirvesine yakın işlem görüyor. Avustralya doları ise zayıf istihdam verilerinin ardından 10 ayın en düşük seviyesine geriledi."
 date: 2026-11-19T02:16:47.000Z
 category: "piyasalar"

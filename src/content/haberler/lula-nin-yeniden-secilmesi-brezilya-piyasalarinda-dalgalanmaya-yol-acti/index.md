@@ -1,5 +1,5 @@
 ---
-title: "Lula'nın yeniden seçilmesi Brezilya piyasalarında dalgalanmaya yol açtı"
+title: "Lula'nın Yeniden Seçilmesi Brezilya Piyasalarında Dalgalanmaya Yol Açtı"
 description: "Luiz Inácio Lula da Silva'nın Brezilya devlet başkanlığına yeniden seçilmesi piyasalarda sert satışlara neden oldu. Ülkenin gösterge hisse senedi endeksi yüzde 13,9 oranında geriledi."
 date: 2026-10-27T21:07:38.000Z
 category: "piyasalar"

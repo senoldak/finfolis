@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "Türkiye'nin AB tanımlı borç oranı %23,68, referans değer %60"
 coverSitede: false
 uretim: yazi-isleri
-title: "Türkiye'nin AB tanımlı borç oranı %23,68, referans değer %60"
+title: "Türkiye'nin AB Tanımlı Borç Oranı %23,68, Referans Değer %60"
 description: "AB üyelerinin on ikisinde borç oranı %60'ı, onunda bütçe açığı %3'ü aştı; AB toplamında borç %81,5, bütçe dengesi %-3,1. Türkiye'nin merkezi yönetim bütçe dengesi GSYH'nin %-2,87'si, ama bu rakam AB'nin açık ölçüsüyle aynı tanımda değil."
 category: ekonomi
 why_matters: "AB'nin %60 ve %3 eşikleri kamu maliyesi tartışmalarında sık anılan ölçütler. Türkiye'nin verilerini bu eşiklerle yan yana koyarken hangi rakamın gerçekten karşılaştırılabilir olduğunu ayırmak gerekiyor."
@@ -22,7 +22,7 @@ Borç tarafında cevap net: Hazine ve Maliye Bakanlığı'nın (HMB) AB tanıml�
 
 Açık tarafında tablo daha az net. Eurostat'ın açık ölçüsü genel yönetimin ulusal hesaplardaki net borç verme ya da borçlanma rakamı. Türkiye için aynı tanımla yayımlanmış bir seriyi burada kullanamadık; elimizdeki en yakın resmî rakam merkezi yönetim bütçe dengesi. O rakam 2025 yılında GSYH'nin %-2,87'si, ancak %3 eşiğiyle aynı ölçüde değil. Ölçütler burada yalnız bir istatistik karşılaştırma ölçüsü olarak kullanılıyor.
 
-## İki eşik nereden geliyor?
+## İki Eşik Nereden Geliyor?
 
 Eurostat'ın açıklamasına göre ölçütler, Maastricht Antlaşması'na ekli aşırı açık prosedürü protokolünden geliyor. Protokolde bütçe açığı için GSYH'nin %3'ü, kamu borcu için GSYH'nin %60'ı referans değer olarak yer alıyor. AB'deki ülkeler bu rakamları yılda iki kez, Nisan ve Ekim aylarında, Eurostat'a bildiriyor.
 
@@ -34,7 +34,7 @@ Rakamın içi de tabloda görünüyor. 2025 yılı sonunda AB tanımlı genel y�
 
 Açık tarafındaki ölçünün mantığı ise şu: net borç verme ya da borçlanma, genel yönetimin bir yıl içindeki bütün gelirleri ile bütün giderleri, yatırım harcamaları dahil, arasındaki farktır. Rakam eksiyse genel yönetim o yıl borçlanmak zorunda kalmış, artıysa başka sektörlere borç verebilecek durumda olmuştur. Bu yüzden Eurostat tablosunda açık eksi işaretle görünür; yazıda da bütçe dengesini bu işaretle aktarıyoruz.
 
-## Borç tarafı: kim eşiğin neresinde?
+## Borç Tarafı: Kim Eşiğin Neresinde?
 
 Eurostat'ın 2026 yılı Ekim güncellemesine göre 2025 yılında borç oranı en yüksek beş üye Yunanistan (%145,4), İtalya (%136,7), Fransa (%115,7), Belçika (%108,1) ve İspanya (%100,5). En düşük dört üye ise Estonya (%24), Lüksemburg (%26), Danimarka (%27,2) ve Bulgaristan (%29,9).
 
@@ -52,7 +52,7 @@ Türkiye için yıl içindeki son veri 2026'nın ikinci çeyreğine ait. HMB'nin
 ![Rakam kutusu: Borç oranının %60 referans değerine uzaklığı, Türkiye ve seçili karşılaştırmalar: Türkiye: Türkiye: −36,32; Karşılaştırma: AB toplamı: 21,50, Yunanistan: 85,40, Estonya: −36,00.](./graf-2.svg)
 *2025 yılı genel yönetim borcu / GSYH eksi %60, yüzde puanı; eksi değer eşiğin altı. Kaynak: Eurostat, HMB.*
 
-## Açık tarafı: ipucu güçlü, ölçü farklı
+## Açık Tarafı: İpucu Güçlü, Ölçü Farklı
 
 2025 yılı genel yönetim bütçe dengesi AB toplamında GSYH'nin %-3,1'i. Açığı %3'ü aşan on üye var. En büyük açıklar Romanya'da ve Polonya'da: bütçe dengesi Romanya'da %-7,8, Polonya'da %-7,2. Belçika'da denge %-5,2, Fransa'da %-5,1, Macaristan'da %-4,7. Listenin geri kalanı Slovakya (%-4,4), Avusturya (%-4,1), Bulgaristan (%-4), Finlandiya (%-3,8) ve İtalya (%-3,1). Hırvatistan %-3 ile tam eşikte kaldı; eşiği aşmıyor. Eşiğin içinde kalan üyelerin bir kısmında da açıklar eşiğe yakın: Almanya'da denge %-2,9, İspanya'da %-2,4, Slovenya'da ve Letonya'da %-2,5. Hollanda'da ve İsveç'te denge %-1,6 ile daha küçük bir açığı gösteriyor. Öte yanda beş üye fazla verdi: Kıbrıs %3,6, Danimarka %2,9, Yunanistan %2, İrlanda %1,8, Portekiz %0,7.
 
@@ -63,7 +63,7 @@ Türkiye için yıl içindeki son veri 2026'nın ikinci çeyreğine ait. HMB'nin
 
 Elimizdeki Türkiye rakamı farklı bir ölçü. HMB'nin merkezi yönetim bütçe gerçekleşmelerine göre 2025 yılında gelirler giderlerin gerisinde kaldı ve bütçe dengesi GSYH'nin %-2,87'si oldu. 2019 yılında bu oran %-2,81'di.
 
-## Türkiye'nin açık rakamı neden aynı cetvel değil?
+## Türkiye'nin Açık Rakamı Neden Aynı Cetvel Değil?
 
 Asıl dikkat edilmesi gereken nokta da burası. Merkezi yönetim bütçesi, merkezi yönetimin bütçe kanunu çerçevesindeki gelir ve giderlerini izler. Eurostat'ın açık ölçüsü ise bütün genel yönetimi, yani yerel yönetimleri ve sosyal güvenlik kurumlarını da kapsar ve ulusal hesaplar kurallarıyla kaydedilir.
 
@@ -74,7 +74,7 @@ Bu yüzden %-2,87'yi doğrudan %3 eşiğiyle karşılaştırmak, iki farklı cet
 ![Eğim grafiği: AB toplamında bütçe dengesi 2019 yılından 2025 yılına açığa kaydı: 2019 yılında: AB toplamı: %−0,50, Almanya: %1,30, Fransa: %−2,40, Polonya: %−0,70, Romanya: %−4,40, Türkiye: %−2,81; 2025 yılında: AB toplamı: %−3,10, Almanya: %−2,90, Fransa: %−5,10, Polonya: %−7,20, Romanya: %−7,80, Türkiye: %−2,87.](./graf-4.svg)
 *Bütçe dengesi / GSYH, yüzde; AB ülkeleri genel yönetim (Eurostat), Türkiye merkezi yönetim bütçesi (HMB), tanımlar farklı. Kaynak: Eurostat, TÜİK (TCMB EVDS), HMB (TCMB EVDS).*
 
-## 2019'dan bu yana ne değişti?
+## 2019'dan Bu Yana Ne Değişti?
 
 Altı yıl öncesine bakınca AB tarafında açık rakamlarında belirgin bir kayma görünüyor. 2019 yılında yalnız iki üyenin, İspanya ve Romanya'nın, açığı %3'ün üstündeydi; AB toplamında açık %0,5'ti. 2025 yılında eşiği aşan üye sayısı ona çıktı ve AB toplamında denge %-3,1 oldu. Almanya 2019 yılında %1,3 fazla vermişken 2025 yılında %2,9 açık verdi. Bütçe dengesi Fransa'da %-2,4'ten %-5,1'e, Polonya'da %-0,7'den %-7,2'ye, Romanya'da %-4,4'ten %-7,8'e geriledi.
 
@@ -82,7 +82,7 @@ Borç tarafında hareket iki yönlü. 2019 yılında da eşiği aşan on iki üy
 
 AB tanımlı Türkiye borç oranı aynı dönemde 7,52 puan düştü. Bu düşüşün nasıl oluştuğunu, yani borç stokundaki ve GSYH'deki değişimin payını, bu yazı ayrıca hesaplamadı.
 
-## Eşiğin altında olmak neyi söylemez?
+## Eşiğin Altında Olmak Neyi Söylemez?
 
 Eşiğe uzaklık yalnız bir ölçüdür; borcun maliyetini, vadesini, para birimi bileşimini ya da kimin elinde tutulduğunu göstermez. Bu yazı bu konulara girmiyor; ülkeleri eşiğe uzaklıklarına göre sıralamak, onlar hakkında bir yargı kurmak anlamına gelmiyor.
 
@@ -90,13 +90,13 @@ Hangi ülkenin AB içindeki prosedürlerde hangi aşamada olduğu da bu yazını
 
 Karşılaştırmanın bir başka sınırı da hangi yıla bakıldığı. 2019 yılında da Türkiye'nin AB tanımlı borç oranı %31,2 ile eşiğin altındaydı ve AB toplamı %77,4 ile eşiğin üstündeydi; iki uç yıl arasında konumlar değişmedi. Ama tek tek üyelerde değişti: aynı altı yılda bir grup üye eşiğin altına inerken başka bir grup üstüne çıktı. Tek bir yılın fotoğrafı, eşiğe yaklaşan ve uzaklaşan ülkeleri ayırt etmeye yetmiyor; bu yüzden iki yılı birlikte verdik.
 
-## Rakamların değişebileceği yerler
+## Rakamların Değişebileceği Yerler
 
 Avrupa verisi her Nisan ve Ekim bildiriminde güncellenebilir; bu yazı 2026 yılı Ekim güncellemesini kullandı. HMB'nin AB tanımlı borç tablosu geçici olarak işaretli; dipnot dış borç verilerinde geriye dönük güncelleme olabileceğini belirtiyor. Türkiye'nin merkezi yönetim bütçe dengesi oranı için kullandığımız GSYH, TÜİK'in EVDS'deki güncel serisi; GSYH revize edildikçe oran da değişir.
 
 Ülke rakamları ulusal istatistik kurumlarının Eurostat'a yaptığı bildirimlere dayanıyor. Türkiye'nin borç rakamı aynı tanımla HMB tarafından derleniyor, ama Eurostat'ın üye ülke tablosunda yer almıyor. İki kaynağın birebir aynı uygulama ayrıntılarına sahip olduğunu bu yazıdaki belgelerle doğrulayamadık; yalnız ikisinin aynı kılavuza dayandığını biliyoruz.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 AB üyelerinin borç ve bütçe dengesi oranlarını Eurostat'ın aşırı açık prosedürü bildirim tablosundan, genel yönetim sektörü ve GSYH'ye oran birimiyle aldık. Türkiye'nin borç oranı HMB'nin AB tanımlı genel yönetim borç stoku tablosundaki yıl sonu oranıdır. Türkiye'nin bütçe dengesini, merkezi yönetim bütçe gelirlerinden giderlerini çıkarıp yıllık nominal GSYH'ye bölerek hesapladık; gelir ve gider için Aralık ayındaki on iki aylık toplamı, GSYH için dördüncü çeyrekteki dört çeyreklik toplamı kullandık. Eşiğe uzaklık, 2025 yılı borç oranından %60'ın çıkarılmasıdır. Üye sayıları Eurostat'ın yirmi yedi üyelik tablosundan tek tek sayıldı.
 

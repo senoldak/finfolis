@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları ABD stoklarındaki artışla yüzde 1'den fazla geriledi"
+title: "Petrol Fiyatları ABD Stoklarındaki Artışla Yüzde 1'den Fazla Geriledi"
 description: "ABD ham petrol stoklarının beklenmedik şekilde 8,5 milyon varil artmasıyla petrol fiyatlarında düşüş görüldü. 30 Aralık 2026 itibarıyla Brent petrolün varil fiyatı 88,43 dolara geriledi."
 date: 2026-12-30T07:44:23.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "8,5 milyon varil"
   - etiket: "Boğaz akışı"
     deger: "yüzde 69"
-tablo: {"baslik":"Petrol fiyatlarında günlük değişim","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent","88,43","-1,05"],["WTI","78,28","-0,82"]]}
+tablo: {"baslik":"Petrol Fiyatlarında Günlük Değişim","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent","88,43","-1,05"],["WTI","78,28","-0,82"]]}
 why_matters: "ABD stoklarındaki artış ve Orta Doğu'daki jeopolitik gerilimler, küresel petrol arzı ve fiyatlandırma dengeleri üzerinde doğrudan etkili olmaktadır."
 key_points:
   - "ABD ham petrol stokları 8,5 milyon varil artış gösterdi."

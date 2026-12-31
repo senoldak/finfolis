@@ -1,5 +1,5 @@
 ---
-title: "Amerikan borsaları petrol fiyatlarındaki düşüşle yükseldi"
+title: "Amerikan Borsaları Petrol Fiyatlarındaki Düşüşle Yükseldi"
 description: "Amerikan borsaları, petrol fiyatlarındaki gerilemenin enflasyon endişelerini hafifletmesiyle 9 Kasım 2026 tarihinde yükseliş kaydetti. S&P 500 endeksi 173,08 puan artışla 7.549,94 seviyesine çıktı."
 date: 2026-11-09T21:47:16.000Z
 category: "ekonomi"

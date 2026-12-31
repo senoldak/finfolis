@@ -1,5 +1,5 @@
 ---
-title: "Uluslararası Para Fonundan acil mali konsolidasyon çağrısı"
+title: "Uluslararası Para Fonundan Acil Mali Konsolidasyon Çağrısı"
 description: "Uluslararası Para Fonu (IMF), kamu harcamalarını azaltma ve borç seviyelerini düşürme çağrısı yaptı. Kurum, ortalama kamu borcunun gayri safi yurt içi hasılanın yüzde 100ine ulaşmasını bekliyor."
 date: 2026-10-14T06:19:07.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Ethereum son 9 ayın en sert günlük düşüşünü yaşadı"
+title: "Ethereum Son 9 Ayın En Sert Günlük Düşüşünü Yaşadı"
 description: "Ethereum, 4 Aralık 2026 günü bir önceki kapanışa göre yüzde 12,3 gerileyerek $1.412,35 seviyesinden kapandı."
 date: 2026-12-03T21:00:00.000Z
 category: "kripto"

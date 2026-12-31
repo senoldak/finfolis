@@ -1,5 +1,5 @@
 ---
-title: "Tüpraş (TUPRS) son bir yılın en sert günlük düşüşünü yaşadı"
+title: "Tüpraş (TUPRS) Son Bir Yılın En Sert Günlük Düşüşünü Yaşadı"
 description: "Tüpraş (TUPRS), 3 Aralık 2026 günü bir önceki kapanışa göre yüzde 7,3 gerileyerek 326,50 TL seviyesinden kapandı."
 date: 2026-12-02T21:00:00.000Z
 category: "borsa"

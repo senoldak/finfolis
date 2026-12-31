@@ -1,5 +1,5 @@
 ---
-title: "WHI Holdings halka arz sürecini siber saldırı nedeniyle erteledi"
+title: "WHI Holdings Halka Arz Sürecini Siber Saldırı Nedeniyle Erteledi"
 description: "Bain Capital ve GIC destekli yazılım şirketi WHI Holdings, yaşadığı siber güvenlik ihlali sonrası halka arz fiyatlandırma duyurusunu erteleme kararı aldı. Şirket, saldırıda 2.000'den fazla dosyaya yetkisiz erişim sağlandığını duyurdu."
 date: 2026-12-07T02:10:22.000Z
 category: "piyasalar"

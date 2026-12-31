@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hisseleri Jensen Huang'ın Çin'e çip sevkiyatı soruşturmasıyla düştü"
+title: "Nvidia Hisseleri Jensen Huang'ın Çin'e Çip Sevkiyatı Soruşturmasıyla Düştü"
 description: "Nvidia Üst Yöneticisi Jensen Huang'ın ulusal güvenlik endişeleriyle Kongre'de ifade vermesinin ardından şirket hisseleri 10 Aralık 2026'da yüzde 5'e yakın değer kaybetti. Şirket ayrıca Tayvan'daki bir müşteriye yapılan sevkiyatlar nedeniyle önemli para cezalarıyla karşılaşabileceğini açıkladı."
 date: 2026-12-10T21:07:22.000Z
 category: "borsa"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.FgjAOUJtRyKHoGZq.viii0kQNlJPVttUXE0sBXYFa31mUPNH7NMjEcEg9+2eoNCp4sl7zQkmUF/+hjGiATNmleE1K3IYlgBO61cpPlled9jQ+24pY2dybCWIS1a6TqOZywk4EGkJ5y9HeQmm/xyOGibYo1Fj68Czks1j+hhSEG+6r2d28G/sl"
-tablo: {"baslik":"Nvidia hisse performansı ve verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Günlük değişim","%-4,91"],["Hisse fiyatı","126,30 dolar"],["Ekim zirvesinden düşüş","%48"],["Yeni yıllık baz maaş","1 dolar"]]}
+tablo: {"baslik":"Nvidia Hisse Performansı ve Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Günlük değişim","%-4,91"],["Hisse fiyatı","126,30 dolar"],["Ekim zirvesinden düşüş","%48"],["Yeni yıllık baz maaş","1 dolar"]]}
 why_matters: "Şirketin yapay zekâ çiplerinin ihracat kısıtlamalarını ihlal ederek Çin'e ulaştığına dair iddialar, hem yasal yaptırım risklerini hem de şirketin kurumsal yönetim süreçlerine yönelik sorgulamaları beraberinde getiriyor."
 cover: kapak.png
 coverAlt: "Küresel · Nvidia hisseleri Jensen Huang'ın Çin'e çip sevkiyatı soruşturmasıyla düştü"

@@ -1,5 +1,5 @@
 ---
-title: "İtalya, Spotify, TikTok ve Google'a yönelik KDV incelemesini genişletti"
+title: "İtalya, Spotify, TikTok ve Google'a Yönelik KDV İncelemesini Genişletti"
 description: "İtalya, teknoloji şirketlerine yönelik vergi incelemelerini Spotify, TikTok ve Google'ı kapsayacak şekilde genişletti. Ülke, ücretsiz dijital hizmetlerin veri karşılığında sunulmasını vergiye tabi bir işlem olarak değerlendiriyor."
 date: 2026-12-22T10:06:59.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "Şubat 2027"
   olay: "Spotify'ın vergi davasının başlaması"
-tablo: {"baslik":"Şirketlere yönelik KDV iddiaları","sutunlar":["Şirket","Dönem","Tutar (Milyon Avro)"],"satirlar":[["Google","2019","267"],["Spotify","2021-2023","93"],["TikTok","2020-2025","11,6"]]}
+tablo: {"baslik":"Şirketlere Yönelik KDV İddiaları","sutunlar":["Şirket","Dönem","Tutar (Milyon Avro)"],"satirlar":[["Google","2019","267"],["Spotify","2021-2023","93"],["TikTok","2020-2025","11,6"]]}
 why_matters: "İtalya'nın ücretsiz dijital hizmetleri vergilendirme girişimi, teknoloji şirketlerinin iş modellerini değiştirebilir ve Avrupa Birliği genelindeki vergi uygulamaları için bir emsal oluşturabilir."
 key_points:
   - "İtalya, Spotify, TikTok ve Google'ı KDV incelemesine dahil etti."

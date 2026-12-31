@@ -1,5 +1,5 @@
 ---
-title: "Kripto varlıkların 401(k) emeklilik planlarına dahil edilmesine yönelik kural Beyaz Saray'da"
+title: "Kripto Varlıkların 401(k) Emeklilik Planlarına Dahil Edilmesine Yönelik Kural Beyaz Saray'da"
 description: "ABD Çalışma Bakanlığı tarafından hazırlanan ve kripto paralar ile özel sermaye gibi alternatif varlıkların emeklilik planlarına girmesini kolaylaştıracak düzenleme, son inceleme için Beyaz Saray'a ulaştı. Düzenleme, işverenlerin bu varlıkları seçenek olarak sunarken karşılaştıkları hukuki riskleri azaltmayı hedefliyor."
 date: 2026-11-06T15:09:02.000Z
 category: "kripto"

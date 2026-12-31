@@ -1,5 +1,5 @@
 ---
-title: "SpaceX Boost Mobile'ı satın almak veya ağını kullanmak için görüşmeler yapıyor"
+title: "SpaceX Boost Mobile'ı Satın Almak veya Ağını Kullanmak İçin Görüşmeler Yapıyor"
 description: "SpaceX, EchoStar'ın kablosuz servis sağlayıcısı Boost Mobile'ı satın almak veya ağını kullanmak için görüşmeler yürütüyor. Hamle, Starlink Mobile ile hibrit bir uydu-kara mobil ağı kurma planlarını desteklemeyi amaçlıyor."
 date: 2026-11-02T10:35:13.000Z
 category: "ekonomi"

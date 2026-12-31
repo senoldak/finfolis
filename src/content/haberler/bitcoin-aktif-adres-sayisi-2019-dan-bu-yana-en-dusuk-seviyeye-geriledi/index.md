@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin aktif adres sayısı 2019'dan bu yana en düşük seviyeye geriledi"
+title: "Bitcoin Aktif Adres Sayısı 2019'dan Bu Yana En Düşük Seviyeye Geriledi"
 description: "Bitcoin ağındaki yedi günlük hareketli ortalama günlük aktif adres sayısı, Noel haftasında yüzde 10,8 düştü. Bu veri, 2019'dan bu yana kaydedilen en düşük seviye oldu."
 date: 2026-12-31T10:25:50.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "109.400 dolar"
   - etiket: "Transfer edilen değer"
     deger: "4,7 milyar dolar"
-tablo: {"baslik":"Bitcoin ağ verilerindeki haftalık değişimler","sutunlar":["Gösterge","Değişim Oranı"],"satirlar":[["Aktif adres sayısı","%-10,8"],["Günlük işlem sayısı","%+37,3"],["Toplam işlem ücretleri","%-12,5"],["Transfer edilen değer","%-12,4"]]}
+tablo: {"baslik":"Bitcoin Ağ Verilerindeki Haftalık Değişimler","sutunlar":["Gösterge","Değişim Oranı"],"satirlar":[["Aktif adres sayısı","%-10,8"],["Günlük işlem sayısı","%+37,3"],["Toplam işlem ücretleri","%-12,5"],["Transfer edilen değer","%-12,4"]]}
 why_matters: "Ağ aktivitesindeki düşüş ve işlem ücretlerinin azalması, Bitcoin fiyatındaki yükselişin ağ içi kullanım artışından ziyade borsa odaklı alımlarla desteklendiğini gösteriyor."
 key_points:
   - "Bitcoin aktif adres sayısı yüzde 10,8 azaldı"

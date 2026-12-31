@@ -1,5 +1,5 @@
 ---
-title: "ABD rafineri kapasitesini günlük 40.000 varil artırmayı hedefliyor"
+title: "ABD Rafineri Kapasitesini Günlük 40.000 Varil Artırmayı Hedefliyor"
 description: "ABD yönetimi, küresel enerji piyasalarındaki arz sıkıntılarına karşı yedi rafineriye destek veriyor. 22 Aralık 2026 itibarıyla açıklanan planla, günlük yakıt üretiminin 40.000 varil artırılması amaçlanıyor."
 date: 2026-12-22T03:49:02.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "104 milyon dolar"
   - etiket: "Mevcut günlük işleme kapasitesi"
     deger: "18 milyon varil"
-tablo: {"baslik":"Rafineri yatırımlarının finansman yapısı","sutunlar":["Kaynak","Tutar (Milyon Dolar)"],"satirlar":[["Federal fon","26"],["Özel sektör sermayesi","104"]]}
-grafik: {"baslik":"Rafinerilere yönelik federal fon dağılımı","simge":"banka","birimEtiket":"milyon dolar","birim":0.5,"satirlar":[{"etiket":"PBF Chalmette","metin":"8,8","deger":8.8},{"etiket":"Delek Big Spring","metin":"5,9","deger":5.9},{"etiket":"PBF Torrance","metin":"3,6","deger":3.6},{"etiket":"Delek El Dorado","metin":"3,0","deger":3},{"etiket":"PBF Paulsboro","metin":"3,0","deger":3},{"etiket":"Delek Tyler","metin":"1,3","deger":1.3}]}
+tablo: {"baslik":"Rafineri Yatırımlarının Finansman Yapısı","sutunlar":["Kaynak","Tutar (Milyon Dolar)"],"satirlar":[["Federal fon","26"],["Özel sektör sermayesi","104"]]}
+grafik: {"baslik":"Rafinerilere Yönelik Federal Fon Dağılımı","simge":"banka","birimEtiket":"milyon dolar","birim":0.5,"satirlar":[{"etiket":"PBF Chalmette","metin":"8,8","deger":8.8},{"etiket":"Delek Big Spring","metin":"5,9","deger":5.9},{"etiket":"PBF Torrance","metin":"3,6","deger":3.6},{"etiket":"Delek El Dorado","metin":"3,0","deger":3},{"etiket":"PBF Paulsboro","metin":"3,0","deger":3},{"etiket":"Delek Tyler","metin":"1,3","deger":1.3}]}
 why_matters: "Küresel çatışmalar ve tedarik zinciri aksamaları enerji piyasalarını etkilerken, ABD'nin yerel rafineri kapasitesini artırma girişimi yakıt arzı güvenliğini desteklemeyi amaçlıyor."
 key_points:
   - "Günlük yakıt üretim kapasitesinde 40.000 varil artış hedefleniyor."

@@ -1,5 +1,5 @@
 ---
-title: "Reckitt yıllık satış beklentisini düşürdü ve fiyat artışına gitti"
+title: "Reckitt Yıllık Satış Beklentisini Düşürdü ve Fiyat Artışına Gitti"
 description: "Hanehalkı ürünleri üreticisi Reckitt, Orta Doğu'daki çatışmaların maliyet baskısı nedeniyle yıllık satış beklentisini aşağı çekti ve bazı ürünlerinde fiyat artışları yaptığını açıkladı. Şirket, çekirdek iş kolunda yıl için yüzde 3,5 ile yüzde 4,5 arasında büyüme bekliyor."
 date: 2026-10-27T08:25:44.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Volkswagen hisseleri maliyet azaltma planıyla yükseldi"
+title: "Volkswagen Hisseleri Maliyet Azaltma Planıyla Yükseldi"
 description: "Alman otomobil üreticisi Volkswagen, rekabet gücünü artırma çalışmaları kapsamında bu yıl yaklaşık 3,5 milyar avro işten çıkarma maliyeti beklediğini duyurdu. Şirket, kısa vadede özellikle Almanya'daki Volkswagen ve Audi birimlerinde 7.500 kişinin işine son vermeyi planlıyor."
 date: 2026-12-09T09:06:22.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 3,5"
   - etiket: "Toplam tasarruf hedefi"
     deger: "31 milyar avro"
-tablo: {"baslik":"Volkswagen 2026 yılı revize beklentileri","sutunlar":["Gösterge","Eski Beklenti","Yeni Beklenti"],"satirlar":[["Gelir","315 milyar avro","310 milyar avro"],["Faaliyet Marjı","yüzde 4","yüzde 3,5"]]}
+tablo: {"baslik":"Volkswagen 2026 Yılı Revize Beklentileri","sutunlar":["Gösterge","Eski Beklenti","Yeni Beklenti"],"satirlar":[["Gelir","315 milyar avro","310 milyar avro"],["Faaliyet Marjı","yüzde 4","yüzde 3,5"]]}
 why_matters: "Avrupa'nın en büyük otomobil üreticisi, elektrikli araç dönüşümünde Çinli rakipleriyle rekabet edebilmek için maliyetlerini düşürmeye ve nakit akışını güçlendirmeye çalışıyor."
 key_points:
   - "Volkswagen, işten çıkarmalar için bu yıl 3,5 milyar avro maliyet öngörüyor."

@@ -141,7 +141,7 @@ function sozcukler(c) {
 
 /**
  * Kalan dil sorunlarını döndürür: [{ kod, mesaj, kesin, ornek }].
- * ayar.araBaslikYasak: 26 Kasım 2026'dan beri etkisiz (ara başlık kalır, araBasliklariDuzenle düzene sokar). ayar.govde: metin haber gövdesiyse paragraf denetimi yapılır.
+ * ayar.araBaslikYasak: 26 Kasım 2026'dan beri etkisiz (ara başlık kalır, araBasliklariHarfle harflerini verir). ayar.govde: metin haber gövdesiyse paragraf denetimi yapılır.
  */
 export function dilSorunlariTr(metin, ayar = {}) {
   if (typeof metin !== 'string' || !metin.trim()) return [];
@@ -300,18 +300,14 @@ export function ozetAlaniTemizle(metin, { azami = 400, cumle = true } = {}) {
  * Kalkanların bir haberde neyi değiştirdiğini kısa notlarla döndürür (27 Kasım 2026); yazıcı bunları "kalkan: <not> — <slug>"
  * diye günlüğe yazar. Kaynak adı içermez. Değişiklik yoksa boş dizi.
  * @param {{ govde?: [string, string], alanlar?: Record<string, [string|undefined, string]>,
- *   maddeler?: [unknown[]|undefined, string[]], basliklar?: [string, string|undefined, string|undefined][] }} o
+ *   maddeler?: [unknown[]|undefined, string[]] }} o
  */
-export function kalkanNotlari({ govde, alanlar = {}, maddeler, basliklar = [] } = {}) {
+export function kalkanNotlari({ govde, alanlar = {}, maddeler } = {}) {
   const notlar = [];
   const paragraf = (s) => String(s ?? '').trim().split(/\n\s*\n/).filter((p) => p.trim()).length;
   if (govde) {
     const [eski, yeni] = govde.map((s) => String(s ?? ''));
     if (paragraf(eski) !== paragraf(yeni)) notlar.push(`gövde ${paragraf(eski)}→${paragraf(yeni)} paragraf`);
-    const hE = eski.match(/^#{2,4}[ \t].*$/gm) ?? [];
-    const hY = yeni.match(/^#{2,4}[ \t].*$/gm) ?? [];
-    const n = hE.filter((h, i) => h !== hY[i]).length;
-    if (n) notlar.push(`${n} ara başlık cümle düzenine indi`);
   }
   for (const [ad, [eski, yeni]] of Object.entries(alanlar)) {
     if (typeof eski !== 'string' || !eski.trim()) continue;
@@ -323,7 +319,6 @@ export function kalkanNotlari({ govde, alanlar = {}, maddeler, basliklar = [] } 
     const atilan = once - maddeler[1].length;
     if (atilan > 0) notlar.push(`${atilan} key_points maddesi atıldı`);
   }
-  for (const [ad, eski, yeni] of basliklar) if (typeof eski === 'string' && eski !== yeni) notlar.push(`${ad} başlığı cümle düzenine indi`);
   return notlar;
 }
 

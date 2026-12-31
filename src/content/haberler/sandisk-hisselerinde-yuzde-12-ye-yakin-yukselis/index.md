@@ -1,5 +1,5 @@
 ---
-title: "SanDisk hisselerinde yüzde 12'ye yakın yükseliş"
+title: "SanDisk Hisselerinde Yüzde 12'ye Yakın Yükseliş"
 description: "SanDisk hisseleri, 16 Aralık 2026 tarihinde yarı iletken sektöründeki genel toparlanmayla birlikte değer kazandı. Şirket hisseleri, bir önceki hafta yaşanan düşüşün ardından hareketlendi."
 date: 2026-12-17T06:37:09.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "Micron Technology'nin mali sonuçlarının açıklanması"
-tablo: {"baslik":"SanDisk Teknik verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["20 günlük ortalama","89,28 dolar"],["Direnç seviyesi","106,50 dolar"]]}
+tablo: {"baslik":"SanDisk Teknik Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["20 günlük ortalama","89,28 dolar"],["Direnç seviyesi","106,50 dolar"]]}
 why_matters: "Bellek fiyatları ve yarı iletken sektöründeki arz-talep dengesi, SanDisk'in finansal performansı üzerinde belirleyici bir rol oynamaktadır."
 key_points:
   - "SanDisk hisseleri 16 Aralık 2026'da yaklaşık yüzde 12 değer kazandı."

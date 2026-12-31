@@ -1,5 +1,5 @@
 ---
-title: "Çin emlak hisseleri Politbüro desteğiyle yükseldi"
+title: "Çin Emlak Hisseleri Politbüro Desteğiyle Yükseldi"
 description: "Çin'in en üst düzey karar alma organı olan Politbüro'nun konut ve sermaye piyasalarına destek sözü vermesinin ardından gayrimenkul sektörü endeksi 7 Aralık 2026 tarihinde yüzde 4,4 değer kazandı. Bu yükseliş, sektörün son bir ay içindeki en keskin günlük artışı olarak kaydedildi."
 date: 2026-12-07T11:00:15.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "23 Aralık 2026"
   olay: "Hong Kong Para Otoritesi (HKMA), 10 milyar yuanlık yedi günlük offshore yuan likidite ihale imkanını başlatacak."
-tablo: {"baslik":"7 Aralık 2026 Piyasa kapanış verileri","sutunlar":["Endeks","Günlük Değişim"],"satirlar":[["Gayrimenkul Sektörü Endeksi","yüzde 4,4"],["Hong Kong Ana Kara Geliştiricileri Endeksi","yüzde 1,75"],["Hang Seng Çin İşletmeleri Endeksi","yüzde 0,5"],["Hang Seng Endeksi","yüzde 0,4"],["CSI300 Mavi Çip Endeksi","-yüzde 0,3"],["Şanghay Bileşik Endeksi","-yüzde 0,5"],["ChiNext Bileşik Endeksi","-yüzde 2,3"],["STAR50 Teknoloji Endeksi","-yüzde 2,4"]]}
+tablo: {"baslik":"7 Aralık 2026 Piyasa Kapanış Verileri","sutunlar":["Endeks","Günlük Değişim"],"satirlar":[["Gayrimenkul Sektörü Endeksi","yüzde 4,4"],["Hong Kong Ana Kara Geliştiricileri Endeksi","yüzde 1,75"],["Hang Seng Çin İşletmeleri Endeksi","yüzde 0,5"],["Hang Seng Endeksi","yüzde 0,4"],["CSI300 Mavi Çip Endeksi","-yüzde 0,3"],["Şanghay Bileşik Endeksi","-yüzde 0,5"],["ChiNext Bileşik Endeksi","-yüzde 2,3"],["STAR50 Teknoloji Endeksi","-yüzde 2,4"]]}
 why_matters: "Çin'in en üst düzey yönetiminin emlak sektöründeki yavaşlamayı durdurma taahhüdü, dünyanın en büyük ikinci ekonomisinde tüketici güvenini ve piyasa istikrarını yeniden tesis etmeyi amaçlıyor."
 key_points:
   - "Çin gayrimenkul sektörü endeksi günlük yüzde 4,4 artışla son bir ayın en güçlü yükselişini yaşadı."

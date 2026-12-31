@@ -1,5 +1,5 @@
 ---
-title: "Küresel borçlanma dalgası 2027 yılında rekor seviyeye ulaşabilir"
+title: "Küresel Borçlanma Dalgası 2027 Yılında Rekor Seviyeye Ulaşabilir"
 description: "Hükümetler ve şirketler yapay zekâ yatırımları ve bütçe açıklarını kapatmak için 22 trilyon dolarlık tahvil ihraç edebilir. Bu durum faiz oranlarını yüksek tutarak zayıf borçlular üzerinde baskı yaratabilir."
 date: 2026-12-21T06:09:00.000Z
 category: "ekonomi"

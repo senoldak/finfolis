@@ -1,5 +1,5 @@
 ---
-title: "Grand Theft Auto VI ilk gününde 3,79 milyar dolarlık satışa ulaştı"
+title: "Grand Theft Auto VI İlk Gününde 3,79 Milyar Dolarlık Satışa Ulaştı"
 description: "Rockstar Games tarafından çıkarılan Grand Theft Auto VI, piyasaya sürüldüğü ilk günde 3,79 milyar dolarlık küresel perakende satışı elde etti. Oyunun çıkış gününde Take-Two hisseleri yüzde 4'e yakın geriledi."
 date: 2026-11-25T08:01:00.000Z
 category: "ekonomi"

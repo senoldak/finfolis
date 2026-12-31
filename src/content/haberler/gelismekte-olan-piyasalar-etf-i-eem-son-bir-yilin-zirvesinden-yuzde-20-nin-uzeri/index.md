@@ -1,5 +1,5 @@
 ---
-title: "Gelişmekte olan piyasalar ETF'i (EEM) son bir yılın zirvesinden yüzde 20'nin üzerinde geriledi"
+title: "Gelişmekte Olan Piyasalar ETF'i (EEM) Son Bir Yılın Zirvesinden Yüzde 20'nin Üzerinde Geriledi"
 description: "Gelişmekte olan piyasalar ETF'i (EEM), son 12 ayın en yüksek kapanışı olan $71,21 seviyesinin yüzde 20,3 altında; son kapanış $56,75."
 date: 2026-11-18T21:00:00.000Z
 category: "borsa"

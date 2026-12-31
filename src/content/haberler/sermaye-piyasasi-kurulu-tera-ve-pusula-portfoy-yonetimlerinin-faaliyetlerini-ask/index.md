@@ -1,5 +1,5 @@
 ---
-title: "Sermaye Piyasası Kurulu Tera ve Pusula portföy yönetimlerinin faaliyetlerini askıya aldı"
+title: "Sermaye Piyasası Kurulu Tera ve Pusula Portföy Yönetimlerinin Faaliyetlerini Askıya Aldı"
 description: "Sermaye Piyasası Kurulu, Tera Portföy Yönetimi ve Pusula Portföy Yönetimi'nin sermaye piyasası faaliyetlerini geçici olarak durdurdu. Kurul ayrıca nitelikli yatırımcı finansal eşiklerini yükseltti."
 date: 2026-10-27T07:45:34.000Z
 category: "ekonomi"

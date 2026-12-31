@@ -1,5 +1,5 @@
 ---
-title: "Bessent'ten Judy Shelton hamlesi"
+title: "Bessent'ten Judy Shelton Hamlesi"
 description: "Hazine Bakanı Scott Bessent, Judy Shelton'ı danışman olarak göreve getirdi. Shelton, para politikası ve Çin'deki finansal koşulların değerlendirilmesi konularında danışmanlık yapacak."
 date: 2026-10-09T13:09:19.000Z
 category: "ekonomi"

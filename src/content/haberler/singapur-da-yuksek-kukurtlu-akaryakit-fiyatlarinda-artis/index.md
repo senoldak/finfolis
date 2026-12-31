@@ -1,5 +1,5 @@
 ---
-title: "Singapur'da yüksek kükürtlü akaryakıt fiyatlarında artış"
+title: "Singapur'da Yüksek Kükürtlü Akaryakıt Fiyatlarında Artış"
 description: "Orta Doğu ve Rusya'daki tedarik kesintileri ile navlun maliyetlerinin artması, Singapur'da yüksek kükürtlü akaryakıt fiyatlarının ham petrolün üzerine çıkmasına yol açtı. Singapur'un kasım ayı Dubai petrolüne kıyasla crack marjı ekim ortasında 10 dolar/varil seviyesinin üzerine yükseldi."
 date: 2026-10-24T21:00:00.000Z
 category: "piyasalar"

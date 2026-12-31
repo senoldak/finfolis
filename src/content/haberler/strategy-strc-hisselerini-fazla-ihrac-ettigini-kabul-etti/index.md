@@ -1,5 +1,5 @@
 ---
-title: "Strategy STRC hisselerini fazla ihraç ettiğini kabul etti"
+title: "Strategy STRC Hisselerini Fazla İhraç Ettiğini Kabul Etti"
 description: "Şirket, 2026 yılının ilk yarısında 75,3 milyon STRC hissesi çıkardı. Bitcoin rezervleri ise kâğıt üzerinde en az 25,9 milyar dolar zararda."
 date: 2026-12-16T10:05:34.000Z
 category: "kripto"

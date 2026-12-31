@@ -1,5 +1,5 @@
 ---
-title: "Türkiye dış ticaret açığı eylül ayında geriledi"
+title: "Türkiye Dış Ticaret Açığı Eylül Ayında Geriledi"
 description: "Türkiye'nin dış ticaret açığı eylül ayında yüzde 25,8 azalarak 5,16 milyar dolara düştü. Resmi verilere göre bu dönemde ihracat artarken ithalat da yükseldi."
 date: 2026-10-28T09:39:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların veri merkezi projelerinde finansman ve inşaat sıkıntıları"
+title: "Amerikalıların Veri Merkezi Projelerinde Finansman ve İnşaat Sıkıntıları"
 description: "Amerika Birleşik Devletleri'ndeki veri merkezi projelerinin yalnızca üçte birinin finansal olarak güvenilir olduğu tahmin ediliyor. Projelerde inşaat gecikmeleri ve yerel itirazlar artarken yapay zeka altyapı borçlarında da satışlar yaşandı."
 date: 2026-10-18T23:24:42.000Z
 category: "ekonomi"

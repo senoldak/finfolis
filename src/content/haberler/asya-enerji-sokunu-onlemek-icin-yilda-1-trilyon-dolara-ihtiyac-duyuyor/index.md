@@ -1,5 +1,5 @@
 ---
-title: "Asya enerji şokunu önlemek için yılda 1 trilyon dolara ihtiyaç duyuyor"
+title: "Asya Enerji Şokunu Önlemek İçin Yılda 1 Trilyon Dolara İhtiyaç Duyuyor"
 description: "McKinsey raporuna göre Asya'nın enerji güvenliğini sağlamak amacıyla önümüzdeki 15 yıl boyunca her yıl 1 trilyon dolar yatırım yapması gerekebilir. Bölgenin 2040 yılına kadar küresel enerji talebi artışının yüzde 70'ini sırtlaması bekleniyor."
 date: 2026-10-26T21:00:00.000Z
 category: "piyasalar"

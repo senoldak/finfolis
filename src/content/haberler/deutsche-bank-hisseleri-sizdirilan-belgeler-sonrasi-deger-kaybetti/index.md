@@ -1,5 +1,5 @@
 ---
-title: "Deutsche Bank hisseleri sızdırılan belgeler sonrası değer kaybetti"
+title: "Deutsche Bank Hisseleri Sızdırılan Belgeler Sonrası Değer Kaybetti"
 description: "Deutsche Bank'a ait yaklaşık 15 milyon dosyanın sızdırılmasıyla bankanın risk yönetimi ve uyum süreçlerine ilişkin iddialar gündeme geldi. Frankfurt borsasında işlem gören bankanın hisseleri yüzde 4,7 oranında geriledi."
 date: 2026-11-17T09:23:40.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "18,6 milyar avro"
   - etiket: "Sızdırılan dosya sayısı"
     deger: "15 milyon"
-tablo: {"baslik":"Deutsche Bank ile ilgili finansal veriler","sutunlar":["Kalem","Tutar"],"satirlar":[["Epstein bağlantılı ödemeler","582 milyon dolar"],["2012'den beri uzlaşma ödemeleri","18,6 milyar avro"],["2019-2025 kontrol yatırımı","7 milyar avro"]]}
+tablo: {"baslik":"Deutsche Bank ile İlgili Finansal Veriler","sutunlar":["Kalem","Tutar"],"satirlar":[["Epstein bağlantılı ödemeler","582 milyon dolar"],["2012'den beri uzlaşma ödemeleri","18,6 milyar avro"],["2019-2025 kontrol yatırımı","7 milyar avro"]]}
 why_matters: "Sızdırılan belgeler, bankanın geçmişteki risk yönetimi ve uyum uygulamalarına yönelik iddiaları yeniden gündeme getiriyor."
 key_points:
   - "Sızdırılan 15 milyon dosya, bankanın risk yönetimi ve uyum süreçlerindeki iddiaları içeriyor."

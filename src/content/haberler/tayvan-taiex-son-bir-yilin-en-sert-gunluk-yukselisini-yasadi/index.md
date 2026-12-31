@@ -1,5 +1,5 @@
 ---
-title: "Tayvan TAIEX son bir yılın en sert günlük yükselişini yaşadı"
+title: "Tayvan TAIEX Son Bir Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "Tayvan TAIEX, 24 Kasım 2026 günü bir önceki kapanışa göre yüzde 9 yükselerek 40.127,00 puan seviyesinden kapandı."
 date: 2026-11-23T21:00:00.000Z
 category: "borsa"

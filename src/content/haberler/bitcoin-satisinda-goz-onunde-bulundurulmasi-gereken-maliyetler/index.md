@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin satışında göz önünde bulundurulması gereken maliyetler"
+title: "Bitcoin Satışında Göz Önünde Bulundurulması Gereken Maliyetler"
 description: "SALT Lending Gelirlerden Sorumlu Başkanı Hunter Albright, Bitcoin satışının sadece mevcut fiyatla değerlendirilmemesi gerektiğini belirtiyor. 3 Aralık 2026 tarihli açıklamada, satış kararı alırken genellikle göz ardı edilen üç temel maliyet unsuru vurgulanıyor."
 date: 2026-12-03T15:18:10.000Z
 category: "kripto"
@@ -26,8 +26,8 @@ SALT Lending bünyesinde Gelirlerden Sorumlu Başkan (CRO) olarak görev yapan H
 ### Vergi Yükümlülükleri
 İlk maliyet kalemi vergilerdir. Amerika Birleşik Devletleri'nde Bitcoin satışı genellikle vergiye tabidir. Albright, ABD Gelir İdaresi'nin (IRS) dijital varlıkları para birimi değil mülk olarak sınıflandırdığını belirtiyor. Bu durum, vergi yükümlülüğünü yatırımcının kazancına göre değiştiriyor. Örneğin, birkaç yıl önce alım yapmış ve ev tadilatı gibi bir harcama için satış yapan bir yatırımcı, sermaye kazancı vergisiyle karşılaşabiliyor. Vergi tutarı, varlığın ne kadar süre elde tutulduğu ve o yıl elde edilen diğer gelirler gibi faktörlere bağlı olarak değişiyor. Albright, bu nedenle satış yapmayı düşünen herkesin öncelikle bir vergi danışmanıyla görüşmesi gerektiğini belirtiyor.
 
-### Arz sınırlaması ve pay kaybı
+### Arz Sınırlaması ve Pay Kaybı
 İkinci maliyet ise arz sınırlamasıyla ilgili. Albright, satılan her bir Bitcoin'in, toplam arz içerisindeki payı kalıcı olarak azalttığını belirtiyor. Bitcoin arzı 21 milyon adetle sınırlıdır. Şirketlerin hisse senedi ihraç edebildiği veya merkez bankalarının para basabildiği geleneksel sistemlerin aksine, Bitcoin'de bu limitin ötesine geçmek mümkün değil. Dolayısıyla bir yatırımcı satış yaptığında, elindeki pay bir başkasına geçiyor ve bu payı geri kazanmanın bir garantisi bulunmuyor. Uzun vadede Bitcoin değerinin artacağını öngören yatırımcılar için bu durum, vergi maliyetinden daha yüksek bir kayba yol açabiliyor.
 
-### Piyasa pozisyonunu koruma
+### Piyasa Pozisyonunu Koruma
 Üçüncü maliyet, yatırımcıların genellikle planlamadığı bir faktördür. Albright, birçok yatırımcının fiyatlar düştüğünde tekrar alım yapmayı planladığını ancak fiyat hareketleri sonrasında bu kararı uygulamanın zorlaştığını belirtiyor. Yatırımcılar, daha yüksek bir fiyattan geri alım yapmanın bir hata kabulü gibi hissettirmesi nedeniyle genellikle piyasanın dışında kalıyor veya daha az miktarda Bitcoin ile pozisyonlarını kapatmak zorunda kalıyor. Albright, bu üç unsurun toplamının, satışın gerçek maliyetini oluşturduğunu ifade ediyor.

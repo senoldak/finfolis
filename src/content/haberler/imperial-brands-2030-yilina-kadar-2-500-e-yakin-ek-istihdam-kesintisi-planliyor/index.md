@@ -1,5 +1,5 @@
 ---
-title: "Imperial Brands 2030 yılına kadar 2.500'e yakın ek istihdam kesintisi planlıyor"
+title: "Imperial Brands 2030 Yılına Kadar 2.500'e Yakın Ek İstihdam Kesintisi Planlıyor"
 description: "Tütün üreticisi Imperial Brands, maliyet tasarrufu programı kapsamında 2030 yılına kadar 2.500'e kadar ek işten çıkarma yapmayı öngörüyor. Şirket, geçtiğimiz mali yılda yaklaşık 2.100 pozisyonun kapatıldığını açıkladı."
 date: 2026-11-17T09:01:25.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "1 Haziran 2027"
   olay: "Birleşik Krallık'ta elektronik sigara ve nikotin ürünleri reklam yasağının başlaması."
-tablo: {"baslik":"Imperial Brands mali göstergeler (30 Eylül 2026 sonu)","sutunlar":["Gösterge","Değer","Değişim"],"satirlar":[["Toplam Gelir","31,7 milyar £","yüzde -1,5"],["Vergi Öncesi Kâr","2,7 milyar £","yüzde -12,1"],["Tütün Net Geliri","Belirtilmedi","yüzde +1,7"],["Yeni Nesil Ürün Geliri","Belirtilmedi","yüzde +11,4"]]}
+tablo: {"baslik":"Imperial Brands Mali Göstergeler (30 Eylül 2026 Sonu)","sutunlar":["Gösterge","Değer","Değişim"],"satirlar":[["Toplam Gelir","31,7 milyar £","yüzde -1,5"],["Vergi Öncesi Kâr","2,7 milyar £","yüzde -12,1"],["Tütün Net Geliri","Belirtilmedi","yüzde +1,7"],["Yeni Nesil Ürün Geliri","Belirtilmedi","yüzde +11,4"]]}
 why_matters: "Geleneksel tütün ürünlerine talebin azalmasıyla şirketlerin yapay zekâ ve teknoloji odaklı maliyet kesintilerine giderek yeni nesil ürünlere yönelmesi sektörün dönüşümünü gösteriyor."
 key_points:
   - "2030 yılına kadar 2.100 ile 2.500 arasında ek işten çıkarma planlanıyor."

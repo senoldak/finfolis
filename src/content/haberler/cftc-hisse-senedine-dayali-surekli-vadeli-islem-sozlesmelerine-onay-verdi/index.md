@@ -1,5 +1,5 @@
 ---
-title: "CFTC hisse senedine dayalı sürekli vadeli işlem sözleşmelerine onay verdi"
+title: "CFTC Hisse Senedine Dayalı Sürekli Vadeli İşlem Sözleşmelerine Onay Verdi"
 description: "ABD Emtia Vadeli İşlemler Komisyonu (CFTC), kripto para piyasalarında yaygın olan sürekli vadeli işlem sözleşmelerinin bireysel hisse senetleri için düzenlenmiş borsalarda işlem görmesine izin verdi. Karar, ABD'li yatırımcıların bu ürünlere denetimsiz yurt dışı platformlar yerine yerel piyasalarda erişmesini hedefliyor."
 date: 2026-11-03T20:24:55.000Z
 category: "kripto"

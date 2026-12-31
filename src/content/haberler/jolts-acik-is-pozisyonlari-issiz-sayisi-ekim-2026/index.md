@@ -6,7 +6,7 @@ cover: ./cover.png
 coverAlt: "JOLTS açık iş pozisyonları işsiz sayısının üzerinde: Ekim 2026"
 coverSitede: false
 uretim: yazi-isleri
-title: "JOLTS açık iş pozisyonları işsiz sayısının üzerinde: Ekim 2026"
+title: "JOLTS Açık İş Pozisyonları İşsiz Sayısının Üzerinde: Ekim 2026"
 description: "ABD'de Ekim 2026'da 7.739 bin açık iş pozisyonuna karşılık 7.068 bin işsiz vardı; her açık işe 0,91 işsiz düştü. Ekim 2009'da bu oran 6,38'di."
 category: ekonomi
 why_matters: "Açık iş sayısı tek başına iş bulmanın kolaylaştığını söylemez; aynı ayın işsiz sayısıyla birlikte okunduğunda ABD'de iş arayan her kişiye kaç boş kadro düştüğü görülür."
@@ -24,7 +24,7 @@ ABD Çalışma İstatistikleri Bürosu (BLS) açık iş pozisyonlarını JOLTS s
 ![Çizgi grafik: Her açık işe düşen işsiz sayısı serinin zirvesinden birin altına indi: Açık iş başına işsiz: 2001 yılında 2,08, 2002 yılında 2,39, 2003 yılında 2,64, 2004 yılında 2,04, 2005 yılında 1,78, 2006 yılında 1,47, 2007 yılında 1,56, 2008 yılında 2,98, 2009 yılında 6,38, 2010 yılında 4,49, 2011 yılında 3,76, 2012 yılında 3,21, 2013 yılında 2,64, 2014 yılında 1,79, 2015 yılında 1,37, 2016 yılında 1,40, 2017 yılında 1,05, 2018 yılında 0,85, 2019 yılında 0,81, 2020 yılında 1,63, 2021 yılında 0,65, 2022 yılında 0,57, 2023 yılında 0,75, 2024 yılında 0,94, 2026 yılında 0,91.](./graf-1.svg)
 *Ekim ayları, işsiz sayısının açık iş pozisyonu sayısına oranı. Kaynak: U.S. Bureau of Labor Statistics (via FRED, Federal Reserve Bank of St. Louis).*
 
-## 2001–2013: her açık işe birden fazla işsiz düşüyordu
+## 2001–2013: Her Açık İşe Birden Fazla İşsiz Düşüyordu
 
 Serideki ilk ekim ayı olan Ekim 2001'de 7.694 bin işsize karşılık 3.707 bin açık iş vardı ve her açık işe 2,08 işsiz düşüyordu. Oran Ekim 2006'da 1,47, Ekim 2007'de 1,56'ydı ve bu yıllarda da işsiz sayısı açık işin üzerinde kaldı.
 
@@ -32,7 +32,7 @@ Ekim 2008'de 2,98 olan oran bir yıl sonra daha yüksekti: Ekim 2009'da 15.352 b
 
 Sonraki ekimlerde oran 2010'da 4,49, 2011'de 3,76, 2012'de 3,21 ve 2013'te 2,64 olarak ölçüldü. Ekim 2013'te bile 11.136 bin işsize karşılık 4.222 bin açık iş vardı.
 
-## 2018–2024 ekimlerinde oran, 2020'yi saymazsak birin altında
+## 2018–2024 Ekimlerinde Oran, 2020'yi Saymazsak Birin Altında
 
 Oran Ekim 2014'te 1,79, Ekim 2015'te 1,37 ve Ekim 2017'de 1,05'ti; Ekim 2018'de ise tablo tersine döndü. O ay 7.304 bin açık iş ve 6.211 bin işsizle her açık işe 0,85 işsiz düşüyordu, Ekim 2019'da da oran 0,81'di.
 
@@ -56,11 +56,11 @@ Oran Ekim 2014'te 1,79, Ekim 2015'te 1,37 ve Ekim 2017'de 1,05'ti; Ekim 2018'de 
 
 *Mevsimsellikten arındırılmış aylık değerler, bin kişi ve bin pozisyon. Kaynak: BLS, FRED üzerinden.*
 
-## Ekim 2026'da açık iş bir yıl öncesinden %7,9 fazla
+## Ekim 2026'da Açık İş Bir Yıl Öncesinden %7,9 Fazla
 
 Son ayın 7.739 bin açık işi Ekim 2025'teki 7.170 binden 569 bin, yani %7,9 fazla. İşsiz sayısında karşılaştırılan dönem farklı: aynı ayda 7.068 bin olan işsiz sayısı Ekim 2024'e göre 117 bin yüksek.
 
-## İstifa oranı Ekim 2026'da %2,1, Ekim 2009'un 0,8 puan üzerinde
+## İstifa Oranı Ekim 2026'da %2,1, Ekim 2009'un 0,8 Puan Üzerinde
 
 JOLTS'ta yayımlanan istifa oranı Ekim 2026'da %2,1 oldu; bir ay önce, Eylül 2026'da %2,2'ydi. Daha geriye gidince aynı oranın Ekim 2019'da %2,3, Kasım 2021'de %3 olduğu görülüyor.
 
@@ -69,7 +69,7 @@ Ekim aylarına tek tek bakınca istifa oranı Ekim 2022'de %2,6, Ekim 2024'te %2
 ![Boncuk grafik: İstifa oranı grafikteki en düşük ekimin üzerinde, en yüksek ekimin altında: İstifa oranı: 2009 yılında %1,3, 2019 yılında %2,3, 2021 yılında %2,8, 2022 yılında %2,6, 2024 yılında %2,0, 2026 yılında %2,1; fark: 0,8 puan artış.](./graf-3.svg)
 *Ekim ayları, mevsimsellikten arındırılmış istifa oranı. Kaynak: U.S. Bureau of Labor Statistics (via FRED, Federal Reserve Bank of St. Louis).*
 
-## Bu ne demek?
+## Bu Ne Demek?
 
 Açık iş sayısı tek başına düzeyi verir; aynı ayın işsiz sayısıyla birlikte okununca iş arayanlar için neye karşılık geldiği anlaşılır. Açık iş başına işsiz sayısı da bu iki toplamın birbirine bölünmesiyle bulunuyor: işsiz sayısı, açık iş pozisyonu sayısına bölünüyor. Oran birin altındaysa ülkede işsizden fazla boş kadro var demek; Ekim 2026'daki 0,91 bu durumu anlatıyor. Kaynak, oranın yıllar içindeki değişiminin nedenini açıklamıyor.
 

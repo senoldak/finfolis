@@ -1,5 +1,5 @@
 ---
-title: "Londra Borsası'nda şirket çıkışları piyasa geleceğini tehdit ediyor"
+title: "Londra Borsası'nda Şirket Çıkışları Piyasa Geleceğini Tehdit Ediyor"
 description: "İngiltere'de şirketlerin borsadan çekilme eğilimi devam ederken analistler piyasanın anlamlı bir yapı olmaktan çıkabileceği uyarısında bulunuyor. Bu yıl en az 1 milyar dolar değerindeki şirket devralma işlemlerinde yüzde 58 artış kaydedildi."
 date: 2026-12-22T06:00:58.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "83,5 milyar dolar"
   - etiket: "Yatırım tutarı"
     deger: "32 milyar sterlin"
-tablo: {"baslik":"Öne çıkan şirket devralma işlemleri","sutunlar":["Şirket","Değer (Sterlin)"],"satirlar":[["Segro","14 milyar"],["Schroders","9,9 milyar"],["Melrose Industries","8,8 milyar"],["Beazley","8 milyar"],["easyJet","5,7 milyar"]]}
+tablo: {"baslik":"Öne Çıkan Şirket Devralma İşlemleri","sutunlar":["Şirket","Değer (Sterlin)"],"satirlar":[["Segro","14 milyar"],["Schroders","9,9 milyar"],["Melrose Industries","8,8 milyar"],["Beazley","8 milyar"],["easyJet","5,7 milyar"]]}
 why_matters: "Şirketlerin borsadan çekilmesi, Londra'nın küresel finans merkezi olma konumunu zayıflatma riski taşıyor ve yerel sermaye piyasasının derinliğini azaltıyor."
 key_points:
   - "1 milyar dolar ve üzeri şirket devralma işlemleri yüzde 58 arttı"

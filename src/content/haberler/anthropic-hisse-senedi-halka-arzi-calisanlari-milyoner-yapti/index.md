@@ -1,5 +1,5 @@
 ---
-title: "Anthropic hisse senedi halka arzı çalışanları milyoner yaptı"
+title: "Anthropic Hisse Senedi Halka Arzı Çalışanları Milyoner Yaptı"
 description: "Claude modellerinin geliştiricisi Anthropic'in Nasdaq borsasındaki ilk işlem günü çalışanlarını zenginleştirirken, yapay zekâ güvenliği tartışmalarını da beraberinde getirdi. Şirket hisseleri halka arz fiyatının yüzde 17 üzerinde kapandı."
 date: 2026-11-27T10:07:59.000Z
 category: "borsa"

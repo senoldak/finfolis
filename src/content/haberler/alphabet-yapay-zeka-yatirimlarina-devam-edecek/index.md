@@ -1,5 +1,5 @@
 ---
-title: "Alphabet yapay zeka yatırımlarına devam edecek"
+title: "Alphabet Yapay Zeka Yatırımlarına Devam Edecek"
 description: "Alphabet Başkanı ve Yatırım Sorumlusu Ruth Porat, şirketin yapay zeka harcamalarının artacağını belirtti. Jefferies ise yapay zeka yatırımlarının sermaye yıkımına yol açabileceği uyarısında bulundu."
 date: 2026-10-17T12:00:00.000Z
 category: "ekonomi"

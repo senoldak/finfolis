@@ -1,5 +1,5 @@
 ---
-title: "Oracle hisseleri ikinci çeyrek kârının beklentileri aşmasıyla yüzde 11 yükseldi"
+title: "Oracle Hisseleri İkinci Çeyrek Kârının Beklentileri Aşmasıyla Yüzde 11 Yükseldi"
 description: "Şirketin bulut bilişim gelirleri yüzde 80 artışla 14,3 milyar dolara ulaştı. Oracle, 15 Aralık 2026 tarihinde açıkladığı mali ikinci çeyrek sonuçlarıyla piyasa beklentilerini geride bıraktı."
 date: 2026-12-15T16:37:51.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "2,04 dolar"
   - etiket: "Yıllık hisse değişimi"
     deger: "yüzde 44 düşüş"
-tablo: {"baslik":"Mali ikinci çeyrek sonuçları","sutunlar":["Kalem","Gerçekleşen","Beklenti"],"satirlar":[["Gelir","22,1 milyar dolar","21,3 milyar dolar"],["Hisse başına kâr","2,04 dolar","1,89 dolar"],["Bulut altyapı geliri","10 milyar dolar","9,06 milyar dolar"],["Sermaye harcaması","30,8 milyar dolar","20,2 milyar dolar"]]}
+tablo: {"baslik":"Mali İkinci Çeyrek Sonuçları","sutunlar":["Kalem","Gerçekleşen","Beklenti"],"satirlar":[["Gelir","22,1 milyar dolar","21,3 milyar dolar"],["Hisse başına kâr","2,04 dolar","1,89 dolar"],["Bulut altyapı geliri","10 milyar dolar","9,06 milyar dolar"],["Sermaye harcaması","30,8 milyar dolar","20,2 milyar dolar"]]}
 why_matters: "Oracle'ın bulut bilişim ve yapay zekâ altyapısına yaptığı yüksek harcamalar ve bu alandaki gelir artışı, şirketin teknoloji sektöründeki rekabetçi konumunu ve gelecekteki büyüme potansiyelini doğrudan etkiliyor."
 cover: kapak.png
 coverAlt: "Hisse artışı %11"

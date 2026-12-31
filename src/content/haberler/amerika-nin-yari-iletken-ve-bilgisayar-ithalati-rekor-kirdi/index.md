@@ -1,5 +1,5 @@
 ---
-title: "Amerika'nın yarı iletken ve bilgisayar ithalatı rekor kırdı"
+title: "Amerika'nın Yarı İletken ve Bilgisayar İthalatı Rekor Kırdı"
 description: "Amerika Birleşik Devletleri'nin yarı iletken ve bilgisayar ekipmanı ithalatı Ağustos 2026 döneminde 74,8 milyar dolara ulaştı. Bu artış, yapay zeka veri merkezi yatırımlarının dış ticaret verilerine yansıdığını gösteriyor."
 date: 2026-10-28T10:49:01.000Z
 category: "ekonomi"

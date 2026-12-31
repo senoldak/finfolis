@@ -1,5 +1,5 @@
 ---
-title: "Lam Research gelirlerinde rekor kırdı"
+title: "Lam Research Gelirlerinde Rekor Kırdı"
 description: "Yarı iletken ekipman üreticisi Lam Research, yapay zeka talebinin etkisiyle Eylül 2026 çeyreğinde rekor gelir elde etti. Ancak şirket hisseleri, tedarik kısıtlamaları ve zayıf Çin görünümü nedeniyle düştü."
 date: 2026-10-22T06:30:44.000Z
 category: "piyasalar"

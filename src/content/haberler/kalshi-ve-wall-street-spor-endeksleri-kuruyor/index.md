@@ -1,5 +1,5 @@
 ---
-title: "Kalshi ve Wall Street spor endeksleri kuruyor"
+title: "Kalshi ve Wall Street Spor Endeksleri Kuruyor"
 description: "S&P Dow Jones Indices ve Kalshi tüm NBA takımlarının performansına bağlı endeksler duyurdu. Gelişme ortaklığın ilk ürünü olarak 8 Aralık 2026 tarihinde açıklandı."
 date: 2026-12-08T14:40:10.000Z
 category: "piyasalar"

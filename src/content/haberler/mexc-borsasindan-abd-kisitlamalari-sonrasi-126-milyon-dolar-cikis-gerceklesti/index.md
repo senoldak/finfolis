@@ -1,5 +1,5 @@
 ---
-title: "MEXC borsasından ABD kısıtlamaları sonrası 126 milyon dolar çıkış gerçekleşti"
+title: "MEXC Borsasından ABD Kısıtlamaları Sonrası 126 Milyon Dolar Çıkış Gerçekleşti"
 description: "ABD Finansal Suçları Uygulama Ağı (FinCEN), MEXC borsasını 16,7 milyar dolarlık şüpheli işlem gerekçesiyle ABD finans sisteminden ayırma kararı aldı. Kararın ardından borsa 24 saatlik sürede 126 milyon dolar net sermaye çıkışı yaşadı."
 date: 2026-11-07T15:10:42.000Z
 category: "kripto"

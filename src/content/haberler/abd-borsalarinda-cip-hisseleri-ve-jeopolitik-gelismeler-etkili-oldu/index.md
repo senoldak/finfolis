@@ -1,5 +1,5 @@
 ---
-title: "ABD borsalarında çip hisseleri ve jeopolitik gelişmeler etkili oldu"
+title: "ABD Borsalarında Çip Hisseleri ve Jeopolitik Gelişmeler Etkili Oldu"
 description: "ABD borsalarında teknoloji hisseleri, Çin'e yönelik çip kısıtlamaları ve Küba'daki askeri hareketlilikle haftaya düşüşle başladı. Yatırımcılar, yıl sonu öncesinde artan jeopolitik gerilimleri ve piyasa verilerini takip ediyor."
 date: 2026-12-28T12:39:28.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "3 Ocak 2027"
   olay: "Yeni Kongre toplanacak"
-tablo: {"baslik":"Bazı teknoloji hisselerindeki günlük değişimler","sutunlar":["Şirket","Değişim (Yüzde)"],"satirlar":[["Nvidia","-3"],["Broadcom","-3,2"],["AMD","-1,5"],["CoreWeave","-5,2"],["Anthropic","-2,2"]]}
-grafik: {"baslik":"Bazı teknoloji hisselerinde vadeli işlem kayıpları","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Micron Technology","metin":"3,4","deger":3.4},{"etiket":"Broadcom","metin":"3,2","deger":3.2},{"etiket":"Nvidia","metin":"2,7","deger":2.7},{"etiket":"Anthropic","metin":"2,2","deger":2.2}]}
+tablo: {"baslik":"Bazı Teknoloji Hisselerindeki Günlük Değişimler","sutunlar":["Şirket","Değişim (Yüzde)"],"satirlar":[["Nvidia","-3"],["Broadcom","-3,2"],["AMD","-1,5"],["CoreWeave","-5,2"],["Anthropic","-2,2"]]}
+grafik: {"baslik":"Bazı Teknoloji Hisselerinde Vadeli İşlem Kayıpları","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Micron Technology","metin":"3,4","deger":3.4},{"etiket":"Broadcom","metin":"3,2","deger":3.2},{"etiket":"Nvidia","metin":"2,7","deger":2.7},{"etiket":"Anthropic","metin":"2,2","deger":2.2}]}
 why_matters: "ABD'nin Çin'e yönelik çip kısıtlamaları ve Küba'daki jeopolitik gelişmeler, teknoloji hisselerini baskılayarak yıl sonu piyasa beklentilerini etkiliyor."
 key_points:
   - "Nvidia, Intel, Micron ve Broadcom gibi çip üreticilerinin hisseleri yüzde 4'e varan düşüşler yaşadı."

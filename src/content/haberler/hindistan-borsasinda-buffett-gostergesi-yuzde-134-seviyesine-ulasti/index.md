@@ -1,5 +1,5 @@
 ---
-title: "Hindistan borsasında Buffett göstergesi yüzde 134 seviyesine ulaştı"
+title: "Hindistan Borsasında Buffett Göstergesi Yüzde 134 Seviyesine Ulaştı"
 description: "Hindistan'da borsa değerlemelerini ölçen Buffett göstergesi, mevcut mali yılda yüzde 134 seviyesine yükseldi. Bu oran, ülkenin yüzde 84 olan tarihsel medyanının üzerinde seyrediyor."
 date: 2026-12-03T00:30:23.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 246"
   - etiket: "Yabancı yatırım girişi"
     deger: "16,7 milyar dolar"
-grafik: {"baslik":"Ülkelere göre Buffett göstergesi","simge":"sepet","birimEtiket":"yüzde","birim":20,"satirlar":[{"etiket":"Hindistan","metin":"134","deger":134},{"etiket":"Japonya","metin":"190","deger":190},{"etiket":"ABD","metin":"246","deger":246}]}
+grafik: {"baslik":"Ülkelere Göre Buffett Göstergesi","simge":"sepet","birimEtiket":"yüzde","birim":20,"satirlar":[{"etiket":"Hindistan","metin":"134","deger":134},{"etiket":"Japonya","metin":"190","deger":190},{"etiket":"ABD","metin":"246","deger":246}]}
 why_matters: "Yüksek oran, hisse senedi piyasasının ekonomiyle uyumlu hareket edip etmediğini gösterir; ancak diğer büyük piyasalardaki daha yüksek değerlemeler, Hindistan'a yönelik endişeleri sınırlayan bir faktör olarak görülmektedir."
 key_points:
   - "Hindistan'ın Buffett göstergesi yüzde 134 seviyesine çıktı"

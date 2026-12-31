@@ -1,5 +1,5 @@
 ---
-title: "Türkiye dünya bankası kaynaklarında ilk sırada"
+title: "Türkiye Dünya Bankası Kaynaklarında İlk Sırada"
 description: "Dünya Bankası Grubu, haziranda sona eren mali yılda Türkiye'ye 5,6 milyar dolar finansman sağladı. Bu yatırımlarla Türkiye, kurumun kaynaklarından en çok yararlanan ülke konumuna geldi."
 date: 2026-11-04T06:38:00.000Z
 category: "ekonomi"

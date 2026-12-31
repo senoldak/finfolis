@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları ABD faiz artışı beklentileriyle yatay seyrediyor"
+title: "Altın Fiyatları ABD Faiz Artışı Beklentileriyle Yatay Seyrediyor"
 description: "ABD Merkez Bankası'nın faiz artırımlarına devam edeceği beklentisi, altın fiyatlarını baskı altında tutuyor. 15 Aralık 2026 itibarıyla ons altın 3.664,74 dolar seviyesinde yatay bir seyir izliyor."
 date: 2026-12-15T02:00:09.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "Avrupa Merkez Bankası'nın toplantısı gerçekleştirilecek."
-tablo: {"baslik":"Değerli metallerde son durum","sutunlar":["Metal","Fiyat (Dolar)"],"satirlar":[["Spot Gümüş","41,90"],["Platin","1.281,80"],["Paladyum","878,85"]]}
+tablo: {"baslik":"Değerli Metallerde Son Durum","sutunlar":["Metal","Fiyat (Dolar)"],"satirlar":[["Spot Gümüş","41,90"],["Platin","1.281,80"],["Paladyum","878,85"]]}
 why_matters: "Altın, faiz getirisi sunmayan bir varlık olduğu için faiz oranlarındaki değişimlere karşı hassasiyet gösteriyor."
 key_points:
   - "Spot altın ons başına 3.664,74 dolar seviyesinde yatay seyrediyor."

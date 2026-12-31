@@ -1,5 +1,5 @@
 ---
-title: "Doğal gaz fiyatlarının 2027 yılında düşüşe geçmesi bekleniyor"
+title: "Doğal Gaz Fiyatlarının 2027 Yılında Düşüşe Geçmesi Bekleniyor"
 description: "Avrupa'da doğal gaz fiyatlarının 2027 yılında ortalama 48 euro/MWh seviyesine gerileyeceği öngörülüyor. Fiyatlardaki düşüş beklentisinde, devreye girecek yeni sıvılaştırılmış doğal gaz (LNG) kapasiteleri etkili oluyor."
 date: 2026-12-21T11:00:27.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Rusya'dan uzun vadeli sözleşmelerle LNG ithalatına yönelik yasak yürürlüğe girecek"
-tablo: {"baslik":"Doğal gaz piyasası verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["2027 Tahmini TTF Fiyatı","48 euro/MWh"],["Ekim 2026 AB Depo Doluluğu","yüzde 75"],["2027 ABD Gaz Arzı Tahmini","117,6 bcf/d"]]}
+tablo: {"baslik":"Doğal Gaz Piyasası Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["2027 Tahmini TTF Fiyatı","48 euro/MWh"],["Ekim 2026 AB Depo Doluluğu","yüzde 75"],["2027 ABD Gaz Arzı Tahmini","117,6 bcf/d"]]}
 why_matters: "Avrupa'da doğal gaz fiyatlarının seyri, kış depolama seviyeleri ve Basra Körfezi'ndeki LNG tedarik koşullarına bağlı olarak şekilleniyor."
 key_points:
   - "2027 yılında TTF fiyatlarının ortalama 48 euro/MWh olması bekleniyor"

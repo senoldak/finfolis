@@ -1,5 +1,5 @@
 ---
-title: "Çinli tersanelerin kapasite artırımı Güney Koreli üreticileri zorluyor"
+title: "Çinli Tersanelerin Kapasite Artırımı Güney Koreli Üreticileri Zorluyor"
 description: "Çin'in tersane kapasitesini artırması, küresel siparişlerin yüzde 78'ini elinde bulunduran sektörde rekabeti yoğunlaştırıyor ve Güney Koreli gemi üreticilerinin pazar payını koruma çabalarını zorlaştırıyor."
 date: 2026-12-28T11:00:51.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "240 milyon dolar"
   - etiket: "Kapasite payı"
     deger: "yüzde 57"
-tablo: {"baslik":"LNG taşıyıcı sözleşme fiyatları","sutunlar":["Dönem","Fiyat (Milyon Dolar)"],"satirlar":[["Geçen Yıl Sonu","251"],["Bu Yıl","240"]]}
+tablo: {"baslik":"LNG Taşıyıcı Sözleşme Fiyatları","sutunlar":["Dönem","Fiyat (Milyon Dolar)"],"satirlar":[["Geçen Yıl Sonu","251"],["Bu Yıl","240"]]}
 why_matters: "Çin'in gemi inşa kapasitesindeki hızlı artış, küresel piyasada arz fazlası endişelerini tetiklerken, Güney Koreli üreticilerin yüksek katma değerli gemi siparişlerindeki fiyat rekabet gücünü zayıflatıyor."
 key_points:
   - "Çin'in yıllık gemi inşa kapasitesi, Aralık 2020'den Eylül 2026'ya kadar iki katına çıkarak 32 milyon CGT'ye ulaştı."

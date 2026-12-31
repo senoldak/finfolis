@@ -1,5 +1,5 @@
 ---
-title: "Norse Atlantic ana operasyon birimi için iflas başvurusunda bulunacağını açıkladı"
+title: "Norse Atlantic Ana Operasyon Birimi İçin İflas Başvurusunda Bulunacağını Açıkladı"
 description: "Düşük maliyetli havayolu şirketi Norse Atlantic, kısa vadeli finansman sağlayamaması nedeniyle ana Norveç operasyon birimi için iflas başvurusunda bulunacağını duyurdu. Şirket tüm uçuşlarını durdurdu ve bilet satışlarını askıya aldı."
 date: 2026-11-27T14:20:00.000Z
 category: "ekonomi"

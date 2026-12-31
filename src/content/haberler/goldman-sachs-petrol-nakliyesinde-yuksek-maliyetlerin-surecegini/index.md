@@ -1,5 +1,5 @@
 ---
-title: "Goldman Sachs petrol nakliyesinde yüksek maliyetlerin süreceğini öngörüyor"
+title: "Goldman Sachs Petrol Nakliyesinde Yüksek Maliyetlerin Süreceğini Öngörüyor"
 description: "Orta Doğu'daki çatışmalar nedeniyle petrol tankerlerinin arzı kısıtlanırken, nakliye maliyetlerinin savaş sona erene kadar yüksek kalması bekleniyor. Goldman Sachs, Kasım ayında Orta Doğu'daki petrol ihracat oranlarının savaş öncesi seviyelerin yüzde 80'ine gerilediğini belirtti."
 date: 2026-12-18T08:30:00.000Z
 category: "piyasalar"

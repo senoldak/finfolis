@@ -1,5 +1,5 @@
 ---
-title: "Intel, 18A çipleri için ilk dış müşterisiyle anlaştı"
+title: "Intel, 18A Çipleri İçin İlk Dış Müşterisiyle Anlaştı"
 description: "Intel, gelişmiş 18A çip teknolojisi için ilk dış müşterisiyle sözleşme imzaladı. Şirket, çip üreticisi TSMC ile rekabet etmeyi hedeflediği 5 yıllık dönüşüm sürecinde ilk dökümhane müşterisini kazandı."
 date: 2026-11-19T01:05:25.000Z
 category: "piyasalar"

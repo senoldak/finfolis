@@ -15,7 +15,7 @@ test('slugla Türkçe harfleri çevirir', () => {
 
 test('yaziYaz frontmatter YAML olarak geri okunur', async () => {
   const rot = await mkdtemp(path.join(os.tmpdir(), 'haber-'));
-  const baslik = 'Fed: "faiz" kararı sonrası piyasalar';
+  const baslik = 'Fed: "Faiz" Kararı Sonrası Piyasalar';
   const alt = 'Grafik: "dolar" ve altın';
   const slug = await yaziYaz(rot, {
     baslik,
@@ -251,14 +251,14 @@ test('yaziYaz bozuk why_matters ve key_points alanını yazmaz', async () => {
   assert.deepEqual(fm.key_points, ['Sağlam madde']);
 });
 
-test('yaziYaz tablo ve grafik başlığını cümle düzenine indirir, özel adı korur', async () => {
+test('yaziYaz tablo ve grafik başlığında her kelimeyi büyütür', async () => {
   const rot = await mkdtemp(path.join(os.tmpdir(), 'haber-'));
   const slug = await yaziYaz(rot, { baslik: 'Kart sınaması', spot: 'Özet.', govde: 'Venezuela üretimi arttı. Üretim verisi açıklandı.', kategori: 'piyasalar', tarih: new Date('2026-11-26T08:00:00Z'), tur: 'haber', kaynaklar: [],
     tablo: { baslik: 'ABD Ekim Ayı Bütçe Verileri (Milyar Dolar)', sutunlar: ['a', 'b'], satirlar: [['x', '1']] },
     grafik: { baslik: 'Venezuela Günlük Ham Petrol Üretimi', satirlar: [{ etiket: 'Ekim', metin: '1', deger: 1 }] } });
   const fm = parse((await readFile(path.join(rot, 'src/content/haberler', slug, 'index.md'), 'utf8')).split('---')[1]);
-  assert.equal(fm.tablo.baslik, 'ABD ekim ayı bütçe verileri (milyar dolar)'); // TDK: belirli tarih değilse ay küçük
-  assert.equal(fm.grafik.baslik, 'Venezuela günlük ham petrol üretimi');
+  assert.equal(fm.tablo.baslik, 'ABD Ekim Ayı Bütçe Verileri (Milyar Dolar)'); // TDK: belirli tarih değilse ay küçük
+  assert.equal(fm.grafik.baslik, 'Venezuela Günlük Ham Petrol Üretimi');
   assert.deepEqual(fm.tablo.satirlar, [['x', '1']]);
 });
 

@@ -1,5 +1,5 @@
 ---
-title: "Sebi EKI Energy ve yöneticilerine menkul kıymetler piyasasından men cezası verdi"
+title: "Sebi EKI Energy ve Yöneticilerine Menkul Kıymetler Piyasasından Men Cezası Verdi"
 description: "Hindistan Menkul Kıymetler ve Borsa Kurulu, finansal raporlarda yanıltma yapıldığı gerekçesiyle EKI Energy Services ve yöneticilerine piyasa yasağı ve para cezaları getirdi. Şirket ve ilgili isimlere toplam 8,8 milyon rupi ceza kesildi."
 date: 2026-11-01T03:53:11.000Z
 category: "piyasalar"

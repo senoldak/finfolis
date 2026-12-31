@@ -1,5 +1,5 @@
 ---
-title: "Bank of America anketinde yapay zekâ ve kredi riskleri öne çıktı"
+title: "Bank of America Anketinde Yapay Zekâ ve Kredi Riskleri Öne Çıktı"
 description: "Bank of America'nın Aralık ayı küresel fon yöneticileri anketine göre, yatırımcıların yüzde 56'sı yapay zekâ alanındaki büyük şirketlerin sermaye harcamalarını kısmasını bekliyor. Ankette yapay zekâ balonu ve kredi riskleri, piyasalar için en büyük tehditler arasında gösterildi."
 date: 2026-12-17T02:29:30.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "12 ay"
   olay: "Yatırımcıların ekonomik büyüme beklentisi dönemi"
-tablo: {"baslik":"Piyasalardaki temel risk algıları","sutunlar":["Risk Türü","Yatırımcı Oranı"],"satirlar":[["Yapay zeka balonu","yüzde 35"],["Yapay zeka kredi riski","yüzde 34"]]}
+tablo: {"baslik":"Piyasalardaki Temel Risk Algıları","sutunlar":["Risk Türü","Yatırımcı Oranı"],"satirlar":[["Yapay zeka balonu","yüzde 35"],["Yapay zeka kredi riski","yüzde 34"]]}
 why_matters: "Bank of America'nın anket sonuçları, küresel fon yöneticilerinin piyasa risklerine ve ekonomik görünüme dair beklentilerini yansıtarak yatırım stratejileri hakkında fikir veriyor."
 key_points:
   - "Yatırımcıların yüzde 56'sı yapay zekâ şirketlerinin sermaye harcamalarını kısmasını bekliyor."

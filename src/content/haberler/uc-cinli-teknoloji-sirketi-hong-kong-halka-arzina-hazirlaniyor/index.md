@@ -1,5 +1,5 @@
 ---
-title: "Üç Çinli teknoloji şirketi Hong Kong halka arzına hazırlanıyor"
+title: "Üç Çinli Teknoloji Şirketi Hong Kong Halka Arzına Hazırlanıyor"
 description: "PRM Technology, Hefei Youibot Robotics ve XTX Technology 21 Aralık 2026 tarihinde halka arz süreçlerini başlattı."
 date: 2026-12-21T02:14:19.000Z
 category: "ekonomi"

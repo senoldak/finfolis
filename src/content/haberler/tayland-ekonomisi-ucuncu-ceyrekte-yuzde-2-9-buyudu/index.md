@@ -1,5 +1,5 @@
 ---
-title: "Tayland ekonomisi üçüncü çeyrekte yüzde 2,9 büyüdü"
+title: "Tayland Ekonomisi Üçüncü Çeyrekte Yüzde 2,9 Büyüdü"
 description: "Tayland ekonomisi, yapay zekâ yatırımları ve ihracattaki artışla yılın üçüncü çeyreğinde yüzde 2,9 büyüme kaydetti. Ülke bu sonuçla Güneydoğu Asya'nın en yavaş büyüyen büyük ekonomisi olma durumundan çıktı."
 date: 2026-11-16T03:48:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Aralık 2026"
   olay: "Güven oylaması"
-tablo: {"baslik":"Güneydoğu Asya ülkeleri üçüncü çeyrek büyüme oranları","sutunlar":["Ülke","Büyüme (yüzde)"],"satirlar":[["Vietnam","10"],["Endonezya","5"],["Singapur","5"],["Malezya","5"],["Tayland","2,9"],["Filipinler","2,1"]]}
+tablo: {"baslik":"Güneydoğu Asya Ülkeleri Üçüncü Çeyrek Büyüme Oranları","sutunlar":["Ülke","Büyüme (yüzde)"],"satirlar":[["Vietnam","10"],["Endonezya","5"],["Singapur","5"],["Malezya","5"],["Tayland","2,9"],["Filipinler","2,1"]]}
 why_matters: "Tayland'ın büyüme verileri, küresel yapay zekâ yatırım döngüsünün gelişmekte olan piyasaların ihracat ve yatırım performansına etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Tayland ekonomisi üçüncü çeyrekte yüzde 2,9 büyüdü."

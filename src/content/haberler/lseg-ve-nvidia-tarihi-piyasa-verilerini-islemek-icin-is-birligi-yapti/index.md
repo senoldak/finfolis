@@ -1,5 +1,5 @@
 ---
-title: "LSEG ve Nvidia tarihi piyasa verilerini işlemek için iş birliği yaptı"
+title: "LSEG ve Nvidia Tarihi Piyasa Verilerini İşlemek İçin İş Birliği Yaptı"
 description: "Londra Menkul Kıymetler Borsası Grubu, finansal kurumların büyük hacimli tarihi piyasa verilerini daha hızlı analiz etmesi için Nvidia ile ortaklık kurdu. Şirketin Tick History veritabanında 110 trilyon satır veri bulunduğu açıklandı."
 date: 2026-10-14T06:23:24.000Z
 category: "ekonomi"

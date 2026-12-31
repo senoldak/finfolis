@@ -1,5 +1,5 @@
 ---
-title: "Piyasalar rekor opsiyon vadesi yaklaşırken 1929 ile benzerlik gösteriyor"
+title: "Piyasalar Rekor Opsiyon Vadesi Yaklaşırken 1929 ile Benzerlik Gösteriyor"
 description: "S&P 500 endeksi, 18 Aralık 2026 itibarıyla yıl genelinde yeni zirveler test ederken 1929 yılına benzer bir görünüm sergiliyor. Piyasalar, yaklaşık 10 trilyon dolar değerindeki rekor opsiyon vadesine hazırlanıyor."
 date: 2026-12-18T15:15:23.000Z
 category: "piyasalar"

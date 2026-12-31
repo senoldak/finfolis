@@ -1,5 +1,5 @@
 ---
-title: "Kingdom Holding 2 milyar dolarlık küresel hisse satışı yaptı"
+title: "Kingdom Holding 2 Milyar Dolarlık Küresel Hisse Satışı Yaptı"
 description: "Prens El-Velid bin Talal'ın kontrolündeki Kingdom Holding, portföyünü yeniden düzenlemek amacıyla 10'dan fazla küresel şirketteki paylarını elden çıkardı. Satış işlemleri 18 Kasım ile 28 Aralık 2026 tarihleri arasında tamamlandı."
 date: 2026-12-29T09:25:08.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 17"
   - etiket: "Kümülatif kazanç"
     deger: "186,2 milyon riyal"
-tablo: {"baslik":"Riyad Bank satın alma planı detayları","sutunlar":["Gösterge","Değer"],"satirlar":[["Hedeflenen hisse oranı","yüzde 17"],["İşlem bedeli","14,28 milyar riyal"],["Hisse başına fiyat","21 riyal"]]}
+tablo: {"baslik":"Riyad Bank Satın Alma Planı Detayları","sutunlar":["Gösterge","Değer"],"satirlar":[["Hedeflenen hisse oranı","yüzde 17"],["İşlem bedeli","14,28 milyar riyal"],["Hisse başına fiyat","21 riyal"]]}
 why_matters: "Şirketin küresel portföyündeki bu satış, mevcut yatırımların nakde dönüştürülerek yeni fırsatlara yönlendirilmesi veya borç azaltımı süreçlerini yansıtması açısından önem taşıyor."
 key_points:
   - "Kingdom Holding, 10'dan fazla şirketteki hisselerini 2,07 milyar dolara sattı."

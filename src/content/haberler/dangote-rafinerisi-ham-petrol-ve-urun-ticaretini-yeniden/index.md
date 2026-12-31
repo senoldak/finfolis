@@ -1,5 +1,5 @@
 ---
-title: "Dangote rafinerisi ham petrol ve ürün ticaretini yeniden şekillendiriyor"
+title: "Dangote Rafinerisi Ham Petrol ve Ürün Ticaretini Yeniden Şekillendiriyor"
 description: "Nijerya'daki Dangote rafinerisi, ham petrol alımında yerel kaynaklara yönelerek küresel ticaret dengelerini değiştiriyor. Tesis, Ekim ve Kasım aylarında günlük ortalama 710 bin varil ham petrol işledi."
 date: 2026-12-16T11:00:41.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "Yüzde 82"
   - etiket: "Avrupa jet yakıtı payı"
     deger: "Yüzde 17"
-tablo: {"baslik":"Dangote rafinerisinin yerel ham petrol kullanım oranı","sutunlar":["Yıl","Yerel Ham Petrol Payı"],"satirlar":[["2025","Yüzde 65"],["2026","Yüzde 82"]]}
+tablo: {"baslik":"Dangote Rafinerisinin Yerel Ham Petrol Kullanım Oranı","sutunlar":["Yıl","Yerel Ham Petrol Payı"],"satirlar":[["2025","Yüzde 65"],["2026","Yüzde 82"]]}
 why_matters: "Dangote rafinerisinin üretim kapasitesi ve hammadde tercihlerindeki değişim, küresel enerji ticaret yollarını ve bölgesel arz dengelerini doğrudan etkiliyor."
 key_points:
   - "Ham petrol alımı günlük 710 bin varile ulaştı"

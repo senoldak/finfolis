@@ -1,5 +1,5 @@
 ---
-title: "Asya kömür fiyatları son 3 yılın en yüksek seviyesine çıktı"
+title: "Asya Kömür Fiyatları Son 3 Yılın En Yüksek Seviyesine Çıktı"
 description: "Çin'deki soğuk hava dalgasının talebi artırmasıyla bölgesel gösterge olan Newcastle kömür vadeli işlemleri ton başına 160 doları aştı."
 date: 2026-12-16T11:30:00.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "26 Aralık 2026"
   olay: "Çin'deki on günlük soğuk hava dalgasının sona ermesi ve enerji talebinin seyri."
-tablo: {"baslik":"Kömür piyasası temel göstergeleri","sutunlar":["Gösterge","Değer","Dönem"],"satirlar":[["Newcastle Vadeli Fiyat","160,65 $","15 Aralık 2026"],["Çin Üretim Değişimi","yüzde -7,7","Kasım 2026"],["Bölgesel Fiyat Artışı","yüzde 50","2026 Yıl Başı"]]}
+tablo: {"baslik":"Kömür Piyasası Temel Göstergeleri","sutunlar":["Gösterge","Değer","Dönem"],"satirlar":[["Newcastle Vadeli Fiyat","160,65 $","15 Aralık 2026"],["Çin Üretim Değişimi","yüzde -7,7","Kasım 2026"],["Bölgesel Fiyat Artışı","yüzde 50","2026 Yıl Başı"]]}
 why_matters: "Asya'daki yüksek kömür fiyatları, enerji maliyetlerini artırarak bölge ekonomilerinde enflasyonist baskı yaratabilir ve enerji arz güvenliğini zorlaştırabilir."
 key_points:
   - "Newcastle kömür vadeli işlemleri ton başına 160,65 dolara yükseldi."

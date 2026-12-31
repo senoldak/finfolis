@@ -1,5 +1,5 @@
 ---
-title: "Vistry yatırımcılardan 500 milyon sterlin sermaye artırımı talep ediyor"
+title: "Vistry Yatırımcılardan 500 Milyon Sterlin Sermaye Artırımı Talep Ediyor"
 description: "Konut üreticisi Vistry, piyasa koşullarının kötüleşmesi nedeniyle 2026 yılı için beklenen zararın arttığını açıkladı ve finansal durumunu güçlendirmek amacıyla yatırımcılardan 500 milyon sterlinlik kaynak sağlamayı planlıyor."
 date: 2026-11-30T08:31:03.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Mart 2027"
   olay: "2026 tam yıl finansal sonuçlarının açıklanması ve 2027 yılına dair güncellenmiş rehberliğin paylaşılması"
-tablo: {"baslik":"Vistry finansal göstergeler","sutunlar":["Gösterge","Değer"],"satirlar":[["2025 kârı","192,6 milyon sterlin"],["2026 beklenen zarar","345 milyon sterlin üzeri"],["Hedeflenen sermaye artırımı","500 milyon sterlin"]]}
+tablo: {"baslik":"Vistry Finansal Göstergeler","sutunlar":["Gösterge","Değer"],"satirlar":[["2025 kârı","192,6 milyon sterlin"],["2026 beklenen zarar","345 milyon sterlin üzeri"],["Hedeflenen sermaye artırımı","500 milyon sterlin"]]}
 why_matters: "Konut piyasasındaki zayıflamanın şirketlerin borçluluk ve kârlılık durumunu nasıl sarstığını göstermesi açısından önem taşıyor."
 key_points:
   - "Vistry, 2027 yılının ilk çeyreğinde yatırımcılardan yaklaşık 500 milyon sterlin sermaye artırımı talep etmeyi planlıyor."

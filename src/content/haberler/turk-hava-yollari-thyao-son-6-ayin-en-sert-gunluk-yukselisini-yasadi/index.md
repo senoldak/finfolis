@@ -1,5 +1,5 @@
 ---
-title: "Türk Hava Yolları (THYAO) son 6 ayın en sert günlük yükselişini yaşadı"
+title: "Türk Hava Yolları (THYAO) Son 6 Ayın En Sert Günlük Yükselişini Yaşadı"
 description: "Türk Hava Yolları (THYAO), 2 Kasım 2026 günü bir önceki kapanışa göre yüzde 7,8 yükselerek 261,00 TL seviyesinden kapandı."
 date: 2026-11-01T21:00:00.000Z
 category: "borsa"

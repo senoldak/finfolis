@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de hisse senedi damga vergisi tartışması"
+title: "İngiltere'de Hisse Senedi Damga Vergisi Tartışması"
 description: "İngiltere'de hisse senedi alımlarında uygulanan yüzde 0,5 damga vergisi, yıllık yaklaşık 3 milyar sterlin gelir sağlıyor. Bu verginin kaldırılması veya kapsamının değiştirilmesi konusu siyasi gündemde yer alıyor."
 date: 2026-12-08T18:20:37.000Z
 category: "ekonomi"
@@ -14,8 +14,8 @@ rakamlar:
     deger: "3 milyar sterlin"
   - etiket: "Önerilen kapsam"
     deger: "yüzde 90"
-tablo: {"baslik":"Hisse senedi damga vergisi önerisi","sutunlar":["Durum","Kapsam"],"satirlar":[["Mevcut uygulama","Tüm şirketler"],["Muhafazakâr Parti önerisi","FTSE 100 dışı şirketler"]]}
-grafik: {"baslik":"Hisse senedi işlem vergisi oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.025,"satirlar":[{"etiket":"İngiltere","metin":"0,5","deger":0.5},{"etiket":"ABD","metin":"0","deger":0},{"etiket":"Çin","metin":"0","deger":0},{"etiket":"Almanya","metin":"0","deger":0}]}
+tablo: {"baslik":"Hisse Senedi Damga Vergisi Önerisi","sutunlar":["Durum","Kapsam"],"satirlar":[["Mevcut uygulama","Tüm şirketler"],["Muhafazakâr Parti önerisi","FTSE 100 dışı şirketler"]]}
+grafik: {"baslik":"Hisse Senedi İşlem Vergisi Oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.025,"satirlar":[{"etiket":"İngiltere","metin":"0,5","deger":0.5},{"etiket":"ABD","metin":"0","deger":0},{"etiket":"Çin","metin":"0","deger":0},{"etiket":"Almanya","metin":"0","deger":0}]}
 why_matters: "Hisse senedi alımlarına uygulanan vergi, İngiltere'nin yatırım çekme kapasitesini ve Londra borsasının rekabetçiliğini etkileyen bir unsur olarak değerlendiriliyor."
 key_points:
   - "Hisse senedi alımlarında uygulanan yüzde 0,5 oranındaki damga vergisi, yıllık yaklaşık 3 milyar sterlin gelir sağlıyor."

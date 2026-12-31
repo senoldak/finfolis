@@ -1,5 +1,5 @@
 ---
-title: "Aylık piyasa karnesi · Kasım 2026"
+title: "Aylık Piyasa Karnesi · Kasım 2026"
 description: "Kasım'da en çok Dolar endeksi yükseldi (+%2,1), en çok Ethereum geriledi (−%26,5)."
 date: 2026-11-30T21:41:14.660Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Tata Motors mali yılının ikinci çeyreğinde güçlü satış hacmi artışı kaydetti"
+title: "Tata Motors Mali Yılının İkinci Çeyreğinde Güçlü Satış Hacmi Artışı Kaydetti"
 description: "Tata Motors, eylül çeyreğinde yıllık bazda yüzde 42 gelir artışı bildirdi. Artan hammadde maliyetleri ve faiz oranları kâr marjlarını baskılıyor."
 date: 2026-10-26T08:46:33.000Z
 category: "piyasalar"

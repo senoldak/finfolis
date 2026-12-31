@@ -1,5 +1,5 @@
 ---
-title: "Singapurlu yatırımcıların yerel borsadaki risk iştahı düşük"
+title: "Singapurlu Yatırımcıların Yerel Borsadaki Risk İştahı Düşük"
 description: "Singapur Borsası Başkanı Koh Boon Hwee, yerel piyasada yeterli likidite ve talep olmadığını belirtti. Bu kapsamda EQDP aracılığıyla 6,5 milyar dolarlık kaynak aktarıldığı ifade edildi."
 date: 2026-10-13T01:31:27.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ hisselerinde satış baskısı sürüyor · 19 Kasım, kapanış"
+title: "Yapay Zekâ Hisselerinde Satış Baskısı Sürüyor · 19 Kasım, Kapanış"
 description: "Yapay zekâ girişimi Anthropic'in halka arzı, teknoloji hisselerindeki satış eğilimini durdurmakta yetersiz kaldı. ABD borsaları, Anthropic'in piyasaya girişinin ardından haftayı düşüşle kapattı."
 date: 2026-11-20T05:22:50.000Z
 category: "piyasalar"

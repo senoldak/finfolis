@@ -1,5 +1,5 @@
 ---
-title: "Borsa İstanbul'da haftanın hisseleri · 14–18 Aralık 2026"
+title: "Borsa İstanbul'da Haftanın Hisseleri · 14–18 Aralık 2026"
 description: "Geçen hafta BIST'in büyük şirketlerinden 16 kalemden 13 tanesi yükseldi; en çok Tüpraş (TUPRS) (+%9,4) kazandırdı, en çok Yapı Kredi (YKBNK) (−%1,5) kaybettirdi."
 date: 2026-12-19T21:41:10.814Z
 category: "borsa"

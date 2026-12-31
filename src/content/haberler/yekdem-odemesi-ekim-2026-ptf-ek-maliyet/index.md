@@ -11,7 +11,7 @@ dizi:
   sira: 3
   toplam: 5
 uretim: yazi-isleri
-title: "YEKDEM elektriğine yapılan ödeme Ekim 2026'da yıllık arttı"
+title: "YEKDEM Elektriğine Yapılan Ödeme Ekim 2026'da Yıllık Arttı"
 description: "EPDK raporuna göre YEKDEM ödemesi Ekim 2026'da hem üretim hem ortalama fiyat yükselirken arttı; on aylık tabloda ise PTF geriledi, ek maliyet büyüdü."
 category: "ekonomi"
 why_matters: "YEKDEM ek maliyeti, ödemenin piyasa fiyatıyla karşılanmayan kısmını faturalanan tüketime bölerek gösteren ölçüdür."
@@ -27,7 +27,7 @@ YEKDEM, yenilenebilir kaynaklardan elektrik üretenlerin yararlanabileceği fiya
 
 Ekim ayına tek başına bakınca ödeme, miktar, fiyat ve PTF birlikte yükselmiş görünüyor. Ocak–Ekim toplamında ise PTF gerilerken ek maliyet hızla büyüdü.
 
-## Ekim ödemesinde miktar ve fiyat birlikte yükseldi
+## Ekim Ödemesinde Miktar ve Fiyat Birlikte Yükseldi
 
 Ödeme iki parçaya ayrılıyor: kaç megavatsaat üretildiği ve her megavatsaat için ortalama ne ödendiği. EPDK'ye göre YEKDEM kapsamındaki üretim Ekim 2025'teki 5,8 milyon MWh'den Ekim 2026'da 6,2 milyon MWh'ye çıktı; ortalama fiyat da aynı aylarda 4.038 TL'den 4.250 TL'ye yükseldi.
 
@@ -42,7 +42,7 @@ PTF'deki yıllık 255,71 TL'lik artış YEKDEM ortalama fiyatındaki 212,32 TL'l
 
 Ek maliyet ise ekimde neredeyse yerinde kaldı: megavatsaat başına 321,58 TL'den 326,75 TL'ye, yani %1,61 arttı. Bu fiyatlar raporun elektrik piyasasına ait ölçüleri; üretici fiyatlarını izleyen [Yİ-ÜFE](/haber/yi-ufe-nedir-tufe-ile-makas/) gibi bir endeksle aynı şey değil.
 
-## Ödemenin karşılığındaki elektrik hangi kaynaklardan geliyor
+## Ödemenin Karşılığındaki Elektrik Hangi Kaynaklardan Geliyor
 
 Raporun kaynak dağılımına göre Ekim 2026'da YEKDEM üretiminin %38,43'ü lisanssız santrallerden, %24,48'i rüzgârdan geldi. Hidroliğin payı %12,60, biyokütlenin %10,42, jeotermalin %8,72, güneşin ise %5,35.
 
@@ -55,7 +55,7 @@ Lisanssız üretimdeki %1,90'lık ve rüzgârdaki %2,02'lik artış ise toplam �
 
 Tablo üretim miktarını veriyor, her kaynağa ne kadar ödendiğini göstermiyor. Bu yüzden ödemedeki artışın ne kadarının hangi kaynaktan geldiği bu dağılımdan okunamaz. YEKDEM üretiminin toplam lisanslı üretime oranı da Ekim 2025'teki %22,79'dan Ekim 2026'da %23,35'e çıktı.
 
-## On aylık toplamlar iki ayrı tablo çiziyor
+## On Aylık Toplamlar İki Ayrı Tablo Çiziyor
 
 Raporun özet tablosuna göre Ocak–Ekim 2026'da YEKDEM ödemesi 293,5 milyar TL'ye ulaştı; bir yıl önceki aynı dönemde 255,7 milyar TL'ydi. Aylık ödemeleri tek tek topladığımızda da aynı iki tutar çıkıyor.
 
@@ -72,7 +72,7 @@ Ardışık raporların birikimli toplamlarını birbirinden çıkarınca farkın
 
 Raporda ayrıca, daha önce sunulan verilerde düzeltme yapılabildiği belirtiliyor ve şu not düşülüyor: “Bu sebeple yayımlanan raporlar arasında veri farklılıkları olabilmektedir.” Kurumun bu notu, yayımlanan raporlar arasındaki veri farklılıklarına ilişkin.
 
-## Ek maliyet neden en çok ilkbaharda büyüdü
+## Ek Maliyet Neden En Çok İlkbaharda Büyüdü
 
 Kurum ek maliyeti şöyle tanımlıyor: “Faturalanan birim enerji miktarı başına YEKDEM kullanıcılarına ağırlıklı ortalama PTF’ye ilaveten ödenen tutardır.” Formülde YEKDEM ödeme tutarından, YEKDEM üretiminin ağırlıklı ortalama PTF ile çarpımı çıkarılıyor ve kalan tutar faturalanan tüketime bölünüyor. Buna göre ödeme büyürken PTF düşerse aradaki fark açılır; faturalanan tüketim azaldığında da aynı fark daha küçük bir miktara bölünür.
 
@@ -102,7 +102,7 @@ Yaz sonunda tablo tersine döndü. PTF temmuzda bir yıl öncesinden %7,67 düş
 
 İlkbaharda piyasa fiyatının neden bu kadar gerilediğini elimizdeki kayıtlar açıklamıyor. Formül, ek maliyetin nasıl büyüdüğünü gösteriyor, fiyatın arkasındaki nedeni göstermiyor.
 
-## Bu rakamlarla hangi sorular açık kalıyor
+## Bu Rakamlarla Hangi Sorular Açık Kalıyor
 
 Ekim raporunun sayfaları ayın sonucunu net veriyor: ödeme, üretim ve ortalama fiyat bir yıl öncesinin üzerinde. On aylık tabloda ise okurun hangi toplamı gördüğünü bilmesi gerekiyor, çünkü aynı ödeme tutarı iki farklı üretim miktarına bölününce iki farklı fiyat çıkıyor. Ödeme artışı iki esasta aynı kalırken üretim artışı %7,15 ile %0,92, ortalama fiyat artışı %7,13 ile %13,73 arasında değişiyor.
 
@@ -112,7 +112,7 @@ Ek maliyet bir tüketicinin faturasındaki kalemle aynı şey olarak okunmamalı
 
 Kaynak tablosundaki üretim miktarları ise YEKDEM'e ait; sanayideki üretimi ölçen [sanayi üretim endeksiyle](/haber/sanayi-uretimi-eylul-2026-artan-azalan-sektorler/) karıştırılmamalı. Dizinin sıradaki sorusu, Türkiye'de elektriği en çok hangi tüketici gruplarının kullandığı.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 EPDK'nin Ekim 2026 raporunda basılı s. ii, s. 8 ve s. 10, Ocak–Eylül 2026 aylık raporlarında ise s. ii ve s. 10 okundu. 2025'in aylık değerlerini 2026 yılı raporlarındaki önceki yıl satırlarından aldık. Ödeme, üretim, ortalama fiyat, PTF ve ek maliyetteki yıllık değişimleri, iki fiyat arasındaki farkları, aylık toplamları ve aylık toplam esaslı ortalama fiyatı kendimiz hesapladık; kaynaklara göre yıllık değişimler ise raporun tablosundan. Aylık fazlalıkları bulmak için ardışık raporların birikimli üretimini birbirinden çıkarıp o ayın tablo değeriyle karşılaştırdık. Tutarlar cari fiyatlarla, enflasyondan arındırılmadan verildi.
 

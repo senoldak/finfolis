@@ -1,5 +1,5 @@
 ---
-title: "Rusya'dan dizel ithalatı planı tepki çekiyor"
+title: "Rusya'dan Dizel İthalatı Planı Tepki Çekiyor"
 description: "ABD Başkanı Donald Trump'ın Rusya'dan dizel ithal etme planı politikacılardan tepki görüyor. Anlaşma kapsamında Rusya'nın ilk etapta 300.000 ton dizel ihraç edeceği bildirildi."
 date: 2026-10-11T23:18:45.000Z
 category: "ekonomi"

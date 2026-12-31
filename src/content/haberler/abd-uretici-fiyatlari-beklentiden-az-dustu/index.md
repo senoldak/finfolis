@@ -1,5 +1,5 @@
 ---
-title: "ABD üretici fiyatları beklentiden az düştü"
+title: "ABD Üretici Fiyatları Beklentiden Az Düştü"
 description: "ABD'de üretici fiyatları kasım ayında yüzde 0,1 gerileyerek beklentiden az düşerken, Bitcoin 45.000 doların altına indi."
 date: 2026-12-15T18:03:32.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "44.908 dolar"
   - etiket: "Tasfiye Edilen Pozisyon"
     deger: "451 milyon dolar"
-tablo: {"baslik":"Kripto para piyasalarında günlük değişim","sutunlar":["Varlık","Fiyat","24 Saatlik Değişim"],"satirlar":[["Bitcoin (BTC)","44.908 dolar","yüzde -3,9"],["Ether (ETH)","1.386 dolar","yüzde -4,0"],["BNB","431,69 dolar","yüzde -2,8"],["Solana (SOL)","55,48 dolar","yüzde -2,6"]]}
+tablo: {"baslik":"Kripto Para Piyasalarında Günlük Değişim","sutunlar":["Varlık","Fiyat","24 Saatlik Değişim"],"satirlar":[["Bitcoin (BTC)","44.908 dolar","yüzde -3,9"],["Ether (ETH)","1.386 dolar","yüzde -4,0"],["BNB","431,69 dolar","yüzde -2,8"],["Solana (SOL)","55,48 dolar","yüzde -2,6"]]}
 why_matters: "Üretici fiyatlarının beklentiden az düşmesi, Fed'in faiz artırım sürecine devam edebileceği sinyalini vererek kripto paralar gibi riskli varlıklardan çıkışı tetikleyebilir."
 cover: kapak.png
 coverAlt: "Aylık ÜFE Değişimi %-0,1"

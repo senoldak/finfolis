@@ -1,5 +1,5 @@
 ---
-title: "OpenAI, yüksek bilgi işlem maliyetleri nedeniyle halka arza yönelebilir"
+title: "OpenAI, Yüksek Bilgi İşlem Maliyetleri Nedeniyle Halka Arza Yönelebilir"
 description: "Şirketin 2027 yılı için öngörülen bilgi işlem harcamaları en az 90 milyar dolar. Artan finansal yükümlülükler, yapay zekâ şirketini halka arz sürecini hızlandırmaya itebilir."
 date: 2026-12-23T20:11:44.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.u8MAIErYSmQNitVG.PNRj3TPT0HB6rXK1bOCzsIaYQ9XWeckW2/ZKvru/1Ny/nqp8O5MSp8rIGJXXFegB5SLKNCIdQlAPulGRZWVK5RscPWaAfin3MSvbZXmbW5CWvsEJ+QhKmAMFzIGZT2A+jQKuqAAMIEbhMyuiPeYaUdKAB4x5mg6b3MY4gmlGHR/hIovWhHtgnkS/SZYLe2YPRClWhkCBhfYpDdhrNU2KGCbhs96AXsSn5d4sEQkyk6CURaQ2bLU="
-tablo: {"baslik":"OpenAI ve Anthropic finansal gösterge karşılaştırması","sutunlar":["Gösterge","OpenAI","Anthropic"],"satirlar":[["Değerleme (Trilyon $)","1,25","1,5"],["Yıllıklandırılmış Gelir","50 milyar $","81 milyar $"]]}
+tablo: {"baslik":"OpenAI ve Anthropic Finansal Gösterge Karşılaştırması","sutunlar":["Gösterge","OpenAI","Anthropic"],"satirlar":[["Değerleme (Trilyon $)","1,25","1,5"],["Yıllıklandırılmış Gelir","50 milyar $","81 milyar $"]]}
 why_matters: "Şirketin yüksek maliyetli altyapı yatırımları, yatırımcıların yapay zekâ sektöründeki kârlılık ve nakit akışı beklentilerini daha yakından takip etmesine neden oluyor. Bu durum, büyük ölçekli halka arzların piyasa likiditesi üzerindeki etkisini önemli bir gösterge haline getiriyor."
 cover: kapak.png
 coverAlt: "Küresel · OpenAI, yüksek bilgi işlem maliyetleri nedeniyle halka arza yönelebilir"

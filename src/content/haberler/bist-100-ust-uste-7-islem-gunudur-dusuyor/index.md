@@ -1,5 +1,5 @@
 ---
-title: "BIST 100 üst üste 7 işlem günüdür düşüyor"
+title: "BIST 100 Üst Üste 7 İşlem Günüdür Düşüyor"
 description: "BIST 100, üst üste 7 işlem günü gerileyerek 10.965,90 puan seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 7,4 düşüş."
 date: 2026-11-23T21:00:00.000Z
 category: "borsa"

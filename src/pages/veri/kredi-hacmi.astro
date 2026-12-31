@@ -69,7 +69,7 @@ const gruplar2 = [
 ];
 const tablo = satirlar.slice(-12).reverse();
 
-const baslik = 'Kredi hacmi';
+const baslik = 'Kredi Hacmi';
 const haneOrani = son ? (son.hane / son.toplam) * 100 : 0;
 const description = son
   ? `${ayAdi(son)} sonunda bankacılık sektörünün yurt içi kredi hacmi ${milyar(son.toplam)}; yıllık değişim ${yd(son.nominal)}${son.reel != null ? `, enflasyondan arındırılmış ${yd(son.reel)}` : ''}. TCMB verisi, reel hesap finfolis’e ait.`
@@ -105,7 +105,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Kredi hacmi: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
+<Base title={`Kredi Hacmi: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -146,7 +146,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Kredi hacminin yıllık değişimi"
+            baslik="Kredi Hacminin Yıllık Değişimi"
             ipucu="Yüzde, bir yıl öncesine göre · Hanehalkı ve şirket serilerini açmak için adlarına dokunun"
             kaynak="Kaynak: TCMB, bankacılık sektörü kredi hacmi (EVDS); enflasyon TÜİK. Reel değişim ve hanehalkı/şirket oranları: finfolis hesaplaması."
             siklik="ay"
@@ -159,7 +159,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 ay</h2>
+              <h2 class="bolum-baslik">Son 12 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -190,7 +190,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Kredi hacmi, bankacılık sektörünün yurt içinde kullandırdığı kredilerin ay sonundaki stokudur. Nominal yıllık
                 değişim, bu stokun bir yıl öncesine göre TL cinsinden ne kadar arttığını gösterir; fiyatlardaki artış da bu
@@ -210,7 +210,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <ZamanGrafik
-            baslik="Hanehalkı ve şirket kredisi"
+            baslik="Hanehalkı ve Şirket Kredisi"
             ipucu="Milyar TL, ay sonu stoku · Tutarlar enflasyondan arındırılmamıştır"
             kaynak="Kaynak: TCMB, bankacılık sektörü kredi hacmi (EVDS). Banka türlerinin toplamı: finfolis hesaplaması."
             siklik="ay"

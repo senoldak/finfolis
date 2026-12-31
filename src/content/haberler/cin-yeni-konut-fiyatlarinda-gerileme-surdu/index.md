@@ -1,5 +1,5 @@
 ---
-title: "Çin'de yeni konut fiyatlarında gerileme sürdü"
+title: "Çin'de Yeni Konut Fiyatlarında Gerileme Sürdü"
 description: "Çin'de yeni konut fiyatları Kasım ayında bir önceki aya göre yüzde 0,1 azaldı. Yıllık bazdaki gerileme ise yüzde 2,2 olarak kayıtlara geçti."
 date: 2026-12-15T01:55:48.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "15 Aralık 2026"
   olay: "Kasım ayı perakende satış, sanayi üretimi ve sabit varlık yatırımı verileri açıklanacak"
-tablo: {"baslik":"Çin ekonomisinde temel göstergeler","sutunlar":["Gösterge","Değişim Oranı"],"satirlar":[["Yeni konut fiyatları (yıllık)","yüzde 2,2"],["Perakende satışlar (yıllık)","yüzde 0,4"],["Sabit varlık yatırımları (yılbaşından bu yana)","yüzde 8,1"],["Çekirdek enflasyon","yüzde 0,8"]]}
+tablo: {"baslik":"Çin Ekonomisinde Temel Göstergeler","sutunlar":["Gösterge","Değişim Oranı"],"satirlar":[["Yeni konut fiyatları (yıllık)","yüzde 2,2"],["Perakende satışlar (yıllık)","yüzde 0,4"],["Sabit varlık yatırımları (yılbaşından bu yana)","yüzde 8,1"],["Çekirdek enflasyon","yüzde 0,8"]]}
 why_matters: "Konut sektörü Çin ekonomisinin ana sütunlarından biri olduğu için, gayrimenkul fiyatlarındaki düşüş hanehalkı servetini ve tüketim harcamalarını doğrudan etkiliyor ve genel ekonomik büyüme üzerinde baskı oluşturuyor severe devam ediyor."
 cover: kapak.png
 coverAlt: "Aylık fiyat değişimi %0,1"

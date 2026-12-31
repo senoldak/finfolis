@@ -1,5 +1,5 @@
 ---
-title: "Asya borsaları kayıplı ayın ardından sakinleşiyor"
+title: "Asya Borsaları Kayıplı Ayın Ardından Sakinleşiyor"
 description: "Asya hisse senetleri zayıf geçen ayın ardından tatil sakinliğinin de desteğiyle toparlanırken, ABD doları üçüncü aylık kazancına hazırlanıyor. Veriler, 27 Kasım 2026'da Tokyo'da çekirdek enflasyonun kasım ayında 16 ayın en yüksek seviyesine ulaştığını ortaya koydu."
 date: 2026-11-27T02:35:00.000Z
 category: "ekonomi"

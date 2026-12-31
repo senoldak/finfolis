@@ -1,5 +1,5 @@
 ---
-title: "Çin'de üretici fiyatları Eylül ayında yüzde 5 arttı"
+title: "Çin'de Üretici Fiyatları Eylül Ayında Yüzde 5 Arttı"
 description: "Çin'in üretici fiyat endeksi eylül ayında yıllık bazda yüzde 5 artarak haziran 2022'den bu yana en hızlı yükselişini kaydetti. Tüketici fiyat endeksi ise yüzde 0,9 oranında artış gösterdi."
 date: 2026-10-14T03:14:48.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Strive ekimde 15.124 Bitcoin satın aldı"
+title: "Strive Ekimde 15.124 Bitcoin Satın Aldı"
 description: "Bitcoin hazine şirketi Strive, ekim ayında 15.124 Bitcoin alarak toplam varlığını 43.124 Bitcoin'e ulaştırdı. Şirket, üçüncü çeyrekte 509 milyon dolar net gelir bildirdi."
 date: 2026-11-06T18:22:42.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "509 milyon dolar"
   - etiket: "Hisse Fiyatı"
     deger: "20,19 dolar"
-grafik: {"baslik":"Strive şirketinin Bitcoin varlıkları","simge":"sepet","birimEtiket":"Bitcoin","birim":2500,"satirlar":[{"etiket":"Toplam Varlık","metin":"43.124","deger":43124},{"etiket":"Ekim Ayı Alımı","metin":"15.124","deger":15124},{"etiket":"2026 İlk 10 Ay Alımı","metin":"35.497","deger":35497}]}
+grafik: {"baslik":"Strive Şirketinin Bitcoin Varlıkları","simge":"sepet","birimEtiket":"Bitcoin","birim":2500,"satirlar":[{"etiket":"Toplam Varlık","metin":"43.124","deger":43124},{"etiket":"Ekim Ayı Alımı","metin":"15.124","deger":15124},{"etiket":"2026 İlk 10 Ay Alımı","metin":"35.497","deger":35497}]}
 why_matters: "Strive'ın yüksek miktarda Bitcoin alımı ve finansal genişleme adımları, şirketin kurumsal hazine sıralamasındaki konumunu ve geleneksel finans ile kripto varlıklar arasındaki stratejilerini doğrudan etkiliyor."
 key_points:
   - "Strive ekim ayında 15.124 Bitcoin satın aldı"

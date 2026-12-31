@@ -35,7 +35,7 @@ const gruplar = grafik.gruplar.map((g) => ({
   seriler: g.kodlar.map((k, i) => ({ id: k, ad: GRAFIK_AD[k] ?? k, renk: RENKLER[i % RENKLER.length] })),
 }));
 
-const baslik = 'Dünya politika faizleri';
+const baslik = 'Dünya Politika Faizleri';
 const description = `23 ekonominin merkez bankası politika faizi tek tabloda: faiz, son hareket, 12 aylık değişim, faz ve reel faiz. Türkiye %${sayi(tr.faiz)}. Kaynak BIS.`;
 const yol = [
   { ad: 'Anasayfa', href: '/' },
@@ -62,7 +62,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`${baslik}: 23 merkez bankası, faz ve reel faiz`} description={description}>
+<Base title={`${baslik}: 23 Merkez Bankası, Faz ve Reel Faiz`} description={description}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -118,7 +118,7 @@ const jsonLd = sayfaSemasi({
 
     <div class="tablo-kaydir">
       <table class="cizelge veri-tablo veri-tablo-genis dp-tablo">
-        <caption class="dp-baslik">Merkez bankası politika faizleri</caption>
+        <caption class="dp-baslik">Merkez Bankası Politika Faizleri</caption>
         <thead>
           <tr>
             <th scope="col">Merkez bankası</th>
@@ -179,7 +179,7 @@ const jsonLd = sayfaSemasi({
     </p>
 
     <ZamanGrafik
-      baslik="Politika faizlerinin seyri"
+      baslik="Politika Faizlerinin Seyri"
       ipucu="Yüzde, ay sonu değeri, son 3 yıl"
       kaynak="Kaynak: BIS, merkez bankası politika faizleri (WS_CBPOL). Her ayın son gözlemi."
       siklik="ay"
@@ -193,7 +193,7 @@ const jsonLd = sayfaSemasi({
 
     <div class="veri-izgara">
       <section class="bolum prose veri-aciklama">
-        <h2 class="bolum-baslik">Nasıl hesaplanıyor?</h2>
+        <h2 class="bolum-baslik">Nasıl Hesaplanıyor?</h2>
         <p>
           <strong>Faiz.</strong> BIS’in her ülke için yayımladığı günlük politika faizi serisinin son gözlemidir. BIS, merkez bankasının duyurduğu politika
           faizini esas alır; araç ülkeden ülkeye değişir (bir hafta vadeli repo, hedef aralık, gecelik oran gibi). Ayrıntılar BIS’in belge sayfasındadır.

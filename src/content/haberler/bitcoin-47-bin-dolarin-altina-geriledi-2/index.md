@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 47 bin doların altına geriledi"
+title: "Bitcoin 47 Bin Doların Altına Geriledi"
 description: "ABD borsalarındaki yükseliş ve yaklaşan ticaret görüşmeleri öncesinde Bitcoin fiyatı 46.824 dolara indi. Son 24 saatte kripto para piyasasında 177 milyon doların üzerinde pozisyon tasfiye edildi."
 date: 2026-12-14T17:27:42.000Z
 category: "kripto"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "10 Ocak 2027"
   olay: "ABD ve Çin arasındaki ticaret ateşkesinin sona ermesi"
-tablo: {"baslik":"Kripto para birimlerinde günlük değişim","sutunlar":["Varlık","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Bitcoin","46.824","-1,4"],["Ether","1.445","-1,7"],["XRP","0,77","-1,1"],["BNB","445","-0,7"]]}
-grafik: {"baslik":"Kripto para tasfiyeleri (24 saat)","simge":"banka","birimEtiket":"milyon dolar","birim":5,"satirlar":[{"etiket":"Bitcoin","metin":"82,8","deger":82.8},{"etiket":"Ether","metin":"25,5","deger":25.5}]}
+tablo: {"baslik":"Kripto Para Birimlerinde Günlük Değişim","sutunlar":["Varlık","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Bitcoin","46.824","-1,4"],["Ether","1.445","-1,7"],["XRP","0,77","-1,1"],["BNB","445","-0,7"]]}
+grafik: {"baslik":"Kripto Para Tasfiyeleri (24 Saat)","simge":"banka","birimEtiket":"milyon dolar","birim":5,"satirlar":[{"etiket":"Bitcoin","metin":"82,8","deger":82.8},{"etiket":"Ether","metin":"25,5","deger":25.5}]}
 why_matters: "ABD ve Çin arasındaki ticaret görüşmeleri ve Fed'in faiz politikası, yatırımcıların riskli varlıklara olan talebini etkileyerek kripto piyasasında fiyat hareketlerine neden oluyor."
 key_points:
   - "Bitcoin fiyatı 46.824 dolara geriledi."

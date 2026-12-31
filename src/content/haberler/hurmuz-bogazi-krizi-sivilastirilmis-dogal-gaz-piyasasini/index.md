@@ -1,5 +1,5 @@
 ---
-title: "Hürmüz Boğazı krizi sıvılaştırılmış doğal gaz piyasasını endişelendiriyor"
+title: "Hürmüz Boğazı Krizi Sıvılaştırılmış Doğal Gaz Piyasasını Endişelendiriyor"
 description: "ABD ve İran arasındaki barış anlaşması haberleriyle doğal gaz fiyatları gerilerken, Hürmüz Boğazı'nın kapalı kalma ihtimali kış öncesi arz güvenliği risklerini canlı tutuyor."
 date: 2026-12-20T22:00:58.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 77"
   - etiket: "Ağustos AB LNG kullanım artış tahmini"
     deger: "yüzde 30"
-tablo: {"baslik":"Bölgelere göre LNG ithalat değişimi (Mart-Mayıs dönemi)","sutunlar":["Bölge","Yıllık değişim oranı"],"satirlar":[["Asya","yüzde -6,8"],["Avrupa","yüzde -5,3"]]}
+tablo: {"baslik":"Bölgelere Göre LNG İthalat Değişimi (Mart-Mayıs Dönemi)","sutunlar":["Bölge","Yıllık değişim oranı"],"satirlar":[["Asya","yüzde -6,8"],["Avrupa","yüzde -5,3"]]}
 why_matters: "Hürmüz Boğazı'ndaki krizin sürmesi, küresel LNG arzını kısıtlayarak kış aylarında Avrupa ve Asya arasında enerji fiyatlarını yükseltecek bir rekabete yol açabilir."
 key_points:
   - "Asya LNG ithalatı Mart-Mayıs döneminde yıllık yüzde 6,8 azaldı"

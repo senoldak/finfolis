@@ -1,5 +1,5 @@
 ---
-title: "Kripto para sektöründe yapay zekâ tehdidi"
+title: "Kripto Para Sektöründe Yapay Zekâ Tehdidi"
 description: "Yapay zekâ alanındaki gelişmelerin dijital varlıkların temelindeki matematiği zayıflatabileceği endişesi, kripto para sektöründe güven krizi yaratıyor. Bitcoin, kasım ayındaki değer kaybının ardından 4 Aralık'ta iki yılın en düşük seviyesine geriledi."
 date: 2026-12-04T00:19:57.000Z
 category: "piyasalar"

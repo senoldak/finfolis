@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği milletvekilleri yerli sanayiyi destekleyen kuralları onayladı"
+title: "Avrupa Birliği Milletvekilleri Yerli Sanayiyi Destekleyen Kuralları Onayladı"
 description: "Avrupa Parlamentosu komiteleri, stratejik sektörleri korumayı amaçlayan ve kamu fonlarına erişimi kısıtlayan düzenlemeyi kabul etti. 14 Aralık 2026 tarihinde onaylanan teklif, Çin rekabetine karşı yerli üretimi güçlendirmeyi hedefliyor."
 date: 2026-12-15T06:33:31.000Z
 category: "ekonomi"

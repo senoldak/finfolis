@@ -1,5 +1,5 @@
 ---
-title: "Nasdaq Bileşik son bir yılın en sert günlük düşüşünü yaşadı"
+title: "Nasdaq Bileşik Son Bir Yılın En Sert Günlük Düşüşünü Yaşadı"
 description: "Nasdaq Bileşik, 5 Kasım 2026 günü bir önceki kapanışa göre yüzde 5,5 gerileyerek 24.315,00 puan seviyesinden kapandı."
 date: 2026-11-04T21:00:00.000Z
 category: "borsa"

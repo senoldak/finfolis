@@ -1,5 +1,5 @@
 ---
-title: "ABD Ordusu nadir toprak elementi tedariki için Utah'ta tesis kuruyor"
+title: "ABD Ordusu Nadir Toprak Elementi Tedariki İçin Utah'ta Tesis Kuruyor"
 description: "ABD Ordusu, Çin'in nadir toprak elementleri üzerindeki hakimiyetini azaltmak amacıyla Utah'taki Tooele Askeri Deposu'nda bir tesis kurulması için REalloys ile anlaşma imzaladı. Anlaşma, 50 yılı opsiyonlu olmak üzere toplam 75 yıla kadar uzayabilen bir arazi kiralama sürecini kapsıyor."
 date: 2026-11-17T02:00:00.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "ABD savunma yüklenicileri için yeni nadir toprak elementi tedarik kurallarının yürürlüğe girmesi"
-grafik: {"baslik":"Nadir toprak elementleri işleme kapasitesi (2023)","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Çin","metin":"99","deger":99},{"etiket":"Diğer ülkeler","metin":"1","deger":1}]}
+grafik: {"baslik":"Nadir Toprak Elementleri İşleme Kapasitesi (2023)","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Çin","metin":"99","deger":99},{"etiket":"Diğer ülkeler","metin":"1","deger":1}]}
 why_matters: "ABD Ordusu, askeri teknolojilerde kritik öneme sahip nadir toprak elementlerinin tedarikini Çin'e olan bağımlılıktan kurtararak ulusal güvenlik riskini azaltmayı hedefliyor."
 key_points:
   - "Anlaşma, 50 yılı opsiyonlu toplam 75 yıllık arazi kiralamasını kapsıyor."

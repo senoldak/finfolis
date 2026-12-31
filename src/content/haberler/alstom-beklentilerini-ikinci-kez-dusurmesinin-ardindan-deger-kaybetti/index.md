@@ -1,5 +1,5 @@
 ---
-title: "Alstom beklentilerini ikinci kez düşürmesinin ardından değer kaybetti"
+title: "Alstom Beklentilerini İkinci Kez Düşürmesinin Ardından Değer Kaybetti"
 description: "Fransız tren üreticisi Alstom, Almanya'daki projelerde yaşanan sorunlar nedeniyle yıl sonu beklentilerini düşürdü ve hisseleri günün erken saatlerinde yüzde 30 geriledi. Şirket, 2026 yılında beklentilerini ikinci kez aşağı yönlü revize etti."
 date: 2026-11-02T11:14:55.000Z
 category: "ekonomi"

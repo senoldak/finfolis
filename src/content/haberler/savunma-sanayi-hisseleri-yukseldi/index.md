@@ -1,5 +1,5 @@
 ---
-title: "Savunma sanayi hisseleri yükseldi"
+title: "Savunma Sanayi Hisseleri Yükseldi"
 description: "Savunma Tedarik Konseyi'nin yaklaşık 2,12 trilyon rupilik tedarik tekliflerini onaylamasının ardından savunma sanayi hisseleri yüzde 9'a varan oranlarda değer kazandı. Onaylanan alımların yaklaşık yüzde 82'si yerli sanayiye ayrıldı."
 date: 2026-10-27T06:32:11.000Z
 category: "piyasalar"

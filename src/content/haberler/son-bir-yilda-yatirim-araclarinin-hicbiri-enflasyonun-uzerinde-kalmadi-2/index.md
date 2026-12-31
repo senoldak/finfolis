@@ -1,5 +1,5 @@
 ---
-title: "Son bir yılda yatırım araçlarının hiçbiri enflasyonun üzerinde kalmadı"
+title: "Son Bir Yılda Yatırım Araçlarının Hiçbiri Enflasyonun Üzerinde Kalmadı"
 description: "TÜİK verisine göre tüketici fiyatları ekim ayında yüzde 2,58, son bir yılda yüzde 29,77 arttı. İzlenen araçların hiçbiri son bir yılda enflasyonun üzerinde getiri sağlamadı."
 date: 2026-11-03T07:41:13.952Z
 category: "kisisel-finans"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "%2,58"
   - etiket: "Yıllık enflasyon"
     deger: "%29,77"
-tablo: {"baslik":"Ekim 2026: getiri ve enflasyon (yüzde)","sutunlar":["Araç","Aylık","Yıllık","Yıllık reel"],"satirlar":[["Dolar","+%1,9","+%18,8","−%8,4"],["Gram altın","−%5,1","+%15,9","−%10,7"],["Euro","+%0,4","+%15,0","−%11,4"],["BIST 100","−%9,9","−%1,9","−%24,4"],["Bitcoin (TL)","−%5,6","−%16,0","−%35,3"],["TÜFE","+%2,6","+%29,8","—"]]}
+tablo: {"baslik":"Ekim 2026: Getiri ve Enflasyon (Yüzde)","sutunlar":["Araç","Aylık","Yıllık","Yıllık reel"],"satirlar":[["Dolar","+%1,9","+%18,8","−%8,4"],["Gram altın","−%5,1","+%15,9","−%10,7"],["Euro","+%0,4","+%15,0","−%11,4"],["BIST 100","−%9,9","−%1,9","−%24,4"],["Bitcoin (TL)","−%5,6","−%16,0","−%35,3"],["TÜFE","+%2,6","+%29,8","—"]]}
 cover: kapak.png
 coverAlt: "Yıllık getiriler ve yüzde 29,8 yıllık enflasyon"
 ---
@@ -27,7 +27,7 @@ Ekim 2026 için açıklanan enflasyon verisi, TL bazında yaygın yatırım ara�
 
 TÜFE ekim ayında yüzde 2,58 arttı. Bu ay izlenen araçların hiçbiri aylık enflasyonun üzerinde kalmadı.
 
-## Son bir yıl
+## Son Bir Yıl
 
 - **Dolar:** +%18,8 (reel −%8,4)
 - **Gram altın:** +%15,9 (reel −%10,7)

@@ -1,5 +1,5 @@
 ---
-title: "Fransız süpermarket zinciri Co-Operative U siber saldırıdan etkilendi"
+title: "Fransız Süpermarket Zinciri Co-Operative U Siber Saldırıdan Etkilendi"
 description: "Fransız süpermarket zinciri Co-Operative U'nun 80 mağazası siber saldırıdan etkilendi. Şirket yöneticisi Dominique Schelcher, saldırının mağazaların küçük bir kısmını kapsadığını belirtti."
 date: 2026-10-13T06:07:51.000Z
 category: "ekonomi"

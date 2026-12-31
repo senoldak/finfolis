@@ -1,5 +1,5 @@
 ---
-title: "Fed Başkanı Warsh'tan yapay zekâ değerlendirmesi ve Kanada enflasyon verileri · 16 Kasım, kapanış"
+title: "Fed Başkanı Warsh'tan Yapay Zekâ Değerlendirmesi ve Kanada Enflasyon Verileri · 16 Kasım, Kapanış"
 description: "Fed Başkanı Kevin Warsh yapay zekânın ekonomi üzerindeki potansiyel etkilerine dikkat çekerken, Kanada'da Ekim ayı enflasyonu yüzde 3,1 ile beklentilerin altında kaldı."
 date: 2026-11-17T05:29:11.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Kanada Merkez Bankası faiz kararı açıklaması"
-tablo: {"baslik":"Kanada TÜFE alt kalem değişimleri (yıllık)","sutunlar":["Kategori","Ekim Değeri","Eylül Değeri"],"satirlar":[["Enerji","yüzde 21,8","yüzde 19,0"],["Ulaştırma","yüzde 8,9","yüzde 8,4"],["Barınma","yüzde 1,4","yüzde 1,8"],["Hizmetler","yüzde 2,1","yüzde 2,6"]]}
+tablo: {"baslik":"Kanada TÜFE Alt Kalem Değişimleri (Yıllık)","sutunlar":["Kategori","Ekim Değeri","Eylül Değeri"],"satirlar":[["Enerji","yüzde 21,8","yüzde 19,0"],["Ulaştırma","yüzde 8,9","yüzde 8,4"],["Barınma","yüzde 1,4","yüzde 1,8"],["Hizmetler","yüzde 2,1","yüzde 2,6"]]}
 why_matters: "Yapay zekânın verimlilik ve para politikası üzerindeki potansiyel etkileri ile Kanada'daki enflasyon seyri, merkez bankalarının faiz kararları ve küresel ekonomik büyüme beklentileri açısından kritik önem taşıyor."
 key_points:
   - "Kanada'da yıllık enflasyon Ekim 2026'da yüzde 3,1 ile beklentilerin altında gerçekleşti."

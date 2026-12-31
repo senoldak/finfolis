@@ -1,5 +1,5 @@
 ---
-title: "Rusya, yasaklara rağmen Avrupa'ya akaryakıt satışından kazanç sağladı"
+title: "Rusya, Yasaklara Rağmen Avrupa'ya Akaryakıt Satışından Kazanç Sağladı"
 description: "Merkez Demokrasi Çalışmaları Araştırma Merkezi'nin araştırmasına göre Rusya, Avrupa Birliği'nin yasağından sonra dahi bu ülkelere akaryakıt satışından 525 milyon dolar gelir elde etti. Bu gelir, 2026 yılının başından itibaren geçerli olan kısıtlamaların ardından kaydedildi."
 date: 2026-12-08T15:30:00.000Z
 category: "piyasalar"

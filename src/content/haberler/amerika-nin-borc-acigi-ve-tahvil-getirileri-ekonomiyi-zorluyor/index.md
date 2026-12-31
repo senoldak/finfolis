@@ -1,5 +1,5 @@
 ---
-title: "Amerika'nın borç açığı ve tahvil getirileri ekonomiyi zorluyor"
+title: "Amerika'nın Borç Açığı ve Tahvil Getirileri Ekonomiyi Zorluyor"
 description: "Amerika Birleşik Devletleri'nde uzun vadeli tahvil getirilerinin yüzde 5'in üzerinde seyretmesi ve federal açığın 2 trilyon dolara yaklaşması ekonomik zorlukları artırıyor. Yüksek faiz oranları konut piyasasını yavaşlatırken bütçe açığının gayri safi yurt içi hasılaya oranının yüzde 6,0 ila yüzde 6,2 aralığında olması bekleniyor."
 date: 2026-10-15T09:30:06.000Z
 category: "ekonomi"

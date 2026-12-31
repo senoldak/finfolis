@@ -1,5 +1,5 @@
 ---
-title: "SpaceX yapay zeka biriminin kar elde etmesi"
+title: "SpaceX Yapay Zeka Biriminin Kar Elde Etmesi"
 description: "SpaceX yapay zeka birimi kar elde etti ve bu başarıda en büyük pay sahibi Anthropic oldu. Şirket genelinde ise 2026 yılının haziran ayından bu yana ilk kez net kar açıklandı."
 date: 2026-10-29T23:01:04.000Z
 category: "borsa"

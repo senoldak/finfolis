@@ -1,5 +1,5 @@
 ---
-title: "Grand Theft Auto VI'nın piyasaya çıkışı bekleniyor"
+title: "Grand Theft Auto VI'nın Piyasaya Çıkışı Bekleniyor"
 description: "Grand Theft Auto VI, 19 Kasım 2026 tarihinde satışa sunuluyor. Oyunun dijital ön siparişleri 1,18 milyar dolar seviyesine ulaştı."
 date: 2026-11-14T10:47:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "19 Kasım 2026"
   olay: "Grand Theft Auto VI oyununun çıkışı"
-grafik: {"baslik":"Bazı yapımların gelir karşılaştırması","simge":"sepet","birimEtiket":"milyar dolar","birim":0.1,"satirlar":[{"etiket":"GTA VI ön siparişleri","metin":"1,18","deger":1.18},{"etiket":"Super Mario Galaxy Movie","metin":"1,01","deger":1.01}]}
+grafik: {"baslik":"Bazı Yapımların Gelir Karşılaştırması","simge":"sepet","birimEtiket":"milyar dolar","birim":0.1,"satirlar":[{"etiket":"GTA VI ön siparişleri","metin":"1,18","deger":1.18},{"etiket":"Super Mario Galaxy Movie","metin":"1,01","deger":1.01}]}
 why_matters: "Oyunun yüksek ön sipariş rakamları ve geniş kitlelere ulaşması, video oyunlarının eğlence sektöründeki diğer alanlarla rekabet gücünü ortaya koyuyor."
 key_points:
   - "GTA VI dijital ön siparişleri 1,18 milyar dolara ulaştı."

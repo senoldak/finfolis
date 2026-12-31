@@ -1,5 +1,5 @@
 ---
-title: "Volkswagen'den AB'nin yerli sanayi planına destek"
+title: "Volkswagen'den AB'nin Yerli Sanayi Planına Destek"
 description: "Volkswagen yöneticisi Oliver Blume, Avrupa'daki yerli sanayiyi güçlendirmeyi amaçlayan AB planına destek verdiğini açıkladı. Bu açıklama, Çinli markaların Avrupa'daki yükselişine karşı atılan adımlar kapsamında yapıldı."
 date: 2026-10-11T16:53:01.000Z
 category: "ekonomi"

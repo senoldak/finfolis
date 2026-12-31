@@ -1,5 +1,5 @@
 ---
-title: "Irb Infra hisseleri ikinci çeyrek sonuçlarının ardından yükseldi"
+title: "Irb Infra Hisseleri İkinci Çeyrek Sonuçlarının Ardından Yükseldi"
 description: "Irb Infrastructure hisseleri, şirketin ikinci çeyrekte net kârını yüzde 84,85 artırarak 2,6015 milyar rupiye ulaştırmasının ardından 9 Kasım 2026 tarihinde yüzde 6'dan fazla değer kazandı. Artışta yüksek geçiş ücreti gelirleri ile altyapı yatırım fonu dağıtımları etkili oldu."
 date: 2026-11-09T06:23:06.000Z
 category: "piyasalar"

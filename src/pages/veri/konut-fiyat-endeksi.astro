@@ -20,7 +20,7 @@ const grafikNoktalari = (kfe?.satirlar ?? []).map((s) => [ayAnahtari(s), ...graf
 const grafikGruplari = [
   { id: 'hepsi', ad: 'Hepsi', seriler: grafikBolgeleri.map((b, i) => ({ id: b.kod, ad: b.ad, renk: RENKLER[i % RENKLER.length] })) },
 ];
-const baslik = 'Konut fiyat endeksi';
+const baslik = 'Konut Fiyat Endeksi';
 const description =
   son && kfe
     ? `TCMB konut fiyat endeksine göre konut fiyatları ${ayAdi(son)} itibarıyla yıllık ${yuzde(son.bolgeler.TR.yillik)} arttı. İstanbul, Ankara ve İzmir ile son 24 ay.`
@@ -86,7 +86,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Konut fiyatlarının yıllık değişimi"
+            baslik="Konut Fiyatlarının Yıllık Değişimi"
             ipucu="Yüzde, aylık · Serileri açıp kapatmak için adlarına dokunun"
             kaynak="Kaynak: TCMB Konut Fiyat Endeksi (EVDS); yıllık değişim TCMB hesabı."
             siklik="ay"
@@ -100,7 +100,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 24 ay, yıllık değişim</h2>
+              <h2 class="bolum-baslik">Son 24 Ay, Yıllık Değişim</h2>
               <table class="cizelge veri-tablo">
                 <thead>
                   <tr>
@@ -128,7 +128,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Konut fiyat endeksi, Türkiye’de satılan konutların fiyatlarındaki genel değişimi izler. TCMB endeksi her ay,
                 bankaların konut kredisi için yaptırdığı değerleme raporlarına dayanarak hesaplar. Endeks düzeyi tek başına

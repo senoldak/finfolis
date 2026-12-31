@@ -1,5 +1,5 @@
 ---
-title: "Alphabet hissesi son 22 yılın en sert günlük düşüşünü yaşadı"
+title: "Alphabet Hissesi Son 22 Yılın En Sert Günlük Düşüşünü Yaşadı"
 description: "Alphabet hissesi, 29 Ekim 2026 günü bir önceki kapanışa göre yüzde 12,6 gerileyerek $283,82 seviyesinden kapandı."
 date: 2026-10-28T21:00:00.000Z
 category: "borsa"

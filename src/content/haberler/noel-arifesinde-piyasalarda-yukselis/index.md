@@ -1,5 +1,5 @@
 ---
-title: "Noel arifesinde piyasalarda yükseliş"
+title: "Noel Arifesinde Piyasalarda Yükseliş"
 description: "Dow, S&P 500 ve Nasdaq endeksleri, tatil nedeniyle kısa süren işlem haftasını yüzde 1'in üzerinde kazançla tamamlama yolunda ilerliyor. ABD ve Çin'in ticaret ateşkesini altı ay uzatma kararı piyasa duyarlılığını destekledi."
 date: 2026-12-24T16:44:04.000Z
 category: "piyasalar"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "Gelecek hafta çarşamba"
   olay: "Federal Rezerv'in aralık ayı toplantı tutanaklarının yayımlanması"
-grafik: {"baslik":"S&P 500 endeksinde hisse hareketi","simge":"sepet","birimEtiket":"oran","birim":0.2,"satirlar":[{"etiket":"Yükselen hisseler","metin":"4","deger":4},{"etiket":"Düşen hisseler","metin":"1","deger":1}]}
+grafik: {"baslik":"S&P 500 Endeksinde Hisse Hareketi","simge":"sepet","birimEtiket":"oran","birim":0.2,"satirlar":[{"etiket":"Yükselen hisseler","metin":"4","deger":4},{"etiket":"Düşen hisseler","metin":"1","deger":1}]}
 why_matters: "Piyasalardaki genel yükseliş eğilimi ve ticaret ateşkesinin uzatılması yatırımcı duyarlılığını etkilerken, Meta'nın Avrupa'daki düzenleyici engelleri şirketin teknoloji ürünleri stratejisi açısından izleniyor."
 key_points:
   - "Dow, S&P 500 ve Nasdaq endeksleri yüzde 1'in üzerinde kazanç yolunda ilerliyor"

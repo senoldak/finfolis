@@ -1,5 +1,5 @@
 ---
-title: "İtalya FTSE MIB son bir yılın zirvesinden yüzde 10'un üzerinde geriledi"
+title: "İtalya FTSE MIB Son Bir Yılın Zirvesinden Yüzde 10'un Üzerinde Geriledi"
 description: "İtalya FTSE MIB, son 12 ayın en yüksek kapanışı olan 53.717,00 puan seviyesinin yüzde 10,4 altında; son kapanış 48.121,19 puan."
 date: 2026-11-23T21:00:00.000Z
 category: "borsa"

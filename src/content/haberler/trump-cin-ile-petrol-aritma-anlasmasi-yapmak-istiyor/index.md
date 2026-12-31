@@ -1,5 +1,5 @@
 ---
-title: "Trump Çin ile petrol arıtma anlaşması yapmak istiyor"
+title: "Trump Çin ile Petrol Arıtma Anlaşması Yapmak İstiyor"
 description: "Amerika Birleşik Devletleri Başkanı Donald Trump, Amerikan petrolünün arıtılması için Çin Devlet Başkanı Xi Jinping ile anlaşmayı umduğunu açıkladı. G20 zirvesinin açılış konuşmasında yapılan bu açıklama, herhangi bir hacim, koşul veya takvim içermiyor."
 date: 2026-12-14T18:54:43.000Z
 category: "piyasalar"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "19 Kasım 2026"
   olay: "Trump, Xi ve Putin'in rafine petrol ürünleri arzını artırma planı"
-tablo: {"baslik":"Rafineri ve ithalat Verileri","sutunlar":["Gösterge","Değer","Dönem"],"satirlar":[["ABD Rafineri Kapasitesi","Yüzde 95","Mayıs-Eylül 2026"],["Rusya Rafineri İşletme","3,3 milyon varil/gün","Kasım 2026"],["Çin Rafineri Kapasitesi","18,5-18,8 milyon varil/gün","Güncel"],["Çin Ham Petrol İthalatı","9,88 milyon varil/gün","Ekim 2026"]]}
+tablo: {"baslik":"Rafineri ve İthalat Verileri","sutunlar":["Gösterge","Değer","Dönem"],"satirlar":[["ABD Rafineri Kapasitesi","Yüzde 95","Mayıs-Eylül 2026"],["Rusya Rafineri İşletme","3,3 milyon varil/gün","Kasım 2026"],["Çin Rafineri Kapasitesi","18,5-18,8 milyon varil/gün","Güncel"],["Çin Ham Petrol İthalatı","9,88 milyon varil/gün","Ekim 2026"]]}
 why_matters: "Enerji piyasalarındaki rafineri kapasitesi kısıtları ve tedarik zinciri sorunları, küresel petrol ticaretinin yönünü ve ülkeler arası iş birliği arayışlarını doğrudan etkiliyor."
 key_points:
   - "Trump, ABD petrolünün Çin'de arıtılması için anlaşma yapmayı hedefliyor."
@@ -26,7 +26,7 @@ coverAlt: "ABD rafineri kapasitesi %95"
 coverSitede: false
 ---
 
-### İş birliği arayışı
+### İş Birliği Arayışı
 
 Amerika Birleşik Devletleri Başkanı Donald Trump, 14 Aralık 2026 tarihinde Miami yakınlarındaki Doral resort otelinde düzenlenen G20 zirvesinin açılışında, Amerikan petrolünün arıtılması için Çin Devlet Başkanı Xi Jinping ile bir anlaşma yapmayı hedeflediğini duyurdu. Trump, Çin'in inşa ettiği etkileyici rafinerilere atıfta bulunarak, Başkan Xi ile petrolün arıtılması için Çin'e gönderilmesini kapsayan bir anlaşma yapmayı umduklarını söyledi. Trump, bu girişimin her iki ülke için de büyük bir anlaşma olacağını belirtti. Ancak açıklamalarda, bu iş birliğinin hacmi, şartları veya hayata geçirilmesine dair bir takvim yer almıyor.
 
@@ -34,7 +34,7 @@ Amerika Birleşik Devletleri Başkanı Donald Trump, 14 Aralık 2026 tarihinde M
 
 Çin Devlet Başkanı Xi Jinping ise zirvedeki açılış konuşmasında, ticaret dengesizliklerinin çözümünde kısıtlamalara başvurulmaması gerektiğini vurguladı. Xi, ticaret akışlarına kısıtlama getirmek yerine iş birliğinin genişletilmesinin doğru yol olduğunu ifade etti. Zirve kapsamında iki liderin özel bir akşam yemeğinde bir araya gelmesi bekleniyor. Öte yandan, Trump, Xi ve Rusya Devlet Başkanı Vladimir Putin, 19 Kasım 2026 tarihinde Shenzhen'de yayımladıkları ortak bildiride, rafine petrol ürünlerinin üretimini ve arzını artırmayı planladıklarını duyurmuşlardı.
 
-### Rafineri kapasiteleri ve pazar verileri
+### Rafineri Kapasiteleri ve Pazar Verileri
 
 Enerji Bilgi İdaresi (EIA) verilerine göre, Amerika Birleşik Devletleri'ndeki rafineriler Mayıs ile Eylül ayları arasında kapasitelerinin yüzde 95'inin üzerinde çalıştı. Bu oran, 1998 yılından bu yana ilgili aylar için kaydedilen en yüksek seviye. Uluslararası Enerji Ajansı (IEA) verilerine göre ise Rusya'nın rafineri işletme oranları, Kasım ayında son onlarca yılın en düşük seviyesi olan günde 3,3 milyon varile geriledi.
 

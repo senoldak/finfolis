@@ -1,5 +1,5 @@
 ---
-title: "İrlanda ekonomisi euro bölgesinin büyümesini destekledi"
+title: "İrlanda Ekonomisi Euro Bölgesinin Büyümesini Destekledi"
 description: "İrlanda ekonomisinin temmuz ve eylül ayları arasında gayri safi yurt içi hasıla bazında yüzde 5,5 oranında büyümesi, euro bölgesinin büyümesini beklentilerin üzerine çıkardı. Eurostat verilerine göre bu durum bölge genelindeki büyüme oranını yüzde 0,4 seviyesine taşıdı."
 date: 2026-10-31T05:55:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 1,3"
   - etiket: "Almanya Çeyreklik Büyüme"
     deger: "yüzde 0,2"
-tablo: {"baslik":"Euro Bölgesi ülkelerinin çeyreklik büyüme oranları","sutunlar":["Ülke","Büyüme Oranı"],"satirlar":[["İrlanda","yüzde 5,5"],["İspanya","yüzde 0,6"],["Hollanda","yüzde 0,6"],["Almanya","yüzde 0,2"],["İtalya","değişmedi"],["Fransa","yüzde -0,1"]]}
+tablo: {"baslik":"Euro Bölgesi Ülkelerinin Çeyreklik Büyüme Oranları","sutunlar":["Ülke","Büyüme Oranı"],"satirlar":[["İrlanda","yüzde 5,5"],["İspanya","yüzde 0,6"],["Hollanda","yüzde 0,6"],["Almanya","yüzde 0,2"],["İtalya","değişmedi"],["Fransa","yüzde -0,1"]]}
 why_matters: "İrlanda ekonomisinin yüksek büyümesi euro bölgesinin üçüncü çeyrek verilerini yukarı taşısa da artan enerji ve borçlanma maliyetleri önümüzdeki dönem için risk oluşturuyor."
 key_points:
   - "İrlanda ekonomisi temmuz ve eylül ayları arasında yüzde 5,5 büyüme kaydetti."

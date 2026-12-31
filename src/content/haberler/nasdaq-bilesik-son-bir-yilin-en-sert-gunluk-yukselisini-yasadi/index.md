@@ -1,5 +1,5 @@
 ---
-title: "Nasdaq Bileşik son bir yılın en sert günlük yükselişini yaşadı"
+title: "Nasdaq Bileşik Son Bir Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "Nasdaq Bileşik, 23 Kasım 2026 günü bir önceki kapanışa göre yüzde 6,5 yükselerek 24.089,56 puan seviyesinden kapandı."
 date: 2026-11-22T21:00:00.000Z
 category: "borsa"

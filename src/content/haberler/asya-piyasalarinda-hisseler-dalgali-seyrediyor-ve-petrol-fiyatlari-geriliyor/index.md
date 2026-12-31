@@ -1,5 +1,5 @@
 ---
-title: "Asya piyasalarında hisseler dalgalı seyrediyor ve petrol fiyatları geriliyor"
+title: "Asya Piyasalarında Hisseler Dalgalı Seyrediyor ve Petrol Fiyatları Geriliyor"
 description: "Asya'da borsa endeksleri haftaya karışık bir seyirle başlarken, petrol fiyatları geriledi. Gelişmeler bilanço sezonu öncesinde yaşandı."
 date: 2026-10-12T00:42:00.000Z
 category: "ekonomi"

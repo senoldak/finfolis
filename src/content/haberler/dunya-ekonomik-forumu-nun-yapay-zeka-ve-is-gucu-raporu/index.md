@@ -1,5 +1,5 @@
 ---
-title: "Dünya Ekonomik Forumu'nun yapay zekâ ve iş gücü raporu"
+title: "Dünya Ekonomik Forumu'nun Yapay Zekâ ve İş Gücü Raporu"
 description: "Dünya Ekonomik Forumu, 2032 yılına kadar yapay zekâ kaynaklı değişimlerle 217 milyon yeni iş alanı oluşacağını ve 128 milyon işin ortadan kalkacağını öngörüyor. Rapora göre bu süreç, küresel çapta net 89 milyon kişilik bir istihdam artışına işaret ediyor."
 date: 2026-12-03T17:16:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "19 milyon"
   - etiket: "Yapay zeka kaynaklı iş kaybı"
     deger: "18 milyon"
-tablo: {"baslik":"Sektörel istihdam artış beklentileri (2032)","sutunlar":["Sektör","Artış (Milyon)"],"satirlar":[["Tarım","12"],["İnşaat","10"],["Hemşirelik","8"]]}
+tablo: {"baslik":"Sektörel İstihdam Artış Beklentileri (2032)","sutunlar":["Sektör","Artış (Milyon)"],"satirlar":[["Tarım","12"],["İnşaat","10"],["Hemşirelik","8"]]}
 why_matters: "Yapay zekânın iş gücü piyasasında yarattığı bu dönüşüm, milyonlarca çalışanın yeniden eğitilmesini gerektiriyor ve küresel ekonomi için hem yeni fırsatlar hem de yapısal riskler barındırıyor."
 key_points:
   - "2032 yılına kadar 217 milyon yeni iş alanı oluşması ve 128 milyon işin ortadan kalkması bekleniyor."

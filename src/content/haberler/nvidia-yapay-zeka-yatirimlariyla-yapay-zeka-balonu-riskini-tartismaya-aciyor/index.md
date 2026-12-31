@@ -1,5 +1,5 @@
 ---
-title: "Nvidia yapay zeka yatırımlarıyla yapay zeka balonu riskini tartışmaya açıyor"
+title: "Nvidia Yapay Zeka Yatırımlarıyla Yapay Zeka Balonu Riskini Tartışmaya Açıyor"
 description: "Nvidia, OpenAI ve Anthropic gibi yapay zeka geliştiricilerine yaptığı yatırımlar ve finansal desteklerle dikkat çekiyor. Uzmanlar bu stratejinin piyasayı canlı tuttuğunu ancak bazı riskler barındırdığını belirtiyor."
 date: 2026-10-30T02:28:00.000Z
 category: "ekonomi"

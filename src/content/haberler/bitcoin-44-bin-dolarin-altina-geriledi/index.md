@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 44 bin doların altına geriledi"
+title: "Bitcoin 44 Bin Doların Altına Geriledi"
 description: "Lider kripto para birimi, güçlü dolar ve yoğun merkez bankası gündemiyle haftalık bazda yüzde 6,1 değer kaybetti."
 date: 2026-12-15T10:40:27.000Z
 category: "kripto"

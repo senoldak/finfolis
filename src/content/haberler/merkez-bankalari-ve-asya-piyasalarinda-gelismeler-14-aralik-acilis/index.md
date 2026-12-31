@@ -1,5 +1,5 @@
 ---
-title: "Merkez bankaları ve Asya piyasalarında gelişmeler · 14 Aralık, açılış"
+title: "Merkez Bankaları ve Asya Piyasalarında Gelişmeler · 14 Aralık, Açılış"
 description: "İngiltere Merkez Bankası'nın faiz kararı ve Asya borsalarındaki teknoloji hisselerine yönelik dalgalanmalar piyasaların takibinde. Yatırımcılar, merkez bankalarının politikalarını ve hükümetlerin piyasa istikrarı için attığı adımları izliyor."
 date: 2026-12-14T09:17:30.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "İngiltere Merkez Bankası'nın faiz kararı açıklaması"
-tablo: {"baslik":"Değerli metallerde haftalık değişim","sutunlar":["Metal","MCX Değişim (Yüzde)"],"satirlar":[["Altın","-0,59"],["Gümüş","-0,94"]]}
+tablo: {"baslik":"Değerli Metallerde Haftalık Değişim","sutunlar":["Metal","MCX Değişim (Yüzde)"],"satirlar":[["Altın","-0,59"],["Gümüş","-0,94"]]}
 why_matters: "Merkez bankalarının faiz politikaları ve teknoloji sektöründeki sermaye hareketleri, küresel piyasalarda yatırımcı kararlarını ve ekonomik büyüme beklentilerini etkiliyor."
 key_points:
   - "İngiltere'de enerji faturalarının Ocak ayında yüzde 26 artması bekleniyor."

@@ -1,5 +1,5 @@
 ---
-title: "Özel kredi piyasasında temerrütler rekor seviyeye ulaştı"
+title: "Özel Kredi Piyasasında Temerrütler Rekor Seviyeye Ulaştı"
 description: "Özel kredi piyasasında borçlarını ödeyemeyen şirketlerin sayısı, bir önceki çeyreğe göre yüzde 22 artarak rekor kırdı. Kroll Bond Rating Agency (KBRA) verilerine göre, toplam 112 borçlu yükümlülüklerini yerine getiremedi."
 date: 2026-11-07T16:21:47.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "7 Kasım 2026"
   olay: "KBRA özel kredi piyasası raporunu yayımladı"
-tablo: {"baslik":"Orta ölçekli şirketlerde temerrüt oranları","sutunlar":["Firma Ölçeği","Önceki Çeyrek","Son Çeyrek"],"satirlar":[["Alt Orta","yüzde 4,8","yüzde 5,8"],["Çekirdek Orta","yüzde 3,2","yüzde 3,7"],["Üst Orta","yüzde 2,3","yüzde 2,0"]]}
+tablo: {"baslik":"Orta Ölçekli Şirketlerde Temerrüt Oranları","sutunlar":["Firma Ölçeği","Önceki Çeyrek","Son Çeyrek"],"satirlar":[["Alt Orta","yüzde 4,8","yüzde 5,8"],["Çekirdek Orta","yüzde 3,2","yüzde 3,7"],["Üst Orta","yüzde 2,3","yüzde 2,0"]]}
 why_matters: "Özel kredi piyasasındaki bu artış, özellikle küçük ve orta ölçekli şirketlerin yüksek faiz ortamında borçlarını yönetmekte zorlandığını ve finansal kırılganlıklarının arttığını gösteriyor."
 key_points:
   - "Özel kredi piyasasında 112 borçlu temerrüde düşerek rekor kırdı."

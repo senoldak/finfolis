@@ -1,5 +1,5 @@
 ---
-title: "Metaplanet Bitcoin satışının etkisiyle zarar açıkladı"
+title: "Metaplanet Bitcoin Satışının Etkisiyle Zarar Açıkladı"
 description: "Japon şirket Metaplanet, 2026 yılının ilk dokuz ayında 170 milyon dolar net zarar etti. Şirket, bu dönemde Bitcoin varlıklarındaki değer düşüşü ve satış zararından etkilendi."
 date: 2026-11-13T18:28:29.000Z
 category: "kripto"

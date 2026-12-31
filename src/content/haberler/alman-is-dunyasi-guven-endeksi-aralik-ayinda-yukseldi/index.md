@@ -1,5 +1,5 @@
 ---
-title: "Alman iş dünyası güven endeksi aralık ayında yükseldi"
+title: "Alman İş Dünyası Güven Endeksi Aralık Ayında Yükseldi"
 description: "Avrupa'nın en büyük ekonomisinde Ifo iş iklimi endeksi 90,7 puana çıktı. Beklentilerin altında kalan bu artış, toparlanmaya dair endişeleri gündeme getirdi."
 date: 2026-12-17T10:19:47.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "2027 başı"
   olay: "Şirketlerin beklentilerine yönelik süreç"
-grafik: {"baslik":"Aralık ayı iş iklimi endeksi karşılaştırması","simge":"sepet","birimEtiket":"puan","birim":5,"satirlar":[{"etiket":"Gerçekleşen","metin":"90,7","deger":90.7},{"etiket":"Beklenti","metin":"90,8","deger":90.8}]}
+grafik: {"baslik":"Aralık Ayı İş İklimi Endeksi Karşılaştırması","simge":"sepet","birimEtiket":"puan","birim":5,"satirlar":[{"etiket":"Gerçekleşen","metin":"90,7","deger":90.7},{"etiket":"Beklenti","metin":"90,8","deger":90.8}]}
 why_matters: "Almanya, Avrupa'nın en büyük ekonomisi olduğu için buradaki iş dünyası güvenindeki değişimler, bölgenin genel ekonomik gidişatı hakkında bilgi sunuyor."
 key_points:
   - "Ifo iş iklimi endeksi aralık ayında 90,7 puana yükseldi."

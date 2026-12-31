@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve gelişmeler · 13 Aralık, açılış"
+title: "Küresel Piyasalar ve Gelişmeler · 13 Aralık, Açılış"
 description: "Küresel piyasalarda faiz beklentileri ve ticaret anlaşmaları öne çıkarken, protokol saldırısının ardından fon iadesi için teklif yapıldı. Borçlular ve yatırımcılar güncel ekonomik verileri takip ediyor."
 date: 2026-12-13T09:00:35.000Z
 category: "ekonomi"

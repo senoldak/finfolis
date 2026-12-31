@@ -1,5 +1,5 @@
 ---
-title: "Google geliştiriciler ve işletmeler için yeni yapay zeka modeli Gemini 4 Argon'u tanıttı"
+title: "Google Geliştiriciler ve İşletmeler İçin Yeni Yapay Zeka Modeli Gemini 4 Argon'u Tanıttı"
 description: "Google, geliştiriciler ve işletmeler için Gemini 4 Argon yapay zeka modelini yayınladı. Modelin API fiyatlandırması girdi tokeni başına 2 dolar, çıktı tokeni başına ise 10 dolardan başlıyor."
 date: 2026-10-13T16:01:47.000Z
 category: "ekonomi"

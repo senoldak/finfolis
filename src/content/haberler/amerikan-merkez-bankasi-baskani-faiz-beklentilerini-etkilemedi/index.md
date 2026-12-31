@@ -1,5 +1,5 @@
 ---
-title: "Amerikan Merkez Bankası başkanı faiz beklentilerini etkilemedi"
+title: "Amerikan Merkez Bankası Başkanı Faiz Beklentilerini Etkilemedi"
 description: "Amerika Birleşik Devletleri Merkez Bankası başkanı Kevin Warsh faiz toplantısı öncesinde politika değişikliğine işaret etmezken, yatırımcıların ekim ayı faiz artırım beklentileri yüzde 15 oranına geriledi."
 date: 2026-10-16T08:08:29.000Z
 category: "piyasalar"

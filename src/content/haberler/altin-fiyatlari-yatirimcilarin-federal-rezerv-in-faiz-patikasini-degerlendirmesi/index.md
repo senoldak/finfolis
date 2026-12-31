@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları yatırımcıların Federal Rezerv'in faiz patikasını değerlendirmesiyle dalgalandı"
+title: "Altın Fiyatları Yatırımcıların Federal Rezerv'in Faiz Patikasını Değerlendirmesiyle Dalgalandı"
 description: "Ortadoğu'daki gelişmeler ve Federal Rezerv'in faiz politikasına yönelik beklentilerle altın fiyatları dalgalı seyir izledi. Spot altının ons fiyatı yüzde 0,2 artışla 4.133,32 dolardan işlem gördü."
 date: 2026-10-21T20:45:58.000Z
 category: "piyasalar"

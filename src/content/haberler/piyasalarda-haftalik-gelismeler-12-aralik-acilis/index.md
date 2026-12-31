@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda haftalık gelişmeler · 12 Aralık, açılış"
+title: "Piyasalarda Haftalık Gelişmeler · 12 Aralık, Açılış"
 description: "Küresel piyasalarda altın ve kripto para birimleri gerilerken, çeşitli sektörlerde yeni gelişmeler takip edildi. Yatırımcılar ABD Merkez Bankasının kararlarını ve ekonomik verileri izliyor."
 date: 2026-12-12T08:30:52.000Z
 category: "ekonomi"

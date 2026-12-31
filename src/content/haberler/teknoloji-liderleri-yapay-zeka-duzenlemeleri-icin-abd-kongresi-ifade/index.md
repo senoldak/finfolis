@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji liderleri yapay zekâ düzenlemeleri için ABD Kongresi'nde ifade verecek"
+title: "Teknoloji Liderleri Yapay Zekâ Düzenlemeleri İçin ABD Kongresi'nde İfade Verecek"
 description: "Elon Musk, Mark Zuckerberg ve Sam Altman'ın da aralarında bulunduğu beş teknoloji yöneticisi, 9 Şubat'ta ABD Kongresi'nde ifade verecek. Oturum, yapay zekâ sistemlerine yönelik düzenleme çalışmaları kapsamında gerçekleşecek."
 date: 2026-12-30T12:56:44.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Pernod Ricard India halka arz için taslak belgeleri sundu"
+title: "Pernod Ricard India Halka Arz İçin Taslak Belgeleri Sundu"
 description: "Fransız içki grubu Pernod Ricard'ın Hindistan birimi, olası bir halka arz için piyasa düzenleyicisine gizli taslak belgeler iletti. Şirket Hindistan'da otuz yıldan uzun süredir faaliyet gösteriyor."
 date: 2026-12-21T00:46:59.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "S&P 500 son bir yılın en sert günlük yükselişini yaşadı"
+title: "S&P 500 Son Bir Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "S&P 500, 23 Kasım 2026 günü bir önceki kapanışa göre yüzde 4,7 yükselerek 7.237,17 puan seviyesinden kapandı."
 date: 2026-11-22T21:00:00.000Z
 category: "borsa"

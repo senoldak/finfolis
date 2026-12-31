@@ -1,5 +1,5 @@
 ---
-title: "Sebi vadeli işlem ve opsiyon piyasasında yeni kuralları başlatıyor"
+title: "Sebi Vadeli İşlem ve Opsiyon Piyasasında Yeni Kuralları Başlatıyor"
 description: "Sebi tarafından güncellenen Kapanış Müzayede Seansı çerçevesi, 7 Aralık 2026 tarihinde yürürlüğe giriyor. Yeni düzenleme, vadeli işlem ve opsiyon sözleşmelerinin uzlaşma yöntemini ve işlem saatlerini değiştiriyor."
 date: 2026-12-05T04:34:46.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "7 Aralık 2026"
   olay: "Yeni Kapanış Müzayede Seansı kurallarının yürürlüğe girmesi"
-tablo: {"baslik":"Türev piyasası işlem saatleri","sutunlar":["Sözleşme Türü","İşlem Bitiş Saati"],"satirlar":[["Vadesi dolan endeks türevleri","15:30"],["Hisse senedi türevleri","15:45"],["Vadesi dolmayan endeks türevleri","15:45"]]}
+tablo: {"baslik":"Türev Piyasası İşlem Saatleri","sutunlar":["Sözleşme Türü","İşlem Bitiş Saati"],"satirlar":[["Vadesi dolan endeks türevleri","15:30"],["Hisse senedi türevleri","15:45"],["Vadesi dolmayan endeks türevleri","15:45"]]}
 why_matters: "Bu değişiklikler, vadeli işlem ve opsiyon piyasasında uzlaşma fiyatlarının hesaplanma yöntemini ve işlem saatlerini değiştirerek yatırımcıların piyasa kapanışına yönelik stratejilerini yeniden düzenlemelerini gerektiriyor."
 key_points:
   - "7 Aralık 2026'da yeni Kapanış Müzayede Seansı kuralları başlıyor."

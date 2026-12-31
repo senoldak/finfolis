@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları İran endişelerinin hafiflemesiyle yatay seyretti"
+title: "Petrol Fiyatları İran Endişelerinin Hafiflemesiyle Yatay Seyretti"
 description: "Brent petrolün varili 90,80 dolar seviyesinden kapanırken piyasa yıl genelinde yüzde 40'ın üzerinde kazanca yöneldi."
 date: 2026-12-24T01:52:25.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 45.000 dolar seviyesine yakın seyrediyor"
+title: "Bitcoin 45.000 Dolar Seviyesine Yakın Seyrediyor"
 description: "ABD borsalarındaki toparlanma eğilimiyle birlikte Bitcoin, 11 Aralık 2026'da 45.620 dolar seviyesine kadar geriledikten sonra kayıplarının bir kısmını telafi etti. Petrol fiyatlarındaki düşüş piyasalarda takip edilen bir gelişme oldu."
 date: 2026-12-11T17:43:44.000Z
 category: "kripto"

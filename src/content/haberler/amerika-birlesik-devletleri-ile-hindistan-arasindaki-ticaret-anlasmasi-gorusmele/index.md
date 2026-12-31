@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri ile Hindistan arasındaki ticaret anlaşması görüşmeleri sürüyor"
+title: "Amerika Birleşik Devletleri ile Hindistan Arasındaki Ticaret Anlaşması Görüşmeleri Sürüyor"
 description: "ABD Dışişleri Bakanı Marco Rubio'nun Hindistan ziyareti öncesinde, iki ülke arasındaki uzun süredir beklenen ticaret anlaşmasının detayları ve yaşanan gecikmeler ele alınıyor. Şubat ayında varılan geçici anlaşma çerçevesinde karşılıklı tarifelerin yüzde 25'ten yüzde 18'e düşürülmesi planlanıyordu."
 date: 2026-10-18T03:45:00.000Z
 category: "ekonomi"

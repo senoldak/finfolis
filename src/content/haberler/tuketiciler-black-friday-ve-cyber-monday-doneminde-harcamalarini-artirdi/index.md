@@ -1,5 +1,5 @@
 ---
-title: "Tüketiciler Black Friday ve Cyber Monday döneminde harcamalarını artırdı"
+title: "Tüketiciler Black Friday ve Cyber Monday Döneminde Harcamalarını Artırdı"
 description: "Ekonomik belirsizliklere rağmen tüketiciler, Black Friday ve Cyber Monday döneminde hem mağazalarda hem de internette yoğun bir alışveriş gerçekleştirdi. Adobe verilerine göre Cyber Monday, 15,6 milyar dolarla tek bir günde 15 milyar dolar barajını aşan ilk çevrim içi alışveriş günü oldu."
 date: 2026-12-01T18:16:10.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "219,7 milyon"
   - etiket: "Ortalama tatil harcaması"
     deger: "346,73 dolar"
-grafik: {"baslik":"Black Friday ve Cyber Monday çevrim içi harcamaları","simge":"sepet","birimEtiket":"milyar dolar","birim":1,"satirlar":[{"etiket":"Black Friday","metin":"13,1","deger":13.1},{"etiket":"Cyber Monday","metin":"15,6","deger":15.6}]}
+grafik: {"baslik":"Black Friday ve Cyber Monday Çevrim İçi Harcamaları","simge":"sepet","birimEtiket":"milyar dolar","birim":1,"satirlar":[{"etiket":"Black Friday","metin":"13,1","deger":13.1},{"etiket":"Cyber Monday","metin":"15,6","deger":15.6}]}
 why_matters: "Tüketici harcamaları, ABD ekonomisinin genel sağlığı ve büyüme hızı için en kritik göstergelerden biri olarak kabul ediliyor."
 key_points:
   - "Cyber Monday harcamaları 15,6 milyar dolarla rekor kırdı"

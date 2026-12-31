@@ -1,5 +1,5 @@
 ---
-title: "ABD'nin çip ihracat kısıtlamaları ve piyasalar · 22 Aralık, açılış"
+title: "ABD'nin Çip İhracat Kısıtlamaları ve Piyasalar · 22 Aralık, Açılış"
 description: "ABD Kongresi, Çin'in gelişmiş yapay zekâ teknolojilerine erişimini kısıtlayan bir yasayı kabul etti. Teknoloji sektöründe Intel'in Çin pazarındaki girişimleri ve kripto varlık fonlarındaki sermaye hareketleri öne çıkıyor."
 date: 2026-12-22T09:27:56.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "3 Ocak 2027"
   olay: "Yeni seçilen Kongre üyelerinin yemin ederek göreve başlaması."
-grafik: {"baslik":"Kripto fonlarında günlük net hareket (pazartesi)","simge":"sepet","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"Ether ETF Girişi","metin":"26,6","deger":26.6},{"etiket":"Bitcoin ETF Çıkışı","metin":"216,7","deger":216.7}]}
+grafik: {"baslik":"Kripto Fonlarında Günlük Net Hareket (Pazartesi)","simge":"sepet","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"Ether ETF Girişi","metin":"26,6","deger":26.6},{"etiket":"Bitcoin ETF Çıkışı","metin":"216,7","deger":216.7}]}
 why_matters: "ABD'nin teknoloji ihracatına yönelik kısıtlamaları, küresel çip tedarik zincirini ve şirketlerin pazar stratejilerini etkiliyor. Kripto varlık fonlarındaki sermaye akışları ise yatırımcıların piyasa eğilimlerini yansıtıyor."
 key_points:
   - "ABD, Çin'e yönelik yapay zekâ çipi ihracat kontrol yasasını kabul etti."

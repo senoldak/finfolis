@@ -1,5 +1,5 @@
 ---
-title: "Hang Seng endeksi yedi ayın en düşük seviyesine geriledi"
+title: "Hang Seng Endeksi Yedi Ayın En Düşük Seviyesine Geriledi"
 description: "Bölgesel hisse senetlerindeki düşüş ve teşvik beklentilerinin azalmasıyla Hang Seng Endeksi yedi ayın en düşük seviyesine indi. Pekin yönetiminin vergi denetimleri ve uyum çalışmalarına yönelik artan odaklanması piyasaların dikkatini çekti."
 date: 2026-10-23T07:00:07.000Z
 category: "ekonomi"

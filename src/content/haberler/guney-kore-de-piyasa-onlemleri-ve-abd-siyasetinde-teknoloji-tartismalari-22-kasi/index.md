@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore'de piyasa önlemleri ve ABD siyasetinde teknoloji tartışmaları · 22 Kasım, öğle"
+title: "Güney Kore'de Piyasa Önlemleri ve ABD Siyasetinde Teknoloji Tartışmaları · 22 Kasım, Öğle"
 description: "Güney Kore hükümeti borsadaki sert düşüşlerin ardından piyasa dengeleme fonlarını devreye almaya hazırlanırken, ABD Ticaret Bakanı Howard Lutnick çip satışları nedeniyle eleştirilerin odağına yerleşti."
 date: 2026-11-22T12:51:21.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "ABD 10 yıllık tahvil faizi yüzde 5,1 seviyesinin üzerine çıktı"
+title: "ABD 10 Yıllık Tahvil Faizi Yüzde 5,1 Seviyesinin Üzerine Çıktı"
 description: "İran'a yönelik yeni askeri müdahale ihtimalinin gündeme gelmesiyle tahvil faizlerinde yükseliş görüldü. 31 Aralık 2026 itibarıyla 10 yıllık tahvilin getirisi yüzde 5,139 seviyesine ulaştı."
 date: 2026-12-31T08:59:05.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "87,85 dolar"
   - etiket: "WTI petrol varil fiyatı"
     deger: "79,85 dolar"
-grafik: {"baslik":"Petrol fiyatlarında günlük değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"ABD tipi ham petrol (WTI)","metin":"4,49","deger":4.49},{"etiket":"Brent petrol","metin":"4,23","deger":4.23}]}
+grafik: {"baslik":"Petrol Fiyatlarında Günlük Değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"ABD tipi ham petrol (WTI)","metin":"4,49","deger":4.49},{"etiket":"Brent petrol","metin":"4,23","deger":4.23}]}
 why_matters: "Tahvil faizlerindeki yükseliş, konut kredileri ve kredi kartı borçlanma maliyetleri için temel bir gösterge olduğundan piyasalar tarafından yakından takip ediliyor. Jeopolitik risklerin artması ise enerji fiyatları ve yatırımcı iştahı üzerinde doğrudan etkili oluyor."
 key_points:
   - "10 yıllık ABD tahvil faizi yüzde 5,139 seviyesine yükseldi."

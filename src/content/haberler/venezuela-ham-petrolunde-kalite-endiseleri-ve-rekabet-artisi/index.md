@@ -1,5 +1,5 @@
 ---
-title: "Venezuela ham petrolünde kalite endişeleri ve rekabet artışı"
+title: "Venezuela Ham Petrolünde Kalite Endişeleri ve Rekabet Artışı"
 description: "Venezuela'nın Merey 16 petrolünde su içeriği nedeniyle kalite sorunları yaşanıyor. Bu durum, ABD Körfezi'ndeki rafinerilerin Kanada ve Kolombiya menşeli alternatiflere yönelmesine neden oluyor."
 date: 2026-12-22T11:00:29.000Z
 category: "piyasalar"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "25-35 dolar"
   - etiket: "Tipik su oranı sınırı"
     deger: "yüzde 1"
-tablo: {"baslik":"ABD Körfezi pazarında öne çıkan ham petrol türleri","sutunlar":["Petrol Türü","Menşei"],"satirlar":[["Merey 16","Venezuela"],["Western Canadian Select","Kanada"],["Castilla","Kolombiya"]]}
+tablo: {"baslik":"ABD Körfezi Pazarında Öne Çıkan Ham Petrol Türleri","sutunlar":["Petrol Türü","Menşei"],"satirlar":[["Merey 16","Venezuela"],["Western Canadian Select","Kanada"],["Castilla","Kolombiya"]]}
 why_matters: "Venezuela ham petrolündeki su oranı kaynaklı kalite sorunları ve navlun maliyetleri, ABD Körfezi'ndeki rafinerilerin Kanada ve Kolombiya gibi alternatif kaynaklara yönelmesine yol açıyor."
 cover: kapak.png
 coverAlt: "Küresel · Venezuela ham petrolünde kalite endişeleri ve rekabet artışı"

@@ -1,5 +1,5 @@
 ---
-title: "Indeed verilerine göre Amerika'daki iş ilanlarının yüzde 7,8'inde yapay zekâ terimleri yer alıyor"
+title: "Indeed Verilerine Göre Amerika'daki İş İlanlarının Yüzde 7,8'inde Yapay Zekâ Terimleri Yer Alıyor"
 description: "Indeed Hiring Lab'in Yapay Zekâ Takipçisi'ne göre yapay zekâ terimleri kasım ayı ortasında rekor seviyeye ulaştı. Bu oran, üç yıl önceki seviyenin dört katından fazla."
 date: 2026-12-05T18:53:36.000Z
 category: "ekonomi"

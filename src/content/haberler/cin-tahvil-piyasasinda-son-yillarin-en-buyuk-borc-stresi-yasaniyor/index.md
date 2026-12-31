@@ -1,5 +1,5 @@
 ---
-title: "Çin tahvil piyasasında son yılların en büyük borç stresi yaşanıyor"
+title: "Çin Tahvil Piyasasında Son Yılların En Büyük Borç Stresi Yaşanıyor"
 description: "Yerel yönetimlerin desteklediği şirketlerin borç ödemelerinde yaşanan aksamalar, tahvil piyasasında son dört yılın en sert satış dalgasına yol açtı. Çin'in en zengin eyaletindeki Zhuhai Huafa Group Co. şirketinin iki borç ödemesini geciktirmesi piyasalardaki endişeleri artırdı."
 date: 2026-12-09T23:22:09.000Z
 category: "piyasalar"

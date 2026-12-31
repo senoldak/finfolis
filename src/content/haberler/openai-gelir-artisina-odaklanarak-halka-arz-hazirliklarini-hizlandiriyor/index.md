@@ -1,5 +1,5 @@
 ---
-title: "OpenAI gelir artışına odaklanarak halka arz hazırlıklarını hızlandırıyor"
+title: "OpenAI Gelir Artışına Odaklanarak Halka Arz Hazırlıklarını Hızlandırıyor"
 description: "Şirket, 2027 yılında yapılması planlanan halka arz öncesinde çalışanlarına gelir artışını temel öncelik haline getirmeleri talimatını verdi. Kasım 2026 sonu itibarıyla yıllıklandırılmış gelir hızı yaklaşık 50 milyar dolar seviyesinde gerçekleşti."
 date: 2026-12-04T19:15:42.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve bankacılık gelişmeleri · 23 Aralık, kapanış"
+title: "Küresel Piyasalar ve Bankacılık Gelişmeleri · 23 Aralık, Kapanış"
 description: "ABD'de enflasyon verileri ve faiz artırımı beklentileri piyasaların odağında yer alırken Dubai bankacılık sektöründe birleşme adımı atıldı."
 date: 2026-12-24T05:07:50.000Z
 category: "piyasalar"

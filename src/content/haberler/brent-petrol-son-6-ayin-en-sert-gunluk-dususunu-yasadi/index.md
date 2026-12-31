@@ -1,5 +1,5 @@
 ---
-title: "Brent petrol son 6 ayın en sert günlük düşüşünü yaşadı"
+title: "Brent Petrol Son 6 Ayın En Sert Günlük Düşüşünü Yaşadı"
 description: "Brent petrol, 2 Kasım 2026 günü bir önceki kapanışa göre yüzde 10,9 gerileyerek $104,77 seviyesinden kapandı."
 date: 2026-11-01T21:00:00.000Z
 category: "piyasalar"

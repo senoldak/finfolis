@@ -1,5 +1,5 @@
 ---
-title: "DBS'ye göre İran'ın petrol ablukası savaşı yeniden tetikleyebilir"
+title: "DBS'ye Göre İran'ın Petrol Ablukası Savaşı Yeniden Tetikleyebilir"
 description: "Bankaya göre İran'ın petrol ihracatındaki kısıtlamalar devam ederse çatışmalar büyüme riski taşıyor. Analistler Brent ham petrol fiyatları için farklı senaryolar paylaştı."
 date: 2026-12-23T14:00:00.000Z
 category: "piyasalar"

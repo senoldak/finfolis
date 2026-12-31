@@ -11,7 +11,7 @@ dizi:
   sira: 6
   toplam: 6
 uretim: yazi-isleri
-title: "Fon çıkışları sürerken bankaların tasarruf mevduatı faizi ayrıştı"
+title: "Fon Çıkışları Sürerken Bankaların Tasarruf Mevduatı Faizi Ayrıştı"
 description: "TCMB raporuna göre yatırım fonu kaynağına daha çok dayanan bankaların tasarruf mevduatı faizi, diğer bankalara göre yukarıda kaldı. Ticari mevduatta istatistiki olarak anlamlı bir fark bulunmadı."
 category: "piyasalar"
 why_matters: "Sektör ortalaması gerilerken mevduat faizi her bankada aynı ölçüde değişmedi. Rapor, farkı bankanın fon kaynağına ne kadar dayandığıyla birlikte inceliyor."
@@ -27,7 +27,7 @@ Bankaların yeni açılan TL tasarruf mevduatına uyguladığı ortalama faiz, 2
 
 Mevduat sahibi açısından bakıldığında, aynı haftalarda verilen faiz, bankanın fon kaynağına ne kadar dayandığına göre farklı seyretti. Fark tasarruf mevduatında belirgin, ticari mevduatta ise istatistiki olarak ayırt edilemiyor.
 
-## Fon bağımlılığı yüksek bankalar tasarruf faizinde ayrıştı
+## Fon Bağımlılığı Yüksek Bankalar Tasarruf Faizinde Ayrıştı
 
 TCMB, bankaları fon bağımlılığına göre ikiye ayırıyor ve bu ölçüyü raporda “yatırım fonları kaynaklı TL yükümlülüklerin toplam TL mevduat yükümlülüklerine oranı” diye tanımlıyor. Yatırım fonları topladıkları paranın bir bölümünü bankada mevduat olarak tutuyor; oran, bir bankanın TL kaynağında bu paranın ne kadar yer kapladığını gösteriyor.
 
@@ -40,7 +40,7 @@ Tahminin çevresindeki belirsizlik yine de az sayılmaz. Temel modelin 2,07 puan
 ![Çubuk grafik: Anlamlı fark tasarruf mevduatında bulundu, ticari mevduatta bulunmadı: Tasarruf: Temel model: 2,072, Mevduat/aktif: 1,947, Likidite: 2,352, Mevduat dışı: 2,201, Özkaynak: 1,884; Ticari: Temel model: −0,605, Mevduat/aktif: −0,613, Likidite: −0,297, Mevduat dışı: −0,583, Özkaynak: −0,349.](./graf-1.svg)
 *Yüksek fon bağımlılığı olan bankaların faiz değişiminde diğerlerinden farkı, puan; ticari katsayılar istatistiki olarak anlamlı değil. Kaynak: TCMB.*
 
-## Fark, tasfiye kararından önce oluşmuştu
+## Fark, Tasfiye Kararından Önce Oluşmuştu
 
 Olayların sırası, sonucun nasıl okunacağını belirliyor. Sermaye Piyasası Kurulu (SPK) 28 Ağustos 2026'da yatırım fonlarına ilişkin rehberini değiştirdi ve para piyasası fonlarında mevduat ve katılma hesaplarının payını varlıkların en çok %50'siyle sınırlayan kuralı, unvanında para piyasası geçen serbest fonlara da getirdi; uyum için 31 Mart 2027'ye kadar süre tanındı. SPK ayrıca 17 Eylül 2026'da yedi portföy yönetim şirketinin kurucusu olduğu 131 yatırım fonunun tasfiyesine karar verdi.
 
@@ -50,13 +50,13 @@ Zirvenin ardından fark bir miktar daraldı; rapor bu daralmanın, TCMB'nin bank
 
 TCMB'nin Enflasyon Raporu'ndaki ayrı bir incelemeye göre, faaliyetine devam eden fonlardan 28 Ağustos ile 17 Eylül 2026 arasında yaklaşık 226 milyar TL net çıkış oldu. Finansal İstikrar Raporu ise getiri etkisini ayıklayıp kapatılan fonları dışarıda bırakıyor ve eylülden 20 Kasım 2026'ya kadarki toplam çıkışı 1,2 trilyon TL olarak veriyor. Dönemleri ve kapsamları tam örtüşmeyen bu iki rakam, faiz farkının toplam çıkışın küçük bir bölümü gerçekleşmişken ortaya çıktığını düşündürüyor.
 
-## Ticari mevduatta aynı ayrışma görülmüyor
+## Ticari Mevduatta Aynı Ayrışma Görülmüyor
 
 Sonuç, ticari mevduatta başka. Aynı bankalar ve haftalar için aynı yöntemle yapılan hesapta fon bağımlılığı yüksek grubun ticari mevduat faizi, öteki gruba göre eksi yönde ayrılıyor. Katsayılar −0,30 puan ile −0,61 puan arasında değişiyor, ancak hiçbiri istatistiki olarak anlamlı değil.
 
 Anlamlı olmayan bir katsayı, etkinin sıfır olduğunu kanıtlamıyor; eldeki veriyle sıfırdan ayırt edilemediğini söylüyor. Temel modelde −0,605 puan olan katsayının standart hatası 0,49 puan. Tasarruf mevduatında beş kurulumun hepsi anlamlı bir fark verirken ticari mevduatta hiçbirinin vermemesi, ayrışmanın mevduatın türüne göre değiştiğine işaret ediyor.
 
-## Rapora göre bazı bankaların likidite ihtiyacı arttı
+## Rapora Göre Bazı Bankaların Likidite İhtiyacı Arttı
 
 Fon tarafındaki hareketi TCMB, bankaların nakit ihtiyacıyla ilişkilendiriyor. Rapora göre “söz konusu gelişme fonlardan yüksek tutarda mevduat sağlayan bankaların likidite ihtiyacını artırmaktadır”; bu cümle, raporun bir ila üç ay vadeli TL mevduat faizini ele aldığı paragrafta geçiyor.
 
@@ -64,7 +64,7 @@ Raporun bulguları, bu bankaların çıkış baskısını ticari mevduat için r
 
 Ticari mevduat için ise rapor temkinli bir dil seçiyor: “bankaların faiz rekabeti yoluyla kısa sürede yeni ticari mevduat çekme kapasitesi sınırlı olabilir”. TCMB burada bir olasılıktan söz ediyor; cümle, ticari mevduattaki sonuç için ölçülmüş bir neden vermiyor.
 
-## Fondan çıkan paranın önemli bölümü mevduata yöneldi
+## Fondan Çıkan Paranın Önemli Bölümü Mevduata Yöneldi
 
 Bankalar bir kanaldan kaynak kaybederken başka bir kanaldan kaynak topladı. Rapora göre 28 Ağustos ile 6 Kasım 2026 arasında menkul kıymet yatırım fonlarının mevduat ve ters repo bakiyesi yaklaşık 600 milyar TL azaldı. Tasarruf mevduatı ile fonlar dışındaki ticari mevduatın toplamı ise yaklaşık 1 trilyon TL arttı ve bu artışın yarısından fazlası tasarruf mevduatından geldi.
 
@@ -77,7 +77,7 @@ Para piyasası ve benzeri fonların toplam büyüklüğü 28 Ağustos 2026'da 3,
 ![Ağaç harita: Para piyasası fonlarındaki azalışın en büyük bölümü yurt içi tüzel kişilerden geldi: Azalış: Yurt içi tüzel: 569 milyar TL, Yurt içi gerçek: 295 milyar TL, Yurt dışı tüzel: 212 milyar TL.](./graf-2.svg)
 *Para piyasası ve benzeri fonlardaki azalışın yatırımcı grubuna dağılımı, ağustos sonundan kasım başına. Kaynak: TCMB.*
 
-## Sektör ortalaması gerilerken tasarruf ve ticari faizin arası açıldı
+## Sektör Ortalaması Gerilerken Tasarruf ve Ticari Faizin Arası Açıldı
 
 Bankalar arası fark, genel bir gerilemenin içinde oluştu. TCMB 1 Mart 2026'da ara verdiği bir hafta vadeli repo ihalelerine ağustos sonunda yeniden başladı. Bankaların merkez bankasından sağladığı kaynağın ortalama maliyeti, yani ortalama fonlama maliyeti, 21 Ağustos 2026'da %40 iken 24 Ağustos 2026'da %37'ye indi. [%37 düzeyindeki politika faizinin](/haber/politika-faizi-ile-enflasyon-farki-eylul-2026/) [%36'ya çekildiği ekim kararı](/haber/tcmb-faiz-karari-ekim-2026-fonlama-maliyeti/) da incelenen döneme denk geliyor.
 
@@ -93,7 +93,7 @@ Ticari mevduatın faizi aynı aralıkta 5,19 puan geriledi, yani tasarruf mevdua
 
 Rapordaki başka bir karşılaştırma da mevduat faizinin piyasa faizinden yavaş indiğini gösteriyor. 21 Ağustos ile 6 Kasım 2026 arasında gecelik referans faiz TLREF bileşik bazda 5,86 puan gerilerken, bir ila üç ay vadeli TL mevduatta gerileme 4,67 puanda kaldı. Bu karşılaştırma tek bir vade grubunu kapsıyor ve 6 Kasım 2026'da bitiyor; yukarıdaki haftalık ortalamalar ise bütün vadeleri içeriyor.
 
-## Aralıkta ticari mevduat faizi tasarruf faizinin üzerine çıktı
+## Aralıkta Ticari Mevduat Faizi Tasarruf Faizinin Üzerine Çıktı
 
 Raporun banka gruplarını karşılaştıran modeli 13 Kasım 2026'da bitiyor; sonraki haftalarda faizlerin yönü değişti. TCMB 26 Kasım 2026'da haftalık repo ihalelerine yeniden ara verdi. Ortalama fonlama maliyeti 18 Aralık 2026'da %39 düzeyindeydi; bu, 13 Kasım 2026'daki düzeyin 3 puan üzerinde.
 
@@ -106,7 +106,7 @@ Bu verilerden, raporun bankalar arasında bulduğu faiz farkının aralık ayın
 
 Modelin kapsadığı dönem için iki gözlem bir arada geçerli. Tasarruf faizinin ortalaması, fonlama maliyetinin düştüğü haftalarda geriledi; fon kaynağına daha çok dayanan bankaların faizi ise bu gerilemenin içinde diğerlerine göre yukarıda kaldı.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Yazının ana kaynağı, TCMB'nin Kasım 2026 tarihli Finansal İstikrar Raporu. Fon çıkışları ile mevduat fiyatlamasını inceleyen kısmı, basılı numaralarıyla s. 56, s. 57, s. 58, s. 59 ve s. 60'tan okuduk. Mevduat faizinin genel seyri s. 51'de, fon verileri s. 77, s. 78 ve s. 79'da yer alıyor. Raporun modeli kalkınma ve yatırım bankalarını, katılım bankalarını ve dijital bankaları kapsamıyor.
 

@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda yapay zeka harcamaları endişesiyle hisseler düştü"
+title: "Küresel Piyasalarda Yapay Zeka Harcamaları Endişesiyle Hisseler Düştü"
 description: "Yapay zeka yatırımlarının maliyetine yönelik endişeler küresel hisse senedi piyasalarında düşüşe yol açarken, yatırımcılar güvenli liman olarak ABD tahvillerine yöneldi. MSCI küresel endeksi yüzde 1,4 oranında geriledi."
 date: 2026-10-30T16:46:32.000Z
 category: "ekonomi"

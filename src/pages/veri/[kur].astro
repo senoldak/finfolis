@@ -31,7 +31,7 @@ const degisim =
   gecmis.length > 1 && gecmis[0].tarih === kur?.tarih
     ? Math.round(((gecmis[0].v.satis - gecmis[1].v.satis) / gecmis[1].v.satis) * 1000) / 10
     : undefined;
-const baslik = `${sayfa.ad} kuru bugün`;
+const baslik = `${sayfa.ad} Kuru Bugün`;
 const description = k
   ? `${sayfa.ad} kuru: TCMB'nin ${gunYaz(kur!.tarih)} tarihli gösterge niteliğindeki kuruna göre döviz satış ${sayiYaz(k.dovizSatis)} TL. Son 30 iş günü tablosu.`
   : `${sayfa.ad} kuru: TCMB gösterge niteliğindeki döviz kurları.`;
@@ -143,7 +143,7 @@ const digerleri = KUR_SAYFALARI.filter((s) => s.slug !== sayfa.slug);
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son {gecmis.length} iş günü</h2>
+              <h2 class="bolum-baslik">Son {gecmis.length} İş Günü</h2>
               <table class="cizelge veri-tablo">
                 <thead>
                   <tr>
@@ -165,7 +165,7 @@ const digerleri = KUR_SAYFALARI.filter((s) => s.slug !== sayfa.slug);
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 TCMB, gösterge niteliğindeki döviz kurlarını her iş günü saat 15.30’da ilan eder. Bu kurlar resmi işlemlerde ve
                 birçok sözleşmede referans olarak kullanılır; bankaların ve döviz bürolarının gün içinde uyguladığı kurlar

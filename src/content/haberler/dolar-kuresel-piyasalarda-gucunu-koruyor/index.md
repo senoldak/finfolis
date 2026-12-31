@@ -1,5 +1,5 @@
 ---
-title: "Dolar küresel piyasalarda gücünü koruyor"
+title: "Dolar Küresel Piyasalarda Gücünü Koruyor"
 description: "Küba saldırıları, çip anlaşmazlığı ve Orta Doğu'daki olaylar yatırımcıları güvenli varlıklara yöneltti. Dolar endeksi 106,394 seviyesinde yatay seyretti."
 date: 2026-12-29T11:00:21.000Z
 category: "piyasalar"

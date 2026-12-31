@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 64"
   - etiket: "Güncel fiyat"
     deger: "50.000 dolar altı"
-tablo: {"baslik":"Kurum ve uzmanların 2027 Bitcoin tahminleri","sutunlar":["Kurum/Uzman","Tahmin (Dolar)"],"satirlar":[["Carol Alexander","25.000 - 75.000"],["Sid Powell","120.000"],["TD Cowen","104.000"],["Standard Chartered","100.000"]]}
+tablo: {"baslik":"Kurum ve Uzmanların 2027 Bitcoin Tahminleri","sutunlar":["Kurum/Uzman","Tahmin (Dolar)"],"satirlar":[["Carol Alexander","25.000 - 75.000"],["Sid Powell","120.000"],["TD Cowen","104.000"],["Standard Chartered","100.000"]]}
 why_matters: "Bitcoin'deki fiyat hareketleri, küresel faiz oranlarındaki değişimlerin ve teknoloji odaklı varlıklara yönelik risk iştahının bir göstergesi olarak takip ediliyor."
 key_points:
   - "Bitcoin 2026 yılında yüzde 45 değer kaybetti."

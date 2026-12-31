@@ -1,5 +1,5 @@
 ---
-title: "Rus ham petrolü denizde 155 milyon varil ile rekor seviyeye ulaştı"
+title: "Rus Ham Petrolü Denizde 155 Milyon Varil ile Rekor Seviyeye Ulaştı"
 description: "Denizdeki Rus ham petrolü miktarı, rafineri aksaklıkları ve uzayan nakliye rotaları nedeniyle 155 milyon varil ile rekor kırdı. Bu hacmin büyük bir kısmı hâlâ alıcılara doğru hareket etmeye devam ediyor."
 date: 2026-12-15T20:00:00.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Analistlerin Rus petrolünün Hindistan pazarındaki payını koruyacağını öngördüğü dönem."
-tablo: {"baslik":"Brent ve Dubai petrolü fiyat farkı (aylık ortalama)","sutunlar":["Dönem","Prim (Dolar)"],"satirlar":[["Kasım 2026","4,30"],["Aralık 2026","15,00"]]}
-grafik: {"baslik":"Rusya'nın Kasım ayı petrol verileri","simge":"sepet","birimEtiket":"milyon varil/gün","birim":0.2,"satirlar":[{"etiket":"Baltık ihracatı","metin":"1,8","deger":1.8},{"etiket":"Rafineri işletimi","metin":"3,2","deger":3.2}]}
+tablo: {"baslik":"Brent ve Dubai Petrolü Fiyat Farkı (Aylık Ortalama)","sutunlar":["Dönem","Prim (Dolar)"],"satirlar":[["Kasım 2026","4,30"],["Aralık 2026","15,00"]]}
+grafik: {"baslik":"Rusya'nın Kasım Ayı Petrol Verileri","simge":"sepet","birimEtiket":"milyon varil/gün","birim":0.2,"satirlar":[{"etiket":"Baltık ihracatı","metin":"1,8","deger":1.8},{"etiket":"Rafineri işletimi","metin":"3,2","deger":3.2}]}
 why_matters: "Denizdeki petrol miktarının rekor seviyeye ulaşması, rafineri aksaklıkları ve lojistik zorlukların küresel enerji tedarik zinciri üzerindeki etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Denizdeki Rus ham petrolü 155 milyon varil ile rekor seviyeye ulaştı."

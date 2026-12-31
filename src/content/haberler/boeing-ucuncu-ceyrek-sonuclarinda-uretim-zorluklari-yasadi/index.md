@@ -1,5 +1,5 @@
 ---
-title: "Boeing üçüncü çeyrek sonuçlarında üretim zorlukları yaşadı"
+title: "Boeing Üçüncü Çeyrek Sonuçlarında Üretim Zorlukları Yaşadı"
 description: "Boeing, ticari uçak bölümündeki üretim gecikmeleri ve tedarik zinciri sorunları nedeniyle üçüncü çeyrekte beklenenden büyük bir zarar açıkladı. Şirketin hisseleri piyasa öncesi işlemlerde yüzde 2,5 düştü."
 date: 2026-10-27T14:11:00.000Z
 category: "ekonomi"

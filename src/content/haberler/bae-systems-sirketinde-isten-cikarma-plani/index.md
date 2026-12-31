@@ -1,5 +1,5 @@
 ---
-title: "BAE Systems şirketinde işten çıkarma planı"
+title: "BAE Systems Şirketinde İşten Çıkarma Planı"
 description: "Savunma üreticisi BAE Systems, merkez ofisi ve hava sektöründe 1.070 kişiye varan işten çıkarma planı açıkladı. Sendika genel sekreteri Sharon Graham hükümet müdahalesi çağrısında bulundu."
 date: 2026-11-18T21:47:46.000Z
 category: "ekonomi"

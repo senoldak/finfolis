@@ -1,5 +1,5 @@
 ---
-title: "Ueno Bank'ın çöküşü Paraguay'da siyasi krize yol açtı"
+title: "Ueno Bank'ın Çöküşü Paraguay'da Siyasi Krize Yol Açtı"
 description: "Paraguay'da bir dijital bankanın batması kısa sürede siyasi bir krize dönüşerek devlet başkanının görevden uzaklaştırılmasına neden oldu. Bankanın yaklaşık 3 milyon müşterisi bulunuyor."
 date: 2026-11-13T16:10:39.000Z
 category: "ekonomi"

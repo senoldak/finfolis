@@ -1,5 +1,5 @@
 ---
-title: "Heliostar üçüncü çeyrek finansal ve operasyonel sonuçlarını açıkladı"
+title: "Heliostar Üçüncü Çeyrek Finansal ve Operasyonel Sonuçlarını Açıkladı"
 description: "Heliostar, 2026 yılının üçüncü çeyreğinde rekor maden işletme kârı ve nakit bakiyesi elde etti. Şirket bu dönemde 14.481 ons altın üretti."
 date: 2026-11-15T14:57:59.000Z
 category: "piyasalar"

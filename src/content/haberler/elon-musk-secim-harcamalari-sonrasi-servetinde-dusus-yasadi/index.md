@@ -1,5 +1,5 @@
 ---
-title: "Elon Musk seçim harcamaları sonrası servetinde düşüş yaşadı"
+title: "Elon Musk Seçim Harcamaları Sonrası Servetinde Düşüş Yaşadı"
 description: "Elon Musk, 2026 ara seçimlerinde Cumhuriyetçi adaylara yaklaşık 474 milyon dolar bağışta bulundu. Seçim sonuçlarının ardından Musk'ın şirket hisselerindeki değer kaybı nedeniyle servetinde 30 milyar dolarlık bir azalma görüldü."
 date: 2026-11-05T11:33:21.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.2ufegfOMW8fTLjhw.pTigQ8up2i1Tr3v9XhgkPbns8W5ilB2egjap+rq4yI1qffjZfggyd4aAVeN3AHpcCq0rqcFkJPh2OsgsNDpY2e+lmTVlmRVYD+TOQLw/fuczd7wMj+2BXKpWWl80yt7E89dkSqyWR4Z4OcMsHOLAwy9jcaWp940xo3I="
-tablo: {"baslik":"Seçim sonrası hisse senedi değişimleri","sutunlar":["Şirket","Değişim Oranı"],"satirlar":[["SpaceX","yüzde 7,6"],["Tesla","yüzde 5,7"]]}
+tablo: {"baslik":"Seçim Sonrası Hisse Senedi Değişimleri","sutunlar":["Şirket","Değişim Oranı"],"satirlar":[["SpaceX","yüzde 7,6"],["Tesla","yüzde 5,7"]]}
 why_matters: "Musk'ın siyasi harcamalarının şirketlerinin piyasa değeri üzerindeki yansıması, büyük yatırımcıların siyasi tercihlerinin finansal piyasalardaki etkisini göstermesi açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "ABD · Elon Musk seçim harcamaları sonrası servetinde düşüş yaşadı"

@@ -1,5 +1,5 @@
 ---
-title: "Hindistan ve Avrupa Birliği ticaret anlaşması imzaladı"
+title: "Hindistan ve Avrupa Birliği Ticaret Anlaşması İmzaladı"
 description: "Yaklaşık 20 yıllık müzakerelerin ardından imzalanan anlaşma, 2 milyar kişilik bir pazarı kapsıyor. Taraflar 2026 mali yılında yaklaşık 220 milyar dolarlık mal ve hizmet ticareti gerçekleştirdi."
 date: 2026-12-17T06:22:05.000Z
 category: "ekonomi"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "Mart 2027"
   olay: "Dokuz serbest ticaret anlaşmasının tamamlanmasıyla Hindistan'ın 38 ülkeye tercihli erişim sağlaması bekleniyor."
-tablo: {"baslik":"Bazı ürünlerde gümrük vergisi değişimleri","sutunlar":["Ürün","Eski Vergi","Yeni Vergi"],"satirlar":[["Premium şarap","yüzde 150","yüzde 20"],["İşlenmiş gıda","yüzde 50","yüzde 0"]]}
-grafik: {"baslik":"Bazı ürünlerde gümrük vergisi değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":10,"satirlar":[{"etiket":"Premium şarap (başlangıç)","metin":"150","deger":150},{"etiket":"Premium şarap (yeni)","metin":"20","deger":20},{"etiket":"İşlenmiş gıda (başlangıç)","metin":"50","deger":50},{"etiket":"İşlenmiş gıda (yeni)","metin":"0","deger":0}]}
+tablo: {"baslik":"Bazı Ürünlerde Gümrük Vergisi Değişimleri","sutunlar":["Ürün","Eski Vergi","Yeni Vergi"],"satirlar":[["Premium şarap","yüzde 150","yüzde 20"],["İşlenmiş gıda","yüzde 50","yüzde 0"]]}
+grafik: {"baslik":"Bazı Ürünlerde Gümrük Vergisi Değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":10,"satirlar":[{"etiket":"Premium şarap (başlangıç)","metin":"150","deger":150},{"etiket":"Premium şarap (yeni)","metin":"20","deger":20},{"etiket":"İşlenmiş gıda (başlangıç)","metin":"50","deger":50},{"etiket":"İşlenmiş gıda (yeni)","metin":"0","deger":0}]}
 why_matters: "Küresel ticaretin belirsizleştiği bir dönemde, bu anlaşma iki büyük ekonominin tedarik zincirlerini güçlendirmesi ve pazar erişimini artırması açısından önem taşıyor."
 key_points:
   - "Hindistan ve AB arasında 220 milyar dolarlık ticaret hacmi"

@@ -1,5 +1,5 @@
 ---
-title: "IMF başkanı yapay zeka ve savaş risklerine karşı iş birliği çağrısı yaptı"
+title: "IMF Başkanı Yapay Zeka ve Savaş Risklerine Karşı İş Birliği Çağrısı Yaptı"
 description: "Uluslararası Para Fonu başkanı, yapay zeka ve savaş risklerine karşı küresel iş birliği çağrısında bulunurken Washington yönetimi ekonomik ivmeyi övdü. IMF, 2026 yılı küresel büyüme tahminini yüzde 3,1 olarak açıkladı."
 date: 2026-10-16T13:07:39.000Z
 category: "ekonomi"

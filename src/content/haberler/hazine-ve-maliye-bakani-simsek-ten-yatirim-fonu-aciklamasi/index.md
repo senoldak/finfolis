@@ -1,5 +1,5 @@
 ---
-title: "Hazine ve Maliye Bakanı Şimşek'ten yatırım fonu açıklaması"
+title: "Hazine ve Maliye Bakanı Şimşek'ten Yatırım Fonu Açıklaması"
 description: "Hazine ve Maliye Bakanı Mehmet Şimşek, sorunlu yatırım fonlarının tasfiyesiyle yatırımcılara yaklaşık 200 milyar Türk lirası ödendiğini ve açıklamanın 7 Aralık 2026 tarihinde yapıldığını söyledi."
 date: 2026-12-08T06:13:11.000Z
 category: "ekonomi"

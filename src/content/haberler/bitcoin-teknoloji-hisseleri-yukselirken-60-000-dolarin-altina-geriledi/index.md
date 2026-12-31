@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin teknoloji hisseleri yükselirken 60.000 doların altına geriledi"
+title: "Bitcoin Teknoloji Hisseleri Yükselirken 60.000 Doların Altına Geriledi"
 description: "Nasdaq endeksinin yükseldiği 27 Kasım'da Bitcoin 58.700 dolara kadar gerilerken, spot Bitcoin fonlarından 389 milyon dolar net çıkış kaydedildi."
 date: 2026-11-28T18:30:20.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Kasım 2026"
   olay: "ABD borsalarında Şükran Günü sonrası ilk tam gün seansı gerçekleşecek."
-tablo: {"baslik":"Piyasa verileri karşılaştırması (25-27 Kasım 2026)","sutunlar":["Gösterge","25 Kasım Çarşamba","27 Kasım Cuma"],"satirlar":[["Nasdaq Kapanış","23.585,80","24.129,50"],["ETF Net Çıkış","453 milyon dolar","389 milyon dolar"],["Coinbase İşlem Hacmi","6.600 BTC","8.437 BTC"]]}
+tablo: {"baslik":"Piyasa Verileri Karşılaştırması (25-27 Kasım 2026)","sutunlar":["Gösterge","25 Kasım Çarşamba","27 Kasım Cuma"],"satirlar":[["Nasdaq Kapanış","23.585,80","24.129,50"],["ETF Net Çıkış","453 milyon dolar","389 milyon dolar"],["Coinbase İşlem Hacmi","6.600 BTC","8.437 BTC"]]}
 why_matters: "Bitcoin'in teknoloji hisseleriyle olan korelasyonunun zayıflaması ve 60.000 dolar psikolojik sınırının altına inmesi, yatırımcı iştahındaki değişimi göstermesi açısından kritiktir."
 cover: kapak.png
 coverAlt: "Bitcoin son altı ay günlük kapanış grafiği: altı ayda −%18,4, son kapanış $59.866,37"

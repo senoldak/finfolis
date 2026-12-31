@@ -77,8 +77,8 @@ const araliYaz = (k: { alt: number; ust: number | null }) =>
   k.ust == null ? `%${sayiYaz(k.alt, 0)} ve üstü` : `%${sayiYaz(k.alt, 0)}–${sayiYaz(k.ust, 2)}`;
 const dagilimlar = dagilim
   ? [
-      { id: 'ay12', baslik: '12 ay sonrası', d: dagilim.ay12 },
-      { id: 'ay24', baslik: '24 ay sonrası', d: dagilim.ay24 },
+      { id: 'ay12', baslik: '12 Ay Sonrası', d: dagilim.ay12 },
+      { id: 'ay24', baslik: '24 Ay Sonrası', d: dagilim.ay24 },
     ].map((x) => {
       const kutular = doluKutular(x.d);
       return { ...x, kutular, enCok: Math.max(...kutular.map((k) => k.pay), 1) };
@@ -86,7 +86,7 @@ const dagilimlar = dagilim
   : [];
 
 const yuzde = (n: number) => yuzdeYaz(n);
-const baslik = 'Beklenti anketleri';
+const baslik = 'Beklenti Anketleri';
 const description =
   son && sonHane
     ? `${ayAdi(son)} anketlerinde 12 ay sonrası yıllık enflasyon beklentisi piyasa katılımcılarında ${yuzde(son.piyasa)}, reel kesimde ${yuzde(son.reel)}, hanehalkında ${yuzde(son.hanehalki)}. Enflasyonun artmasını bekleyen hanehalkı payı ${yuzde(sonHane.uzerinde)}. TCMB anketleri.`
@@ -130,7 +130,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Beklenti anketleri: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
+<Base title={`Beklenti Anketleri: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -172,7 +172,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="12 ay sonrası enflasyon beklentisi"
+            baslik="12 Ay Sonrası Enflasyon Beklentisi"
             ipucu="Yüzde, anket ayından 12 ay sonrası için beklenen yıllık enflasyon · Kesikli çizgi o ay açıklanan gerçekleşen yıllık enflasyondur"
             kaynak="Kaynak: TCMB anketleri (TCMB EVDS); gerçekleşen enflasyon TÜİK."
             siklik="ay"
@@ -184,7 +184,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 ay</h2>
+              <h2 class="bolum-baslik">Son 12 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -211,7 +211,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 TCMB üç ayrı kesime aynı soruyu sorar: 12 ay sonra yıllık enflasyon yüzde kaç olur? Piyasa Katılımcıları Anketi
                 finans ve reel sektördeki uzmanlara, İktisadi Yönelim Anketi imalat sanayi firmalarına, Hanehalkı Beklenti
@@ -225,7 +225,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <ZamanGrafik
-            baslik="Hanehalkı: enflasyon 12 ay sonra nerede olacak?"
+            baslik="Hanehalkı: Enflasyon 12 Ay Sonra Nerede Olacak?"
             ipucu="Yanıtların yüzdesi · Soru, son açıklanan yıllık enflasyona göre 12 ay sonrasını sorar · Hanehalkı Beklenti Anketi, 2026’dan"
             kaynak="Kaynak: TCMB, Hanehalkı Beklenti Anketi (TCMB EVDS)."
             siklik="ay"
@@ -236,7 +236,7 @@ const jsonLd = sayfaSemasi({
           />
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Hanehalkı: fiyatı en çok artan gruplar, {ayAdi(sonHane)}</h2>
+            <h2 class="bolum-baslik">Hanehalkı: Fiyatı En Çok Artan Gruplar, {ayAdi(sonHane)}</h2>
             <div class="tablo-sarma">
               <table class="cizelge veri-tablo">
                 <thead>
@@ -265,7 +265,7 @@ const jsonLd = sayfaSemasi({
 
           {dagilim && (
             <section class="bolum">
-              <h2 class="bolum-baslik">Piyasa katılımcılarının beklentisinin dağılımı, {ayAdi(dagilim)}</h2>
+              <h2 class="bolum-baslik">Piyasa Katılımcılarının Beklentisinin Dağılımı, {ayAdi(dagilim)}</h2>
               <p class="veri-notu">
                 Katılımcılar her enflasyon aralığına bir olasılık verir; tablo bu olasılıkların ortalamasıdır. Hiç olasılık
                 verilmeyen uç aralıklar gösterilmez.

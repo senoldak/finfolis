@@ -1,5 +1,5 @@
 ---
-title: "LTM yapay zeka anlaşmalarına yöneliyor"
+title: "LTM Yapay Zeka Anlaşmalarına Yöneliyor"
 description: "LTM, yılın ikinci yarısında büyümeyi hızlandırmak amacıyla yapay zeka projelerine ağırlık veriyor. Şirketin yapay zeka gelirleri yıllık bazda yüzde 40 arttı."
 date: 2026-10-19T05:10:59.000Z
 category: "piyasalar"

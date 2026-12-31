@@ -1,5 +1,5 @@
 ---
-title: "ABD spot Bitcoin fonlarına Noel arifesinde 281,7 milyon dolar giriş oldu"
+title: "ABD Spot Bitcoin Fonlarına Noel Arifesinde 281,7 Milyon Dolar Giriş Oldu"
 description: "ABD merkezli spot Bitcoin borsa yatırım fonları, Noel arifesinde son iki haftanın en yüksek günlük girişini kaydetti. Haftanın başında yaşanan çıkışların ardından fonlar, tatil nedeniyle kısalan haftayı 7,6 milyon dolarlık net girişle kapattı."
 date: 2026-12-25T08:44:07.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "8 Ocak 2026"
   olay: "ABD istihdam raporunun açıklanması"
-grafik: {"baslik":"Noel arifesi fon girişleri","simge":"banka","birimEtiket":"milyon dolar","birim":10,"satirlar":[{"etiket":"Fidelity","metin":"140,8","deger":140.8},{"etiket":"BlackRock","metin":"135,7","deger":135.7},{"etiket":"Bitwise","metin":"5,2","deger":5.2}]}
+grafik: {"baslik":"Noel Arifesi Fon Girişleri","simge":"banka","birimEtiket":"milyon dolar","birim":10,"satirlar":[{"etiket":"Fidelity","metin":"140,8","deger":140.8},{"etiket":"BlackRock","metin":"135,7","deger":135.7},{"etiket":"Bitwise","metin":"5,2","deger":5.2}]}
 why_matters: "Spot Bitcoin ETF'lerine yönelik sermaye akışları, kurumsal yatırımcıların piyasa iştahını ve makroekonomik verilerin kripto varlıklar üzerindeki etkisini yansıtan bir gösterge olarak izleniyor."
 key_points:
   - "Noel arifesinde 281,7 milyon dolar net giriş gerçekleşti."

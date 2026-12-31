@@ -1,5 +1,5 @@
 ---
-title: "Fed anketine katılan uzmanlar faiz artış beklentisini koruyor"
+title: "Fed Anketine Katılan Uzmanlar Faiz Artış Beklentisini Koruyor"
 description: "Ankete katılan fon yöneticileri, analistler ve ekonomistler ABD Merkez Bankasının aralık ayındaki toplantıda 25 baz puanlık faiz artışına gitmesini ve ilkbahara kadar bir artış daha yapmasını bekliyor."
 date: 2026-12-08T12:35:41.000Z
 category: "piyasalar"

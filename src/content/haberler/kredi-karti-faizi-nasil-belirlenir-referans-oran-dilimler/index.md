@@ -6,7 +6,7 @@ cover: ./cover.png
 coverAlt: "Kredi kartı faizi nasıl belirlenir: referans oran ve dilimler"
 coverSitede: false
 uretim: yazi-isleri
-title: "Kredi kartı faizi nasıl belirlenir: referans oran ve dilimler"
+title: "Kredi Kartı Faizi Nasıl Belirlenir: Referans Oran ve Dilimler"
 description: "1 Aralık 2026'dan geçerli tabloda azami akdi faiz, aylık %2,94'lük referans orana dönem borcunun dilimine göre ek konarak kuruluyor. Gecikme faizi akdi faizin 0,3 puan üstünde, nakit çekimde ek en yüksek dilimle aynı."
 category: kisisel-finans
 why_matters: "Kredi kartı borcu olan herkesin ödeyebileceği en yüksek faiz bu tablodan çıkıyor. Dönem borcu bir dilim sınırını aştığında ya da borç nakit çekimden geldiğinde tavan da değişiyor."
@@ -24,13 +24,13 @@ Bu oranların hepsi aynı yerden başlıyor: aylık %2,94'lük referans oran. Ü
 
 Tablodaki oranlar birer üst sınır. TCMB'nin sayfasındaki ifadeyle “bankalar söz konusu oranları aşmamak koşuluyla kredi kartı işlemlerinde uygulayacakları faiz oranlarını serbestçe belirlemektedir”.
 
-## Oranları kim, ne zaman ilan ediyor?
+## Oranları Kim, Ne Zaman İlan Ediyor?
 
 Azami oranları TCMB, kredi kartı işlemlerine ilişkin Tebliğde yazılı yöntemle hesaplıyor ve her ayın sondan beşinci iş günü kendi sayfasında ilan ediyor. Tebliğe göre ilan edilen oranlar “takip eden ayın ilk gününden geçerli olmak üzere uygulanır”. Aralık 2026 için tablodaki satır bu yüzden 1 Aralık 2026 tarihini taşıyor.
 
 Hesabın çıkış noktası olan referans oranı da TCMB ilan ediyor. TCMB sayfasına göre bu oran, bankaların ticari müşterilerden alabileceği ücretleri düzenleyen ayrı bir tebliğdeki yöntemle hesaplanıyor. TCMB'nin para politikasında kullandığı faizler başka yazıların konusu: [TCMB'nin faiz kararı ve fonlama maliyeti](/haber/tcmb-faiz-karari-ekim-2026-fonlama-maliyeti/) ve [politika faizi ile enflasyon arasındaki fark](/haber/politika-faizi-ile-enflasyon-farki-eylul-2026/).
 
-## Referans orandan azami faize üç adım
+## Referans Orandan Azami Faize Üç Adım
 
 Birinci adım referans oran: Aralık 2026'da aylık %2,94.
 
@@ -43,7 +43,7 @@ En alt dilim bu adımları Aralık 2026 rakamlarıyla gösteriyor. %2,94'lük re
 ![Çubuk grafik: En alt dilimde gecikme faizi tavanı referans oranın iki basamak üstünde: Aralık tablosu: Referans oran: %2,94, Azami akdi faiz: %3,08, Azami gecikme faizi: %3,38.](./graf-1.svg)
 *Aylık, yüzde; dönem borcu en alt dilimdeki kartlar, Aralık tablosu. Kaynak: TCMB.*
 
-## Dönem borcu tavanı nasıl değiştiriyor?
+## Dönem Borcu Tavanı Nasıl Değiştiriyor?
 
 Hangi oranın tavan olacağını kartın dönem borcunun girdiği aralık belirliyor. Aralık 2026'da en alt dilimden orta dilime geçişte azami akdi faiz 0,5 puan yükseliyor; en üst dilimde tavan en alt dilime göre 1 puan yüksek.
 
@@ -63,13 +63,13 @@ Döviz cinsinden kart işlemlerinin tavanı Türk lirası oranlarına bağlı. T
 
 Tebliğ katılım bankalarını da kapsıyor: bu bankaların kart işlemlerindeki akdi kâr payı oranları azami akdi faiz oranlarını, gecikme cezası oranları da azami gecikme faiz oranlarını geçemiyor.
 
-## Borç yapılandırılırsa tavan ne oluyor?
+## Borç Yapılandırılırsa Tavan Ne Oluyor?
 
 Kart borcu yapılandırıldığında ayrı bir sınır geçerli. TCMB sayfası, Bankacılık Düzenleme ve Denetleme Kurumu (BDDK) kararlarını aktararak yapılandırmada uygulanacak aylık akdi faizin “aylık referans oranı (%3,11) aşamaz” olduğunu yazıyor. Yani yapılandırılan borçta akdi faiz tavanı, dilime göre bir ek konmadan referans oranın kendisine bağlanıyor; sayfa bu sınırı parantez içinde %3,11 olarak gösteriyor.
 
 Yapılandırmada gecikme faizinin tavanı ise TCMB sayfasına göre Tebliğde belirlenen en yüksek gecikme faiz oranı. Aralık 2026 tablosunda Türk lirası işlemler için en yüksek azami gecikme faizi %4,38.
 
-## Kasım 2020'den bu yana oranlar nasıl değişti?
+## Kasım 2020'den Bu Yana Oranlar Nasıl Değişti?
 
 TCMB'nin geçmiş oranlar tablosu Kasım 2020'den başlıyor. Tablodaki en eski satırda, Kasım 2020'de, referans oran %0,91, kart işlemlerinde azami akdi faiz %1,46, azami gecikme faizi %1,76'ydı. Kasım 2021'de bu üç oran %1,43, %1,98 ve %2,28; Kasım 2022'de %0,95, %1,5 ve %1,8 oldu.
 
@@ -86,7 +86,7 @@ Kasım 2025'ten Aralık 2026'ya üç dilimin azami akdi faizi de 0,42 puan geril
 
 TCMB tablosu oranların ve dilim sınırlarının neden değiştiğini açıklamıyor.
 
-## Bu ne demek?
+## Bu Ne Demek?
 
 Tablodaki oranlar bankaların aşamayacağı üst sınırlar. Bir kart sahibine uygulanan faiz bu sınırın altında olabilir; bankalar sınırın altında oranı kendileri belirliyor.
 

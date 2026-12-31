@@ -1,5 +1,5 @@
 ---
-title: "AT&T, Meksika birimini Televisa ve Fintech'e satıyor"
+title: "AT&T, Meksika Birimini Televisa ve Fintech'e Satıyor"
 description: "Amerikalı telekomünikasyon şirketi AT&T, Meksika birimini Grupo Televisa ve Fintech Holdings'e 2 milyar dolara satmayı kabul etti."
 date: 2026-10-13T20:32:12.000Z
 category: "ekonomi"

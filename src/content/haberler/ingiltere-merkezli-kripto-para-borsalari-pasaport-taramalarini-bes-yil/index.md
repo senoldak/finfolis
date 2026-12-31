@@ -1,5 +1,5 @@
 ---
-title: "İngiltere merkezli kripto para borsaları pasaport taramalarını beş yıl saklıyor"
+title: "İngiltere Merkezli Kripto Para Borsaları Pasaport Taramalarını Beş Yıl Saklıyor"
 description: "İngiltere'deki düzenlemelere göre kripto para borsaları, müşteri doğrulama belgelerini ilişki sona erdikten sonra da muhafaza edebiliyor. Süreç, hesabın kapatıldığı tarihten itibaren işlemeye başlıyor."
 date: 2026-12-14T22:20:12.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Merkezi yönetim bütçesi kasım ayında 143,7 milyar lira fazla verdi"
+title: "Merkezi Yönetim Bütçesi Kasım Ayında 143,7 Milyar Lira Fazla Verdi"
 description: "Hazine ve Maliye Bakanlığı verilerine göre merkezi yönetim bütçesi kasım ayında 143,7 milyar lira fazla verdi. Yılın ilk 11 ayında ise bütçe 2,18 trilyon lira açık kaydetti."
 date: 2026-12-15T10:54:27.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "1,77 trilyon TL"
   - etiket: "Kasım bütçe giderleri"
     deger: "1,62 trilyon TL"
-tablo: {"baslik":"Ocak-Kasım dönemi bütçe göstergeleri (trilyon TL)","sutunlar":["Kalem","Tutar"],"satirlar":[["Bütçe Gelirleri","15,17"],["Bütçe Giderleri","17,35"],["Vergi Gelirleri","13,12"],["Personel Giderleri","4,73"],["Cari Transferler","6,19"]]}
-grafik: {"baslik":"Ocak-Kasım dönemi bazı Harcama kalemleri","simge":"lira","birimEtiket":"trilyon TL","birim":0.5,"satirlar":[{"etiket":"Personel Giderleri","metin":"4,73","deger":4.73},{"etiket":"Cari Transferler","metin":"6,19","deger":6.19},{"etiket":"Faiz Giderleri","metin":"2,68","deger":2.68}]}
+tablo: {"baslik":"Ocak-Kasım Dönemi Bütçe Göstergeleri (Trilyon TL)","sutunlar":["Kalem","Tutar"],"satirlar":[["Bütçe Gelirleri","15,17"],["Bütçe Giderleri","17,35"],["Vergi Gelirleri","13,12"],["Personel Giderleri","4,73"],["Cari Transferler","6,19"]]}
+grafik: {"baslik":"Ocak-Kasım Dönemi Bazı Harcama Kalemleri","simge":"lira","birimEtiket":"trilyon TL","birim":0.5,"satirlar":[{"etiket":"Personel Giderleri","metin":"4,73","deger":4.73},{"etiket":"Cari Transferler","metin":"6,19","deger":6.19},{"etiket":"Faiz Giderleri","metin":"2,68","deger":2.68}]}
 why_matters: "Merkezi yönetim bütçesi, devletin gelir ve gider dengesini göstererek kamu maliyesinin genel durumuna dair önemli bir gösterge sunmaktadır."
 key_points:
   - "Kasım ayı bütçe fazlası 143,7 milyar lira olarak gerçekleşti."

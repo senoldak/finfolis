@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Orta Doğu'daki saldırılar ve ABD stok verisiyle yükseldi"
+title: "Petrol Fiyatları Orta Doğu'daki Saldırılar ve ABD Stok Verisiyle Yükseldi"
 description: "Orta Doğu'da ticari gemilere yönelik saldırıların artması ve ABD ham petrol stoklarının beklenmedik şekilde düşmesi fiyatları yukarı taşıdı. Brent petrolün varil fiyatı 88,11 dolar seviyesine ulaştı."
 date: 2026-12-17T11:00:25.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "80,00 dolar"
   - etiket: "ABD stok değişimi"
     deger: "2,1 milyon varil"
-grafik: {"baslik":"Petrol fiyatlarında günlük artış oranı","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Brent petrol","metin":"2,2","deger":2.2},{"etiket":"WTI petrol","metin":"2,1","deger":2.1}]}
+grafik: {"baslik":"Petrol Fiyatlarında Günlük Artış Oranı","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Brent petrol","metin":"2,2","deger":2.2},{"etiket":"WTI petrol","metin":"2,1","deger":2.1}]}
 why_matters: "Orta Doğu'daki lojistik riskler ve ABD'deki stok verileri, küresel enerji piyasalarında arz ve talep dengesini doğrudan etkileyerek fiyat hareketlerine yön veriyor."
 key_points:
   - "Brent petrol varil fiyatı 88,11 dolara yükseldi."
@@ -29,11 +29,11 @@ coverSitede: false
 
 Birleşik Krallık Deniz Ticareti Operasyonları ajansının verilerine göre, hafta başında en az dört gemi saldırıya uğradığını bildirdi. Saldırılar, özellikle Basra Körfezi'ndeki üreticilerin ham petrolü bölge dışına taşımak için kullandığı gemiden gemiye transfer sistemlerine odaklandı. Bununla birlikte, Kpler verilerine göre, Hürmüz Boğazı ve alternatif rotalardan yapılan ihracat 7 Aralık itibarıyla savaş öncesi seviyelere yakın seyrediyor. Uzmanlar, ham petrol sevkiyatının sürmesinin, kısa vadeli bir arz kıtlığı endişesini hafiflettiğini belirtiyor.
 
-### ABD stoklarında beklenmedik düşüş
+### ABD Stoklarında Beklenmedik Düşüş
 
 Enerji Bilgi İdaresi verilerine göre, 11 Aralık ile biten haftada ABD ham petrol stokları 2,1 milyon varil azaldı. Piyasa analistleri ise stokların 2,1 milyon varil artmasını bekliyordu. Bu düşüş, beş haftalık stok artış serisini sonlandırdı. Öte yandan, benzin stokları beklenenden fazla artarken, dizel ve ısıtma yakıtını içeren distilat stokları tahminlerin altında kaldı.
 
-### Küresel arz ve talep dengesi
+### Küresel Arz ve Talep Dengesi
 
 Piyasalarda arz endişeleri sürse de, küresel talepteki zayıflama ve yeterli arz miktarı fiyatlardaki yükselişi sınırlıyor. Uluslararası Enerji Ajansı, 2027 yılı için küresel petrol arzının talebi günlük 2,5 milyon varil aşacağını öngörüyor. Kurum, bu tahminini daha önce günlük 3,8 milyon varil fazlalık olarak açıklamıştı.
 

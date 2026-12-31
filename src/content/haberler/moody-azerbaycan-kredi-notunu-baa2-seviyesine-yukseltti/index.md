@@ -1,5 +1,5 @@
 ---
-title: "Moody's Azerbaycan'ın kredi notunu Baa2 seviyesine yükseltti"
+title: "Moody's Azerbaycan'ın Kredi Notunu Baa2 Seviyesine Yükseltti"
 description: "Kredi derecelendirme kuruluşu Moody's, Azerbaycan'ın notunu Baa3'ten Baa2'ye çıkardı. Bu karar, ülkenin bağımsızlığından bu yana aldığı en yüksek not olarak kayıtlara geçti."
 date: 2026-12-28T19:53:50.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Hükümet, petrol ve gaz dışı bütçe gelirlerinin toplam state bütçe gelirlerinin yüzde 60,6'sına ulaşmasını öngörüyor."
-tablo: {"baslik":"Azerbaycan'ın temel ekonomik göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Döviz rezervleri","80,92 milyar euro"],["Dış kamu borcu","4,16 milyar euro"],["Toplam kamu borcu oranı","yüzde 17,4"],["Bütçe fazlası (11 ay)","2,4 milyar euro"]]}
+tablo: {"baslik":"Azerbaycan'ın Temel Ekonomik Göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Döviz rezervleri","80,92 milyar euro"],["Dış kamu borcu","4,16 milyar euro"],["Toplam kamu borcu oranı","yüzde 17,4"],["Bütçe fazlası (11 ay)","2,4 milyar euro"]]}
 why_matters: "Bu not artışı, Azerbaycan'ın uluslararası finansmana erişimini ve ekonomik çeşitlendirme ile stratejik sektörlere yönelik yabancı yatırım çekme potansiyelini destekleyebilir."
 key_points:
   - "Azerbaycan'ın kredi notu Baa2 seviyesine yükseldi"

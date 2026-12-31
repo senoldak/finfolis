@@ -1,5 +1,5 @@
 ---
-title: "Beyaz Saray yapay zekâ istihdam merkezi kapsamlı işten çıkarmalara rastlamadı"
+title: "Beyaz Saray Yapay Zekâ İstihdam Merkezi Kapsamlı İşten Çıkarmalara Rastlamadı"
 description: "ABD'nin yeni yapay zekâ istihdam merkezi, teknolojinin işleri ortadan kaldırmaktan çok dönüştürdüğünü bildirdi. Analiz, erken kariyer aşamasındaki çalışanlar ve rutin ofis rollerindeki kişilerin daha yakından izlenmesi gerektiğini açıkladı."
 date: 2026-12-21T16:27:55.000Z
 category: "ekonomi"

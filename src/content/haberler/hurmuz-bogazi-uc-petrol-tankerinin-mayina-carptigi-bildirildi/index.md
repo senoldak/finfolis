@@ -1,5 +1,5 @@
 ---
-title: "Hürmüz Boğazı'nda üç petrol tankerinin mayına çarptığı bildirildi"
+title: "Hürmüz Boğazı'nda Üç Petrol Tankerinin Mayına Çarptığı Bildirildi"
 description: "İran Devrim Muhafızları Donanması, olayların 12 Aralık gecesi yaşandığını duyurdu. Küresel petrol arzı kasım ayında günlük 2,3 milyon varil düştü."
 date: 2026-12-13T13:40:54.000Z
 category: "piyasalar"

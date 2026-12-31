@@ -1,5 +1,5 @@
 ---
-title: "Suudi Arabistan kasım ayında Çin'in en büyük petrol tedarikçisi oldu"
+title: "Suudi Arabistan Kasım Ayında Çin'in En Büyük Petrol Tedarikçisi Oldu"
 description: "Çin'in Suudi Arabistan'dan ham petrol ithalatı kasım ayında yıllık bazda yüzde 60 artış gösterdi. Bu artışla Suudi Arabistan, kasım ayı özelinde Rusya'yı geride bırakarak Çin'in en büyük tedarikçisi konumuna yerleşti."
 date: 2026-12-21T23:00:00.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Sinopec'in öngörüsüne göre Çin'in petrol talebinin 720 milyon tona ulaşması bekleniyor"
-tablo: {"baslik":"Çin'in kasım ayı ham petrol ithalatı","sutunlar":["Ülke","Miktar (milyon ton)"],"satirlar":[["Suudi Arabistan","12,04"],["Rusya","9,76"],["Irak","6,7"],["Birleşik Arap Emirlikleri","3,46"]]}
-grafik: {"baslik":"Kasım ayında ithalat artış oranları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Suudi Arabistan","metin":"60","deger":60},{"etiket":"Irak","metin":"51","deger":51},{"etiket":"Birleşik Arap Emirlikleri","metin":"17","deger":17}]}
+tablo: {"baslik":"Çin'in Kasım Ayı Ham Petrol İthalatı","sutunlar":["Ülke","Miktar (milyon ton)"],"satirlar":[["Suudi Arabistan","12,04"],["Rusya","9,76"],["Irak","6,7"],["Birleşik Arap Emirlikleri","3,46"]]}
+grafik: {"baslik":"Kasım Ayında İthalat Artış Oranları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Suudi Arabistan","metin":"60","deger":60},{"etiket":"Irak","metin":"51","deger":51},{"etiket":"Birleşik Arap Emirlikleri","metin":"17","deger":17}]}
 why_matters: "Dünyanın en büyük petrol ithalatçısı olan Çin'in tedarik kaynaklarını değiştirmesi ve stoklama stratejisi, küresel enerji piyasalarındaki arz-talep dengesini etkilemektedir."
 key_points:
   - "Suudi Arabistan'dan ithalat yıllık yüzde 60 arttı"

@@ -1,5 +1,5 @@
 ---
-title: "Samsung, ABD'deki çip üretim yatırımını 133 milyar dolara çıkardı"
+title: "Samsung, ABD'deki Çip Üretim Yatırımını 133 Milyar Dolara Çıkardı"
 description: "Güney Koreli teknoloji devi, Teksas'taki çip üretim tesislerine yönelik planlanan yatırım tutarını 37 milyar dolardan 133 milyar dolara yükseltti. Şirket, bu adımla ABD'deki operasyonlarını gelişmiş çip üretimi için kapsamlı bir merkeze dönüştürmeyi hedefliyor."
 date: 2026-12-17T06:42:10.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "22 milyar dolar"
   - etiket: "Modexus satın alma bedeli"
     deger: "14,5 milyar dolar"
-tablo: {"baslik":"ABD'deki çip yatırımları","sutunlar":["Şirket","Yatırım Tutarı (Milyar Dolar)"],"satirlar":[["Samsung","133"],["TSMC","22"]]}
+tablo: {"baslik":"ABD'deki Çip Yatırımları","sutunlar":["Şirket","Yatırım Tutarı (Milyar Dolar)"],"satirlar":[["Samsung","133"],["TSMC","22"]]}
 why_matters: "Bu yatırım, yarı iletken sektöründeki büyük teknoloji şirketlerinin ABD'deki üretim kapasitelerini artırma çabalarını ve bölgedeki endüstriyel genişlemeyi göstermektedir."
 key_points:
   - "Samsung, ABD'deki çip yatırımını 37 milyar dolardan 133 milyar dolara çıkardı."
@@ -28,7 +28,7 @@ coverAlt: "Samsung Electronics hissesi son altı ay günlük kapanış grafiği:
 
 Güney Kore merkezli yarı iletken üreticisi Samsung Electronics, 17 Aralık 2026 tarihinde yaptığı açıklamada, ABD'nin Teksas eyaletindeki çip üretim yatırımlarını üç katından fazla artırma kararı aldığını duyurdu. Şirket, daha önce 37 milyar dolar olarak duyurduğu yatırım planını 133 milyar dolara çıkardı. Samsung, bu artışın ABD yarı iletken endüstrisine verdikleri desteği yansıttığını belirtti. Samsung, yapay zekâ kaynaklı taleple gelişmiş yarı iletken satışlarından kârını artırdığı dönemde bu adımı attı. Ayrıca bu karar, ABD Başkanı Donald Trump'ın ülkede çip üretimini artırmaya yönelik endüstriyel gündemiyle aynı döneme denk geldi.
 
-### Üretim kapasitesi genişliyor
+### Üretim Kapasitesi Genişliyor
 
 Şirket, Taylor şehrindeki operasyonlarını genişletmeye hazırlanıyor. Hâlihazırda Taylor'da gelecek yıl seri üretime geçmesi planlanan bir tesisi bulunan ve bir diğerinin inşaatı devam eden Samsung, bölgeye üç yeni yarı iletken fabrikası daha ekleyeceğini açıkladı. Şirket, bu yatırımlarla ABD'deki operasyonlarını gelişmiş çip geliştirme ve üretimi için kapsamlı bir merkeze dönüştürmek istediğini ifade etti. Bu genişleme hamlesine ek olarak Samsung, veri merkezi kapasitelerini güçlendirmek amacıyla geçtiğimiz hafta ABD merkezli soğutma teknolojileri şirketi Modexus'u 14,5 milyar dolara satın alacağını duyurmuştu.
 

@@ -1,5 +1,5 @@
 ---
-title: "Coinbase kullanıcıları vergi belgeleri eksikse kesintiyle karşılaşacak"
+title: "Coinbase Kullanıcıları Vergi Belgeleri Eksikse Kesintiyle Karşılaşacak"
 description: "Yeni düzenlemelere göre kripto para borsası Coinbase, 1 Ocak 2027 tarihinden itibaren bazı satışlarda yüzde 24 kesinti yapabilecek. Bu kesinti, işlemler zararına gerçekleştirilse dahi uygulanabilecek."
 date: 2026-12-20T08:30:31.000Z
 category: "kripto"

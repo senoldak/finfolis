@@ -1,5 +1,5 @@
 ---
-title: "İngiltere ticari soğutma sistemlerindeki güvenlik açığını giderdi"
+title: "İngiltere Ticari Soğutma Sistemlerindeki Güvenlik Açığını Giderdi"
 description: "İngiltere'de yürütülen bir siber güvenlik operasyonuyla, süpermarket ve restoranlarda kullanılan ticari buzdolaplarındaki bir güvenlik açığı kapatıldı. Avrupa genelinde yaşanan siber saldırıların ardından alınan bu önlem, olası sistem ihlallerinin önüne geçmeyi amaçlıyor."
 date: 2026-11-20T18:35:24.000Z
 category: "ekonomi"

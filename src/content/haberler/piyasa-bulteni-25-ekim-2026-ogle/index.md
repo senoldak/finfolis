@@ -1,5 +1,5 @@
 ---
-title: "Piyasa bülteni · 25 Ekim 2026, öğle"
+title: "Piyasa Bülteni · 25 Ekim 2026, Öğle"
 description: "Önceki bültenden bu yana öne çıkan gelişmeler, bölge bölge."
 date: 2026-10-25T09:41:07.802Z
 category: "piyasalar"

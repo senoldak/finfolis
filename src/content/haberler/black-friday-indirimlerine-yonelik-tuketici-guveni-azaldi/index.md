@@ -1,5 +1,5 @@
 ---
-title: "Black Friday indirimlerine yönelik tüketici güveni azaldı"
+title: "Black Friday İndirimlerine Yönelik Tüketici Güveni Azaldı"
 description: "İrlanda'da yapılan bir araştırmaya göre, tüketicilerin yüzde 73'ü Black Friday indirimlerinin doğruluğuna güvenmiyor. Ortalama harcama beklentisi ise 2024 yılındaki 431 avrodan 307 avroya geriledi."
 date: 2026-11-17T00:49:35.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 80"
   - etiket: "2024 harcama beklentisi"
     deger: "431 avro"
-tablo: {"baslik":"Black Friday tüketici verileri karşılaştırması","sutunlar":["Gösterge","2024","2026"],"satirlar":[["Ortalama harcama beklentisi (avro)","431","307"],["İndirimlere güvenmeyenlerin oranı (%)","61","73"]]}
+tablo: {"baslik":"Black Friday Tüketici Verileri Karşılaştırması","sutunlar":["Gösterge","2024","2026"],"satirlar":[["Ortalama harcama beklentisi (avro)","431","307"],["İndirimlere güvenmeyenlerin oranı (%)","61","73"]]}
 why_matters: "Tüketici güvenindeki düşüş ve değişen harcama alışkanlıkları, perakende sektöründeki indirim dönemlerinin ekonomik etkisini ve tüketicilerin maliyet bilincini yansıtıyor."
 key_points:
   - "Tüketicilerin yüzde 73'ü Black Friday indirimlerine güvenmiyor."

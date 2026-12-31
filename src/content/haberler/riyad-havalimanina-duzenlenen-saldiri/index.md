@@ -1,5 +1,5 @@
 ---
-title: "Riyad havalimanına düzenlenen saldırı"
+title: "Riyad Havalimanına Düzenlenen Saldırı"
 description: "Suudi Arabistan'ın başkenti Riyad'daki havalimanına düzenlenen füze saldırısında en az 13 kişi hayatını kaybetti, 300 kişi yaralandı. Bu olay, bölgede artan istikrarsızlık sürecinde gerçekleşti."
 date: 2026-10-12T08:24:35.000Z
 category: "piyasalar"

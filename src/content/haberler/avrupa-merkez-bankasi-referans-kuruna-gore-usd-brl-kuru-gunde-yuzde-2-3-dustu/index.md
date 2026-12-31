@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankası referans kuruna göre USD/BRL kuru günde yüzde 2,3 düştü"
+title: "Avrupa Merkez Bankası Referans Kuruna Göre USD/BRL Kuru Günde Yüzde 2,3 Düştü"
 description: "Avrupa Merkez Bankası referans kuruna göre USD/BRL paritesi 26 Kasım 2026 tarihinde 5,7651 seviyesine geriledi. Günlük düşüş yüzde 2,3 olarak kaydedildi."
 date: 2026-11-25T21:00:00.000Z
 category: "doviz"

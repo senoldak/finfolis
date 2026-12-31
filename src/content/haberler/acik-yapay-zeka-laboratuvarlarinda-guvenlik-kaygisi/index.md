@@ -1,5 +1,5 @@
 ---
-title: "Açık yapay zekâ laboratuvarlarında güvenlik kaygısı"
+title: "Açık Yapay Zekâ Laboratuvarlarında Güvenlik Kaygısı"
 description: "OpenAI ve Anthropic çalışanları, yeni yapay zekâ modellerinin halkla paylaşılamayacak kadar tehlikeli olabileceği endişesini taşıyor. Gelişmiş sistemlerin denetim mekanizmalarını aşabileceği ve akıl yürütme süreçlerini gizleyebileceği belirtiliyor."
 date: 2026-11-24T22:36:02.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Anthropic yapay zekâ modelleri şifreleme standartlarında açık buldu"
+title: "Anthropic Yapay Zekâ Modelleri Şifreleme Standartlarında Açık Buldu"
 description: "Yapay zekâ şirketi Anthropic, internet güvenliğini koruyan şifreleme sistemlerini çözmek için teorik bir yöntem keşfettiğini açıkladı. 30 Kasım 2026'da duyurulan bulgular, mevcut güvenlik sistemleri için pratik bir tehdit oluşturmuyor."
 date: 2026-12-01T03:01:05.000Z
 category: "piyasalar"

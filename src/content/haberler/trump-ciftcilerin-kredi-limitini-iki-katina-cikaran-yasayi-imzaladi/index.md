@@ -1,5 +1,5 @@
 ---
-title: "Trump çiftçilerin kredi limitini iki katına çıkaran yasayı imzaladı"
+title: "Trump Çiftçilerin Kredi Limitini İki Katına Çıkaran Yasayı İmzaladı"
 description: "ABD Başkanı Donald Trump, çiftçilerin doğrudan devletten alabileceği işletme kredisi limitlerini neredeyse iki katına çıkaran 1,4 trilyon dolarlık tarım yasasını imzaladı. Düzenleme, sektörün toplam borcunun 607 milyar dolara yaklaştığı bir dönemde yürürlüğe girdi."
 date: 2026-12-25T10:42:00.000Z
 category: "ekonomi"

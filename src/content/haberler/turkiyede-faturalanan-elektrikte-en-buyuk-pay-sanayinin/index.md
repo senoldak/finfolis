@@ -11,7 +11,7 @@ dizi:
   sira: 4
   toplam: 5
 uretim: yazi-isleri
-title: "Türkiye'de faturalanan elektrikte en büyük pay sanayinin"
+title: "Türkiye'de Faturalanan Elektrikte En Büyük Pay Sanayinin"
 description: "EPDK'ya göre Ekim 2026'da faturalanan elektriğin en büyük bölümünü sanayi, ardından hizmetler grubu ve meskenler kullandı."
 category: ekonomi
 why_matters: "Tüketici sayısı ile tüketim miktarı çok farklı sıralamalar veriyor; elektriği kimin kullandığı sorusunun yanıtı hangisine bakıldığına göre değişiyor."
@@ -25,7 +25,7 @@ Enerji Piyasası Düzenleme Kurumu (EPDK) raporuna göre Ekim 2026'da faturalana
 
 Faturalanan tüketim, tüketicilere faturası kesilen elektrik miktarıdır ve megavatsaat (MWh) ile ölçülür. EPDK tüketicileri sanayi, mesken, kamu ve özel hizmetler sektörü ile diğer, tarımsal faaliyetler ve aydınlatma olarak gruplandırıyor.
 
-## Sıralamada sanayiden sonra hizmetler ve meskenler var
+## Sıralamada Sanayiden Sonra Hizmetler ve Meskenler Var
 
 Ekim 2026'da sanayinin faturalanan tüketimi 10,27 milyon MWh olurken ikinci sıradaki kamu ve özel hizmetler ile diğer grubu 6,23 milyon MWh, üçüncü sıradaki meskenler ise 5,93 milyon MWh kullandı.
 
@@ -38,7 +38,7 @@ Sanayi ile ikinci sıra arasında 17,23 puanlık bir fark var; ikinci ile üçü
 
 Hizmetler grubunun adında “diğer” ifadesi de bulunduğu için bu grup yalnızca kamu kurumları ile özel hizmet işletmelerinden ibaret olmayabilir. Sanayi grubunun kapsamı içinse EPDK şu notu düşüyor: “İletim sisteminden bağlı tüketicilerin tüketimleri sanayi grubu tüketimine dâhil edilmiştir.” Yani iletim sistemine bağlı tüketiciler için ayrı bir satır açılmıyor, kullandıkları elektrik sanayinin toplamında görünüyor.
 
-## Tüketici sayısında tablo tersine dönüyor
+## Tüketici Sayısında Tablo Tersine Dönüyor
 
 Sayıya göre bakıldığında ilk sıra açık ara meskenlerin. Ekim 2026'da toplam 53,01 milyon tüketicinin 44,28 milyonu mesken aboneliğiydi, bu da %83,54'lük bir paya karşılık geliyor. Oysa meskenler faturalanan elektriğin dörtte bir dolayında bir bölümünü kullanıyor.
 
@@ -57,7 +57,7 @@ Sayılar bir yıl içinde de büyüdü. Ekim 2025'te 51.648.491 olan toplam tük
 
 Tablodaki tüketici sayısı, nüfus ya da hane sayısı olarak okunmamalı: bir tüketici kaydı bir aboneliği anlatıyor ve bir işletmenin ya da bir kişinin birden fazla kaydı olup olmadığı bu sayılardan anlaşılmıyor. Bu nedenle elektriği kaç kişinin kullandığı buradan çıkmaz, yalnız grupların kayıt sayısı ile tükettikleri miktar karşılaştırılabilir.
 
-## Bir yılda en büyük artış hizmetler grubunda
+## Bir Yılda En Büyük Artış Hizmetler Grubunda
 
 Ekim 2025 ile Ekim 2026 karşılaştırıldığında toplam faturalanan tüketim 453.434 MWh, yani %1,98 arttı. Artışın gruplara dağılımı ise eşit değil.
 
@@ -74,7 +74,7 @@ Sanayinin payındaki hareket küçük kaldı ve ilk üç sıra da değişmedi: E
 
 Tarımdaki gerilemenin nedenini bilmiyoruz; tek bir ayın iki yıl arasındaki karşılaştırması, düşüşün kalıcı olup olmadığını da göstermiyor.
 
-## Yıllık toplamlarda sanayi büyürken payı geriliyor
+## Yıllık Toplamlarda Sanayi Büyürken Payı Geriliyor
 
 Bir aylık görüntünün yanına EPDK'nın yıllık verilerini koyunca başka bir ayrım ortaya çıkıyor. Kurumun 2025 yılına ait gelişim raporundaki tabloya göre sanayinin faturalanan tüketimi 2022 yılında 108.369 GWh iken 2025 yılında 116.006 GWh'ye çıktı; buradaki GWh, MWh'den daha büyük bir birim olan gigavatsaat.
 
@@ -93,7 +93,7 @@ Tarımın yıllık payı da ekim ayındaki düzeyden yüksek. Grubun 2025 yılı
 
 Miktar tarafında sanayinin 2023 yılındaki tüketimi 112.738 GWh, 2024 yılındaki ise 113.936 GWh idi. Yani 2022 yılından sonraki her yılda bir öncekine göre artış var, ama adımların boyu aynı değil. Toplam faturalanan tüketim de 2022 yılında 253.621 GWh iken 2025 yılında 288.480 GWh oldu. Sanayinin ne kadar ürettiğine dair ayrı ölçüler de bulunuyor; [sanayi üretimindeki artan ve azalan sektörler](/haber/sanayi-uretimi-eylul-2026-artan-azalan-sektorler/) ile [kapasite kullanım oranı](/haber/kapasite-kullanim-orani-aralik-2026-ortalamasinin-altinda/) bunlardan. Elektrik tüketimi tek başına üretimin miktarını ya da verimini göstermiyor.
 
-## Faturalanan tüketim neyi kapsıyor
+## Faturalanan Tüketim Neyi Kapsıyor
 
 Faturalanan tüketim rakamları Türkiye'de kullanılan bütün elektriği anlatmıyor. EPDK kapsamı şöyle çiziyor: “Rapordaki faturalanan tüketim verilerine (ilgili mevzuat uyarınca teknik kayıp için kayıp katsayısı uygulananlar hariç) teknik ve teknik olmayan kayıplar dâhil değildir.” Parantez içindeki istisna dışında, kayıp olarak ayrılan elektrik hiçbir grubun toplamına yazılmıyor. Dolayısıyla grupların paylarını, ülkede tüketilen tüm elektriğin değil, faturaya bağlanan bölümün payları olarak okumak gerekiyor.
 
@@ -103,7 +103,7 @@ Tablo, faturalı elektriği en çok hangi grubun kullandığını yanıtlıyor, 
 
 Grupların neden bu büyüklükte olduğunu, yani sanayinin, meskenlerin ya da tarımın tüketimini neyin belirlediğini de bu verilerden çıkarmak mümkün değil. Bunun için tüketimi etkileyen koşulları ayrı ayrı ölçen başka veriler gerekir. Dizinin son bölümü, Türkiye'nin hangi ülkelerle elektrik alışverişi yaptığı sorusuna bakacak.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 EPDK'nın Ekim 2026 tarihli Elektrik Piyasası Sektör Raporu'nda giriş bölümünü (s. i), tüketici türüne göre faturalanan tüketim tablosunu (s. 15) ve tüketici sayısı tablosunu (s. 17) kullandık. Yıllık miktarlar için kurumun 2025 Yılı Elektrik Piyasası Gelişim Raporu'ndaki yıllara göre tüketim tablosuna baktık.
 

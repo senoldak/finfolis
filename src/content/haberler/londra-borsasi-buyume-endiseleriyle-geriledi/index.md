@@ -1,5 +1,5 @@
 ---
-title: "Londra borsası büyüme endişeleriyle geriledi"
+title: "Londra Borsası Büyüme Endişeleriyle Geriledi"
 description: "Londra borsasında endeksler, İngiltere Merkez Bankası'nın faiz kararı öncesinde ekonomik büyümeye dair endişelerle günü düşüşle kapattı. FTSE 100 endeksi, çarşamba gününü yüzde 1,0 değer kaybıyla 10.496,61 puandan tamamladı."
 date: 2026-12-16T17:35:25.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Perşembe"
   olay: "İngiltere Merkez Bankası faiz kararı"
-tablo: {"baslik":"Londra borsası endeks kapanışları","sutunlar":["Endeks","Değişim (Puan)","Değişim (Yüzde)"],"satirlar":[["FTSE 100","-108,25","-1,0"],["FTSE 250","-70,37","-0,3"],["AIM all-share","-4,02","-0,6"]]}
-grafik: {"baslik":"İngiltere PMI verileri (Aralık)","simge":"sepet","birimEtiket":"puan","birim":5,"satirlar":[{"etiket":"Bileşik PMI","metin":"50,5","deger":50.5},{"etiket":"Hizmet PMI","metin":"50,5","deger":50.5},{"etiket":"İmalat PMI","metin":"51,5","deger":51.5}]}
+tablo: {"baslik":"Londra Borsası Endeks Kapanışları","sutunlar":["Endeks","Değişim (Puan)","Değişim (Yüzde)"],"satirlar":[["FTSE 100","-108,25","-1,0"],["FTSE 250","-70,37","-0,3"],["AIM all-share","-4,02","-0,6"]]}
+grafik: {"baslik":"İngiltere PMI Verileri (Aralık)","simge":"sepet","birimEtiket":"puan","birim":5,"satirlar":[{"etiket":"Bileşik PMI","metin":"50,5","deger":50.5},{"etiket":"Hizmet PMI","metin":"50,5","deger":50.5},{"etiket":"İmalat PMI","metin":"51,5","deger":51.5}]}
 why_matters: "İngiltere Merkez Bankası'nın faiz kararı öncesinde açıklanan zayıf ekonomik veriler, piyasalarda büyüme endişelerini artırarak hisse senedi fiyatları üzerinde baskı oluşturuyor."
 key_points:
   - "FTSE 100 endeksi yüzde 1,0 değer kaybetti."

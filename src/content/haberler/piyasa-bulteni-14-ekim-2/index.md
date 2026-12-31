@@ -1,5 +1,5 @@
 ---
-title: "Piyasa bülteni · 13 Ekim 2026, kapanış"
+title: "Piyasa Bülteni · 13 Ekim 2026, Kapanış"
 description: "Önceki bültenden bu yana öne çıkan gelişmeler, bölge bölge."
 date: 2026-10-14T00:40:23.628Z
 category: "piyasalar"

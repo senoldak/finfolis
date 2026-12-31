@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda yükseliş dönemi dördüncü yılını geride bıraktı"
+title: "Piyasalarda Yükseliş Dönemi Dördüncü Yılını Geride Bıraktı"
 description: "Mevcut yükseliş dönemi pazartesi günü dördüncü yılını doldurdu. S&P 500 endeksi 12 Ekim 2022 tarihindeki dip seviyesinden bu yana yüzde 120'ye yakın artış kaydetti."
 date: 2026-10-12T18:18:39.000Z
 category: "piyasalar"

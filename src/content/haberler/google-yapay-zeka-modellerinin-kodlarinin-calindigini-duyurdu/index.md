@@ -1,5 +1,5 @@
 ---
-title: "Google, yapay zekâ modellerinin kodlarının çalındığını duyurdu"
+title: "Google, Yapay Zekâ Modellerinin Kodlarının Çalındığını Duyurdu"
 description: "Google, Noel döneminde gerçekleşen bir siber saldırıda iki yapay zekâ modelinin kodlarının ele geçirildiğini açıkladı. Şirket, 24 ve 25 Aralık 2026 tarihlerinde yaşanan olayla ilgili soruşturma yürütüyor."
 date: 2026-12-30T03:24:29.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Jefferies yapay zeka yatırım döngüsünün zirve yapmış olabileceğini belirtti"
+title: "Jefferies Yapay Zeka Yatırım Döngüsünün Zirve Yapmış Olabileceğini Belirtti"
 description: "Jefferies, küresel yapay zeka yatırım döngüsünün zirve yapmış veya orta döngü düzeltmesine girmiş olabileceğini bildirdi. Kurum, Asya-Pasifik portföyünde Hindistan payını yüzde 14 oranına yükseltti."
 date: 2026-11-07T09:35:06.000Z
 category: "piyasalar"

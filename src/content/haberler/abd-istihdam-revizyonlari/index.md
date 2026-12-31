@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "ABD istihdam revizyonu 2025 yılında aşağı, 2026 yılında karışık"
 coverSitede: false
 uretim: yazi-isleri
-title: "ABD istihdam revizyonları: 2025'te aşağı, 2026'da karışık seyir"
+title: "ABD İstihdam Revizyonları: 2025'te Aşağı, 2026'da Karışık Seyir"
 description: "2026'nın ilk yedi ayında üçüncü tahmin ile ilk açıklama arasındaki aylık fark -109 bin ile 36 bin kişi arasında değişti; toplam fark -87 bin kişi. Mart 2025 düzeyindeki yıllık benchmark revizyonu ise -898 bin kişi oldu."
 category: ekonomi
 why_matters: "ABD'nin aylık istihdam verisi, Fed'in faiz kararlarını belirleyen en kritik göstergelerden biri. İlk gün açıklanan sayının sonraki aylarda ve yıllık revizyonda ne kadar değişebildiğini bilmek, manşet rakamı okurken geçici olanla kalıcı olanı ayırmayı sağlar."
@@ -22,7 +22,7 @@ ABD Çalışma İstatistikleri Bürosu (BLS), her ay açıkladığı tarım dı�
 
 Türkiye'deki okur açısından da konu doğrudan önem taşıyor. Fed, azami istihdam ve fiyat istikrarı hedefleri doğrultusunda hareket ederken faiz kararlarında bu istihdam verilerini temel alıyor.
 
-## Bir rakamın üç hâli
+## Bir Rakamın Üç Hâli
 
 BLS her ay, işyerlerinden toplanan anketin sonuçlarıyla bir önceki ayın tarım dışı istihdam değişimini açıklıyor. Bu ilk açıklama. BLS'nin yöntem notuna göre önceki iki ayın rakamları, sonradan gelen ek anket cevaplarını katmak ve mevsimsellik etkenlerini yeniden hesaplamak için her ay düzenli olarak revize ediliyor; bir aylık tahmin ancak iki revizyondan sonra nihai sayılıyor. Böylece aynı ayın rakamı ertesi ay ikinci tahmin olarak, bir ay sonra da üçüncü tahmin olarak yeniden yayımlanıyor. BLS'nin revizyon tablosu her ay için bu üç rakamı ve aralarındaki farkı yan yana gösteriyor.
 
@@ -35,7 +35,7 @@ Burada iki nokta öne çıkıyor. İlk olarak BLS ilk rakamı tek başına bıra
 
 Yedi ayın toplamına baktığımızda ilk açıklamalar 537 bin kişi, üçüncü tahminler 450 bin kişi ediyor. Fark -87 bin kişi, ilk toplama göre %-16,2.
 
-## Ocak–Ağustos 2025: sekiz ay, sekiz aşağı yönlü düzeltme
+## Ocak–Ağustos 2025: Sekiz Ay, Sekiz Aşağı Yönlü Düzeltme
 
 2025'in ilk sekiz ayına gelince tablo tek yönlü. Ocak–Ağustos 2025 arasındaki sekiz ayın her birinde üçüncü tahmin ilk açıklamanın altında kaldı. En büyük düzeltmeler Haziran 2025'te -160 bin kişi, Mayıs 2025'te -120 bin kişi ve Mart 2025'te -108 bin kişi oldu.
 
@@ -48,7 +48,7 @@ Sekiz ayı topladığımızda ilk açıklamaların toplamı 1.080 bin kişi, ü�
 
 BLS'nin tablosu Eylül ve Ekim 2025 için üç tahminin hepsini vermiyor; bu iki ayı karşılaştırmaya katmadık. Kasım ve Aralık 2025 için tahmin zincirinin içine Şubat 2026'daki yıllık revizyon girdiğinden onları da ayrı tuttuk.
 
-## Bir ayın tam izi: Mayıs 2025 ve Mayıs 2026
+## Bir Ayın Tam İzi: Mayıs 2025 ve Mayıs 2026
 
 İki Mayıs ayını yan yana koymak, düzeltmenin nasıl ilerlediğini adım adım gösteriyor. Mayıs 2025 için ilk açıklanan artış 139 bin kişiydi. Ertesi ay ikinci tahmin 144 bin kişi oldu; rakam bu adımda biraz yukarı gitti. Üçüncü tahminde ise 19 bin kişiye indi. Yıllık benchmark işlendikten sonra bugünkü seride Mayıs 2025 artışı 13 bin kişi. İlk açıklama ile bugün arasındaki fark -126 bin kişi; bunun -120 bin kişisi üçüncü tahmine kadar, kalanı sonrasında oluştu.
 
@@ -56,7 +56,7 @@ Mayıs 2026 için ilk açıklama 172 bin kişiydi. İkinci tahmin 129 bin, üç�
 
 İki örnekte ortak bir nokta var: en büyük düzeltme ikinci ile üçüncü tahmin arasında geldi. Mayıs 2025'te bu adım -125 bin kişi, Mayıs 2026'da -66 bin kişi. Ancak bu bir kural değil. Haziran 2025'te en büyük adım ilk ile ikinci tahmin arasındaydı; Mart 2026'da ise iki adım da rakamı yukarı taşıdı. Revizyonun hangi aşamada ve hangi yönde geleceğini önceden söyleyen bir örüntü bu tabloda görünmüyor.
 
-## Yıllık benchmark revizyonu: anketin sayımla buluşması
+## Yıllık Benchmark Revizyonu: Anketin Sayımla Buluşması
 
 Aylık tahminlerin üstüne bir de yılda bir yapılan büyük düzeltme geliyor. BLS'nin benchmark belgesine göre bu düzeltme, anketten çıkan istihdam tahminlerini başlıca işsizlik sigortası kapsamındaki çalışanların idari kayıtlarından türetilen sayımlarla hizalamak için yapılıyor. Ön benchmark belgesi de aynı şeyi söylüyor: tahminler Üç Aylık İstihdam ve Ücret Sayımı'nın (QCEW) kapsamlı istihdam sayılarına göre düzeltiliyor.
 
@@ -72,7 +72,7 @@ Mart 2025 artışı ilk açıklamada 228 bin, bugün 67 bin kişi. Ocak 2025 iç
 ![Rakam kutusu: Ocak–Ağustos 2025 artışlarının toplamı ilk açıklamalardan bugüne küçüldü: Fark: Bugünkü toplam eksi ilk toplam: −924 bin kişi; Toplamlar: İlk: 1.080 bin kişi, Üçüncü: 543 bin kişi, Bugün: 156 bin kişi.](./graf-4.svg)
 *Sekiz ayın aylık istihdam değişimlerinin toplamı. Kaynak: BLS.*
 
-## Revizyon bir istisna mı?
+## Revizyon Bir İstisna mı?
 
 Rakamlar ilk bakışta olağandışı görünebilir. BLS'nin kendi benchmark tablosu ise revizyonun her yıl yapıldığını ve iki yöne de gidebildiğini gösteriyor. Mart 2022 düzeyindeki benchmark revizyonu +506 bin kişiydi; istihdam yukarı düzeltilmişti. Mart 2024 düzeyinde revizyon -598 bin kişi, Mart 2019 düzeyinde -489 bin kişi oldu. Mart 2021 düzeyinde ise yalnız -7 bin kişi, Mart 2018 düzeyinde -16 bin kişi.
 
@@ -82,7 +82,7 @@ Yani benchmark revizyonunun büyüklüğü yıldan yıla değişiyor. Mart 2025 
 
 Karşı okumayı da gözden kaçırmamak gerekiyor. BLS'nin yöntem notu, aylık revizyonları ek anket cevaplarının katılması, benchmark'ı da anket tahminlerinin işsizlik sigortası kayıtlarından gelen sayımlarla hizalanması olarak tanımlıyor. İlk açıklama o güne kadar gelen cevaplarla yapılan tahmin; sonraki tahminler ve benchmark aynı ölçümü daha fazla bilgiyle tamamlıyor. 2026'nın ilk yedi ayında ilk ve üçüncü tahminler arasındaki toplam fark ilk toplamın %-16,2'si kadardı ve aylık farkların yönü karışıktı. 2025'te ise düzeltmelerin aynı yöne yığılması öne çıktı. İki yılın tablosu farklı; tek bir yıldan genel bir kural çıkmıyor.
 
-## Fed'in karar metninde istihdam
+## Fed'in Karar Metninde İstihdam
 
 Fed'in para politikası sayfası, kurumun Kongre'nin kendisine verdiği azami istihdam, istikrarlı fiyatlar ve ılımlı uzun vadeli faiz hedefleri için çalıştığını yazıyor. Federal Açık Piyasa Komitesi'nin (FOMC) 16 Eylül 2026 tarihli açıklaması da kararı bu çifte görev çerçevesinde anlatıyor. Komite o toplantıda politika faizi hedef aralığını 0,25 puan artırarak %3,75–4'e çıkardı. Açıklamadaki ekonomik değerlendirmede istihdam artışının işgücüyle aynı hızda gittiği ve işsizlik oranının pek değişmediği belirtiliyor.
 
@@ -90,7 +90,7 @@ Fed'in karar metninde istihdam koşullarının bu şekilde anılması, verinin p
 
 Türkiye'den bakan okur için pratik sonuç ise ölçüyle ilgili. Bir istihdam raporunun açıklandığı gün yazılan rakam, o ayın son sözü değil. Aynı ayın ikinci ve üçüncü tahmini sonraki iki raporda geliyor; yıllık benchmark ise ön tahminiyle Ağustos ya da Eylül'de, nihai hâliyle Şubat'ta açıklanıyor. Haberde geçen rakamın hangi tahmin olduğunu bilmek, iki farklı haberdeki iki farklı rakamın neden aynı ayı anlattığını açıklayabiliyor.
 
-## Rakamın oynadığı alanlar
+## Rakamın Oynadığı Alanlar
 
 Karşılaştırmanın da sınırları var. Birincisi, bugünkü değer de nihai değil. BLS'nin serisinde Ağustos 2026 ve Eylül 2026 rakamları hâlâ ön veri olarak işaretli: Ağustos 2026 artışı ikinci tahminde 133 bin kişi, Eylül 2026 artışı ilk açıklamada 29 bin kişi. Mart 2026 düzeyindeki benchmark da henüz nihai değil.
 
@@ -98,7 +98,7 @@ Karşılaştırmanın da sınırları var. Birincisi, bugünkü değer de nihai 
 
 Üçüncüsü, burada yalnız toplam tarım dışı istihdama baktık. Sektör rakamları, işsizlik oranı ya da hane halkı anketi ayrı ölçümler ve kendi revizyon düzenleri var.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 İlk açıklama, ikinci ve üçüncü tahminleri BLS'nin aylık tahminler arası revizyon tablosundan, mevsimsellikten arındırılmış toplam tarım dışı istihdam sütunlarından aldık; tabloyu iki ayrı okumayla karşılaştırdık ve 2026'nın ilk yedi ayına ait üçüncü tahminlerin BLS'nin bugünkü serisinden hesaplanan aylık değişimlerle aynı olduğunu doğruladık. Bugünkü değerleri BLS'nin veri arayüzünden CES0000000001 serisinin aylık düzeylerini çekip ardışık iki ayın farkını alarak bulduk. Dönem toplamları aylık değişimlerin toplamıdır. Benchmark rakamları BLS'nin benchmark makalesinden ve ön benchmark duyurularından alındı. Bütün rakamlar bin kişi cinsindendir.
 

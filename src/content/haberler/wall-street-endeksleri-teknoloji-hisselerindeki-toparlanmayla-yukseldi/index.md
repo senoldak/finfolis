@@ -1,5 +1,5 @@
 ---
-title: "Wall Street endeksleri teknoloji hisselerindeki toparlanmayla yükseldi"
+title: "Wall Street Endeksleri Teknoloji Hisselerindeki Toparlanmayla Yükseldi"
 description: "Yatırımcılar ABD Merkez Bankasının faiz kararını beklerken ana endeksler 8 Aralık 2026 tarihinde günü yükselişle kapattı. S&P 500 endeksi 7.255,63 puana ulaştı."
 date: 2026-12-08T21:50:54.000Z
 category: "ekonomi"

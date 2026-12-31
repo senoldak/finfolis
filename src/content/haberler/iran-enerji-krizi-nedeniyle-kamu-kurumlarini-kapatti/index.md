@@ -1,5 +1,5 @@
 ---
-title: "İran enerji krizi nedeniyle kamu kurumlarını kapattı"
+title: "İran Enerji Krizi Nedeniyle Kamu Kurumlarını Kapattı"
 description: "Derinleşen doğal gaz sıkıntısı ve savaş hasarları nedeniyle okullar, üniversiteler ve devlet daireleri 9 Aralık 2026 tarihinde tatil edildi."
 date: 2026-12-10T15:00:00.000Z
 category: "piyasalar"

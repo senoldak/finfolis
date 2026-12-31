@@ -1,5 +1,5 @@
 ---
-title: "Türkiye ETF'i (TUR) son 3 yılın en düşük seviyesinde"
+title: "Türkiye ETF'i (TUR) Son 3 Yılın En Düşük Seviyesinde"
 description: "Türkiye ETF'i (TUR), 24 Kasım 2026 kapanışında $29,42 ile son 3 yılın en düşük seviyesinde."
 date: 2026-11-23T21:00:00.000Z
 category: "borsa"

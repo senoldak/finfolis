@@ -1,5 +1,5 @@
 ---
-title: "Nvidia casusluk iddiaları üzerine bağımsız soruşturma başlattı"
+title: "Nvidia Casusluk İddiaları Üzerine Bağımsız Soruşturma Başlattı"
 description: "Nvidia, CEO Jensen Huang'ın bir casusluk skandalıyla ilişkilendirilmesinin ardından piyasa değerinden yaklaşık 430 milyar dolar kaybetti. Şirket, iddiaları araştırmak üzere eski bir federal savcıyı görevlendirdi."
 date: 2026-11-11T09:31:03.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "11 Kasım 2026"
   olay: "ABD haftalık konut kredisi onay verileri açıklanacak."
-tablo: {"baslik":"Nvidia hisse performansı","sutunlar":["Gün","Değişim Oranı"],"satirlar":[["Pazartesi","yüzde 4,27 düşüş"],["Salı","yüzde 5,47 düşüş"]]}
+tablo: {"baslik":"Nvidia Hisse Performansı","sutunlar":["Gün","Değişim Oranı"],"satirlar":[["Pazartesi","yüzde 4,27 düşüş"],["Salı","yüzde 5,47 düşüş"]]}
 why_matters: "Dünyanın en değerli teknoloji şirketlerinden birinin liderliği ve güvenliği hakkındaki iddialar, küresel yapay zeka pazarındaki kurumsal güveni ve piyasa değerlemelerini doğrudan etkilemektedir."
 key_points:
   - "Nvidia'nın piyasa değeri yaklaşık 430 milyar dolar azaldı."

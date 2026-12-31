@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore Naver'ın Dunamu'yu satın almasını engelledi"
+title: "Güney Kore Naver'ın Dunamu'yu Satın Almasını Engelledi"
 description: "Adil Ticaret Kurumu, 11 milyar dolarlık devralma işlemini rekabet riskleri gerekçesiyle reddetti. Karar 30 Aralık 2026 tarihinde duyuruldu."
 date: 2026-12-30T06:02:00.000Z
 category: "ekonomi"

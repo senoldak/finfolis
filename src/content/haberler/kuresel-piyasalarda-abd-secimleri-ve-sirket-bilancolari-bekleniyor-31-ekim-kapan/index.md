@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda ABD seçimleri ve şirket bilançoları bekleniyor · 31 Ekim, kapanış"
+title: "Küresel Piyasalarda ABD Seçimleri ve Şirket Bilançoları Bekleniyor · 31 Ekim, Kapanış"
 description: "Wall Street'in gündeminde ABD ara seçimleri, istihdam raporu ve teknoloji şirketlerinin bilançoları yer alıyor. OpenAI ise yeni fonlama turundaki hedefliğini yeniden düzenledi."
 date: 2026-10-31T19:56:23.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "4 Kasım 2026"
   olay: "ABD ara seçimleri yapılacak."
-tablo: {"baslik":"Q2 sonuçları karşılaştırması","sutunlar":["Şirket","Net Kâr","Yıllık Artış"],"satirlar":[["NTPC Limited","70,2956 milyar rupi","yüzde 38,7"],["NTPC Green Energy","1,375 milyar rupi","yüzde 59"]]}
+tablo: {"baslik":"Q2 Sonuçları Karşılaştırması","sutunlar":["Şirket","Net Kâr","Yıllık Artış"],"satirlar":[["NTPC Limited","70,2956 milyar rupi","yüzde 38,7"],["NTPC Green Energy","1,375 milyar rupi","yüzde 59"]]}
 why_matters: "ABD seçimleri, istihdam verileri ve teknoloji şirketlerinin fonlama turu gelişmeleri küresel piyasalardaki yön arayışını ve yatırımcı kararlarını şekillendiriyor."
 key_points:
   - "S&P 500 endeksi cuma günü 140,32 puan düşüşle 7.580,07 puana geriledi."

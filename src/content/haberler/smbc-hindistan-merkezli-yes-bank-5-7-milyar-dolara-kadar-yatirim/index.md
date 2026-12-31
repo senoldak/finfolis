@@ -1,5 +1,5 @@
 ---
-title: "SMBC, Hindistan merkezli Yes Bank'a 5,7 milyar dolara kadar yatırım yapacak"
+title: "SMBC, Hindistan Merkezli Yes Bank'a 5,7 Milyar Dolara Kadar Yatırım Yapacak"
 description: "Japon bankacılık devi SMBC, Hindistan'ın Yes Bank'ına 5,7 milyar dolara kadar nakit girişi sağlayarak kontrolü devralmaya hazırlanıyor. Bu işlem, Hindistan'daki en büyük sınır ötesi finansal hizmetler yatırımı olarak kayıtlara geçti."
 date: 2026-12-30T10:12:04.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1,2 trilyon rupi"
   - etiket: "Tahvil silme tutarı"
     deger: "84,15 milyar rupi"
-tablo: {"baslik":"SMBC'nin Yes Bank'taki pay değişimi","sutunlar":["Dönem","Pay Oranı"],"satirlar":[["Mevcut","Yüzde 24,89"],["İşlem Sonrası","Yüzde 62"]]}
+tablo: {"baslik":"SMBC'nin Yes Bank'taki Pay Değişimi","sutunlar":["Dönem","Pay Oranı"],"satirlar":[["Mevcut","Yüzde 24,89"],["İşlem Sonrası","Yüzde 62"]]}
 why_matters: "Japon bankalarının yurt dışı büyüme stratejisi ile Hindistan'ın sermaye ihtiyacını birleştiren bu işlem, iki ülke arasındaki finansal entegrasyonu güçlendiren önemli bir adım olarak öne çıkıyor."
 cover: kapak.png
 coverAlt: "Asya · SMBC, Hindistan merkezli Yes Bank'a 5,7 milyar dolara kadar yatırım yapacak"

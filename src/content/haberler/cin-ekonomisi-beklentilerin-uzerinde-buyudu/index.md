@@ -1,5 +1,5 @@
 ---
-title: "Çin ekonomisi beklentilerin üzerinde büyüdü"
+title: "Çin Ekonomisi Beklentilerin Üzerinde Büyüdü"
 description: "Yapay zeka patlamasının ihracatı artırmasıyla Çin ekonomisi yılın üçüncü çeyreğinde yıllık bazda yüzde 4,5 büyüdü. Bu büyüme oranı, ekonomistlerin beklentilerini geride bıraktı."
 date: 2026-10-19T09:27:04.000Z
 category: "ekonomi"

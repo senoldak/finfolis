@@ -1,5 +1,5 @@
 ---
-title: "Demir cevheri fiyatları dört yılın en düşük seviyesine geriledi"
+title: "Demir Cevheri Fiyatları Dört Yılın En Düşük Seviyesine Geriledi"
 description: "Çin'deki stokların artması ve çelik üretimindeki düşüş, demir cevheri fiyatlarını dört yılın en düşük seviyesine çekti. Piyasa analistleri, 2027 yılında küresel arz fazlasının yaklaşık 23 milyon tona ulaşacağını öngörüyor."
 date: 2026-12-16T17:30:00.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "23 milyon ton"
   - etiket: "Kasım çelik üretimi"
     deger: "67,88 milyon ton"
-tablo: {"baslik":"Demir cevheri arz fazlası beklentisi","sutunlar":["Dönem","Miktar (milyon ton)"],"satirlar":[["2026","12"],["2027","23"]]}
-grafik: {"baslik":"Yıllara göre küresel demir cevheri arz fazlası beklentisi","simge":"sepet","birimEtiket":"milyon ton","birim":2.5,"satirlar":[{"etiket":"2026","metin":"12","deger":12},{"etiket":"2027","metin":"23","deger":23},{"etiket":"2028","metin":"48","deger":48}]}
+tablo: {"baslik":"Demir Cevheri Arz Fazlası Beklentisi","sutunlar":["Dönem","Miktar (milyon ton)"],"satirlar":[["2026","12"],["2027","23"]]}
+grafik: {"baslik":"Yıllara Göre Küresel Demir Cevheri Arz Fazlası Beklentisi","simge":"sepet","birimEtiket":"milyon ton","birim":2.5,"satirlar":[{"etiket":"2026","metin":"12","deger":12},{"etiket":"2027","metin":"23","deger":23},{"etiket":"2028","metin":"48","deger":48}]}
 why_matters: "Demir cevheri, küresel çelik üretiminin temel hammaddesidir; fiyatlardaki değişimler inşaat ve sanayi sektörlerinin maliyetlerini doğrudan etkiler."
 key_points:
   - "Demir cevheri spot fiyatı ton başına 86,90 dolara geriledi."
@@ -30,10 +30,10 @@ coverSitede: false
 
 Demir cevheri piyasasında fiyatlar, dört yılın en düşük seviyelerine geriledi. Bu düşüşün temelinde, dünyanın en büyük demir cevheri alıcısı olan Çin'deki arz ve talep dengesizliği yatıyor. Çin'in demir cevheri ithalatı yılın ilk on ayında yüzde 3,1 artarken, ülkedeki çelik üretimi aynı dönemde yüzde 2,8 geriledi. Bu durum, limanlarda kullanılmayan cevher stoklarının birikmesine neden oldu. 20 Kasım ile biten haftada Çin limanlarındaki stok miktarı 157,36 milyon metrik tona ulaştı. Platts verilerine göre demir cevherinin spot fiyatı 14 Aralık'ta yüzde 2,1 düşüşle ton başına 86,90 dolara indi. Bu fiyat seviyesi, mayıs ayındaki zirve noktasının yüzde 20'den fazla altında kalıyor.
 
-### Fabrikalarda kârlılık sorunu
+### Fabrikalarda Kârlılık Sorunu
 
 Çelik üreticilerinin yaşadığı kârlılık sorunları, talebin zayıf kalmasında etkili oluyor. Sektör verilerine göre, Çin'deki çelik fabrikalarının sadece onda biri eylül ayı ortasından bu yana kârlı çalışabiliyor. Kârlılık marjları düşük olan fabrikalar, limanlarda hâlihazırda yüksek miktarda stok varken yeni alım yapma konusunda isteksiz davranıyor. Çelik üretimindeki bu yavaşlama, özellikle konut inşaatı sektöründeki durgunlukla ilişkilendiriliyor. Uzmanlar, Çin'in açıkladığı ekonomik destek paketlerinin, özel sektörün zayıf güvenini telafi etmekte zorlandığını değerlendiriyor.
 
-### 2027 yılı beklentileri
+### 2027 Yılı Beklentileri
 
 Piyasa analistleri, önümüzdeki dönemde arz fazlasının artmaya devam edeceğini öngörüyor. S&P Global Energy Horizons ve ING gibi kurumlar, deniz yoluyla taşınan demir cevheri arz fazlasının bu yıl 12 milyon metrik tondan, 2027 yılında yaklaşık 23 milyon metrik tona yükseleceğini tahmin ediyor. S&P, 2027 yılı için ortalama fiyat beklentisini ton başına 91,10 dolar seviyesinde tutarken, Avustralya Sanayi Bakanlığı'nın tahminleri daha düşük seyrediyor. Bakanlık, fiyatların 2027 mali yılına kadar ortalama 83 dolara, 2031 yılına kadar ise 72 dolara gerileyebileceğini öngörüyor. Arz tarafında ise Gine'deki Simandou projesi gibi yeni kaynakların devreye girmesiyle küresel arzın 2027'de 2,579 milyar metrik tona ulaşması bekleniyor.

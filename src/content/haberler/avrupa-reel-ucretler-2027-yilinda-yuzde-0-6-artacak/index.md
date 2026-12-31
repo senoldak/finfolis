@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'da reel ücretler 2027 yılında yüzde 0,6 artacak"
+title: "Avrupa'da Reel Ücretler 2027 Yılında Yüzde 0,6 Artacak"
 description: "Avrupa Komisyonu'nun 2026 sonbahar tahminlerine göre, Avrupa Birliği genelinde nominal maaşlar yüzde 3,7 artacak. Enflasyondan arındırılmış reel ücret artışı ise yüzde 0,6 olacak."
 date: 2026-12-29T05:32:07.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 0,5"
   - etiket: "Litvanya Reel Artış"
     deger: "yüzde 3,4"
-tablo: {"baslik":"Avrupa'da 2027 yılı tahmini reel ücret artışları","sutunlar":["Ülke","Reel Ücret Artışı (yüzde)"],"satirlar":[["Litvanya","3,4"],["Slovenya","3,3"],["Macaristan","3,2"],["Almanya","0,7"],["İtalya","-0,2"]]}
+tablo: {"baslik":"Avrupa'da 2027 Yılı Tahmini Reel Ücret Artışları","sutunlar":["Ülke","Reel Ücret Artışı (yüzde)"],"satirlar":[["Litvanya","3,4"],["Slovenya","3,3"],["Macaristan","3,2"],["Almanya","0,7"],["İtalya","-0,2"]]}
 why_matters: "2027 yılında beklenen nominal maaş artışlarına rağmen yüksek enflasyonun alım gücünü sınırlaması, Avrupa genelinde çalışanların yaşam standartları ve ekonomik denge açısından önem taşımaktadır."
 key_points:
   - "AB genelinde nominal maaş artışı yüzde 3,7, reel ücret artışı yüzde 0,6 olacak."

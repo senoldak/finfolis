@@ -1,5 +1,5 @@
 ---
-title: "Finans şirketleri temmuz-eylül 2026 çeyrek sonuçlarını açıkladı"
+title: "Finans Şirketleri Temmuz-Eylül 2026 Çeyrek Sonuçlarını Açıkladı"
 description: "Üç büyük finans şirketi temmuz-eylül 2026 dönemi finansal sonuçlarını duyurdu. Bajaj Finance bu dönemde konsolide net karını yüzde 29 artırarak 63,67 milyar rupiye ulaştırdı."
 date: 2026-10-20T12:20:06.000Z
 category: "piyasalar"

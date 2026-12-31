@@ -1,5 +1,5 @@
 ---
-title: "ABD'de doğal gaz altyapı yatırımları hızlanıyor"
+title: "ABD'de Doğal Gaz Altyapı Yatırımları Hızlanıyor"
 description: "ABD'de artan sıvılaştırılmış doğal gaz (LNG) ihracatı ve veri merkezlerinin enerji talebi, doğal gaz altyapısına yönelik milyarlarca dolarlık yatırımları destekliyor. Sektörün önde gelen şirketlerinden Kinder Morgan, 2027 yılı için 4,4 milyar dolarlık sermaye harcaması planlıyor."
 date: 2026-12-11T00:00:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "4.000 mil"
   - etiket: "Beklenen yıllık kazanç"
     deger: "2,5 milyar dolar"
-tablo: {"baslik":"Kinder Morgan proje birikimi","sutunlar":["Proje Türü","Değer (Milyar Dolar)"],"satirlar":[["Doğal Gaz Projeleri","13,2"],["Toplam Proje Birikimi","14,4"]]}
+tablo: {"baslik":"Kinder Morgan Proje Birikimi","sutunlar":["Proje Türü","Değer (Milyar Dolar)"],"satirlar":[["Doğal Gaz Projeleri","13,2"],["Toplam Proje Birikimi","14,4"]]}
 why_matters: "ABD'de artan LNG ihracatı ve veri merkezlerinin enerji ihtiyacı, doğal gaz altyapısına yönelik yatırımları destekleyen temel unsurlar olarak öne çıkıyor."
 key_points:
   - "Kinder Morgan 2027 yılı için 4,4 milyar dolarlık sermaye harcaması planlıyor."

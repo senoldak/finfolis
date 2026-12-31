@@ -1,5 +1,5 @@
 ---
-title: "Anthropic yeni yapay zeka modellerini duyurdu"
+title: "Anthropic Yeni Yapay Zeka Modellerini Duyurdu"
 description: "Anthropic, halka arz hazırlıkları sürerken Claude Fable 5.2 ve Claude Mythos 5.2 adlı iki yeni yapay zeka modelini kullanıma sundu. Bu gelişme, şirketin üst yöneticisi Dario Amodei'nin Eylül ayında yaptığı geliştirme hızıyla ilgili açıklamasının ardından gerçekleşti."
 date: 2026-11-09T19:00:01.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Gelecek hafta"
   olay: "Halka arzın gerçekleşmesi bekleniyor."
-tablo: {"baslik":"Yeni modellerin fiyatlandırması","sutunlar":["Model","Girdi (milyon token)","Çıktı (milyon token)"],"satirlar":[["Claude 5.2 Serisi","8 dolar","40 dolar"]]}
+tablo: {"baslik":"Yeni Modellerin Fiyatlandırması","sutunlar":["Model","Girdi (milyon token)","Çıktı (milyon token)"],"satirlar":[["Claude 5.2 Serisi","8 dolar","40 dolar"]]}
 why_matters: "Şirketin halka arz öncesi yeni modellerini piyasaya sürmesi, teknolojik yetkinliğini ve finansal büyüme verilerini yatırımcıların değerlendirmesine sunması açısından önem taşıyor."
 key_points:
   - "Claude Fable 5.2 ve Claude Mythos 5.2 modelleri kullanıma sunuldu."

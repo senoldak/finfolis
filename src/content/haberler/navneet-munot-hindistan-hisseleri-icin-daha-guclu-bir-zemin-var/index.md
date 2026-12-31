@@ -1,5 +1,5 @@
 ---
-title: "Navneet Munot: Hindistan hisseleri için daha güçlü bir zemin var"
+title: "Navneet Munot: Hindistan Hisseleri İçin Daha Güçlü Bir Zemin Var"
 description: "HDFC Asset Management Üst Yöneticisi Navneet Munot, Hindistan piyasalarında geniş tabanlı kâr büyümesi ve makul değerlemelerin uzun vadeli değer yaratma potansiyelini desteklediğini belirtti. Yabancı yatırımcılar, son 12 işlem gününde Hindistan hisselerinde net alıcı konumuna geçti."
 date: 2026-11-18T05:53:18.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 4,6"
   - etiket: "Yabancı Alım Süresi"
     deger: "12 gün"
-tablo: {"baslik":"Küresel piyasalarda yılbaşından bu yana getiri oranları","sutunlar":["Endeks","Getiri (yüzde)"],"satirlar":[["Nasdaq","4,6"],["S&P 500","7,05"],["Tayvan Borsası","36,6"],["Kospi","16,7"],["Nifty 50","-3"]]}
+tablo: {"baslik":"Küresel Piyasalarda Yılbaşından Bu Yana Getiri Oranları","sutunlar":["Endeks","Getiri (yüzde)"],"satirlar":[["Nasdaq","4,6"],["S&P 500","7,05"],["Tayvan Borsası","36,6"],["Kospi","16,7"],["Nifty 50","-3"]]}
 why_matters: "Küresel sermaye akışları ve şirket kârlılığındaki büyüme, Hindistan piyasalarının uzun vadeli yatırım potansiyeli ve ekonomik istikrarı açısından takip ediliyor."
 key_points:
   - "Yabancı yatırımcılar son 12 işlem gününde Hindistan hisselerinde net alıcı oldu."

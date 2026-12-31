@@ -1,5 +1,5 @@
 ---
-title: "Nike, dokuz yıl aradan sonra ilk yatırımcı gününü düzenliyor"
+title: "Nike, Dokuz Yıl Aradan Sonra İlk Yatırımcı Gününü Düzenliyor"
 description: "Nike, uzun süredir devam eden düşüş trendini tersine çevirmek amacıyla Oregon'daki merkezinde yatırımcılarla bir araya geliyor. Şirket, yeni stratejisiyle 2031 mali yılına kadar yaklaşık 2,5 milyar dolar tasarruf hedefliyor."
 date: 2026-11-17T12:00:01.000Z
 category: "piyasalar"

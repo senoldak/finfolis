@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları Nvidia'daki gelişmenin ardından kazancını koruyor"
+title: "Altın Fiyatları Nvidia'daki Gelişmenin Ardından Kazancını Koruyor"
 description: "Jensen Huang'ın Nvidia'ya dönmesiyle piyasalarda yaşanan hareketliliğin ardından altın fiyatları kazancını korudu. Spot altın ons başına 3.634,25 dolar seviyesinde işlem gördü."
 date: 2026-11-24T06:32:38.000Z
 category: "piyasalar"

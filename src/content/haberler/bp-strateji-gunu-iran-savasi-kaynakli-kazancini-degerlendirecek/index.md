@@ -1,5 +1,5 @@
 ---
-title: "BP, Strateji Günü'nde İran savaşı kaynaklı kazancını değerlendirecek"
+title: "BP, Strateji Günü'nde İran Savaşı Kaynaklı Kazancını Değerlendirecek"
 description: "BP, New York'ta düzenleyeceği Strateji Günü'nde İran savaşı döneminde elde edilen nakit akışının nasıl kullanılacağını açıklayacak. Şirketin net borcu, Eylül sonu itibarıyla 13,9 milyar dolara gerileyerek hedeflenen aralığın altına indi."
 date: 2026-12-13T06:00:01.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 25"
   - etiket: "2027 sonu borç hedef aralığı"
     deger: "14-18 milyar dolar"
-tablo: {"baslik":"BP borç durumu ve hedefleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Eylül sonu net borç","13,9 milyar dolar"],["2027 sonu hedef aralığı","14-18 milyar dolar"]]}
+tablo: {"baslik":"BP Borç Durumu ve Hedefleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Eylül sonu net borç","13,9 milyar dolar"],["2027 sonu hedef aralığı","14-18 milyar dolar"]]}
 why_matters: "BP'nin sermaye tahsis kararları, şirketin borçluluk düzeyini ve hissedarlara yapılacak ödemelerin geleceğini belirleyeceği için yatırımcılar tarafından yakından takip ediliyor."
 cover: kapak.png
 coverAlt: "ABD · BP, Strateji Günü'nde İran savaşı kaynaklı kazancını değerlendirecek"

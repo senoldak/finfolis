@@ -1,5 +1,5 @@
 ---
-title: "Warren Buffett'in Japonya yatırımı 20 milyar dolarlık kazanç sağladı"
+title: "Warren Buffett'in Japonya Yatırımı 20 Milyar Dolarlık Kazanç Sağladı"
 description: "Warren Buffett'ın Japon ticaret evlerine yaptığı yatırımlar kâğıt üzerinde yaklaşık 20 milyar dolar kazanç sağladı. Berkshire Hathaway'in bu hamlesi düşük maliyetli yen finansmanı ve cazip değerlemelerle desteklendi."
 date: 2026-12-02T04:21:06.000Z
 category: "piyasalar"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.C91fYQlDurEJPJfv.3vHCqXkyyb+EG/gYvViizT5+5y6JC63E8mLx23IDkKNWcTg1aR2Fuo+DnSlC8OWwLrGHT5MmP7Hex14wKHcfg60wz8P+/Vgj6LlY31cXMXbztejalJkACWqF4m5AaewgmKPjZJWDZzc2WhiUkywsVVUBA+gnGyXP1ZnJ"
-tablo: {"baslik":"Berkshire Hathaway'in Japonya yatırımları","sutunlar":["Şirket","Maliyet","Değer"],"satirlar":[["Beş Japon Ticaret Evi","15,38 milyar dolar","35,37 milyar dolar"]]}
+tablo: {"baslik":"Berkshire Hathaway'in Japonya Yatırımları","sutunlar":["Şirket","Maliyet","Değer"],"satirlar":[["Beş Japon Ticaret Evi","15,38 milyar dolar","35,37 milyar dolar"]]}
 why_matters: "Warren Buffett'ın geleneksel ABD odaklı yatırım stratejisinin dışına çıkarak Japonya'da yaptığı bu hamle, küresel yatırımcıların ülkeye bakışını değiştirdi ve düşük maliyetli finansmanla uzun vadede yüksek kazanç sağlanabileceğini gösterdi."
 cover: kapak.png
 coverAlt: "ABD · Warren Buffett'in Japonya yatırımı 20 milyar dolarlık kazanç sağladı"

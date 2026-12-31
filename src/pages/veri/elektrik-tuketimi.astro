@@ -73,7 +73,7 @@ const noktalar3 = ybGunluk.map((s) => [gunAnahtari(s.tarih), ybPay(s)]);
 const tablo = gunluk.slice(-14).reverse();
 const gunAdi = (t: string) => new Date(`${t}T12:00:00Z`).toLocaleDateString('tr-TR', { weekday: 'short', timeZone: 'UTC' });
 
-const baslik = 'Elektrik tüketimi';
+const baslik = 'Elektrik Tüketimi';
 const description =
   son && son7Ort != null
     ? `Son 7 günde (${gunYaz(son7[0].tarih)} – ${gunYaz(son.tarih)}) günlük ortalama elektrik tüketimi ${gwhYaz(son7Ort)}${son7Degisim != null ? `, bir yıl önceki aynı günlere göre ${yd(son7Degisim)}` : ''}. TEİAŞ verisi.`
@@ -114,7 +114,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Elektrik tüketimi: ${son ? gunYaz(son.tarih) : 'günlük veri'}`} description={description} noindex={!son}>
+<Base title={`Elektrik Tüketimi: ${son ? gunYaz(son.tarih) : 'günlük veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -161,7 +161,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Günlük elektrik tüketimi ve üretimi"
+            baslik="Günlük Elektrik Tüketimi ve Üretimi"
             ipucu="GWh, haftanın günlük ortalaması · Grup düğmesiyle tüketim, üretim ve dış ticaret arasında geçilir"
             kaynak="Kaynak: TEİAŞ (TCMB EVDS)."
             siklik="hafta"
@@ -175,7 +175,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 14 gün</h2>
+              <h2 class="bolum-baslik">Son 14 Gün</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -211,7 +211,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Rakamlar TEİAŞ’ın yayımladığı günlük üretim ve tüketim toplamlarıdır. Tüketim, üretime ithalatın
                 eklenip ihracatın çıkarılmasıyla bulunur. Hafta sonları ve tatillerde tüketim düşer, yaz ve kış aylarında
@@ -225,7 +225,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <ZamanGrafik
-            baslik="Bir yıl önceye göre değişim"
+            baslik="Bir Yıl Önceye Göre Değişim"
             ipucu="Yüzde, haftalık günlük ortalama tüketimin 52 hafta önceki haftaya göre değişimi · Sayfada hesaplanır"
             kaynak="Kaynak: TEİAŞ (TCMB EVDS); değişim sayfada hesaplanır."
             siklik="hafta"
@@ -238,7 +238,7 @@ const jsonLd = sayfaSemasi({
 
           {noktalar3.length > 30 && (
             <ZamanGrafik
-              baslik="Yenilenebilir üretimin payı"
+              baslik="Yenilenebilir Üretimin Payı"
               ipucu="Yüzde, günlük · Yenilenebilir ve yenilenemez üretim ayrımı Şubat 2026’dan beri yayımlanıyor"
               kaynak="Kaynak: TEİAŞ (TCMB EVDS); pay sayfada hesaplanır."
               siklik="hafta"

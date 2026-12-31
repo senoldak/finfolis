@@ -1,5 +1,5 @@
 ---
-title: "Transrail Lighting hisseleri yeni siparişlerin ardından yükseldi"
+title: "Transrail Lighting Hisseleri Yeni Siparişlerin Ardından Yükseldi"
 description: "Transrail Lighting hisseleri, 9,27 milyar rupi değerinde yeni sipariş alınmasının ardından yüzde 8,87 oranında arttı. Şirket, bu yılki toplam sipariş alımını 33,56 milyar rupiye taşıdı."
 date: 2026-10-21T05:14:15.000Z
 category: "piyasalar"

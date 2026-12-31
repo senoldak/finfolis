@@ -1,5 +1,5 @@
 ---
-title: "Bayer hisseleri Roundup mahkeme onayına rağmen geriledi"
+title: "Bayer Hisseleri Roundup Mahkeme Onayına Rağmen Geriledi"
 description: "Alman kimya ve ilaç devi Bayer'in hisseleri, ABD'deki 7,25 milyar dolarlık Roundup uzlaşmasının hakim tarafından onaylanmasına rağmen düşüş gösterdi. Karar öncesinde gün içinde yüzde 4,5 yükselen hisseler, sabah işlemlerinde yüzde 3 değer kaybetti."
 date: 2026-11-23T09:32:31.000Z
 category: "ekonomi"

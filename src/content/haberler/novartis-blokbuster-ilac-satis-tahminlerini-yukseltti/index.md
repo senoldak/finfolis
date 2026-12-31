@@ -1,5 +1,5 @@
 ---
-title: "Novartis, blokbuster ilaç satış tahminlerini yükseltti"
+title: "Novartis, Blokbuster İlaç Satış Tahminlerini Yükseltti"
 description: "Novartis, üç büyük ilacının en yüksek satış tahminini toplam 18 milyar dolara çıkardığını duyurdu. Şirket hisseleri İsviçre'deki işlemlerin ortasında yüzde 2,4 değer kaybetti."
 date: 2026-11-19T09:57:53.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "ABD tahvil faizleri istihdam verisi sonrası geriledi"
+title: "ABD Tahvil Faizleri İstihdam Verisi Sonrası Geriledi"
 description: "Kasım ayında istihdamın beklenmedik şekilde 6 bin kişi azalmasıyla birlikte 10 yıllık ABD tahvil faizleri yüzde 5,016 seviyesine geriledi. Bu düşüş, piyasaların gelecek hafta yapılacak yılın son Fed toplantısına odaklandığı dönemde yaşandı."
 date: 2026-12-04T21:21:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Fed'in yılın son faiz toplantısı"
-grafik: {"baslik":"ABD tahvil faiz oranları","simge":"banka","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"10 yıllık tahvil","metin":"5,016","deger":5.016},{"etiket":"2 yıllık tahvil","metin":"4,804","deger":4.804},{"etiket":"30 yıllık tahvil","metin":"5,373","deger":5.373}]}
+grafik: {"baslik":"ABD Tahvil Faiz Oranları","simge":"banka","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"10 yıllık tahvil","metin":"5,016","deger":5.016},{"etiket":"2 yıllık tahvil","metin":"4,804","deger":4.804},{"etiket":"30 yıllık tahvil","metin":"5,373","deger":5.373}]}
 why_matters: "Tahvil faizleri kredi maliyetlerini doğrudan etkilerken, istihdam verileri Fed'in faiz politikası kararları için kritik bir gösterge niteliği taşıyor."
 key_points:
   - "10 yıllık tahvil faizi yüzde 5,016 seviyesine geriledi."

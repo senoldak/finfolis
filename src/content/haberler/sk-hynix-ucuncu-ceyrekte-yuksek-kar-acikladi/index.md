@@ -1,5 +1,5 @@
 ---
-title: "SK hynix üçüncü çeyrekte yüksek kâr açıkladı"
+title: "SK Hynix Üçüncü Çeyrekte Yüksek Kâr Açıkladı"
 description: "Güney Koreli çip üreticisi SK hynix, yapay zeka talebinin etkisiyle üçüncü çeyrekte işletme kârını yüzde 632 artırdı. Temmuz-Eylül dönemindeki faaliyet kârı 83,33 trilyon won oldu."
 date: 2026-10-28T00:45:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Post Office bir ATM işletmecisi için teklif hazırlığında"
+title: "Post Office Bir ATM İşletmecisi İçin Teklif Hazırlığında"
 description: "Post Office, nakit ağını genişletmek amacıyla Notemachine için olası bir teklifi değerlendiriyor. Brink’s şirketi, Notemachine'i Ekim 2022 tarihinde yaklaşık 180 milyon dolara satın almıştı."
 date: 2026-10-16T17:49:56.000Z
 category: "piyasalar"

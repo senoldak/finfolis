@@ -1,5 +1,5 @@
 ---
-title: "Foxtons üst yöneticisi yeni konut programının fiyatları artırabileceği uyarısında bulundu"
+title: "Foxtons Üst Yöneticisi Yeni Konut Programının Fiyatları Artırabileceği Uyarısında Bulundu"
 description: "Foxtons üst yöneticisi Guy Gittins, hükümetin yeni \"Your First Home\" programının sadece yeni inşa edilen konutları kapsaması nedeniyle konut fiyatlarında enflasyonu tetikleyebileceğini belirtti. Programın, piyasadaki arzı artırmada yetersiz kalabileceği ifade ediliyor."
 date: 2026-11-05T15:55:16.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1 milyar sterlin"
   - etiket: "Londra dışı gelir sınırı"
     deger: "110.000 sterlin"
-tablo: {"baslik":"Your First Home programı gelir sınırları","sutunlar":["Bölge","Hanehalkı Gelir Sınırı (Sterlin)"],"satirlar":[["Londra dışı","110.000"],["Londra içi","140.000"]]}
+tablo: {"baslik":"Your First Home Programı Gelir Sınırları","sutunlar":["Bölge","Hanehalkı Gelir Sınırı (Sterlin)"],"satirlar":[["Londra dışı","110.000"],["Londra içi","140.000"]]}
 why_matters: "Konut piyasasına yönelik bu yeni destek programı, hem arzı artırmayı hedefliyor hem de fiyatlar üzerindeki olası enflasyonist etkileri nedeniyle sektör temsilcileri tarafından yakından izleniyor."
 key_points:
   - "Program sadece yeni inşa edilen konutları kapsıyor."

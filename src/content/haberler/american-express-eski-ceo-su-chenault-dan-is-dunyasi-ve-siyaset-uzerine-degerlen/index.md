@@ -1,5 +1,5 @@
 ---
-title: "American Express eski CEO'su Chenault'dan iş dünyası ve siyaset üzerine değerlendirmeler"
+title: "American Express Eski CEO'su Chenault'dan İş Dünyası ve Siyaset Üzerine Değerlendirmeler"
 description: "American Express'in eski üst yöneticisi Ken Chenault, iş dünyası liderlerinin hangi durumlarda siyasi konularda görüş bildirmesi gerektiğini değerlendirdi. Chenault, demokratik süreçlere yönelik tehditlerin ekonomik istikrarı etkileyebileceğini belirtti."
 date: 2026-11-03T18:34:32.000Z
 category: "piyasalar"

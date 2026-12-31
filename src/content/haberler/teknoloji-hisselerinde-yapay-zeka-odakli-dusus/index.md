@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji hisselerinde yapay zekâ odaklı düşüş"
+title: "Teknoloji Hisselerinde Yapay Zekâ Odaklı Düşüş"
 description: "Teknoloji hisseleri, yapay zekâ sektörüne yönelik ilginin azalmasıyla birlikte Haziran ayından bu yana en sert düşüşlerinden birini yaşadı. Yarı iletken endeksi yüzde 11, Nasdaq endeksi ise yüzde 5 oranında değer kaybetti."
 date: 2026-11-05T16:40:37.000Z
 category: "ekonomi"

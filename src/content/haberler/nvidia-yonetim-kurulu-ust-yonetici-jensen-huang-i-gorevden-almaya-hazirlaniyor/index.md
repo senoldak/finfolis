@@ -1,5 +1,5 @@
 ---
-title: "Nvidia yönetim kurulu, üst yönetici Jensen Huang'ı görevden almaya hazırlanıyor"
+title: "Nvidia Yönetim Kurulu, Üst Yönetici Jensen Huang'ı Görevden Almaya Hazırlanıyor"
 description: "Nvidia yönetim kurulu, üst yönetici Jensen Huang hakkında çıkan ilişkiler haberlerinin ardından onu görevden almaya hazırlanıyor. Şirket hisseleri piyasa öncesi işlemlerde düşüş yaşadı."
 date: 2026-11-12T09:47:18.000Z
 category: "borsa"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "12 Kasım 2026"
   olay: "Nvidia yönetim kurulunun Jensen Huang'ın geleceğini belirlemek üzere toplantı gerçekleştirmesi"
-grafik: {"baslik":"Nvidia hisse senedi fiyat değişimi","simge":"sepet","birimEtiket":"dolar","birim":10,"satirlar":[{"etiket":"Çarşamba kapanış","metin":"173,73","deger":173.73},{"etiket":"Perşembe piyasa öncesi","metin":"163,43","deger":163.43}]}
+grafik: {"baslik":"Nvidia Hisse Senedi Fiyat Değişimi","simge":"sepet","birimEtiket":"dolar","birim":10,"satirlar":[{"etiket":"Çarşamba kapanış","metin":"173,73","deger":173.73},{"etiket":"Perşembe piyasa öncesi","metin":"163,43","deger":163.43}]}
 why_matters: "Şirketin kurucusu ve yöneticisi Jensen Huang hakkında çıkan iddialar, yönetimde olası bir değişimi gündeme getirirken hisse senedi piyasalarında ve şirket değerinde kayıplara yol açtı."
 key_points:
   - "Nvidia hisseleri piyasa öncesi işlemlerde yüzde 5,9 düşüşle 163,43 dolara geriledi."

@@ -1,5 +1,5 @@
 ---
-title: "USD/CNY (Çin yuanı) son 4 yılın en düşük seviyesinde"
+title: "USD/CNY (Çin Yuanı) Son 4 Yılın En Düşük Seviyesinde"
 description: "USD/CNY (Çin yuanı), 1 Kasım 2026 kapanışında 6,6540 ile son 4 yılın en düşük seviyesinde."
 date: 2026-10-31T21:00:00.000Z
 category: "doviz"

@@ -1,5 +1,5 @@
 ---
-title: "Scale AI finans yönetimini eski Spotify finans direktörü Paul Vogel'a emanet etti"
+title: "Scale AI Finans Yönetimini Eski Spotify Finans Direktörü Paul Vogel'a Emanet Etti"
 description: "Meta destekli yapay zekâ veri şirketi, kurumsal ve kamu sektörüne yönelik çalışmalarını genişletirken yeni bir finans direktörü atadı. Paul Vogel, 11 Ocak tarihinde görevine başlayacak."
 date: 2026-12-01T13:15:37.000Z
 category: "borsa"

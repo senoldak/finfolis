@@ -1,5 +1,5 @@
 ---
-title: "Tahvil piyasası ekonomik sinyaller veriyor"
+title: "Tahvil Piyasası Ekonomik Sinyaller Veriyor"
 description: "ABD tahvil piyasasında 10 yıllık ve 2 yıllık tahviller arasındaki getiri farkı, 18 Aralık 2024'ten bu yana en dar seviyesine geriledi. Bu durum, piyasalarda merkez bankası politikalarının ekonomik etkilerini gündeme getiriyor."
 date: 2026-12-11T01:36:17.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "11 Aralık 2026"
   olay: "Piyasa verileri ve Fed politikalarına dair değerlendirmeler takip ediliyor."
-tablo: {"baslik":"Piyasa göstergelerinde değişim","sutunlar":["Gösterge","Önceki","Güncel"],"satirlar":[["S&P 500 F/K","23","17,2"],["Tasarruf oranı","yüzde 32","yüzde 4,1"]]}
+tablo: {"baslik":"Piyasa Göstergelerinde Değişim","sutunlar":["Gösterge","Önceki","Güncel"],"satirlar":[["S&P 500 F/K","23","17,2"],["Tasarruf oranı","yüzde 32","yüzde 4,1"]]}
 why_matters: "Tahvil getiri eğrisinin tersine dönmesi, tarihsel olarak ekonomik durgunlukların öncü bir göstergesi olarak kabul edilir ve piyasaların merkez bankası politikalarına yönelik endişelerini yansıtır."
 key_points:
   - "10 yıllık ve 2 yıllık tahvil getiri farkı yüzde 0,15'e geriledi."

@@ -1,5 +1,5 @@
 ---
-title: "OECD 2026 küresel büyüme tahminini yukarı yönlü revize etti"
+title: "OECD 2026 Küresel Büyüme Tahminini Yukarı Yönlü Revize Etti"
 description: "Ekonomik İşbirliği ve Kalkınma Teşkilatı (OECD), enerji piyasalarındaki şoklara rağmen 2026 yılı küresel büyüme beklentisini yüzde 2,9'dan yüzde 3,2'ye yükseltti. Kurum, yapay zekâ yatırımlarının büyümeyi desteklemeye devam ettiğini belirtti."
 date: 2026-12-04T11:53:54.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "ABD Merkez Bankası'nın (Fed) faiz kararı toplantısı"
-tablo: {"baslik":"Seçilmiş bölgeler için 2026 büyüme tahminleri","sutunlar":["Bölge","Büyüme Tahmini (yüzde)"],"satirlar":[["ABD","2,5"],["Euro Bölgesi","1"],["Almanya","1"],["İtalya","0,8"]]}
+tablo: {"baslik":"Seçilmiş Bölgeler İçin 2026 Büyüme Tahminleri","sutunlar":["Bölge","Büyüme Tahmini (yüzde)"],"satirlar":[["ABD","2,5"],["Euro Bölgesi","1"],["Almanya","1"],["İtalya","0,8"]]}
 why_matters: "Küresel büyüme tahminlerindeki bu yukarı yönlü revizyon, enerji krizine ve jeopolitik gerilimlere rağmen dünya ekonomisinin yapay zekâ yatırımları gibi faktörlerle direnç gösterdiğini ortaya koyuyor."
 key_points:
   - "OECD, 2026 küresel büyüme tahminini yüzde 2,9'dan yüzde 3,2'ye yükseltti."

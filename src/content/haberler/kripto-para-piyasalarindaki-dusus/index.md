@@ -1,5 +1,5 @@
 ---
-title: "Kripto para piyasalarındaki düşüş"
+title: "Kripto Para Piyasalarındaki Düşüş"
 description: "Kripto para piyasalarında bu hafta yaşanan sert düşüş, sabit coin arzının Hazine tahvili piyasasına etkilerini gündeme getirdi. Uzmanlar mevcut büyüklüklerin piyasayı sarsmayacağını belirtiyor."
 date: 2026-12-04T20:45:00.000Z
 category: "piyasalar"

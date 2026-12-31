@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri Çalışma bakanlığından kripto kuralı"
+title: "Amerika Birleşik Devletleri Çalışma Bakanlığından Kripto Kuralı"
 description: "Bakanlığın yayımladığı nihai kural, emeklilik planlarında kripto para yatırımlarına erişimi genişletebilir. Düzenleme, işverenlerin bu yatırımları sunmasını zorunlu kılmıyor."
 date: 2026-12-08T18:14:25.000Z
 category: "kripto"

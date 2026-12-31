@@ -1,5 +1,5 @@
 ---
-title: "Signal, yapay zekâ entegrasyonlarına karşı önlem aldı"
+title: "Signal, Yapay Zekâ Entegrasyonlarına Karşı Önlem Aldı"
 description: "Mesajlaşma uygulaması Signal, akıllı telefonlardaki yapay zekâ asistanlarının özel sohbetleri taramasını engellemek için yeni kısıtlamalar getirdi. Uygulama, işletim sistemi düzeyindeki bu entegrasyonların gizlilik riskleri oluşturduğunu belirtiyor."
 date: 2026-11-21T16:01:02.000Z
 category: "borsa"

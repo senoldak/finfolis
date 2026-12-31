@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "OECD öncü göstergesi Türkiye için 100,73, TCMB endeksi 100,21"
 coverSitede: false
 uretim: yazi-isleri
-title: "OECD öncü göstergesi Türkiye için 100,73, TCMB endeksi 100,21"
+title: "OECD Öncü Göstergesi Türkiye İçin 100,73, TCMB Endeksi 100,21"
 description: "İki gösterge de uzun dönem eğilimin üzerinde, ama son ayda farklı yönlere hareket etti; büyük ekonomilerin göstergeleri de Mart–Eylül 2026 arasında farklı yönlerde hareket etti."
 category: ekonomi
 why_matters: "Öncü göstergeler ekonomik faaliyetin uzun dönem eğilimine göre nerede durduğuna dair erken bir işaret olarak yayımlanıyor; nasıl okunduklarını bilmek, haberlerde geçen tek bir rakamı doğru yerine koymaya yardım eder."
@@ -25,7 +25,7 @@ Okur açısından bunun anlamı net: Öncü gösterge bir büyüme rakamı deği
 ![Sütun grafik: İncelenen ekonomilerin çoğunda gösterge 100'ün üzerinde: 100'den uzaklık: Türkiye: 0,73, G7: 0,94, G20: 0,14, ABD: 1,00, Almanya: 1,01, Japonya: 0,35, Çin: −2,59.](./graf-1.svg)
 *OECD bileşik öncü göstergesi eksi uzun dönem eğilim düzeyi, Eylül 2026. Kaynak: OECD.*
 
-## Göstergenin kendi okunuş kuralı
+## Göstergenin Kendi Okunuş Kuralı
 
 OECD'nin yöntem belgesinde göstergenin sunumu açık: grafiklerde uzun dönem eğilim 100'e eşitlenir. 100'ün üzerindeki değerler ekonomik faaliyetin uzun dönem eğiliminin üzerinde, altındaki değerler eğilimin altında olduğu dönemlere karşılık gelir. OECD bu sunum için “This form allows for "output-gap" type interpretations.” diyor; yani gösterge, üretimin potansiyel düzeyinden ne kadar saptığına, iktisatta çıktı açığı denen kavrama benzer bir okuma sağlıyor.
 
@@ -35,7 +35,7 @@ OECD'nin yöntem belgesinde göstergenin sunumu açık: grafiklerde uzun dönem 
 
 TCMB'nin endeksi aynı sistemle hesaplanıyor. TCMB'nin Ekonomi Notları dizisindeki yöntem notuna göre endeks, OECD ile ortak çalışmayla oluşturuldu ve OECD sistemine uyumlu biçimde yeniden düzenlendi. Notta genlik ayarlı gösterim için şu ifade yer alıyor: “Bu çerçevede, genlik ayarı yapılmış bileşik öncü gösterge gösterimi, ekonominin mevcut durumda hangi evrede olduğuna dair bilgiler sunmaktadır.” Bu yazıda TCMB'nin bu genlik ayarlı devreler serisini kullanıyoruz.
 
-## Türkiye döngünün neresinde
+## Türkiye Döngünün Neresinde
 
 Türkiye için OECD göstergesi Eylül 2026'da 100,73 oldu; 100'ün 0,73 üzerinde. Gösterge Mayıs 2026'da 99,87 ile 100'ün altına inmişti. O aydan bu yana her ay yükseldi ve toplamda 0,86 arttı. OECD'nin kuralıyla okunduğunda Türkiye'nin göstergesi Eylül 2026 itibarıyla 100'ün üzerinde ve yükselen bölgede.
 
@@ -48,7 +48,7 @@ Eylül 2026'da iki gösterge arasındaki fark 0,52. OECD'nin değeri daha yükse
 
 Daha geniş bir zaman diliminde Türkiye'nin göstergesi 100 etrafında dalgalandı. OECD göstergesi Ocak 2024'te 98,56'ydı; 2024 yılı boyunca 100'ün altında kaldı, Aralık 2024'te 100,18 ile yeniden üzerine çıktı. Haziran 2025'te 99,07'ye indi, Aralık 2025'te 100,30 oldu. Son iki yıldaki hareket, yön değişimlerinin birkaç ay içinde gerçekleşebildiğini gösteriyor. Uzun serideki en düşük değer ise Nisan 2020'deki 74,69; pandemi dönemindeki bu düşüş, son yıllardaki dalgalanmayı ölçek olarak yerine koymaya yardım ediyor.
 
-## Yakın geçmişte benzer bir konum
+## Yakın Geçmişte Benzer Bir Konum
 
 OECD göstergesi Ekim 2025'te 99,86'ydı; Kasım 2025'te 100,11 ile 100'ün üzerine çıktı ve Ocak 2026'da 100,35'e kadar yükseldi. Yani Kasım 2025 ile Ocak 2026 arasında gösterge, bugün olduğu gibi 100'ün üzerinde ve yükselen bölgedeydi.
 
@@ -56,7 +56,7 @@ Ardından yön değişti. Gösterge Şubat 2026'da 100,26'ya, Nisan 2026'da 99,9
 
 Bu bir tahmin değil, doğrudan gözlemlenen bir olgu: Gösterge bölgeler arasında birkaç ay içinde yer değiştirebiliyor. OECD'nin değişimin büyüklüğü yerine yönüne bakılmasını önermesi ve dönüş noktalarını ortalama bir gecikmeyle tarif etmesi, bu tür kısa salınımlar düşünüldüğünde daha anlaşılır hâle geliyor.
 
-## Büyük ekonomilerle karşılaştırma
+## Büyük Ekonomilerle Karşılaştırma
 
 Büyük ekonomilerle yan yana konunca Türkiye'nin konumu daha anlamlı hâle geliyor. OECD, ülkelerin yanında G7 ve G20 gibi bölge toplamları için de gösterge yayımlıyor.
 
@@ -74,7 +74,7 @@ Veri setinde bölge toplamı olarak G7 ve G20 gibi gruplar yer alıyor; karşıl
 
 Karşılaştırmada Türkiye, G7 ile aynı bölgede: 100'ün üzerinde ve yükselen. Türkiye'nin altı aylık artışı olan 0,65, G7'nin 0,50'lik artışından biraz fazla, Birleşik Krallık'ın 0,99'luk artışından az.
 
-## Karşı okuma: iki gösterge neden ayrışabilir
+## Karşı Okuma: İki Gösterge Neden Ayrışabilir
 
 Son ayda iki göstergenin ayrışması, birinin hatalı olduğu anlamına gelmiyor. OECD'nin veri seti açıklamasına göre referans seri Mart 2012'ye kadar sanayi üretimiydi; açıklamada ardından gelen ifade “since then the reference series is GDP”, yani o tarihten sonra referans seri gayrisafi yurt içi hasıla. TCMB'nin yöntem notu ise endeksi sanayi üretim endeksinin devreleriyle karşılaştırarak anlatıyor. Farklı referans seriler, farklı bileşenler ve farklı yayım gecikmeleri, aynı ayda biraz farklı değerler üretebilir.
 
@@ -82,7 +82,7 @@ Bir başka karşı okuma, 100'ün üzerinde olmayı tek başına iyi bir işaret
 
 Merkez Bankası endeksinin yıllık değişim serisi de benzer bir sakinlik gösteriyor. Eğilim kapsayan endeksin on iki aylık değişimi Eylül 2025'te %2,79, Eylül 2026'da %2,77 oldu. TCMB ayrıca endeksin eğilim kapsayan düzey serisini de yayımlıyor; bu yazıda o seriyi kullanmadık, çünkü OECD'nin 100 düzeyine göre okunan genlik ayarlı gösterimle doğrudan karşılaştırılamıyor. Yıllık değişim serisi doğrudan bir büyüme rakamı değil; TCMB'nin notuna göre referans serinin büyüme oranlarıyla karşılaştırma yapmaya yarıyor.
 
-## Öncü göstergenin söylemedikleri
+## Öncü Göstergenin Söylemedikleri
 
 İlk sınır revizyon. Öncü göstergeler her ay yeni verilerle yeniden hesaplanır ve son aylara ait değerler sonraki yayımlarda değişebilir. Bu yazıdaki OECD değerleri 23 Ekim 2026'da çekildi; bir sonraki yayımda Eylül 2026 değeri farklı olabilir. Bu özellikle son birkaç ayın yönü için önemli, çünkü yazıdaki yön okumalarının çoğu son ayların değerlerine dayanıyor.
 
@@ -92,7 +92,7 @@ Göstergenin niteliği de bir sınır çiziyor. OECD'nin veri seti açıklaması
 
 Üçüncü sınır bileşenler. Hem OECD'nin hem TCMB'nin göstergesi birçok kısa dönemli seriden oluşuyor ve bu serilerin ağırlıkları zamanla gözden geçiriliyor. Bileşenlerdeki bir değişiklik geçmiş değerleri de etkileyebiliyor. Son olarak, OECD'nin dönüş noktası ile referans seri arasında verdiği 4 ila 8 aylık ortalama gecikme geçmiş dönemlerin ortalamasıdır; herhangi bir ülkenin bugünkü göstergesine uygulanacak bir takvim değildir.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Göstergeleri OECD'nin veri tabanından (genlik ayarlı seri, OECD'nin uyumlaştırılmış yöntemi) 23 Ekim 2026'da çektik. TCMB endeksi için Elektronik Veri Dağıtım Sistemi'ndeki (EVDS) devreler ve on iki aylık yüzde değişim serilerini kullandık. 100'den uzaklık, göstergenin değerinden 100'ün çıkarılmasıyla; altı aylık ve aylık değişim, iki ayın değerleri arasındaki farkla bulundu. OECD değerlerini, veri setinin kendi yayım hassasiyeti olan iki ondalık basamağa yuvarlayarak kullandık; farkları da bu yuvarlanmış değerler üzerinden hesapladık. Bu yüzden OECD'nin sitesinde daha fazla basamakla görülen değerlerden son basamakta küçük farklar çıkabilir. Bütün ülke değerleri OECD'nin aynı veri setinden ve aynı aya ait. Karşılaştırmaya G7 ve G20 toplamlarını ve bu gruplardaki birkaç büyük ekonomiyi aldık; ülkeleri göstergelerinin değerine bakarak seçmedik. Değerleri kendi tanımladığımız bir eşikle değil, yalnız OECD'nin 100 düzeyi ve artış ya da azalış ölçütüyle sınıflandırdık.
 

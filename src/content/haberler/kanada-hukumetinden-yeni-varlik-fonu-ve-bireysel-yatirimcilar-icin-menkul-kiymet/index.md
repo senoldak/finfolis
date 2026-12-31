@@ -1,5 +1,5 @@
 ---
-title: "Kanada hükümetinden yeni varlık fonu ve bireysel yatırımcılar için menkul kıymet planı"
+title: "Kanada Hükümetinden Yeni Varlık Fonu ve Bireysel Yatırımcılar İçin Menkul Kıymet Planı"
 description: "Kanada hükümeti, teknoloji ve enerji altyapısı gibi alanlara yatırım yapacak Canada Strong Fund adlı varlık fonunu hayata geçirmeyi planlıyor. Fonun kaynaklarını desteklemek amacıyla gelecek yılın başlarında bireysel yatırımcılara yönelik garantili menkul kıymetler sunulması hedefleniyor."
 date: 2026-11-06T01:25:13.000Z
 category: "piyasalar"

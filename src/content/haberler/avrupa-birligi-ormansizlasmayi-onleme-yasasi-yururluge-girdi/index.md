@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği'nin ormansızlaşmayı önleme yasası yürürlüğe girdi"
+title: "Avrupa Birliği'nin Ormansızlaşmayı Önleme Yasası Yürürlüğe Girdi"
 description: "Yıllarca süren gecikmelerin ardından yürürlüğe giren yasa, 2020 yılından sonra ormansızlaştırılan arazilerden elde edilen ürünlerin satışını yasaklıyor. Düzenleme, büyük ve orta ölçekli işletmeler için 30 Aralık 2026'da uygulanmaya başladı."
 date: 2026-12-30T02:21:24.000Z
 category: "ekonomi"
@@ -25,18 +25,18 @@ coverAlt: "Kabul yılı 2023"
 coverSitede: false
 ---
 
-### Yeni düzenlemenin kapsamı
+### Yeni Düzenlemenin Kapsamı
 
 Avrupa Birliği'nin (AB) ormansızlaşmayı önleme yasası (EUDR), uzun süren hazırlık ve erteleme süreçlerinin ardından 30 Aralık 2026 itibarıyla yürürlüğe girdi. 2023 yılında kabul edilen düzenleme, doğayı koruma ve iklim değişikliğiyle mücadeleyi amaçlıyor. Yasa, 2020 yılından sonra ormansızlaştırılan arazilerden elde edilen sığır, kakao, kahve, hurma yağı, kauçuk, soya ve kereste gibi ürünlerin AB pazarında satışını yasaklıyor.
 
-### Şirketler için yeni kurallar
+### Şirketler İçin Yeni Kurallar
 
 Düzenleme kapsamında, bu ürünleri AB'ye ithal etmek veya AB içinde satmak isteyen Avrupalı şirketlerin, ürünlerin menşeine dair kanıt sunması gerekecek. Şirketler, tedarikçilerinden ürünlerin elde edildiği arazilere ait GPS koordinatlarını ve uydu görüntülerini talep etmekle yükümlü. Bu süreç, tedarik zincirindeki şeffaflığı artırmayı hedefliyor. Büyük ölçekli şirketler, mevzuata uyum sağlama konusunda hazır olduklarını ifade ediyor.
 
-### Sektörel tepkiler ve ertelemeler
+### Sektörel Tepkiler ve Ertelemeler
 
 Yasa, yürürlüğe girmeden önce büyük tarım işletmeleri ve çeşitli hükümetlerin muhalefetiyle karşılaşmıştı. Başlangıçta 2024 yılında yürürlüğe girmesi planlanan düzenleme, bu itirazlar nedeniyle iki kez ertelendi. Özellikle Brezilya'daki kahve plantasyonları ve Endonezya'daki hurma yağı üreticileri, yeni kuralların getirdiği yükümlülükler konusunda endişelerini dile getirdi. Brezilya Devlet Başkanı Luiz Inacio Lula da Silva, yasanın yeni Mercosur serbest ticaret anlaşmasının ruhuyla bağdaşmayan tek taraflı önlemlerden biri olduğunu belirtti.
 
-### Kapsamda yapılan değişiklikler
+### Kapsamda Yapılan Değişiklikler
 
 Avrupa Komisyonu, çevre gruplarının protestolarına rağmen son aylarda yasa metninde bazı esnetmelere gitti. Bu değişiklikler sonucunda, deri gibi bazı ürünler yasanın kapsamı dışına çıkarıldı. Mevzuatın uygulanması kademeli bir şekilde planlandı. 30 Aralık 2026 itibarıyla büyük ve orta ölçekli işletmeler için geçerli olan kurallar, 30 Haziran 2027 tarihinden itibaren daha küçük ölçekli işletmeleri de kapsayacak şekilde genişletilecek.

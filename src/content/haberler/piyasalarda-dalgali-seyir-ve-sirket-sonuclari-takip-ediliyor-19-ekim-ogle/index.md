@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda dalgalı seyir ve şirket sonuçları takip ediliyor · 19 Ekim, öğle"
+title: "Piyasalarda Dalgalı Seyir ve Şirket Sonuçları Takip Ediliyor · 19 Ekim, Öğle"
 description: "Küresel piyasalarda tahvil getirileri ve bilanço açıklamaları öne çıkarken, endeksler dalgalı bir seans geçirdi. Şirketlerin finansal sonuçları ve makro ekonomik gelişmeler yatırımcıların odak noktasında yer alıyor."
 date: 2026-10-19T13:30:00.000Z
 category: "piyasalar"

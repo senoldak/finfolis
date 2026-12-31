@@ -1,5 +1,5 @@
 ---
-title: "Uluslararası Enerji Ajansı 2027 petrol arzı tahminini düşürdü"
+title: "Uluslararası Enerji Ajansı 2027 Petrol Arzı Tahminini Düşürdü"
 description: "Uluslararası Enerji Ajansı, petrol arzı tahminini günlük 1,3 milyon varil aşağı çekti. Küresel arz kasım ayında günlük 2,3 milyon varil azaldı."
 date: 2026-12-11T10:32:28.000Z
 category: "piyasalar"

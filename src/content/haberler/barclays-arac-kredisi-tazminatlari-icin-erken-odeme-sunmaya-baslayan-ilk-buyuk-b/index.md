@@ -1,5 +1,5 @@
 ---
-title: "Barclays araç kredisi tazminatları için erken ödeme sunmaya başlayan ilk büyük banka oldu"
+title: "Barclays Araç Kredisi Tazminatları İçin Erken Ödeme Sunmaya Başlayan İlk Büyük Banka Oldu"
 description: "Barclays, araç kredisi tazminatları konusunda erken ödeme teklif etmeye başlayan ilk büyük İngiliz borç veren oldu. Banka, yaklaşık 430 milyon sterlin ayırdı."
 date: 2026-11-03T13:34:10.000Z
 category: "ekonomi"

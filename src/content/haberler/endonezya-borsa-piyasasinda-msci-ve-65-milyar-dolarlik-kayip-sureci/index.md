@@ -1,5 +1,5 @@
 ---
-title: "Endonezya borsa piyasasında MSCI ve 65 milyar dolarlık kayıp süreci"
+title: "Endonezya Borsa Piyasasında MSCI ve 65 Milyar Dolarlık Kayıp Süreci"
 description: "Küresel endeks sağlayıcısı MSCI'ın Endonezya'nın borsa statüsünü değerlendirmesi piyasalarda yaklaşık 65 milyar dolarlık piyasa değeri kaybına yol açtı. Endonezya otoriteleri adımlar atarken gelişmeler takip ediliyor."
 date: 2026-10-19T10:04:00.000Z
 category: "ekonomi"

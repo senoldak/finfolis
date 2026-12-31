@@ -1,5 +1,5 @@
 ---
-title: "Anthropic model token hacminde 3,6 kat artış gördü"
+title: "Anthropic Model Token Hacminde 3,6 Kat Artış Gördü"
 description: "Claude Opus 5,5 sürümünün çıkışından bu yana Anthropic model token hacmi 3,6 kat arttı. Yeni model daha düşük fiyatlar ve daha yüksek hız sunuyor."
 date: 2026-10-25T16:52:17.000Z
 category: "kripto"

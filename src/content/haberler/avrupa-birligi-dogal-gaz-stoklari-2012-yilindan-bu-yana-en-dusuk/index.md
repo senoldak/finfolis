@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği doğal gaz stokları 2012 yılından bu yana en düşük seviyede"
+title: "Avrupa Birliği Doğal Gaz Stokları 2012 Yılından Bu Yana En Düşük Seviyede"
 description: "Avrupa genelinde depolama seviyeleri kış sezonuna yüzde 75 dolulukla başladı. Depo doldurma sezonundaki yavaş oranlar düşük envanterlere katkı sağladı."
 date: 2026-12-22T11:00:31.000Z
 category: "piyasalar"

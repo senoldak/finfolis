@@ -1,5 +1,5 @@
 ---
-title: "İngiltere sonbahar bütçesi bekleniyor"
+title: "İngiltere Sonbahar Bütçesi Bekleniyor"
 description: "İngiltere'nin sonbahar bütçesi, 28 Ekim 2026 tarihinde açıklanacak. Piyasalar, bütçenin İngiltere Merkez Bankasının faiz beklentilerini nasıl etkileyeceğini izliyor."
 date: 2026-10-26T10:40:25.000Z
 category: "ekonomi"

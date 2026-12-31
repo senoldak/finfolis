@@ -22,7 +22,7 @@ const gruplar = [{ id: 'hepsi', ad: 'Hepsi', seriler: ALANLAR.map((a, i) => ({ i
 const tablo = satirlar.slice(-24).reverse();
 const endeks = (n: number) => sayiYaz(n, 2);
 
-const baslik = 'Reel efektif döviz kuru';
+const baslik = 'Reel Efektif Döviz Kuru';
 const description = son
   ? `TCMB’nin TÜFE bazlı reel efektif döviz kuru ${ayAdi(son)} itibarıyla ${endeks(son.genel)} (2025=100). Endeksin artması Türk lirasının reel olarak değer kazandığını gösterir. 2003’ten bu yana aylık seri.`
   : 'TCMB’nin TÜFE bazlı reel efektif döviz kuru endeksi (2025=100), aylık.';
@@ -57,7 +57,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Reel efektif kur: ${son ? ayAdi(son) : 'TCMB verisi'}`} description={description} noindex={!son}>
+<Base title={`Reel Efektif Kur: ${son ? ayAdi(son) : 'TCMB verisi'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -95,7 +95,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Reel efektif kur endeksleri"
+            baslik="Reel Efektif Kur Endeksleri"
             ipucu="2025=100, aylık · Yükselme Türk lirasının reel değer kazancıdır"
             kaynak="Kaynak: TCMB reel efektif döviz kuru endeksleri (EVDS)."
             siklik="ay"
@@ -108,7 +108,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 24 ay</h2>
+              <h2 class="bolum-baslik">Son 24 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -134,7 +134,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Nominal efektif döviz kuru, Türk lirasının Türkiye’nin dış ticaretinde önemli payı olan ülkelerin paralarından
                 oluşan bir sepete göre ağırlıklı ortalama değeridir. Ağırlıklar ikili ticaret akımlarından belirlenir. Reel

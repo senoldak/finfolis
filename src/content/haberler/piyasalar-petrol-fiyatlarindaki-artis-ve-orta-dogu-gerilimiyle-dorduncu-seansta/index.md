@@ -1,5 +1,5 @@
 ---
-title: "Piyasalar petrol fiyatlarındaki artış ve Orta Doğu gerilimiyle dördüncü seansta da düştü"
+title: "Piyasalar Petrol Fiyatlarındaki Artış ve Orta Doğu Gerilimiyle Dördüncü Seansta da Düştü"
 description: "Piyasalar, artan petrol fiyatları ve Orta Doğu gerilimi nedeniyle üst üste dördüncü seansta düşüş yaşadı. Nifty 50 endeksi yüzde 0,39 gerileyerek 22.600 seviyesinden kapandı."
 date: 2026-10-23T11:57:39.000Z
 category: "piyasalar"

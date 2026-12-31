@@ -1,5 +1,5 @@
 ---
-title: "Özel sermaye ve kredi sektöründe borç ve varlık yönetimi zorlukları"
+title: "Özel Sermaye ve Kredi Sektöründe Borç ve Varlık Yönetimi Zorlukları"
 description: "Özel sermaye ve kredi sektörleri, vadesi yaklaşan 300 milyar dolarlık borç ve elden çıkarılamayan varlıklar nedeniyle bir arayış içinde. Sektör, bu varlıkları bireysel yatırımcılara yönlendirme eğilimi gösteriyor."
 date: 2026-11-21T12:00:00.000Z
 category: "ekonomi"
@@ -10,7 +10,7 @@ kaynakIzi: "v1.OK6qQyNocLyrLI9K.5nuA8P0jq/2HUudpi2CniyYfLTHpFBHYUt5JiIBfZuCyISdU
 rakamlar:
   - etiket: "Vadesi yaklaşan borç"
     deger: "300 milyar dolar"
-grafik: {"baslik":"Özel sermaye varlıklarının elde tutulma süreleri","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"3-5 yıl (Hedef)","metin":"70","deger":70},{"etiket":"6 yıl ve üzeri","metin":"30","deger":30}]}
+grafik: {"baslik":"Özel Sermaye Varlıklarının Elde Tutulma Süreleri","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"3-5 yıl (Hedef)","metin":"70","deger":70},{"etiket":"6 yıl ve üzeri","metin":"30","deger":30}]}
 why_matters: "Özel sermaye fonlarının elindeki varlıkların bireysel yatırımcılara ve emeklilik fonlarına yönlendirilmesi, fiyatlama belirsizliği olan varlıkların küçük yatırımcılar için risk oluşturabileceği endişesini beraberinde getiriyor."
 key_points:
   - "300 milyar dolarlık borç 2028 ve 2029 yıllarında vadesi dolacak."

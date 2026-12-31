@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 60.000 dolara doğru geriliyor"
+title: "Bitcoin 60.000 Dolara Doğru Geriliyor"
 description: "Spot Bitcoin ETF'lerinden çıkışların 3 milyar dolara yaklaşmasıyla Bitcoin 60.000 dolar seviyesine doğru geriliyor. Düşüşte ABD spot Bitcoin ETF'lerindeki para çıkışları, Wall Street'teki genel satış dalgası ve Merkez Bankası'nın faiz artırabileceğine yönelik endişeler etkili oluyor."
 date: 2026-11-19T22:32:35.000Z
 category: "kripto"

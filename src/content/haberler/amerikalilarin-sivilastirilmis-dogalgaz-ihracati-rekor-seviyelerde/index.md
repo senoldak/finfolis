@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların sıvılaştırılmış doğalgaz ihracatı rekor seviyelerde"
+title: "Amerikalıların Sıvılaştırılmış Doğalgaz İhracatı Rekor Seviyelerde"
 description: "Amerika Birleşik Devletleri'nin sıvılaştırılmış doğalgaz ihracatı rekor düzeylere ulaştı. ABD Enerji Enformasyon İdaresine göre ihracat bu yıl günlük ortalama 17,4 milyar kübik fit olacak."
 date: 2026-10-30T16:00:00.000Z
 category: "piyasalar"

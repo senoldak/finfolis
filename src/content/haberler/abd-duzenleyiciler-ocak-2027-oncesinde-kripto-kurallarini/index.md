@@ -1,5 +1,5 @@
 ---
-title: "ABD'li düzenleyiciler Ocak 2027 öncesinde kripto kurallarını hızlandırıyor"
+title: "ABD'li Düzenleyiciler Ocak 2027 Öncesinde Kripto Kurallarını Hızlandırıyor"
 description: "ABD'li kurumlar, Ocak 2027'de Kongre'de yönetimin değişmesi öncesinde kripto varlıklara yönelik düzenlemeleri yoğunlaştırdı. Stablecoin, emeklilik yatırımları ve saklama hizmetlerini kapsayan yeni kurallar gündemde."
 date: 2026-12-10T21:14:54.000Z
 category: "kripto"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "18 Ocak 2027"
   olay: "Stablecoin yasasının yürürlüğe girmesi"
-grafik: {"baslik":"Bazı kripto varlıkların fiyatları","simge":"sepet","birimEtiket":"dolar","birim":2500,"satirlar":[{"etiket":"Bitcoin","metin":"47.410,73","deger":47410.73},{"etiket":"Ethereum","metin":"1.460,39","deger":1460.39},{"etiket":"XRP","metin":"0,7887","deger":0.7887}]}
+grafik: {"baslik":"Bazı Kripto Varlıkların Fiyatları","simge":"sepet","birimEtiket":"dolar","birim":2500,"satirlar":[{"etiket":"Bitcoin","metin":"47.410,73","deger":47410.73},{"etiket":"Ethereum","metin":"1.460,39","deger":1460.39},{"etiket":"XRP","metin":"0,7887","deger":0.7887}]}
 why_matters: "ABD'deki düzenleyici belirsizlik ve yaklaşan siyasi değişim, kripto varlık piyasasının hukuki çerçevesini ve kurumsal benimsenme süreçlerini etkiliyor."
 key_points:
   - "Stablecoin yasası 18 Ocak 2027'de yürürlüğe girecek"

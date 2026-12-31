@@ -1,5 +1,5 @@
 ---
-title: "Yüksek Mahkeme, Robinhood'un halka arz davasına ilişkin temyiz başvurusunu görüşecek"
+title: "Yüksek Mahkeme, Robinhood'un Halka Arz Davasına İlişkin Temyiz Başvurusunu Görüşecek"
 description: "Yüksek Mahkeme, Robinhood'un 2021 yılındaki halka arz sürecinde ara finansal verilerin eksik bırakıldığı iddiasıyla açılan davayı durdurma talebini incelemeyi kabul etti. Mahkeme, şirketin halka arz sürecindeki yasal sorumluluklarını değerlendirecek."
 date: 2026-11-13T19:33:26.000Z
 category: "piyasalar"

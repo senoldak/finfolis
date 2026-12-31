@@ -1,5 +1,5 @@
 ---
-title: "Meta hisseleri yapay zeka harcamaları nedeniyle değer kaybetti"
+title: "Meta Hisseleri Yapay Zeka Harcamaları Nedeniyle Değer Kaybetti"
 description: "Yapay zeka altyapı maliyetlerinin artması ve yatırım getirisine ilişkin endişeler, Meta ve diğer teknoloji şirketlerinin hisselerinde düşüşe yol açtı. Meta hisseleri yüzde 7 oranında geriledi."
 date: 2026-10-22T20:55:00.000Z
 category: "ekonomi"

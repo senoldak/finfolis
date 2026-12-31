@@ -1,5 +1,5 @@
 ---
-title: "Japonya'da hanelerin fiyat artış beklentisi"
+title: "Japonya'da Hanelerin Fiyat Artış Beklentisi"
 description: "Japonya'da bir yıl sonra fiyatların artacağını bekleyen hanelerin oranı eylülde yüzde 88,6 oldu. Bu oran bir önceki ankette yüzde 90,4'tü."
 date: 2026-10-13T04:35:00.000Z
 category: "ekonomi"

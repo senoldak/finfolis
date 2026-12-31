@@ -1,5 +1,5 @@
 ---
-title: "Dolar Fed kararıyla güçlendi"
+title: "Dolar Fed Kararıyla Güçlendi"
 description: "Amerikan doları, ABD Merkez Bankasının faiz artırımının ardından yükselişe geçerek 21 ayın zirvesine yaklaştı. Fed faiz oranını yüzde 4,00 ilâ yüzde 4,25 aralığına çıkardı."
 date: 2026-12-10T03:01:24.000Z
 category: "ekonomi"

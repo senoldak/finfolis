@@ -1,5 +1,5 @@
 ---
-title: "Coldcard cüzdanlarındaki güvenlik açığı nedeniyle 112 milyon dolarlık Bitcoin çalındı"
+title: "Coldcard Cüzdanlarındaki Güvenlik Açığı Nedeniyle 112 Milyon Dolarlık Bitcoin Çalındı"
 description: "Coldcard donanım cüzdanlarında Mart 2021'de ortaya çıkan bir yazılım hatası, beş yıldan uzun süre fark edilmedi. Galaxy Research tarafından yüksek güvenle tanımlanan miktara göre 1.778,84 Bitcoin çalındı."
 date: 2026-11-27T19:00:40.000Z
 category: "kripto"

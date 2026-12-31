@@ -1,5 +1,5 @@
 ---
-title: "Almanya dış ticaret fazlası eylül ayında geriledi"
+title: "Almanya Dış Ticaret Fazlası Eylül Ayında Geriledi"
 description: "Almanya'nın dış ticaret fazlası, ithalattaki artışın etkisiyle eylül ayında 15,6 milyar euro seviyesine düştü. Piyasa beklentilerinin altında kalan bu rakam, ağustos ayındaki 17,9 milyar euroluk seviyeden gerileme gösterdi."
 date: 2026-11-09T08:48:08.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.cp+PofeIFzysC1e2.4cOZDzv+EC1ChL3c1e1/8EAliEDyRfjvgTv4NF0FwWb02+ntFJohwOopLgpMqIpIjr3UR4uc9KSAdJ6jyP3i0z1DKyht1HanJSJL4PiyN/IdRjulXxinJbx4LgmCUab7JAPSD0QH7+QcYmWfNYT8FnGmyrcoqkv5qqjMgLgRmKPdeKvtHwl05bMZmY3Q8uHxdJTxA4ocyLxNo0Nl571z4x4uOg=="
-tablo: {"baslik":"Almanya dış ticaret verileri (Eylül 2026)","sutunlar":["Kategori","Tutar (Milyar Euro)","Aylık Değişim"],"satirlar":[["İhracat","141,1","+%2"],["İthalat","125,5","+%4,2"]]}
+tablo: {"baslik":"Almanya Dış Ticaret Verileri (Eylül 2026)","sutunlar":["Kategori","Tutar (Milyar Euro)","Aylık Değişim"],"satirlar":[["İhracat","141,1","+%2"],["İthalat","125,5","+%4,2"]]}
 why_matters: "Almanya'nın dış ticaret verileri, Avrupa'nın en büyük ekonomisinin üretim ve tüketim eğilimlerini yansıtması bakımından piyasalar tarafından yakından takip ediliyor. İthalat ve ihracattaki değişimler, ülkenin ekonomik aktivitesine dair önemli göstergeler sunuyor."
 cover: kapak.png
 coverAlt: "Küresel · Almanya dış ticaret fazlası eylül ayında geriledi"

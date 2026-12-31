@@ -1,5 +1,5 @@
 ---
-title: "Rusya yabancı diplomatlara Kiev'i terk etme çağrısı yaptı"
+title: "Rusya Yabancı Diplomatlara Kiev'i Terk Etme Çağrısı Yaptı"
 description: "Rusya'nın başkent Kiev'e düzenlediği drone saldırılarında en az dokuz kişi hayatını kaybederken, Alman büyükelçiliği ve İngiltere büyükelçisinin konutu hasar gördü."
 date: 2026-12-03T10:37:35.000Z
 category: "piyasalar"

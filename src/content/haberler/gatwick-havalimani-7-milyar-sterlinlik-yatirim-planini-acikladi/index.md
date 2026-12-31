@@ -1,5 +1,5 @@
 ---
-title: "Gatwick Havalimanı 7 milyar sterlinlik yatırım planını açıkladı"
+title: "Gatwick Havalimanı 7 Milyar Sterlinlik Yatırım Planını Açıkladı"
 description: "Havalimanı, 2027 ile 2041 yılları arasında özel yatırım yapacağını duyurdu. İkinci pist projesinin 2035'te faaliyete geçmesi bekleniyor."
 date: 2026-12-10T14:54:14.000Z
 category: "ekonomi"

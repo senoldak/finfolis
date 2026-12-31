@@ -1,5 +1,5 @@
 ---
-title: "ABD'de ikinci el konut satışları kasım ayında geriledi"
+title: "ABD'de İkinci el Konut Satışları Kasım Ayında Geriledi"
 description: "ABD'de ikinci el konut satışları, Kasım 2026 döneminde 3,49 milyon seviyesinde gerçekleşerek beklentilerin altında kaldı. Piyasa beklentisi satışların 3,65 milyon olması yönündeydi."
 date: 2026-12-09T15:00:10.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "409.400 dolar"
   - etiket: "Stok süresi"
     deger: "5,2 ay"
-tablo: {"baslik":"Konut piyasası verileri karşılaştırması","sutunlar":["Gösterge","Kasım 2026","Bir Önceki Ay"],"satirlar":[["Satışlar (milyon)","3,49","3,75"],["Medyan Fiyat (dolar)","409.400","416.700"],["Stok Süresi (ay)","5,2","5,1"]]}
-grafik: {"baslik":"İkinci el konut satışları karşılaştırması","simge":"banka","birimEtiket":"milyon","birim":0.2,"satirlar":[{"etiket":"Ekim 2026","metin":"3,75","deger":3.75},{"etiket":"Kasım Beklenti","metin":"3,65","deger":3.65},{"etiket":"Kasım Gerçekleşen","metin":"3,49","deger":3.49}]}
+tablo: {"baslik":"Konut Piyasası Verileri Karşılaştırması","sutunlar":["Gösterge","Kasım 2026","Bir Önceki Ay"],"satirlar":[["Satışlar (milyon)","3,49","3,75"],["Medyan Fiyat (dolar)","409.400","416.700"],["Stok Süresi (ay)","5,2","5,1"]]}
+grafik: {"baslik":"İkinci el Konut Satışları Karşılaştırması","simge":"banka","birimEtiket":"milyon","birim":0.2,"satirlar":[{"etiket":"Ekim 2026","metin":"3,75","deger":3.75},{"etiket":"Kasım Beklenti","metin":"3,65","deger":3.65},{"etiket":"Kasım Gerçekleşen","metin":"3,49","deger":3.49}]}
 why_matters: "İkinci el konut satışları, ABD konut piyasasındaki genel hareketliliği ve konut sahipliği ile ilgili ekonomik eğilimleri yansıtan en geniş kapsamlı göstergelerden biridir."
 key_points:
   - "Kasım 2026 satışları 3,49 milyon ile beklentilerin altında kaldı."

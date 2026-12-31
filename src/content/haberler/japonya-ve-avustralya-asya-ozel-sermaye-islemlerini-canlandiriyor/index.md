@@ -1,5 +1,5 @@
 ---
-title: "Japonya ve Avustralya Asya'da özel sermaye işlemlerini canlandırıyor"
+title: "Japonya ve Avustralya Asya'da Özel Sermaye İşlemlerini Canlandırıyor"
 description: "Asya'da özel sermaye fonlarının halka açık şirketleri satın alma işlemleri 15 Aralık 2026 itibarıyla 52,6 milyar dolara ulaştı. Bu işlemler beş yılın en yüksek seviyesine yönelirken iki ülke toplam değerin üçte ikisini oluşturdu."
 date: 2026-12-16T23:04:05.000Z
 category: "ekonomi"

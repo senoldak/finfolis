@@ -1,5 +1,5 @@
 ---
-title: "Oyo halka arzı son gününde tamamen talep gördü"
+title: "Oyo Halka Arzı Son Gününde Tamamen Talep Gördü"
 description: "SoftBank destekli Hint otel zinciri Oyo'nun 363,42 milyon dolarlık halka arzı, talep toplama sürecinin son gününde tamamen karşılandı. Şirket, 12-13 rupi fiyat aralığında hisse satışı gerçekleştiriyor."
 date: 2026-12-15T06:51:38.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "18 Aralık 2026"
   olay: "Hisselerin borsada işlem görmeye başlaması bekleniyor"
-tablo: {"baslik":"Oyo finansal performans (Nisan-Haziran)","sutunlar":["Gösterge","Değer"],"satirlar":[["Gelir","28,14 milyar rupi"],["Kâr","3,53 milyar rupi"],["Gelir artışı","Yüzde 35,4"],["Kâr artışı","Yüzde 17,2"]]}
+tablo: {"baslik":"Oyo Finansal Performans (Nisan-Haziran)","sutunlar":["Gösterge","Değer"],"satirlar":[["Gelir","28,14 milyar rupi"],["Kâr","3,53 milyar rupi"],["Gelir artışı","Yüzde 35,4"],["Kâr artışı","Yüzde 17,2"]]}
 why_matters: "Oyo'nun halka arzı, pandemiden etkilenen seyahat sektörünün toparlanma sürecini ve şirketin geçmişteki değerleme kayıplarının ardından piyasa tarafından nasıl fiyatlandığını göstermesi açısından önem taşıyor."
 key_points:
   - "Halka arz büyüklüğü 363,42 milyon dolar olarak gerçekleşti."

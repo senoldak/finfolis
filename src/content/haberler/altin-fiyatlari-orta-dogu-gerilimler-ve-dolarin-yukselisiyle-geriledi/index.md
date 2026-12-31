@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları Orta Doğu'daki gerilimler ve doların yükselişiyle geriledi"
+title: "Altın Fiyatları Orta Doğu'daki Gerilimler ve Doların Yükselişiyle Geriledi"
 description: "Tatil nedeniyle kısa süren haftanın ilk işlem gününde ons fiyatı yüzde 1 gerileyen altın, 3.602,19 dolar seviyesine indi. Değer kaybı, doların güçlenmesi ve piyasalardaki temkinli duruşla devam etti."
 date: 2026-12-28T03:05:18.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Çarşamba"
   olay: "Federal Rezerv'in son politika toplantısına ait tutanakların açıklanması."
-tablo: {"baslik":"Değerli metallerde fiyat hareketleri","sutunlar":["Metal","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Altın","3.602,19","1"],["Gümüş","41,95","1,6"]]}
+tablo: {"baslik":"Değerli Metallerde Fiyat Hareketleri","sutunlar":["Metal","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Altın","3.602,19","1"],["Gümüş","41,95","1,6"]]}
 why_matters: "Orta Doğu'daki jeopolitik gelişmelerin enerji akışı ve enflasyon üzerindeki etkileri, yatırımcıların yıl sonu likidite arayışıyla birleşerek değerli metaller üzerinde baskı oluşturuyor."
 key_points:
   - "Altın ons fiyatı yüzde 1 düşüşle 3.602,19 dolara geriledi."

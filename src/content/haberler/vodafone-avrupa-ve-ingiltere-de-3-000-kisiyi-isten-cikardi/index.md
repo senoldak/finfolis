@@ -1,5 +1,5 @@
 ---
-title: "Vodafone Avrupa ve İngiltere'de 3.000 kişiyi işten çıkardı"
+title: "Vodafone Avrupa ve İngiltere'de 3.000 Kişiyi İşten Çıkardı"
 description: "Telekomünikasyon şirketi Vodafone, büyüme stratejisi kapsamında yılın ilk yarısında Avrupa ve İngiltere'deki operasyonlarında 3.000 kişiyi işten çıkardı. Şirket, Almanya operasyonlarında performans artışı sağlamak amacıyla 2.300 kişilik ek bir işten çıkarma planı açıkladı."
 date: 2026-11-10T15:32:09.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "2 milyar avro"
   - etiket: "Altı aylık zarar"
     deger: "373 milyon avro"
-tablo: {"baslik":"Vodafone kazanç beklentisi değişimi","sutunlar":["Dönem","Alt Sınır (Milyar Avro)","Üst Sınır (Milyar Avro)"],"satirlar":[["Temmuz Tahmini","13","13,3"],["Güncel Tahmin","13,2","13,4"]]}
+tablo: {"baslik":"Vodafone Kazanç Beklentisi Değişimi","sutunlar":["Dönem","Alt Sınır (Milyar Avro)","Üst Sınır (Milyar Avro)"],"satirlar":[["Temmuz Tahmini","13","13,3"],["Güncel Tahmin","13,2","13,4"]]}
 why_matters: "Şirketin maliyet düşürme odaklı bu stratejisi, telekomünikasyon sektöründeki verimlilik arayışlarını ve büyük ölçekli şirketlerin operasyonel yapılarını yeniden şekillendirme çabalarını yansıtıyor."
 key_points:
   - "Yılın ilk yarısında Avrupa ve İngiltere'de 3.000 çalışan işten çıkarıldı."

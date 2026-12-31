@@ -1,5 +1,5 @@
 ---
-title: "Bab el-Mandeb boğazı çevresinde Türkiye ve Birleşik Arap Emirlikleri askeri üsler kuruyor"
+title: "Bab el-Mandeb Boğazı Çevresinde Türkiye ve Birleşik Arap Emirlikleri Askeri Üsler Kuruyor"
 description: "Kızıldeniz'in güney ucundaki kritik geçiş noktası Bab el-Mandeb çevresinde Türkiye ve Birleşik Arap Emirlikleri rakip askeri üsler inşa ediyor. Gelişmeler üzerine Somali, Birleşik Arap Emirlikleri'nin büyükelçisini sınır dışı etti."
 date: 2026-11-27T12:30:00.000Z
 category: "piyasalar"

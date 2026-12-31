@@ -1,5 +1,5 @@
 ---
-title: "Texas yeni şebeke ücreti kurallarını onayladı"
+title: "Texas Yeni Şebeke Ücreti Kurallarını Onayladı"
 description: "Teksas Kamu Hizmetleri Komisyonu tarafından 18 Aralık 2026 tarihinde onaylanan yeni düzenlemeler, Bitcoin madencileri ve yapay zekâ veri merkezlerinin elektrik maliyetlerini artırabilecek nitelikte."
 date: 2026-12-18T21:21:22.000Z
 category: "kripto"

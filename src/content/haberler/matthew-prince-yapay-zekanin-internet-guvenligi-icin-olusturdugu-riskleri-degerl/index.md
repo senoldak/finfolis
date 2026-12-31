@@ -1,5 +1,5 @@
 ---
-title: "Matthew Prince, yapay zekânın internet güvenliği için oluşturduğu riskleri değerlendirdi"
+title: "Matthew Prince, Yapay Zekânın İnternet Güvenliği İçin Oluşturduğu Riskleri Değerlendirdi"
 description: "Cloudflare üst yöneticisi Matthew Prince, yapay zekânın internetin güvenliğini sağlayan matematiği kırma yolunda olduğunu belirtti. Açıklamalar, ABD'li yetkililerin şifreleme ve yapay zekâ konusunda uyarılar yaptığı döneme denk geldi."
 date: 2026-12-03T23:38:29.000Z
 category: "ekonomi"

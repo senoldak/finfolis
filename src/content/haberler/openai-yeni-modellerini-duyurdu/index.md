@@ -1,5 +1,5 @@
 ---
-title: "Openai yeni modellerini duyurdu"
+title: "Openai Yeni Modellerini Duyurdu"
 description: "OpenAI, daha düşük maliyetle profesyonel işler vadiden GPT-6.2 Astra ve Sol modellerini tanıttı. Astra, bağımsız testlerde Anthropic modelinin gerisinde kaldı."
 date: 2026-11-17T21:46:02.000Z
 category: "kripto"

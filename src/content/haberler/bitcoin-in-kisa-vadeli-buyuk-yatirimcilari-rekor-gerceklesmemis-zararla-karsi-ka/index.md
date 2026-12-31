@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin'in kısa vadeli büyük yatırımcıları rekor gerçekleşmemiş zararla karşı karşıya"
+title: "Bitcoin'in Kısa Vadeli Büyük Yatırımcıları Rekor Gerçekleşmemiş Zararla Karşı Karşıya"
 description: "Bitcoin piyasasındaki kısa vadeli büyük yatırımcılar, yaklaşık 8 milyar dolarlık gerçekleşmemiş zararla veri tarihinin en yüksek seviyesine ulaştı. Grubun eylül ayında elde ettiği kazançlar, piyasadaki düzeltmeyle kısa sürede zarara dönüştü."
 date: 2026-11-16T02:31:09.000Z
 category: "kripto"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "9,07 milyar dolar"
   - etiket: "10 Kasım transfer"
     deger: "47.025 BTC"
-grafik: {"baslik":"Kısa vadeli büyük yatırımcıların finansal durumu","simge":"lira","birimEtiket":"milyar dolar","birim":0.5,"satirlar":[{"etiket":"Eylül 2026 (Kazanç)","metin":"9,07","deger":9.07},{"etiket":"Kasım 2026 (Zarar)","metin":"8,00","deger":8}]}
+grafik: {"baslik":"Kısa Vadeli Büyük Yatırımcıların Finansal Durumu","simge":"lira","birimEtiket":"milyar dolar","birim":0.5,"satirlar":[{"etiket":"Eylül 2026 (Kazanç)","metin":"9,07","deger":9.07},{"etiket":"Kasım 2026 (Zarar)","metin":"8,00","deger":8}]}
 why_matters: "Kısa vadeli büyük yatırımcıların maliyet tabanına yakın seyreden fiyatlar, piyasadaki küçük dalgalanmalarda satış baskısı yaratarak olası yükselişleri sınırlama potansiyeli taşır."
 cover: kapak.png
 coverAlt: "Küresel · Bitcoin'in kısa vadeli büyük yatırımcıları rekor gerçekleşmemiş zararla karşı karşıya"

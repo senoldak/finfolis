@@ -6,7 +6,7 @@ cover: ./cover.png
 coverAlt: "Ticari gayrimenkul fiyat endeksi enflasyonun gerisinde kaldı"
 coverSitede: false
 uretim: yazi-isleri
-title: "Ticari gayrimenkul fiyat endeksi enflasyonun gerisinde kaldı"
+title: "Ticari Gayrimenkul Fiyat Endeksi Enflasyonun Gerisinde Kaldı"
 description: "Dükkân ve ofis fiyatları 2026'nın üçüncü çeyreğinde bir yıl öncesine göre %29,9 arttı, TÜFE'nin çeyrek ortalaması ise %31 yükseldi. Enflasyondan arındırınca Ankara ve İstanbul artıda, İzmir ve Türkiye geneli ekside kaldı."
 category: ekonomi
 why_matters: "Dükkân ya da ofis sahibi olanlar ve kira gelirini bu mülklerden alanlar için asıl soru, fiyatın genel fiyat artışına yetişip yetişmediğidir. Nominal rakam yalnız etiketin büyüdüğünü söyler; reel rakam, mülkün kaç sepet mal ve hizmete denk geldiğini gösterir."
@@ -19,13 +19,13 @@ key_points:
 
 Dükkân ve ofis fiyatları lira cinsinden arttı, ama enflasyon hesaba katılınca Türkiye genelinde geriledi. Türkiye Cumhuriyet Merkez Bankası'nın (TCMB) Ticari Gayrimenkul Fiyat Endeksi (TGFE), 2026'nın üçüncü çeyreğinde bir yıl öncesine göre nominal olarak %29,9 arttı, reel olarak %0,8 azaldı. Aynı dönemde tüketici fiyat endeksinin (TÜFE) çeyrek ortalaması %31 yükseldi; dükkân ve ofis fiyatları artsa da genel fiyat artışının biraz gerisinde kaldı. İki rakam aynı soruya farklı cevap veriyor: nominal değişim mülkün liradaki fiyatına, reel değişim o fiyatın satın alma gücüne bakar.
 
-## Üçüncü çeyrekte iki ölçü ne gösterdi?
+## Üçüncü Çeyrekte İki Ölçü Ne Gösterdi?
 
 Raporun özet cümlesi şöyle: “2026 yılı üçüncü çeyreğinde Türkiye genelinde, bir önceki çeyreğe göre yüzde 5,7 oranında artan TGFE, bir önceki yılın aynı çeyreğine göre nominal olarak yüzde 29,9 oranında artmış, reel olarak ise yüzde 0,8 oranında azalmıştır.”
 
 Endeks iki alt endeksten oluşuyor ve ikisi de aynı yöne gitti. Dükkân Fiyat Endeksi (DFE) bir önceki çeyreğe göre %6,0, bir yıl öncesine göre nominal %30,2 arttı, reel olarak ise %0,6 azaldı. Ofis Fiyat Endeksi (OFE) de çeyreklik %4,2, yıllık nominal %28,5 arttı; reel olarak %1,9 azaldı. Raporda bu değişimin nedeni açıklanmıyor.
 
-## Endeks neyi ölçüyor, neyi ölçmüyor?
+## Endeks Neyi Ölçüyor, Neyi Ölçmüyor?
 
 Metaveriye göre TGFE, ticari gayrimenkullerin gözlemlenebilen özelliklerine bağlı “kalite etkisinden arındırılmış fiyat değişimlerini izlemek amacıyla” hesaplanan bir fiyat endeksi.
 
@@ -38,7 +38,7 @@ Birkaç teknik ayrıntı daha rakamları okurken işe yarar:
 - Metaveride “Mevsimsel düzeltme yapılmamaktadır.” deniyor.
 - Veri, çeyreğin bitişinden yaklaşık 45 gün sonra yayımlanıyor.
 
-## Reel değişim nasıl hesaplanıyor?
+## Reel Değişim Nasıl Hesaplanıyor?
 
 Reel hesaplarda enflasyon ölçüsü olarak TÜFE'nin üç aylık ortalaması kullanıldı. Yöntem basit: endeksin bir yıl önceki değeri, aradaki fiyat artışıyla bugünün fiyatlarına taşınıyor ve gerçekleşen değerle karşılaştırılıyor.
 
@@ -46,7 +46,7 @@ Türkiye geneli için örnek: endeks 2025'in üçüncü çeyreğinde 206,06'ydı
 
 Enflasyonun nasıl ölçüldüğünü merak edenler için [çekirdek enflasyonun hangi kalemleri dışarıda bıraktığı](/haber/cekirdek-enflasyon-nedir-b-ve-c-endeksleri/) ayrı bir yazıda anlatılıyor. Aynı arındırma mantığı faizlere de uygulanıyor: [politika faizi ile enflasyon arasındaki fark](/haber/politika-faizi-ile-enflasyon-farki-eylul-2026/) bunun bir örneği.
 
-## 2024'ten bu yana iki çizgi nasıl ayrıştı?
+## 2024'ten Bu Yana İki Çizgi Nasıl Ayrıştı?
 
 Reel düşüş bu çeyreğe özgü değil. 2024'ün ilk çeyreğinde endeks yıllık %81,3 artarken TÜFE'nin çeyrek ortalaması %66,8 yükselmişti; reel değişim %8,6'lık artıştı. İkinci çeyrekte sıra değişti: endeksteki yıllık artış %64,7'ye inerken TÜFE'deki artış %72,3 oldu ve reel değişim %4,4'lük azalışa döndü.
 
@@ -57,7 +57,7 @@ O tarihten sonra reel yıllık değişim hiçbir çeyrekte sıfırın üstüne �
 
 Nominal tarafta yıllık artışlar birbirine yakın düzeylerde kaldı. Endeksteki yıllık artış 2025'in üçüncü çeyreğinde %30,0, 2026'nın ikinci çeyreğinde %29,4, üçüncü çeyreğinde %29,9 olurken TÜFE'nin çeyrek ortalamasındaki yıllık artış aynı çeyreklerde %33,3, %32,4 ve %31'di.
 
-## Üç büyük ilde tablo aynı mı?
+## Üç Büyük İlde Tablo Aynı mı?
 
 Çeyreklik rapor reel değişimi yalnız Türkiye geneli, dükkân ve ofis için veriyor. İl serileri TÜFE ile arındırıldığında üç il farklı yerlere düşüyor. Ankara'da endeks yıllık %35,3 arttı ve reel olarak %3,3 yükseldi; İstanbul'da nominal artış %32,0, reel artış %0,8 oldu. İzmir'de ise nominal artış %29,2'de kaldı ve reel değişim %1,4'lük azalışa döndü.
 
@@ -75,7 +75,7 @@ Nominal tarafta yıllık artışlar birbirine yakın düzeylerde kaldı. Endekst
 
 İzmir'de dükkânla ofis arasında belirgin bir ayrışma var: dükkân fiyatları yıllık %30,6, ofis fiyatları %22,2 arttı. İstanbul'da ise ofis fiyatlarındaki artış (%33,7) dükkânın (%31,5) önünde.
 
-## 2015'ten bu yana birikimli değişim ne oldu?
+## 2015'ten Bu Yana Birikimli Değişim Ne Oldu?
 
 Kısa dönemdeki reel düşüş, uzun serinin tamamını silmiyor. Endeks 2015'in ikinci çeyreğinde 10,1'di, 2026'nın üçüncü çeyreğinde 267,64'e ulaştı; bu %2.549,9'luk birikimli nominal artış. Aynı dönemde TÜFE'nin çeyrek ortalaması %1.550,5 arttı. Enflasyondan arındırılınca birikimli reel artış %60,6.
 
@@ -84,7 +84,7 @@ Kısa dönemdeki reel düşüş, uzun serinin tamamını silmiyor. Endeks 2015'i
 
 Arada hızlı bir sıçrama dönemi var. Üçüncü çeyrek değerlerine bakıldığında endeks 2020'de 16,6, 2021'de 21,7 iken 2022'de 53,7'ye, 2023'te 110,0'a çıktı. 2024'ten sonraki reel düşüş, bu sıçramanın ardından geliyor.
 
-## Bu ne demek?
+## Bu Ne Demek?
 
 TGFE'deki %29,9'luk artış, bankalar için hazırlanan değerleme raporlarındaki gayrimenkul değerlerinden hesaplanan, kalite etkisinden arındırılmış fiyat değişimini lira cinsinden gösterir. Aynı dönemde genel fiyatlar daha fazla arttığı için, Türkiye genelinde ortalama bir ticari mülkün değeri bir yıl öncesine göre biraz daha az mal ve hizmete karşılık geliyor. Ankara ve İstanbul'da tablo bunun tersi, İzmir'de ise reel kayıp Türkiye ortalamasından büyük.
 

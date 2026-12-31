@@ -1,5 +1,5 @@
 ---
-title: "Tokenize edilmiş hisse senetleri 2026 yılında büyüme kaydetti"
+title: "Tokenize Edilmiş Hisse Senetleri 2026 Yılında Büyüme Kaydetti"
 description: "Alpaca verilerine göre tokenize edilmiş hisselerin toplam değeri 4,4 milyar doları aştı. Sektördeki hızlı büyümeye rağmen ABD'de yaygınlaşmanın zaman alacağı öngörülüyor."
 date: 2026-12-21T13:33:09.000Z
 category: "ekonomi"

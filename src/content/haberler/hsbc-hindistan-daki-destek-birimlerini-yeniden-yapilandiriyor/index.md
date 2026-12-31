@@ -1,5 +1,5 @@
 ---
-title: "HSBC, Hindistan'daki destek birimlerini yeniden yapılandırıyor"
+title: "HSBC, Hindistan'daki Destek Birimlerini Yeniden Yapılandırıyor"
 description: "HSBC, Hindistan'daki finans destek rollerini merkezileştirirken yapay zekâ odaklı süreçte yüzlerce çalışanın etkilenebileceği belirtildi. Üst yönetici Georges Elhedery'nin maliyetleri azaltma planı kapsamında bankanın tasarruf hedefi 1,5 milyar ABD dolarından 2 milyar dolara yükseltildi."
 date: 2026-11-27T07:25:33.000Z
 category: "ekonomi"

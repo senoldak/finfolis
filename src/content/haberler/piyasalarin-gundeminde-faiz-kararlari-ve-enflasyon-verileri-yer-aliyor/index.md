@@ -1,5 +1,5 @@
 ---
-title: "Piyasaların gündeminde faiz kararları ve enflasyon verileri yer alıyor"
+title: "Piyasaların Gündeminde Faiz Kararları ve Enflasyon Verileri Yer Alıyor"
 description: "Günün öne çıkan gelişmeleri arasında İsviçre Ulusal Bankasının faiz kararı ile Amerika Birleşik Devletleri enflasyon ve işsizlik maaşı başvuruları verileri bulunuyor. İsviçre'de politika faizinin yüzde 0,00 sabit tutulması bekleniyor."
 date: 2026-12-10T07:39:47.000Z
 category: "ekonomi"

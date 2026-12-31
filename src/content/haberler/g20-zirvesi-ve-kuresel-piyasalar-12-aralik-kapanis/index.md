@@ -1,5 +1,5 @@
 ---
-title: "G20 Zirvesi ve küresel piyasalar · 12 Aralık, kapanış"
+title: "G20 Zirvesi ve Küresel Piyasalar · 12 Aralık, Kapanış"
 description: "Amerika Birleşik Devletleri Başkanı Donald Trump'ın G20 Zirvesi'nde Vietnam ile ticaret anlaşması imzalaması bekleniyor. Lego'nun ana şirketi Merlin Entertainments'ın kalan hisselerini alacak."
 date: 2026-12-13T01:36:13.000Z
 category: "piyasalar"

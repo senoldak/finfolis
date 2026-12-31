@@ -1,5 +1,5 @@
 ---
-title: "Ether ETF çıkışları ekim ayında 1 milyar doları aştı"
+title: "Ether ETF Çıkışları Ekim Ayında 1 Milyar Doları Aştı"
 description: "Amerika Birleşik Devletleri'ndeki spot Ether borsa yatırım fonlarından ekim ayında toplam 1,08 milyar dolar çıkış gerçekleşti. Bu hareket, ekim ayında yüzde 9,7'lik bir düşüş yaşayan Ether fiyatıyla aynı döneme denk geldi."
 date: 2026-10-21T08:11:50.000Z
 category: "kripto"

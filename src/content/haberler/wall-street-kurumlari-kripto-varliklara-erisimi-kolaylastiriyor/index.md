@@ -1,5 +1,5 @@
 ---
-title: "Wall Street kurumları kripto varlıklara erişimi kolaylaştırıyor"
+title: "Wall Street Kurumları Kripto Varlıklara Erişimi Kolaylaştırıyor"
 description: "ABD düzenleyici kurumlarının attığı adımlar, geleneksel aracı kurumların ve emeklilik fonlarının kripto varlıkları portföylerine dahil etmesinin önünü açıyor. Bu düzenlemeler, yatırımcıların hâlihazırda kullandıkları finansal platformlar üzerinden kripto piyasasına erişimini mümkün kılabilir."
 date: 2026-12-09T17:21:03.000Z
 category: "kripto"

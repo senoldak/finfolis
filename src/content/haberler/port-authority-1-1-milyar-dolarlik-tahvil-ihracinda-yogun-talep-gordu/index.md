@@ -1,5 +1,5 @@
 ---
-title: "Port Authority 1,1 milyar dolarlık tahvil ihracında yoğun talep gördü"
+title: "Port Authority 1,1 Milyar Dolarlık Tahvil İhracında Yoğun Talep Gördü"
 description: "New York ve New Jersey Liman Otoritesi'nin sermaye harcamaları ve borç yapılandırması için çıktığı yaklaşık 1,1 milyar dolarlık tahvil ihracına, arzın 5,6 katı talep geldi. 4 Aralık 2026 tarihli verilere göre, yatırımcılardan toplam 6,38 milyar dolarlık teklif toplandı."
 date: 2026-12-03T19:43:19.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "5,6 kat"
   - etiket: "AMT tabi getiri"
     deger: "yüzde 4,02"
-tablo: {"baslik":"Tahvil getiri oranları (Çarşamba satışı)","sutunlar":["Tahvil Türü","Getiri Oranı"],"satirlar":[["AMT'ye tabi (2036 vadeli)","yüzde 4,02"],["AMT'ye tabi olmayan","yüzde 3,52"]]}
+tablo: {"baslik":"Tahvil Getiri Oranları (Çarşamba Satışı)","sutunlar":["Tahvil Türü","Getiri Oranı"],"satirlar":[["AMT'ye tabi (2036 vadeli)","yüzde 4,02"],["AMT'ye tabi olmayan","yüzde 3,52"]]}
 why_matters: "Bu gelişme, yıl sonu öncesinde piyasadaki borçlanma iştahını ve yatırımcıların belediye tahvillerine olan ilgisini göstermesi açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Asya · Port Authority 1,1 milyar dolarlık tahvil ihracında yoğun talep gördü"

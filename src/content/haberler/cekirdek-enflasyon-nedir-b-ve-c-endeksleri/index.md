@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "Çekirdek enflasyon nedir: B ve C endekslerinin dışladığı kalemler"
 coverSitede: false
 uretim: yazi-isleri
-title: "Çekirdek enflasyon nedir: B ve C endekslerinin dışladığı kalemler"
+title: "Çekirdek Enflasyon Nedir: B ve C Endekslerinin Dışladığı Kalemler"
 description: "Kasım 2026'da yıllık TÜFE %30,08, B endeksi %28,17, C endeksi %27,92 oldu. C'nin dışında kalan enerjide yıllık artış %48,26, işlenmemiş gıdada %34,46 idi."
 category: ekonomi
 why_matters: "Manşet enflasyon enerji ve gıda dâhil bütün sepetin fiyat değişimini verir; çekirdek göstergeler ise bu sepetten belirli gruplar çıkarıldıktan sonra kalan kısmı gösterir."
@@ -21,7 +21,7 @@ updated: 2026-12-28T12:34:16+03:00
 
 Fark küçük görünse de dışarıda bırakılan kalemler Kasım 2026'da birbirinden oldukça farklı yönlere sapmış durumda.
 
-## B ve C endeksleri neyi ölçer?
+## B ve C Endeksleri Neyi Ölçer?
 
 Merkez bankası, her ay yayımladığı Aylık Fiyat Gelişmeleri raporunda iki göstergeyi tam adlarıyla verir.
 
@@ -31,7 +31,7 @@ C endeksinin adı “C - Enerji, Gıda ve Alkolsüz İçecekler, Alkollü İçki
 
 Böylece B'nin içinde kalan işlenmiş gıda, C'nin hesabına girmez. Kasım 2026'da işlenmiş gıdada yıllık artış %29,27 oldu.
 
-## Dışarıda kalan kalemler Kasım 2026'da nerede?
+## Dışarıda Kalan Kalemler Kasım 2026'da Nerede?
 
 Kasım 2026'da C endeksinin dışında kalan gruplar iki yöne ayrıldı.
 
@@ -46,7 +46,7 @@ Yani manşetle çekirdeğin yakın durması, dışarıda kalan her kalemin çeki
 
 Aynı ayın aylık rakamları da dışarıda kalan kalemlerin hareketini gösteriyor. Kasım 2026'da TÜFE aylık %1,11, B %1,04, C %0,94 arttı. Aynı ay enerji fiyatları bir önceki aya göre geriledi, işlenmemiş gıda fiyatları ise %3,2 arttı. C endeksi bu iki hareketi de hesabın dışında tutar.
 
-## Manşet ile çekirdek arasındaki fark 2018'den bu yana
+## Manşet ile Çekirdek Arasındaki Fark 2018'den Bu Yana
 
 Her eylül ayının yıllık rakamları, TÜFE ile çekirdek göstergeler arasındaki farkın yıldan yıla nasıl değiştiğini gösteriyor.
 
@@ -71,7 +71,7 @@ Tablodaki iki dönem öbürlerinden ayrılıyor. Eylül 2022'de yıllık TÜFE %
 
 Üç göstergenin yıllık artış oranı da Kasım 2025'ten Kasım 2026'ya düştü. Yıllık enflasyon oranındaki değişim Kasım 2025'ten Kasım 2026'ya TÜFE'de -0,99 puan, B'de -4 puan, C'de -3,73 puan oldu.
 
-## TCMB çekirdek göstergeleri nasıl kullanıyor?
+## TCMB Çekirdek Göstergeleri Nasıl Kullanıyor?
 
 Merkez bankası B ve C'yi manşetten ayrı olarak enflasyonun ana eğilimini izlemek için kullanıyor. Eylül 2026 raporunun özetinde kurum şöyle diyor: “Bu görünüm altında, eylül ayında aylık bazda tüketici enflasyonunun ana eğilimi bir önceki aya kıyasla gerilemiştir.”
 
@@ -81,7 +81,7 @@ Ana eğilime yalnız B ve C ile bakılmıyor. TCMB'nin Ağustos 2026'daki Enflas
 
 Enflasyonun faizle karşılaştırılmasını ise [politika faizi ile enflasyon arasındaki farkı anlatan yazımızda](/haber/politika-faizi-ile-enflasyon-farki-eylul-2026/) ele almıştık. Başka bir ülkenin enflasyon verisine örnek olarak [Birleşik Krallık'taki enflasyon verisini anlatan haberimize](/haber/birlesik-krallik-ta-enflasyon-son-bir-yilin-en-yuksek-seviyesine-ulasti/) bakılabilir.
 
-## Bu ne demek?
+## Bu Ne Demek?
 
 Manşet TÜFE, sepetteki her şeyin fiyat değişimini birlikte ölçer: enerji, gıda, alkollü içecekler ve tütün, altın dâhil. B ve C ise bu sepetten bazı grupları çıkararak kalan kısmın nasıl değiştiğini gösterir.
 

@@ -1,5 +1,5 @@
 ---
-title: "Tencent'in borç satışına güçlü yatırımcı ilgisi"
+title: "Tencent'in Borç Satışına Güçlü Yatırımcı İlgisi"
 description: "Tencent Holdings, yapay zeka harcamalarına yönelik endişelere rağmen en az 4,5 milyar dolar tutarındaki borç satışı için yaklaşık dört kat talep aldı. Şirket, bu kaynağı genel kurumsal amaçlar ve yapay zeka yatırımları için kullanmayı planlıyor."
 date: 2026-10-13T19:51:29.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Meta gelirleri üçüncü çeyrekte 64,6 milyar dolara yükseldi"
+title: "Meta Gelirleri Üçüncü Çeyrekte 64,6 Milyar Dolara Yükseldi"
 description: "Meta Platforms, üçüncü çeyrekte 64,6 milyar dolar gelir elde ederek analist beklentilerini aştı. Ancak yapay zeka harcamaları ve yasal ödemeler şirketin kârlılığını etkiledi."
 date: 2026-10-21T20:17:52.000Z
 category: "ekonomi"

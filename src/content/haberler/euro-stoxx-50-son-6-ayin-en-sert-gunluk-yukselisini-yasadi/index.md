@@ -1,5 +1,5 @@
 ---
-title: "Euro Stoxx 50 son 6 ayın en sert günlük yükselişini yaşadı"
+title: "Euro Stoxx 50 Son 6 Ayın En Sert Günlük Yükselişini Yaşadı"
 description: "Euro Stoxx 50, 23 Kasım 2026 günü bir önceki kapanışa göre yüzde 2,2 yükselerek 6.074,47 puan seviyesinden kapandı."
 date: 2026-11-22T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Swiggy hisseleri rekor düşük seviyeyi gördükten sonra toparlandı"
+title: "Swiggy Hisseleri Rekor Düşük Seviyeyi Gördükten Sonra Toparlandı"
 description: "Swiggy hisseleri, 9 Aralık 2026 tarihinde 169 rupi ile tüm zamanların en düşük seviyesine geriledikten sonra gün içinde yüzde 10 değer kazandı. Bu hareket, şirketin hızlı ticaret birimi Instamart'ın 10 şehirdeki operasyonlarını sonlandırma planına dair haberlerin ardından geldi."
 date: 2026-12-09T05:32:39.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 51"
   - etiket: "İşten çıkarılan çalışan sayısı"
     deger: "340"
-grafik: {"baslik":"Swiggy hisse senedi değişim oranları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"52 haftalık zirveden uzaklık","metin":"54","deger":54},{"etiket":"Son bir yıllık düşüş","metin":"52","deger":52},{"etiket":"Yılbaşından bu yana düşüş","metin":"51","deger":51},{"etiket":"Son üç aylık düşüş","metin":"33","deger":33}]}
+grafik: {"baslik":"Swiggy Hisse Senedi Değişim Oranları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"52 haftalık zirveden uzaklık","metin":"54","deger":54},{"etiket":"Son bir yıllık düşüş","metin":"52","deger":52},{"etiket":"Yılbaşından bu yana düşüş","metin":"51","deger":51},{"etiket":"Son üç aylık düşüş","metin":"33","deger":33}]}
 why_matters: "Hızlı ticaret sektöründeki rekabet ve kârlılık baskısı, şirketlerin operasyonel stratejilerini yeniden gözden geçirmesine ve piyasa değerlerinde dalgalanmalara yol açıyor."
 key_points:
   - "Swiggy hisseleri 9 Aralık 2026'da 169 rupi ile rekor düşük seviyeyi gördü."

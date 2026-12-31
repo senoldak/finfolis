@@ -1,5 +1,5 @@
 ---
-title: "Piyasa bülteni · 29 Aralık 2026, öğle"
+title: "Piyasa Bülteni · 29 Aralık 2026, Öğle"
 description: "Önceki bültenden bu yana öne çıkan gelişmeler, bölge bölge."
 date: 2026-12-29T11:41:13.227Z
 category: "piyasalar"

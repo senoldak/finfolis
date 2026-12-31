@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası faiz kararını açıklıyor"
+title: "İngiltere Merkez Bankası Faiz Kararını Açıklıyor"
 description: "İngiltere Merkez Bankası Para Politikası Kurulu, politika faizini yüzde 4,25'e çıkarma ihtimalini değerlendirmek üzere 17 Aralık 2026'da toplanıyor."
 date: 2026-12-17T09:30:30.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "4 Şubat 2027"
   olay: "İngiltere Merkez Bankası Para Politikası Kurulu toplantısı"
-tablo: {"baslik":"Faiz beklentileri ve ekonomik veriler","sutunlar":["Gösterge","Değer/Durum"],"satirlar":[["Mevcut Politika Faizi","yüzde 4"],["Piyasa Artış Beklentisi","yüzde 80"],["Olası Faiz Seviyesi","yüzde 4,25"],["Tahmin Edilen Alt Sınır","yüzde 3"]]}
+tablo: {"baslik":"Faiz Beklentileri ve Ekonomik Veriler","sutunlar":["Gösterge","Değer/Durum"],"satirlar":[["Mevcut Politika Faizi","yüzde 4"],["Piyasa Artış Beklentisi","yüzde 80"],["Olası Faiz Seviyesi","yüzde 4,25"],["Tahmin Edilen Alt Sınır","yüzde 3"]]}
 why_matters: "İngiltere Merkez Bankası'nın faiz kararı; konut kredileri, tasarruf getirileri ve işletme maliyetleri üzerinden ülke ekonomisinin genel harcama gücünü ve enflasyon dengesini doğrudan belirlemektedir."
 key_points:
   - "Politika faizinin yüzde 4,25'e yükseltilme ihtimali piyasalarda yüzde 80 olarak fiyatlanıyor."

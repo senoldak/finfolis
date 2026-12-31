@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hukuk müşaviri Huawei'yi yapay zekâ liderliği için tehdit olarak niteledi"
+title: "Nvidia Hukuk Müşaviri Huawei'yi Yapay Zekâ Liderliği İçin Tehdit Olarak Niteledi"
 description: "Nvidia Genel Hukuk Müşaviri Tim Teter, ABD Kongresi'ne verdiği yeminli ifadede Çinli teknoloji şirketinin sektördeki konumuna dikkat çekti. Teter, Huawei'nin ABD'nin yapay zekâ alanındaki liderliği için asıl risk oluşturduğunu savundu."
 date: 2026-12-08T17:18:37.000Z
 category: "borsa"
@@ -25,11 +25,11 @@ coverAlt: "Nvidia hissesi son altı ay günlük kapanış grafiği: altı ayda �
 
 Nvidia Genel Hukuk Müşaviri Tim Teter, ABD Kongresi'ndeki oturumlarda Huawei'nin hızla büyüyen çip endüstrisinin ABD'nin yapay zekâ liderliği üzerinde oluşturduğu risklere odaklanan bir ifade verdi. Teter'in yeminli ifadesi, yasa yapıcıların Nvidia'nın ihracat uygulamalarını incelediği bir süreçte geldi. Teter, Çin'in teknoloji alanındaki ilerleyişinin ABD için daha büyük bir tehlike arz ettiğini vurguladı.
 
-### CEO'nun uyarıları ve 5G benzetmesi
+### CEO'nun Uyarıları ve 5G Benzetmesi
 
 Teter'in argümanı, Nvidia Üst Yöneticisi Jensen Huang'ın daha önce yaptığı uyarıları destekliyor. Huang, aralık ayı başında ABD'li yasa yapıcılarla yaptığı yaklaşık 12 saatlik kapalı oturumda, gelişmiş yapay zekâ çiplerine yönelik sıkı ihracat kontrollerinin Huawei'ye yardımcı olabileceğini belirtti. Huang'a göre, Nvidia'nın Çin pazarından çıkarılması, Huawei'ye inovasyon yapabileceği ve ölçeklenebileceği korumalı bir iç pazar sunuyor. Huang ayrıca, 5G altyapısı kurulumu sırasındaki kısıtlamaların ABD'yi rekabet açısından daha zayıf bir konuma getirdiğini, benzer bir durumun yapay zekâ alanında da ulusal güvenliğe zarar verebileceğini savundu.
 
-### Şirket içi süreçler ve Huawei'nin yatırımları
+### Şirket İçi Süreçler ve Huawei'nin Yatırımları
 
 Teter'in aralık ayı başında yayımlanan 183 sayfalık ifadesi, şirketin kendi iç süreçlerine dair bazı detayları da ortaya koydu. İfade tutanaklarına göre, Nvidia bünyesinde ihracat kontrollerinden sorumlu özel bir yönetici yok. Ayrıca, Megaspeed gibi müşterilere yapılan satışlarda takip ve durum tespiti süreçlerinde eksiklikler olduğu görüldü.
 

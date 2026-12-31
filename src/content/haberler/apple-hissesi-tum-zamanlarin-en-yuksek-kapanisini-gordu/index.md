@@ -1,5 +1,5 @@
 ---
-title: "Apple hissesi tüm zamanların en yüksek kapanışını gördü"
+title: "Apple Hissesi Tüm Zamanların En Yüksek Kapanışını Gördü"
 description: "Apple hissesi, 4 Kasım 2026 kapanışında $349,51 ile tüm zamanların en yüksek günlük kapanışına ulaştı; önceki rekor $348,91 idi."
 date: 2026-11-03T21:00:00.000Z
 category: "borsa"

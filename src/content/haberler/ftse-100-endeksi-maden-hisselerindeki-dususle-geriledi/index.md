@@ -1,5 +1,5 @@
 ---
-title: "FTSE 100 endeksi maden hisselerindeki düşüşle geriledi"
+title: "FTSE 100 Endeksi Maden Hisselerindeki Düşüşle Geriledi"
 description: "Londra borsasında FTSE 100 endeksi, madencilik hisselerindeki değer kayıplarının etkisiyle günü 138,70 puan düşüşle kapattı. İngiltere'de yıllık tüketici enflasyonu ise ekim ayında yüzde 3,6 seviyesine yükseldi."
 date: 2026-11-18T17:44:19.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 3,7"
   - etiket: "Bakır fiyat düşüşü"
     deger: "yüzde 6,4"
-tablo: {"baslik":"FTSE 100 endeksinde en çok değer kaybeden madencilik hisseleri","sutunlar":["Şirket","Değer Kaybı (yüzde)"],"satirlar":[["Antofagasta","7,9"],["Endeavour Mining","7,2"],["Anglo American","7,2"],["Glencore","6,1"],["Rio Tinto","4,7"],["Fresnillo","4,7"]]}
+tablo: {"baslik":"FTSE 100 Endeksinde En Çok Değer Kaybeden Madencilik Hisseleri","sutunlar":["Şirket","Değer Kaybı (yüzde)"],"satirlar":[["Antofagasta","7,9"],["Endeavour Mining","7,2"],["Anglo American","7,2"],["Glencore","6,1"],["Rio Tinto","4,7"],["Fresnillo","4,7"]]}
 why_matters: "İngiltere'de enflasyonun beklentilerin altında kalması ve madencilik hisselerindeki düşüş, hem merkez bankasının faiz politikası tartışmalarını hem de piyasalardaki sektörel eğilimleri şekillendiren kritik göstergeler olarak öne çıkıyor."
 cover: kapak.png
 coverAlt: "İngiltere FTSE 100 son altı ay günlük kapanış grafiği: altı ayda +%1,1, son kapanış 10.551,17"

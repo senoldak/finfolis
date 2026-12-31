@@ -1,5 +1,5 @@
 ---
-title: "Avrupa 2022'den bu yana en zorlu kış enerji testiyle karşı karşıya"
+title: "Avrupa 2022'den Bu Yana En Zorlu Kış Enerji Testiyle Karşı Karşıya"
 description: "Avrupa kış ısıtma sezonuna 2013'ten bu yana en düşük doğal gaz stoklarıyla girdi. Uluslararası Enerji Ajansı, düşük rezervler ve kısıtlı sıvılaştırılmış doğal gaz arzının fiyatları yukarı çekebileceği konusunda uyarıyor."
 date: 2026-12-06T20:00:00.000Z
 category: "piyasalar"

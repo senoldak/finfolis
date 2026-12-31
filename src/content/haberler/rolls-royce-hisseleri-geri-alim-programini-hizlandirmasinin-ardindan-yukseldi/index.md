@@ -1,5 +1,5 @@
 ---
-title: "Rolls-Royce hisseleri geri alım programını hızlandırmasının ardından yükseldi"
+title: "Rolls-Royce Hisseleri Geri Alım Programını Hızlandırmasının Ardından Yükseldi"
 description: "Rolls-Royce hisseleri, şirketin hisse geri alım programını hızlandırmasıyla 12 Kasım 2026 Perşembe günü artış kaydetti. Şirket, gaz ve savunma motorlarına yönelik devam eden talep sayesinde yıl sonu hedeflerine rahatlıkla ulaşma yolunda ilerliyor."
 date: 2026-11-12T11:00:54.000Z
 category: "piyasalar"

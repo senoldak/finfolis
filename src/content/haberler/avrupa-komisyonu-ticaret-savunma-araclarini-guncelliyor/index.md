@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Komisyonu ticaret savunma araçlarını güncelliyor"
+title: "Avrupa Komisyonu Ticaret Savunma Araçlarını Güncelliyor"
 description: "Avrupa Komisyonu, ticaret savaşlarında hızlı müdahale imkânı sağlayan \"Diversify EU\" adlı yeni bir planı 9 Aralık 2026 tarihinde duyurdu. Plan, AB'nin dışa bağımlılığını azaltmayı ve sanayisini korumayı hedefliyor."
 date: 2026-12-09T14:30:21.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 92"
   - etiket: "2025 günlük Çin ticaret açığı"
     deger: "1 milyar euro"
-tablo: {"baslik":"AB'nin Çin'e bağımlılık oranları","sutunlar":["Ürün Grubu","Bağımlılık Oranı"],"satirlar":[["Nadir toprak elementleri","yüzde 88"],["Kalıcı mıknatıslar","yüzde 92"]]}
+tablo: {"baslik":"AB'nin Çin'e Bağımlılık Oranları","sutunlar":["Ürün Grubu","Bağımlılık Oranı"],"satirlar":[["Nadir toprak elementleri","yüzde 88"],["Kalıcı mıknatıslar","yüzde 92"]]}
 why_matters: "AB'nin ticaret politikasındaki bu değişim, küresel tedarik zincirlerindeki kırılganlıkları azaltmayı ve büyük güç rekabetinin yaşandığı bir dönemde yerel sanayiyi korumayı amaçlıyor."
 key_points:
   - "AB, dışa bağımlılığı azaltmak için 941 ürün belirledi."

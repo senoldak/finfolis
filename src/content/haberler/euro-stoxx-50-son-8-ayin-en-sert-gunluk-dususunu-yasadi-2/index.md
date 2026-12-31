@@ -1,5 +1,5 @@
 ---
-title: "Euro Stoxx 50 son 8 ayın en sert günlük düşüşünü yaşadı"
+title: "Euro Stoxx 50 Son 8 Ayın En Sert Günlük Düşüşünü Yaşadı"
 description: "Euro Stoxx 50, 20 Kasım 2026 günü bir önceki kapanışa göre yüzde 2,8 gerileyerek 5.941,95 puan seviyesinden kapandı."
 date: 2026-11-19T21:00:00.000Z
 category: "borsa"

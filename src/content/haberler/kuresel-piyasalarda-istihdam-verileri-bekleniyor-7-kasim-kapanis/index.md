@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda istihdam verileri bekleniyor · 7 Kasım, kapanış"
+title: "Küresel Piyasalarda İstihdam Verileri Bekleniyor · 7 Kasım, Kapanış"
 description: "Küresel piyasalar ABD istihdam raporunu bekliyor. Kanada'da borçlanma planları öne çıkıyor."
 date: 2026-11-07T20:34:25.000Z
 category: "borsa"

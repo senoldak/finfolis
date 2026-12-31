@@ -1,5 +1,5 @@
 ---
-title: "ABD Merkez Bankası Fed faiz artışına hazırlanıyor"
+title: "ABD Merkez Bankası Fed Faiz Artışına Hazırlanıyor"
 description: "ABD Merkez Bankası Fed, kalıcı yüksek enflasyonla mücadele amacıyla faiz oranlarını artırmaya hazırlanıyor. Karar, 9 Aralık 2026 tarihinde açıklanacak."
 date: 2026-12-09T07:31:00.000Z
 category: "ekonomi"

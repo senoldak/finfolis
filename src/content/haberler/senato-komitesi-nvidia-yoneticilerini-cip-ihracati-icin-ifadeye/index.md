@@ -1,5 +1,5 @@
 ---
-title: "Senato komitesi Nvidia yöneticilerini çip ihracatı için ifadeye çağırıyor"
+title: "Senato Komitesi Nvidia Yöneticilerini Çip İhracatı İçin İfadeye Çağırıyor"
 description: "Senato Bankacılık Komitesi, Nvidia'nın Çin'e yönelik çip ihracatını incelemek üzere şirket yöneticilerini ifade vermeye zorlayabileceğini açıkladı. Komite, kısıtlamalara rağmen gelişmiş yapay zekâ çiplerinin Çin'e nasıl ulaştığını araştırıyor."
 date: 2026-12-17T21:35:52.000Z
 category: "borsa"

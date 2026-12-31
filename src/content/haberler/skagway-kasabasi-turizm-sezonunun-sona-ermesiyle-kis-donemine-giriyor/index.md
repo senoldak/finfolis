@@ -1,5 +1,5 @@
 ---
-title: "Skagway kasabası turizm sezonunun sona ermesiyle kış dönemine giriyor"
+title: "Skagway Kasabası Turizm Sezonunun Sona Ermesiyle Kış Dönemine Giriyor"
 description: "Alaska'nın Skagway kasabası, yaz aylarında yolcu ağırlayan kruvaziyer gemilerinin ayrılmasıyla sakin bir kış dönemine hazırlanıyor. 2025 yılında kasabaya 1,35 milyondan fazla turist ve yarım milyondan fazla mürettebat geldi."
 date: 2026-11-10T13:00:52.000Z
 category: "ekonomi"

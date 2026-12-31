@@ -1,5 +1,5 @@
 ---
-title: "Hindistan ham petrol tedarikinde çeşitliliğe gidiyor"
+title: "Hindistan Ham Petrol Tedarikinde Çeşitliliğe Gidiyor"
 description: "Hindistan, Hürmüz Boğazı'ndaki riskler ve artan nakliye maliyetleri nedeniyle 2027 yılında ham petrol tedarik kaynaklarını genişletmeyi hedefliyor. Ülkenin toplam petrol talebinin 2027'de günlük 6,3 milyon varile ulaşması bekleniyor."
 date: 2026-12-11T11:00:33.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "41"
   - etiket: "2027 petrol talebi tahmini"
     deger: "6,3 milyon varil"
-tablo: {"baslik":"Dubai ham petrol fiyat değişimi","sutunlar":["Tarih","Fiyat (Dolar/varil)"],"satirlar":[["27 Şubat 2026","71,23"],["8 Aralık 2026","84,095"]]}
+tablo: {"baslik":"Dubai Ham Petrol Fiyat Değişimi","sutunlar":["Tarih","Fiyat (Dolar/varil)"],"satirlar":[["27 Şubat 2026","71,23"],["8 Aralık 2026","84,095"]]}
 why_matters: "Hindistan'ın tedarik stratejisi, küresel petrol ticaret akışlarını ve fiyatlandırma dinamiklerini etkileyerek ülkenin enerji güvenliğini jeopolitik şoklara karşı korumayı amaçlıyor."
 key_points:
   - "Hindistan, ham petrol tedarik kaynaklarını 41 ülkeye çıkardı."

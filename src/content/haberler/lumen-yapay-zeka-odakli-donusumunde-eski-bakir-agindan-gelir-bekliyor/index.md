@@ -1,5 +1,5 @@
 ---
-title: "Lumen, yapay zekâ odaklı dönüşümünde eski bakır ağından gelir bekliyor"
+title: "Lumen, Yapay Zekâ Odaklı Dönüşümünde Eski Bakır Ağından Gelir Bekliyor"
 description: "Telekomünikasyon şirketi Lumen Technologies, yapay zekâ bağlantı hizmetlerine odaklanırken, kullanımdan kaldıracağı eski bakır ağından 1,5 milyar dolara kadar gelir elde etmeyi hedefliyor. Şirket, bu stratejiyle hem operasyonel maliyetleri düşürmeyi hem de kaynaklarını yeni yatırım alanlarına aktarmayı planlıyor."
 date: 2026-11-10T13:17:40.000Z
 category: "ekonomi"

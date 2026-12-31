@@ -1,5 +1,5 @@
 ---
-title: "QatarEnergy, Güney Koreli KOGAS ile sıvılaştırılmış doğal gaz anlaşması yaptı"
+title: "QatarEnergy, Güney Koreli KOGAS ile Sıvılaştırılmış Doğal Gaz Anlaşması Yaptı"
 description: "Katar devlet enerji şirketi QatarEnergy, Güney Koreli KOGAS'a üç yıl boyunca yıllık 2 milyon tona kadar sıvılaştırılmış doğal gaz (LNG) tedarik edecek. Sevkiyatların 2028 yılında başlaması planlanıyor."
 date: 2026-12-22T12:30:00.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "2027'nin ilk yarısı"
   olay: "North Field East genişleme projesindeki ilk hattın üretime başlaması planlanıyor."
-tablo: {"baslik":"QatarEnergy'nin yeni LNG anlaşmaları","sutunlar":["Alıcı","Miktar (Milyon Ton/Yıl)","Süre (Yıl)"],"satirlar":[["KOGAS","2","3"],["Gujarat Energy","0,4","10"]]}
+tablo: {"baslik":"QatarEnergy'nin Yeni LNG Anlaşmaları","sutunlar":["Alıcı","Miktar (Milyon Ton/Yıl)","Süre (Yıl)"],"satirlar":[["KOGAS","2","3"],["Gujarat Energy","0,4","10"]]}
 why_matters: "Katar'ın savaş kaynaklı üretim aksaklıklarına rağmen küresel LNG ticaretindeki konumunu korumak için portföyünü çeşitlendirme ve ticaret hacmini artırma stratejisini göstermesi açısından önemlidir."
 key_points:
   - "2028'den itibaren 3 yıl boyunca yıllık 2 milyon tona kadar LNG tedariki sağlanacak."

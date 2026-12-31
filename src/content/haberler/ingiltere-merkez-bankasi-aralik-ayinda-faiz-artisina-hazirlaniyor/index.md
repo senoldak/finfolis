@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası Aralık ayında faiz artışına hazırlanıyor"
+title: "İngiltere Merkez Bankası Aralık Ayında Faiz Artışına Hazırlanıyor"
 description: "İngiltere Merkez Bankası'nın Aralık ayında faiz oranlarını artırması bekleniyor. Piyasalarda bu ay için faiz artışı ihtimali yüzde 80 seviyesinde fiyatlanıyor."
 date: 2026-12-10T22:00:49.000Z
 category: "piyasalar"
@@ -27,7 +27,7 @@ coverSitede: false
 
 11 Aralık 2026 itibarıyla, İngiltere Merkez Bankası'nın Aralık ayında faiz oranlarını artırması temel beklenti oldu. Daha önce Şubat ayında bir adım atılacağı öngörülürken, şu an Aralık ayında faiz artışı bekleniyor. Bankanın Kasım ayındaki toplantısından bu yana yeni bir veri akışı sınırlı olsa da, piyasalar bu ay faiz artışı ihtimalini yüzde 80 seviyesinde fiyatlıyor. Karar öncesinde verilerde büyük bir sürpriz yaşanmadığı sürece, Banka'nın bu yönde hareket etmesi bekleniyor.
 
-### Komite içindeki görüş ayrılıkları
+### Komite İçindeki Görüş Ayrılıkları
 Kasım ayında İngiltere Merkez Bankası Başkanı Andrew Bailey, faizlerin ikiden fazla artırılması için enflasyonun ikinci tur etkilerine dair daha net kanıtlar gerektiğini söyledi. Dokuz üyeli komitedeki dört üye ise sıkılaşmanın gerekliliği konusunda daha az ikna olmuş görünüyordu. Bu durum, enerji şokunun enflasyon sepetine yayıldığına dair henüz belirgin bir kanıt bulunmamasından kaynaklanıyor. Enerji yoğun enflasyon ölçümü bu yıl düşüş gösterirken, gıda enflasyonu ılımlı seyrini koruyor. İş gücü piyasasında istikrar işaretleri görülse de, ücret artışı beklentileri düşmeye devam ediyor.
 
 ### Enflasyon ve Beklentiler

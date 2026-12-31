@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları stok artışıyla geriledi"
+title: "Petrol Fiyatları Stok Artışıyla Geriledi"
 description: "Orta Doğu'daki gerilime rağmen ABD ham petrol stoklarındaki artışla petrol fiyatları düşüş gösterdi. Brent petrolün varil fiyatı 89 doların altına geriledi."
 date: 2026-12-30T03:30:18.000Z
 category: "piyasalar"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "Çarşamba"
   olay: "Resmi stok verilerinin açıklanması"
-tablo: {"baslik":"Petrol fiyatları karşılaştırması","sutunlar":["Gösterge","Fiyat (Dolar)"],"satirlar":[["Brent","89"],["WTI","78"]]}
-grafik: {"baslik":"Petrol fiyatlarında son durum","simge":"sepet","birimEtiket":"Dolar","birim":5,"satirlar":[{"etiket":"Brent petrol","metin":"89","deger":89},{"etiket":"WTI petrol","metin":"78","deger":78}]}
+tablo: {"baslik":"Petrol Fiyatları Karşılaştırması","sutunlar":["Gösterge","Fiyat (Dolar)"],"satirlar":[["Brent","89"],["WTI","78"]]}
+grafik: {"baslik":"Petrol Fiyatlarında Son Durum","simge":"sepet","birimEtiket":"Dolar","birim":5,"satirlar":[{"etiket":"Brent petrol","metin":"89","deger":89},{"etiket":"WTI petrol","metin":"78","deger":78}]}
 why_matters: "Petrol fiyatlarındaki değişimler, küresel enerji maliyetleri ve arz dengeleri üzerindeki etkileri nedeniyle piyasalar tarafından izleniyor."
 key_points:
   - "Brent petrolün varil fiyatı 89 doların altına geriledi."

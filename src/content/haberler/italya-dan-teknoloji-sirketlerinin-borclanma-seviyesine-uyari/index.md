@@ -1,5 +1,5 @@
 ---
-title: "İtalya'dan teknoloji şirketlerinin borçlanma seviyesine uyarı"
+title: "İtalya'dan Teknoloji Şirketlerinin Borçlanma Seviyesine Uyarı"
 description: "İtalya Ekonomi Bakanı Giancarlo Giorgetti, büyük teknoloji şirketlerinin yapay zekâ yatırımları için yaptığı yoğun borçlanmanın 2008 finansal krizine benzer riskler taşıyabileceğini belirtti. ABD'de kurumsal tahvil ihracı bu yıl 1,88 trilyon dolara ulaşarak rekor kırdı."
 date: 2026-12-07T18:44:30.000Z
 category: "ekonomi"

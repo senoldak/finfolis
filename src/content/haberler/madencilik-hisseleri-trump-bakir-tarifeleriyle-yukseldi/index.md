@@ -1,5 +1,5 @@
 ---
-title: "Madencilik hisseleri Trump'ın bakır tarifeleriyle yükseldi"
+title: "Madencilik Hisseleri Trump'ın Bakır Tarifeleriyle Yükseldi"
 description: "Londra borsasında madencilik şirketleri 31 Aralık 2026'da en çok kazandıranlar arasında yer aldı. Bakır fiyatları aynı gün sabah saatlerinde yüzde 15 civarında arttı."
 date: 2026-12-31T10:44:57.000Z
 category: "ekonomi"

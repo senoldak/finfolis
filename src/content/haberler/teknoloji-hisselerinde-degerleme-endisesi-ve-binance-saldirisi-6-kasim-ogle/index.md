@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji hisselerinde değerleme endişesi ve Binance saldırısı · 6 Kasım, öğle"
+title: "Teknoloji Hisselerinde Değerleme Endişesi ve Binance Saldırısı · 6 Kasım, Öğle"
 description: "Teknoloji hisselerindeki düşüşler piyasalarda belirsizlik yaratırken, kripto borsası Binance büyük bir siber saldırı ile karşı karşıya kaldı. Yatırımcılar, yapay zeka şirketlerinin piyasa değerlemelerini yeniden değerlendiriyor."
 date: 2026-11-06T12:14:52.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Kasım 2026"
   olay: "Anthropic'in hisse fiyatlandırmasının yapılması bekleniyor."
-tablo: {"baslik":"Hindistan borsası verileri (6 Kasım 2026)","sutunlar":["Endeks","Kapanış","Değişim (Puan)"],"satirlar":[["Sensex","81.028,02","+1.718,01"],["Nifty","25.030,35","+493,75"]]}
+tablo: {"baslik":"Hindistan Borsası Verileri (6 Kasım 2026)","sutunlar":["Endeks","Kapanış","Değişim (Puan)"],"satirlar":[["Sensex","81.028,02","+1.718,01"],["Nifty","25.030,35","+493,75"]]}
 why_matters: "Teknoloji sektöründeki değerleme endişeleri ve siber güvenlik riskleri, küresel piyasalarda yatırımcı güvenini etkileyerek varlık fiyatlarında dalgalanmalara neden oluyor."
 key_points:
   - "Binance borsasından 6,3 milyar dolar değerinde kripto varlık çalındı."

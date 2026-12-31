@@ -1,5 +1,5 @@
 ---
-title: "Karides üreticileri hisseleri yüzde 11,21 değer kazandı"
+title: "Karides Üreticileri Hisseleri Yüzde 11,21 Değer Kazandı"
 description: "Hindistan ve Amerika Birleşik Devletleri arasındaki ticaret anlaşması duyurusunun ardından karides ihracatçısı şirketlerin hisseleri 15 Aralık'ta yükseldi. Anlaşma ile Amerikan pazarında pazar erişiminin iyileşmesi ve gümrük tarifesi rahatlaması bekleniyor."
 date: 2026-12-15T12:22:58.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "15 Aralık 2026"
   olay: "Hindistan ile ABD arasında ticaret anlaşması müzakerelerinin sonuçlandığı duyuruldu"
-grafik: {"baslik":"Karides hisselerindeki yükselişler","simge":"lira","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Coastal Corporation","metin":"11,21","deger":11.21},{"etiket":"Apex Frozen Foods","metin":"10,21","deger":10.21},{"etiket":"Avanti Feeds","metin":"5,58","deger":5.58},{"etiket":"Waterbase","metin":"3,22","deger":3.22}]}
+grafik: {"baslik":"Karides Hisselerindeki Yükselişler","simge":"lira","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Coastal Corporation","metin":"11,21","deger":11.21},{"etiket":"Apex Frozen Foods","metin":"10,21","deger":10.21},{"etiket":"Avanti Feeds","metin":"5,58","deger":5.58},{"etiket":"Waterbase","metin":"3,22","deger":3.22}]}
 why_matters: "Hindistan ve ABD arasındaki ticaret anlaşması müzakereleri, gümrük tarifelerini ve pazar erişimini etkileyerek karides ihracatçısı şirketlerin hisselerinde hareketliliğe yol açtı."
 key_points:
   - "Coastal Corporation hisseleri yüzde 11,21 arttı"

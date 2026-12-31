@@ -1,5 +1,5 @@
 ---
-title: "Britanya'da yeni Kuzey Denizi petrol ve gaz ruhsatlarına yasak tasarı"
+title: "Britanya'da Yeni Kuzey Denizi Petrol ve Gaz Ruhsatlarına Yasak Tasarı"
 description: "Britanya Parlamentosuna gelen Enerji Bağımsızlığı Tasarısı, yeni Kuzey Denizi petrol ve gaz ruhsatlarını kalıcı olarak yasaklamayı öngörüyor. Hükümet, mevcut üreticilere 2055 yılına kadar yaklaşık 60 milyon varil petrol eşdeğeri sağlayabileceği tahmin edilen sınırlı bir istisna sunuyor."
 date: 2026-12-03T23:00:00.000Z
 category: "piyasalar"

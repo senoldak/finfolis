@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji devleri kuantum sonrası şifreleme çağrısı yaptı"
+title: "Teknoloji Devleri Kuantum Sonrası Şifreleme Çağrısı Yaptı"
 description: "Microsoft, Anthropic ve Cloudflare gibi teknoloji şirketleri, kuantum bilgisayarların yarattığı risklere karşı daha güçlü şifreleme yöntemlerine geçilmesi çağrısında bulundu. Açıklamalar 3 Aralık 2026 tarihinde yapıldı."
 date: 2026-12-03T11:46:16.000Z
 category: "piyasalar"

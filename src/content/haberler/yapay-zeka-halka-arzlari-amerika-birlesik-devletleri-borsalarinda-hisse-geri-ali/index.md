@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ halka arzları Amerika Birleşik Devletleri borsalarında hisse geri alımlarını değiştiriyor"
+title: "Yapay Zekâ Halka Arzları Amerika Birleşik Devletleri Borsalarında Hisse Geri Alımlarını Değiştiriyor"
 description: "Amerika Birleşik Devletleri'nde net hisse senedi ihracı 2026 yılının ikinci çeyreğinde pozitif 612,8 milyar dolara ulaştı. Büyük yapay zekâ halka arzları ve finansman turları piyasadaki hisse arzını artırarak geri alım dengesini tersine çeviriyor."
 date: 2026-11-30T09:27:22.000Z
 category: "borsa"

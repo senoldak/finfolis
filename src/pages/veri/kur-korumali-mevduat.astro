@@ -45,7 +45,7 @@ const noktalar2 = satirlar.map((s) => [ayAnahtari(s), s.tl]);
 // Her yılın aralık ayı ve son ay.
 const tablo = satirlar.filter((s, i) => s.ay === 12 || i === satirlar.length - 1).reverse();
 
-const baslik = 'Kur korumalı mevduat';
+const baslik = 'Kur Korumalı Mevduat';
 const description =
   son && ddZirve && tlZirve
     ? `Döviz dönüşümlü kur korumalı mevduat ${ayAdi(ddZirve)} ayında ${usdYaz(ddZirve.dd)} ile zirve yaptı, ${ayAdi(son)} itibarıyla ${usdYaz(son.dd)}. TL KKM ${ayAdi(tlZirve)} ayında ${tlYaz(tlZirve.tl)} idi. TCMB verisi.`
@@ -87,7 +87,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Kur korumalı mevduat: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
+<Base title={`Kur Korumalı Mevduat: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -124,7 +124,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Döviz dönüşümlü KKM"
+            baslik="Döviz Dönüşümlü KKM"
             ipucu="Milyar ABD doları, ay sonu stoku"
             kaynak="Kaynak: TCMB, kur korumalı mevduat istatistikleri (TCMB EVDS)."
             siklik="ay"
@@ -137,7 +137,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Yıl sonları</h2>
+              <h2 class="bolum-baslik">Yıl Sonları</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -166,7 +166,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Kur korumalı mevduat, Aralık 2021’de başlayan bir Türk lirası mevduat türüdür. Vade sonunda kurdaki artış faiz
                 getirisini aşarsa aradaki fark hesap sahibine ödenir.

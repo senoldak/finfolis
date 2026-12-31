@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların harcamaları gelir artışını geride bırakıyor"
+title: "Amerikalıların Harcamaları Gelir Artışını Geride Bırakıyor"
 description: "ABD'de hanehalkı harcamaları son bir yılda yüzde 6,4 artarken maaşlardaki artış yüzde 3,9'da kaldı. Bu durum tasarruf oranlarının Kasım ayında yüzde 4,2 seviyesine gerilemesine neden oldu."
 date: 2026-12-23T16:58:08.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "%4,2"
   - etiket: "Enflasyon"
     deger: "%3,8"
-tablo: {"baslik":"Gelir gruplarına göre yıllık değişimler","sutunlar":["Gelir Grubu","Maaş Artışı","Harcama Artışı"],"satirlar":[["Düşük","%4,8","%5,9"],["Orta","%3,8","%5,0"],["Yüksek","%3,4","%4,6"]]}
+tablo: {"baslik":"Gelir Gruplarına Göre Yıllık Değişimler","sutunlar":["Gelir Grubu","Maaş Artışı","Harcama Artışı"],"satirlar":[["Düşük","%4,8","%5,9"],["Orta","%3,8","%5,0"],["Yüksek","%3,4","%4,6"]]}
 why_matters: "Tasarruf oranlarının düşmesi ve harcamaların gelirleri aşması, hanehalkının ekonomik tamponunun zayıfladığını ve ilerleyen dönemde tüketim eğilimlerinin yavaşlayabileceğini gösteriyor."
 key_points:
   - "Hanehalkı harcamaları son bir yılda yüzde 6,4 arttı."

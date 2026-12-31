@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'da doğal gaz fiyatları 70 avronun altına geriledi"
+title: "Avrupa'da Doğal Gaz Fiyatları 70 Avronun Altına Geriledi"
 description: "Avrupa'da doğal gaz fiyatları, ABD'den gelen LNG sevkiyatları ve ılıman hava koşullarının etkisiyle kış döneminde ilk kez megavatsaat başına 70 avronun altına indi."
 date: 2026-12-15T18:00:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "15 Aralık 2026"
   olay: "Almanya'da sıcaklıkların 30 yıllık ortalamanın üzerine çıkması bekleniyor."
-tablo: {"baslik":"Almanya yeraltı gaz depolama doluluk oranları","sutunlar":["Dönem","Doluluk Oranı"],"satirlar":[["Mevcut (12 Aralık 2026)","yüzde 45,17"],["10 Yıllık Ortalama","yüzde 75"]]}
+tablo: {"baslik":"Almanya Yeraltı Gaz Depolama Doluluk Oranları","sutunlar":["Dönem","Doluluk Oranı"],"satirlar":[["Mevcut (12 Aralık 2026)","yüzde 45,17"],["10 Yıllık Ortalama","yüzde 75"]]}
 why_matters: "ABD'den gelen LNG desteği ve ılıman hava, Avrupa'daki enerji arzı endişelerini ve fiyat baskısını kış ortasında hafifletiyor."
 key_points:
   - "Avrupa doğal gaz fiyatları megavat-saat başına 70 avronun altına indi."

@@ -1,5 +1,5 @@
 ---
-title: "Redis 26 kullanıcısının yedek verilerine izinsiz erişildiğini açıkladı"
+title: "Redis 26 Kullanıcısının Yedek Verilerine İzinsiz Erişildiğini Açıkladı"
 description: "Saldırganlar kimlik bilgilerini çalarak GitHub depolarına kötü amaçlı iş akışları yerleştirdi. Olay 16 Aralık 2026 tarihinde kamuoyuna duyuruldu."
 date: 2026-12-17T04:58:54.000Z
 category: "borsa"

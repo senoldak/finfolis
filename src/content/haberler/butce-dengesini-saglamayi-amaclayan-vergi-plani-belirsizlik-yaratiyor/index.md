@@ -1,5 +1,5 @@
 ---
-title: "Bütçe dengesini sağlamayı amaçlayan vergi planı belirsizlik yaratıyor"
+title: "Bütçe Dengesini Sağlamayı Amaçlayan Vergi Planı Belirsizlik Yaratıyor"
 description: "Bütçe açığını kapatmak için vergi kaçakçılığıyla mücadeleye ve yeni ödeme sistemlerine güvenen planın başarı şansı belirsiz bulunuyor. Resmî tahminlere göre vergi gelirlerini artırma hedefi risk barındırıyor."
 date: 2026-11-07T21:00:49.000Z
 category: "piyasalar"

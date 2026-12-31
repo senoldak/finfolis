@@ -1,5 +1,5 @@
 ---
-title: "Kanada Avrupa Birliği'nin ortak üyesi olmayı hedefliyor"
+title: "Kanada Avrupa Birliği'nin Ortak Üyesi Olmayı Hedefliyor"
 description: "Kanada, Amerika Birleşik Devletleri'nden gelen ekonomik baskı karşısında Avrupa Birliği'ne yaklaşarak ortak üye olmayı değerlendiriyor. Başbakan Mark Carney Montreal'de Avrupalı liderleri ağırlıyor."
 date: 2026-10-29T17:36:18.000Z
 category: "ekonomi"

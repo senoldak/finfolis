@@ -1,5 +1,5 @@
 ---
-title: "Nifty endeksi ham petrol fiyatlarındaki düşüş ve ABD ara seçim sonuçlarıyla yükseldi"
+title: "Nifty Endeksi Ham Petrol Fiyatlarındaki Düşüş ve ABD Ara Seçim Sonuçlarıyla Yükseldi"
 description: "Küresel piyasalarda ham petrol fiyatlarının gerilemesi ve ABD ara seçim sonuçları hisse senedi piyasalarında hareketliliğe neden oldu. Nifty 50 endeksi 24.360,70 seviyesine yükseldi."
 date: 2026-11-05T04:19:08.000Z
 category: "piyasalar"

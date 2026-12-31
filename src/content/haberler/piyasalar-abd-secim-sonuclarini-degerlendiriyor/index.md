@@ -1,5 +1,5 @@
 ---
-title: "Piyasalar ABD seçim sonuçlarını değerlendiriyor"
+title: "Piyasalar ABD Seçim Sonuçlarını Değerlendiriyor"
 description: "Küresel piyasalar ABD ara seçimlerinin olası etkilerini inceliyor. Analistler, Demokratların Kongre kontrolünü ele almasının yasama süreçlerinde tıkanıklığa yol açabileceğini belirtiyor."
 date: 2026-11-04T06:55:37.000Z
 category: "ekonomi"

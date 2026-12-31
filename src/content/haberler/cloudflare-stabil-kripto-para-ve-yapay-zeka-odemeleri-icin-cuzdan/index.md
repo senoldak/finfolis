@@ -1,5 +1,5 @@
 ---
-title: "Cloudflare, stabil kripto para ve yapay zekâ ödemeleri için cüzdan çıkardı"
+title: "Cloudflare, Stabil Kripto Para ve Yapay Zekâ Ödemeleri İçin Cüzdan Çıkardı"
 description: "İnternet altyapı şirketi Cloudflare, kullanıcıların stabil kripto paralarını saklayabileceği ve yapay zekâ temsilcileriyle ödeme yapabileceği yeni cüzdan hizmetini duyurdu. 4 Ağustos 2026 tarihinde tanıtılan sistem, x402 protokolü üzerinden işlem görüyor."
 date: 2026-12-08T20:18:38.000Z
 category: "kripto"

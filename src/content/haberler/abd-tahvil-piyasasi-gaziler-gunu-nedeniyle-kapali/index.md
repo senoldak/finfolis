@@ -1,5 +1,5 @@
 ---
-title: "ABD tahvil piyasası Gaziler Günü nedeniyle kapalı"
+title: "ABD Tahvil Piyasası Gaziler Günü Nedeniyle Kapalı"
 description: "ABD tahvil piyasası Gaziler Günü nedeniyle kapalı olacak. Hisse senedi piyasaları ise beklentilerin üzerinde gelen enflasyon verilerinin ardından yeni güne başlıyor."
 date: 2026-11-11T06:07:07.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 0,4"
   - etiket: "S&P 500 düşüşü"
     deger: "yüzde 0,4"
-grafik: {"baslik":"Ekim ayı enflasyon verileri","simge":"sepet","birimEtiket":"yüzde","birim":0.02,"satirlar":[{"etiket":"Manşet enflasyon","metin":"0,4","deger":0.4},{"etiket":"Beklenen manşet","metin":"0,3","deger":0.3},{"etiket":"Çekirdek enflasyon","metin":"0,3","deger":0.3},{"etiket":"Beklenen çekirdek","metin":"0,2","deger":0.2}]}
+grafik: {"baslik":"Ekim Ayı Enflasyon Verileri","simge":"sepet","birimEtiket":"yüzde","birim":0.02,"satirlar":[{"etiket":"Manşet enflasyon","metin":"0,4","deger":0.4},{"etiket":"Beklenen manşet","metin":"0,3","deger":0.3},{"etiket":"Çekirdek enflasyon","metin":"0,3","deger":0.3},{"etiket":"Beklenen çekirdek","metin":"0,2","deger":0.2}]}
 why_matters: "Enflasyon verilerinin beklentileri aşması ve tahvil getirilerindeki yükseliş, Fed'in faiz politikasına dair belirsizliği artırarak piyasalarda dalgalanmaya neden oluyor."
 key_points:
   - "ABD'de manşet enflasyon Ekim ayında yüzde 0,4 artış gösterdi."

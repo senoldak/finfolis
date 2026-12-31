@@ -1,5 +1,5 @@
 ---
-title: "Asya borsaları ABD enflasyon verileri ve faiz endişeleriyle dalgalı seyrediyor"
+title: "Asya Borsaları ABD Enflasyon Verileri ve Faiz Endişeleriyle Dalgalı Seyrediyor"
 description: "Asya borsaları, yapay zekâ odaklı hisselerdeki toparlanmaya rağmen ABD'den gelen enflasyon verileri ve faiz artışı beklentileriyle karışık bir seyir izledi. ABD'de tüketici fiyatları Ekim ayında yüzde 0,4 oranında artış gösterdi."
 date: 2026-11-11T07:13:56.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "11 Kasım 2026"
   olay: "Asya borsaları enflasyon verileri ve faiz endişeleriyle dalgalı seyir izledi."
-tablo: {"baslik":"ABD Ekim ayı tüketici fiyatları beklentisi ve gerçekleşen","sutunlar":["Gösterge","Beklenti","Gerçekleşen"],"satirlar":[["Tüketici fiyatları (Ekim)","Yüzde 0,3","Yüzde 0,4"]]}
-grafik: {"baslik":"Ekim 2026 tüketici fiyatları değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.05,"satirlar":[{"etiket":"Ekim Ayı Gerçekleşen","metin":"0,4","deger":0.4},{"etiket":"Ekim Ayı Beklenti","metin":"0,3","deger":0.3},{"etiket":"Eylül Ayı","metin":"0,6","deger":0.6}]}
+tablo: {"baslik":"ABD Ekim Ayı Tüketici Fiyatları Beklentisi ve Gerçekleşen","sutunlar":["Gösterge","Beklenti","Gerçekleşen"],"satirlar":[["Tüketici fiyatları (Ekim)","Yüzde 0,3","Yüzde 0,4"]]}
+grafik: {"baslik":"Ekim 2026 Tüketici Fiyatları Değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.05,"satirlar":[{"etiket":"Ekim Ayı Gerçekleşen","metin":"0,4","deger":0.4},{"etiket":"Ekim Ayı Beklenti","metin":"0,3","deger":0.3},{"etiket":"Eylül Ayı","metin":"0,6","deger":0.6}]}
 why_matters: "ABD'deki enflasyon verileri ve Fed'in faiz politikası, küresel piyasalardaki risk iştahını doğrudan etkileyerek teknoloji hisseleri ve genel piyasa hareketleri üzerinde belirleyici rol oynuyor."
 key_points:
   - "ABD'de tüketici fiyatları Ekim ayında yüzde 0,4 oranında arttı."

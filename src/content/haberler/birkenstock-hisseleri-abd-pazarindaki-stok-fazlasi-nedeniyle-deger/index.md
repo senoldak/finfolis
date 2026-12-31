@@ -1,5 +1,5 @@
 ---
-title: "Birkenstock hisseleri ABD pazarındaki stok fazlası nedeniyle değer kaybetti"
+title: "Birkenstock Hisseleri ABD Pazarındaki Stok Fazlası Nedeniyle Değer Kaybetti"
 description: "Şirket, popüler Boston modeli terliklerin ABD pazarında aşırı yayılması ve zayıflayan talep nedeniyle 2027 mali yılı gelir büyüme tahminini aşağı çekti. Hisseler, 10 Aralık 2026 tarihindeki işlemlerde yaklaşık yüzde 17 geriledi."
 date: 2026-12-10T15:21:09.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "26,11 dolar"
   - etiket: "2026 gelir büyümesi"
     deger: "yüzde 15"
-grafik: {"baslik":"Gelir büyüme tahmini","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"2026 Büyümesi","metin":"15","deger":15},{"etiket":"2027 Tahmini","metin":"5-6","deger":5}]}
+grafik: {"baslik":"Gelir Büyüme Tahmini","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"2026 Büyümesi","metin":"15","deger":15},{"etiket":"2027 Tahmini","metin":"5-6","deger":5}]}
 why_matters: "Şirketin en büyük pazarı olan ABD'de stok fazlasını yönetmek için stratejik bir değişime gitmesi, markanın lüks konumunu koruma çabası ve değişen tüketici harcama alışkanlıklarının etkilerini göstermesi açısından önem taşıyor."
 key_points:
   - "Hisseler 10 Aralık 2026'da yüzde 17 düştü."
@@ -27,11 +27,11 @@ coverAlt: "2027 gelir büyüme tahmini %5-6"
 coverSitede: false
 ---
 
-### Stratejik yeniden yapılanma
+### Stratejik Yeniden Yapılanma
 
 Birkenstock hisseleri, 10 Aralık 2026 tarihindeki işlemlerde yaklaşık yüzde 17 değer kaybetti. Şirketin yaşadığı bu düşüşün temelinde, ABD pazarındaki Boston model terliklerin stok fazlası ve buna bağlı olarak zayıflayan talep yer alıyor. Şirket, popüler Boston modelinin ABD pazarında çok fazla dağıtım noktasında hızla yayılması nedeniyle stratejik bir yeniden yapılanma sürecine girdiğini duyurdu. Şirket yönetimi, Boston modelinin markanın özel konumunu zedeleyecek şekilde çok büyük ve çok hızlı büyüdüğünü değerlendiriyor. Üst yönetici Oliver Reichert, şirketin Boston modeline aşırı bağımlı hale geldiğini ve tüketicilerin fiyat hassasiyetinin arttığı bir dönemde bu durumun bir sorun yarattığını belirtti. Birkenstock, markanın özel konumunu korumak amacıyla dağıtım kanallarındaki ürün tahsislerini sıkılaştırmayı, Boston dışındaki model çeşitliliğini artırmayı ve ABD'deki kendi perakende mağazalarını genişletmeyi planlıyor. Şirket, bu önlemlerin 2027 mali yılındaki büyüme üzerinde baskı oluşturacağını ancak ABD pazarındaki zorlukların geçici olduğunu ifade etti.
 
-### Büyüme beklentileri ve piyasa görünümü
+### Büyüme Beklentileri ve Piyasa Görünümü
 
 Birkenstock, 2026 mali yılında yüzde 15 olan gelir büyümesinin, 2027 mali yılında yüzde 5 ile yüzde 6 seviyesine yavaşlamasını bekliyor. Amerika bölgesindeki satışların ise 2026'daki yüzde 14'lük büyümenin ardından 2027'de sabit kalacağı öngörülüyor. Sektördeki diğer ayakkabı üreticileri ve perakendeciler, tüketicilerin ayakkabı ve giyim harcamalarında daha seçici davranması nedeniyle ABD pazarında yoğun indirimlerin yapıldığını belirtiyor.
 

@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar merkez bankası kararları ve teknoloji bilançolarına odaklandı"
+title: "Küresel Piyasalar Merkez Bankası Kararları ve Teknoloji Bilançolarına Odaklandı"
 description: "Küresel piyasalar merkez bankası faiz kararları, teknoloji devlerinin bilançoları ve siyasi gelişmelere odaklı yoğun bir haftaya giriyor. Yatırımcılar yapay zeka rallisinin sürdürülebilirliğini ve enflasyon görünümünü değerlendiriyor."
 date: 2026-10-26T04:55:55.000Z
 category: "piyasalar"

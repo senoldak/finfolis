@@ -1,5 +1,5 @@
 ---
-title: "Ukrayna'nın dron bağlantısı hız sınırına takıldı"
+title: "Ukrayna'nın Dron Bağlantısı Hız Sınırına Takıldı"
 description: "Ukrayna askeri kullanıcıları saatte 160 kilometreden hızlı giden donanımların uydu bağlantısını kaybettiğini bildirdi. Elon Musk, Marco Rubio ve Donald Trump kararın kendilerinden kaynaklanmadığını açıkladı."
 date: 2026-10-19T18:50:48.000Z
 category: "ekonomi"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "17 Ekim 2026"
   olay: "Volodimir Zelenskiy'nin güncel azami hızın saatte 161 kilometre olduğunu açıkladığı tarih."
-tablo: {"baslik":"Yapay zeka altyapı geliri maruziyeti","sutunlar":["Şirket","Maruziyet"],"satirlar":[["Nvidia","yüzde 91,7"],["Vertiv","yüzde 90"],["Broadcom","yüzde 81"]]}
+tablo: {"baslik":"Yapay Zeka Altyapı Geliri Maruziyeti","sutunlar":["Şirket","Maruziyet"],"satirlar":[["Nvidia","yüzde 91,7"],["Vertiv","yüzde 90"],["Broadcom","yüzde 81"]]}
 why_matters: "Uydu bağlantı hızındaki kısıtlamalar, Ukrayna'nın cephedeki dron operasyonlarını ve savunma kapasitesini doğrudan etkiliyor."
 key_points:
   - "Saat 160 kilometreden hızlı hareket eden donanımlar bağlantısını kaybetti."

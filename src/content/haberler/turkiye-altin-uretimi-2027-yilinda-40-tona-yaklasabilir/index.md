@@ -1,5 +1,5 @@
 ---
-title: "Türkiye altın üretimi 2027 yılında 40 tona yaklaşabilir"
+title: "Türkiye Altın Üretimi 2027 Yılında 40 Tona Yaklaşabilir"
 description: "Dünya Altın Konseyi verilerine göre küresel piyasalarda fiyat dalgalanmaları yaşanırken, Türkiye'nin yıllık üretimi için orta ve uzun vadede 100 ton hedefi bulunuyor. Fatih Soydemir, 2027 yılında üretimin 35 ton seviyelerine ulaşabileceğini veya 40 tona yaklaşabileceğini belirtti."
 date: 2026-12-28T07:06:21.000Z
 category: "ekonomi"

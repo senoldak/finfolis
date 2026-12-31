@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ sektöründe değerleme tartışmaları ve Nifty endeksinde yükseliş · 21 Kasım, öğle"
+title: "Yapay Zekâ Sektöründe Değerleme Tartışmaları ve Nifty Endeksinde Yükseliş · 21 Kasım, Öğle"
 description: "Anthropic'in halka arzı sonrası piyasalarda değerleme belirsizlikleri öne çıkarken, Hindistan borsalarında Nifty endeksi teknik göstergelerin desteğiyle yükselişini sürdürüyor. Yatırımcılar, teknoloji sektöründeki harcamaların uzun vadeli getirilerini değerlendiriyor."
 date: 2026-11-21T13:13:37.000Z
 category: "borsa"

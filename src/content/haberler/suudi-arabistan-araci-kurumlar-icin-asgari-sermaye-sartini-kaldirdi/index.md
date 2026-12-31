@@ -1,5 +1,5 @@
 ---
-title: "Suudi Arabistan aracı kurumlar için asgari sermaye şartını kaldırdı"
+title: "Suudi Arabistan Aracı Kurumlar İçin Asgari Sermaye Şartını Kaldırdı"
 description: "Suudi Arabistan Bakanlar Kurulu, aracı kurumların sahip olması gereken 50 milyon riyallik asgari sermaye zorunluluğunu ve yasal form şartını iptal etti. Düzenleme, finans piyasasına erişimi genişletmeye yönelik reformlar kapsamında açıklandı."
 date: 2026-12-29T16:01:39.000Z
 category: "ekonomi"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "1 Şubat 2026"
   olay: "Suudi Arabistan ana pazarı tüm yabancı yatırımcı kategorilerine açılacak."
-tablo: {"baslik":"Uluslararası yatırımcıların Piyasa varlığı","sutunlar":["Dönem","Varlık Tutarı (Milyar Riyal)"],"satirlar":[["2024 Sonu","498"],["2025 3. Çeyrek Sonu","590"]]}
+tablo: {"baslik":"Uluslararası Yatırımcıların Piyasa Varlığı","sutunlar":["Dönem","Varlık Tutarı (Milyar Riyal)"],"satirlar":[["2024 Sonu","498"],["2025 3. Çeyrek Sonu","590"]]}
 why_matters: "Asgari sermaye şartının kaldırılması, Suudi Arabistan'ın finans piyasalarına erişimi genişletme ve yabancı yatırımcı katılımını artırma stratejisinin bir parçasıdır."
 key_points:
   - "Aracı kurumlar için 50 milyon riyallik asgari sermaye şartı kaldırıldı."

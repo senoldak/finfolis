@@ -1,5 +1,5 @@
 ---
-title: "Suudi Arabistan'ın eylül ayında petrol üretimi yüzde 12,2 arttı"
+title: "Suudi Arabistan'ın Eylül Ayında Petrol Üretimi Yüzde 12,2 Arttı"
 description: "Suudi Arabistan'ın ham petrol üretimi eylül ayında bir önceki aya göre yüzde 12,2 artarak günde 8 milyon varile ulaştı. Al Rajhi Capital Research verilerine göre, bu artışla birlikte ülkenin petrol gelirleri yükseldi."
 date: 2026-10-26T12:30:00.000Z
 category: "piyasalar"

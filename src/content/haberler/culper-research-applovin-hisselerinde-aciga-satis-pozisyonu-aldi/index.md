@@ -1,5 +1,5 @@
 ---
-title: "Culper Research AppLovin hisselerinde açığa satış pozisyonu aldı"
+title: "Culper Research AppLovin Hisselerinde Açığa Satış Pozisyonu Aldı"
 description: "Açığa satış şirketi, reklam teknolojisi firmasının e-ticaret müşterilerindeki artışın dolandırıcılık bağlantılı sitelerden kaynaklandığını iddia etti."
 date: 2026-12-08T18:33:28.000Z
 category: "borsa"

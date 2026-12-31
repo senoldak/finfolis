@@ -1,5 +1,5 @@
 ---
-title: "OpenAI Abu Dhabi'de enerji ve hükümet alanlarında anlaşmalar imzaladı"
+title: "OpenAI Abu Dhabi'de Enerji ve Hükümet Alanlarında Anlaşmalar İmzaladı"
 description: "OpenAI, Abu Dhabi merkezli kuruluşlarla enerji, hükümet ve yatırım alanlarında anlaşmalar imzaladı. Şirket yeni bir yatırım turunda 20 milyar dolar toplamayı hedefliyor."
 date: 2026-11-02T11:02:08.000Z
 category: "piyasalar"

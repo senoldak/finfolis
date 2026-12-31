@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin/altın oranı son 3 yılın en düşük seviyesinde"
+title: "Bitcoin/Altın Oranı Son 3 Yılın En Düşük Seviyesinde"
 description: "Bitcoin/altın oranı, 4 Aralık 2026 kapanışında 11,99 ile son 3 yılın en düşük seviyesinde."
 date: 2026-12-03T21:00:00.000Z
 category: "kripto"

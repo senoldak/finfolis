@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin son 9 ayın en sert günlük düşüşünü yaşadı"
+title: "Bitcoin Son 9 Ayın En Sert Günlük Düşüşünü Yaşadı"
 description: "Bitcoin, 3 Aralık 2026 günü bir önceki kapanışa göre yüzde 10,4 gerileyerek $52.760,89 seviyesinden kapandı."
 date: 2026-12-02T21:00:00.000Z
 category: "kripto"

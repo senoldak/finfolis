@@ -1,5 +1,5 @@
 ---
-title: "Bank of Ireland hisseleri İngiltere'nin tazminat planını iptal etmesiyle düştü"
+title: "Bank of Ireland Hisseleri İngiltere'nin Tazminat Planını İptal Etmesiyle Düştü"
 description: "İngiltere'deki finansal düzenleyici kurum, 10,9 milyar avroluk araç finansmanı tazminat planını iptal etti. Kararın ardından Bank of Ireland hisseleri 15 Aralık 2026'da yüzde 1,8 değer kaybetti."
 date: 2026-12-15T18:35:34.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "16 Şubat 2027"
   olay: "Mahkeme duruşmasının başlaması"
-tablo: {"baslik":"Banka hisselerindeki günlük değişim","sutunlar":["Kurum","Değişim"],"satirlar":[["Bank of Ireland","yüzde 1,8 düşüş"],["Lloyds Banking Group","yüzde 2,5 düşüş"]]}
+tablo: {"baslik":"Banka Hisselerindeki Günlük Değişim","sutunlar":["Kurum","Değişim"],"satirlar":[["Bank of Ireland","yüzde 1,8 düşüş"],["Lloyds Banking Group","yüzde 2,5 düşüş"]]}
 why_matters: "Düzenleyici kurumun planı iptal etmesi, kredi veren kuruluşların tazminat süreçlerini bireysel olarak yönetmek zorunda kalmasına ve sektörde belirsizliğe yol açarak maliyetlerin artabileceği endişelerini tetikledi."
 key_points:
   - "FCA, 10,9 milyar avroluk endüstri genelindeki tazminat planını iptal etti."

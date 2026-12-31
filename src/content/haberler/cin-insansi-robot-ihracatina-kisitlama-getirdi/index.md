@@ -1,5 +1,5 @@
 ---
-title: "Çin insansı robot ihracatına kısıtlama getirdi"
+title: "Çin İnsansı Robot İhracatına Kısıtlama Getirdi"
 description: "Çin Ticaret Bakanlığı ve Gümrük İdaresi, ulusal güvenlik gerekçesiyle belirli ağırlık ve teknolojik özelliklere sahip insansı robotların ihracatını izne bağladı. 29 Aralık 2026 tarihinde yürürlüğe girecek düzenleme, robotların yanı sıra yazılım ve teknolojik bileşenleri de kapsıyor."
 date: 2026-12-01T02:56:04.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "29 Aralık 2026"
   olay: "İnsansı robot ihracat kısıtlamalarının yürürlüğe girmesi"
-tablo: {"baslik":"İhracat kısıtlaması sonrası hisse hareketleri","sutunlar":["Şirket","Hisse Değer Kaybı"],"satirlar":[["Unitree","yüzde 8'den fazla"],["UBTech Robotics","yüzde 3'ten fazla"]]}
+tablo: {"baslik":"İhracat Kısıtlaması Sonrası Hisse Hareketleri","sutunlar":["Şirket","Hisse Değer Kaybı"],"satirlar":[["Unitree","yüzde 8'den fazla"],["UBTech Robotics","yüzde 3'ten fazla"]]}
 why_matters: "Bu düzenleme, Çin'in stratejik teknoloji sektörlerinde ihracat denetimini artırdığını ve küresel robotik tedarik zincirindeki güvenlik endişelerinin derinleştiğini gösteriyor."
 key_points:
   - "29 Aralık 2026 tarihinde yeni ihracat kısıtlamaları yürürlüğe girecek."

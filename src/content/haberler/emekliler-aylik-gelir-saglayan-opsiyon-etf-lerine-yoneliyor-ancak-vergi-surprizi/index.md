@@ -1,5 +1,5 @@
 ---
-title: "Emekliler aylık gelir sağlayan opsiyon ETF'lerine yöneliyor ancak vergi sürprizi riski bulunuyor"
+title: "Emekliler Aylık Gelir Sağlayan Opsiyon ETF'lerine Yöneliyor Ancak Vergi Sürprizi Riski Bulunuyor"
 description: "Emekliler aylık gelir elde etmek amacıyla örtülü alım opsiyonu (covered call) ETF'lerine ilgi gösteriyor ancak uzmanlar vergi yükü konusunda uyarıyor."
 date: 2026-10-18T13:10:33.000Z
 category: "piyasalar"

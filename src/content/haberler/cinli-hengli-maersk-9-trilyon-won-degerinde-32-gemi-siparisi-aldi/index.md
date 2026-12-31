@@ -1,5 +1,5 @@
 ---
-title: "Çinli Hengli, Maersk'ten 9 trilyon won değerinde 32 gemi siparişi aldı"
+title: "Çinli Hengli, Maersk'ten 9 Trilyon Won Değerinde 32 Gemi Siparişi Aldı"
 description: "Çin merkezli Hengli Heavy Industries, Danimarkalı nakliye şirketi Maersk'in bu yıl verdiği 46 gemilik siparişin 32'sini üstlendi. Toplam değeri yaklaşık 9 trilyon won olarak tahmin edilen bu anlaşma, şirketin filosunu genişletme planlarının bir parçası."
 date: 2026-12-21T22:00:45.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2030"
   olay: "Hengli tarafından inşa edilen gemilerin teslimatlarının başlaması"
-tablo: {"baslik":"Maersk'in 2026 yılı konteyner gemisi siparişleri","sutunlar":["Tersane","Gemi Sayısı"],"satirlar":[["Hengli Heavy Industries","32"],["New Yangzi Shipbuilding","14"]]}
+tablo: {"baslik":"Maersk'in 2026 Yılı Konteyner Gemisi Siparişleri","sutunlar":["Tersane","Gemi Sayısı"],"satirlar":[["Hengli Heavy Industries","32"],["New Yangzi Shipbuilding","14"]]}
 why_matters: "Çinli tersanelerin düşük maliyet avantajıyla küresel gemi inşa pazarındaki hakimiyetini artırdığını ve Güney Koreli rakiplerinin pazar payını zorladığını gösteriyor."
 key_points:
   - "Hengli, Maersk'ten 32 gemi siparişi aldı."

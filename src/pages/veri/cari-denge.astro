@@ -59,7 +59,7 @@ const gruplarSeyahat = [{ id: 'hepsi', ad: 'Hepsi', seriler: [{ id: 'seyahat', a
 
 const tablo = satirlar.slice(-12).reverse();
 
-const baslik = 'Cari denge';
+const baslik = 'Cari Denge';
 const description =
   son && k12Cari != null
     ? `${ayAdi(son)} ayında cari işlemler dengesi ${aylikTutar(son.cari)} oldu; son 12 ayın toplamı ${milyar(k12Cari)}. Altın ve enerji hariç 12 aylık denge ${milyar(k12Cekirdek ?? 0)}. TCMB ödemeler dengesi verisi.`
@@ -95,7 +95,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Cari denge: ${son ? ayAdi(son) : 'TCMB verisi'}`} description={description} noindex={!son}>
+<Base title={`Cari Denge: ${son ? ayAdi(son) : 'TCMB verisi'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -139,7 +139,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="12 aylık birikimli cari denge"
+            baslik="12 Aylık Birikimli Cari Denge"
             ipucu="Milyar ABD doları, her ay için önceki 12 ayın toplamı · Sıfırın altı açık, üstü fazla"
             kaynak="Kaynak: TCMB, ödemeler dengesi (EVDS). 12 aylık toplam: finfolis hesaplaması."
             siklik="ay"
@@ -152,7 +152,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 ay</h2>
+              <h2 class="bolum-baslik">Son 12 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -181,7 +181,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Cari işlemler dengesi, ülkenin bir dönemde yurt dışından elde ettiği gelirle yurt dışına yaptığı ödemelerin
                 farkıdır. Mal ve hizmet ticaretini, yurt dışı yatırım gelirlerini ve karşılıksız transferleri kapsar. Eksi
@@ -195,7 +195,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <ZamanGrafik
-            baslik="Net enerji ve net altın"
+            baslik="Net Enerji ve Net Altın"
             ipucu="Milyar ABD doları, her ay için önceki 12 ayın toplamı · Eksi değer net ödemeyi gösterir"
             kaynak="Kaynak: TCMB, ödemeler dengesi (EVDS). 12 aylık toplam: finfolis hesaplaması."
             siklik="ay"
@@ -207,7 +207,7 @@ const jsonLd = sayfaSemasi({
           />
 
           <ZamanGrafik
-            baslik="Seyahat geliri"
+            baslik="Seyahat Geliri"
             ipucu="Milyar ABD doları, her ay için önceki 12 ayın toplamı · Turizm gelirleri"
             kaynak="Kaynak: TCMB, ödemeler dengesi (EVDS). 12 aylık toplam: finfolis hesaplaması."
             siklik="ay"

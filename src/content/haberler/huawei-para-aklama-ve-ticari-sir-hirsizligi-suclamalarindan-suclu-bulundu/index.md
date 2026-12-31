@@ -1,5 +1,5 @@
 ---
-title: "Huawei para aklama ve ticari sır hırsızlığı suçlamalarından suçlu bulundu"
+title: "Huawei Para Aklama ve Ticari Sır Hırsızlığı Suçlamalarından Suçlu Bulundu"
 description: "Amerika Birleşik Devletleri'nde görülen davada Huawei, aralarında para aklama ve ticari sır hırsızlığı komplosunun da bulunduğu 10 suçlamadan suçlu bulundu. Brooklyn'deki federal jüri kararını 24 Kasım 2026 Salı günü açıkladı."
 date: 2026-11-25T05:09:43.000Z
 category: "ekonomi"

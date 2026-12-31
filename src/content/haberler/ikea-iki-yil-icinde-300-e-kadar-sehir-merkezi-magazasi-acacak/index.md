@@ -1,5 +1,5 @@
 ---
-title: "IKEA iki yıl içinde 300'e kadar şehir merkezi mağazası açacak"
+title: "IKEA İki Yıl İçinde 300'e Kadar Şehir Merkezi Mağazası Açacak"
 description: "İsveçli mobilya perakendecisi, üç yıldır düşüş gösteren satışlarını artırmak amacıyla 200 ile 300 arasında küçük ölçekli mağaza açmayı planlıyor. Şirket, bu genişleme için 1,2 milyar avroya kadar yatırım yapacak."
 date: 2026-12-17T14:41:00.000Z
 category: "ekonomi"

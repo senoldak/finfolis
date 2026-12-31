@@ -1,5 +1,5 @@
 ---
-title: "Genç Amerikalılar tatil alışverişinde yarıyı oluşturacak"
+title: "Genç Amerikalılar Tatil Alışverişinde Yarıyı Oluşturacak"
 description: "Deloitte'un 2026 Tatil Perakende Araştırması'na göre Z kuşağı ve milenyum kuşağı ABD genelindeki tüm tatil harcamalarının yarısını oluşturacak. Araştırma tarihî bir ilke işaret ediyor."
 date: 2026-12-11T20:55:16.000Z
 category: "ekonomi"

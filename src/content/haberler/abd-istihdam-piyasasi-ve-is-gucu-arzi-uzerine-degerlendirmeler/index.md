@@ -1,5 +1,5 @@
 ---
-title: "ABD istihdam piyasası ve iş gücü arzı üzerine değerlendirmeler"
+title: "ABD İstihdam Piyasası ve İş Gücü Arzı Üzerine Değerlendirmeler"
 description: "Ulusal Ekonomi Konseyi Direktörü Kevin Hassett, istihdamdaki düşüşün iş gücü stokundaki azalmadan kaynaklandığını belirtti. Hassett, hanehalkı anketine göre 1,7 milyon kişilik istihdam artışı kaydedildiğini ifade etti."
 date: 2026-12-08T06:04:58.000Z
 category: "ekonomi"

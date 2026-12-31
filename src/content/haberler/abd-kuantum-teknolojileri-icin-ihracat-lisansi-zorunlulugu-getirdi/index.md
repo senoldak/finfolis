@@ -1,5 +1,5 @@
 ---
-title: "ABD, kuantum teknolojileri için ihracat lisansı zorunluluğu getirdi"
+title: "ABD, Kuantum Teknolojileri İçin İhracat Lisansı Zorunluluğu Getirdi"
 description: "ABD Ticaret Bakanlığı, şifreleme güvenliğine yönelik endişeler nedeniyle belirli kuantum ve yarı iletken teknolojilerinin ihracatını lisansa bağladı. 11 Aralık 2026 tarihinde yayımlanan düzenleme, dünya genelindeki ihracatları kapsıyor."
 date: 2026-12-11T19:14:32.000Z
 category: "ekonomi"
@@ -20,13 +20,13 @@ coverAlt: "Asya · ABD, kuantum teknolojileri için ihracat lisansı zorunluluğ
 coverSitede: false
 ---
 
-### İhracat kontrolüne tabi teknolojiler
+### İhracat Kontrolüne Tabi Teknolojiler
 
 ABD Ticaret Bakanlığı bünyesindeki Sanayi ve Güvenlik Bürosu, belirli kuantum ve yarı iletken teknolojilerinin ihracatına yönelik dünya çapında yeni bir lisans zorunluluğu getirdi. 11 Aralık 2026 tarihinde yayımlanan resmi bildirimle yürürlüğe giren bu düzenleme, hükümetin teknolojik gelişmelerin dijital güvenlik üzerindeki potansiyel etkilerine yönelik artan endişelerini yansıtıyor. Yeni düzenleme, kuantum bilgisayarların üretimi ve işletilmesi süreçlerinde kullanılan belirli donanım ve yazılımları kapsıyor. İhracat lisansına tabi tutulan başlıca kalemler arasında büyük ölçekli helyum soğutma sistemleri, kriyojenik elektronik bilgisayar destekli tasarım yazılımları (Cryo-ECAD), ultra kararlı rezonatör boşlukları ile arka yüz güç dağıtım yazılımı ve teknolojisi yer alıyor.
 
 Resmi bildirimde, bu teknolojilerin seçilme nedenleri teknik detaylarıyla açıklandı. Helyum soğutma sistemlerinin, şifreleme işlemlerinde kullanılan kuantum bilgisayarların ihtiyaç duyduğu yoğun soğutma kapasitesini karşılayabildiği belirtildi. Cryo-ECAD yazılımının ultra düşük sıcaklık ortamlarının fiziğini modellemede kullanıldığı, rezonatör boşluklarının ise ulusal güvenlik endişesi taşıyan belirli kuantum uygulamaları için gerekli olduğu ifade edildi.
 
-### Şifreleme ve Güvenlik endişeleri
+### Şifreleme ve Güvenlik Endişeleri
 
 Kuantum bilgisayarlar, atom altı parçacıkların özelliklerini kullanarak klasik bilgisayarlardan çok daha yüksek performans sergileyebilen cihazlar olarak tanımlanıyor. Bu yüksek performansın, günümüzde dijital dünyayı koruyan şifreleme sistemlerini kırma potansiyeli taşıması, dijital gizlilik, finansal bütünlük ve ulusal güvenlik açısından risk oluşturabileceği değerlendiriliyor. 
 

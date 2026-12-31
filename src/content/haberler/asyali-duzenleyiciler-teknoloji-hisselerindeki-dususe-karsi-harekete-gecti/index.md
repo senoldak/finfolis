@@ -1,5 +1,5 @@
 ---
-title: "Asyalı düzenleyiciler teknoloji hisselerindeki düşüşe karşı harekete geçti"
+title: "Asyalı Düzenleyiciler Teknoloji Hisselerindeki Düşüşe Karşı Harekete Geçti"
 description: "Güney Kore, Tayvan ve Çin, yapay zekâ sektöründeki satış baskısının ardından piyasaları desteklemek amacıyla yeni önlemler açıkladı. Bölge ülkeleri, piyasa istikrar fonlarını hazırlarken işlem kurallarında da değişikliğe gitti."
 date: 2026-11-23T06:50:48.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "24 Kasım 2026"
   olay: "Güney Kore'de şirketlerin günlük pay geri alım siparişi limitlerinin esnetilmesi uygulamasının başlaması"
-tablo: {"baslik":"Piyasa verileri karşılaştırması","sutunlar":["Endeks/Hisse","Değişim Oranı"],"satirlar":[["Kospi Endeksi","yüzde -3,26"],["CSI 300 (Çin)","yüzde -0,71"],["Tayvan Ağırlıklı Endeks","yüzde +2"],["TSMC Hisse (Haftalık)","yüzde -15"]]}
+tablo: {"baslik":"Piyasa Verileri Karşılaştırması","sutunlar":["Endeks/Hisse","Değişim Oranı"],"satirlar":[["Kospi Endeksi","yüzde -3,26"],["CSI 300 (Çin)","yüzde -0,71"],["Tayvan Ağırlıklı Endeks","yüzde +2"],["TSMC Hisse (Haftalık)","yüzde -15"]]}
 why_matters: "Yapay zekâ ve yarı iletken sektöründeki küresel satış baskısı, Asya'nın teknoloji odaklı ekonomilerinde piyasa istikrarını korumak için devlet müdahalelerini beraberinde getiriyor."
 key_points:
   - "Güney Kore 10,76 trilyon wonluk piyasa destek fonunu hazırlıyor."

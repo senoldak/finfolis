@@ -1,5 +1,5 @@
 ---
-title: "Dolar, merkez bankası kararları öncesinde 21 ayın zirvesinden geriledi"
+title: "Dolar, Merkez Bankası Kararları Öncesinde 21 Ayın Zirvesinden Geriledi"
 description: "Dolar endeksi, merkez bankalarının faiz kararları öncesinde piyasalardaki risk iştahının artmasıyla 106,24 seviyesine indi. Euro ve İngiliz sterlini ise dolar karşısında değer kazandı."
 date: 2026-12-17T11:42:45.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "18 Aralık 2026"
   olay: "Japonya Merkez Bankası'nın faiz kararı açıklanacak."
-tablo: {"baslik":"Döviz ve tahvil göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Dolar Endeksi","106,24"],["Euro/Dolar","1,070"],["Sterlin/Dolar","1,279"],["ABD 10 Yıllık Tahvil","yüzde 4,95"]]}
-grafik: {"baslik":"Para birimlerinin dolar karşısındaki değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.025,"satirlar":[{"etiket":"Euro","metin":"0,4","deger":0.4},{"etiket":"İngiliz Sterlini","metin":"0,3","deger":0.3},{"etiket":"Avustralya Doları","metin":"0,5","deger":0.5},{"etiket":"Yeni Zelanda Doları","metin":"0,1","deger":0.1}]}
+tablo: {"baslik":"Döviz ve Tahvil Göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Dolar Endeksi","106,24"],["Euro/Dolar","1,070"],["Sterlin/Dolar","1,279"],["ABD 10 Yıllık Tahvil","yüzde 4,95"]]}
+grafik: {"baslik":"Para Birimlerinin Dolar Karşısındaki Değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.025,"satirlar":[{"etiket":"Euro","metin":"0,4","deger":0.4},{"etiket":"İngiliz Sterlini","metin":"0,3","deger":0.3},{"etiket":"Avustralya Doları","metin":"0,5","deger":0.5},{"etiket":"Yeni Zelanda Doları","metin":"0,1","deger":0.1}]}
 why_matters: "Merkez bankalarının faiz kararları, küresel piyasalarda para birimlerinin değerini ve tahvil getirilerini etkileyerek ekonomik beklentileri şekillendiriyor."
 key_points:
   - "Dolar endeksi 106,24 seviyesine geriledi."

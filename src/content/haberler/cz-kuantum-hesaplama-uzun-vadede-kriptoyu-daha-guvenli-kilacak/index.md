@@ -1,5 +1,5 @@
 ---
-title: "CZ: Kuantum hesaplama uzun vadede kriptoyu daha güvenli kılacak"
+title: "CZ: Kuantum Hesaplama Uzun Vadede Kriptoyu Daha Güvenli Kılacak"
 description: "Binance kurucusu, kısa vadeli aksaklıklar beklense de post-kuantum güncellemelerinin blok zincirlerini daha güçlü kılacağını savunuyor."
 date: 2026-12-07T17:30:41.000Z
 category: "kripto"

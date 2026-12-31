@@ -1,5 +1,5 @@
 ---
-title: "ASML hissesi son bir yılın en sert günlük düşüşünü yaşadı"
+title: "ASML Hissesi Son Bir Yılın En Sert Günlük Düşüşünü Yaşadı"
 description: "ASML hissesi, 20 Kasım 2026 günü bir önceki kapanışa göre yüzde 9,3 gerileyerek €1.168,00 seviyesinden kapandı."
 date: 2026-11-19T21:00:00.000Z
 category: "borsa"

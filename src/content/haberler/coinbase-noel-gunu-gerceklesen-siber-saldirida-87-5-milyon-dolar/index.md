@@ -1,5 +1,5 @@
 ---
-title: "Coinbase Noel Günü gerçekleşen siber saldırıda 87,5 milyon dolar kaybetti"
+title: "Coinbase Noel Günü Gerçekleşen Siber Saldırıda 87,5 Milyon Dolar Kaybetti"
 description: "Kripto para borsası Coinbase, Solana yatırma yazılımındaki bir açıktan yararlanan saldırganın şirkete ait 87,5 milyon doları çektiğini açıkladı. Şirket, olayda müşteri fonlarının zarar görmediğini bildirdi."
 date: 2026-12-30T16:36:58.000Z
 category: "kripto"

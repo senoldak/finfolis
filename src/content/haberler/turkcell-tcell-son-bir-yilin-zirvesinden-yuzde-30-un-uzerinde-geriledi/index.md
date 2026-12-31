@@ -1,5 +1,5 @@
 ---
-title: "Turkcell (TCELL) son bir yılın zirvesinden yüzde 30'un üzerinde geriledi"
+title: "Turkcell (TCELL) Son Bir Yılın Zirvesinden Yüzde 30'un Üzerinde Geriledi"
 description: "Turkcell (TCELL), son 12 ayın en yüksek kapanışı olan 127,50 TL seviyesinin yüzde 31,8 altında; son kapanış 86,95 TL."
 date: 2026-11-24T21:00:00.000Z
 category: "borsa"

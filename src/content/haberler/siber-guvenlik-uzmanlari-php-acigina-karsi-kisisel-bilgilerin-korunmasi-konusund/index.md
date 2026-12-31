@@ -1,5 +1,5 @@
 ---
-title: "Siber güvenlik uzmanları PHP açığına karşı kişisel bilgilerin korunması konusunda uyarıyor"
+title: "Siber Güvenlik Uzmanları PHP Açığına Karşı Kişisel Bilgilerin Korunması Konusunda Uyarıyor"
 description: "OpenAI tarafından açıklanan PHP açığı, kişisel bilgilerin ele geçirilmesi riskini artırırken uzmanlar güvenlik önlemleri öneriyor. Bulut güvenlik platformu Cloudflare, açıklamanın ardından milyonlarca saldırı girişimi bildirdi."
 date: 2026-10-22T21:14:00.000Z
 category: "piyasalar"

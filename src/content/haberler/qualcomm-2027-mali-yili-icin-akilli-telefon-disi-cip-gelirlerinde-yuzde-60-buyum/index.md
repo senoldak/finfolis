@@ -1,5 +1,5 @@
 ---
-title: "Qualcomm 2027 mali yılı için akıllı telefon dışı çip gelirlerinde yüzde 60 büyüme öngörüyor"
+title: "Qualcomm 2027 Mali Yılı İçin Akıllı Telefon Dışı Çip Gelirlerinde Yüzde 60 Büyüme Öngörüyor"
 description: "Otomotiv, nesnelerin interneti ve veri merkezi çip gelirlerinin şirketin çip bölümünün yarısından fazlasını oluşturması bekleniyor. Şirket bu beklentiyi 6 Aralık 2026 tarihinde duyurdu."
 date: 2026-12-06T06:50:56.000Z
 category: "borsa"

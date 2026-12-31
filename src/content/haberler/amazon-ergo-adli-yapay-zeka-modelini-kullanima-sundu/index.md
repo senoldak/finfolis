@@ -1,5 +1,5 @@
 ---
-title: "Amazon, Ergo adlı yapay zekâ modelini kullanıma sundu"
+title: "Amazon, Ergo Adlı Yapay Zekâ Modelini Kullanıma Sundu"
 description: "Amazon, Çin menşeli yapay zekâ modellerine yönelik olası düzenlemelerin gündemde olduğu bir dönemde Ergo adlı yeni modelini tanıttı. Şirket, bu modelin hem kendi bulut sistemlerinde hem de farklı ortamlarda çalışabildiğini açıkladı."
 date: 2026-12-01T17:45:01.000Z
 category: "piyasalar"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "1 dolar"
   - etiket: "Çıkış jetonu fiyatı"
     deger: "3 dolar"
-grafik: {"baslik":"Ergo modelinin Bedrock üzerindeki fiyatlandırması","simge":"lira","birimEtiket":"dolar","birim":0.2,"satirlar":[{"etiket":"Giriş jetonları (milyon başına)","metin":"1","deger":1},{"etiket":"Çıkış jetonları (milyon başına)","metin":"3","deger":3}]}
+grafik: {"baslik":"Ergo Modelinin Bedrock Üzerindeki Fiyatlandırması","simge":"lira","birimEtiket":"dolar","birim":0.2,"satirlar":[{"etiket":"Giriş jetonları (milyon başına)","metin":"1","deger":1},{"etiket":"Çıkış jetonları (milyon başına)","metin":"3","deger":3}]}
 why_matters: "ABD'nin Çinli yapay zekâ modellerine yönelik olası kısıtlamaları, teknoloji şirketlerini yerli alternatifler geliştirmeye yönlendirerek bulut bilişim pazarındaki rekabeti etkiliyor."
 key_points:
   - "Amazon, Ergo adlı yeni açık ağırlıklı yapay zekâ modelini tanıttı."

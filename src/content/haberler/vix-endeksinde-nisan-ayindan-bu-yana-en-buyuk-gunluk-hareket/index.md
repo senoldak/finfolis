@@ -1,5 +1,5 @@
 ---
-title: "VIX endeksinde nisan ayından bu yana en büyük günlük hareket"
+title: "VIX Endeksinde Nisan Ayından Bu Yana En Büyük Günlük Hareket"
 description: "Wall Street'te piyasa oynaklığını ölçen VIX endeksi, perşembe günü 5,7 puan yükselerek 28 seviyesinin üzerine çıktı. Bu, nisan ayından bu yana kaydedilen en büyük günlük değişim oldu."
 date: 2026-11-05T17:34:16.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 3"
   - etiket: "VIX işlem hacmi"
     deger: "800.000"
-grafik: {"baslik":"VIX opsiyon işlem hacmi karşılaştırması","simge":"banka","birimEtiket":"kat","birim":0.2,"satirlar":[{"etiket":"30 günlük ortalama","metin":"1","deger":1},{"etiket":"Perşembe günü","metin":"3,5","deger":3.5}]}
+grafik: {"baslik":"VIX Opsiyon İşlem Hacmi Karşılaştırması","simge":"banka","birimEtiket":"kat","birim":0.2,"satirlar":[{"etiket":"30 günlük ortalama","metin":"1","deger":1},{"etiket":"Perşembe günü","metin":"3,5","deger":3.5}]}
 why_matters: "Piyasa oynaklığını ölçen VIX endeksindeki bu ani yükseliş, yatırımcıların piyasadaki risk algısının arttığını ve kurumsal düzeyde pozisyon kapatma işlemlerinin hızlandığını gösteriyor."
 key_points:
   - "VIX endeksi 5,7 puan artışla 28 seviyesinin üzerine çıktı"

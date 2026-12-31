@@ -1,5 +1,5 @@
 ---
-title: "Japonya Merkez Bankası tahvil piyasası toplantı tutanaklarını yayımladı"
+title: "Japonya Merkez Bankası Tahvil Piyasası Toplantı Tutanaklarını Yayımladı"
 description: "Japonya Merkez Bankası, 7-8 Aralık 2026 tarihlerinde gerçekleştirilen 25. Tahvil Piyasası Grubu toplantılarının sonuçlarını paylaştı. Görüşmelerde piyasa likiditesi ve tahvil alım programının geleceği ele alındı."
 date: 2026-12-24T07:00:00.000Z
 category: "ekonomi"

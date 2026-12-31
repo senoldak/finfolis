@@ -1,5 +1,5 @@
 ---
-title: "ABD, Rusya'dan yeni Avrupa güvenlik önerisi talep etti"
+title: "ABD, Rusya'dan Yeni Avrupa Güvenlik Önerisi Talep Etti"
 description: "Washington, Ukrayna ile barış görüşmelerinin ivme kazandığı bir dönemde Rusya'dan Avrupa'daki gerilimi azaltacak adımları içeren yeni bir güvenlik önerisi sunmasını istedi. ABD temsilcilerinin Rusya ve Ukrayna liderleriyle görüşmesi planlanıyor."
 date: 2026-11-11T19:32:22.000Z
 category: "ekonomi"

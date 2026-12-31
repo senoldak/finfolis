@@ -1,5 +1,5 @@
 ---
-title: "Macquarie, 2027 yılında küresel petrol arz fazlası bekliyor"
+title: "Macquarie, 2027 Yılında Küresel Petrol Arz Fazlası Bekliyor"
 description: "Macquarie Group, 2027 yılında küresel petrol arzının talebi günlük 3 milyon varil aşacağını öngörüyor. Kurum, artan arzın petrol fiyatlarını aşağı yönlü etkileyeceğini tahmin ediyor."
 date: 2026-12-04T12:30:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Küresel petrol piyasasında arz fazlası beklentisi"
-tablo: {"baslik":"Kurumların 2027 yılı küresel petrol arz fazlası tahminleri","sutunlar":["Kurum","Tahmin (günlük varil)"],"satirlar":[["Macquarie","3 milyon"],["Rystad Energy","5 milyon"],["Goldman Sachs","2 milyon"]]}
+tablo: {"baslik":"Kurumların 2027 Yılı Küresel Petrol Arz Fazlası Tahminleri","sutunlar":["Kurum","Tahmin (günlük varil)"],"satirlar":[["Macquarie","3 milyon"],["Rystad Energy","5 milyon"],["Goldman Sachs","2 milyon"]]}
 why_matters: "Petrol arzındaki bu değişimler, enerji maliyetlerini ve küresel ekonomik dengeleri doğrudan etkilediği için piyasalar tarafından yakından izleniyor."
 key_points:
   - "Macquarie, 2027 yılı için günlük 3 milyon varil arz fazlası öngörüyor."
@@ -30,18 +30,18 @@ coverAlt: "Küresel · Macquarie, 2027 yılında küresel petrol arz fazlası be
 coverSitede: false
 ---
 
-### Arz fazlası beklentisi
+### Arz Fazlası Beklentisi
 
 Macquarie Group, 4 Aralık 2026 tarihinde yayımladığı raporda, 2027 yılına ilişkin küresel petrol piyasası beklentilerini paylaştı. Kurum, küresel petrol arzının talebi günlük 3 milyon varil aşarak önemli bir arz fazlası yaratacağını öngörüyor. Analistler, Orta Doğu'daki çatışmalar ne tam bir savaş ne de tam bir barış hali düzeyinde kalsa dahi, petrol piyasasının normalleşebileceğini ve arz fazlası durumuna geçebileceğini belirtti. Macquarie'ye göre piyasa dengeleri, sağlıklı bir arz fazlasına dönüşe işaret ediyor.
 
-### Fiyat tahminlerinde revizyon
+### Fiyat Tahminlerinde Revizyon
 
 Bu arz fazlası beklentisi, petrol fiyatları üzerinde aşağı yönlü bir baskı oluşturuyor. Macquarie, bu gelişmelere bağlı olarak Brent petrolün gelecek yılki ortalama varil fiyatı tahminini aşağı yönlü revize etti. Kurum, daha önce 82 dolar olarak öngördüğü Brent petrolün ortalama varil fiyatını 78 dolara indirdi. 4 Aralık 2026'da Asya piyasalarında Brent petrol fiyatları, Orta Doğu'daki enerji altyapılarına yönelik saldırı haberlerine rağmen 92 dolar seviyesine geriledi.
 
-### Sektörde genel beklenti
+### Sektörde Genel Beklenti
 
 Macquarie bu öngörüsüyle, piyasada arz fazlası bekleyen diğer kurumların arasına katıldı. Rystad Energy, Orta Doğu ve Amerika'dan gelen artan arzın yanı sıra yüksek fiyatlar nedeniyle azalan talep sonucunda, 2027 yılında arz fazlasının günlük 5 milyon varile kadar çıkabileceğini belirtiyor. Rystad Energy Petrol Piyasaları Başkan Yardımcısı Lin Ye, bu durumun OPEC+ grubunu kolektif arz kesintisine zorlayabileceğini ifade etti.
 
-### Goldman Sachs'ın görüşü
+### Goldman Sachs'ın Görüşü
 
 Goldman Sachs ise arz fazlasının günlük 2 milyon varil civarında olacağını öngörüyor. Yatırım bankası, Orta Doğu'daki gerilimlerin devam etmesi riskini kabul etmekle birlikte, temel senaryosunda Brent petrolün gelecek yıl ortalama 88 dolardan fiyatlanacağını tahmin ediyor. Goldman Sachs, 2027 yılının Aralık ayına gelindiğinde ise fiyatın 78 dolara gerileyeceği beklentisini paylaşıyor. Tüm bu tahminler, Orta Doğu'da yakın vadede büyük bir çatışma tırmanışı yaşanmayacağı varsayımına dayanıyor.

@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arz için 1 trilyon dolarlık değerleme hedefi belirledi"
+title: "Anthropic Halka Arz İçin 1 Trilyon Dolarlık Değerleme Hedefi Belirledi"
 description: "Yapay zeka şirketi Anthropic, ABD'deki halka arzında 1,02 trilyon dolara kadar bir değerleme hedefliyor. Şirket ve bazı yatırımcıları, arz ve özel plasman yoluyla toplamda 90,4 milyar dolara kadar kaynak toplamayı amaçlıyor."
 date: 2026-11-10T12:52:21.000Z
 category: "ekonomi"
@@ -32,11 +32,11 @@ coverSitede: false
 
 Yapay zeka alanında faaliyet gösteren Anthropic, ABD'de gerçekleştireceği halka arz için 1,02 trilyon dolara kadar bir değerleme hedefi belirlediğini duyurdu. Şirketin sunduğu dosyalara göre, Anthropic ve bazı yatırımcıları, hisse başına 70 ila 78 dolar aralığındaki fiyat bandında 825 milyon hisse satarak 64,4 milyar dolara kadar gelir elde etmeyi amaçlıyor. Bu adım, Wall Street'in yapay zeka alanındaki yatırımlara yönelik coşkusunun azaldığı bir dönemde atıldı.
 
-### Beklentiler ve piyasa koşulları
+### Beklentiler ve Piyasa Koşulları
 Daha önce piyasada konuşulan 1,5 trilyon dolarlık değerleme, potansiyel yatırımcılar tarafından yüksek bulunmuştu. Yılın başındaki beklentiler, halka arzın ekim ayında gerçekleşeceği ve 2 trilyon dolara varan bir değerleme aranacağı yönündeydi. Ancak yılın ikinci yarısında, yapay zeka teknolojilerine yönelik harcamaların ve borç maliyetlerinin yüksek faiz ortamında nasıl karşılanacağı konusunda yatırımcıların temkinli yaklaştığı gözlemleniyor. Ayrıca, ABD'deki siyasi gelişmelerin ardından veri merkezi inşaatları gibi altyapı projelerine yönelik düzenleyici denetimlerin artabileceği endişeleri de piyasada hissediliyor.
 
-### Finansal büyüme ve altyapı yatırımları
+### Finansal Büyüme ve Altyapı Yatırımları
 Anthropic'in sunduğu dosyalara göre, şirketin üçüncü çeyrekteki net zararı daralırken, gelirleri bir önceki çeyreğe göre yüzde 47 artarak 16,96 milyar dolara ulaştı. Şirketin büyüme hızı, bir önceki çeyrekte kaydedilen yüzde 144'lük artışa kıyasla yavaşlama gösterdi. Şirket, bu büyümeyi Claude modellerinin sağlık, finans ve hukuk gibi sektörlerde hızla benimsenmesine bağlıyor. Bununla birlikte, şirketin Amazon ve Google gibi ortaklarla yaklaşık 900 milyar dolarlık bilgi işlem taahhüdü bulunuyor; bu durum, hızlı büyümenin büyük ölçüde gelecekteki bilgi işlem kapasitesinin güvence altına alınmasına bağlı olduğunu gösteriyor.
 
-### Halka arzın yapısı
+### Halka Arzın Yapısı
 Şirket, halka arzın yanı sıra Alphabet'e bağlı Google, Nvidia ve Advanced Micro Devices gibi köşe taşı yatırımcılarla yapılacak özel plasman anlaşmasıyla 26 milyar dolar daha toplayacak. Böylece, diğer yatırımcıların katkılarıyla birlikte halka arzın toplamda 90,4 milyar dolara kadar kaynak sağlaması bekleniyor. Hisselerin, halka arz süreci tamamlandıktan sonra Nasdaq borsasında "ANT" koduyla işlem görmesi planlanıyor. Şirket, rekabetin yoğun olduğu sektörde daha önce 965 milyar dolarlık değerlemeyle özel bir finansman turu gerçekleştirmişti.

@@ -1,5 +1,5 @@
 ---
-title: "SK Hynix ABD'de yeni bir DRAM fabrikası kurmayı planlıyor"
+title: "SK Hynix ABD'de Yeni Bir DRAM Fabrikası Kurmayı Planlıyor"
 description: "Güney Koreli çip üreticisi SK Hynix, Amerika Birleşik Devletleri'nde DRAM üretimi için inşaata başlamayı hedefliyor. Şirket, mevcut paketleme tesisinin ötesine geçerek çip üretimini de ABD topraklarına taşımayı amaçlıyor."
 date: 2026-11-30T08:24:31.000Z
 category: "borsa"

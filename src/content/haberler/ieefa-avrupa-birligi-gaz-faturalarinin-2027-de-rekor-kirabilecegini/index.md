@@ -1,5 +1,5 @@
 ---
-title: "IEEFA Avrupa Birliği'nde gaz faturalarının 2027'de rekor kırabileceğini açıkladı"
+title: "IEEFA Avrupa Birliği'nde Gaz Faturalarının 2027'de Rekor Kırabileceğini Açıkladı"
 description: "Enerji Ekonomisi ve Finansal Analiz Enstitüsü (IEEFA), AB genelinde hanelerin yıllık gaz faturasının 2027 yılında 1.324 avro ile rekor seviyeye ulaşabileceğini belirtti. Sabit fiyatlı sözleşmeler ve tarife güncellemeleri nedeniyle toptan fiyat artışları faturalara henüz yansımadı."
 date: 2026-12-17T14:30:00.000Z
 category: "piyasalar"

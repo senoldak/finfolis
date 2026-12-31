@@ -1,5 +1,5 @@
 ---
-title: "National Stock Exchange dünyanın en büyük üçüncü borsa işletmecisi oldu"
+title: "National Stock Exchange Dünyanın En Büyük Üçüncü Borsa İşletmecisi Oldu"
 description: "National Stock Exchange, Londra Borsası ve Almanya'nın Deutsche Boerse borsasını geride bırakarak 64,1 milyar dolarlık piyasa değeriyle dünyanın en büyük üçüncü borsa işletmecisi konumuna geldi. Piyasa uzmanları, borsanın uzun vadeli yatırım potansiyelinin güçlü rekabet konumuna ve Hindistan'ın büyüyen finans piyasalarına dayandığını belirtti."
 date: 2026-11-28T11:06:28.000Z
 category: "piyasalar"

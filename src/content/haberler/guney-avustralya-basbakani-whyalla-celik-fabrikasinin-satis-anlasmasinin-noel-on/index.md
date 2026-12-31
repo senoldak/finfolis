@@ -1,5 +1,5 @@
 ---
-title: "Güney Avustralya Başbakanı Whyalla çelik fabrikasının satış anlaşmasının Noel öncesinde yapılabileceğini açıkladı"
+title: "Güney Avustralya Başbakanı Whyalla Çelik Fabrikasının Satış Anlaşmasının Noel Öncesinde Yapılabileceğini Açıkladı"
 description: "Güney Avustralya Başbakanı Peter Malinauskas, Başbakan Anthony Albanese ile yaptığı görüşmenin ardından çelik fabrikasının satışına ilişkin açıklamanın Noel'den önce gelebileceğini belirtti. Fabrika için bugüne kadar vergi mükelleflerinden 1 milyar dolardan fazla kaynak aktarıldı."
 date: 2026-12-05T05:01:07.000Z
 category: "ekonomi"

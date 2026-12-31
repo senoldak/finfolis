@@ -1,5 +1,5 @@
 ---
-title: "İran, petrol gelirlerinin azalması beklentisiyle bütçe hazırlıyor"
+title: "İran, Petrol Gelirlerinin Azalması Beklentisiyle Bütçe Hazırlıyor"
 description: "İran hükümeti, petrol ihracatından elde edilen gelirlerin durabileceği senaryosuna göre gelecek yılın bütçesini hazırlıyor. Ülke, yaptırımlar ve üretim düşüşü nedeniyle ekonomik sıkıntılarla karşı karşıya."
 date: 2026-11-13T23:00:00.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "22 Kasım 2026"
   olay: "Hükümetin bütçe tasarısını parlamentoya sunması bekleniyor"
-tablo: {"baslik":"İran petrol üretimindeki değişim","sutunlar":["Dönem","Üretim (milyon varil)"],"satirlar":[["Şubat 2026","3,59"],["Ekim 2026","2,00"]]}
+tablo: {"baslik":"İran Petrol Üretimindeki Değişim","sutunlar":["Dönem","Üretim (milyon varil)"],"satirlar":[["Şubat 2026","3,59"],["Ekim 2026","2,00"]]}
 why_matters: "İran'ın petrol gelirlerinin azalması, ülkenin kamu maliyesini ve sosyal harcamalarını etkileyerek ekonomik baskı oluşturuyor."
 key_points:
   - "İran'ın günlük petrol üretimi şubat ayındaki 3,59 milyon varil seviyesinden 2 milyon varilin altına geriledi."

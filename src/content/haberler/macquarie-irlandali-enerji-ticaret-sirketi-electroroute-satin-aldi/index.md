@@ -1,5 +1,5 @@
 ---
-title: "Macquarie, İrlandalı enerji ticaret şirketi ElectroRoute'u satın aldı"
+title: "Macquarie, İrlandalı Enerji Ticaret Şirketi ElectroRoute'u Satın Aldı"
 description: "Avustralyalı finans kuruluşu Macquarie, yenilenebilir enerji odaklı ElectroRoute'u Mitsubishi Corporation'dan devraldı. Şirket, bu satın almayla birlikte geçen yıl bünyesine kattığı Erova Energy ile operasyonlarını birleştirmeyi hedefliyor."
 date: 2026-12-23T13:29:40.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "20 yıl"
   - etiket: "Dublin ofisi çalışan sayısı"
     deger: "70'ten fazla"
-tablo: {"baslik":"ElectroRoute birimlerinin finansal sonuçları (son iki yıl)","sutunlar":["Birim","Tutar (milyon avro)"],"satirlar":[["ElectroRoute Energy Trading (Net Zarar)","50"],["Diğer üç birim (Toplam Kâr)","9,6"]]}
-grafik: {"baslik":"Yenilenebilir enerji kapasitesi ve İrlanda elektrik talebi","simge":"sepet","birimEtiket":"gigavat","birim":0.5,"satirlar":[{"etiket":"Birleşik Portföy Kapasitesi","metin":"7","deger":7},{"etiket":"İrlanda En Yüksek Elektrik Talebi","metin":"6","deger":6}]}
+tablo: {"baslik":"ElectroRoute Birimlerinin Finansal Sonuçları (Son İki Yıl)","sutunlar":["Birim","Tutar (milyon avro)"],"satirlar":[["ElectroRoute Energy Trading (Net Zarar)","50"],["Diğer üç birim (Toplam Kâr)","9,6"]]}
+grafik: {"baslik":"Yenilenebilir Enerji Kapasitesi ve İrlanda Elektrik Talebi","simge":"sepet","birimEtiket":"gigavat","birim":0.5,"satirlar":[{"etiket":"Birleşik Portföy Kapasitesi","metin":"7","deger":7},{"etiket":"İrlanda En Yüksek Elektrik Talebi","metin":"6","deger":6}]}
 why_matters: "Bu satın alma, Macquarie'nin İrlanda ve İngiltere enerji piyasalarındaki varlığını güçlendirerek yenilenebilir enerji varlıklarının yönetiminde büyük bir ölçek oluşturmasını sağlıyor."
 key_points:
   - "Macquarie, ElectroRoute'u Mitsubishi Corporation'dan satın aldı."

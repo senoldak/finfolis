@@ -1,5 +1,5 @@
 ---
-title: "Türkiye yıllık enflasyonu yüzde 30,08 oldu"
+title: "Türkiye Yıllık Enflasyonu Yüzde 30,08 Oldu"
 description: "Türkiye'de kasım ayında yıllık tüketici enflasyonu yüzde 30,08 olarak açıklandı. Aylık fiyat artışı ise yüzde 1,11 seviyesine geriledi."
 date: 2026-12-03T09:57:48.000Z
 category: "ekonomi"

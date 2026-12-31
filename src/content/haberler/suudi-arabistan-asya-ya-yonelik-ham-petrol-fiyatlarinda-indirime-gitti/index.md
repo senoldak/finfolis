@@ -1,5 +1,5 @@
 ---
-title: "Suudi Arabistan Asya'ya yönelik ham petrol fiyatlarında indirime gitti"
+title: "Suudi Arabistan Asya'ya Yönelik Ham Petrol Fiyatlarında İndirime Gitti"
 description: "Suudi Arabistan, en büyük pazarı olan Asya'ya sattığı tüm ham petrol türlerinde fiyatları üst üste üçüncü ay düşürdü. Ocak 2027 dönemi için yapılan indirim, bölgedeki rekabeti korumak amacıyla yapıldı."
 date: 2026-12-05T09:03:32.000Z
 category: "piyasalar"

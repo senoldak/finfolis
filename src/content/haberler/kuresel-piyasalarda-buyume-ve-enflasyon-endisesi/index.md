@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda büyüme ve enflasyon endişesi"
+title: "Küresel Piyasalarda Büyüme ve Enflasyon Endişesi"
 description: "Büyüme görünümüne dair belirsizlikler ve enflasyonun yüksek seyredeceği beklentileri küresel piyasaları etkiliyor. Teknoloji hisselerindeki düşüş ve enerji maliyetleri yatırımcıların gündeminde yer alıyor."
 date: 2026-11-06T05:23:43.000Z
 category: "ekonomi"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "yüzde 15"
   - etiket: "Enflasyon beklentisi"
     deger: "yüzde 4,7"
-tablo: {"baslik":"Enflasyon beklentileri (yüzde)","sutunlar":["Dönem","ABD (1 yıllık)"],"satirlar":[["Şubat","3,4"],["Eylül","4,6"],["Ekim","4,7"]]}
+tablo: {"baslik":"Enflasyon Beklentileri (Yüzde)","sutunlar":["Dönem","ABD (1 yıllık)"],"satirlar":[["Şubat","3,4"],["Eylül","4,6"],["Ekim","4,7"]]}
 why_matters: "Yüksek enflasyon beklentileri ve artan borçlanma maliyetleri, ekonomik büyüme üzerinde baskı oluşturma riski taşıdığı için piyasalarda yakından takip ediliyor."
 key_points:
   - "Petrol fiyatları bu hafta yüzde 15 geriledi."

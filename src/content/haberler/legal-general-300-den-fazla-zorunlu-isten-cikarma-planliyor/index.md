@@ -1,5 +1,5 @@
 ---
-title: "Legal & General 300'den fazla zorunlu işten çıkarma planlıyor"
+title: "Legal & General 300'den Fazla Zorunlu İşten Çıkarma Planlıyor"
 description: "Sigorta ve emeklilik şirketi Legal & General, iş süreçlerini sadeleştirme çalışmaları kapsamında 300'den fazla çalışanı zorunlu işten çıkaracağını duyurdu. Karar, şirketin eylül ayında açıkladığı toplam 1.000 kişilik kesinti hedefinin bir parçası olarak 10 Aralık 2026'da çalışanlara bildirildi."
 date: 2026-12-09T11:17:27.000Z
 category: "piyasalar"

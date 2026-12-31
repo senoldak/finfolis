@@ -1,5 +1,5 @@
 ---
-title: "Donald Trump arındırılmış bakır ithalatına yüzde 15 vergi getirdi"
+title: "Donald Trump Arındırılmış Bakır İthalatına Yüzde 15 Vergi Getirdi"
 description: "ABD Başkanı Donald Trump'ın açıkladığı yeni ithalat vergisi kararı sonrası bakır fiyatları yükseldi. Kararın 1 Ocak 2027 tarihinde yürürlüğe girmesi öngörülüyor."
 date: 2026-12-31T05:31:38.000Z
 category: "piyasalar"

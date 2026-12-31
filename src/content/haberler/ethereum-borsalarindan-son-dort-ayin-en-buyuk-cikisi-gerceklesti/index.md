@@ -1,5 +1,5 @@
 ---
-title: "Ethereum borsalarından son dört ayın en büyük çıkışı gerçekleşti"
+title: "Ethereum Borsalarından Son Dört Ayın En Büyük Çıkışı Gerçekleşti"
 description: "Merkezi borsalardan bir günde 169.770 ETH çıkarken, ekim ayındaki ETF kayıpları 1 milyar doları aştı."
 date: 2026-10-24T13:30:53.000Z
 category: "kripto"

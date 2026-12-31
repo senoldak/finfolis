@@ -1,5 +1,5 @@
 ---
-title: "EDX, kurumsal kripto işlemleri için SoFiUSD stablecoin'ini listeliyor"
+title: "EDX, Kurumsal Kripto İşlemleri İçin SoFiUSD Stablecoin'ini Listeliyor"
 description: "EDX Markets, kurumsal yatırımcıların SoFi Bank mevduatlarını kripto işlemlerinde kullanabilmesi için SoFiUSD'yi platformuna ekleyeceğini duyurdu. 18 Aralık 2026 tarihinde açıklanan iş birliği kapsamında, stablecoin varlıkları günlük takas işlemlerinde kullanılabilecek."
 date: 2026-12-22T04:40:09.000Z
 category: "kripto"
@@ -20,14 +20,14 @@ coverAlt: "Küresel · EDX, kurumsal kripto işlemleri için SoFiUSD stablecoin'
 coverSitede: false
 ---
 
-### Kurumsal işlemlerde yeni dönem
+### Kurumsal İşlemlerde Yeni Dönem
 
 EDX Markets, kurumsal kripto firmalarının SoFi Bank bünyesindeki faiz getiren mevduatlarını, borsada kullanabilecekleri bir stablecoin'e dönüştürmelerine olanak tanıyan yeni bir sistem üzerinde çalışıyor. 18 Aralık 2026 tarihinde duyurulan ortaklık kapsamında EDX, SoFiUSD adlı stablecoin'i alım satım, transfer, teminat ve günlük takas işlemleri için listelemeyi planlıyor. Borsa, aynı zamanda SoFi Earn adlı mevduat ürününün kurumsal lansmanında da yer alacağını açıkladı.
 
-### Mevduattan Stablecoin'e dönüşüm
+### Mevduattan Stablecoin'e Dönüşüm
 
 SoFi, tüketicilere yönelik SoFi Earn ürününü Ekim ayında kullanıma sunmuştu. Bu sistemde SOFIE adlı token'lar SoFi Bank'taki mevduatları temsil ediyor ve kullanıcılar bu mevduatlar üzerinden değişken faiz oranı kazanıyor. Kullanıcılar, SOFIE token'larını bire bir oranında SoFiUSD'ye dönüştürebiliyor. Ancak SoFiUSD'ye dönüşüm gerçekleştiği anda, mevduat faizi kazanımı sona eriyor. Bu düzenleme kurumsal yatırımcıların faiz getiren mevduatlarını kripto varlık işlemlerinde kullanabilmelerine imkân tanıyor.
 
-### Risk ve güvence farklılıkları
+### Risk ve Güvence Farklılıkları
 
 SoFi'nin perakende banka mevduatları federal sigorta kapsamında yer alırken, işlemlerde kullanılan stablecoin'in böyle bir koruması bulunmuyor. EDX, söz konusu stablecoin'in günlük takas yükümlülüklerini karşılamak için ABD doları ve diğer dolar bazlı stablecoin'lerin yanında bir seçenek olarak kullanılacağını belirtti. Borsa kurumsal firmaların bu dönüşümü nasıl veya ne zaman yapabileceğine dair tarih vermedi. EDX, SoFi Big Business Banking müşterisi olmayı planladığını, bu sayede SoFi Exchange Network üzerinden nakit ve dijital varlıkların günün her saati takas edileceğini belirtti.

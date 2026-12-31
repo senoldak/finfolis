@@ -1,5 +1,5 @@
 ---
-title: "Kripto para fonlarında çıkışlar yaşandı"
+title: "Kripto Para Fonlarında Çıkışlar Yaşandı"
 description: "Amerika Birleşik Devletleri'ndeki spot Bitcoin borsa yatırım fonlarından 30 Ekim 2026 tarihinde 643 milyon dolar net çıkış oldu. Spot Ethereum fonlarında ise aynı gün 156 milyon dolar kayıp yaşandı."
 date: 2026-10-31T05:46:28.000Z
 category: "kripto"

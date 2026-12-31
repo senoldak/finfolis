@@ -1,5 +1,5 @@
 ---
-title: "Nike koşu pazarındaki konumunu güçlendirmek için çalışıyor"
+title: "Nike Koşu Pazarındaki Konumunu Güçlendirmek İçin Çalışıyor"
 description: "Yıllarca yapılan hataların ardından Nike, koşu topluluğuyla ilişkilerini onarmak ve pazar payını artırmak için yeni adımlar atıyor. Şirket son dönemde koşu iş kolunda dokuz çeyrektir büyüme kaydettiğini bildirdi."
 date: 2026-11-28T13:00:00.000Z
 category: "ekonomi"

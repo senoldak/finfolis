@@ -1,5 +1,5 @@
 ---
-title: "Pegasus (PGSUS) %6,4 yükseldi, son bir yılın en sert günlük yükselişi"
+title: "Pegasus (PGSUS) %6,4 Yükseldi, Son Bir Yılın En Sert Günlük Yükselişi"
 description: "Pegasus (PGSUS), 11 Aralık 2026 günü bir önceki kapanışa göre yüzde 6,4 yükselerek 158,90 TL seviyesinden kapandı."
 date: 2026-12-10T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka ekosistemi için 2030 yılına kadar yıllık 2,6 trilyon dolar harcama öngörülüyor"
+title: "Yapay Zeka Ekosistemi İçin 2030 Yılına Kadar Yıllık 2,6 Trilyon Dolar Harcama Öngörülüyor"
 description: "BCG Enstitüsü'nün analizine göre, yapay zeka altyapısının desteklenmesi için 2030 yılına kadar yıllık 2,6 trilyon dolarlık bir harcama gerekiyor. Bu maliyetin büyük kısmını şirketlerin üstlenmesi bekleniyor."
 date: 2026-11-03T13:35:44.000Z
 category: "ekonomi"

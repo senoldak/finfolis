@@ -1,5 +1,5 @@
 ---
-title: "Suudi Arabistan Hürmüz Boğazı'na bağımlılığı azaltmak için harekete geçti"
+title: "Suudi Arabistan Hürmüz Boğazı'na Bağımlılığı Azaltmak İçin Harekete Geçti"
 description: "Suudi Arabistan, İran destekli saldırılar ve güvenlik endişeleri nedeniyle bölgesel enerji iş birliğini artırıyor. Ülke, Hürmüz Boğazı'na olan bağımlılığı azaltmak için yeni ihracat rotaları ve altyapı projeleri geliştiriyor."
 date: 2026-12-15T20:00:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 5"
   - etiket: "Anlaşma tarihi"
     deger: "11 Ekim 2026"
-tablo: {"baslik":"Bazı ham petrol ve enerji fiyatları","sutunlar":["Ürün","Fiyat (Dolar)"],"satirlar":[["WTI Crude","75,87"],["Brent Crude","83,02"],["Murban Crude","81,65"],["Doğal Gaz","3,859"]]}
+tablo: {"baslik":"Bazı Ham Petrol ve Enerji Fiyatları","sutunlar":["Ürün","Fiyat (Dolar)"],"satirlar":[["WTI Crude","75,87"],["Brent Crude","83,02"],["Murban Crude","81,65"],["Doğal Gaz","3,859"]]}
 why_matters: "Hürmüz Boğazı, küresel enerji sevkiyatı için kritik bir geçiş noktasıdır; bu rotanın devre dışı kalması veya alternatiflerin oluşturulması, küresel enerji arz güvenliği üzerinde doğrudan etkiye sahiptir."
 cover: kapak.png
 coverAlt: "Savunma ithalatı ABD payı %80"

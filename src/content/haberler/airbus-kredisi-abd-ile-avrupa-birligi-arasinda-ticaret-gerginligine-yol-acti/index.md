@@ -1,5 +1,5 @@
 ---
-title: "Airbus kredisi ABD ile Avrupa Birliği arasında ticaret gerginliğine yol açtı"
+title: "Airbus Kredisi ABD ile Avrupa Birliği Arasında Ticaret Gerginliğine Yol Açtı"
 description: "Avrupa Yatırım Bankası'nın Airbus için onayladığı 3 milyar euro tutarındaki kredi paketi, ABD ve Avrupa Birliği arasında yeni bir ticaret anlaşmazlığı endişesi yarattı. ABD, bu finansmanın uçak sübvansiyonu ateşkesine aykırı olabileceğini belirtiyor."
 date: 2026-11-17T11:00:00.000Z
 category: "ekonomi"

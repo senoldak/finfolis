@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "İstanbul'un konut satışlarındaki payı %21,6'dan %17,6'ya indi"
 coverSitede: false
 uretim: yazi-isleri
-title: "İstanbul'un konut satışlarındaki payı %21,6'dan %17,6'ya indi"
+title: "İstanbul'un Konut Satışlarındaki Payı %21,6'dan %17,6'ya İndi"
 description: "Ülke genelinde yıllık konut satışı %43,5 artarken artışın büyük bölümü İstanbul ve Ankara dışındaki illerde gerçekleşti; nüfusa oranlanınca iller arasındaki fark daraldı."
 category: ekonomi
 why_matters: "Konut satış rakamları çoğu zaman tek bir ülke toplamı olarak konuşulur; il dağılımı, satış hareketinin hangi şehirlerde yoğunlaştığını ve büyük şehirlerin bu toplamdaki ağırlığının nasıl değiştiğini gösterir."
@@ -25,7 +25,7 @@ Bu tablo konut satışı denince akla gelen iki büyük şehrin, ülke toplamın
 ![Rakam kutusu: İstanbul'un konut satışlarındaki payı on iki yılda küçüldü: Son yıl: İstanbul: %17,6; Karşılaştırma: 2013 yılında %21,6, 2025 yılında %17,6.](./graf-1.svg)
 *İstanbul'daki yıllık konut satışının Türkiye toplamına oranı, yüzde. Kaynak: TÜİK.*
 
-## Büyük iki şehrin ağırlığı nereye gitti
+## Büyük İki Şehrin Ağırlığı Nereye Gitti
 
 İlk ipucu iki şehrin birlikte payında. İstanbul ve Ankara 2013 yılında ülkedeki konut satışlarının %33,6'sını oluşturuyordu. 2025'te bu oran %26,4'tü. Yani 2013 yılında satılan her üç konuttan biri bu iki şehirdeydi; 2025'te bu ağırlık dörtte bire yaklaştı.
 
@@ -38,7 +38,7 @@ Hesabı bir adım öteye taşıdığımızda fark daha net görünüyor. 2013–
 
 En büyük dört ili, yani İstanbul, Ankara, İzmir ve Antalya'yı dışarıda bıraktığımızda kalan illerin payı %55,2'den %63,0'a çıktı. İzmir'in payı %6,3'ten %5,7'ye indi; satış %30,5 arttı ama yine ülke ortalamasının gerisinde kaldı. Antalya ise payını korudu: 2013'te de 2025'te de ülke toplamının %5,0'ı bu ildeydi, çünkü ildeki %43,8'lik artış ülke geneliyle neredeyse aynıydı.
 
-## Satışı en çok olan on ilde hız farkı
+## Satışı En Çok Olan On İlde Hız Farkı
 
 2025'te en çok konut satılan on ile tek tek baktığımızda, büyüklükle artış hızı arasında ters yönlü bir eğilim göze çarpıyor. Listenin başındaki İstanbul ve Ankara en yavaş artan iki il. Listenin alt yarısındaki beş ilin dördü ise ülke ortalamasının üzerinde büyümüş; yalnız Kocaeli ortalamanın biraz altında kaldı.
 
@@ -49,7 +49,7 @@ Gaziantep'te yıllık satış %109,1 arttı; ilde satış 2013–2025 arasında 
 
 Sıralama, artışın büyük şehirlerin çevresindeki ya da Anadolu'nun büyük merkezlerindeki illere yayıldığını düşündürüyor. Yine de bu bir yorum değil, bir gözlem: veri satışın nerede kaydedildiğini söylüyor, satışın nedenini söylemiyor.
 
-## Küçük tabanlı illerdeki hızlı artış
+## Küçük Tabanlı İllerdeki Hızlı Artış
 
 Yazının başındaki Muş satırı tek örnek değil. Doğu ve Güneydoğu Anadolu'daki birçok ilde artış oranları yüzlerle ifade ediliyor. Kars'ta yıllık satış %357,6 arttı ve 2025 yılında 5.821'e ulaştı. Van'da artış %311,7; ilde 2025 yılında 13.425 konut satıldı. Hakkari'de %299,0, Batman'da %284,7, Mardin'de %276,5 artış hesapladık. Mardin'de 2025 yılında 14.727, Batman'da 11.599 konut satıldı.
 
@@ -60,7 +60,7 @@ Oranlar etkileyici görünse de bir yüzde ancak tabanıyla birlikte anlam taş�
 
 Peki küçük tabanlı illerin büyümesi, büyük şehirlerin pay kaybını açıklıyor mu? Kısmen. Mutlak artışa baktığımızda ağırlık başka yerde. Muş'ta yıllık satış 2013–2025 arasında 3.689 konut, Van'da 10.164, Mardin'de 10.815 arttı. Aynı dönemde Mersin'de artış 25.718, Gaziantep'te 23.922, Konya'da 17.475 konut oldu. Yüzdeyle en hızlı büyüyen küçük iller manşeti oluşturuyor; ama ülke toplamındaki kaymanın daha büyük kısmını orta büyüklükteki merkezler taşıyor.
 
-## Satışı nüfusa oranlayınca
+## Satışı Nüfusa Oranlayınca
 
 Ham satış sayısı büyük şehirleri doğal olarak öne çıkarır; çok insanın yaşadığı yerde çok konut el değiştirir. Daha adil bir karşılaştırma için TÜİK'in Adrese Dayalı Nüfus Kayıt Sistemi (ADNKS) il nüfuslarını kullandık ve her ilde bir konut satışına kaç kişi düştüğünü hesapladık. Sayı küçüldükçe nüfusa göre satış yoğunluğu artıyor.
 
@@ -75,7 +75,7 @@ Asıl değişim küçük tabanlı illerde. Muş'ta 2013 yılında her konut sat�
 
 Ölçeğin öbür ucunda Yalova var. İlde 2013 yılında her konut satışına 21,3 kişi düşüyordu, 2025'te 18,6. Bu ölçüye göre İstanbul'da bir satışa düşen kişi sayısı, Yalova'dakinin 2,7 katı. Bu bir değerlendirme değil, iki oranın karşılaştırması; satışın sebebi ya da niteliği hakkında bir şey söylemiyor.
 
-## Karşı okuma: iller yakınlaştı mı, yoksa yıl mı farklı
+## Karşı Okuma: İller Yakınlaştı mı, Yoksa Yıl mı Farklı
 
 Buraya kadar anlatılan, iller arasında bir yakınsama hikâyesi gibi okunabilir: büyük şehirlerin payı düştü, küçük illerin kişi başına satışı arttı. Bu okumayı sınamanın iki yolu var.
 
@@ -88,7 +88,7 @@ Birincisi, karşılaştırdığımız iki yılın kendisi. 2013–2025 arasında
 
 Bir başka karşı okuma, payın düşmesini bir zayıflık işareti saymak olurdu. Veri bunu desteklemiyor: İstanbul'da yıllık satış sayısı 2013–2025 arasında arttı. Pay, bir ilin kendi geçmişine göre değil, ötekilere göre ne kadar hızlı büyüdüğünü ölçer.
 
-## Satış istatistiğinin sınırları
+## Satış İstatistiğinin Sınırları
 
 Bu rakamların neyi saydığını bilmek, ne söylediğini anlamak kadar önemli. TÜİK'in metaverisine göre istatistik, Tapu ve Kadastro Genel Müdürlüğü kayıtlarından derleniyor. Kurumun ifadesiyle, “Tapu kayıtlarına satış olarak yansıyan konut ve iş yeri satışları dikkate alınmaktadır.” Kat irtifakı ya da kat mülkiyeti almamış birimler ve tapuda konut olarak görünmeyen taşınmazlar kapsam dışında kalıyor.
 
@@ -98,7 +98,7 @@ Nüfusa oranlarken de bir sınır var. ADNKS nüfusu yıl sonundaki kayıtlı n�
 
 Ülke genelinde ilk el satışların toplam içindeki payı 2013 yılında %47,6 iken 2025 yılında %32,4'e indi. İstanbul'da düşüş daha belirgin: pay %47,9'dan %26,4'e geriledi. Muş'ta ise yön ters; ilk el payı %20,8'den %44,0'a çıktı. Bu da iki ilin artış rakamlarının aynı türden bir hareketi ölçmediğini gösteriyor. İstanbul'daki satışın giderek daha büyük kısmı mevcut konutların el değiştirmesinden oluşurken, Muş'taki artışta ilk kez satılan konutların ağırlığı arttı. Toplam satış sayısı bu farkı tek başına göstermez; il karşılaştırmasını okurken bu ayrımı akılda tutmak gerekiyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Her il için yıllık konut satış sayısını, TÜİK'in aylık il serilerinin Türkiye Cumhuriyet Merkez Bankası (TCMB) Elektronik Veri Dağıtım Sistemi'ndeki (EVDS) karşılığından aldık. EVDS'nin on iki aylık hareketli toplam formülünün aralık değeri o yılın toplamını veriyor; ülke toplamı için bu değeri aylık verilerin toplamıyla ayrıca karşılaştırdık. Bir ilin payını, il satışını ülke toplamına bölerek hesapladık. Bir satışa düşen kişi sayısı, ilin ADNKS nüfusunun o yılki satış sayısına bölümüdür. Değişim oranları 2013–2025 dönemindeki iki uç yılın toplamları arasındadır. İlk el payı için TÜİK'in ilk el satış serisini aynı yöntemle yıllığa çevirip toplam satışa böldük. Bunun dışında hiçbir alt kırılım kullanmadık.
 

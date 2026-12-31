@@ -1,5 +1,5 @@
 ---
-title: "Palm yağı piyasası 2027 yılına arz fazlası ve üretim beklentileriyle giriyor"
+title: "Palm Yağı Piyasası 2027 Yılına Arz Fazlası ve Üretim Beklentileriyle Giriyor"
 description: "Malezya'da palm yağı stokları Ekim 2026 sonunda 3,621 milyon metrik tonla rekor seviyeye ulaştı. Sektör kuruluşları, 2027 yılında küresel üretimde düşüş öngörüyor."
 date: 2026-12-13T22:00:26.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Endonezya'da palm ürünleri ihracatında merkezileştirilmiş sistemin ve yeni ihracat hizmet ücretinin yürürlüğe girmesi."
-grafik: {"baslik":"Toplam Palm Yağı üretim tahmini (milyon metrik ton)","simge":"sepet","birimEtiket":"milyon metrik ton","birim":5,"satirlar":[{"etiket":"2026","metin":"73,4","deger":73.4},{"etiket":"2027","metin":"71,4","deger":71.4}]}
+grafik: {"baslik":"Toplam Palm Yağı Üretim Tahmini (Milyon Metrik Ton)","simge":"sepet","birimEtiket":"milyon metrik ton","birim":5,"satirlar":[{"etiket":"2026","metin":"73,4","deger":73.4},{"etiket":"2027","metin":"71,4","deger":71.4}]}
 why_matters: "Palm yağı, küresel bitkisel yağ ticaretinde önemli bir yere sahip olup, üretimdeki olası değişimler ve politika düzenlemeleri gıda ve enerji piyasalarını etkileme potansiyeli taşıyor."
 key_points:
   - "Malezya'da palm yağı stokları Ekim 2026 sonunda 3,621 milyon metrik tonla rekor seviyeye ulaştı."

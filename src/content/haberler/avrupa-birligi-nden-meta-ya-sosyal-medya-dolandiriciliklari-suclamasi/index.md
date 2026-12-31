@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği'nden Meta'ya sosyal medya dolandırıcılıkları suçlaması"
+title: "Avrupa Birliği'nden Meta'ya Sosyal Medya Dolandırıcılıkları Suçlaması"
 description: "Avrupa Komisyonu, Meta'nın Facebook ve Instagram'daki dolandırıcılık reklamlarıyla yeterince mücadele etmediğini açıkladı. Şirketin, Dijital Hizmetler Yasası'nı ihlal ettiği belirtiliyor."
 date: 2026-12-03T11:26:41.000Z
 category: "ekonomi"

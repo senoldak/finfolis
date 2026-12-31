@@ -1,5 +1,5 @@
 ---
-title: "İtalya'da siber saldırı vakalarında artış"
+title: "İtalya'da Siber Saldırı Vakalarında Artış"
 description: "İtalya hükümeti, 2026 yılının son çeyreğinde siber saldırıların bir önceki yılın aynı dönemine göre 10 katın üzerinde arttığını açıkladı. Bankacılık, enerji ve telekomünikasyon sektörleri saldırıların başlıca hedefleri arasında yer aldı."
 date: 2026-12-30T15:37:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "42.000"
   - etiket: "Veri ihlali bildirimi"
     deger: "2.500+"
-tablo: {"baslik":"İtalya'da siber saldırıların dönem karşılaştırması","sutunlar":["Dönem","Saldırı Sayısı"],"satirlar":[["1 Ekim - 28 Aralık 2025","137"],["1 Ekim - 28 Aralık 2026","1.422"],["23 - 28 Aralık 2025","6"],["23 - 28 Aralık 2026","101"]]}
+tablo: {"baslik":"İtalya'da Siber Saldırıların Dönem Karşılaştırması","sutunlar":["Dönem","Saldırı Sayısı"],"satirlar":[["1 Ekim - 28 Aralık 2025","137"],["1 Ekim - 28 Aralık 2026","1.422"],["23 - 28 Aralık 2025","6"],["23 - 28 Aralık 2026","101"]]}
 why_matters: "Siber saldırıların bankacılık ve enerji gibi kritik altyapıları hedef alması, finansal sistemin güvenliği ve günlük operasyonların sürekliliği açısından takip ediliyor."
 key_points:
   - "1 Ekim - 28 Aralık 2026 döneminde 1.422 siber saldırı kaydedildi."

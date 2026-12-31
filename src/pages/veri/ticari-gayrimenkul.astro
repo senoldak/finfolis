@@ -62,7 +62,7 @@ const tablo = son
     ]
   : [];
 
-const baslik = 'Ticari gayrimenkul fiyatları';
+const baslik = 'Ticari Gayrimenkul Fiyatları';
 const description = son
   ? `${ceyrekAdi(son)} itibarıyla ticari gayrimenkul fiyatları bir yıl öncesine göre ${yd(son.tgYillik)}: dükkân ${yd(son.dukkanYillik)}, ofis ${yd(son.ofisYillik)}. İstanbul, Ankara, İzmir; yeni ve yeni olmayan konut fiyatları. TCMB verisi.`
   : 'Ticari gayrimenkul, dükkân ve ofis fiyat endeksleri; yeni ve yeni olmayan konut fiyat endeksleri, TCMB verisi.';
@@ -101,7 +101,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Ticari gayrimenkul fiyatları: ${son ? ceyrekAdi(son) : 'üç aylık veri'}`} description={description} noindex={!son}>
+<Base title={`Ticari Gayrimenkul Fiyatları: ${son ? ceyrekAdi(son) : 'üç aylık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -142,7 +142,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Ticari gayrimenkul fiyatlarının yıllık değişimi"
+            baslik="Ticari Gayrimenkul Fiyatlarının Yıllık Değişimi"
             ipucu="Yüzde, bir yıl öncesinin aynı çeyreğine göre · Grup düğmesiyle Türkiye ve iller arasında geçilir"
             kaynak="Kaynak: TCMB, ticari gayrimenkul fiyat endeksleri (TCMB EVDS)."
             siklik="ceyrek"
@@ -156,7 +156,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Yıllık değişim, {ceyrekAdi(son)}</h2>
+              <h2 class="bolum-baslik">Yıllık Değişim, {ceyrekAdi(son)}</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -185,7 +185,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Ticari gayrimenkul fiyat endeksi, TCMB’nin değerleme raporlarına dayanarak hesapladığı dükkân ve ofis fiyat
                 endekslerini bir araya getirir. Endeksler üç ayda bir yayımlanır.
@@ -199,7 +199,7 @@ const jsonLd = sayfaSemasi({
 
           {konut.length > 0 && (
             <ZamanGrafik
-              baslik="Yeni ve yeni olmayan konut fiyatları"
+              baslik="Yeni ve Yeni Olmayan Konut Fiyatları"
               ipucu="Yüzde, bir yıl öncesinin aynı ayına göre"
               kaynak="Kaynak: TCMB, konut fiyat endeksleri (TCMB EVDS)."
               siklik="ay"

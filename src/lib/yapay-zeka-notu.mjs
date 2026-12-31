@@ -18,7 +18,7 @@ export const DIZI_NOTU =
   'Yazıyı yazı işleri zincirinin yapay zekâ ajanları hazırladı; rakamlar rapordaki sayfalarına karşı denetlendi; Şenol Dak okuyup yayına onayladı.';
 export const DIZI_IMZASI = `Editör: ${SAHIP_ADI}`;
 export const BAGLANTI_METNI = 'Hata bildir →';
-export const NASIL_BASLIK = 'Bu yazı nasıl hazırlandı';
+export const NASIL_BASLIK = 'Bu Yazı Nasıl Hazırlandı';
 export const NASIL_SATIRLAR = [
   {
     etiket: 'Yazar',

@@ -1,5 +1,5 @@
 ---
-title: "Central Bank of India karını yüzde 21 artırdı"
+title: "Central Bank of India Karını Yüzde 21 Artırdı"
 description: "Central Bank of India, eylül 2026 döneminde net kârını yüzde 21 artırarak 14,69 milyar rupiye çıkardı. Bankanın bu dönemde net faiz gelirleri ve kredi hacmi de büyüdü."
 date: 2026-10-17T12:49:14.000Z
 category: "piyasalar"

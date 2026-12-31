@@ -1,5 +1,5 @@
 ---
-title: "Prem Rugby ligi genişleme planları için başvuru sürecini başlattı"
+title: "Prem Rugby Ligi Genişleme Planları İçin Başvuru Sürecini Başlattı"
 description: "İngiltere'nin en üst düzey ragbi ligi Prem Rugby, 2029-20 sezonu itibarıyla takım sayısını 10'dan 12'ye çıkarmak için niyet beyanlarını almaya başladı. Lig yönetimi, genişleme planları kapsamında kulüplerden başvuruları kabul ediyor."
 date: 2026-11-18T14:30:00.000Z
 category: "piyasalar"

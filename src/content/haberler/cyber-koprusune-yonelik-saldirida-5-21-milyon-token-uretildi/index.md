@@ -1,5 +1,5 @@
 ---
-title: "Cyber köprüsüne yönelik saldırıda 5,21 milyon token üretildi"
+title: "Cyber Köprüsüne Yönelik Saldırıda 5,21 Milyon Token Üretildi"
 description: "Cyber projesinin köprü sisteminde yaşanan şüpheli bir saldırı sonucu 5,21 milyon adet CYBER token izinsiz olarak üretildi. Güney Kore merkezli iki büyük borsa, güvenlik gerekçesiyle token transferlerini durdurdu."
 date: 2026-11-21T18:22:57.000Z
 category: "kripto"

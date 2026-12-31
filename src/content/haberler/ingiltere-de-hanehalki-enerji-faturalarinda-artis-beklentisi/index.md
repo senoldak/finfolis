@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de hanehalkı enerji faturalarında artış beklentisi"
+title: "İngiltere'de Hanehalkı Enerji Faturalarında Artış Beklentisi"
 description: "İngiltere'de enerji düzenleyicisi Ofgem'in yeni fiyat tavanını açıklamasıyla faturaların ocak ayında yükselmesi öngörülüyor. Cornwall Insight'ın tahminlerine göre, yıllık ortalama enerji faturalarında yüzde 26 artış bekleniyor."
 date: 2026-11-25T00:29:58.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Yeni fiyat tavanının yürürlüğe girmesi"
-grafik: {"baslik":"Hanehalkı enerji destekleri","simge":"lira","birimEtiket":"sterlin","birim":10,"satirlar":[{"etiket":"Hanehalkı ödemesi","metin":"100","deger":100},{"etiket":"Sosyal yardım desteği","metin":"150","deger":150},{"etiket":"Yıllık KDV tasarrufu","metin":"45","deger":45}]}
+grafik: {"baslik":"Hanehalkı Enerji Destekleri","simge":"lira","birimEtiket":"sterlin","birim":10,"satirlar":[{"etiket":"Hanehalkı ödemesi","metin":"100","deger":100},{"etiket":"Sosyal yardım desteği","metin":"150","deger":150},{"etiket":"Yıllık KDV tasarrufu","metin":"45","deger":45}]}
 why_matters: "Enerji maliyetlerindeki artış, hanehalkı harcanabilir gelirini etkileyerek genel ekonomik aktivite üzerinde sonuçlar doğurabilir."
 key_points:
   - "Yıllık enerji faturalarında yüzde 26 artış bekleniyor."

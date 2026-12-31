@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hisselerinde 2008 yılından bu yana en sert haftalık düşüş yaşandı"
+title: "Nvidia Hisselerinde 2008 Yılından Bu Yana En Sert Haftalık Düşüş Yaşandı"
 description: "Nvidia hisse senetleri tek bir haftada yüzde 23 değer kaybederek Ekim 2008'den bu yana en ağır haftalık gerilemesini yaşadı. Şirketin hisse fiyatı son işlemlerin ardından 126 dolar seviyesine geriledi."
 date: 2026-11-20T21:08:58.000Z
 category: "borsa"

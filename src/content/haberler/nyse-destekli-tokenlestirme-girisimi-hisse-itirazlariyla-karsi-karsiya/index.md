@@ -1,5 +1,5 @@
 ---
-title: "NYSE destekli tokenleştirme girişimi hisse itirazlarıyla karşı karşıya"
+title: "NYSE Destekli Tokenleştirme Girişimi Hisse İtirazlarıyla Karşı Karşıya"
 description: "Apple ve Nvidia dahil 67 şirket, NYSE destekli OKXICE girişiminin hisse tokenleştirme planlarına itiraz etti. Bu durum, girişimin planladığı ticaret kadrosunun yüzde 90'ından fazlasını etkiliyor."
 date: 2026-11-06T12:30:58.000Z
 category: "kripto"

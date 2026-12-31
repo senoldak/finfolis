@@ -1,5 +1,5 @@
 ---
-title: "IMO denizcilikte sera gazı emisyonlarını azaltmak için toplanıyor"
+title: "IMO Denizcilikte Sera Gazı Emisyonlarını Azaltmak İçin Toplanıyor"
 description: "Uluslararası Denizcilik Örgütü, denizcilik sektöründe sera gazı emisyonlarını azaltacak küresel bir düzenleme çerçevesi üzerinde uzlaşmak için bir araya geliyor. 30 Kasım ile 4 Aralık 2026 tarihleri arasında gerçekleşecek toplantıda, sektörün fosil yakıtlardan arındırılmasına yönelik adımlar ele alınıyor."
 date: 2026-11-16T11:00:55.000Z
 category: "piyasalar"

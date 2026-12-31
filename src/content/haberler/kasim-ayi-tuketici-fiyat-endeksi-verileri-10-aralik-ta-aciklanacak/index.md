@@ -1,5 +1,5 @@
 ---
-title: "Kasım ayı tüketici fiyat endeksi verileri 10 Aralık'ta açıklanacak"
+title: "Kasım Ayı Tüketici Fiyat Endeksi Verileri 10 Aralık'ta Açıklanacak"
 description: "Kasım ayı tüketici fiyat endeksinin manşet rakamda yüzde 0,1 düşüş göstermesi bekleniyor. Yıllık enflasyon oranlarının ise ABD Merkez Bankası'nın (Fed) yüzde 2'lik hedefinin üzerinde kalmaya devam edeceği tahmin ediliyor."
 date: 2026-12-09T21:38:45.000Z
 category: "piyasalar"

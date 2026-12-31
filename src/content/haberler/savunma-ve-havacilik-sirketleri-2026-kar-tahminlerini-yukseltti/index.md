@@ -1,5 +1,5 @@
 ---
-title: "Savunma ve havacılık şirketleri 2026 kâr tahminlerini yükseltti"
+title: "Savunma ve Havacılık Şirketleri 2026 Kâr Tahminlerini Yükseltti"
 description: "Northrop Grumman ve RTX, güçlü askeri talep ve rekor sipariş defterleri sayesinde yıllık kâr tahminlerini yukarı yönlü revize etti. GE Aerospace de 2026 yılı kâr beklentisini artırdı."
 date: 2026-10-20T15:09:22.000Z
 category: "piyasalar"

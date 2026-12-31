@@ -1,5 +1,5 @@
 ---
-title: "Amerikan borsalarında yapay zekâ odaklı şirketlerin etkisiyle değer kaybı"
+title: "Amerikan Borsalarında Yapay Zekâ Odaklı Şirketlerin Etkisiyle Değer Kaybı"
 description: "4 Aralık 2026 tarihinde ABD borsalarında yaklaşık 1 trilyon dolarlık piyasa değeri kaybı yaşandı. Kayıpların büyük kısmı, yapay zekâ odaklı büyük şirketlerin hisselerindeki düşüşle seansın ilk 45 dakikasında gerçekleşti."
 date: 2026-12-04T21:39:50.000Z
 category: "borsa"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "4 Aralık 2026"
   olay: "OpenAI'ın gelir performansı, fonlama durumu ve istihdam verilerinin piyasa üzerindeki etkilerinin takibi"
-tablo: {"baslik":"Teknoloji şirketleri günlük performans","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["Nvidia","-7,9"],["Microsoft","-3,6"],["Tesla","-3,3"],["Apple","-0,3"]]}
+tablo: {"baslik":"Teknoloji Şirketleri Günlük Performans","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["Nvidia","-7,9"],["Microsoft","-3,6"],["Tesla","-3,3"],["Apple","-0,3"]]}
 why_matters: "Piyasa değeri ağırlıklı endekslerin, büyük şirketlerdeki olumsuz haberlere karşı ne kadar hassas olduğunu ve bu şirketlerin endeks genelini nasıl domine edebildiğini göstermesi açısından önemlidir."
 key_points:
   - "4 Aralık 2026 tarihinde ABD borsalarında yaklaşık 1 trilyon dolarlık piyasa değeri silindi."

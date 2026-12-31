@@ -1,5 +1,5 @@
 ---
-title: "Hint hisse senetleri küresel riskler ve artan petrol fiyatlarıyla geriledi"
+title: "Hint Hisse Senetleri Küresel Riskler ve Artan Petrol Fiyatlarıyla Geriledi"
 description: "Orta Doğu'daki gerilimlerin etkisiyle yükselen ham petrol fiyatları ve yabancı yatırımcı çıkışları Hint hisse senedi piyasalarında satış baskısı yarattı. Nifty 50 endeksi yüzde 2,36 oranında düşüş kaydetti."
 date: 2026-10-25T03:48:39.000Z
 category: "piyasalar"

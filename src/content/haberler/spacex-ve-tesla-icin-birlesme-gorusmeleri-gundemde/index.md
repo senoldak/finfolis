@@ -1,5 +1,5 @@
 ---
-title: "SpaceX ve Tesla için birleşme görüşmeleri gündemde"
+title: "SpaceX ve Tesla İçin Birleşme Görüşmeleri Gündemde"
 description: "Elektrikli araç üreticisi Tesla ile uzay şirketi SpaceX arasında olası bir birleşme için görüşmeler sürüyor. Analistlerin beklentilerine göre, bu işlemin gerçekleşmesi durumunda ortaya yaklaşık 3,8 trilyon dolar değerinde bir şirket çıkabilir."
 date: 2026-12-01T08:00:00.000Z
 category: "ekonomi"

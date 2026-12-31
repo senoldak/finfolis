@@ -1,5 +1,5 @@
 ---
-title: "Goldman Sachs, Bitcoin Premium Income ETF planını geri çekti"
+title: "Goldman Sachs, Bitcoin Premium Income ETF Planını Geri Çekti"
 description: "Goldman Sachs, Nisan ayında başvurusunu yaptığı Bitcoin Premium Income ETF ürününü piyasaya sürmekten vazgeçti. Kurum, ABD Menkul Kıymetler ve Borsa Komisyonu'na (SEC) yaptığı bildirimde, söz konusu fonun arzı ile ilgili ilerleme kaydetme planı olmadığını belirtti."
 date: 2026-12-11T17:15:00.000Z
 category: "kripto"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Şubat 2027 ortası"
   olay: "Kurumun bir sonraki 13F raporunun açıklanması."
-tablo: {"baslik":"Goldman Sachs'ın spot Bitcoin fonu varlıkları","sutunlar":["Dönem","Varlık Tutarı"],"satirlar":[["30 Haziran 2026","580 milyon dolar"],["30 Eylül 2026","1,28 milyar dolar"]]}
-grafik: {"baslik":"Goldman Sachs spot Bitcoin fon varlıkları","simge":"sepet","birimEtiket":"milyar dolar","birim":0.1,"satirlar":[{"etiket":"30 Haziran 2026","metin":"0,58","deger":0.58},{"etiket":"30 Eylül 2026","metin":"1,28","deger":1.28}]}
+tablo: {"baslik":"Goldman Sachs'ın Spot Bitcoin Fonu Varlıkları","sutunlar":["Dönem","Varlık Tutarı"],"satirlar":[["30 Haziran 2026","580 milyon dolar"],["30 Eylül 2026","1,28 milyar dolar"]]}
+grafik: {"baslik":"Goldman Sachs Spot Bitcoin Fon Varlıkları","simge":"sepet","birimEtiket":"milyar dolar","birim":0.1,"satirlar":[{"etiket":"30 Haziran 2026","metin":"0,58","deger":0.58},{"etiket":"30 Eylül 2026","metin":"1,28","deger":1.28}]}
 why_matters: "Goldman Sachs'ın bu kararı, kurumun kripto varlık stratejisi ve yeni satın aldığı NEOS Investments'ın mevcut fonlarıyla olan uyumuna ilişkin bir gelişme olarak kayıtlara geçti."
 key_points:
   - "Goldman Sachs, Bitcoin Premium Income ETF planını geri çekti."

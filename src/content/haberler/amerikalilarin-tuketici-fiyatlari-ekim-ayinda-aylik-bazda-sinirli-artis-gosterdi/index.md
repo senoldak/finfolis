@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların tüketici fiyatları ekim ayında aylık bazda sınırlı artış gösterdi"
+title: "Amerikalıların Tüketici Fiyatları Ekim Ayında Aylık Bazda Sınırlı Artış Gösterdi"
 description: "Ekim ayı tüketici enflasyonu verileri açıklanırken, geçen yıl yaşanan kapanış nedeniyle resmi yıllık oran bulunmuyor. Manşet enflasyonun aylık yüzde 0,3 artması bekleniyor."
 date: 2026-11-09T23:39:18.000Z
 category: "ekonomi"

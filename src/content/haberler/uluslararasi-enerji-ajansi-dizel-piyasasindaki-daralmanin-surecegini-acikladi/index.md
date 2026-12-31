@@ -1,5 +1,5 @@
 ---
-title: "Uluslararası Enerji Ajansı dizel piyasasındaki daralmanın süreceğini açıkladı"
+title: "Uluslararası Enerji Ajansı Dizel Piyasasındaki Daralmanın Süreceğini Açıkladı"
 description: "Uluslararası Enerji Ajansı, İran savaşının arzı aksatması nedeniyle dizel piyasasındaki kısıtlamaların 2027 yılının ikinci yarısına kadar sürebileceğini bildirdi."
 date: 2026-10-14T08:21:28.000Z
 category: "piyasalar"

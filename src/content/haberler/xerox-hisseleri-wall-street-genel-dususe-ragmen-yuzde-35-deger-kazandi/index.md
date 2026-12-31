@@ -1,5 +1,5 @@
 ---
-title: "Xerox hisseleri Wall Street'teki genel düşüşe rağmen yüzde 35 değer kazandı"
+title: "Xerox Hisseleri Wall Street'teki Genel Düşüşe Rağmen Yüzde 35 Değer Kazandı"
 description: "ABD borsalarında genel bir satış baskısı yaşanırken Xerox hisseleri yükselişini sürdürdü. Şirket hisseleri, 29 Aralık 2026 tarihli seansta önceki kapanışına göre yüzde 35'in üzerinde artış gösterdi."
 date: 2026-12-29T04:02:29.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Salı"
   olay: "Wall Street'te işlemlerin yeniden başlaması ve Xerox hisselerindeki seyrin devam etmesi bekleniyor"
-tablo: {"baslik":"Wall Street endekslerinde Pazartesi performansı","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["Dow Jones","-0,11"],["S&P 500","-0,16"],["NASDAQ","-0,38"]]}
+tablo: {"baslik":"Wall Street Endekslerinde Pazartesi Performansı","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["Dow Jones","-0,11"],["S&P 500","-0,16"],["NASDAQ","-0,38"]]}
 why_matters: "Yapay zekâ destekli siber saldırı endişeleri şirketlerin veri depolama alışkanlıklarını değiştirirken, bu durum Xerox gibi geleneksel alternatif sunan şirketlerin piyasa değerine doğrudan yansıyor."
 key_points:
   - "Xerox hisseleri 29 Aralık 2026 tarihinde yüzde 35'in üzerinde yükseldi."

@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hisse senedi fiyatı ekim ayındaki zirvesinden bu yana yüzde 45 düştü"
+title: "Nvidia Hisse Senedi Fiyatı Ekim Ayındaki Zirvesinden Bu Yana Yüzde 45 Düştü"
 description: "Nvidia, geciken çeyreklik raporunu ABD menkul kıymetler düzenleyicisine sundu. Rapor, üst yönetici Jensen Huang için yeni bir ücret yapısı içeriyor."
 date: 2026-12-09T23:38:18.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Japonya'da eğilim enflasyon endeksi üç yılın en yüksek seviyesine ulaştı"
+title: "Japonya'da Eğilim Enflasyon Endeksi Üç Yılın En Yüksek Seviyesine Ulaştı"
 description: "Japonya'nın eğilim enflasyon endeksi eylül ayında yıllık bazda son üç yılın en hızlı artışını kaydetti. Açıklanan veriler, Japonya Merkez Bankasının faiz artırımlarına devam edeceği yönündeki beklentileri güçlendiriyor."
 date: 2026-10-27T00:27:00.000Z
 category: "ekonomi"

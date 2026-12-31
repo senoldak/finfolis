@@ -1,5 +1,5 @@
 ---
-title: "Goldman yapay zeka kaynaklı işten çıkarmaların kalıcı izler bırakmaya başladığını açıkladı"
+title: "Goldman Yapay Zeka Kaynaklı İşten Çıkarmaların Kalıcı İzler Bırakmaya Başladığını Açıkladı"
 description: "Goldman Sachs, yapay zekadan etkilenen işleri kaybedenlerin yeniden iş bulmasının daha uzun sürdüğünü belirtti. Çalışmaya göre bu etkiler geçmişteki teknolojik değişimlerle benzerlik gösteriyor."
 date: 2026-10-30T13:09:36.000Z
 category: "ekonomi"

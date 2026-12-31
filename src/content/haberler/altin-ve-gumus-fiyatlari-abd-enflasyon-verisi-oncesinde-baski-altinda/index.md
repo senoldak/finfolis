@@ -1,5 +1,5 @@
 ---
-title: "Altın ve gümüş fiyatları ABD enflasyon verisi öncesinde baskı altında"
+title: "Altın ve Gümüş Fiyatları ABD Enflasyon Verisi Öncesinde Baskı Altında"
 description: "Altın ons başına 3.726 dolar seviyesinde işlem görürken, yatırımcılar ABD Üretici Fiyat Endeksi verilerini bekliyor. 14 Aralık 2026 itibarıyla değerli metaller, Fed'in faiz artırım beklentileri nedeniyle baskı altında."
 date: 2026-12-14T11:16:41.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "15 Aralık 2026"
   olay: "ABD Üretici Fiyat Endeksi (ÜFE) verilerinin açıklanması"
-tablo: {"baslik":"Değerli metallerde kritik teknik seviyeler","sutunlar":["Metal","Destek Seviyesi (Dolar)","Direnç Seviyesi (Dolar)"],"satirlar":[["Altın","3.570","3.850"],["Gümüş","42,50","47,30"]]}
+tablo: {"baslik":"Değerli Metallerde Kritik Teknik Seviyeler","sutunlar":["Metal","Destek Seviyesi (Dolar)","Direnç Seviyesi (Dolar)"],"satirlar":[["Altın","3.570","3.850"],["Gümüş","42,50","47,30"]]}
 why_matters: "ABD enflasyon verileri, Fed'in faiz politikasına dair beklentileri şekillendirdiği için değerli metallerin yönü üzerinde belirleyici rol oynuyor."
 cover: kapak.png
 coverAlt: "Asya · Altın ve gümüş fiyatları ABD enflasyon verisi öncesinde baskı altında"

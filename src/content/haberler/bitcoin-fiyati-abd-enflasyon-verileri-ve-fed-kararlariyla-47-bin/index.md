@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatı ABD enflasyon verileri ve Fed kararlarıyla 47 bin dolara geriledi"
+title: "Bitcoin Fiyatı ABD Enflasyon Verileri ve Fed Kararlarıyla 47 Bin Dolara Geriledi"
 description: "ABD'de tüketici fiyatlarının kasım ayında yıllık bazda yüzde 3,7 artması ve Fed'in faiz kararı piyasalarda satış baskısı yarattı. Bitcoin, bu gelişmelerin ardından gün içinde yüzde 6,5 değer kaybetti."
 date: 2026-12-10T16:45:07.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "11 Aralık 2026"
   olay: "Opsiyon sözleşmelerinin vadesi doluyor"
-tablo: {"baslik":"Piyasalardaki günlük değişimler","sutunlar":["Varlık","Değişim"],"satirlar":[["Bitcoin","yüzde -6,5"],["S&P 500","yüzde -1,8"]]}
+tablo: {"baslik":"Piyasalardaki Günlük Değişimler","sutunlar":["Varlık","Değişim"],"satirlar":[["Bitcoin","yüzde -6,5"],["S&P 500","yüzde -1,8"]]}
 why_matters: "ABD enflasyon verileri ve Fed'in faiz politikası, yatırımcıların risk iştahını doğrudan etkileyerek Bitcoin gibi dijital varlıkların fiyat hareketlerinde belirleyici rol oynuyor."
 key_points:
   - "Bitcoin fiyatı 47.170 dolara gerileyerek günlük yüzde 6,5 değer kaybetti"

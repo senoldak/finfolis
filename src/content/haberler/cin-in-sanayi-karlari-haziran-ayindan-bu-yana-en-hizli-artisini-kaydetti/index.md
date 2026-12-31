@@ -1,5 +1,5 @@
 ---
-title: "Çin'in sanayi karları haziran ayından bu yana en hızlı artışını kaydetti"
+title: "Çin'in Sanayi Karları Haziran Ayından Bu Yana En Hızlı Artışını Kaydetti"
 description: "Çin'de büyük sanayi işletmelerinin karları eylül ayında geçen yılın aynı dönemine göre yüzde 14,4 arttı. Yapay zeka ve ileri teknoloji imalatındaki büyüme, zayıf iç talebin etkisini dengeledi."
 date: 2026-10-27T18:00:41.000Z
 category: "piyasalar"

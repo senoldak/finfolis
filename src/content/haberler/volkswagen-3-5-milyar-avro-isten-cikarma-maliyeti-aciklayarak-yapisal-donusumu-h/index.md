@@ -1,5 +1,5 @@
 ---
-title: "Volkswagen 3,5 milyar avro işten çıkarma maliyeti açıklayarak yapısal dönüşümü hızlandırıyor"
+title: "Volkswagen 3,5 Milyar Avro İşten Çıkarma Maliyeti Açıklayarak Yapısal Dönüşümü Hızlandırıyor"
 description: "Avrupa'nın en büyük otomobil üreticisi Volkswagen, 2026 yılında işten çıkarmalar nedeniyle 3,5 milyar avro maliyet yazacağını duyurdu ve satış tahminini aşağı çekti. Şirket, yapısal uyumun hızlandırılmasının kilit bir unsur olduğunu belirtti."
 date: 2026-12-09T07:25:44.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Volkswagen ve Porsche SE finansal ve operasyonel güncellemelerini açıkladı"
-tablo: {"baslik":"Volkswagen tahmin değişiklikleri","sutunlar":["Gösterge","Eski Tahmin","Yeni Tahmin"],"satirlar":[["Grup Satış Geliri","315 milyar avro","310 milyar avro"],["Faaliyet Kâr Marjı","yüzde 4","yüzde 3,5"]]}
+tablo: {"baslik":"Volkswagen Tahmin Değişiklikleri","sutunlar":["Gösterge","Eski Tahmin","Yeni Tahmin"],"satirlar":[["Grup Satış Geliri","315 milyar avro","310 milyar avro"],["Faaliyet Kâr Marjı","yüzde 4","yüzde 3,5"]]}
 why_matters: "Otomotiv sektöründeki maliyet baskıları ve yapısal dönüşüm kararları, şirketlerin finansal tahminlerini ve piyasa beklentilerini doğrudan etkiliyor."
 key_points:
   - "Volkswagen 2026 yılında 3,5 milyar avro işten çıkarma maliyeti öngörüyor"

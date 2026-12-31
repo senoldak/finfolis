@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin altyapısında kuantum güvenliği hazırlıkları başladı"
+title: "Bitcoin Altyapısında Kuantum Güvenliği Hazırlıkları Başladı"
 description: "BlackRock ve Coinbase'in de aralarında bulunduğu dokuz firma, Bitcoin ağını kuantum saldırılarına karşı korumak için sistemlerini hazırlayacaklarını duyurdu. Geliştiriciler, konuyla ilgili ilk taslak önerileri 2027 Ocak ayı sonuna kadar hazırlamayı hedefliyor."
 date: 2026-12-08T06:30:54.000Z
 category: "kripto"
@@ -29,10 +29,10 @@ coverSitede: false
 
 BlackRock, Coinbase, Anchorage Digital, ARK Invest, Block, Blockstream, Fidelity Digital Assets, Galaxy ve Strategy şirketleri, 7 Aralık 2026'da yaptıkları ortak açıklamada, Bitcoin ağında kuantum saldırılarına karşı dayanıklı imza yöntemlerini desteklemek amacıyla sistemlerini hazırlayacaklarını ve tedarikçilerle iş birliği yapacaklarını duyurdu. Bu şirketler, ağda fikir birliği ile kabul edilen değişikliklerin, kullanıcıların Bitcoin saklama ve transfer süreçlerinde kullandıkları ürünlere entegre edilmesi için gerekli mühendislik ve kriptografi kaynaklarını sağlama sözü verdi.
 
-### Geliştiricilerin yol haritası
+### Geliştiricilerin Yol Haritası
 Sürecin teknik altyapısını oluşturan 9 Bitcoin geliştiricisi ise 3 Aralık 2026'da bir açıklama yayımladı. Geliştiriciler, mevcut ağın temelini oluşturan eliptik eğri kriptografisine olan bağımlılığı azaltmayı hedefliyor. Bu doğrultuda, kuantum dirençli imza yöntemleri oluşturma, bu imzaların Bitcoin Script üzerinde doğrulanması için kurallar belirleme ve en az bir yeni işlem çıktı türü geliştirme üzerine çalışıyorlar. Geliştiriciler, bu önerilere ilişkin taslakları 2027 Ocak ayı sonuna kadar hazırlamayı hedefliyor. Hazırlanan taslaklar, kamuoyu incelemesine sunulacak ve ağdaki nihai kabul süreci Bitcoin kullanıcılarının kararına bağlı olacak.
 
-### Konsorsiyumun rolü ve hazırlıklar
+### Konsorsiyumun Rolü ve Hazırlıklar
 Bitcoin Güvenlik Konsorsiyumu, üyelerinin bu önerileri finanse etme, inceleme ve test etme süreçlerinde aktif rol alacağını belirtti. Konsorsiyum, Temmuz ayında üç yıllık bir dönem için toplam 15 milyon dolar tutarında bir bütçe taahhüdüyle başlatılmıştı. Aralık ayındaki açıklama, bu taahhüde ek olarak şirketlerin kendi iç sistemlerini ve tedarikçi altyapılarını hazırlama sözünü de içeriyor.
 
 Coinbase tarafından yapılan analizlerde, yeni imza yöntemlerinin saklama hizmetlerinde kullanılan özel donanımlarla uyumluluğunun test edilmesi gerektiği vurgulandı. Ayrıca, bu yöntemlerin işlem boyutu ve güvenli yedekleme geri yükleme süreçleri üzerindeki etkilerinin ölçülmesi gerektiği belirtildi. Şirketler, ağda herhangi bir değişiklik yapılmadan önce bu teknik hazırlıkların paralel bir şekilde yürütülmesini planlıyor. Mevcut açıklamalar, ağ aktivasyonu veya müşteri tarafındaki uygulamalar için kesin bir tarih içermiyor.

@@ -1,5 +1,5 @@
 ---
-title: "YASED 2027 yılında yatırım iştahının artmasını bekliyor"
+title: "YASED 2027 Yılında Yatırım İştahının Artmasını Bekliyor"
 description: "Uluslararası Yatırımcılar Derneği Başkanı Ali Fuat Orhonoğlu, finansman koşullarının iyileşmesiyle beklentilerin güçleneceğini belirtti. Türkiye'nin doğrudan uluslararası yatırımlardaki küresel payı yüzde 0,8 olarak açıklandı."
 date: 2026-12-27T06:32:40.000Z
 category: "ekonomi"

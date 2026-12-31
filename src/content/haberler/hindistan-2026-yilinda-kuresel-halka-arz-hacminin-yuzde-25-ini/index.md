@@ -1,5 +1,5 @@
 ---
-title: "Hindistan 2026 yılında küresel halka arz hacminin yüzde 25'ini oluşturacak"
+title: "Hindistan 2026 Yılında Küresel Halka Arz Hacminin Yüzde 25'ini Oluşturacak"
 description: "Redseer Strategy Consultants raporuna göre Hindistan'ın halka arz faaliyetleri farklı sektörlere yayılıyor. Küresel piyasalarda ise yapay zekâ odaklı yatırımlar öne çıkıyor."
 date: 2026-12-23T15:01:06.000Z
 category: "piyasalar"

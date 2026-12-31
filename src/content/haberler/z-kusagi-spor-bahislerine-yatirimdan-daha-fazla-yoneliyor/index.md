@@ -1,5 +1,5 @@
 ---
-title: "Z kuşağı spor bahislerine yatırımdan daha fazla yöneliyor"
+title: "Z Kuşağı Spor Bahislerine Yatırımdan Daha Fazla Yöneliyor"
 description: "Araştırmaya göre Z kuşağının yüzde 44'ü son bir yılda spor bahsi oynarken, sadece yüzde 29'u yatırım yaptı."
 date: 2026-12-01T13:03:57.000Z
 category: "piyasalar"

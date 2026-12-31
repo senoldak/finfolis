@@ -1,5 +1,5 @@
 ---
-title: "Küresel metalürjik kömür ticareti 2026 yılında yüzde 9 artacak"
+title: "Küresel Metalürjik Kömür Ticareti 2026 Yılında Yüzde 9 Artacak"
 description: "Uluslararası Enerji Ajansı (IEA), Çin'deki üretim kesintileri nedeniyle küresel kömür ticaretinin 408 milyon tona ulaşacağını öngörüyor. Çelik üretimindeki zayıflamaya rağmen ticaret hacminin artması bekleniyor."
 date: 2026-12-21T11:00:37.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "IEA'nın kömür piyasası görünüm raporunun yayımlanması"
-tablo: {"baslik":"Çin metalürjik kömür verileri karşılaştırması","sutunlar":["Kategori","2025","2026"],"satirlar":[["İthalat (milyon ton)","119","147"],["Tüketim (milyon ton)","802","785"]]}
+tablo: {"baslik":"Çin Metalürjik Kömür Verileri Karşılaştırması","sutunlar":["Kategori","2025","2026"],"satirlar":[["İthalat (milyon ton)","119","147"],["Tüketim (milyon ton)","802","785"]]}
 why_matters: "Çin'deki üretim aksaklıkları, küresel çelik üretimindeki yavaşlamaya rağmen kömür piyasasında ticaret rotalarının ve ithalat hacimlerinin geçici olarak artmasına neden oluyor."
 key_points:
   - "Küresel ticaret hacminin 2026'da 408 milyon tona yükselmesi bekleniyor."

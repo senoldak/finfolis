@@ -1,5 +1,5 @@
 ---
-title: "ABD Kongresi Çinli otomobillere 15 yıllık yasak getiren tasarıyı onayladı"
+title: "ABD Kongresi Çinli Otomobillere 15 Yıllık Yasak Getiren Tasarıyı Onayladı"
 description: "ABD Temsilciler Meclisi, 1 Ocak 2027 itibarıyla Çin bağlantılı araçların ithalatını ve satışını yasaklayan düzenlemeye onay verdi. Son dakikada yapılan değişiklikle Çinli yatırımcıların otomobil üreticilerindeki pay sınırı esnetildi."
 date: 2026-12-18T09:58:30.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Çin bağlantılı araçların ithalat, üretim ve satış yasağının yürürlüğe girmesi"
-tablo: {"baslik":"Otomobil üreticilerinde Çinli yatırımcı payları","sutunlar":["Üretici","Çinli Yatırımcı Payı"],"satirlar":[["Mercedes-Benz","yüzde 19,67"],["Volvo Cars","yüzde 78,65"]]}
+tablo: {"baslik":"Otomobil Üreticilerinde Çinli Yatırımcı Payları","sutunlar":["Üretici","Çinli Yatırımcı Payı"],"satirlar":[["Mercedes-Benz","yüzde 19,67"],["Volvo Cars","yüzde 78,65"]]}
 why_matters: "ABD'nin Çinli araçlara yönelik bu adımı, küresel otomotiv pazarındaki rekabeti ve tedarik zincirlerini etkileyebilecek bir ticaret politikası değişikliği olarak öne çıkıyor."
 key_points:
   - "1 Ocak 2027'den itibaren Çin bağlantılı araçlara 15 yıllık yasak getirildi."

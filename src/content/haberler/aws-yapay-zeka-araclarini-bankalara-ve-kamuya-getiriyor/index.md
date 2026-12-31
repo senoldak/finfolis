@@ -1,5 +1,5 @@
 ---
-title: "AWS, yapay zekâ araçlarını bankalara ve kamuya getiriyor"
+title: "AWS, Yapay Zekâ Araçlarını Bankalara ve Kamuya Getiriyor"
 description: "Amazon Web Services, bankalar ve kamu kurumları gibi sıkı denetime tabi sektörler için yeni uyumluluk araçlarını tanıttı."
 date: 2026-12-02T17:38:29.000Z
 category: "ekonomi"

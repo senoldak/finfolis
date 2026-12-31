@@ -1,5 +1,5 @@
 ---
-title: "Gümüş fiyatları 2026 yılında yüzde 42,63 değer kaybetti"
+title: "Gümüş Fiyatları 2026 Yılında Yüzde 42,63 Değer Kaybetti"
 description: "Gümüş, Ocak 2026'daki rekor seviyesinden bu yana yaklaşık yüzde 65 geriledi. Bu hareket, 1981 yılından bu yana görülen en büyük yıllık düşüş olarak kaydedildi."
 date: 2026-12-15T08:53:42.000Z
 category: "piyasalar"

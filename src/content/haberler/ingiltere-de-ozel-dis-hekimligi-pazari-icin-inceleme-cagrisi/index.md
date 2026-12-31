@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de özel diş hekimliği pazarı için inceleme çağrısı"
+title: "İngiltere'de Özel Diş Hekimliği Pazarı İçin İnceleme Çağrısı"
 description: "Birleşik Krallık Rekabet ve Pazarlar Kurumu (CMA), 8 milyar sterlin büyüklüğündeki özel diş hekimliği pazarında fiyatların enflasyonun üzerinde arttığını belirterek kapsamlı değişiklikler talep etti."
 date: 2026-11-26T08:59:31.000Z
 category: "ekonomi"

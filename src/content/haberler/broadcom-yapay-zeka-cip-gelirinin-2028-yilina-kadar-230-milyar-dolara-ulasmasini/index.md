@@ -1,5 +1,5 @@
 ---
-title: "Broadcom yapay zekâ çip gelirinin 2028 yılına kadar 230 milyar dolara ulaşmasını bekliyor"
+title: "Broadcom Yapay Zekâ Çip Gelirinin 2028 Yılına Kadar 230 Milyar Dolara Ulaşmasını Bekliyor"
 description: "Şirketin paylaştığı üç yıllık yol haritasına göre yapay zekâ çip gelirlerinin her yıl yaklaşık olarak iki katına çıkması öngörülüyor. 2028 mali yılında gelirlerin 230 milyar doları bulması bekleniyor."
 date: 2026-12-06T13:37:38.000Z
 category: "borsa"

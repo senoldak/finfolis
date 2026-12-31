@@ -1,5 +1,5 @@
 ---
-title: "Nijerya petrol üretimini artırarak gelecek yıl 2 milyon varil hedefliyor"
+title: "Nijerya Petrol Üretimini Artırarak Gelecek Yıl 2 Milyon Varil Hedefliyor"
 description: "Nijerya'nın ham petrol ve kondensat üretimi, yılbaşından bu yana günlük ortalama 1,66 milyon varil seviyesinde gerçekleşti. Ülke, 2027 yılına kadar günlük 2 milyon varil üretim kapasitesine ulaşmayı hedefliyor."
 date: 2026-12-30T15:30:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1,91 milyon varil/gün"
   - etiket: "2027 hedefi"
     deger: "2 milyon varil/gün"
-tablo: {"baslik":"OPEC+ üretim kotasına uyum süresi","sutunlar":["Yıl","Ay Sayısı"],"satirlar":[["2025","3"],["2026 (Kasım'a kadar)","7"]]}
+tablo: {"baslik":"OPEC+ Üretim Kotasına Uyum Süresi","sutunlar":["Yıl","Ay Sayısı"],"satirlar":[["2025","3"],["2026 (Kasım'a kadar)","7"]]}
 why_matters: "Nijerya'nın üretim istikrarı, küresel petrol arzı ve ülkenin OPEC+ kotalarına uyumu açısından önem taşıyor."
 key_points:
   - "Yılbaşından bu yana günlük ortalama 1,66 milyon varil üretim"

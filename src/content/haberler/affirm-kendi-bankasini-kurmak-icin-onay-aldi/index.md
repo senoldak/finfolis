@@ -1,5 +1,5 @@
 ---
-title: "Affirm kendi bankasını kurmak için onay aldı"
+title: "Affirm Kendi Bankasını Kurmak İçin Onay Aldı"
 description: "Fed'in faiz artırım kararının ardından Affirm, kendi bankasını kurmak için gerekli mevduat sigortası onayını aldı. Bu adımın, şirketin dış fonlama maliyetlerini düşürmesi ve rekabet gücünü artırması bekleniyor."
 date: 2026-12-10T18:22:39.000Z
 category: "piyasalar"

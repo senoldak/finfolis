@@ -1,5 +1,5 @@
 ---
-title: "Strive 630 milyon dolar tutarında halka arz kapattı"
+title: "Strive 630 Milyon Dolar Tutarında Halka Arz Kapattı"
 description: "Strive, SATS tercihli hisse halka arzıyla brüt 630 milyon dolar topladı. Şirket, bu kaynağın ne kadarını Bitcoin alımında kullanacağını henüz açıklamadı."
 date: 2026-10-20T17:40:00.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Türkiye'de altın fiyatları küresel düşüşe karşın yatay seyretti"
+title: "Türkiye'de Altın Fiyatları Küresel Düşüşe Karşın Yatay Seyretti"
 description: "Küresel piyasalarda altın 2013 yılından bu yana en sert yıllık düşüşüne ilerlerken Türkiye'de fiyatlar yıl başından bu yana neredeyse hiç değişmedi. Gram altın 28 Aralık 2026 tarihinde 5.967 lira seviyesinden kapandı."
 date: 2026-12-29T05:56:10.000Z
 category: "ekonomi"

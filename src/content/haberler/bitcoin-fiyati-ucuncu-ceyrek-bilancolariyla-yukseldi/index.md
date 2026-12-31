@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatı üçüncü çeyrek bilançolarıyla yükseldi"
+title: "Bitcoin Fiyatı Üçüncü Çeyrek Bilançolarıyla Yükseldi"
 description: "Bitcoin, Amerika Birleşik Devletleri borsalarının üçüncü çeyrek bilançolarındaki güçlü sonuçlarla yükselmesiyle 83.300 dolara kadar çıktı. Kripto para birimi daha sonra 21 günlük trend çizgisinden geri döndü."
 date: 2026-10-20T16:14:09.000Z
 category: "kripto"

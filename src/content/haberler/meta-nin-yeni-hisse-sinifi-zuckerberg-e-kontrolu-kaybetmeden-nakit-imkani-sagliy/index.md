@@ -1,5 +1,5 @@
 ---
-title: "Meta'nın yeni hisse sınıfı Zuckerberg'e kontrolü kaybetmeden nakit imkânı sağlıyor"
+title: "Meta'nın Yeni Hisse Sınıfı Zuckerberg'e Kontrolü Kaybetmeden Nakit İmkânı Sağlıyor"
 description: "Meta Platforms, oy hakkı olmayan yeni bir C sınıfı hisse senedi planını duyurdu. Bu plan, kurucu Mark Zuckerberg'in oy gücünü korurken varlığının bir kısmını nakde çevirmesine olanak tanıyor."
 date: 2026-10-22T18:06:32.000Z
 category: "borsa"

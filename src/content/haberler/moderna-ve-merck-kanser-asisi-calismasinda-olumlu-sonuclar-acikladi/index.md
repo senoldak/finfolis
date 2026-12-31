@@ -1,5 +1,5 @@
 ---
-title: "Moderna ve Merck kanser aşısı çalışmasında olumlu sonuçlar açıkladı"
+title: "Moderna ve Merck Kanser Aşısı Çalışmasında Olumlu Sonuçlar Açıkladı"
 description: "Moderna ve Merck ortaklığındaki kişiselleştirilmiş kanser aşısı, mesane kanseri denemelerinde umut vadeden erken bulgular gösterdi. Gelişmenin ardından şirket hisselerinde hareketlilik yaşandı."
 date: 2026-12-17T15:08:00.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 4"
   - etiket: "Küresel Mesane Kanseri Teşhisi"
     deger: "635.000"
-grafik: {"baslik":"Şirket hisselerindeki değişim","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Moderna","metin":"25","deger":25},{"etiket":"Merck","metin":"4","deger":4}]}
+grafik: {"baslik":"Şirket Hisselerindeki Değişim","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Moderna","metin":"25","deger":25},{"etiket":"Merck","metin":"4","deger":4}]}
 why_matters: "Kişiselleştirilmiş mRNA kanser aşısının melanom dışındaki tümörlerde de sonuç vermesi, şirketlerin geliştirme programını genişletmesini sağladı."
 key_points:
   - "Moderna ve Merck deneysel kişiselleştirilmiş kanser aşısı çalışmasının erken sonuçlarını açıkladı."

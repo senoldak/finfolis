@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong kripto aracı kurumlarının çekim işlemlerini durdurmasını istedi"
+title: "Hong Kong Kripto Aracı Kurumlarının Çekim İşlemlerini Durdurmasını İstedi"
 description: "Hong Kong Menkul Kıymetler ve Vadeli İşlemler Komisyonu (SFC), yetkisiz transferlere karşı yeterli koruma sağlayamayan kurumların dijital varlık çekim hizmetlerini askıya almasını talep etti. Karar, son bir yılda lisanslı aracı kurumlarda yaşanan siber saldırılar ve müşteri varlığı kayıpları üzerine alındı."
 date: 2026-12-21T12:53:55.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 51"
   - etiket: "İncelenen yetkisiz çekim vakası"
     deger: "4"
-tablo: {"baslik":"Hong Kong veri ihlali bildirimleri karşılaştırması","sutunlar":["Dönem (1 Ocak - 29 Kasım)","Toplam İhlal Bildirimi","Hacker Kaynaklı İhlaller"],"satirlar":[["2025","Belirtilmedi","76"],["2026","339","165"]]}
+tablo: {"baslik":"Hong Kong Veri İhlali Bildirimleri Karşılaştırması","sutunlar":["Dönem (1 Ocak - 29 Kasım)","Toplam İhlal Bildirimi","Hacker Kaynaklı İhlaller"],"satirlar":[["2025","Belirtilmedi","76"],["2026","339","165"]]}
 why_matters: "Kripto varlık güvenliğine yönelik bu sert tedbirler, siber saldırıların arttığı bir ortamda yatırımcı varlıklarını korumayı ve finansal sistemin dijital güvenliğini artırmayı hedefliyor."
 key_points:
   - "SFC, yetkisiz transferleri engelleyemeyen kurumların çekim işlemlerini durdurmasını istedi."

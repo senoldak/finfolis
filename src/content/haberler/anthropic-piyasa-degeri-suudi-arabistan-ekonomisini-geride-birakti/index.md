@@ -1,5 +1,5 @@
 ---
-title: "Anthropic piyasa değeri Suudi Arabistan ekonomisini geride bıraktı"
+title: "Anthropic Piyasa Değeri Suudi Arabistan Ekonomisini Geride Bıraktı"
 description: "Yapay zekâ şirketi Anthropic, halka arzının ardından yaklaşık 1,5 trilyon dolarlık piyasa değerine ulaşarak Suudi Arabistan'ın gayrisafi yurt içi hasılasını aştı. Şirket, 18 Kasım 2026 tarihindeki halka arzında 81,3 milyar dolar toplayarak tarihin en büyük halka arzına imza attı."
 date: 2026-11-19T17:04:33.000Z
 category: "borsa"

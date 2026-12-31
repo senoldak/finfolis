@@ -1,5 +1,5 @@
 ---
-title: "Hamburger Hafen und Logistik 2026 mali yılı kazanç tahminini düşürdü"
+title: "Hamburger Hafen Und Logistik 2026 Mali Yılı Kazanç Tahminini Düşürdü"
 description: "Hamburger Hafen und Logistik AG, güncellenen tahminler doğrultusunda 2026 mali yılı faaliyet kârı beklentisini aşağı çekti. Şirket, Lojistik segmentinde yaklaşık 12 milyon avro tutarında değer düşüklüğü zararı oluştuğunu bildirdi."
 date: 2026-10-26T22:00:33.000Z
 category: "piyasalar"

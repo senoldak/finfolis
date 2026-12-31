@@ -1,5 +1,5 @@
 ---
-title: "TSMC'den yapay zeka etkisiyle rekor kâr"
+title: "TSMC'den Yapay Zeka Etkisiyle Rekor Kâr"
 description: "Taiwan Semiconductor Manufacturing Co., yapay zeka çip talebinin etkisiyle üçüncü çeyrekte net kârını yüzde 68,7 artırdı. Şirket, art arda altıncı çeyrekte de rekor net kâr açıkladı."
 date: 2026-10-15T05:59:57.000Z
 category: "piyasalar"

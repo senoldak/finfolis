@@ -1,5 +1,5 @@
 ---
-title: "Enerji piyasaları Orta Doğu'daki çatışmalara uyum sağlıyor"
+title: "Enerji Piyasaları Orta Doğu'daki Çatışmalara Uyum Sağlıyor"
 description: "Orta Doğu'daki çatışmalara rağmen petrol sevkiyatı savaş öncesi seviyelerin üzerine çıktı. JPMorgan, talebin düşmesiyle petrol fiyatlarının varil başına 90 dolar seviyesinde kalabileceğini öngörüyor."
 date: 2026-10-23T16:41:31.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Nvidia ve Anthropic hisseleri yapay zekâ harcamalarına ilişkin endişelerle değer kaybetti"
+title: "Nvidia ve Anthropic Hisseleri Yapay Zekâ Harcamalarına İlişkin Endişelerle Değer Kaybetti"
 description: "Nvidia hisseleri yüzde 14 düşerken, Claude'un geliştiricisi Anthropic yüzde 8,5 geriledi. Yaşanan düşüş, yapay zekâ sektöründeki harcamaların getirilerine dair soru işaretlerini artırdı."
 date: 2026-11-21T06:11:37.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 3,7"
   - etiket: "Nasdaq Düşüş"
     deger: "yüzde 5,3"
-tablo: {"baslik":"Nvidia ve Anthropic hisse performansları","sutunlar":["Şirket","Günlük Değişim","Kapanış Fiyatı"],"satirlar":[["Nvidia","yüzde 14","125,53 dolar"],["Anthropic","yüzde 8,5","88,91 dolar"]]}
+tablo: {"baslik":"Nvidia ve Anthropic Hisse Performansları","sutunlar":["Şirket","Günlük Değişim","Kapanış Fiyatı"],"satirlar":[["Nvidia","yüzde 14","125,53 dolar"],["Anthropic","yüzde 8,5","88,91 dolar"]]}
 why_matters: "Yapay zekâ altyapısına yapılan devasa harcamaların şirketlerin finansal sonuçlarına ve yatırımcılara ne kadar sürede döneceğine dair belirsizlikler piyasalarda sert düşüşlere yol açıyor."
 key_points:
   - "Nvidia hisseleri 20 Kasım 2026 Cuma günü yüzde 14 düşerek 125,53 dolardan kapandı."

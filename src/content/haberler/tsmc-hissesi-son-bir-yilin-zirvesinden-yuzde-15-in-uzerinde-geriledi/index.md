@@ -1,5 +1,5 @@
 ---
-title: "TSMC hissesi son bir yılın zirvesinden yüzde 15'in üzerinde geriledi"
+title: "TSMC Hissesi Son Bir Yılın Zirvesinden Yüzde 15'in Üzerinde Geriledi"
 description: "TSMC hissesi (ADR) 16 Ekim 2026 tarihinde 412,61 dolar seviyesinden kapandı. Son zirvesine göre gerileme yüzde 15,1 oldu."
 date: 2026-10-15T21:00:00.000Z
 category: "borsa"

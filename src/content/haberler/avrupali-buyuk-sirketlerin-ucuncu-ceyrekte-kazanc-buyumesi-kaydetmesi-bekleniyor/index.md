@@ -1,5 +1,5 @@
 ---
-title: "Avrupalı büyük şirketlerin üçüncü çeyrekte kazanç büyümesi kaydetmesi bekleniyor"
+title: "Avrupalı Büyük Şirketlerin Üçüncü Çeyrekte Kazanç Büyümesi Kaydetmesi Bekleniyor"
 description: "Avrupa'nın önde gelen şirketlerinin üçüncü çeyrekte toplam yüzde 20,7 oranında kazanç büyümesi bildirmesi bekleniyor. Tüketici döngüsel ürünleri sektöründe ise kazançların yüzde 2,6 düşeceği öngörülüyor."
 date: 2026-10-19T06:56:06.000Z
 category: "ekonomi"

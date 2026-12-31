@@ -1,5 +1,5 @@
 ---
-title: "Hindistan hisseleri petrol fiyatlarındaki artışla güne düşüşle başlamaya hazırlanıyor"
+title: "Hindistan Hisseleri Petrol Fiyatlarındaki Artışla Güne Düşüşle Başlamaya Hazırlanıyor"
 description: "Yükselen petrol fiyatları ve ABD Merkez Bankasının politika görünümüne yönelik belirsizlikler Hindistan hisselerini baskılıyor. Petrol fiyatları varil başına 115,7 dolara yükseldi."
 date: 2026-10-28T02:40:16.000Z
 category: "piyasalar"

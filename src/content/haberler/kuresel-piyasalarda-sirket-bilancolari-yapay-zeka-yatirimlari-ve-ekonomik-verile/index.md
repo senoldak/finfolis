@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda şirket bilançoları, yapay zeka yatırımları ve ekonomik veriler öne çıkıyor · 27 Ekim, öğle"
+title: "Küresel Piyasalarda Şirket Bilançoları, Yapay Zeka Yatırımları ve Ekonomik Veriler Öne Çıkıyor · 27 Ekim, Öğle"
 description: "Piyasalarda faiz beklentileri ve yapay zeka harcamaları gündemi belirlerken, çeşitli sektörlerden şirketler bilançolarını açıkladı. Fed anketine göre katılımcıların büyük kısmı bu hafta faiz oranlarında değişiklik beklemiyor."
 date: 2026-10-27T13:30:00.000Z
 category: "piyasalar"

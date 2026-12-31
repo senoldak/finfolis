@@ -1,5 +1,5 @@
 ---
-title: "Singapur'un üçüncü çeyrek büyümesi yavaşladı"
+title: "Singapur'un Üçüncü Çeyrek Büyümesi Yavaşladı"
 description: "Singapur ekonomisi üçüncü çeyrekte yüzde 5,4 büyüyerek bir önceki çeyreğe göre yavaşladı. Bu oran bir önceki çeyrekte yüzde 6,2 idi."
 date: 2026-10-14T00:28:34.000Z
 category: "piyasalar"

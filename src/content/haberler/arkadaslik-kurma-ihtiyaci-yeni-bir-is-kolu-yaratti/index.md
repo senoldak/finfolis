@@ -1,5 +1,5 @@
 ---
-title: "Arkadaşlık kurma ihtiyacı yeni bir iş kolu yarattı"
+title: "Arkadaşlık Kurma İhtiyacı Yeni Bir İş Kolu Yarattı"
 description: "İnsanların sosyalleşme arayışı, yedi haneli gelirler elde eden bir sektörün doğmasına yol açtı. Araştırmalar, özellikle genç yetişkinlerin hafta sonlarında yalnızlık hissettiğini gösteriyor."
 date: 2026-12-13T12:30:00.000Z
 category: "ekonomi"
@@ -14,8 +14,8 @@ rakamlar:
     deger: "60 dolar"
   - etiket: "Yemek etkinliği artışı"
     deger: "yüzde 35"
-tablo: {"baslik":"Arkadaşlık kurma süreleri","sutunlar":["Arkadaşlık Türü","Gereken Süre (Saat)"],"satirlar":[["Sıradan arkadaşlık","40-60"],["Arkadaşlık","80-100"],["Yakın arkadaşlık","200+"]]}
-grafik: {"baslik":"Kuşaklara göre hafta sonu yalnızlık hissi","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Z kuşağı","metin":"51","deger":51},{"etiket":"Y kuşağı","metin":"38","deger":38},{"etiket":"Bebek patlaması kuşağı","metin":"14","deger":14}]}
+tablo: {"baslik":"Arkadaşlık Kurma Süreleri","sutunlar":["Arkadaşlık Türü","Gereken Süre (Saat)"],"satirlar":[["Sıradan arkadaşlık","40-60"],["Arkadaşlık","80-100"],["Yakın arkadaşlık","200+"]]}
+grafik: {"baslik":"Kuşaklara Göre Hafta Sonu Yalnızlık Hissi","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Z kuşağı","metin":"51","deger":51},{"etiket":"Y kuşağı","metin":"38","deger":38},{"etiket":"Bebek patlaması kuşağı","metin":"14","deger":14}]}
 why_matters: "Sosyal izolasyonun artması, insanların arkadaşlık kurma süreçlerini profesyonel hizmetlere devrettiği yeni bir ticari pazarın doğmasına katkı sağlıyor."
 key_points:
   - "Hot & Social yıllık yedi haneli gelir elde ediyor."

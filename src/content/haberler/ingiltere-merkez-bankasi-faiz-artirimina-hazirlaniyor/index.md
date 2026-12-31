@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası faiz artırımına hazırlanıyor"
+title: "İngiltere Merkez Bankası Faiz Artırımına Hazırlanıyor"
 description: "İngiltere Merkez Bankası'nın, artan enflasyonla mücadele kapsamında üç yılı aşkın süredir ilk kez faiz oranlarını yükseltmesi bekleniyor. Finans piyasaları, faizlerin yüzde 3,75 seviyesinden yüzde 4'e çıkarılacağını öngörüyor."
 date: 2026-11-01T09:00:12.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "5 Kasım 2026"
   olay: "Para Politikası Kurulu'nun faiz kararı açıklaması"
-grafik: {"baslik":"Beklenen faiz oranı değişimi","simge":"banka","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Mevcut oran","metin":"3,75","deger":3.75},{"etiket":"Beklenen oran","metin":"4","deger":4}]}
+grafik: {"baslik":"Beklenen Faiz Oranı Değişimi","simge":"banka","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Mevcut oran","metin":"3,75","deger":3.75},{"etiket":"Beklenen oran","metin":"4","deger":4}]}
 why_matters: "İngiltere Merkez Bankası'nın faiz kararı, hem hanehalkının borçlanma maliyetlerini doğrudan etkilemesi hem de ülkedeki yüksek enflasyonla mücadele stratejisinin bir parçası olması nedeniyle piyasalar tarafından yakından izleniyor."
 key_points:
   - "İngiltere Merkez Bankası'nın faizleri yüzde 3,75'ten yüzde 4'e çıkarması bekleniyor"

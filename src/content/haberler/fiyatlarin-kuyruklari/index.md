@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "TÜFE'de en hızlı ve en yavaş artan kalem arasında 117,40 puan"
 coverSitede: false
 uretim: yazi-isleri
-title: "TÜFE'de en hızlı ve en yavaş artan kalem arasında 117,40 puan"
+title: "TÜFE'de En Hızlı ve En Yavaş Artan Kalem Arasında 117,40 Puan"
 description: "Genel enflasyon %29,73'tü; ama alt sınıflara inince bir uçta ayakta tedavi hizmetleri, öbür uçta meyveler duruyor. Üstelik bir yıl önceki uçlarla bugünkü uçlar aynı kalemler değil."
 category: ekonomi
 why_matters: "Genel endeks bir ortalamadır; alt kalemlerin dağılımı, fiyatların bu ortalamanın etrafında ne kadar farklı hareket ettiğini gösterir. Uçların her yıl yer değiştirmesi, tek bir yılın tablosundan kalıcı sonuç çıkarmanın neden zor olduğunu gösteriyor."
@@ -27,7 +27,7 @@ Cevap net: yer değiştiriyorlar. Eylül 2025'te genel TÜFE'nin iki katından f
 ![Çubuk grafik: Eylül 2026’da diğer ayakta tedavi hizmetleri en çok artan, meyveler en az artan alt sınıf oldu: Yıllık değişim: Diğer ayakta tedavi hizmetleri: %116,41, Yükseköğretim: %57,71, Gaz: %55,73, Akaryakıt ve yağlar: %53,76, Konut bakım ve onarım hizmetleri: %48,86, Mobil iletişim hizmetleri: %46,37, Ayakkabılar: %5,36, Spor ve kamp ekipmanı: %4,93, Sağlık sigortası: %4,89, Balık ve su ürünleri: %4,84, Mobil telefon ekipmanları: %2,49, Meyveler: %−0,99, Genel TÜFE: %29,73.](./graf-1.svg)
 *Bir önceki yılın aynı ayına göre değişim, yüzde; kesik çizgi genel TÜFE. Kaynak: TÜİK.*
 
-## Üst uç: iki katı aşan artışlar
+## Üst Uç: İki Katı Aşan Artışlar
 
 Eylül 2026'da listenin tepesinde tek bir kalem açık farkla ayrılıyor. Diğer ayakta tedavi hizmetleri %116,41 arttı. Bu, genel TÜFE'nin 86,68 puan üstünde. Bu kalemin bir yıl önceki yıllık artışı da düşük değildi: Eylül 2025'te %51,48'di. Yani artış bu yıl hızlandı; iki dönem arasındaki fark 64,93 puan.
 
@@ -35,7 +35,7 @@ Tepedeki kalemi diğerleri epey geriden izliyor. Yükseköğretim %57,71, gaz %5
 
 Tepedeki kalemlerin ortak bir yanı var: çoğu hizmet ya da enerji. Mal olarak listede yalnız gaz ve yakıt bulunuyor; ikisi de enerji ürünü. Tepedeki kalemler arasında gıda, giyim ya da ev eşyası yok.
 
-## Alt uç: neredeyse durgun fiyatlar
+## Alt Uç: Neredeyse Durgun Fiyatlar
 
 Listenin altında tablo tam tersine dönüyor. Meyveler ve sert kabuklu meyvelerin yıllık değişimi %-0,99 oldu; verisi yayımlanan alt sınıflar arasında Eylül 2026'da fiyatı düşen tek kalem bu oldu. Mobil telefon ekipmanları %2,49, balıklar ve diğer su ürünleri %4,84 arttı. Sağlık sigortası %4,89, spor, kamp ve açık hava eğlence ekipmanları %4,93, ayakkabılar %5,36 yükseldi.
 
@@ -46,7 +46,7 @@ Alt uçtaki kalemlerin çoğu mal. Telefon cihazı, spor ekipmanı, ayakkabı gi
 ![Eğim grafiği: Bir yıl önce genel rakamın çok üstünde artan meyveler bu yıl en alta indi: Eylül 2025: Ayakta tedavi (diğer): %51,48, Akaryakıt: %22,80, Gaz: %35,45, Kira: %69,09, Sebzeler: %28,37, Taşıtlar: %20,45, Telefon cihazı: %22,50, Meyveler: %67,26; Eylül 2026: Ayakta tedavi (diğer): %116,41, Akaryakıt: %53,76, Gaz: %55,73, Kira: %41,34, Sebzeler: %39,47, Taşıtlar: %12,58, Telefon cihazı: %2,49, Meyveler: %−0,99.](./graf-2.svg)
 *Bir önceki yılın aynı ayına göre değişim, yüzde. Kaynak: TÜİK.*
 
-## Bir yıl geriye: uçlar nerede duruyordu
+## Bir Yıl Geriye: Uçlar Nerede Duruyordu
 
 Şimdi bir yıl geriye, Eylül 2025'e gidelim. O ay genel TÜFE'nin yıllık artışı %33,29'du. Bir yıl sonra bu oran 3,56 puan gerileyerek %29,73'e indi. Genel rakamdaki bu küçük gerileme, alt kalemlerdeki çok daha büyük hareketleri saklıyor.
 
@@ -58,7 +58,7 @@ Ters yönde hareket edenler de var. Akaryakıtın yıllık artışı Eylül 2025
 
 Bazı kalemler ise iki yıl üst üste aynı uçta kaldı. Yükseköğretim Eylül 2025'te %64,59, Eylül 2026'da %57,71 arttı; iki yıl da genel TÜFE'nin çok üstünde kaldı. Mobil telefon ekipmanları Eylül 2025'te %22,50, Eylül 2026'da %2,49 arttı; iki yıl da genel TÜFE'nin altında kaldı. Motorlu taşıtlarda da yön aynıydı: %20,45'ten %12,58'e.
 
-## Aynı grubun içindeki açıklıklar
+## Aynı Grubun İçindeki Açıklıklar
 
 Uçlar yalnız bütün endeks düzeyinde değil, tek bir ana grubun içinde de var. Ana grubun yıllık değişimi, içindeki kalemlerin çok farklı hareketlerini tek bir sayıya indiriyor.
 
@@ -76,13 +76,13 @@ Konut grubunda gaz %55,73, elektrik %27,86 arttı; fark 27,87 puan. Grubun tamam
 ![Boncuk grafik: Ulaştırmada yakıt grubun ortalamasının çok üstünde, taşıtlar çok altında arttı: Ulaştırma: Motorlu taşıtlar: %12,58, Ulaştırma grubu: %35,11, Akaryakıt ve yağlar: %53,76.](./graf-4.svg)
 *Eylül 2026 yıllık değişim, yüzde. Kaynak: TÜİK.*
 
-## Ortada kalanlar
+## Ortada Kalanlar
 
 Uçlara bakarken ortayı unutmamak gerekiyor, çünkü harcamaların önemli bir kısmı genel rakama yakın artan kalemlerden oluşuyor. Eylül 2026'da sıvı ve katı yağlar %27,72, yemeye hazır gıdalar %27,79, elektrik %27,86 arttı. Üçü de genel TÜFE'nin %29,73'lük artışının iki puan kadar altında kaldı. Gıda ve alkolsüz içecekler grubunun tamamı da %27,62 ile aynı bölgedeydi.
 
 Ortadaki bu kalabalık, uçların neden ayrıca incelenmeye değer olduğunu da gösteriyor. Genel endeks ortalamayı verir; alt sınıflar ise ortalamanın etrafındaki dağılımı. Dağılımın genişliği, aynı genel rakamın arkasında ne kadar farklı fiyat hareketlerinin bulunabileceğini ölçer. Bu yazıda ağırlıkları kullanmadığımız için uçların genel rakama katkısını değil, yalnız dağılımın kendisini gösteriyoruz.
 
-## Uçlar başka nasıl okunabilir
+## Uçlar Başka Nasıl Okunabilir
 
 Tabloyu okumanın tek yolu hangi kalemin pahalandığını sormak değil. İki farklı okuma daha mümkün.
 
@@ -92,7 +92,7 @@ Tabloyu okumanın tek yolu hangi kalemin pahalandığını sormak değil. İki f
 
 Üçüncü bir nokta harcama bileşimiyle ilgili. Genel endeks, bütün harcamanın ağırlıklı ortalamasını ölçer; uçlardaki kalemlerin harcama içindeki payı ise kalemden kaleme değişir. Bu yazı alt sınıfların ağırlıklarını kullanmadığı için, uçlardaki hareketlerin genel endeksi ne ölçüde etkilediği konusunda bir şey söylemiyor.
 
-## Bu sıralamanın sınırları
+## Bu Sıralamanın Sınırları
 
 Yıllık değişim, Eylül 2026'yı Eylül 2025 ile karşılaştırıyor. Mevsime duyarlı kalemlerde başka bir ay seçmek sıralamayı değiştirebilir. Meyve ve sebze gibi taze ürünler bu açıdan en hassas kalemler. Eylül, hasat döneminin içinde bir ay; aynı karşılaştırmayı kış aylarından biriyle yapmak taze ürünlerin sırasını değiştirebilir. Bu yüzden meyvelerin dipte, sebzelerin üst sıralarda olmasını Eylül 2026'nın fotoğrafı olarak okumak, bütün yıla genellememek gerekiyor.
 
@@ -104,7 +104,7 @@ Ayrıca EVDS'de bazı alt sınıflar için Eylül 2026 değeri bulunmuyor. Bu ka
 
 Son olarak bu tablo yalnız yıllık yüzde değişimlere bakıyor; kalemlerin fiyat düzeyleri hakkında bir şey söylemiyor. Bir yılda az artan bir kalem uzun dönemde çok pahalanmış olabilir, çok artan bir kalem ise önceki yıllarda geride kalmış olabilir. Uçlardaki bir kalemin yerini yorumlarken bu yüzden tek bir yılın değişimiyle yetinmemek gerekiyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Türkiye Cumhuriyet Merkez Bankası (TCMB) Elektronik Veri Dağıtım Sistemi'nden (EVDS) TÜİK'in 2025 yılı temelli TÜFE serisini çektik. Ana grupların altındaki alt sınıfların (dört haneli kodlar) Eylül 2026 yıllık yüzde değişimlerini EVDS'nin kendi yıllık değişim formülüyle aldık ve büyükten küçüğe sıraladık. Seçtiğimiz kalemler için aynı formülle Eylül 2025 değerlerini de aldık. İki yıllık değişim arasındaki farkı ve aynı grup içindeki iki kalem arasındaki farkı puan olarak hesapladık. Alt sınıfların sepetteki ağırlıklarını kullanmadık.
 

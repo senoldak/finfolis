@@ -1,5 +1,5 @@
 ---
-title: "Megaspeed, Nvidia skandalı sonrası ilk açıklamasını yaptı"
+title: "Megaspeed, Nvidia Skandalı Sonrası İlk Açıklamasını Yaptı"
 description: "Nvidia ile bağlantılı çip skandalının merkezinde yer alan Singapurlu şirket Megaspeed, hakkındaki incelemeler sürerken ilk kez kamuoyuna açıklama yaptı. Şirket, ihracat kurallarına uyum süreçlerini denetlemek üzere bir hukuk firmasıyla anlaştığını duyurdu."
 date: 2026-11-12T15:23:00.000Z
 category: "piyasalar"

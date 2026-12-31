@@ -1,5 +1,5 @@
 ---
-title: "Oracle borçları ve kredi riski yapay zeka piyasalarını endişelendiriyor"
+title: "Oracle Borçları ve Kredi Riski Yapay Zeka Piyasalarını Endişelendiriyor"
 description: "Yapay zeka alanındaki soğuma ve borç yükü, Oracle'ın kredi notunu ve tahvillerini risk altına soktu. Şirketin beş yıllık kredi iflas takası (CDS) primi bir yılda yüzde 287 arttı."
 date: 2026-10-19T15:15:43.000Z
 category: "piyasalar"

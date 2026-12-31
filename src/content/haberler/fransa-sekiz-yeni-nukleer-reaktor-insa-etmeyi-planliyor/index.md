@@ -1,5 +1,5 @@
 ---
-title: "Fransa sekiz yeni nükleer reaktör inşa etmeyi planlıyor"
+title: "Fransa Sekiz Yeni Nükleer Reaktör İnşa Etmeyi Planlıyor"
 description: "Fransa Cumhurbaşkanı Emmanuel Macron, Avrupa'nın yapay zekâ gelişimini desteklemek amacıyla sekiz yeni nükleer reaktör inşa edileceğini açıkladı. Bu yeni reaktörler, ülkenin elektrik şebekesini istikrarlı hale getirmeyi ve düşük karbonlu elektrik sağlamayı hedefliyor."
 date: 2026-12-03T11:00:00.000Z
 category: "piyasalar"

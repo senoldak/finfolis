@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin yapay zekâ güvenlik tehdidi nedeniyle son iki yılın en düşük seviyesine geriledi"
+title: "Bitcoin Yapay Zekâ Güvenlik Tehdidi Nedeniyle Son İki Yılın En Düşük Seviyesine Geriledi"
 description: "Yapay zekâ sistemlerinin şifreleme teknolojilerini kırabileceği endişeleri kripto para piyasalarında sert düşüşe neden oldu. Bitcoin, 3 Aralık 2026 tarihinde yüzde 14 değer kaybetti."
 date: 2026-12-03T17:21:57.000Z
 category: "piyasalar"

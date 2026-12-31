@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankasının aralık ayında faiz artırması muhtemel"
+title: "Avrupa Merkez Bankasının Aralık Ayında Faiz Artırması Muhtemel"
 description: "Avrupa Merkez Bankası Yönetim Konseyi üyesi Joachim Nagel, kötüleşen enflasyon nedeniyle aralık ayında faiz artırılmasının muhtemel olduğunu belirtti. Euro bölgesi enflasyonunun geçen ay yüzde 4 seviyesine ulaştığı tahmin ediliyor."
 date: 2026-11-04T18:00:43.000Z
 category: "piyasalar"

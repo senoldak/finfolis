@@ -1,5 +1,5 @@
 ---
-title: "Brezilya'da seçim sonuçları açıklandı"
+title: "Brezilya'da Seçim Sonuçları Açıklandı"
 description: "Luiz Inácio Lula da Silva, Brezilya devlet başkanlığı seçimini kazandı. Lula oyların yüzde 51,8'ini aldı."
 date: 2026-10-26T02:18:09.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 82,9"
   - etiket: "Lula yaşı"
     deger: "80"
-grafik: {"baslik":"Brezilya devlet başkanlığı seçimi ikinci tur oy oranları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Luiz Inácio Lula da Silva","metin":"51,8","deger":51.8},{"etiket":"Flávio Bolsonaro","metin":"48,2","deger":48.2}]}
+grafik: {"baslik":"Brezilya Devlet Başkanlığı Seçimi İkinci Tur Oy Oranları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Luiz Inácio Lula da Silva","metin":"51,8","deger":51.8},{"etiket":"Flávio Bolsonaro","metin":"48,2","deger":48.2}]}
 why_matters: "Brezilya'daki devlet başkanlığı seçimi sonuçları, ülkenin yüksek kamu borcu ve mali sağlığı ile yeni dönemdeki siyasi dengeler açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Lula oy oranı %51,8"

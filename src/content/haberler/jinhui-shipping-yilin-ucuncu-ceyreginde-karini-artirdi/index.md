@@ -1,5 +1,5 @@
 ---
-title: "Jinhui Shipping yılın üçüncü çeyreğinde kârını artırdı"
+title: "Jinhui Shipping Yılın Üçüncü Çeyreğinde Kârını Artırdı"
 description: "Jinhui Shipping and Transportation Limited, 2026 yılının üçüncü çeyreğinde gelirlerindeki düşüşe rağmen net kârını artırdı. Şirketin net kârı 24,5 milyon dolara ulaştı."
 date: 2026-11-26T22:00:39.000Z
 category: "piyasalar"

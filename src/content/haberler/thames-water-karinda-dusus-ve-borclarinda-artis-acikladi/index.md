@@ -1,5 +1,5 @@
 ---
-title: "Thames Water kârında düşüş ve borçlarında artış açıkladı"
+title: "Thames Water Kârında Düşüş ve Borçlarında Artış Açıkladı"
 description: "İngiltere'nin en büyük su tedarikçisi Thames Water, 30 Eylül ile sona eren ilk altı ayda vergi öncesi kârının düştüğünü bildirdi. Şirket, bu dönemde borçlarının arttığını duyurdu."
 date: 2026-12-03T11:52:52.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "Yeni yılın başı"
   olay: "Ofwat'ın kurtarma planına ilişkin kararını açıklaması bekleniyor"
-grafik: {"baslik":"Thames Water borç durumu","simge":"lira","birimEtiket":"milyar sterlin","birim":1,"satirlar":[{"etiket":"Geçen yıl","metin":"18,52","deger":18.52},{"etiket":"Bu yıl","metin":"19,81","deger":19.81}]}
+grafik: {"baslik":"Thames Water Borç Durumu","simge":"lira","birimEtiket":"milyar sterlin","birim":1,"satirlar":[{"etiket":"Geçen yıl","metin":"18,52","deger":18.52},{"etiket":"Bu yıl","metin":"19,81","deger":19.81}]}
 why_matters: "Şirketin finansal durumu ve olası kamulaştırma riski, İngiltere'nin en büyük su tedarikçisinin hizmet sürekliliği ve altyapı yatırımları açısından kritik bir dönemeçte olduğunu gösteriyor."
 key_points:
   - "Vergi öncesi kâr 156 milyon sterline geriledi"

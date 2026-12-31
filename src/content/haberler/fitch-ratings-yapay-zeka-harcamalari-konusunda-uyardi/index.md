@@ -1,5 +1,5 @@
 ---
-title: "Fitch Ratings yapay zeka harcamaları konusunda uyardı"
+title: "Fitch Ratings Yapay Zeka Harcamaları Konusunda Uyardı"
 description: "Fitch Ratings, Orta Doğu riskleri ve sıkılaşan finansman koşullarının yapay zeka harcama patlamasını tehdit ettiğini bildirdi. Kuruluş, ABD'li büyük teknoloji şirketlerinin 2026 yılı sermaye harcamalarının yüzde 75'ten fazla artarak yaklaşık 700 milyar dolara ulaşacağını öngörüyor."
 date: 2026-10-28T18:16:01.000Z
 category: "borsa"

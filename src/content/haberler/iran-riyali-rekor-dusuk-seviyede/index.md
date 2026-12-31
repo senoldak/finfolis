@@ -1,5 +1,5 @@
 ---
-title: "İran riyali rekor düşük seviyede"
+title: "İran Riyali Rekor Düşük Seviyede"
 description: "Amerika Birleşik Devletleri Hazine Bakanı Scott Bessent, İran riyalinin değer kaybetmesini Weimar Almanya'sındaki hiperenflasyona benzetti. İran'da yıllık enflasyon ekim ayında yüzde 88,7 olarak açıklandı."
 date: 2026-11-30T10:50:14.000Z
 category: "ekonomi"

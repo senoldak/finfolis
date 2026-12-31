@@ -1,5 +1,5 @@
 ---
-title: "Yabancı portföy yatırımcıları ekim ayında hisse senetlerinden satış yaptı"
+title: "Yabancı Portföy Yatırımcıları Ekim Ayında Hisse Senetlerinden Satış Yaptı"
 description: "Yabancı portföy yatırımcıları ekim ayında Hint hisse senetlerinden 521 milyar rupi tutarında çekilme gerçekleştirdi. Küresel rüzgarlar ve yüksek tahvil getirileri yatırımcı duyarlılığını etkiledi."
 date: 2026-10-18T06:33:22.000Z
 category: "piyasalar"

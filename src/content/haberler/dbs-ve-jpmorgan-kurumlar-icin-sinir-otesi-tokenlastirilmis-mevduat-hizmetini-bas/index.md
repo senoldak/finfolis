@@ -1,5 +1,5 @@
 ---
-title: "DBS ve JPMorgan kurumlar için sınır ötesi tokenlaştırılmış mevduat hizmetini başlattı"
+title: "DBS ve JPMorgan Kurumlar İçin Sınır Ötesi Tokenlaştırılmış Mevduat Hizmetini Başlattı"
 description: "DBS Bank ve JPMorgan Chase, kurumların ABD ve Singapur arasında 7 gün 24 saat ABD doları transferi yapabilmesine olanak tanıyan yeni bir hizmeti devreye aldı. İlk müşteri olarak Ant International, küresel hazine ve likidite yönetimi için bu sistemi kullanmaya başladı."
 date: 2026-11-16T04:34:00.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "13,5 trilyon ABD doları"
   - etiket: "2033 öngörülen ödeme hacmi"
     deger: "24 trilyon ABD doları"
-tablo: {"baslik":"Asya sınır ötesi ödeme hacmi projeksiyonu","sutunlar":["Dönem","Hacim (Trilyon ABD Doları)"],"satirlar":[["2025","13,5"],["2033","24"]]}
+tablo: {"baslik":"Asya Sınır Ötesi Ödeme Hacmi Projeksiyonu","sutunlar":["Dönem","Hacim (Trilyon ABD Doları)"],"satirlar":[["2025","13,5"],["2033","24"]]}
 why_matters: "Finansal kurumların sınır ötesi işlemlerde geleneksel bankacılık saatleri ve tatil günlerine bağlı kalmadan, 7 gün 24 saat likidite yönetimi yapabilmesi, dijital ticaretin hızlanması açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "JPMorgan hissesi son altı ay günlük kapanış grafiği: altı ayda +%16,2, son kapanış $346,19"

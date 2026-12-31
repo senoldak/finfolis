@@ -1,5 +1,5 @@
 ---
-title: "ABD ara seçim sonuçlarının Hindistan-ABD ticaret anlaşmasına etkileri"
+title: "ABD Ara Seçim Sonuçlarının Hindistan-ABD Ticaret Anlaşmasına Etkileri"
 description: "ABD ara seçimlerinde Donald Trump’ın Cumhuriyetçi Partisi’nin yaşadığı kayıp, Hindistan ile ABD arasındaki ticaret anlaşması ve yatırım dinamiklerini etkiliyor. Uzmanlar, bu sonucun H-1B vizeleri ve enerji politikaları üzerinde rahatlama sağlayabileceğini belirtiyor."
 date: 2026-11-05T04:06:16.000Z
 category: "piyasalar"

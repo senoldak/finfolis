@@ -1,5 +1,5 @@
 ---
-title: "Kripto para hırsızlıkları 2026 yılında rekor seviyeye ulaştı"
+title: "Kripto Para Hırsızlıkları 2026 Yılında Rekor Seviyeye Ulaştı"
 description: "Kripto varlıklara yönelik siber saldırılarda yaşanan kayıplar 2026 yılında üç katından fazla artış gösterdi. Farklı analiz kuruluşlarının verileri, toplam hırsızlık miktarının 9 milyar dolar ile 10 milyar dolar arasında değiştiğini ortaya koyuyor."
 date: 2026-12-31T03:26:20.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "6,3 milyar dolar"
   - etiket: "Bitcoin fiyatı"
     deger: "51.010,50 dolar"
-tablo: {"baslik":"Yıllara göre kripto hırsızlık verileri","sutunlar":["Kurum","2025 (Milyar $)","2026 (Milyar $)"],"satirlar":[["DefiLlama","2,72","9,06"],["Chainalysis","4,34","10,00"]]}
+tablo: {"baslik":"Yıllara Göre Kripto Hırsızlık Verileri","sutunlar":["Kurum","2025 (Milyar $)","2026 (Milyar $)"],"satirlar":[["DefiLlama","2,72","9,06"],["Chainalysis","4,34","10,00"]]}
 why_matters: "Kripto para hırsızlıklarındaki artış, sektördeki siber güvenlik risklerinin ve yazılım açıklarının önemini ortaya koyuyor."
 key_points:
   - "DefiLlama verilerine göre 2026 yılındaki toplam kayıplar 9,06 milyar dolar oldu."

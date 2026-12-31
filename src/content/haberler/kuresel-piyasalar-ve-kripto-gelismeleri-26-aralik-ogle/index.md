@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve kripto gelişmeleri · 26 Aralık, öğle"
+title: "Küresel Piyasalar ve Kripto Gelişmeleri · 26 Aralık, Öğle"
 description: "Yapay zekâ yatırımları rekor kırarken, kripto sicilindeki hatalar ve Bitcoin piyasasındaki hareketler dikkat çekti. Küresel piyasalarda veri hataları ve kurumsal gelişmeler öne çıktı."
 date: 2026-12-26T13:06:15.000Z
 category: "ekonomi"

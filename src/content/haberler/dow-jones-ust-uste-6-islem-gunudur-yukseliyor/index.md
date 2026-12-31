@@ -1,5 +1,5 @@
 ---
-title: "Dow Jones üst üste 6 işlem günüdür yükseliyor"
+title: "Dow Jones Üst Üste 6 İşlem Günüdür Yükseliyor"
 description: "Dow Jones, üst üste 6 işlem günü yükselerek 50.935,33 puan seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 5,8 artış."
 date: 2026-11-30T21:00:00.000Z
 category: "borsa"

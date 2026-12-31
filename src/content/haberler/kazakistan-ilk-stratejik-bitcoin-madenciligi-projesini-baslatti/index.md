@@ -1,5 +1,5 @@
 ---
-title: "Kazakistan ilk stratejik Bitcoin madenciliği projesini başlattı"
+title: "Kazakistan İlk Stratejik Bitcoin Madenciliği Projesini Başlattı"
 description: "Kazakistan hükümeti, elde edilen kripto varlıkların devlet rezervine aktarılacağı ilk stratejik madencilik projesini devreye aldı. Aralık 2025'te 700 milyon dolarlık fonla kurulan rezerv, ülkenin dijital varlık stratejisinin bir parçası olarak yönetiliyor."
 date: 2026-12-29T13:15:00.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "70"
   - etiket: "Kayıtlı cihaz"
     deger: "470.000"
-tablo: {"baslik":"Stratejik madencilik katılım şartları","sutunlar":["Kriter","Değer"],"satirlar":[["Sözleşme süresi","10 yıl"],["Minimum veri merkezi kapasitesi","150 megavat"],["Minimum cihaz kapasitesi","150 terahash/saniye"]]}
+tablo: {"baslik":"Stratejik Madencilik Katılım Şartları","sutunlar":["Kriter","Değer"],"satirlar":[["Sözleşme süresi","10 yıl"],["Minimum veri merkezi kapasitesi","150 megavat"],["Minimum cihaz kapasitesi","150 terahash/saniye"]]}
 why_matters: "Bu gelişme, Kazakistan'ın kripto madenciliğini düzenli bir devlet politikası haline getirerek dijital varlık rezervini büyütme ve enerji kaynaklarını bu alanda stratejik olarak kullanma çabasını gösteriyor."
 key_points:
   - "Kazakistan ilk stratejik bitcoin madenciliği projesini başlattı"

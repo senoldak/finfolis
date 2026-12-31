@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları küresel arz fazlası beklentileriyle geriledi"
+title: "Petrol Fiyatları Küresel Arz Fazlası Beklentileriyle Geriledi"
 description: "Küresel arz fazlası endişeleri, Suudi Arabistan'ın üretim kesintilerine rağmen petrol fiyatlarında düşüşe yol açtı. Brent petrol 84,09 dolara, ABD tipi ham petrol ise 76,97 dolara geriledi."
 date: 2026-12-15T02:04:11.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "76,97 dolar"
   - etiket: "Suudi üretim kesintisi"
     deger: "yüzde 10"
-grafik: {"baslik":"Petrol fiyatlarında günlük değişim","simge":"sepet","birimEtiket":"dolar","birim":5,"satirlar":[{"etiket":"Brent petrol","metin":"84,09","deger":84.09},{"etiket":"WTI ham petrol","metin":"76,97","deger":76.97}]}
+grafik: {"baslik":"Petrol Fiyatlarında Günlük Değişim","simge":"sepet","birimEtiket":"dolar","birim":5,"satirlar":[{"etiket":"Brent petrol","metin":"84,09","deger":84.09},{"etiket":"WTI ham petrol","metin":"76,97","deger":76.97}]}
 why_matters: "Petrol fiyatlarındaki değişimler, küresel enerji maliyetlerini ve enflasyon beklentilerini doğrudan etkilediği için piyasalar tarafından yakından izleniyor."
 key_points:
   - "Brent petrol 84,09 dolara geriledi"

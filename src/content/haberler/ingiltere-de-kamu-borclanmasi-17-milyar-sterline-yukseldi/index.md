@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de kamu borçlanması 17 milyar sterline yükseldi"
+title: "İngiltere'de Kamu Borçlanması 17 Milyar Sterline Yükseldi"
 description: "İngiltere'de kamu sektörü net borçlanması, borç faiz maliyetlerindeki artışın etkisiyle geçen ay 17 milyar sterlin seviyesine ulaştı. Bu rakam, ekonomistlerin 18 milyar sterlinlik beklentisinin bir miktar altında kaldı."
 date: 2026-11-20T09:05:12.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3,1 trilyon sterlin"
   - etiket: "GSYH'ye oran"
     deger: "yüzde 95,8"
-tablo: {"baslik":"İngiltere kamu borçlanması tahminleri (OBR)","sutunlar":["Dönem","Tahmin aşımı (milyar sterlin)"],"satirlar":[["Bu yıl","18"],["2027/28","16"],["Sonraki yıllar (ortalama)","11"]]}
+tablo: {"baslik":"İngiltere Kamu Borçlanması Tahminleri (OBR)","sutunlar":["Dönem","Tahmin aşımı (milyar sterlin)"],"satirlar":[["Bu yıl","18"],["2027/28","16"],["Sonraki yıllar (ortalama)","11"]]}
 why_matters: "İngiltere'de artan borç faiz maliyetleri, hükümetin kamu maliyesini dengede tutma hedefleri ve bütçe planlaması üzerinde baskı oluşturuyor."
 cover: kapak.png
 coverAlt: "GBP/USD paritesi son altı ay günlük kapanış grafiği: altı ayda −%2,1, son kapanış 1,3147"

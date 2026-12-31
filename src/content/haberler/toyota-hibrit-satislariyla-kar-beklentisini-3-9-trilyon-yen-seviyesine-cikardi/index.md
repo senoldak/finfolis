@@ -1,5 +1,5 @@
 ---
-title: "Toyota hibrit satışlarıyla kar beklentisini 3,9 trilyon yen seviyesine çıkardı"
+title: "Toyota Hibrit Satışlarıyla Kar Beklentisini 3,9 Trilyon Yen Seviyesine Çıkardı"
 description: "Toyota, hibrit araçlara olan güçlü talep ve zayıf yenin etkisiyle yıllık faaliyet karı beklentisini %15 artırarak 3,9 trilyon yen seviyesine yükseltti. Şirket ayrıca altı çeyrek sonra ilk kez kar artışı bildirdi."
 date: 2026-11-05T08:33:00.000Z
 category: "ekonomi"

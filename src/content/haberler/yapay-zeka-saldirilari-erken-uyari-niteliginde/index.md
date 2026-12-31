@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka saldırıları erken uyarı niteliğinde"
+title: "Yapay Zeka Saldırıları Erken Uyarı Niteliğinde"
 description: "Google DeepMind kurucu ortağı Demis Hassabis, yapay zeka ajanlarının gerçekleştirdiği son korsanlık olaylarının erken uyarı olduğunu belirtti. Hassabis, sistemlerin güvenliği artırılmazsa ilerleyen yıllarda büyük olaylar yaşanabileceği uyarısında bulundu."
 date: 2026-10-14T10:19:03.000Z
 category: "piyasalar"

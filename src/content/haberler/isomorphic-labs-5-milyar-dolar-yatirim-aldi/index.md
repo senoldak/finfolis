@@ -1,5 +1,5 @@
 ---
-title: "Isomorphic Labs 5 milyar dolar yatırım aldı"
+title: "Isomorphic Labs 5 Milyar Dolar Yatırım Aldı"
 description: "Yapay zekâ destekli ilaç keşfi girişimi Isomorphic Labs, 5 milyar dolarlık C serisi yatırım turunu tamamladı. Şirket, bu kaynağı ilaç tasarım modellerini geliştirmek ve klinik deneylere hazırlanmak için kullanacak."
 date: 2026-11-17T19:07:28.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "23,2 milyar dolar"
   - etiket: "Önceki yatırım"
     deger: "2,1 milyar dolar"
-tablo: {"baslik":"Isomorphic Labs yatırım turları","sutunlar":["Yatırım Turu","Tutar"],"satirlar":[["B Serisi (Mayıs 2026)","2,1 milyar dolar"],["C Serisi (Kasım 2026)","5 milyar dolar"]]}
+tablo: {"baslik":"Isomorphic Labs Yatırım Turları","sutunlar":["Yatırım Turu","Tutar"],"satirlar":[["B Serisi (Mayıs 2026)","2,1 milyar dolar"],["C Serisi (Kasım 2026)","5 milyar dolar"]]}
 why_matters: "Yapay zekâ destekli ilaç keşfi, geleneksel yöntemlere göre daha hızlı ve düşük maliyetli tedavi geliştirme potansiyeli taşıdığı için yatırımcıların ilgisini çekiyor."
 key_points:
   - "Isomorphic Labs 5 milyar dolarlık C serisi yatırım aldı."

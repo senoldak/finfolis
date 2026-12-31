@@ -1,5 +1,5 @@
 ---
-title: "Amerika Merkez Bankasının faiz artırması bekleniyor"
+title: "Amerika Merkez Bankasının Faiz Artırması Bekleniyor"
 description: "Ekonomistler, enflasyonun yüksek seyretmesi nedeniyle 25 baz puanlık artışı en olası senaryo olarak değerlendiriyor. Karar 9 Aralık 2026 tarihinde açıklanacak."
 date: 2026-12-06T01:53:00.000Z
 category: "ekonomi"

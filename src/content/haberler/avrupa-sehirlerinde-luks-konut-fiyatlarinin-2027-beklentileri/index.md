@@ -1,5 +1,5 @@
 ---
-title: "Avrupa şehirlerinde lüks Konut fiyatlarının 2027 beklentileri açıklandı"
+title: "Avrupa Şehirlerinde Lüks Konut Fiyatlarının 2027 Beklentileri Açıklandı"
 description: "Knight Frank raporuna göre, Avrupa'nın büyük şehirlerinin çoğunda piyasanın en pahalı konutlarında 2027 yılında fiyat artışı bekleniyor. Londra ise fiyat düşüşü öngörülen tek Avrupa şehri olarak ayrışıyor."
 date: 2026-12-25T11:00:15.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 3,5"
   - etiket: "Milan artış beklentisi"
     deger: "yüzde 3"
-tablo: {"baslik":"2027 lüks Konut fiyat beklentileri","sutunlar":["Şehir","Beklenen Değişim (Yüzde)"],"satirlar":[["Monaco","+5"],["Madrid","+3,5"],["Milan","+3"],["Lizbon","+3"],["Cenevre","+3"],["Paris","+2"],["Zürih","+1,5"],["Londra","-3"]]}
+tablo: {"baslik":"2027 Lüks Konut Fiyat Beklentileri","sutunlar":["Şehir","Beklenen Değişim (Yüzde)"],"satirlar":[["Monaco","+5"],["Madrid","+3,5"],["Milan","+3"],["Lizbon","+3"],["Cenevre","+3"],["Paris","+2"],["Zürih","+1,5"],["Londra","-3"]]}
 why_matters: "Vergi politikaları, siyasi gelişmeler ve borçlanma maliyetlerindeki değişimler, Avrupa genelinde lüks konut piyasalarının seyrini ve şehirler arasındaki fiyat beklentilerini doğrudan etkilemektedir."
 cover: kapak.png
 coverAlt: "Monaco artış beklentisi %5"

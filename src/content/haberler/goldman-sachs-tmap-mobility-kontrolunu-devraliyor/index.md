@@ -1,5 +1,5 @@
 ---
-title: "Goldman Sachs, TMAP Mobility'nin kontrolünü devralıyor"
+title: "Goldman Sachs, TMAP Mobility'nin Kontrolünü Devralıyor"
 description: "ABD merkezli yatırım bankası Goldman Sachs, Güney Kore'nin en çok kullanılan navigasyon uygulamasının işletmecisi TMAP Mobility'nin yüzde 81,5 hissesini yaklaşık 449 milyon dolara satın alıyor."
 date: 2026-12-24T08:51:45.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "24 Aralık 2026"
   olay: "TMAP Mobility tarafından anlaşmanın detayları kamuoyuna duyuruldu."
-tablo: {"baslik":"TMAP Mobility ortaklık değişimi","sutunlar":["Hissedar","Eski Pay (yüzde)","Yeni Pay (yüzde)"],"satirlar":[["Goldman Sachs","0","81,5"],["SK Square","69,8","10"]]}
+tablo: {"baslik":"TMAP Mobility Ortaklık Değişimi","sutunlar":["Hissedar","Eski Pay (yüzde)","Yeni Pay (yüzde)"],"satirlar":[["Goldman Sachs","0","81,5"],["SK Square","69,8","10"]]}
 why_matters: "Küresel bir yatırım devinin Güney Kore'nin lider navigasyon uygulamasına hakim olması, yapay zekâ tabanlı mobilite çözümlerinin uluslararası pazara açılmasını hızlandırabilir."
 key_points:
   - "Goldman Sachs, TMAP'in yüzde 81,5 hissesini 449 milyon dolara alıyor."

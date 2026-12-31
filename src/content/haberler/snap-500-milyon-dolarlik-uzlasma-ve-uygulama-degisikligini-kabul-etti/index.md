@@ -1,5 +1,5 @@
 ---
-title: "Snap 500 milyon dolarlık uzlaşma ve uygulama değişikliğini kabul etti"
+title: "Snap 500 Milyon Dolarlık Uzlaşma ve Uygulama Değişikliğini Kabul Etti"
 description: "Snapchat'in çatı şirketi Snap, çocukları platforma bağımlı hale getirdiği iddialarını sonlandırmak için 500 milyon dolara kadar ödeme yapacak. Uzlaşma haberiyle şirketin hisseleri 30 Aralık 2026'da değer kazandı."
 date: 2026-12-30T17:48:08.000Z
 category: "ekonomi"

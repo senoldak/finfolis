@@ -1,5 +1,5 @@
 ---
-title: "Çin çip hisseleri rekor günlük artış kaydetti"
+title: "Çin Çip Hisseleri Rekor Günlük Artış Kaydetti"
 description: "Çin'de çip hisseleri, Pekin yönetiminin piyasalara daha geniş destek sinyali vermesinin ardından rekor düzeyde günlük artış kaydetti. CSI Yarı İletken endeksi yüzde 17,6 yükseldi."
 date: 2026-11-27T10:13:44.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 4"
   - etiket: "Hang Seng Artışı"
     deger: "yüzde 2"
-grafik: {"baslik":"Çin borsalarında günlük artışlar","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"CSI Yarı İletken","metin":"17,6","deger":17.6},{"etiket":"STAR","metin":"14","deger":14},{"etiket":"CSI 300","metin":"4","deger":4},{"etiket":"Hang Seng","metin":"2","deger":2}]}
+grafik: {"baslik":"Çin Borsalarında Günlük Artışlar","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"CSI Yarı İletken","metin":"17,6","deger":17.6},{"etiket":"STAR","metin":"14","deger":14},{"etiket":"CSI 300","metin":"4","deger":4},{"etiket":"Hang Seng","metin":"2","deger":2}]}
 why_matters: "Çin yönetiminin piyasaları desteklemek için devlet fonlarını devreye sokma adımı, yatırımcı güvenini tazelemeyi ve piyasalardaki likidite baskısını hafifletmeyi amaçlıyor."
 key_points:
   - "CSI Yarı İletken endeksi yüzde 17,6 yükseldi."

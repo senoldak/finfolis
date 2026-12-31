@@ -1,5 +1,5 @@
 ---
-title: "Sky ekosisteminin USDC rezervleri tek bir cüzdanda tutuluyor"
+title: "Sky Ekosisteminin USDC Rezervleri Tek Bir Cüzdanda Tutuluyor"
 description: "Sky ekosistemi, 2,7 milyar dolarlık USDC rezervini tek bir Ethereum cüzdanında saklıyor. Bu durum, olası bir mahkeme kararıyla rezervlerin dondurulması riskini beraberinde getiriyor."
 date: 2026-11-19T13:17:06.000Z
 category: "kripto"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "102 milyon dolar"
   - etiket: "DAI ve USDS toplam arzı"
     deger: "8 milyar dolar"
-tablo: {"baslik":"Sky ekosistemi cüzdan verileri","sutunlar":["Kategori","Tutar"],"satirlar":[["Toplam USDC rezervi","2,7 milyar dolar"],["Yasa dışı bağlantılı işlemler","518 milyon dolar"],["Kuzey Kore bağlantılı işlemler","102 milyon dolar"],["DAI ve USDS toplam arzı","8 milyar dolar"]]}
-grafik: {"baslik":"Yasa dışı bağlantılı işlem hacmi","simge":"lira","birimEtiket":"milyon dolar","birim":50,"satirlar":[{"etiket":"Toplam Yasa Dışı İşlem","metin":"518","deger":518},{"etiket":"Kuzey Kore Bağlantılı","metin":"102","deger":102}]}
+tablo: {"baslik":"Sky Ekosistemi Cüzdan Verileri","sutunlar":["Kategori","Tutar"],"satirlar":[["Toplam USDC rezervi","2,7 milyar dolar"],["Yasa dışı bağlantılı işlemler","518 milyon dolar"],["Kuzey Kore bağlantılı işlemler","102 milyon dolar"],["DAI ve USDS toplam arzı","8 milyar dolar"]]}
+grafik: {"baslik":"Yasa Dışı Bağlantılı İşlem Hacmi","simge":"lira","birimEtiket":"milyon dolar","birim":50,"satirlar":[{"etiket":"Toplam Yasa Dışı İşlem","metin":"518","deger":518},{"etiket":"Kuzey Kore Bağlantılı","metin":"102","deger":102}]}
 why_matters: "Rezervlerin tek bir cüzdanda toplanması, Circle'a yönelik tek bir yasal müdahalenin tüm ekosistemin likiditesini dondurma riskini doğuruyor."
 key_points:
   - "Sky ekosistemi 2,7 milyar dolarlık USDC rezervini tek bir cüzdanda tutuyor."
@@ -28,16 +28,16 @@ coverAlt: "Küresel · Sky ekosisteminin USDC rezervleri tek bir cüzdanda tutul
 coverSitede: false
 ---
 
-### Rezervin işleyişi ve önemi
+### Rezervin İşleyişi ve Önemi
 
 Sky ekosistemi (eski adıyla MakerDAO), yaklaşık 2,7 milyar dolarlık USDC rezervini tek bir Ethereum cüzdanında tutuyor. Bu cüzdan, Peg Stability Module (PSM) olarak adlandırılan ve USDC ile USDS ve DAI tokenleri arasında 1:1 oranında takas imkânı sağlayan bir mekanizmanın parçası olarak işlev görüyor. PSM, piyasadaki DAI ve USDS arzına likidite ve istikrar desteği sağlıyor. Bu iki stablecoin'in toplam arzı 8 milyar doları aşıyor. PSM'nin rezervi, toplam arzdan daha küçük olsa da, bu mekanizmanın erişilebilirliği ekosistemin genel sağlığı açısından kritik bir öneme sahip.
 
-### Güvenlik ve dondurulma riski
+### Güvenlik ve Dondurulma Riski
 
 Blockchain analiz firması Inca Digital'in yaptığı incelemeler, bu cüzdan üzerinden yasa dışı faaliyetlerle bağlantılı yüz milyonlarca dolarlık işlem yapıldığını ortaya koydu. 19 Kasım 2026 tarihli verilere göre, bu işlemlerin 518 milyon dolarlık kısmı siber suçlarla bağlantılı. Bu tutarın 102 milyon dolarlık bölümünün ise Kuzey Koreli bilgisayar korsanlarıyla ilişkili olduğu belirtiliyor. 
 
 USDC'nin ihraççısı olan Circle şirketine ulaşacak bir mahkeme kararı, sadece şüpheli işlemleri değil, cüzdandaki tüm rezervi dondurma potansiyeline sahip. Bu durum, ekosistemin likidite yapısı için bir belirsizlik unsuru oluşturuyor.
 
-### Neden bu cüzdan tercih ediliyor?
+### Neden Bu Cüzdan Tercih Ediliyor?
 
 Inca Digital'in analizine göre, kötü niyetli aktörlerin bu takas modülünü kullanmasının temel bir mantığı bulunuyor. USDC, ihraççısı tarafından dondurulabilen bir varlık olduğu için, yasa dışı faaliyet yürüten kişiler bu varlıktan hızla çıkış yapmak istiyor. PSM, derin likiditeye sahip 1:1 oranlı bir takas modülü sunduğu için bu aktörlere hızlı bir çıkış yolu sağlıyor. Bu durum, compliance (uyum) ekiplerinin dikkatini çeken bir detay olarak raporlarda yer alıyor.

@@ -1,5 +1,5 @@
 ---
-title: "Net göç tersine dönerken istihdam kayıpları trend olacak"
+title: "Net Göç Tersine Dönerken İstihdam Kayıpları Trend Olacak"
 description: "ABD, 72 yılda ilk kez net göç kaybı kaydetti. Oxford Economics, gelecek iki yılda net göçün yılda eksi 200.000 olacağını öngörüyor."
 date: 2026-12-19T19:43:14.000Z
 category: "ekonomi"

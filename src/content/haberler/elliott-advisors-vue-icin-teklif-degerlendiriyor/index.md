@@ -1,5 +1,5 @@
 ---
-title: "Elliott Advisors, Vue için teklif değerlendiriyor"
+title: "Elliott Advisors, Vue İçin Teklif Değerlendiriyor"
 description: "Waterstones'un sahibi olan yatırım şirketi, Avrupa'nın en büyük sinema zinciri Vue'yu satın almak için görüşmeler yürütüyor. Şirketin yıl sonuna kadar resmi bir teklif sunması bekleniyor."
 date: 2026-12-22T09:01:12.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "2.000"
   - etiket: "Toplam lokasyon"
     deger: "225"
-tablo: {"baslik":"Vue sinema zincirinin operasyonel verileri","sutunlar":["Kategori","Değer"],"satirlar":[["Toplam lokasyon","225"],["İngiltere'deki lokasyon","91"],["Toplam perde sayısı","2.000"]]}
+tablo: {"baslik":"Vue Sinema Zincirinin Operasyonel Verileri","sutunlar":["Kategori","Değer"],"satirlar":[["Toplam lokasyon","225"],["İngiltere'deki lokasyon","91"],["Toplam perde sayısı","2.000"]]}
 why_matters: "Avrupa'nın en büyük sinema zincirinin olası satışı, akış servislerinin popülaritesi karşısında sinema sektörünün geleceğinin sorgulandığı bir dönemde önem taşıyor."
 key_points:
   - "Elliott Advisors, Vue için 1,5 milyar sterlinlik teklif değerlendiriyor"

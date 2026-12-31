@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda çip kararları ve emtia hareketleri · 24 Aralık, kapanış"
+title: "Küresel Piyasalarda Çip Kararları ve Emtia Hareketleri · 24 Aralık, Kapanış"
 description: "ABD ve Çin ticaret ateşkesini uzatırken, küresel borsalar ve Bitcoin yükseliş kaydetti. Petrol fiyatları ise Hürmüz Boğazı'ndaki gerilimlere rağmen sakin seyretti."
 date: 2026-12-25T04:08:27.000Z
 category: "ekonomi"

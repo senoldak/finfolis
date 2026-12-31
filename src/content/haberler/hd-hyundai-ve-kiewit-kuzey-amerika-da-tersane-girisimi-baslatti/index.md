@@ -1,5 +1,5 @@
 ---
-title: "HD Hyundai ve Kiewit Kuzey Amerika'da tersane girişimi başlattı"
+title: "HD Hyundai ve Kiewit Kuzey Amerika'da Tersane Girişimi Başlattı"
 description: "HD Hyundai, Amerika Birleşik Devletleri'nde yeni bir tersane kurmak amacıyla Kiewit ile ortak girişim anlaşması imzaladı. Proje kapsamında yaklaşık 3.000 kişilik yerel istihdam yaratılması öngörülüyor."
 date: 2026-10-23T21:00:39.000Z
 category: "piyasalar"

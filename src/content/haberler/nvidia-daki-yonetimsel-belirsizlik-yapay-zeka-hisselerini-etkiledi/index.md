@@ -1,5 +1,5 @@
 ---
-title: "Nvidia'daki yönetimsel belirsizlik yapay zeka hisselerini etkiledi"
+title: "Nvidia'daki Yönetimsel Belirsizlik Yapay Zeka Hisselerini Etkiledi"
 description: "Nvidia CEO'su Jensen Huang ile ilgili iddiaların ardından şirketin piyasa değeri gerilerken, yapay zeka sektöründeki hisselerde genel bir düşüş gözlendi. Nvidia hisseleri piyasa öncesi işlemlerde yüzde 7,8 değer kaybetti."
 date: 2026-11-12T13:15:32.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "12 Kasım 2026"
   olay: "Yapay zeka bağlantılı şirketlerin hisselerinde yaşanan genel düşüş."
-tablo: {"baslik":"Yapay zeka bağlantılı şirketlerde hisse değişimi","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["Nebius","-10,7"],["CoreWeave","-6,0"],["Sandisk","-5,1"],["Micron Technology","-3,4"],["Western Digital","-3,2"],["AMD","+1,7"],["Broadcom","+0,8"]]}
+tablo: {"baslik":"Yapay Zeka Bağlantılı Şirketlerde Hisse Değişimi","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["Nebius","-10,7"],["CoreWeave","-6,0"],["Sandisk","-5,1"],["Micron Technology","-3,4"],["Western Digital","-3,2"],["AMD","+1,7"],["Broadcom","+0,8"]]}
 why_matters: "Nvidia, yapay zeka altyapısının finansmanında kilit bir rol oynadığı için şirketteki yönetimsel kriz ve değer kaybı, sektörün finansman yapısını ve piyasa güvenini etkiliyor."
 key_points:
   - "Nvidia'nın piyasa değeri, soruşturma duyurusundan bu yana yaklaşık 300 milyar dolar azaldı."

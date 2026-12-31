@@ -1,5 +1,5 @@
 ---
-title: "Nike'ın kredi notu düşürüldü"
+title: "Nike'ın Kredi Notu Düşürüldü"
 description: "Moody's, şirketin yeniden yapılanma sürecinin beklenenden uzun sürmesi ve nakit akışındaki baskılar nedeniyle Nike'ın kredi notunu A2'den A3 seviyesine indirdi. Görünümün negatif olduğu belirtilen kararda, 2027-2029 mali yılları arasında yıllık 800 milyon dolar ile 1,2 milyar dolar arasında negatif serbest nakit akışı öngörülüyor."
 date: 2026-12-04T02:48:30.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "12-18 ay"
   olay: "Görünümün negatif olması nedeniyle yeni bir not indirimi riski veya operasyonel toparlanma ile durağan görünüme dönüş ihtimali."
-tablo: {"baslik":"Nike için borçluluk ve faiz karşılama projeksiyonları","sutunlar":["Dönem","Borç/FAVÖK","FAVÖK/Faiz"],"satirlar":[["2028 Mali Yılı","2,9 kat","6 katın altı"],["2029 Mali Yılı","2,3 kat","8,1 kat"]]}
+tablo: {"baslik":"Nike İçin Borçluluk ve Faiz Karşılama Projeksiyonları","sutunlar":["Dönem","Borç/FAVÖK","FAVÖK/Faiz"],"satirlar":[["2028 Mali Yılı","2,9 kat","6 katın altı"],["2029 Mali Yılı","2,3 kat","8,1 kat"]]}
 why_matters: "Şirketin kredi notundaki düşüş, yatırımcıların Nike'ın yeniden yapılanma sürecindeki uygulama risklerini ve nakit akışındaki zayıflığı yakından izlediğini gösteriyor."
 key_points:
   - "Moody's, Nike'ın kredi notunu A2'den A3 seviyesine indirdi."

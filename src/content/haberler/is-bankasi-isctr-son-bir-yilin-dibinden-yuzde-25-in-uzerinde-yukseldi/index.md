@@ -1,5 +1,5 @@
 ---
-title: "İş Bankası (ISCTR) son bir yılın dibinden yüzde 25'in üzerinde yükseldi"
+title: "İş Bankası (ISCTR) Son Bir Yılın Dibinden Yüzde 25'in Üzerinde Yükseldi"
 description: "İş Bankası (ISCTR), son 12 ayın en düşük kapanışı olan 11,01 TL seviyesinin yüzde 26,2 üzerinde; son kapanış 13,90 TL."
 date: 2026-12-28T21:00:00.000Z
 category: "borsa"

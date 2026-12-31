@@ -1,5 +1,5 @@
 ---
-title: "Zetwerk Manufacturing Business payları işlem görmeye başlıyor"
+title: "Zetwerk Manufacturing Business Payları İşlem Görmeye Başlıyor"
 description: "Zetwerk Manufacturing Business payları BSE ve NSE borsalarında işlem görmeye hazırlanıyor. Halka arz büyüklüğü 50,1233 milyar rupi olarak açıklandı."
 date: 2026-10-23T02:18:56.000Z
 category: "piyasalar"

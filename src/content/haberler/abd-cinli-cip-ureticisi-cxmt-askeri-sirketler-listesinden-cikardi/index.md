@@ -1,5 +1,5 @@
 ---
-title: "ABD, Çinli çip üreticisi CXMT'yi askeri şirketler listesinden çıkardı"
+title: "ABD, Çinli Çip Üreticisi CXMT'yi Askeri Şirketler Listesinden Çıkardı"
 description: "Pentagon, Çinli bellek çipi üreticisi CXMT'yi askeri destek sağladığı iddiasıyla tuttuğu listeden çıkardığını duyurdu. Karar, 28 Aralık 2026 tarihli Federal Sicil bildiriminde yer aldı."
 date: 2026-12-28T22:18:04.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "54,4 milyar yuan"
   - etiket: "Hisse düşüşü"
     deger: "yüzde 2-4"
-tablo: {"baslik":"Çip üreticilerinin piyasa durumu","sutunlar":["Şirket","Durum"],"satirlar":[["CXMT","Listeden çıkarıldı"],["Micron","Hisse düştü"],["SK Hynix","Hisse düştü"]]}
+tablo: {"baslik":"Çip Üreticilerinin Piyasa Durumu","sutunlar":["Şirket","Durum"],"satirlar":[["CXMT","Listeden çıkarıldı"],["Micron","Hisse düştü"],["SK Hynix","Hisse düştü"]]}
 why_matters: "ABD'nin teknoloji kısıtlamaları ve Çinli şirketlerin küresel tedarik zincirindeki konumu, piyasa değerlemeleri ve iki ülke arasındaki ticari ilişkiler açısından takip ediliyor."
 key_points:
   - "Pentagon, CXMT'yi askeri şirketler listesinden çıkardı."

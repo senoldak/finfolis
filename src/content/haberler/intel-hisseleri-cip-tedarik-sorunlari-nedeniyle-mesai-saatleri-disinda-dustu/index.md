@@ -1,5 +1,5 @@
 ---
-title: "Intel hisseleri çip tedarik sorunları nedeniyle mesai saatleri dışında düştü"
+title: "Intel Hisseleri Çip Tedarik Sorunları Nedeniyle Mesai Saatleri Dışında Düştü"
 description: "Intel hisseleri, zayıf kişisel bilgisayar pazarı ve üretim sıkıntıları nedeniyle Wall Street'te mesai sonrası işlemlerde yüzde 23 oranında değer kaybetti. Şirket, üçüncü çeyrekte gelirinin yüzde 21 artarak 16,51 milyar dolara ulaştığını bildirdi."
 date: 2026-10-30T07:15:24.000Z
 category: "ekonomi"

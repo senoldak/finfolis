@@ -1,5 +1,5 @@
 ---
-title: "ABD finans sektörü ETF'i (XLF) son 8 ayın en sert günlük düşüşünü yaşadı"
+title: "ABD Finans Sektörü ETF'i (XLF) Son 8 Ayın En Sert Günlük Düşüşünü Yaşadı"
 description: "ABD finans sektörü ETF'i (XLF), 5 Kasım 2026 günü bir önceki kapanışa göre yüzde 2,9 gerileyerek $57,50 seviyesinden kapandı."
 date: 2026-11-04T21:00:00.000Z
 category: "borsa"

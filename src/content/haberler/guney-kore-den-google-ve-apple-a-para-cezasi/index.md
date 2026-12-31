@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore'den Google ve Apple'a para cezası"
+title: "Güney Kore'den Google ve Apple'a Para Cezası"
 description: "Güney Kore, yerel geliştiricilere kendi uygulama ödeme sistemlerini dayattıkları gerekçesiyle Google ve Apple şirketlerine toplam 63,7 milyar won ceza kesti. Bu ceza ABD doları cinsinden 47,6 milyon ediyor."
 date: 2026-10-28T15:51:38.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Ekim 2026"
   olay: "Karar sonrası şirketlerin talimatlara vereceği yanıtlar ve atacağı adımlar izleniyor."
-grafik: {"baslik":"Google ve Apple şirketlerine verilen para cezaları","simge":"lira","birimEtiket":"milyon dolar","birim":2,"satirlar":[{"etiket":"Google","metin":"32","deger":32},{"etiket":"Apple","metin":"15,5","deger":15.5}]}
+grafik: {"baslik":"Google ve Apple Şirketlerine Verilen Para Cezaları","simge":"lira","birimEtiket":"milyon dolar","birim":2,"satirlar":[{"etiket":"Google","metin":"32","deger":32},{"etiket":"Apple","metin":"15,5","deger":15.5}]}
 why_matters: "Güney Kore'nin uygulamaya koyduğu bu karar, teknoloji devlerinin uygulama mağazalarındaki ödeme ve komisyon politikalarının yerel düzenleyiciler tarafından nasıl denetlendiğini göstermesi açısından önem taşıyor."
 key_points:
   - "Güney Kore Google ve Apple'a toplam 63,7 milyar won ceza kesti"

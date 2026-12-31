@@ -1,5 +1,5 @@
 ---
-title: "İspanya borsası seçim sonuçlarının ardından yükseldi"
+title: "İspanya Borsası Seçim Sonuçlarının Ardından Yükseldi"
 description: "İspanya'nın gösterge borsa endeksi IBEX 35, sağ partilerin seçim çoğunluğunu kazanmasının ardından açılışta yüzde 1'den fazla yükseldi. Endeks daha sonra kazanımlarını geri vererek yatay bir seyir izledi."
 date: 2026-11-30T09:51:51.000Z
 category: "ekonomi"

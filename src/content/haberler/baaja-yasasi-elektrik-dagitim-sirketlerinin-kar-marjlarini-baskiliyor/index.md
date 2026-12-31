@@ -1,5 +1,5 @@
 ---
-title: "BAAJA yasası elektrik dağıtım şirketlerinin kâr marjlarını baskılıyor"
+title: "BAAJA Yasası Elektrik Dağıtım Şirketlerinin Kâr Marjlarını Baskılıyor"
 description: "ABD'de yürürlüğe giren Bipartisan American Affordability and Jobs Act (BAAJA), elektrik dağıtım şirketlerinin sermaye harcamalarını azaltma riski taşıyor. 22 Aralık 2026 itibarıyla sektör, hem yeni düzenlemeler hem de yapay zekâ kaynaklı artan enerji talebiyle karşı karşıya."
 date: 2026-12-22T22:00:00.000Z
 category: "piyasalar"

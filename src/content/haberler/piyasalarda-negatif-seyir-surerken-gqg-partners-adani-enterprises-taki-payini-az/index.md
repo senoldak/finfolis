@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda negatif seyir sürerken GQG Partners Adani Enterprises'taki payını azalttı · 2 Aralık, öğle"
+title: "Piyasalarda Negatif Seyir Sürerken GQG Partners Adani Enterprises'taki Payını Azalttı · 2 Aralık, Öğle"
 description: "Hisse senedi piyasaları art arda ikinci günde de negatif seyir izledi. GQG Partners, Adani Enterprises şirketindeki payını yüzde 3,35 seviyesine düşürdü."
 date: 2026-12-02T12:58:50.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Avrupa genelinde Google Cloud hizmetlerinde yaşanan kesinti bankaları ve web sitelerini etkiledi"
+title: "Avrupa Genelinde Google Cloud Hizmetlerinde Yaşanan Kesinti Bankaları ve Web Sitelerini Etkiledi"
 description: "Londra merkezli veri merkezinde meydana gelen güç olayının ardından Avrupa çapında Google Cloud hizmetleri kesintiye uğradı. Yaşanan aksaklık bankaları ve çeşitli web sitelerini etkiledi."
 date: 2026-10-20T10:36:07.000Z
 category: "ekonomi"

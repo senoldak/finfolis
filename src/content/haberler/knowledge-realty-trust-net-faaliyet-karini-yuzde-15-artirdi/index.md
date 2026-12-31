@@ -1,5 +1,5 @@
 ---
-title: "Knowledge Realty Trust net faaliyet kârını yüzde 15 artırdı"
+title: "Knowledge Realty Trust Net Faaliyet Kârını Yüzde 15 Artırdı"
 description: "Knowledge Realty Trust, Eylül ayında sona eren çeyrekte net faaliyet kârını yüzde 15 artırarak 11,404 milyar rupiye çıkardı. Şirket, bu döneme ilişkin hisse başına 1,72 rupi olmak üzere toplam 7,64 milyar rupi tutarında rekor dağıtım açıkladı."
 date: 2026-11-03T10:54:52.000Z
 category: "piyasalar"

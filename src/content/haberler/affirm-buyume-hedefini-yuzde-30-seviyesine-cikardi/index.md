@@ -1,5 +1,5 @@
 ---
-title: "Affirm büyüme hedefini yüzde 30 seviyesine çıkardı"
+title: "Affirm Büyüme Hedefini Yüzde 30 Seviyesine Çıkardı"
 description: "Şimdi al, sonra öde hizmeti sunan Affirm, 2027 mali yılı için büyüme beklentisini en az yüzde 30'a yükseltirken yeni bir yapay zeka kredi onay modeli tanıttı. Şirketin toplam işlem hacmi ilk çeyrekte geçen yılın aynı dönemine göre yüzde 34 artış gösterdi."
 date: 2026-11-07T13:23:17.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "621.000"
   - etiket: "E-ticaret Pazar Payı"
     deger: "yüzde 4"
-tablo: {"baslik":"Affirm Finansal ve operasyonel göstergeler","sutunlar":["Gösterge","Değer / Artış"],"satirlar":[["Toplam İşlem Hacmi (GMV) Artışı","yüzde 34"],["Gelir Artışı","yüzde 35"],["Aktif Üye İş Yeri Artışı","yüzde 48"],["Yeni Model Onay Oranı Artışı","2-3 puan"],["2027 Büyüme Hedefi (Alt Sınır)","yüzde 30"]]}
+tablo: {"baslik":"Affirm Finansal ve Operasyonel Göstergeler","sutunlar":["Gösterge","Değer / Artış"],"satirlar":[["Toplam İşlem Hacmi (GMV) Artışı","yüzde 34"],["Gelir Artışı","yüzde 35"],["Aktif Üye İş Yeri Artışı","yüzde 48"],["Yeni Model Onay Oranı Artışı","2-3 puan"],["2027 Büyüme Hedefi (Alt Sınır)","yüzde 30"]]}
 why_matters: "Affirm'in büyüme hedeflerini yükseltmesi ve yapay zeka tabanlı yeni kredi modeli, şirketin risk yönetimini bozmadan pazar payını artırma kapasitesini gösteriyor."
 key_points:
   - "2027 mali yılı büyüme hedefi en az yüzde 30'a yükseltildi"

@@ -1,5 +1,5 @@
 ---
-title: "Küresel petrol ticaretinde dolar hâkimiyeti tartışılıyor"
+title: "Küresel Petrol Ticaretinde Dolar Hâkimiyeti Tartışılıyor"
 description: "Suudi Arabistan'ın petrol satışlarında dolar kullanımına yönelik 50 yıllık süreci ve İran'daki savaş, küresel ekonomide doların konumunu gündeme taşıdı. Ekonomistler, doların küresel rezervlerdeki payının son 25 yılın en düşük seviyesine gerilediğini belirtiyor."
 date: 2026-11-22T14:25:20.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "22 Kasım 2026"
   olay: "İran'daki savaşın küresel para sistemine etkileri üzerine ekonomistlerin değerlendirmeleri takip edilecek."
-tablo: {"baslik":"Bölgelere göre ticaret faturalandırmasında doların payı","sutunlar":["Bölge","Dolar kullanım oranı"],"satirlar":[["Amerika kıtası","yüzde 90+"],["Asya-Pasifik","yüzde 70"],["Avrupa","yüzde 20"]]}
+tablo: {"baslik":"Bölgelere Göre Ticaret Faturalandırmasında Doların Payı","sutunlar":["Bölge","Dolar kullanım oranı"],"satirlar":[["Amerika kıtası","yüzde 90+"],["Asya-Pasifik","yüzde 70"],["Avrupa","yüzde 20"]]}
 why_matters: "Petrol ticaretinin dolar dışındaki para birimlerine kayması, ABD'nin küresel finans sistemi üzerindeki uzun süreli hakimiyetinin ve rezerv para birimi statüsünün değişimine işaret edebilir."
 key_points:
   - "Doların küresel rezervlerdeki payı yüzde 71'den yüzde 57'ye geriledi."

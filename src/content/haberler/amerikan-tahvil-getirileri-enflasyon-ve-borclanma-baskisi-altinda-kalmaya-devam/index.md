@@ -1,5 +1,5 @@
 ---
-title: "Amerikan tahvil getirileri enflasyon ve borçlanma baskısı altında kalmaya devam ediyor"
+title: "Amerikan Tahvil Getirileri Enflasyon ve Borçlanma Baskısı Altında Kalmaya Devam Ediyor"
 description: "Amerika Birleşik Devletleri tahvil piyasası, Federal Rezerv'in faiz oranlarını sabit tutması beklenmesine rağmen kalıcı enflasyon ve artan kamu borçlanması nedeniyle baskı altında. Gösterge 10 yıllık tahvil getirisi bu yıl 84 baz puan arttı."
 date: 2026-10-28T07:11:20.000Z
 category: "piyasalar"

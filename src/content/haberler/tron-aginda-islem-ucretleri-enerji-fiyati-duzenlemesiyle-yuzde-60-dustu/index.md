@@ -1,5 +1,5 @@
 ---
-title: "Tron ağında işlem ücretleri enerji fiyatı düzenlemesiyle yüzde 60 düştü"
+title: "Tron Ağında İşlem Ücretleri Enerji Fiyatı Düzenlemesiyle Yüzde 60 Düştü"
 description: "Tron ağında Ağustos 2025'te yürürlüğe giren enerji fiyatı indirimi sonrası ortalama işlem ücretleri yüzde 60 azaldı. Ağdaki işlem hacmi ise rekor seviyelere ulaştı."
 date: 2026-11-25T10:46:58.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1,55 dolar"
   - etiket: "Sonraki işlem ücreti"
     deger: "0,59 dolar"
-grafik: {"baslik":"Tron ortalama işlem ücreti değişimi","simge":"banka","birimEtiket":"dolar","birim":0.1,"satirlar":[{"etiket":"Düzenleme öncesi","metin":"1,55","deger":1.55},{"etiket":"Düzenleme sonrası","metin":"0,59","deger":0.59}]}
+grafik: {"baslik":"Tron Ortalama İşlem Ücreti Değişimi","simge":"banka","birimEtiket":"dolar","birim":0.1,"satirlar":[{"etiket":"Düzenleme öncesi","metin":"1,55","deger":1.55},{"etiket":"Düzenleme sonrası","metin":"0,59","deger":0.59}]}
 why_matters: "Tron ağındaki bu maliyet düzenlemesi, ağın işlem ücretlerini düşürerek kullanıcı maliyetlerini azaltmış ve buna karşılık ağ üzerindeki işlem hacminin rekor seviyelere çıkmasını sağlamıştır."
 key_points:
   - "Tron enerji birim fiyatı 210 sun'dan 100 sun'a düşürüldü"

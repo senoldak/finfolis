@@ -1,5 +1,5 @@
 ---
-title: "Denizcilik sektöründe iklim kuralları için küresel uzlaşı arayışı"
+title: "Denizcilik Sektöründe İklim Kuralları İçin Küresel Uzlaşı Arayışı"
 description: "COP31 zirvesinin anlaşmasız sonuçlanmasının ardından denizcilik sektörü, ulusal ve bölgesel iklim kurallarının oluşturacağı karmaşık bir yapı ile karşı karşıya kalabilir. PortXchange, Uluslararası Denizcilik Örgütü'nün (IMO) net sıfır çerçevesini kabul etmemesi durumunda sektörün parçalı bir düzenlemeye sürükleneceği uyarısında bulundu."
 date: 2026-11-25T22:00:51.000Z
 category: "piyasalar"

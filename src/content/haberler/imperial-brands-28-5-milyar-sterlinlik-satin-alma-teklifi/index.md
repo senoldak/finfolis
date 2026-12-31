@@ -1,5 +1,5 @@
 ---
-title: "Imperial Brands'e 28,5 milyar sterlinlik satın alma teklifi"
+title: "Imperial Brands'e 28,5 Milyar Sterlinlik Satın Alma Teklifi"
 description: "Altria Group ve Japan Tobacco, tütün üreticisi Imperial Brands için hisse başına 38 sterlin değerinde yeni bir teklif sundu. Şirket, daha önce iki teklifi reddetmişti."
 date: 2026-12-16T18:10:48.000Z
 category: "ekonomi"

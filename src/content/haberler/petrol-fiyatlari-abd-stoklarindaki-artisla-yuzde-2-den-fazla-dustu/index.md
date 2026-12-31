@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları ABD stoklarındaki artışla yüzde 2'den fazla düştü"
+title: "Petrol Fiyatları ABD Stoklarındaki Artışla Yüzde 2'den Fazla Düştü"
 description: "ABD ham petrol stoklarındaki beklenmedik yükselişin etkisiyle petrol fiyatları 30 Aralık 2026 tarihinde yüzde 2'nin üzerinde değer kaybetti. Fiyatlardaki düşüşe rağmen petrol piyasası, 2021'den bu yana en büyük yıllık kazancını kaydetmeye hazırlanıyor."
 date: 2026-12-30T02:01:38.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Aralık 2026"
   olay: "Resmi ABD Enerji Bilgi İdaresi stok verilerinin açıklanması bekleniyor."
-tablo: {"baslik":"Petrol türlerine göre yıllık beklenen artış","sutunlar":["Petrol Türü","Yıllık Artış Oranı"],"satirlar":[["Brent Ham Petrol","yüzde 43"],["WTI Ham Petrol","yüzde 34"]]}
+tablo: {"baslik":"Petrol Türlerine Göre Yıllık Beklenen Artış","sutunlar":["Petrol Türü","Yıllık Artış Oranı"],"satirlar":[["Brent Ham Petrol","yüzde 43"],["WTI Ham Petrol","yüzde 34"]]}
 why_matters: "ABD stoklarındaki beklenmedik artış ve jeopolitik gerilimler, küresel enerji arz güvenliği ve akaryakıt fiyatlarının seyri açısından kritik önem taşıyor."
 key_points:
   - "ABD ham petrol stokları 8,5 milyon varil artış gösterdi."

@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları yüzde 1'den fazla düştü"
+title: "Petrol Fiyatları Yüzde 1'den Fazla Düştü"
 description: "Yatırımcıların Orta Doğu'daki saldırıları ve ABD'nin Küba hamlesini göz ardı etmesiyle Brent petrolün varil fiyatı 88,15 dolara geriledi. ABD'deki ham petrol stoklarının 25 Aralık 2026'da sona eren haftada 8,5 milyon varil artması fiyatlardaki düşüşü destekledi."
 date: 2026-12-30T10:08:10.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "8,5 milyon varil"
   - etiket: "Brent düşüş oranı"
     deger: "yüzde 1,4"
-tablo: {"baslik":"Petrol piyasasında son durum","sutunlar":["Petrol Türü","Fiyat (Dolar)","Düşüş Oranı"],"satirlar":[["Brent Petrol","88,15","yüzde 1,4"],["WTI Petrol","77,96","yüzde 1,2"]]}
+tablo: {"baslik":"Petrol Piyasasında Son Durum","sutunlar":["Petrol Türü","Fiyat (Dolar)","Düşüş Oranı"],"satirlar":[["Brent Petrol","88,15","yüzde 1,4"],["WTI Petrol","77,96","yüzde 1,2"]]}
 why_matters: "Orta Doğu'daki saldırılara rağmen petrol fiyatlarının düşmesi, piyasanın jeopolitik risklerden ziyade arz fazlası ve stok artışına odaklandığını gösteriyor."
 cover: kapak.png
 coverAlt: "Avrupa · Petrol fiyatları yüzde 1'den fazla düştü"

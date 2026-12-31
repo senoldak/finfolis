@@ -6,7 +6,7 @@ cover: ./cover.png
 coverAlt: "Konut fiyat endeksi Kasım 2026: bölgeler enflasyonun gerisinde"
 coverSitede: false
 uretim: yazi-isleri
-title: "Konut fiyat endeksi Kasım 2026: bölgeler enflasyonun gerisinde"
+title: "Konut Fiyat Endeksi Kasım 2026: Bölgeler Enflasyonun Gerisinde"
 description: "Türkiye genelinde konut fiyatları Kasım 2026'da yıllık %19,5 artarken TÜFE %30,1 yükseldi. Reel düşüş İstanbul bölgesinde %4,5'te kaldı; Edirne, Kırklareli ve Tekirdağ bölgesinde ise reel düşüş %15,0 oldu."
 category: ekonomi
 why_matters: "Konut fiyatı enflasyondan az arttığında, aynı ev genel fiyatlar karşısında değer kaybetmiş olur. Türkiye genelindeki %8,1'lik reel düşüşün arkasında bölgeden bölgeye %4,5 ile %15,0 arasında değişen düşüşler var."
@@ -21,7 +21,7 @@ Kasım 2026'da konut fiyatları, aşağıdaki tabloda yer alan bölgelerin hiçb
 
 TCMB'nin 16 Aralık 2026'da yayımladığı bülten reel değişimi yalnız Türkiye geneli için veriyor: “bir önceki yılın aynı ayına göre nominal olarak yüzde 19,5 oranında artmış, reel olarak ise yüzde 8,1 oranında azalmıştır.” Bölgeler için bültende yalnız nominal artışlar var. Aşağıdaki reel rakamlar, bölge endekslerinin Türkiye genelindeki eksi %8,1'i veren yöntemle TÜFE'ye göre düzeltilmesiyle hesaplandı.
 
-## Bölgelerde reel düşüş %4,5 ile %15,0 arasında değişti
+## Bölgelerde Reel Düşüş %4,5 ile %15,0 Arasında Değişti
 
 Nominal artışların hepsi pozitif, en düşüğü bile %10,5; ama hiçbir bölge TÜFE'nin %30,1'lik yıllık artışına ulaşmadı. İstanbul'un ardından Türkiye genelinden daha hafif reel düşüş yaşayan bölgeler sırasıyla Kayseri ve Sivas'ın da bulunduğu bölge (eksi %6,6), Gaziantep ve Diyarbakır'ın da bulunduğu bölge (eksi %7,0), Hatay, Kahramanmaraş ve Osmaniye (eksi %7,1) ile Erzurum ve Kars'ın da bulunduğu bölge (eksi %7,9) oldu.
 
@@ -53,7 +53,7 @@ Nominal artışların hepsi pozitif, en düşüğü bile %10,5; ama hiçbir böl
 
 *Kasım 2026, bir önceki yılın aynı ayına göre değişim, yüzde. Reel değişim genel TÜFE ile düzeltilmiştir. Kaynak: TCMB EVDS; reel değişim finfolis hesabı.*
 
-## Reel sıranın iki ucunda İstanbul ile Edirne, Kırklareli, Tekirdağ var
+## Reel Sıranın İki Ucunda İstanbul ile Edirne, Kırklareli, Tekirdağ Var
 
 İki uç, TCMB bülteninin nominal sıralamasıyla örtüşüyor: bültene göre en yüksek yıllık artış %24,3 ile İstanbul bölgesinde, en düşük artış %10,5 ile Edirne, Kırklareli, Tekirdağ bölgesinde görüldü.
 
@@ -61,7 +61,7 @@ Nominal artışların hepsi pozitif, en düşüğü bile %10,5; ama hiçbir böl
 
 TCMB'nin Kasım 2026 bülteni bölgeler arasındaki bu farkın nedenine değinmiyor; tablodaki rakamlar da farkın büyüklüğünü gösteriyor, nedeni hakkında bir şey söylemiyor.
 
-## Türkiye genelinde konut fiyatları Aralık 2025'ten beri TÜFE'nin gerisinde
+## Türkiye Genelinde Konut Fiyatları Aralık 2025'ten Beri TÜFE'nin Gerisinde
 
 Bir yıl önce tablo farklıydı: Kasım 2025'te KFE'nin yıllık artışı %31,32, TÜFE'ninki %31,07 idi ve yıllık reel değişim %0,2 artış gösteriyordu. Aralık 2025'te KFE'nin yıllık artışı %28,97'ye inerek TÜFE'nin %30,89'unun altına geçti ve Kasım 2026'ya kadar her ay altında kaldı.
 
@@ -70,13 +70,13 @@ Bu on iki ayda TÜFE'nin yıllık artışı %29,73 ile %32,61 arasında dolaşı
 ![Çizgi grafik: Konut fiyatlarının yıllık artışı enflasyonun altına indi: TÜFE: Kas 2025: %31,1, Ara 2025: %30,9, Oca 2026: %30,7, Şub 2026: %31,5, Mar 2026: %30,9, Nis 2026: %32,4, May 2026: %32,6, Haz 2026: %32,1, Tem 2026: %31,8, Ağu 2026: %31,5, Eyl 2026: %29,7, Eki 2026: %29,8, Kas 2026: %30,1; Konut fiyatları: Kas 2025: %31,3, Ara 2025: %29,0, Oca 2026: %27,6, Şub 2026: %26,3, Mar 2026: %26,2, Nis 2026: %26,6, May 2026: %24,5, Haz 2026: %24,4, Tem 2026: %24,9, Ağu 2026: %22,9, Eyl 2026: %22,2, Eki 2026: %21,0, Kas 2026: %19,5.](./graf-2.svg)
 *Yıllık değişim, yüzde. Kaynak: TCMB.*
 
-## Reel değişim, endeksin TÜFE ile düzeltilmesiyle bulunuyor
+## Reel Değişim, Endeksin TÜFE ile Düzeltilmesiyle Bulunuyor
 
 Hesap, Kasım 2026 endeks değerini bir yıl önceki fiyatlara çevirmeye dayanıyor. İstanbul bölgesinde endeks Kasım 2025'te 191,32, Kasım 2026'da 237,72 idi; genel TÜFE endeksi ise aynı dönemde 109,42'den 142,33'e çıktı. Kasım 2026 değeri bu iki TÜFE değerinin oranıyla çarpıldığında İstanbul endeksi Kasım 2025 fiyatlarıyla 182,75 değerine denk geliyor; bir yıl önceki 191,32'ye göre bu %4,5'lik reel düşüş demek.
 
 Türkiye geneli için aynı hesap endeksin 204,04'ten 243,92'ye çıkışını 187,51 reel değere çeviriyor ve bültendeki eksi %8,1'i veriyor. Düzeltmede [çekirdek enflasyon göstergeleri](/haber/cekirdek-enflasyon-nedir-b-ve-c-endeksleri/) değil, genel TÜFE kullanıldı.
 
-## Bu ne demek?
+## Bu Ne Demek?
 
 Reel düşüş, konut fiyatlarının TL olarak gerilediği anlamına gelmiyor. Tablodaki her bölgede endeks bir yıl öncesinin üzerinde. Düşen, konutun genel fiyatlar karşısındaki değeri: konut fiyatları, aynı dönemde tüketicinin aldığı mal ve hizmetlerin fiyatlarından daha yavaş arttı.
 

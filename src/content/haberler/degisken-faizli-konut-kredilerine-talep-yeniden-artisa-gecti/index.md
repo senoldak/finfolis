@@ -1,5 +1,5 @@
 ---
-title: "Değişken faizli konut kredilerine talep yeniden artışa geçti"
+title: "Değişken Faizli Konut Kredilerine Talep Yeniden Artışa Geçti"
 description: "ABD'de konut fiyatlarının yüksek seyretmesi ve reel ücretlerin gerilemesiyle değişken faizli ipotekli konut kredilerinin payı yüzde 11,8'e yükseldi. 2020 yılında çekilen kredilerin ilk faiz ayarlamasıyla 2027 yılında aylık ödemelerde ortalama 1.066 dolar artış yaşanabilir."
 date: 2026-12-26T10:32:00.000Z
 category: "ekonomi"

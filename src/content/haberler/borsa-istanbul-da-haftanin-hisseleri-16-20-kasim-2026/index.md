@@ -1,5 +1,5 @@
 ---
-title: "Borsa İstanbul'da haftanın hisseleri · 16–20 Kasım 2026"
+title: "Borsa İstanbul'da Haftanın Hisseleri · 16–20 Kasım 2026"
 description: "Geçen hafta BIST'in büyük şirketlerinden 16 kalemden 2 tanesi yükseldi; en çok THY (THYAO) (+%2,7) kazandırdı, en çok Şişecam (SISE) (−%10,3) kaybettirdi."
 date: 2026-11-21T21:41:00.842Z
 category: "borsa"

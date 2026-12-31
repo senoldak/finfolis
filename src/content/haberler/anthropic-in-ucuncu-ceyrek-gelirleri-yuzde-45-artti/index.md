@@ -1,5 +1,5 @@
 ---
-title: "Anthropic'in üçüncü çeyrek gelirleri yüzde 45 arttı"
+title: "Anthropic'in Üçüncü Çeyrek Gelirleri Yüzde 45 Arttı"
 description: "Yapay zeka geliştiricisi Anthropic'in üçüncü çeyrek geliri yüzde 45 artarak 16,8 milyar dolara ulaştı. Şirketin finansal verileri, yatırımcı toplantısına katılan bir kaynak tarafından paylaşıldı."
 date: 2026-10-14T22:26:59.000Z
 category: "ekonomi"

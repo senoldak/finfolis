@@ -1,5 +1,5 @@
 ---
-title: "Rusya yaptırım muafiyetinin ardından Amerika Birleşik Devletleri'ne ilk dizel sevkiyatını gerçekleştiriyor"
+title: "Rusya Yaptırım Muafiyetinin Ardından Amerika Birleşik Devletleri'ne İlk Dizel Sevkiyatını Gerçekleştiriyor"
 description: "Rusya, yaptırım muafiyetinin ardından Amerika Birleşik Devletleri'ne bu hafta ilk dizel kargosunu yollamaya hazırlanıyor. Sevkiyatın ilk tankerinin 22 Ekim 2026 tarihinde yola çıkması planlandı."
 date: 2026-10-23T10:00:39.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "AMD hissesi son 8 ayın en sert günlük düşüşünü yaşadı"
+title: "AMD Hissesi Son 8 Ayın En Sert Günlük Düşüşünü Yaşadı"
 description: "AMD hissesi, 30 Ekim 2026 günü bir önceki kapanışa göre yüzde 10,9 gerileyerek $504,80 seviyesinden kapandı."
 date: 2026-10-29T21:00:00.000Z
 category: "borsa"

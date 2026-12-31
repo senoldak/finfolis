@@ -1,5 +1,5 @@
 ---
-title: "NHS England, Accenture'dan düzeltme planı talep etti"
+title: "NHS England, Accenture'dan Düzeltme Planı Talep Etti"
 description: "NHS England, e-sevk sistemindeki hedeflerin tutturulamaması üzerine Accenture'dan bir düzeltme planı istedi. Şirket, Nisan-Haziran döneminde hedeflerin üçte birini karşılayamadı."
 date: 2026-12-15T12:12:27.000Z
 category: "ekonomi"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "124 milyon sterlin"
   - etiket: "Sistem kullanım oranı"
     deger: "yüzde 95"
-tablo: {"baslik":"Accenture performans değerlendirmeleri","sutunlar":["Dönem","Derece"],"satirlar":[["Ocak-Mart 2026","İyileştirme gerekiyor"],["Nisan-Haziran 2026","Yetersiz"]]}
+tablo: {"baslik":"Accenture Performans Değerlendirmeleri","sutunlar":["Dönem","Derece"],"satirlar":[["Ocak-Mart 2026","İyileştirme gerekiyor"],["Nisan-Haziran 2026","Yetersiz"]]}
 why_matters: "e-RS sistemi, NHS'in bekleme sürelerini azaltmak için kritik öneme sahip üç dijital sistemden biri olarak görülüyor."
 key_points:
   - "Accenture, NHS e-sevk sistemi için 124 milyon sterline kadar sözleşmeye sahip."

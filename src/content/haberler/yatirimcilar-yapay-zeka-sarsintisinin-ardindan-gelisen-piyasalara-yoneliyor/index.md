@@ -1,5 +1,5 @@
 ---
-title: "Yatırımcılar yapay zeka sarsıntısının ardından gelişen piyasalara yöneliyor"
+title: "Yatırımcılar Yapay Zeka Sarsıntısının Ardından Gelişen Piyasalara Yöneliyor"
 description: "Yapay zeka odaklı hisse senetlerindeki dalgalanma, yatırımcıları cazip değerlemeler sunan gelişen piyasalara yöneltti. Hindistan'ın NSE Nifty 50 Endeksi cuma günü yüzde 2 oranında artış kaydetti."
 date: 2026-11-10T08:21:03.000Z
 category: "piyasalar"

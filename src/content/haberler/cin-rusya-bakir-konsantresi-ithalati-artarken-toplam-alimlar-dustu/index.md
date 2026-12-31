@@ -1,5 +1,5 @@
 ---
-title: "Çin'in Rusya'dan bakır konsantresi ithalatı artarken toplam alımlar düştü"
+title: "Çin'in Rusya'dan Bakır Konsantresi İthalatı Artarken Toplam Alımlar Düştü"
 description: "Çin'in Rusya'dan bakır konsantresi ithalatı yılın ilk 11 ayında yüzde 75,6 arttı. Ülkenin toplam bakır konsantresi ithalatı ise aynı dönemde yıllık bazda yüzde 4,4 geriledi."
 date: 2026-12-20T09:34:36.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "322.090 ton"
   - etiket: "Toplam konsantre ithalatı"
     deger: "26,39 milyon ton"
-tablo: {"baslik":"Çin'in bakır ithalatındaki değişimler","sutunlar":["Kategori","Değişim Oranı"],"satirlar":[["Rusya'dan konsantre ithalatı","yüzde 75,6"],["Toplam konsantre ithalatı","yüzde -4,4"],["Kasım ayı rafine bakır ithalatı (aylık)","yüzde 26,2"]]}
+tablo: {"baslik":"Çin'in Bakır İthalatındaki Değişimler","sutunlar":["Kategori","Değişim Oranı"],"satirlar":[["Rusya'dan konsantre ithalatı","yüzde 75,6"],["Toplam konsantre ithalatı","yüzde -4,4"],["Kasım ayı rafine bakır ithalatı (aylık)","yüzde 26,2"]]}
 why_matters: "Küresel bakır arzındaki sıkışıklık ve negatif işleme ücretleri, Çinli tesisleri daha uygun fiyatlı Rus ürünlerine yönlendirerek ticaret dengelerini etkiliyor."
 key_points:
   - "Rusya'dan bakır konsantresi ithalatı yüzde 75,6 arttı"

@@ -1,5 +1,5 @@
 ---
-title: "Nadir toprak elementi hisseleri ticaret gerilimiyle yükselişe geçti"
+title: "Nadir Toprak Elementi Hisseleri Ticaret Gerilimiyle Yükselişe Geçti"
 description: "ABD ile Çin arasındaki ticaret geriliminin artmasıyla nadir toprak elementi üreticilerinin hisseleri 28 Aralık 2026 tarihinde değer kazandı. USA Rare Earth hisseleri yüzde 13,13, Critical Metals hisseleri ise yüzde 19,39 yükseldi."
 date: 2026-12-29T02:31:59.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "%2"
   - etiket: "United States Antimony"
     deger: "%11"
-tablo: {"baslik":"Nadir toprak elementi hisseleri performansı","sutunlar":["Şirket","Günlük Değişim (%)","Kapanış Fiyatı ($)"],"satirlar":[["USA Rare Earth","13,13","6,89"],["Critical Metals","19,39","3,51"],["MP Materials","2,00","42,37"]]}
+tablo: {"baslik":"Nadir Toprak Elementi Hisseleri Performansı","sutunlar":["Şirket","Günlük Değişim (%)","Kapanış Fiyatı ($)"],"satirlar":[["USA Rare Earth","13,13","6,89"],["Critical Metals","19,39","3,51"],["MP Materials","2,00","42,37"]]}
 why_matters: "Nadir toprak elementleri, elektrikli araçlardan savunma sanayisine kadar birçok kritik sektör için vazgeçilmezdir; bu nedenle ticaret kısıtlamaları tedarik zinciri endişelerini artırarak piyasa fiyatlarını doğrudan etkilemektedir."
 key_points:
   - "USA Rare Earth hisseleri yüzde 13,13 yükseldi"

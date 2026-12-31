@@ -1,5 +1,5 @@
 ---
-title: "Jio Platforms halka arzı büyük halka arzların seyrini değiştirebilecek mi"
+title: "Jio Platforms Halka Arzı Büyük Halka Arzların Seyrini Değiştirebilecek mi"
 description: "Jio Platforms hisselerinin halka arzı 22,19 kat talep görürken, hisselerin 28 Ekim 2026 Çarşamba günü işlem görmeye başlaması bekleniyor. Yatırımcılar ve piyasa uzmanları geçmişteki büyük halka arzların ardından bu sürecin nasıl sonuçlanacağını takip ediyor."
 date: 2026-10-26T09:32:12.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "SAP 10.000 çalışanla işten çıkarma planını değerlendiriyor"
+title: "SAP 10.000 Çalışanla İşten Çıkarma Planını Değerlendiriyor"
 description: "Yaklaşık 250 milyar dolar piyasa değerine sahip teknoloji devi SAP, yapay zekâ odaklı dönüşüm kapsamında yeniden yapılanmayı ele alıyor. Şirket 10.000 kişiyi işten çıkarmayı değerlendiriyor."
 date: 2026-12-03T16:01:16.000Z
 category: "ekonomi"

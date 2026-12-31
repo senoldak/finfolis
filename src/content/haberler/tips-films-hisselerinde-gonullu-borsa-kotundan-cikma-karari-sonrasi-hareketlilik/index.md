@@ -1,5 +1,5 @@
 ---
-title: "Tips Films hisselerinde gönüllü borsa kotundan çıkma kararı sonrası hareketlilik"
+title: "Tips Films Hisselerinde Gönüllü Borsa Kotundan Çıkma Kararı Sonrası Hareketlilik"
 description: "Tips Films, hisselerini borsadan gönüllü olarak çıkarma kararı aldı. Şirket hisseleri, açıklamanın ardından gün içinde yüzde 15'in üzerinde değer kazandı."
 date: 2026-11-20T06:10:41.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "374 rupi"
   - etiket: "Hissedar payı"
     deger: "yüzde 74,98"
-grafik: {"baslik":"Tips Films hisseleri için teknik seviyeler","simge":"lira","birimEtiket":"Rupi","birim":25,"satirlar":[{"etiket":"Ana destek","metin":"352","deger":352},{"etiket":"Zarar durdurma","metin":"374","deger":374},{"etiket":"Direnç seviyesi","metin":"438","deger":438},{"etiket":"Hedef seviye","metin":"480","deger":480}]}
+grafik: {"baslik":"Tips Films Hisseleri İçin Teknik Seviyeler","simge":"lira","birimEtiket":"Rupi","birim":25,"satirlar":[{"etiket":"Ana destek","metin":"352","deger":352},{"etiket":"Zarar durdurma","metin":"374","deger":374},{"etiket":"Direnç seviyesi","metin":"438","deger":438},{"etiket":"Hedef seviye","metin":"480","deger":480}]}
 why_matters: "Şirketin borsadan gönüllü olarak çıkma kararı, mevcut hissedarların hisselerini primli bir fiyattan geri satma imkânı bulabileceği bir süreci başlatması nedeniyle piyasada takip ediliyor."
 key_points:
   - "Tips Films hisseleri gün içinde 440 rupiye kadar yükseldi."

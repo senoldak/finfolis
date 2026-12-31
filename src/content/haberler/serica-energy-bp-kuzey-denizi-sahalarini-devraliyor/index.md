@@ -1,5 +1,5 @@
 ---
-title: "Serica Energy, BP'nin Kuzey Denizi sahalarını devralıyor"
+title: "Serica Energy, BP'nin Kuzey Denizi Sahalarını Devralıyor"
 description: "Serica Energy, BP'nin Kuzey Denizi'ndeki 13 petrol sahasını yaklaşık 3 milyar sterlin bedelle devralmak üzere anlaşmaya vardı. BP, bu satışla birlikte bölgedeki altmış yıllık operasyonlarını sonlandırma sürecine girdi."
 date: 2026-12-14T12:37:40.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 10"
   - etiket: "Hardy Hisse Oranı"
     deger: "yüzde 8,8"
-grafik: {"baslik":"Serica Energy hissedarlık payları","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Hardy Çifti","metin":"8,8","deger":8.8},{"etiket":"Hargreaves Lansdown","metin":"6","deger":6}]}
+grafik: {"baslik":"Serica Energy Hissedarlık Payları","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Hardy Çifti","metin":"8,8","deger":8.8},{"etiket":"Hargreaves Lansdown","metin":"6","deger":6}]}
 why_matters: "Bu anlaşma, BP'nin Kuzey Denizi'ndeki altmış yıllık varlığını sonlandırması ve bölgedeki üretim dengelerinin değişmesi açısından önem taşıyor."
 key_points:
   - "Anlaşma bedeli yaklaşık 3 milyar sterlin olarak belirlendi."

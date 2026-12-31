@@ -1,5 +1,5 @@
 ---
-title: "Wall Street yeni haftada şirket bilançolarına odaklanıyor"
+title: "Wall Street Yeni Haftada Şirket Bilançolarına Odaklanıyor"
 description: "Wall Street yatırımcıları, 19 Ekim 2026 ile başlayan haftada Meta Platforms, Tesla, Netflix ve SpaceX gibi büyük şirketlerin üç aylık bilançolarını izleyecek. Bilançoların şirket karları, tüketici talebi ve yapay zeka yatırımları hakkında bilgi vermesi bekleniyor."
 date: 2026-10-17T18:06:00.000Z
 category: "piyasalar"

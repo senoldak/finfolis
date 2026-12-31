@@ -1,5 +1,5 @@
 ---
-title: "Wells Fargo hisselerinde not artırımı"
+title: "Wells Fargo Hisselerinde Not Artırımı"
 description: "Wells Fargo, üçüncü çeyrekte karışık finansal sonuçlar açıklarken hisseleri Salı günü geriledi. Portföy yöneticileri hisse için değerlendirme notunu yükseltti."
 date: 2026-10-13T19:51:06.000Z
 category: "piyasalar"

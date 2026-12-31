@@ -1,5 +1,5 @@
 ---
-title: "Amerikan tahvil faizleri yapay zeka endişeleriyle geriledi"
+title: "Amerikan Tahvil Faizleri Yapay Zeka Endişeleriyle Geriledi"
 description: "Yapay zeka patlamasının sürdürülebilirliğine yönelik kaygılarla hisse senetlerindeki satışların ardından Amerikan Hazine tahvili faizleri düştü. Gösterge 10 yıllık tahvilin faizi yüzde 4,953 seviyesine geriledi."
 date: 2026-10-22T19:03:41.000Z
 category: "piyasalar"

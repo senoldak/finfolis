@@ -1,5 +1,5 @@
 ---
-title: "TSMC Arizona'daki çip üretim tesisini yeni bir kampüsle büyütüyor"
+title: "TSMC Arizona'daki Çip Üretim Tesisini Yeni Bir Kampüsle Büyütüyor"
 description: "Dünyanın önde gelen çip üreticisi TSMC, Arizona'daki tesisinin beşinci genişleme aşaması kapsamında güney kampüsü ekleyerek ABD'deki toplam yatırım taahhüdünü 265 milyar dolara çıkardı."
 date: 2026-11-29T04:10:27.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "4 Aralık 2026"
   olay: "Beşinci genişleme aşaması için temel atma töreni gerçekleştirilecek."
-tablo: {"baslik":"TSMC Arizona üretim takvimi","sutunlar":["Fabrika","Üretim Teknolojisi","Durum/Hedef"],"satirlar":[["Birinci Fabrika","N4 Süreci","2024 sonundan beri üretimde"],["İkinci Fabrika","3nm Süreci","2027 3. Çeyrek hedefi"]]}
+tablo: {"baslik":"TSMC Arizona Üretim Takvimi","sutunlar":["Fabrika","Üretim Teknolojisi","Durum/Hedef"],"satirlar":[["Birinci Fabrika","N4 Süreci","2024 sonundan beri üretimde"],["İkinci Fabrika","3nm Süreci","2027 3. Çeyrek hedefi"]]}
 why_matters: "Bu genişleme, ABD'nin yerli çip üretim kapasitesini pilot ölçekten endüstriyel boyuta taşıyarak teknoloji devlerine yerel tedarik zinciri sağlamayı hedefliyor."
 key_points:
   - "Toplam yatırım taahhüdü 265 milyar dolara ulaştı"

@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri ile Hindistan arasındaki Ticaret Anlaşması çok yakın"
+title: "Amerika Birleşik Devletleri ile Hindistan Arasındaki Ticaret Anlaşması Çok Yakın"
 description: "Başkan Donald Trump, Hindistan ile bir ticaret anlaşmasına çok yaklaştıklarını belirtti. Açıklama 14 Aralık 2026 tarihinde Miami'deki G20 zirvesi öncesinde geldi."
 date: 2026-12-14T06:27:40.000Z
 category: "piyasalar"

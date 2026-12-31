@@ -1,5 +1,5 @@
 ---
-title: "Konut piyasasında beklenen zayıf kış dönemi yeni raporlarla gündemde"
+title: "Konut Piyasasında Beklenen Zayıf Kış Dönemi Yeni Raporlarla Gündemde"
 description: "Ekim ayında beklenen konut satışları rekor düşük seviyeye gerilerken tek ailelik yapı izinleri yüzde 8,7 azaldı. İki yeni konut raporu önümüzdeki dönemin zayıf geçeceğine işaret ediyor."
 date: 2026-11-18T15:09:45.000Z
 category: "piyasalar"

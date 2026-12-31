@@ -1,5 +1,5 @@
 ---
-title: "Lazer kıtlığı yapay zekâ optik alıcı-verici sevkiyatlarını 2028'e kadar sınırlayabilir"
+title: "Lazer Kıtlığı Yapay Zekâ Optik Alıcı-Verici Sevkiyatlarını 2028'e Kadar Sınırlayabilir"
 description: "Yapay zekâ altyapısında yaşanan lazer kıtlığının 2027 yılında optik alıcı-vericiler için ana darboğaz olması bekleniyor. Tedarik sıkıntılarının 2029 yılından önce anlamlı bir şekilde hafiflemesi öngörülmüyor."
 date: 2026-12-05T17:09:05.000Z
 category: "borsa"

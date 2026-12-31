@@ -1,5 +1,5 @@
 ---
-title: "Eski İngiltere teknoloji direktörüne göre emeklilik ve sosyal yardım sistemlerindeki siber olay muhtemelen bir saldırı"
+title: "Eski İngiltere Teknoloji Direktörüne Göre Emeklilik ve Sosyal Yardım Sistemlerindeki Siber Olay Muhtemelen Bir Saldırı"
 description: "İngiltere'de yaşanan ciddi bir siber olay nedeniyle çevrim içi sosyal yardım ve emeklilik hizmetleri geçici olarak kapatıldı. DWP günde yaklaşık 2,5 milyon düzenli ödeme yapıyor."
 date: 2026-11-28T10:52:00.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 26"
   - etiket: "2024 eski altyapı"
     deger: "yüzde 28"
-grafik: {"baslik":"Eskiyen Hükümet altyapısı oranı","simge":"banka","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"2023","metin":"26","deger":26},{"etiket":"2024","metin":"28","deger":28}]}
+grafik: {"baslik":"Eskiyen Hükümet Altyapısı Oranı","simge":"banka","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"2023","metin":"26","deger":26},{"etiket":"2024","metin":"28","deger":28}]}
 why_matters: "Milyonlarca vatandaşı ilgilendiren kamu emeklilik ve sosyal yardım portalının siber olay nedeniyle kapatılması, kritik devlet altyapılarının güvenliği ve güncelliği konusundaki gelişmeleri gündeme getiriyor."
 key_points:
   - "DWP, tespiti sonrası perşembe günü benefits portalını kapattı."

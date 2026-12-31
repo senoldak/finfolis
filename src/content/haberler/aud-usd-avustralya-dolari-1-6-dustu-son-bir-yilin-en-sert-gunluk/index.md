@@ -1,5 +1,5 @@
 ---
-title: "AUD/USD (Avustralya doları) %1,6 düştü, son bir yılın en sert günlük düşüşü"
+title: "AUD/USD (Avustralya Doları) %1,6 Düştü, Son Bir Yılın En Sert Günlük Düşüşü"
 description: "AUD/USD (Avustralya doları), 11 Aralık 2026 günü bir önceki kapanışa göre yüzde 1,6 gerileyerek 0,6493 seviyesinden kapandı."
 date: 2026-12-10T21:00:00.000Z
 category: "doviz"

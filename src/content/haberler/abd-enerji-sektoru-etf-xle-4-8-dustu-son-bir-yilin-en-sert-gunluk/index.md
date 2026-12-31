@@ -1,5 +1,5 @@
 ---
-title: "ABD enerji sektörü ETF'i (XLE) %4,8 düştü, son bir yılın en sert günlük düşüşü"
+title: "ABD Enerji Sektörü ETF'i (XLE) %4,8 Düştü, Son Bir Yılın En Sert Günlük Düşüşü"
 description: "ABD enerji sektörü ETF'i (XLE), 11 Aralık 2026 günü bir önceki kapanışa göre yüzde 4,8 gerileyerek $58,82 seviyesinden kapandı."
 date: 2026-12-10T21:00:00.000Z
 category: "borsa"

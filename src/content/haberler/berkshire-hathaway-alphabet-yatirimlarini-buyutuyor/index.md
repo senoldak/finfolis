@@ -1,5 +1,5 @@
 ---
-title: "Berkshire Hathaway, Alphabet yatırımlarını büyütüyor"
+title: "Berkshire Hathaway, Alphabet Yatırımlarını Büyütüyor"
 description: "Greg Abel yönetimindeki Berkshire Hathaway, Alphabet'teki hisse payını artırdı. Şirket, 2026 yılı ortalarında yaklaşık 106 milyon Alphabet hissesine ulaştı."
 date: 2026-11-21T13:02:17.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 6,5"
   - etiket: "Taylor Morrison alım bedeli"
     deger: "6,8 milyar dolar"
-tablo: {"baslik":"Berkshire Hathaway'in 2026 yılındaki şirket alımları","sutunlar":["Şirket","Tahmini Tutar (Milyar Dolar)"],"satirlar":[["OxyChem","9,4 - 9,7"],["Taylor Morrison Home Corp.","6,8"]]}
+tablo: {"baslik":"Berkshire Hathaway'in 2026 Yılındaki Şirket Alımları","sutunlar":["Şirket","Tahmini Tutar (Milyar Dolar)"],"satirlar":[["OxyChem","9,4 - 9,7"],["Taylor Morrison Home Corp.","6,8"]]}
 why_matters: "Berkshire'ın nakit varlıklarını değerlendirme stratejisi ve teknoloji sektörüne yönelik büyük ölçekli yatırımı, şirketin portföy yönetimi açısından önemli bir değişime işaret ediyor."
 key_points:
   - "Berkshire Hathaway, 2026 ortasında yaklaşık 106 milyon Alphabet hissesine ulaştı."

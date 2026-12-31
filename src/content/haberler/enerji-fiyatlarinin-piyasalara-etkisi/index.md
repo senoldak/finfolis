@@ -1,5 +1,5 @@
 ---
-title: "Enerji fiyatlarının piyasalara etkisi"
+title: "Enerji Fiyatlarının Piyasalara Etkisi"
 description: "Küresel ham petrol fiyatlarının nisan ayından bu yana en yüksek seviyesine çıkması piyasalarda endişe yaratıyor. Uzun vadeli yüksek petrol fiyatlarının ekonomik büyüme üzerinde sonuçlar doğurabileceği belirtiliyor."
 date: 2026-10-25T06:00:00.000Z
 category: "ekonomi"

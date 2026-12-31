@@ -1,5 +1,5 @@
 ---
-title: "Kering hisseleri üst yöneticinin sözleriyle değer kaybetti"
+title: "Kering Hisseleri Üst Yöneticinin Sözleriyle Değer Kaybetti"
 description: "Lüks grubun hisseleri Paris'teki erken işlemlerde yüzde 3,7 düşerek 144,70 euroya geriledi. Bu düşüş, şirketin piyasa değerinde yılbaşından bu yana yaşanan kaybın yüzde 50'yi aşmasına yol açtı."
 date: 2026-12-30T11:28:03.000Z
 category: "ekonomi"

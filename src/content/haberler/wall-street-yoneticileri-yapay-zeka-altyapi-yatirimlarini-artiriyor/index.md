@@ -1,5 +1,5 @@
 ---
-title: "Wall Street yöneticileri yapay zeka altyapı yatırımlarını artırıyor"
+title: "Wall Street Yöneticileri Yapay Zeka Altyapı Yatırımlarını Artırıyor"
 description: "Wall Street'in önde gelen alternatif varlık yöneticileri, uzun vadeli kiralama sözleşmeleriyle yapay zeka altyapı yatırımlarını artırıyor. Ancak artan borç seviyeleri ve özel kredi riskleri de endişe yaratıyor."
 date: 2026-10-30T07:37:43.000Z
 category: "piyasalar"

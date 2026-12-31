@@ -1,5 +1,5 @@
 ---
-title: "ABD Kongresi hükümetin kapanmasını önlemek için çalışıyor"
+title: "ABD Kongresi Hükümetin Kapanmasını Önlemek İçin Çalışıyor"
 description: "ABD federal hükümetinin finansman süresi 11 Aralık 2026 günü doluyor. Kongre, tatil dönemi öncesinde hükümetin kapanmasını engellemek amacıyla yeni bir bütçe üzerinde uzlaşmaya çalışıyor."
 date: 2026-12-08T21:38:30.000Z
 category: "piyasalar"

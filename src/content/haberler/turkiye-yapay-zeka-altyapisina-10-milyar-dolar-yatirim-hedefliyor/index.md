@@ -1,5 +1,5 @@
 ---
-title: "Türkiye yapay zeka altyapısına 10 milyar dolar yatırım hedefliyor"
+title: "Türkiye Yapay Zeka Altyapısına 10 Milyar Dolar Yatırım Hedefliyor"
 description: "Türkiye, 2030 yılına kadar yapay zeka ve veri merkezi altyapısına en az 10 milyar dolarlık özel sektör yatırımı çekmeyi hedefliyor. Açıklama, Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır tarafından 7 Kasım 2026 tarihinde yapıldı."
 date: 2026-11-07T12:47:17.000Z
 category: "ekonomi"

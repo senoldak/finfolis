@@ -1,5 +1,5 @@
 ---
-title: "Başbakan Burnham'dan küresel ticaret anlaşmalarını artırma talimatı"
+title: "Başbakan Burnham'dan Küresel Ticaret Anlaşmalarını Artırma Talimatı"
 description: "Başbakan Andy Burnham, Avrupa Birliği gümrük birliğine yeniden katılma ihtimaline rağmen küresel ticaret anlaşmalarının artırılması için talimat verdi. Ticaret Bakanı Anas Sarwar, Başbakan'dan bu yönde iddialı bir talimat aldığını belirtti."
 date: 2026-12-08T04:00:00.000Z
 category: "piyasalar"

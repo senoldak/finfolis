@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 45 bin dolar seviyesinde seyrederken çip hisseleri değer kaybetti"
+title: "Bitcoin 45 Bin Dolar Seviyesinde Seyrederken Çip Hisseleri Değer Kaybetti"
 description: "Bitcoin, çip üreticisi şirketlerin hisselerindeki düşüş ve ETF'lerden devam eden çıkışlar nedeniyle 45.000 dolar civarında dengelendi. Yatırımcılar ise ABD'den gelecek enflasyon verilerini bekliyor."
 date: 2026-12-22T17:15:35.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "25 Aralık 2026"
   olay: "9,5 milyar dolar değerinde Bitcoin opsiyonunun vadesi dolacak."
-tablo: {"baslik":"Spot Bitcoin ETF'lerinde net çıkışlar","sutunlar":["Kurum","Net Çıkış (Milyon Dolar)"],"satirlar":[["BlackRock","102"],["Fidelity","100,8"]]}
+tablo: {"baslik":"Spot Bitcoin ETF'lerinde Net Çıkışlar","sutunlar":["Kurum","Net Çıkış (Milyon Dolar)"],"satirlar":[["BlackRock","102"],["Fidelity","100,8"]]}
 why_matters: "Piyasalardaki çip hisselerinin düşüşü ve ETF'lerden yaşanan sermaye çıkışları, yatırımcıların risk iştahını baskılayarak kripto varlıkların yön arayışını etkiliyor."
 key_points:
   - "Bitcoin 45.000 dolar seviyesinde seyrediyor."

@@ -1,5 +1,5 @@
 ---
-title: "Küresel borsalar Fed tutanaklarının ardından değer kaybetti"
+title: "Küresel Borsalar Fed Tutanaklarının Ardından Değer Kaybetti"
 description: "ABD Merkez Bankası'nın enflasyon endişelerini yansıtan tutanakları sonrası küresel hisse senedi piyasalarında düşüş görüldü. MSCI dünya endeksi 30 Aralık 2026 tarihinde yüzde 0,71 değer kaybetti."
 date: 2026-12-30T19:43:17.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "86,95 dolar"
   - etiket: "Nasdaq"
     deger: "24.641,62"
-tablo: {"baslik":"Wall Street endekslerindeki değişim","sutunlar":["Endeks","Değer","Değişim (%)"],"satirlar":[["Dow Jones","49.948,02","-1,01"],["S&P 500","7.316,80","-1,04"],["Nasdaq","24.641,62","-1,18"]]}
+tablo: {"baslik":"Wall Street Endekslerindeki Değişim","sutunlar":["Endeks","Değer","Değişim (%)"],"satirlar":[["Dow Jones","49.948,02","-1,01"],["S&P 500","7.316,80","-1,04"],["Nasdaq","24.641,62","-1,18"]]}
 why_matters: "Fed tutanaklarının enflasyon baskılarına işaret etmesi ve yapay zekâ sektörüne yönelik siber güvenlik endişeleri, küresel piyasalarda risk iştahını azaltarak varlık fiyatlarında düşüşe yol açtı."
 key_points:
   - "Fed tutanakları yetkililerin enflasyon endişelerini gösterdi"

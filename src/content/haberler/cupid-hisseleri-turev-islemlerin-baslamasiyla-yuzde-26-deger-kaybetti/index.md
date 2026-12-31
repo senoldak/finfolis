@@ -1,5 +1,5 @@
 ---
-title: "Cupid hisseleri türev işlemlerin başlamasıyla yüzde 26 değer kaybetti"
+title: "Cupid Hisseleri Türev İşlemlerin Başlamasıyla Yüzde 26 Değer Kaybetti"
 description: "Hindistan merkezli prezervatif üreticisi Cupid Ltd., türev piyasalara dahil olduğu ilk günde piyasa değerinden yaklaşık 1,4 milyar dolar sildi. Şirket hisseleri, 30 Aralık 2026 tarihinde son 23 yılın en sert günlük düşüşünü kaydetti."
 date: 2026-12-30T07:52:49.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Aralık 2026"
   olay: "Cupid Ltd. dahil yedi yeni hisse senedi NSE türev piyasasında işlem görmeye başladı"
-tablo: {"baslik":"Şirketlerin Fiyat/Kazanç oranı karşılaştırması","sutunlar":["Şirket","Fiyat/Kazanç Oranı (Son 12 Ay)"],"satirlar":[["Cupid Ltd.","347"],["Reckitt Benckiser Group Plc","11,4"]]}
+tablo: {"baslik":"Şirketlerin Fiyat/Kazanç Oranı Karşılaştırması","sutunlar":["Şirket","Fiyat/Kazanç Oranı (Son 12 Ay)"],"satirlar":[["Cupid Ltd.","347"],["Reckitt Benckiser Group Plc","11,4"]]}
 why_matters: "Türev işlemlerin başlaması, hızlı yükselen hisselerde yatırımcılara düşüş yönünde pozisyon alma imkânı tanıyarak piyasa değerlemelerini etkileyebilir."
 key_points:
   - "Piyasa değerinden 1,4 milyar dolar silindi"

@@ -1,5 +1,5 @@
 ---
-title: "Pop Mart üçüncü çeyrek satışlarında düşüş yaşadı"
+title: "Pop Mart Üçüncü Çeyrek Satışlarında Düşüş Yaşadı"
 description: "Labubu talebinin zayıflamasıyla Pop Mart üçüncü çeyrekte satışlarında düşüş kaydetti. Şirket 2026 yılını uyum yılı olarak tanımladı."
 date: 2026-10-27T11:00:24.000Z
 category: "ekonomi"

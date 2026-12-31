@@ -1,5 +1,5 @@
 ---
-title: "Haftalık piyasa karnesi · 9–13 Kasım 2026"
+title: "Haftalık Piyasa Karnesi · 9–13 Kasım 2026"
 description: "Geçen hafta en çok Nikkei 225 yükseldi (+%6,5), en çok Ethereum geriledi (−%13,8)."
 date: 2026-11-14T07:41:13.049Z
 category: "piyasalar"

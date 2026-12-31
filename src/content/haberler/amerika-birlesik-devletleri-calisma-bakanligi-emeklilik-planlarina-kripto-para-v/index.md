@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri Çalışma Bakanlığı emeklilik planlarına kripto para ve alternatif varlıkların dahil edilmesini sağlayan kuralı onayladı"
+title: "Amerika Birleşik Devletleri Çalışma Bakanlığı Emeklilik Planlarına Kripto Para ve Alternatif Varlıkların Dahil Edilmesini Sağlayan Kuralı Onayladı"
 description: "Bakanlığın 8 Aralık 2026 tarihinde duyurduğu düzenleme, 90 milyondan fazla Amerikan işçisinin emeklilik hesaplarını kapsıyor. Yeni kural, yatırım yöneticilerine alternatif varlık seçimlerinde yasal güvence sunuyor."
 date: 2026-12-08T17:07:13.000Z
 category: "kripto"

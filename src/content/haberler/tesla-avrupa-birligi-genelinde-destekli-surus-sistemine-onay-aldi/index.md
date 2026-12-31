@@ -1,5 +1,5 @@
 ---
-title: "Tesla, Avrupa Birliği genelinde destekli sürüş sistemine onay aldı"
+title: "Tesla, Avrupa Birliği Genelinde Destekli Sürüş Sistemine Onay Aldı"
 description: "Avrupa Birliği ülkeleri, Tesla'nın destekli sürüş yazılımının 27 üye ülkede kullanılmasına onay verdi. Karar, şirketin Avrupa pazarındaki faaliyetlerini genişletmesinin önünü açıyor."
 date: 2026-12-15T13:25:35.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 150,8"
   - etiket: "Aylık sistem ücreti"
     deger: "99 Euro"
-tablo: {"baslik":"2026 ilk on ayda AB araç tescil verileri","sutunlar":["Marka","Tescil Sayısı","Artış Oranı"],"satirlar":[["Tesla","198.349","yüzde 69,7"],["BYD","237.137","yüzde 150,8"]]}
+tablo: {"baslik":"2026 İlk On Ayda AB Araç Tescil Verileri","sutunlar":["Marka","Tescil Sayısı","Artış Oranı"],"satirlar":[["Tesla","198.349","yüzde 69,7"],["BYD","237.137","yüzde 150,8"]]}
 why_matters: "Tesla'nın Avrupa'daki destekli sürüş onayı, şirketin bölgedeki pazar payını artırma çabaları ve Çinli üreticilerle olan rekabeti açısından kritik bir adım olarak değerlendiriliyor."
 key_points:
   - "Tesla'nın destekli sürüş yazılımı 27 AB ülkesinde onaylandı"

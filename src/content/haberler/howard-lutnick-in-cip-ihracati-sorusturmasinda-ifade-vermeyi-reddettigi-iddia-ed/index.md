@@ -1,5 +1,5 @@
 ---
-title: "Howard Lutnick'in çip ihracatı soruşturmasında ifade vermeyi reddettiği iddia edildi"
+title: "Howard Lutnick'in Çip İhracatı Soruşturmasında İfade Vermeyi Reddettiği İddia Edildi"
 description: "Ticaret Bakanı Howard Lutnick'in, ABD Senatosu Bankacılık Komitesi'nin çip ihracatı konusundaki soruşturmasına katılmayı reddettiği bildirildi. Söz konusu soruşturma, gelişmiş Nvidia yapay zekâ çiplerinin Singapur merkezli Megaspeed şirketi aracılığıyla Çin'e ulaştığı iddialarını kapsıyor."
 date: 2026-12-01T20:39:12.000Z
 category: "borsa"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "Tahmin piyasalarında Lutnick'in görevden ayrılma ihtimalinin değerlendirildiği tarih"
-grafik: {"baslik":"Lutnick'in görevden ayrılma ihtimali","simge":"banka","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"1 Ocak 2027","metin":"9,5","deger":9.5},{"etiket":"1 Nisan 2027","metin":"28","deger":28}]}
+grafik: {"baslik":"Lutnick'in Görevden Ayrılma İhtimali","simge":"banka","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"1 Ocak 2027","metin":"9,5","deger":9.5},{"etiket":"1 Nisan 2027","metin":"28","deger":28}]}
 why_matters: "Bu gelişme, ABD'nin kritik teknoloji ihracat kontrollerinin denetimi ve Ticaret Bakanlığı'nın bu süreçteki rolü konusunda siyasi bir belirsizlik yaratması nedeniyle önem taşıyor."
 key_points:
   - "Ticaret Bakanı Lutnick'in Senato Bankacılık Komitesi'ne ifade vermeyi reddettiği bildirildi."

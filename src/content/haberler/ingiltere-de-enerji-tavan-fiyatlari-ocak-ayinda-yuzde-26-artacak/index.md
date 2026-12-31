@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de enerji tavan fiyatları ocak ayında yüzde 26 artacak"
+title: "İngiltere'de Enerji Tavan Fiyatları Ocak Ayında Yüzde 26 Artacak"
 description: "İngiltere'de enerji düzenleyicisi Ofgem, ocak ayından itibaren ortalama hanehalkı enerji tavan fiyatının yıllık 2.166 sterline çıkacağını açıkladı. Bu artışla birlikte faturalar, 2023 yılının ikinci çeyreğinden bu yana en yüksek seviyesine ulaşacak."
 date: 2026-11-25T09:49:23.000Z
 category: "ekonomi"

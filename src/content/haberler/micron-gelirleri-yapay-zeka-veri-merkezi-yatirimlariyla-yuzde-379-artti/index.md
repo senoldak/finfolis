@@ -1,5 +1,5 @@
 ---
-title: "Micron gelirleri yapay zekâ veri merkezi yatırımlarıyla yüzde 379 arttı"
+title: "Micron Gelirleri Yapay Zekâ Veri Merkezi Yatırımlarıyla Yüzde 379 Arttı"
 description: "Micron Technology, mali dördüncü çeyrekte 54,23 milyar dolar satış gelirine ulaştı. Şirket, bu artışın arkasında yapay zekâ veri merkezleri için bellek çipi talebinin bulunduğunu açıkladı."
 date: 2026-12-05T01:07:42.000Z
 category: "borsa"

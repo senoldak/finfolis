@@ -6,7 +6,7 @@ cover: ./cover.png
 coverAlt: "Asgari ücret 2027: kasım fiyatlarıyla alım gücü değişmedi"
 coverSitede: false
 uretim: yazi-isleri
-title: "Asgari ücret 2027: kasım fiyatlarıyla alım gücü değişmedi"
+title: "Asgari Ücret 2027: Kasım Fiyatlarıyla Alım Gücü Değişmedi"
 description: "Net asgari ücret 1 Ocak 2027'de 36.521,10 TL oluyor. Her yılın ücreti yürürlükten önceki kasımın fiyatlarıyla ölçüldüğünde yeni tutar Ocak 2026'daki ücretle aynı düzeyde, Ocak 2024'tekinden %14,4 düşük."
 category: ekonomi
 why_matters: "Ücret yıl boyunca lira olarak aynı kalırken fiyatlar değişiyor. Tutarı fiyatlarla birlikte okumak, aynı maaşın ocakta ve kasımda ne kadar alışverişi karşıladığını gösterir."
@@ -18,13 +18,13 @@ key_points:
 
 2027 yılının net asgari ücreti 36.521,10 TL. Bu parayla Kasım 2026 fiyatlarından ne kadar mal ve hizmet alınabiliyorsa, bir yıl önce belirlenen ücretle Kasım 2025 fiyatlarından da o kadar alınabiliyordu: aradaki fark %0,0. Aynı ölçüyle yeni ücret Ocak 2016'dakinden %66,7 yüksek, Ocak 2024'tekinden ise %14,4 düşük. Ücret 1 Ocak 2027'de yürürlüğe gireceği ve o ayın fiyatları henüz bilinmediği için karşılaştırma, yayımlanmış son endeks olan Kasım 2026 ile yapılıyor.
 
-## Artış oranı kasımdaki yıllık enflasyonla aynı
+## Artış Oranı Kasımdaki Yıllık Enflasyonla Aynı
 
 Net ücret, 28.075,50 TL'nin üzerine 8.445,60 TL eklenerek %30,08 artıyor. Tüketici fiyat endeksi (TÜFE) de Kasım 2026'da bir yıl öncesine göre %30,08 yükselmişti; alım gücünün kasımdan kasıma yerinde kalması iki oranın eşitliğinden geliyor. Oranların aynı olması, Asgari Ücret Tespit Komisyonunun yeni tutarı hangi hesapla belirlediğini tek başına göstermez.
 
 Brüt ücret 42.966 TL. Bundan işçinin payına düşen sosyal güvenlik ve işsizlik sigortası primleri kesiliyor; kesintinin oranı %15,0, tutarı 6.444,90 TL ve geriye kalan para ele geçiyor.
 
-## Önceki kasımın fiyatlarıyla alım gücü 2017'den 2024'e her ocakta arttı
+## Önceki Kasımın Fiyatlarıyla Alım Gücü 2017'den 2024'e Her Ocakta Arttı
 
 Ocak 2016'da 1.300,99 TL olan net asgari ücret, yürürlükten önceki kasımın endeksiyle Kasım 2026 fiyatlarına çevrilince 21.914 TL ediyor. Aynı hesap Ocak 2021 için 25.679 TL, Ocak 2022 için 31.861 TL veriyor.
 
@@ -33,11 +33,11 @@ Ocak 2016'da 1.300,99 TL olan net asgari ücret, yürürlükten önceki kasımı
 
 En yüksek değer 42.641 TL ile Ocak 2024'e ait; o tarihte ele geçen tutar 17.002,12 TL'ydi. Bu para lira olarak yeni ücretten düşüktü, yine de onunla Kasım 2023 fiyatlarından, yeni ücretle Kasım 2026 fiyatlarından alınabilenden daha fazla mal ve hizmet alınabiliyordu.
 
-## 2024'ten sonraki iki ocakta alım gücü geriledi
+## 2024'ten Sonraki İki Ocakta Alım Gücü Geriledi
 
 Aynı hesapla Ocak 2025'te yürürlüğe giren 22.104,67 TL'nin karşılığı 37.689 TL ve yeni ücret bundan %3,1 düşük. Ocak 2026'nın ücreti ise Kasım 2026 fiyatlarıyla 36.521 TL ediyor, yani 2027 yılının tutarıyla aynı yerde duruyor.
 
-## Yıl içinde aynı ücretle giderek daha az şey alınıyor
+## Yıl İçinde Aynı Ücretle Giderek Daha Az Şey Alınıyor
 
 2026 yılının ücreti 1 Ocak'tan 31 Aralık'a kadar 28.075,50 TL olarak belirlenmişti. Ocak 2026'da bu parayla alınabilenleri Kasım 2026'da almak için 34.529 TL gerekiyordu; alım gücü böylece ocaktan kasıma 6.453 TL azaldı, oran olarak düşüş %18,7.
 
@@ -53,7 +53,7 @@ Aynı parayla daha az alışveriş yapılabilmesini Türkiye Cumhuriyet Merkez B
 ![Halter grafik: Asgari ücretin alım gücü üç yılda da ocaktan kasıma azaldı: Ocak: 2024 yılında 38.826, 2025 yılında 35.518, 2026 yılında 34.529; Kasım: 2024 yılında 28.989, 2025 yılında 28.754, 2026 yılında 28.076.](./graf-3.svg)
 *Net ücret, 2024–2026; ocak ve kasımın kendi endeksiyle Kasım 2026 fiyatlarına çevrildi, TL. Kaynak: Çalışma ve Sosyal Güvenlik Bakanlığı, TÜİK (TCMB EVDS).*
 
-## Seçilen ay, 2025 ile karşılaştırmanın yönünü değiştiriyor
+## Seçilen Ay, 2025 ile Karşılaştırmanın Yönünü Değiştiriyor
 
 Eski ücretler, yürürlüğe girdikleri ocak ayının fiyatlarıyla da ölçülebilir; o zaman 2027 yılının ücreti Ocak 2025'tekinin altında değil, %2,8 üzerinde görünür. Ancak bu yöntemde eski ücretler ocak fiyatlarıyla, yenisi kasım fiyatlarıyla ölçülür; kasımdan ocağa kadarki fiyat artışı yalnız eski ücretlerin hesabına girer. Yıllar arası karşılaştırmada bu yüzden her ücret için yürürlükten önceki kasım kullanıldı.
 
@@ -79,7 +79,7 @@ Tablodaki net tutarların içeriği de 2022 yılında değişti. Önceki yıllar
 
 Hesapta TÜFE'nin mevsimsellikten arındırılmamış genel endeksi kullanıldı, [çekirdek enflasyon endeksleri](/haber/cekirdek-enflasyon-nedir-b-ve-c-endeksleri/) değil. TCMB ise Enflasyon Raporu'nda net asgari ücreti mevsimsellikten arındırılmış TÜFE ile reelleştiriyor, yani fiyat artışından arındırıyor.
 
-## Bu ne demek?
+## Bu Ne Demek?
 
 Alım gücü hesabı, ücretin lira tutarını değil, o tutarla alınabilecek mal ve hizmet miktarını karşılaştırır. Yeni ücret yürürlüğe girdiğinde ele geçen para artıyor; fiyatlar da bir yılda aynı oranda arttığı için kasım fiyatlarıyla bakıldığında alınabilen miktar bir yıl önceki başlangıç noktasına dönüyor.
 

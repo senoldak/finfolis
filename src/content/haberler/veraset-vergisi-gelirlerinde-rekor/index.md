@@ -1,5 +1,5 @@
 ---
-title: "Veraset vergisi gelirlerinde rekor"
+title: "Veraset Vergisi Gelirlerinde Rekor"
 description: "Veraset vergisi gelirleri eylül ayına kadar olan üç aylık dönemde 4,7 milyar sterline ulaştı. Yükselen varlık değerleri ve dondurulan muafiyet sınırları vergiyi daha geniş kesimlere yaydı."
 date: 2026-10-21T10:12:53.000Z
 category: "piyasalar"

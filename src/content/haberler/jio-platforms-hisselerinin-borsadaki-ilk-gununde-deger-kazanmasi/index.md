@@ -1,5 +1,5 @@
 ---
-title: "Jio Platforms hisselerinin borsadaki ilk gününde değer kazanması"
+title: "Jio Platforms Hisselerinin Borsadaki İlk Gününde Değer Kazanması"
 description: "Jio Platforms, borsadaki ilk işlem gününde piyasa değerini yükseltti ve milyarder Mukesh Ambani Hindistan'ın en değerli iki şirketinin sahibi oldu."
 date: 2026-10-29T04:55:17.000Z
 category: "piyasalar"

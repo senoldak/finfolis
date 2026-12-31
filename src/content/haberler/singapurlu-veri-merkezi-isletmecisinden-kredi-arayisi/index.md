@@ -1,5 +1,5 @@
 ---
-title: "Singapurlu veri merkezi işletmecisinden kredi arayışı"
+title: "Singapurlu Veri Merkezi İşletmecisinden Kredi Arayışı"
 description: "Princeton Digital Group, Malezya'daki veri merkezi projesi ve borç refinansmanı için 1,2 milyar ABD dolarına kadar kredi arıyor. Bu adım, yapay zeka altyapısı için borçlanmanın sürdüğünü gösteriyor."
 date: 2026-10-14T08:10:00.000Z
 category: "ekonomi"

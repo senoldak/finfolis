@@ -1,5 +1,5 @@
 ---
-title: "ABD'de teknoloji yatırımları dot-com dönemindeki zirveyi aştı"
+title: "ABD'de Teknoloji Yatırımları Dot-Com Dönemindeki Zirveyi Aştı"
 description: "ABD'de iş dünyasının teknoloji yatırımları, 2026 yılının üçüncü çeyreğinde gayrisafi yurt içi hasılanın yüzde 5,37'sine ulaşarak dot-com dönemindeki rekoru geçti. Bu yoğun harcama dalgası, şirket bilançolarında borçlanma ve talep dengesiyle ilgili geçmiş dönemlere benzer riskleri gündeme getiriyor."
 date: 2026-12-05T08:40:41.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "51,4 milyar dolar"
   - etiket: "CoreWeave net faiz gideri"
     deger: "846 milyon dolar"
-tablo: {"baslik":"ABD özel veri merkezi inşaat harcamaları","sutunlar":["Dönem","Yıllık Hız (Milyar Dolar)"],"satirlar":[["Ekim 2025","54,3"],["Ekim 2026","105,2"]]}
+tablo: {"baslik":"ABD Özel Veri Merkezi İnşaat Harcamaları","sutunlar":["Dönem","Yıllık Hız (Milyar Dolar)"],"satirlar":[["Ekim 2025","54,3"],["Ekim 2026","105,2"]]}
 why_matters: "Şirketlerin yapay zekâ altyapısına yönelik yoğun harcamaları, dot-com döneminde olduğu gibi talebin yanlış hesaplanması veya borç yükünün artması risklerini beraberinde getirerek finansal dengeleri zorlayabiliyor."
 key_points:
   - "ABD'de teknoloji yatırımları GSYH'nin yüzde 5,37'sine ulaştı"

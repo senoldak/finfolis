@@ -1,5 +1,5 @@
 ---
-title: "Meesho'nun marjları yükselirken riskler yatırımcıları temkinli tutuyor"
+title: "Meesho'nun Marjları Yükselirken Riskler Yatırımcıları Temkinli Tutuyor"
 description: "Meesho, eylül çeyreğinde zararını daraltırken operasyonel gelirini ve kullanıcı sayısını artırdı. Ancak artan pazarlama maliyetleri ve yoğun rekabet risk oluşturuyor."
 date: 2026-10-29T07:52:53.000Z
 category: "piyasalar"

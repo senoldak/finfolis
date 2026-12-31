@@ -1,5 +1,5 @@
 ---
-title: "İrlanda ihracatı 2026 yılının ilk dokuz ayında yüzde 25 azaldı"
+title: "İrlanda İhracatı 2026 Yılının İlk Dokuz Ayında Yüzde 25 Azaldı"
 description: "Merkezi İstatistik Ofisi verilerine göre, 2026 yılının ilk dokuz ayında toplam ihracat yüzde 25,2 düşerek 156,5 milyar euroya geriledi. Bu düşüşte, 2025 yılının başındaki olası ABD tarifeleri öncesi yapılan öne çekilmiş sevkiyatların ardından yaşanan normalleşme etkili oldu."
 date: 2026-11-18T14:52:17.000Z
 category: "ekonomi"

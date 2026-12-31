@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların tatil bütçesinde ilk sırada ısınma masrafları var"
+title: "Amerikalıların Tatil Bütçesinde İlk Sırada Isınma Masrafları Var"
 description: "İpsos anketine göre Amerikalılar tatil bütçelerinde en çok ısınma ve elektrik faturalarından endişe duyuyor. Yıllık enerji fiyatları kasım ayında bir önceki yıla göre yüzde 13,9 arttı."
 date: 2026-12-10T16:00:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Aralık 2026"
   olay: "Charles Kennedy'nin haberi yayımlandı"
-grafik: {"baslik":"Tatil bütçesi endişeleri","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Isınma ve elektrik","metin":"39","deger":39},{"etiket":"Noel hediyeleri","metin":"37","deger":37},{"etiket":"Seyahat","metin":"33","deger":33},{"etiket":"Festivaller ve yemekler","metin":"30","deger":30}]}
+grafik: {"baslik":"Tatil Bütçesi Endişeleri","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Isınma ve elektrik","metin":"39","deger":39},{"etiket":"Noel hediyeleri","metin":"37","deger":37},{"etiket":"Seyahat","metin":"33","deger":33},{"etiket":"Festivaller ve yemekler","metin":"30","deger":30}]}
 why_matters: "Yüksek enerji fiyatları ve hane halkı borçları, Amerikalıların tatil harcaması tercihlerini ve bütçelerini doğrudan etkiliyor."
 key_points:
   - "Amerikalıların yüzde 39'u ısınma ve elektrik faturalarının bütçesini zorladığını belirtiyor"

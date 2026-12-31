@@ -1,5 +1,5 @@
 ---
-title: "Suriye enerji sektörü Rusya'nın Orta Doğu planlarını tehdit ediyor"
+title: "Suriye Enerji Sektörü Rusya'nın Orta Doğu Planlarını Tehdit Ediyor"
 description: "Suudi Arabistan ve ABD şirketleri Suriye'nin enerji altyapısını yeniden kurmak için çalışmalara başladı. Bu hamle Washington'ın bölgedeki Rus ve Çin etkisini azaltma stratejisinin bir parçası."
 date: 2026-12-24T16:00:00.000Z
 category: "piyasalar"

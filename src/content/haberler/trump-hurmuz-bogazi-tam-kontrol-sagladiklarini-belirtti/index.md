@@ -1,5 +1,5 @@
 ---
-title: "Trump Hürmüz Boğazı'nda tam kontrol sağladıklarını belirtti"
+title: "Trump Hürmüz Boğazı'nda Tam Kontrol Sağladıklarını Belirtti"
 description: "ABD Başkanı Donald Trump, 28 Aralık 2026 tarihinde Hürmüz Boğazı'nda tam kontrol sağladıklarını açıkladı. İran ise doğrudan görüşmeler için yaptırımların ve deniz ablukasının ele alınmasını şart koştu."
 date: 2026-12-29T05:17:31.000Z
 category: "piyasalar"

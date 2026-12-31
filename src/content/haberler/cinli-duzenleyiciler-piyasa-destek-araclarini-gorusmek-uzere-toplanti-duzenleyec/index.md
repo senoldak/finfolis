@@ -1,5 +1,5 @@
 ---
-title: "Çinli düzenleyiciler piyasa destek araçlarını görüşmek üzere toplantı düzenleyecek"
+title: "Çinli Düzenleyiciler Piyasa Destek Araçlarını Görüşmek Üzere Toplantı Düzenleyecek"
 description: "Çinli düzenleyiciler, hisse senetleri ve tahvillerdeki baskı nedeniyle piyasa destek araçlarını görüşmek üzere finans kuruluşlarıyla 2 Kasım 2026 tarihinde bir araya gelecek. CSI300 Endeksi ekim ayında yüzde 8,5 oranında geriledi."
 date: 2026-11-02T01:55:00.000Z
 category: "ekonomi"

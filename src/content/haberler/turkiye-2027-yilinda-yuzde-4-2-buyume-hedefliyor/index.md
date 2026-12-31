@@ -1,5 +1,5 @@
 ---
-title: "Türkiye 2027 yılında yüzde 4,2 büyüme hedefliyor"
+title: "Türkiye 2027 Yılında Yüzde 4,2 Büyüme Hedefliyor"
 description: "Hükümetin bütçe teklifini açıklayan Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, 2027 yılı ekonomik büyüme hedefinin yüzde 4,2 olarak belirlendiğini söyledi. Bütçe teklifine göre 2027 yılında harcamaların 27,28 trilyon Türk lirası, gelirlerin ise 23,41 trilyon lira olması öngörülüyor."
 date: 2026-10-16T10:16:26.000Z
 category: "ekonomi"

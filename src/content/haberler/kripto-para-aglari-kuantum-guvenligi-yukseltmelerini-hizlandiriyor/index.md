@@ -1,5 +1,5 @@
 ---
-title: "Kripto para ağları kuantum güvenliği yükseltmelerini hızlandırıyor"
+title: "Kripto Para Ağları Kuantum Güvenliği Yükseltmelerini Hızlandırıyor"
 description: "Solana, Ethereum, Sui ve Zcash kuantum dirençli güvenlik yükseltmelerine hız verirken, Bitcoin savunmasız varlıkların korunması konusunda zor bir kararla karşı karşıya. Gelişmeler, Amerika Birleşik Devletleri Ulusal Güvenlik Ajansının 2 Aralık 2026 tarihinde yayımladığı duyurunun ardından ivme kazandı."
 date: 2026-12-03T21:10:27.000Z
 category: "kripto"

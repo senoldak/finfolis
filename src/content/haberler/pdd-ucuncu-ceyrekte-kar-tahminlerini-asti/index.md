@@ -1,5 +1,5 @@
 ---
-title: "PDD üçüncü çeyrekte kâr tahminlerini aştı"
+title: "PDD Üçüncü Çeyrekte Kâr Tahminlerini Aştı"
 description: "Temu'nun sahibi PDD Holdings, pazarlama harcamalarının düşmesiyle üçüncü çeyrekte düzeltilmiş kâr tahminlerini geride bıraktı. Şirketin düzeltilmiş net kârı 31 milyar yuan oldu."
 date: 2026-11-19T14:22:35.000Z
 category: "ekonomi"

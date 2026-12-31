@@ -1,5 +1,5 @@
 ---
-title: "Borsa İstanbul'da haftanın hisseleri · 7–11 Aralık 2026"
+title: "Borsa İstanbul'da Haftanın Hisseleri · 7–11 Aralık 2026"
 description: "Geçen hafta BIST'in büyük şirketlerinden 16 kalemden 4 tanesi yükseldi; en çok Pegasus (PGSUS) (+%5,9) kazandırdı, en çok Ford Otosan (FROTO) (−%9,2) kaybettirdi."
 date: 2026-12-12T21:41:16.271Z
 category: "borsa"

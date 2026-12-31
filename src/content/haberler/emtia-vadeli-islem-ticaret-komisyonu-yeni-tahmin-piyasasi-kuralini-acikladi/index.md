@@ -1,5 +1,5 @@
 ---
-title: "Emtia Vadeli İşlem Ticaret Komisyonu yeni tahmin piyasası kuralını açıkladı"
+title: "Emtia Vadeli İşlem Ticaret Komisyonu Yeni Tahmin Piyasası Kuralını Açıkladı"
 description: "Emtia Vadeli İşlem Ticaret Komisyonu, tahmin piyasası sözleşmelerine yönelik yeni nihai kuralını 4 Aralık 2026 tarihinde duyurdu. Kural, bazı spor bahislerinin önünü açarken riskli kategorileri yasaklamaya hazırlanıyor."
 date: 2026-12-04T21:05:03.000Z
 category: "ekonomi"

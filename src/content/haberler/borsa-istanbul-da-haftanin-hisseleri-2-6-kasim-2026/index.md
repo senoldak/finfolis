@@ -1,5 +1,5 @@
 ---
-title: "Borsa İstanbul'da haftanın hisseleri · 2–6 Kasım 2026"
+title: "Borsa İstanbul'da Haftanın Hisseleri · 2–6 Kasım 2026"
 description: "Geçen hafta BIST'in büyük şirketlerinden 16 kalemden 13 tanesi yükseldi; en çok THY (THYAO) (+%23,6) kazandırdı, en çok Aselsan (ASELS) (−%4,4) kaybettirdi."
 date: 2026-11-07T21:41:02.087Z
 category: "borsa"

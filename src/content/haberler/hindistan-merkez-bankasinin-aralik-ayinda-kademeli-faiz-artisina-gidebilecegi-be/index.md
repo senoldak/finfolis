@@ -1,5 +1,5 @@
 ---
-title: "Hindistan Merkez Bankasının Aralık ayında kademeli faiz artışına gidebileceği belirtildi"
+title: "Hindistan Merkez Bankasının Aralık Ayında Kademeli Faiz Artışına Gidebileceği Belirtildi"
 description: "Baroda BNP Paribas Mutual Fund Yetkilisi Prashant Pimple, düşen ham petrol fiyatlarının enflasyon endişelerini hafifletmesiyle merkez bankasının aralık ayında yüzde 0,25 faiz artırımı yapabileceğini ifade etti. Ancak gıda enflasyonu ve muson yağmurlarına ilişkin risklerin yüksek kalmaya devam ettiği bildirildi."
 date: 2026-11-25T13:06:00.000Z
 category: "piyasalar"

@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "2025'te bütçe gelirlerinin %25,6'sı KDV'den geldi"
 coverSitede: false
 uretim: yazi-isleri
-title: "Bütçeye giren her 100 liranın 25,6 lirası KDV'den geldi"
+title: "Bütçeye Giren Her 100 Liranın 25,6 Lirası KDV'den Geldi"
 description: "Merkezi yönetim bütçesinin Ocak–Aralık 2025 gerçekleşmelerinde gelir vergisi %21,9, ÖTV ise %15,8 pay aldı. Gelirler giderlerin %87,6'sını karşıladı; on yıl önce bu oran %95,35 düzeyindeydi."
 category: ekonomi
 why_matters: "Market fişindeki KDV'den maaş bordrosundaki gelir vergisine kadar ödenen tüm vergiler aynı hazinede toplanıyor. Bu veriler, devletin kasasına giren paranın hangi kalemlerden geldiğini ve nereye harcandığını on yıl önceki tabloyla yan yana koyuyor."
@@ -22,7 +22,7 @@ Hazine ve Maliye Bakanlığı'nın (HMB) aylık bütçe gerçekleşmelerini 2025
 
 İki tarafı yan yana koyduğumuzda bir fark daha öne çıkıyor: gelirler giderlerin %87,6'sını karşıladı. Kalan kısım borçlanmayla finanse edilen bütçe açığı. Aşağıda 100 liralık bir birimi önce gelir, sonra gider tarafında izliyor ve aynı hesabı 2015 yılı için tekrarlıyoruz.
 
-## Yüz liranın geldiği yerler
+## Yüz Liranın Geldiği Yerler
 
 Merkezi yönetim bütçesi üç parçadan oluşur: genel bütçeli idareler, özel bütçeli idareler ve düzenleyici ve denetleyici kurumlar. EVDS'deki seride bu üçünün toplamı merkezi yönetim bütçe gelirleri adıyla geçiyor ve 2025 yılında 12,83 trilyon TL'ye ulaştı. Bunun 11,05 trilyon TL'si vergi gelirlerinden geldi.
 
@@ -35,7 +35,7 @@ Gelirleri üç kümeye ayırdık. Dahilde ve ithalde alınan KDV birlikte %25,6 
 
 Vergi dışı gelirlerin içinde en büyük kalem faizler, paylar ve cezalar başlığı: gelirlerin %8,42'si. Bu başlık; vergi gecikme faizlerini, kurumlardan alınan devlet paylarını ve idari ya da vergi cezalarını bir arada tutuyor. Teşebbüs ve mülkiyet gelirleri, yani mal ve hizmet satış gelirleri, kurum kârları ve kira gelirleri ise gelirlerin %1,56'sında kaldı. Vergi dışı gelirler sayıca çok satırdan oluşuyor ama toplamda vergilerin yanında küçük bir kalem.
 
-## Vergilerin sırası: tüketim mi, kazanç mı?
+## Vergilerin Sırası: Tüketim mi, Kazanç mı?
 
 Vergileri tek tek sıraladığımızda ilk sırada KDV var. Ancak bu birleşik bir rakam: dahilde alınan KDV gelirlerin %12,13'ünü, ithalatta alınan KDV ise %13,44'ünü tuttu. İkinci sırada %21,9 ile gelir vergisi geliyor. Bu kalem ücretlerden yapılan tevkifatı, beyana dayanan gelir vergisini ve geçici vergiyi birlikte kapsıyor.
 
@@ -46,7 +46,7 @@ Vergileri tek tek sıraladığımızda ilk sırada KDV var. Ancak bu birleşik b
 
 Bu sıralama iki ayrı vergi ailesini yan yana koyuyor. KDV, ÖTV ve BSMV bir mal ya da hizmet alınırken fiyatın içinde ödenir. Gelir vergisi ve kurumlar vergisi ise elde edilen kazanç üzerinden alınır. Bütçe sınıflandırmasında da bu ayrım var: dahilde alınan mal ve hizmet vergileri ile gelir ve kazanç üzerinden alınan vergiler iki ayrı başlık. Buradaki hesap yalnız 2025 yılında hangi kalemden ne kadar gelir toplandığını gösteriyor.
 
-## Aynı yüz lira on yıl önce
+## Aynı Yüz Lira On Yıl Önce
 
 Karşılaştırma için 2015 yılını seçtik. Aynı seriler, aynı tanım ve aynı Ocak–Aralık toplamı. O yıl merkezi yönetim bütçe gelirleri nominal olarak çok daha düşüktü; 2025 yılı geliri 2015 yılı gelirinin 26,6 katı. Bu yüzden tutarları değil payları karşılaştırıyoruz.
 
@@ -61,7 +61,7 @@ Vergilerin toplam payı da biraz arttı: 2015 yılında %84,47 olan oran 2025 y�
 
 Bütçe gerçekleşme tablosu bu kaymaların nedenlerini ayırmaz; tablodan yalnız sonuç okunur. Bu yazı da neden üzerine bir şey söylemiyor, yalnız iki yılın paylarını aynı ölçüyle yan yana koyuyor.
 
-## Yüz liranın gittiği yerler
+## Yüz Liranın Gittiği Yerler
 
 Merkezi yönetim bütçesi 2025 yılında 14,64 trilyon TL harcadı. Ekonomik sınıflandırmaya göre en büyük kalem %36,9 ile cari transferler. Bu başlık, bütçenin karşılığında doğrudan mal ya da hizmet almadan başka kurumlara, idarelere ya da hanelere aktardığı parayı kapsıyor.
 
@@ -74,7 +74,7 @@ Cari transferlerin içindeki iki büyük kalem şunlar. Hazine yardımları gide
 
 On yıl önceki tabloyla yan yana koyduğumuzda gider tarafı gelir tarafındakinden daha durağan görünüyor. Cari transferlerin payı %36,1'den %36,9'a, personel ve primin payı %28,9'dan %27,9'a değişti. Sermaye kalemlerinin payı %13,4'ten %11,65'e, mal ve hizmet alımlarınınki %9'dan %7,3'e indi.
 
-## Faiz kalemi ve gelirle karşılanmayan kısım
+## Faiz Kalemi ve Gelirle Karşılanmayan Kısım
 
 Gider tarafında payı en çok değişen kalem faiz. 2015 yılında harcamaların %10,5'i faiz giderleriydi; 2025 yılında bu oran %14'e çıktı. Tutar olarak 2025 yılı faiz gideri 2,05 trilyon TL ve 2015 yılı tutarının 38,8 katı. Aynı dönemde toplam gider 28,9 kat, personel giderleri 29,1 kat büyüdü.
 
@@ -89,7 +89,7 @@ Bütçenin iki tarafını birleştiren oran gelirin gideri karşılama oranı. 2
 
 İki yıllık karşılaştırma bir eğilim iddiası taşımıyor. Arada kalan yıllara bakmadık ve iki uç yıl, aradaki inişli çıkışlı yolu göstermez. Yalnız iki yılın aynı ölçüyle yan yana konmuş hâlidir.
 
-## Payların küçülmesi kalemin küçülmesi değil
+## Payların Küçülmesi Kalemin Küçülmesi Değil
 
 Aynı tabloyu okumanın bir başka yolu payları değil büyüklükleri izlemek. O zaman tablo farklı bir şey söylüyor. ÖTV'nin payı on yılda düştü, ama ÖTV geliri 2025 yılında 2015'tekinin 19,1 katıydı. Gelir vergisi 32,8 kat, kurumlar vergisi 36,7 kat büyüdü. Pay düşüşü, ÖTV'nin küçüldüğünü değil, ötekilerden daha yavaş büyüdüğünü gösteriyor.
 
@@ -97,7 +97,7 @@ Sınıflandırma da sıralamayı etkiliyor. KDV'yi tek kalem saydığımızda ge
 
 Harcama tarafında da benzer bir durum var. Personel giderine devlet primini eklemek, sermaye giderine sermaye transferlerini eklemek bizim tercihimiz. Bakanlığın tablosunda bunlar ayrı satırlarda duruyor ve okur kendi gruplamasıyla farklı paylara ulaşabilir.
 
-## Tablonun sınırları
+## Tablonun Sınırları
 
 2025 yılına dair tüm rakamlar HMB'nin aylık bütçe gerçekleşmelerinin Ocak–Aralık toplamından oluşuyor. Kesin hesap belgesi kullanılmadı; aylık gerçekleşme verisi ile kesin hesap ayrı belgelerdir. 2026 yılı için veri Eylül 2026'ya kadar yayımlandığından yıl tamamlanmadı ve hesaba katılmadı.
 
@@ -107,7 +107,7 @@ Rakamlar nominal TL'dir; enflasyondan arındırılmadı ve milli gelire oranlanm
 
 Son olarak, bütçe sınıflandırması zaman içinde yeni satırlar ekliyor; örneğin bazı yeni vergi kalemleri 2015 yılında tabloda yoktu. Bu kalemler "diğer vergiler" içinde kaldığı için karşılaştırmayı bozmuyor, ama tek tek kalem izlemede dikkat gerektiriyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 TCMB'nin Elektronik Veri Dağıtım Sistemi'nde (EVDS) yayımlanan, kaynağı HMB olan merkezi yönetim bütçe gelirleri ve harcamaları aylık veri gruplarını kullandık. Her serinin Aralık gözlemini EVDS'nin hareketli toplam formülüyle çektik; bu, Ocak–Aralık toplamını verir ve 2025 yılı toplam geliri için aylık değerlerin tek tek toplanmasıyla aynı sonucu verdiğini ayrıca kontrol ettik. Payları, kalem tutarını toplam gelire ya da toplam gidere bölerek hesapladık. KDV için dahilde ve ithalde alınan KDV'yi topladık. Kat sayıları, 2025 yılı tutarının 2015 yılı tutarına bölümüdür. Bütün hesaplar kanıt dosyasında tek tek kayıtlıdır.
 

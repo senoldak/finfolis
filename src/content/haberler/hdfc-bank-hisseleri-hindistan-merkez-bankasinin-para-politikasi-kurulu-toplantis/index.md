@@ -1,5 +1,5 @@
 ---
-title: "HDFC Bank hisseleri Hindistan Merkez Bankasının para politikası kurulu toplantısı öncesinde yükseldi"
+title: "HDFC Bank Hisseleri Hindistan Merkez Bankasının Para Politikası Kurulu Toplantısı Öncesinde Yükseldi"
 description: "HDFC Bank hisseleri pazartesi günkü işlemlerde yüzde 1,50'ye varan oranlarda değer kazandı. Banka hisseleri son bir ayda yüzde 25,72 artış kaydetti."
 date: 2026-11-30T08:27:36.000Z
 category: "piyasalar"

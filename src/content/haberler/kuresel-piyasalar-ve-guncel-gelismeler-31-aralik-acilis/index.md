@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve güncel gelişmeler · 31 Aralık, açılış"
+title: "Küresel Piyasalar ve Güncel Gelişmeler · 31 Aralık, Açılış"
 description: "Dünya genelinde ekonomi ve piyasalarda öne çıkan gelişmeler, Çin'in imalat verilerinden lüks tüketim sektöründeki tartışmalara kadar geniş bir yelpazede takip ediliyor. ABD'nin ticaret adımları ve teknoloji şirketlerine yönelik kararlar da gündemde yer alıyor."
 date: 2026-12-31T09:20:10.000Z
 category: "ekonomi"

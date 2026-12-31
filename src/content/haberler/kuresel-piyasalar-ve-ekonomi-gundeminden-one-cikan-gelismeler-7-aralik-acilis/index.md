@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve Ekonomi gündeminden öne çıkan gelişmeler · 7 Aralık, açılış"
+title: "Küresel Piyasalar ve Ekonomi Gündeminden Öne Çıkan Gelişmeler · 7 Aralık, Açılış"
 description: "Küresel piyasalarda döviz hareketliliği, merkez bankası beklentileri ve şirket birleşme iddiaları öne çıkıyor. Çin ve Türkiye ekonomisine dair yeni düzenleme ve veriler takip ediliyor."
 date: 2026-12-07T08:55:10.000Z
 category: "ekonomi"

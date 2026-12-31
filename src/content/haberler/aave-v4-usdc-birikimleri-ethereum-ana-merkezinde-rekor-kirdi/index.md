@@ -1,5 +1,5 @@
 ---
-title: "Aave V4 USDC birikimleri Ethereum ana merkezinde rekor kırdı"
+title: "Aave V4 USDC Birikimleri Ethereum Ana Merkezinde Rekor Kırdı"
 description: "Aave V4'ün Ethereum Core Hub üzerindeki USDC birikimleri 107,4 milyon dolara ulaştı. Aave kurucusu Stani Kulechov, birikimlerin bu eşiği aştığını duyurdu."
 date: 2026-11-28T02:04:19.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Arjantin'in Falkland Adaları açıklarındaki petrol sondajını durdurma girişimi reddedildi"
+title: "Arjantin'in Falkland Adaları Açıklarındaki Petrol Sondajını Durdurma Girişimi Reddedildi"
 description: "Uluslararası Deniz Hukuku Mahkemesi, Arjantin'in Sea Lion petrol projesini askıya alma başvurusunu yetkisizlik gerekçesiyle reddetti. Birleşik Krallık hükümeti bu kararın ardından Arjantin'e adalara yönelik ekonomik baskıyı sonlandırma çağrısı yaptı."
 date: 2026-11-28T13:22:10.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası'nın faiz politikasına yönelik değerlendirmeler"
+title: "İngiltere Merkez Bankası'nın Faiz Politikasına Yönelik Değerlendirmeler"
 description: "Ulusal Ekonomik ve Sosyal Araştırmalar Enstitüsü, İngiltere Merkez Bankası'nın enflasyonla mücadele adımlarının yetersiz kalabileceğini belirtti. Enstitü, bu durumun faiz oranlarının daha uzun süre yüksek kalmasına yol açabileceği uyarısında bulundu."
 date: 2026-11-11T00:01:23.000Z
 category: "ekonomi"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Çoğu maaş artışının karara bağlanması bekleniyor."
-tablo: {"baslik":"Petrol fiyatları (varil başına dolar)","sutunlar":["Dönem","Fiyat"],"satirlar":[["Savaş Öncesi","70"],["Son Haftalar","100"],["Salı Günü","90"]]}
-grafik: {"baslik":"İngiltere ekonomisi büyüme beklentileri","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"2026 yılı","metin":"1,6","deger":1.6},{"etiket":"2028 yılı","metin":"0,9","deger":0.9}]}
+tablo: {"baslik":"Petrol Fiyatları (Varil Başına Dolar)","sutunlar":["Dönem","Fiyat"],"satirlar":[["Savaş Öncesi","70"],["Son Haftalar","100"],["Salı Günü","90"]]}
+grafik: {"baslik":"İngiltere Ekonomisi Büyüme Beklentileri","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"2026 yılı","metin":"1,6","deger":1.6},{"etiket":"2028 yılı","metin":"0,9","deger":0.9}]}
 why_matters: "Enflasyonun kalıcı hale gelme riski ve merkez bankasının faiz politikası, hanehalkı harcamalarını ve ülke ekonomisinin uzun vadeli büyüme beklentilerini etkiliyor."
 key_points:
   - "İngiltere Merkez Bankası borçlanma maliyetlerini yüzde 3,75'ten yüzde 4'e yükseltti."

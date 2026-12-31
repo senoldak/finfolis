@@ -1,5 +1,5 @@
 ---
-title: "SEBI yatırım fonlarında doğrudan planları varsayılan seçenek yapıyor"
+title: "SEBI Yatırım Fonlarında Doğrudan Planları Varsayılan Seçenek Yapıyor"
 description: "Sermaye piyasası düzenleyicisi SEBI, yatırım fonu internet sitelerinde doğrudan planların varsayılan seçenek olarak sunulmasını zorunlu kıldı. Uygulama, yatırımcıların fon maliyetleri konusunda daha şeffaf bilgilendirilmesini amaçlıyor."
 date: 2026-10-29T15:49:41.000Z
 category: "piyasalar"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "1 Kasım 2026"
   olay: "Doğrudan planların varsayılan seçenek olması uygulaması başlayacak"
-tablo: {"baslik":"Yatırım fonu dağıtım komisyon oranları","sutunlar":["Fon Türü","Komisyon Oranı"],"satirlar":[["Hisse Senedi","yüzde 0,50–1,17"],["ELSS (Vergi Tasarruflu)","yüzde 0,70–1"],["Hibrit ve Dengeli","yüzde 0,50–0,80"],["Borçlanma Araçları","yüzde 0,20–0,50"]]}
-grafik: {"baslik":"Fon türlerine göre komisyon oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.05,"satirlar":[{"etiket":"Hisse senedi","metin":"0,50-1,17","deger":0.5},{"etiket":"ELSS","metin":"0,70-1,00","deger":0.7},{"etiket":"Hibrit ve dengeli","metin":"0,50-0,80","deger":0.5},{"etiket":"Borçlanma araçları","metin":"0,20-0,50","deger":0.2}]}
+tablo: {"baslik":"Yatırım Fonu Dağıtım Komisyon Oranları","sutunlar":["Fon Türü","Komisyon Oranı"],"satirlar":[["Hisse Senedi","yüzde 0,50–1,17"],["ELSS (Vergi Tasarruflu)","yüzde 0,70–1"],["Hibrit ve Dengeli","yüzde 0,50–0,80"],["Borçlanma Araçları","yüzde 0,20–0,50"]]}
+grafik: {"baslik":"Fon Türlerine Göre Komisyon Oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.05,"satirlar":[{"etiket":"Hisse senedi","metin":"0,50-1,17","deger":0.5},{"etiket":"ELSS","metin":"0,70-1,00","deger":0.7},{"etiket":"Hibrit ve dengeli","metin":"0,50-0,80","deger":0.5},{"etiket":"Borçlanma araçları","metin":"0,20-0,50","deger":0.2}]}
 why_matters: "Yatırımcıların fon maliyetlerini daha şeffaf görmesini sağlayarak, aracı kurumlar üzerinden yapılan yatırımların ek maliyetleri konusunda bilinçlenmelerini amaçlıyor."
 key_points:
   - "1 Kasım 2026 tarihinden itibaren doğrudan planlar varsayılan seçenek olacak."

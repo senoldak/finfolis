@@ -1,5 +1,5 @@
 ---
-title: "Microsoft'un gönüllü ayrılma programında süreç devam ediyor"
+title: "Microsoft'un Gönüllü Ayrılma Programında Süreç Devam Ediyor"
 description: "Microsoft, yaklaşık 60.000 çalışanına sunduğu gönüllü ayrılma teklifi için son başvuru tarihlerine yaklaşıyor. Şirket, teklifi kabul edecek çalışan oranının yüzde 5'in altında kalacağını öngörüyor."
 date: 2026-12-03T14:00:01.000Z
 category: "piyasalar"

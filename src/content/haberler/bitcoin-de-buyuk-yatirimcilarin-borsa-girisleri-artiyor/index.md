@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin'de büyük yatırımcıların borsa girişleri artıyor"
+title: "Bitcoin'de Büyük Yatırımcıların Borsa Girişleri Artıyor"
 description: "Büyük miktarda Bitcoin tutan yatırımcılar, varlıklarını borsalara taşımaya devam ediyor. Analiz şirketi Glassnode, bu durumu piyasadaki varlıkların el değiştirmesine yönelik bir hazırlık olarak değerlendiriyor."
 date: 2026-11-16T02:46:56.000Z
 category: "kripto"
@@ -14,8 +14,8 @@ rakamlar:
     deger: "64.853 dolar"
   - etiket: "Günlük değişim"
     deger: "yüzde 1,16"
-tablo: {"baslik":"Geçmiş dönem balina net işlem hareketleri","sutunlar":["Dönem","İşlem türü","Miktar"],"satirlar":[["Ağustos 2024","Net giriş","3.000 BTC üzeri"],["2024 sonu","Net çıkış","5.000 BTC üzeri"]]}
-grafik: {"baslik":"Büyük yatırımcıların günlük net Bitcoin akışı","simge":"banka","birimEtiket":"BTC","birim":250,"satirlar":[{"etiket":"Ağustos 2024 (Giriş)","metin":"3.000","deger":3000},{"etiket":"2024 Sonu (Çıkış)","metin":"5.000","deger":5000}]}
+tablo: {"baslik":"Geçmiş Dönem Balina Net İşlem Hareketleri","sutunlar":["Dönem","İşlem türü","Miktar"],"satirlar":[["Ağustos 2024","Net giriş","3.000 BTC üzeri"],["2024 sonu","Net çıkış","5.000 BTC üzeri"]]}
+grafik: {"baslik":"Büyük Yatırımcıların Günlük Net Bitcoin Akışı","simge":"banka","birimEtiket":"BTC","birim":250,"satirlar":[{"etiket":"Ağustos 2024 (Giriş)","metin":"3.000","deger":3000},{"etiket":"2024 Sonu (Çıkış)","metin":"5.000","deger":5000}]}
 why_matters: "Borsalara yapılan yüksek hacimli transferler, piyasadaki satışa hazır arzın artması anlamına gelebilir."
 key_points:
   - "Büyük yatırımcılar borsalara günlük 55 milyon dolar net giriş yapıyor."

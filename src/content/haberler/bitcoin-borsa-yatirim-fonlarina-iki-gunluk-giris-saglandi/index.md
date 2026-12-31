@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin borsa yatırım fonlarına iki günlük giriş sağlandı"
+title: "Bitcoin Borsa Yatırım Fonlarına İki Günlük Giriş Sağlandı"
 description: "ABD'de işlem gören spot Bitcoin borsa yatırım fonları, altı haftalık çıkış sürecinin ardından iki günde 632 milyon dolar net giriş kaydetti. Fonların piyasaya sürüldüğü Ocak 2024'ten bu yana kümülatif net girişler 50 milyar dolar seviyesini aştı."
 date: 2026-12-09T08:20:00.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "ABD Merkez Bankası'nın faiz kararı"
-tablo: {"baslik":"Öne çıkan Bitcoin ETF'lerinde iki günlük net giriş/çıkış","sutunlar":["Fon Adı","Pazartesi (milyon dolar)","Salı (milyon dolar)"],"satirlar":[["BlackRock (IBIT)","-120","136"]]}
+tablo: {"baslik":"Öne Çıkan Bitcoin ETF'lerinde İki Günlük Net Giriş/Çıkış","sutunlar":["Fon Adı","Pazartesi (milyon dolar)","Salı (milyon dolar)"],"satirlar":[["BlackRock (IBIT)","-120","136"]]}
 why_matters: "Bitcoin ETF'lerindeki girişler, kurumsal yatırımcıların piyasaya olan ilgisini ve kripto varlıkların Fed'in faiz kararı öncesindeki piyasa dinamiklerine verdiği tepkiyi yansıtıyor."
 key_points:
   - "Spot Bitcoin ETF'lerine iki günde 632 milyon dolar net giriş sağlandı."

@@ -1,5 +1,5 @@
 ---
-title: "Türk müteahhitlerin yurt dışı işlerinde ulaşım projeleri öne çıktı"
+title: "Türk Müteahhitlerin Yurt Dışı İşlerinde Ulaşım Projeleri Öne Çıktı"
 description: "Türk müteahhitlik firmaları, 2026 yılının ilk 11 ayında 43 ülkede toplam 8,5 milyar dolar değerinde 142 projeye imza attı. Bu dönemdeki işlerin büyük kısmını ulaşım altyapısı oluşturdu."
 date: 2026-12-28T10:21:25.000Z
 category: "ekonomi"

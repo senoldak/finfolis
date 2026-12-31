@@ -1,5 +1,5 @@
 ---
-title: "FDIC, GENIUS Yasası kapsamında sabit coin düzenlemesini tamamladı"
+title: "FDIC, GENIUS Yasası Kapsamında Sabit Coin Düzenlemesini Tamamladı"
 description: "Federal Mevduat Sigorta Kurumu (FDIC), denetimi altındaki bankaların sabit coin ihraç etmesine yönelik kuralları kesinleştirdi. Düzenleme, 18 Ocak 2027 tarihinde yürürlüğe girecek."
 date: 2026-12-10T21:23:13.000Z
 category: "kripto"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "18 Ocak 2027"
   olay: "GENIUS Yasası ve FDIC kuralının yürürlüğe girmesi"
-tablo: {"baslik":"Sigorta koruması durumu","sutunlar":["Ürün Türü","Sigorta Koruması"],"satirlar":[["Sabit Coin","Yok"],["Token Halinde Mevduat","Var"]]}
+tablo: {"baslik":"Sigorta Koruması Durumu","sutunlar":["Ürün Türü","Sigorta Koruması"],"satirlar":[["Sabit Coin","Yok"],["Token Halinde Mevduat","Var"]]}
 why_matters: "Banka tarafından ihraç edilen sabit coinler ile token haline getirilmiş mevduatların sigorta koruması açısından farklı statülere sahip olması, kullanıcıların risk algısını etkileyen bir ayrım oluşturuyor."
 key_points:
   - "Düzenleme 18 Ocak 2027 tarihinde yürürlüğe girecek."

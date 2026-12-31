@@ -1,5 +1,5 @@
 ---
-title: "Reckitt Benckiser bebek maması davaları için uzlaştı · 30 Aralık, öğle"
+title: "Reckitt Benckiser Bebek Maması Davaları İçin Uzlaştı · 30 Aralık, Öğle"
 description: "Reckitt Benckiser, Amerika Birleşik Devletleri'nde bebek maması ürünlerine yönelik açılan yasal davaları sonlandırmak için anlaşmaya vardı. Şirket, uzlaşma bedelinin 425 milyon dolar olduğunu açıkladı."
 date: 2026-12-30T12:53:08.000Z
 category: "ekonomi"

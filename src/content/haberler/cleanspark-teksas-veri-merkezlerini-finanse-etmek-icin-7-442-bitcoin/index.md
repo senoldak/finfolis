@@ -1,5 +1,5 @@
 ---
-title: "CleanSpark Teksas'taki veri merkezlerini finanse etmek için 7.442 Bitcoin sattı"
+title: "CleanSpark Teksas'taki Veri Merkezlerini Finanse Etmek İçin 7.442 Bitcoin Sattı"
 description: "Veri merkezi geliştiricisi CleanSpark, Teksas'taki tesislerinin maliyetlerini karşılamak amacıyla 30 Eylül'den bu yana 7.442 Bitcoin satışı gerçekleştirdi. Şirket bu satışlardan yaklaşık 372 milyon dolar gelir elde etti."
 date: 2026-12-17T13:53:40.000Z
 category: "kripto"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "Yüzde 44"
   - etiket: "Ortalama satış fiyatı"
     deger: "49.990 dolar"
-tablo: {"baslik":"Teksas veri merkezi kapasite planı","sutunlar":["Kampüs","Kapasite (MW)","Beklenen Tarih"],"satirlar":[["Sealy","285","2027 ortası"],["Brazoria","300","2027 sonu"]]}
-grafik: {"baslik":"Bitcoin varlıklarındaki değişim","simge":"sepet","birimEtiket":"adet","birim":1000,"satirlar":[{"etiket":"30 Eylül","metin":"13.530","deger":13530},{"etiket":"15 Aralık","metin":"7.543","deger":7543}]}
+tablo: {"baslik":"Teksas Veri Merkezi Kapasite Planı","sutunlar":["Kampüs","Kapasite (MW)","Beklenen Tarih"],"satirlar":[["Sealy","285","2027 ortası"],["Brazoria","300","2027 sonu"]]}
+grafik: {"baslik":"Bitcoin Varlıklarındaki Değişim","simge":"sepet","birimEtiket":"adet","birim":1000,"satirlar":[{"etiket":"30 Eylül","metin":"13.530","deger":13530},{"etiket":"15 Aralık","metin":"7.543","deger":7543}]}
 why_matters: "Şirketlerin, yapay zekâ ve veri merkezi yatırımlarını finanse etmek için Bitcoin varlıklarını nakde çevirme stratejisi, sektördeki sermaye yönetimi yaklaşımlarını yansıtıyor."
 key_points:
   - "7.442 adet Bitcoin satışı gerçekleştirildi"

@@ -1,5 +1,5 @@
 ---
-title: "Advanced Micro Devices 2027 yılı için 94 milyar dolar gelir hedefliyor"
+title: "Advanced Micro Devices 2027 Yılı İçin 94 Milyar Dolar Gelir Hedefliyor"
 description: "Advanced Micro Devices (AMD), 2027 yılı gelir beklentisini yaklaşık 94 milyar dolara yükseltti. Şirket, yapay zeka odaklı veri merkezi iş kolundaki büyüme sayesinde bu hedefe üç yıl erken ulaşmayı planlıyor."
 date: 2026-11-09T06:14:53.000Z
 category: "borsa"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "52,2 milyar dolar"
   - etiket: "Veri merkezi gelir payı"
     deger: "yüzde 80"
-tablo: {"baslik":"AMD gelir projeksiyonları","sutunlar":["Dönem","Tahmini Gelir"],"satirlar":[["2026","52,2 milyar dolar"],["2027","94 milyar dolar"]]}
+tablo: {"baslik":"AMD Gelir Projeksiyonları","sutunlar":["Dönem","Tahmini Gelir"],"satirlar":[["2026","52,2 milyar dolar"],["2027","94 milyar dolar"]]}
 why_matters: "AMD'nin veri merkezi odaklı büyüme stratejisi, yapay zeka donanım talebinin sektör genelindeki etkisini ve tedarik zinciri kısıtlamalarının şirket performansına yansımalarını göstermesi açısından önem taşıyor."
 key_points:
   - "AMD, 2027 yılı gelir beklentisini yaklaşık 94 milyar dolara yükseltti."

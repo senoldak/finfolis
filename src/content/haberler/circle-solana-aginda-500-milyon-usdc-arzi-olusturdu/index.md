@@ -1,5 +1,5 @@
 ---
-title: "Circle Solana ağında 500 milyon USDC arzı oluşturdu"
+title: "Circle Solana Ağında 500 Milyon USDC Arzı Oluşturdu"
 description: "Circle, Solana ağı üzerinde yaklaşık 20 dakika içinde 500 milyon dolar değerinde USDC üretti. Oluşturulan bu yeni arzın büyük bir kısmı dolaşıma girmek yerine şirketin stoklarında tutuldu."
 date: 2026-11-21T19:34:05.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "606 milyon"
   - etiket: "Toplam envanter"
     deger: "1,96 milyar"
-grafik: {"baslik":"Solana ağında USDC arz değişimi","simge":"lira","birimEtiket":"milyar dolar","birim":0.5,"satirlar":[{"etiket":"İşlem öncesi toplam arz","metin":"8,44","deger":8.44},{"etiket":"İşlem sonrası toplam arz","metin":"9,08","deger":9.08},{"etiket":"Dolaşımdaki arz","metin":"7,12","deger":7.12},{"etiket":"Yayınlanmamış envanter","metin":"1,96","deger":1.96}]}
+grafik: {"baslik":"Solana Ağında USDC Arz Değişimi","simge":"lira","birimEtiket":"milyar dolar","birim":0.5,"satirlar":[{"etiket":"İşlem öncesi toplam arz","metin":"8,44","deger":8.44},{"etiket":"İşlem sonrası toplam arz","metin":"9,08","deger":9.08},{"etiket":"Dolaşımdaki arz","metin":"7,12","deger":7.12},{"etiket":"Yayınlanmamış envanter","metin":"1,96","deger":1.96}]}
 why_matters: "Bu gelişme, büyük miktarlı stablecoin üretimlerinin her zaman doğrudan piyasa likiditesine dönüşmediğini, büyük bir kısmının şirket rezervlerinde tutulduğunu göstermesi açısından piyasa verilerinin doğru okunması için önem taşıyor."
 key_points:
   - "Circle, Solana ağında yaklaşık 20 dakikada 500 milyon USDC üretti."

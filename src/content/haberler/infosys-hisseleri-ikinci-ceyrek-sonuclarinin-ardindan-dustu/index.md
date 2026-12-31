@@ -1,5 +1,5 @@
 ---
-title: "Infosys hisseleri ikinci çeyrek sonuçlarının ardından düştü"
+title: "Infosys Hisseleri İkinci Çeyrek Sonuçlarının Ardından Düştü"
 description: "Infosys, ikinci çeyrekte gelirinin beklentileri aşmasına rağmen yıllık gelir büyüme tahminini düşürmesinin ardından değer kaybetti. Şirketin Amerikan depo sertifikaları (ADR) yüzde 6,3 oranında geriledi."
 date: 2026-10-23T12:03:48.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Gümüş fiyatları Aralık 2025'ten bu yana ilk kez 200 bin rupinin altına geriledi"
+title: "Gümüş Fiyatları Aralık 2025'ten Bu Yana İlk Kez 200 Bin Rupinin Altına Geriledi"
 description: "Gümüş fiyatları, artan enerji maliyetleri ve ABD para politikasında sıkılaşma beklentileriyle Aralık 2025'ten bu yana ilk kez kilogram başına 200 bin rupinin altına düştü. Yaşanan sert satış dalgası, metalin yıl başından bu yana elde ettiği kazançları sildi."
 date: 2026-10-24T12:05:14.000Z
 category: "piyasalar"

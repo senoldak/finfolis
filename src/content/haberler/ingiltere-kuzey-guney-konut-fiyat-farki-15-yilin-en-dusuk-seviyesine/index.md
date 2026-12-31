@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de kuzey-güney konut fiyat farkı 15 yılın en düşük seviyesine indi"
+title: "İngiltere'de Kuzey-Güney Konut Fiyat Farkı 15 Yılın En Düşük Seviyesine İndi"
 description: "İngiltere'nin güneyinde konut fiyatları düşerken kuzey bölgelerinde artış kaydedildi. Güneydeki ortalama konut fiyatı, ülkenin geri kalanına göre yüzde 86 daha yüksek seviyede bulunuyor."
 date: 2026-12-23T08:00:26.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "23 Aralık 2026"
   olay: "Zoopla konut piyasası verilerinin yayımlanması"
-tablo: {"baslik":"Bölgesel ortalama konut fiyatları","sutunlar":["Bölge","Ortalama Fiyat (Sterlin)"],"satirlar":[["Güney İngiltere","382.800"],["İngiltere'nin geri kalanı","205.400"]]}
+tablo: {"baslik":"Bölgesel Ortalama Konut Fiyatları","sutunlar":["Bölge","Ortalama Fiyat (Sterlin)"],"satirlar":[["Güney İngiltere","382.800"],["İngiltere'nin geri kalanı","205.400"]]}
 why_matters: "İngiltere konut piyasasındaki kuzey-güney fiyat farkının azalması, bölgesel talebin ve maliyetlerin konut değerlerini nasıl farklı etkilediğini göstermesi açısından takip ediliyor."
 key_points:
   - "Kuzey-güney konut fiyat farkı 15 yılın en dar seviyesine geriledi."

@@ -1,5 +1,5 @@
 ---
-title: "Asya borsalarında teknoloji öncülüğünde yükseliş"
+title: "Asya Borsalarında Teknoloji Öncülüğünde Yükseliş"
 description: "Asya piyasaları, 14 Aralık 2026 tarihinde teknoloji hisselerindeki toparlanmayla günü yükselişle tamamladı. Petrol fiyatlarındaki düşüş de piyasalara destek sağladı."
 date: 2026-12-14T09:50:00.000Z
 category: "ekonomi"

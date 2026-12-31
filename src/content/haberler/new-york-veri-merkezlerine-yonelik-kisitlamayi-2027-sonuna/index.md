@@ -1,5 +1,5 @@
 ---
-title: "New York veri merkezlerine yönelik kısıtlamayı 2027 sonuna kadar uzattı"
+title: "New York Veri Merkezlerine Yönelik Kısıtlamayı 2027 Sonuna Kadar Uzattı"
 description: "Vali Kathy Hochul'un imzaladığı yeni yasa, büyük ölçekli veri merkezlerinin inşasına yönelik duraklatma kararının süresini 2027 sonuna kadar uzatıyor."
 date: 2026-12-25T20:12:36.000Z
 category: "ekonomi"

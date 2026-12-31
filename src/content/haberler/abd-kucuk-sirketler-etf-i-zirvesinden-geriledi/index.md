@@ -1,5 +1,5 @@
 ---
-title: "ABD küçük şirketler ETF'i zirvesinden geriledi"
+title: "ABD Küçük Şirketler ETF'i Zirvesinden Geriledi"
 description: "ABD küçük şirketler ETF'i, 14 Ekim 2026 tarihindeki kapanışıyla son bir yılın en yüksek seviyesinden yüzde 11,1 geriledi. Bu düşüşle birlikte fiyatlar, son 12 ayın zirvesine göre yüzde 10'luk eşiği aşmış oldu."
 date: 2026-10-13T21:00:00.000Z
 category: "borsa"

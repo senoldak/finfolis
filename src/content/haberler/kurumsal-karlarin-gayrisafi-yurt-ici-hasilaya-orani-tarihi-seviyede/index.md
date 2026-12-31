@@ -1,5 +1,5 @@
 ---
-title: "Kurumsal kârların gayrisafi yurt içi hasılaya oranı tarihi seviyede"
+title: "Kurumsal Kârların Gayrisafi Yurt İçi Hasılaya Oranı Tarihi Seviyede"
 description: "ABD'de şirket kârlarının gayrisafi yurt içi hasılaya oranı yüzde 13,4'e yükseldi. Uzmanlar, bu oranın tarihsel ortalamalara dönme eğiliminde olduğunu belirtiyor."
 date: 2026-11-28T09:00:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Federal Reserve faizleri ekim ayında sabit tutabilir"
+title: "Federal Reserve Faizleri Ekim Ayında Sabit Tutabilir"
 description: "Federal Reserve'ün ekim ayındaki toplantıda faiz oranlarını değiştirmemesi bekleniyor. Bu durum, artan yaşam maliyetleri karşısında tüketicilerin bütçelerini etkilemeyi sürdürüyor."
 date: 2026-10-26T16:03:57.000Z
 category: "piyasalar"

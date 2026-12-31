@@ -22,7 +22,7 @@ const tablo = satirlar.slice(-24).reverse();
 const yuzde = (n: number) => `%${sayiYaz(n, 2)}`;
 const fark = sonTufe && yilOnceAnket ? sonTufe.yillik - yilOnceAnket.ay12 : null;
 
-const baslik = 'Enflasyon beklentisi';
+const baslik = 'Enflasyon Beklentisi';
 const description =
   son && sonTufe
     ? `TCMB Piyasa Katılımcıları Anketi’ne göre ${ayAdi(son)} itibarıyla 12 ay sonrası yıllık enflasyon beklentisi ${yuzde(son.ay12)}, 24 ay sonrası ${yuzde(son.ay24)}. Gerçekleşen yıllık enflasyon ${ayAdi(sonTufe)} itibarıyla ${yuzde(sonTufe.yillik)}.`
@@ -59,7 +59,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Enflasyon beklentisi: ${son ? ayAdi(son) : 'TCMB anketi'}`} description={description} noindex={!son}>
+<Base title={`Enflasyon Beklentisi: ${son ? ayAdi(son) : 'TCMB anketi'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -111,7 +111,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 24 anket</h2>
+              <h2 class="bolum-baslik">Son 24 Anket</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -141,7 +141,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Piyasa Katılımcıları Anketi’ni TCMB her ay yapar. Finans ve reel sektördeki karar alıcılara ve uzmanlara
                 enflasyon, döviz kuru, büyüme ve faiz konusundaki beklentileri sorulur. Anket 2001’den beri uygulanıyor.

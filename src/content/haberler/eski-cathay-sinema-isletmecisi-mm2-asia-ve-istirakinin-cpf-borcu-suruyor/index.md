@@ -1,5 +1,5 @@
 ---
-title: "Eski Cathay sinema işletmecisi mm2 Asia ve iştirakinin CPF borcu sürüyor"
+title: "Eski Cathay Sinema İşletmecisi Mm2 Asia ve İştirakinin CPF Borcu Sürüyor"
 description: "Eski Cathay Cineplexes işletmecisi mm2 Asia ve iştiraki mm2 Entertainment, Merkezi İhtiyaç Fonu'na 219.000 doların üzerinde borçlu bulunuyor. Kurucunun mahkemede yaptığı açıklamaya göre şirketler, borç yapılandırma sürecinden geçiyor."
 date: 2026-10-14T09:15:00.000Z
 category: "ekonomi"

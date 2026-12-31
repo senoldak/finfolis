@@ -1,5 +1,5 @@
 ---
-title: "Dolar yapay zekâ riski ve faiz artışı beklentileriyle yükseliyor"
+title: "Dolar Yapay Zekâ Riski ve Faiz Artışı Beklentileriyle Yükseliyor"
 description: "Dolar, yapay zekâ sektöründeki dalgalanmalar ve artan faiz oranlarının güvenli liman talebini artırmasıyla iki yılın en uzun aylık kazanım serisine ilerliyor. Endeks kasım ayında yüzde 1,9 arttı."
 date: 2026-11-27T21:18:43.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "ABD borsaları Fed kararı öncesinde hareketli"
+title: "ABD Borsaları Fed Kararı Öncesinde Hareketli"
 description: "ABD borsaları, Fed'in 2026 yılındaki son para politikası kararı öncesinde karışık bir seyir izledi. Yatırımcılar, 25 baz puanlık faiz artışı beklentisiyle temkinli bir duruş sergiledi."
 date: 2026-12-09T15:30:13.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Aralık 2026"
   olay: "ABD tüketici enflasyonu verilerinin açıklanması"
-tablo: {"baslik":"ABD borsa endekslerindeki değişim","sutunlar":["Endeks","Değer","Değişim (yüzde)"],"satirlar":[["Dow Jones","50.917","0,31"],["S&P 500","7.239,39","0,38"],["Nasdaq","24.174","-0,53"]]}
+tablo: {"baslik":"ABD Borsa Endekslerindeki Değişim","sutunlar":["Endeks","Değer","Değişim (yüzde)"],"satirlar":[["Dow Jones","50.917","0,31"],["S&P 500","7.239,39","0,38"],["Nasdaq","24.174","-0,53"]]}
 why_matters: "Fed'in faiz kararları, hem ABD ekonomisinin gidişatını belirlemesi hem de küresel piyasalardaki borçlanma maliyetlerini etkilemesi nedeniyle yakından takip ediliyor."
 cover: kapak.png
 coverAlt: "Dow Jones 50.917"

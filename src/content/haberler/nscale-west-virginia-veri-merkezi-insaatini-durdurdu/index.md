@@ -1,5 +1,5 @@
 ---
-title: "Nscale West Virginia veri merkezi inşaatını durdurdu"
+title: "Nscale West Virginia Veri Merkezi İnşaatını Durdurdu"
 description: "İngiltere merkezli girişim, finansman sağlamada yaşanan zorluklar nedeniyle dev projedeki çalışmaları geçici olarak durdurdu. Bu gelişme, yapay zekâ yatırım patlamasındaki baskıların en son göstergesi oldu."
 date: 2026-12-11T09:53:34.000Z
 category: "piyasalar"

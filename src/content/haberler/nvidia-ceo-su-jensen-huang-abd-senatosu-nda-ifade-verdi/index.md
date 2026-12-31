@@ -1,5 +1,5 @@
 ---
-title: "Nvidia CEO'su Jensen Huang ABD Senatosu'nda ifade verdi"
+title: "Nvidia CEO'su Jensen Huang ABD Senatosu'nda İfade Verdi"
 description: "Nvidia CEO'su Jensen Huang, şirketin çiplerinin Çin'e ulaşıp ulaşmadığına dair sorular üzerine ABD Senatosu'nda ifade verdi. Şirketin üç aylık faaliyet raporunu açıklaması bekleniyor."
 date: 2026-12-04T07:41:15.000Z
 category: "ekonomi"

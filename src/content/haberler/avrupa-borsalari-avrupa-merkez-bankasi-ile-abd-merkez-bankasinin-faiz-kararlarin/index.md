@@ -1,5 +1,5 @@
 ---
-title: "Avrupa borsaları avrupa merkez bankası ile abd merkez bankasının faiz kararlarının ardından yükseldi"
+title: "Avrupa Borsaları Avrupa Merkez Bankası ile ABD Merkez Bankasının Faiz Kararlarının Ardından Yükseldi"
 description: "Avrupa borsaları, Avrupa Merkez Bankası ile ABD Merkez Bankasının faizleri sabit tutmasının ardından yükselişle kapandı. Londra'da FTSE 100 Endeksi 27,57 puan artışla 10.722,07 puana ulaştı."
 date: 2026-10-29T17:22:35.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Hasan Piker, Scott Jennings'e karşı 72,5 milyon dolarlık tazminat davası açtı"
+title: "Hasan Piker, Scott Jennings'e Karşı 72,5 Milyon Dolarlık Tazminat Davası Açtı"
 description: "Twitch yayıncısı Hasan Piker, kendisine yönelik iddialar nedeniyle yorumcu Scott Jennings'e tazminat davası açtı. Piker, toplam 72,5 milyon dolarlık tazminat talep ediyor."
 date: 2026-11-05T16:17:26.000Z
 category: "ekonomi"

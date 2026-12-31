@@ -1,5 +1,5 @@
 ---
-title: "Megaspeed ve altı ilgili şirket ABD ticaret kara listesine eklendi"
+title: "Megaspeed ve Altı İlgili Şirket ABD Ticaret Kara Listesine Eklendi"
 description: "Singapur merkezli Megaspeed International ve altı ilgili şirket, ulusal güvenlik ve dış politika gerekçeleriyle 23 Kasım 2026 tarihinde ABD ticaret kara listesine dahil edildi. Karar, Nvidia yapay zekâ çiplerinin Çin'e olası sevkiyatına yönelik yürütülen soruşturmalar kapsamında alındı."
 date: 2026-11-24T03:51:00.000Z
 category: "ekonomi"

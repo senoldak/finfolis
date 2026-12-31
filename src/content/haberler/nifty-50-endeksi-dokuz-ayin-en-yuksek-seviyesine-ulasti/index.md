@@ -1,5 +1,5 @@
 ---
-title: "Nifty 50 endeksi dokuz ayın en yüksek seviyesine ulaştı"
+title: "Nifty 50 Endeksi Dokuz Ayın En Yüksek Seviyesine Ulaştı"
 description: "Nifty 50 endeksi, bankacılık ve gayrimenkul hisselerindeki artışla 17 Kasım 2026 tarihinde dokuz ayın en yüksek seviyesine çıkarak 25.500 sınırını aştı. Endeks günü yüzde 0,38 artışla 25.387,40 puandan kapattı."
 date: 2026-11-17T12:06:52.000Z
 category: "piyasalar"

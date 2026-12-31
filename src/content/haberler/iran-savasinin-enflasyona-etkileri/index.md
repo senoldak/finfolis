@@ -1,5 +1,5 @@
 ---
-title: "İran savaşının enflasyona etkileri"
+title: "İran Savaşının Enflasyona Etkileri"
 description: "Uluslararası Ödemeler Bankası tarafından yayımlanan bir çalışmaya göre, İran'daki çatışmaların enflasyonu artırması bekleniyor. Enflasyonun toplamda yüzde 1,5 ile yüzde 2 arasında artacağı öngörülüyor."
 date: 2026-10-19T00:00:00.000Z
 category: "ekonomi"

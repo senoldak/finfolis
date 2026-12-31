@@ -11,7 +11,7 @@ dizi:
   sira: 3
   toplam: 5
 uretim: yazi-isleri
-title: "ECB'ye göre devlet tahvili faizi enerji ve ABD etkisiyle arttı"
+title: "ECB'ye Göre Devlet Tahvili Faizi Enerji ve ABD Etkisiyle Arttı"
 description: "Euro bölgesinde on yıllık devlet tahvili faizi Ocak 2026'dan Kasım 2026'ya %3,20'den %3,96'ya çıktı. ECB'nin raporu artışı enerji fiyatlarına ve ABD faizlerine bağlıyor, veriler ise ülkelere özgü etkenlerin de payı olduğunu gösteriyor."
 category: piyasalar
 why_matters: "Artışın ne kadarının ortak dış etkenlerden, ne kadarının ülkelerin kendisinden geldiğini bilmek, aynı para birimini kullanan devletlerin neden farklı faizle borçlandığını anlamaya yarıyor."
@@ -27,7 +27,7 @@ Açıklama verilerle büyük ölçüde örtüşüyor. Petrol yıl başına göre
 
 Ortak bir şok bütün ülkelerin faizini birlikte yukarı çeker, ülkeye özgü baskı ise aralarındaki farkı açar. 2026 yılının verilerinde ikisinin de izi var.
 
-## Faiz dört büyük ekonomide de arttı, en çok Fransa'da
+## Faiz Dört Büyük Ekonomide de Arttı, En Çok Fransa'da
 
 Raporda dış şokların bütün euro bölgesi ülkelerinde faizleri yukarı çektiği, bazı ülkelerde iç etkenlerin buna ek baskı yaptığı belirtiliyor. ECB'nin aylık ortalama serileri bu iki katmanı birlikte gösteriyor: Almanya, Fransa, İtalya ve İspanya'nın dördünde de on yıllık faiz kasımda ocaktakinden yüksekti.
 
@@ -40,7 +40,7 @@ Yılın başında Fransa ile İtalya neredeyse aynı faizle borçlanıyordu: oca
 
 Bu düzeyler 2020 yılının sonuyla karşılaştırıldığında yüksek: Kasım 2020'de hem Almanya'nın hem Fransa'nın on yıllık faizi sıfırın altındaydı. Son bir yılda da artış sürdü: Almanya'nın faizi Kasım 2025'ten Kasım 2026'ya 0,64 puan, Fransa'nınki 1,37 puan arttı.
 
-## ECB artışı enerjiye ve ABD'den gelen yansımaya bağlıyor
+## ECB Artışı Enerjiye ve ABD'den Gelen Yansımaya Bağlıyor
 
 İlk gerekçe enerji. Rapora göre yüksek enerji maliyetleri kısa vadelerde enflasyon beklentilerini yükseltti. ECB Yürütme Kurulu'nun bir üyesi de 2 Aralık 2026 tarihli konuşmasında, euro bölgesinde faizin orta vadeli bölümünün büyük ölçüde enerji şokunu ve piyasaların ECB'nin buna vereceği tepkiyi nasıl yorumladığını yansıttığını söyledi.
 
@@ -56,7 +56,7 @@ Tüketici fiyatlarında enerji kalemi yönünü tamamen değiştirdi. Eurostat v
 ![Çizgi grafik: ABD ve euro bölgesinde on yıllık faiz yıl başının üzerine çıktı: ABD: 2 Oca: %4,19, 30 Oca: %4,26, 27 Şub: %3,97, 31 Mar: %4,30, 30 Nis: %4,40, 27 May: %4,48, 30 Haz: %4,44, 31 Tem: %4,75, 28 Ağu: %4,73, 30 Eyl: %5,29, 30 Eki: %4,94, 10 Kas: %4,98, 30 Kas: %4,93; Euro bölgesi: 2 Oca: %3,36, 30 Oca: %3,25, 27 Şub: %3,09, 31 Mar: %3,51, 30 Nis: %3,51, 27 May: %3,39, 30 Haz: %3,31, 31 Tem: %3,64, 28 Ağu: %3,70, 30 Eyl: %4,13, 30 Eki: %4,03, 10 Kas: %3,91, 30 Kas: %3,88.](./graf-3.svg)
 *ABD Hazine faizi ve euro bölgesi spot faizi, seçilmiş günler, yüzde. Kaynak: Federal Reserve, ECB.*
 
-## Euro bölgesinde enflasyon bölümü arttı, ABD'de geriledi
+## Euro Bölgesinde Enflasyon Bölümü Arttı, ABD'de Geriledi
 
 Rapor on yıllık faizdeki artışı parçalarına ayırırken euro bölgesi için OIS faizini kullanıyor. Gecelik endeksli takasların faizi olan OIS, kredi riskinden en az etkilenen gösterge olduğu için ECB'nin en sık baktığı eğri. Ayrıştırmanın birinci parçası, beklenen enflasyon ile enflasyon riskinin karşılığının toplamı olan enflasyon telafisi; geriye kalan parça reel faiz.
 
@@ -68,7 +68,7 @@ Aynı artış ikinci bir yoldan da ayrıştırılıyor: bir yanda gelecekteki k�
 
 Vade otuz yıla uzayınca euro bölgesindeki bileşim değişiyor. Otuz yıllık OIS'teki artış on yıllıktakinden küçüktü ve neredeyse tamamı enflasyon telafisinden geldi, reel bölüm hemen hemen yerinde kaldı.
 
-## Kısa vadede artış daha büyük
+## Kısa Vadede Artış Daha Büyük
 
 Artış bütün vadelere eşit dağılmadı. Raporun karşılaştırdığı iki gün olan 27 Mayıs ile 10 Kasım 2026 arasında Almanya'nın iki yıllık faizi 0,52 puan arttı; artış on yıllıkta 0,33 puanda, otuz yıllıkta 0,13 puanda kaldı.
 
@@ -81,7 +81,7 @@ Yıl başından bakınca, euro bölgesinin bütün devlet tahvillerinden hesapla
 
 Kısa vadeli faizlerin yükselmesine ECB'nin kendi faizi de eşlik etti: Bankanın mevduat imkânı faizi yıl başında %2,00'ydi, eylülde %2,50'ye ulaştı.
 
-## Petrol, faizin seyrini tek başına açıklamıyor
+## Petrol, Faizin Seyrini Tek Başına Açıklamıyor
 
 Belirli günler yan yana konunca petrol ile faizin her zaman birlikte hareket etmediği görülüyor. Petrolün varil fiyatı 28 Ağustos'ta ve 10 Kasım'da birbirine çok yakınken euro bölgesinin on yıllık faizi %3,70'ten %3,91'e çıkmıştı.
 
@@ -95,7 +95,7 @@ Eylül tutanağı ile rapor aynı dönemi anlatmıyor: tutanak eylül toplantıs
 
 Aralık 2024'ü başlangıç alan bir tahmin ise başka etkenleri öne çıkarıyor. Yürütme Kurulu üyesinin aktardığı ECB modeline göre merkez bankasının tahvil portföyünün küçülmesi ve beklenen devlet borçlanması uzun vadeli OIS faizini yukarı çekti. İki etkenden portföy küçülmesinin payı daha büyük.
 
-## Sonbahardaki artışı ülke farkları taşıdı
+## Sonbahardaki Artışı Ülke Farkları Taşıdı
 
 10 Eylül ile 28 Ekim 2026 arasını ECB'nin Ekonomik Bülteni ayrıca inceliyor. Bu haftalarda on yıllık OIS %3,4'ten %3,2'ye indi, euro bölgesi devletlerinin ortalama on yıllık faizi ise hafifçe artarak %4,0 dolayına geldi. Ortak gösterge düşerken devlet tahvili faizinin yükselmesi, artışın bu dönemde ülke farklarından geldiğini gösteriyor. Bültenin bu artış için yaptığı açıklama da devlet tahvillerinin OIS'e göre farkının açılmasına dayanıyor. Fransa'daki açılma euro bölgesi ortalamasının epey üzerindeydi.
 
@@ -106,7 +106,7 @@ Rapora göre bazı yüksek borçlu ülkelerde farkları açan etkenlerden biri, 
 ![Halter grafik: Üç ülke içinde Almanya ile faiz farkı en çok Fransa'da açıldı: Ocak 2026: Fransa: 0,72, İtalya: 0,69, İspanya: 0,46; Kasım 2026: Fransa: 1,52, İtalya: 1,20, İspanya: 0,60.](./graf-5.svg)
 *On yıllık devlet tahvili faizinin Almanya'ya göre farkı, puan. Kaynak: ECB.*
 
-## Yüksek borçlu ülkeler daha çok kısa vadeyle borçlanıyor
+## Yüksek Borçlu Ülkeler Daha Çok Kısa Vadeyle Borçlanıyor
 
 Faiz yükselirken devletlerin borçlanma bileşimi de değişti. Rapor, ülkeleri borç düzeyine göre iki gruba ayırıyor ve brüt borçlanmanın vadesini dört çeyreklik ortalamayla izliyor. Yüksek borçlu ülkelerde bir yıldan kısa vadeli borçlanmanın payı 2025'in üçüncü çeyreğinde %48,0'ken 2026'nın üçüncü çeyreğinde %51,7'ye çıktı.
 
@@ -117,7 +117,7 @@ Düşük borçlu ülkelerde asıl değişim uzun uçta. On yıldan uzun vadeli b
 
 Bu kayma faiz artışıyla aynı döneme denk geliyor. ECB'nin raporundaki açıklama ise talep tarafına bakıyor: Devletler uzun vadede daha zayıf taleple karşılaşıyor ve bu zayıflamanın bir bölümü Hollanda emeklilik sistemindeki yakın tarihli reformun ardından geldi. Rapora göre devletler bunun sonucunda, özellikle yüksek borçlu ülkelerde, borçlanmayı daha kısa vadelere kaydırdı.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Yazı, ECB'nin Finansal İstikrar Raporu'nun devlet tahvili bölümüne (s. 42–46) ve raporla birlikte yayımlanan veri dosyasına dayanıyor. Ülke karşılaştırmasında ECB'nin on yıllık devlet tahvili faizi serisinin aylık ortalamalarını, günlük karşılaştırmada ise euro bölgesinin bütün devlet tahvillerini kapsayan getiri eğrisini kullandık. İki seri birbirinin yerine geçmiyor, aynı ay için aralarında küçük farklar var.
 

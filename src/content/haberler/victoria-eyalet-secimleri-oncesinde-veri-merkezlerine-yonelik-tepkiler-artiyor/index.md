@@ -1,5 +1,5 @@
 ---
-title: "Victoria eyalet seçimleri öncesinde veri merkezlerine yönelik tepkiler artıyor"
+title: "Victoria Eyalet Seçimleri Öncesinde Veri Merkezlerine Yönelik Tepkiler Artıyor"
 description: "Victoria eyaletinde veri merkezlerine karşı toplumsal muhalefet, yaklaşan seçimler öncesinde hızla yükseliyor. Plumpton bölgesindeki bir yapay zekâ merkezi projesi için başlatılan imza kampanyasında 6.000'den fazla imza toplandı."
 date: 2026-11-22T19:19:13.000Z
 category: "ekonomi"

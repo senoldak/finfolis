@@ -1,5 +1,5 @@
 ---
-title: "ABD'den yapay zekâ çipleri için yeni ihracat kısıtlaması"
+title: "ABD'den Yapay Zekâ Çipleri İçin Yeni İhracat Kısıtlaması"
 description: "ABD Ticaret Bakanlığı, gelişmiş yapay zekâ çiplerinin Çinli şirketler tarafından üçüncü ülkelerdeki veri merkezleri üzerinden kullanımını kısıtlayan yeni kurallar getirdi. Düzenleme, 16 Kasım 2026 tarihinde yürürlüğe girdi."
 date: 2026-11-18T11:14:43.000Z
 category: "borsa"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "Duyurudan 90 gün sonrası"
   olay: "Şirketlerin yeni ihracat kısıtlamalarına uyum sağlama süreci tamamlanacak."
-tablo: {"baslik":"İhracat lisansı gerektiren yüksek riskli ülkeler","sutunlar":["Ülke","Durum"],"satirlar":[["Singapur","Yüksek risk"],["Malezya","Yüksek risk"],["Tayland","Yüksek risk"],["Endonezya","Yüksek risk"],["Brezilya","Yüksek risk"]]}
+tablo: {"baslik":"İhracat Lisansı Gerektiren Yüksek Riskli Ülkeler","sutunlar":["Ülke","Durum"],"satirlar":[["Singapur","Yüksek risk"],["Malezya","Yüksek risk"],["Tayland","Yüksek risk"],["Endonezya","Yüksek risk"],["Brezilya","Yüksek risk"]]}
 why_matters: "Bu düzenleme, Çinli şirketlerin gelişmiş yapay zekâ çiplerine üçüncü ülkeler üzerinden erişimini kısıtlayarak, ABD'nin teknoloji ihracat kontrol stratejisini doğrudan satışlardan hesaplama gücü tüketimine kaydırıyor."
 key_points:
   - "16 Kasım 2026 tarihinde yeni ihracat kısıtlamaları duyuruldu."

@@ -1,5 +1,5 @@
 ---
-title: "Tayland Avrupa Birliği ile serbest ticaret anlaşmasını 2026 sonuna kadar tamamlamayı hedefliyor"
+title: "Tayland Avrupa Birliği ile Serbest Ticaret Anlaşmasını 2026 Sonuna Kadar Tamamlamayı Hedefliyor"
 description: "Tayland hükümeti, Avrupa Birliği ile yürütülen serbest ticaret anlaşması müzakerelerini 2026 yılı sonuna kadar sonuçlandırmayı planlıyor. Anlaşma ile Taylandlı ihracatçıların Avrupa pazarına erişiminin artırılması amaçlanıyor."
 date: 2026-11-28T21:11:00.000Z
 category: "ekonomi"

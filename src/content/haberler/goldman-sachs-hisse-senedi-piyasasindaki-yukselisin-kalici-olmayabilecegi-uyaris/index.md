@@ -1,5 +1,5 @@
 ---
-title: "Goldman Sachs hisse senedi piyasasındaki yükselişin kalıcı olmayabileceği uyarısında bulundu"
+title: "Goldman Sachs Hisse Senedi Piyasasındaki Yükselişin Kalıcı Olmayabileceği Uyarısında Bulundu"
 description: "Goldman Sachs analistleri, hisse senetlerindeki ani yükselişin kredi piyasaları tarafından desteklenmediğini belirterek uyarısında bulundu. Banka, bu durumun bir tuzak olabileceğine dikkat çekti."
 date: 2026-11-24T15:07:29.000Z
 category: "borsa"

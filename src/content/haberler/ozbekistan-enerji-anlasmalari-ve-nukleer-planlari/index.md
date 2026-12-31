@@ -1,5 +1,5 @@
 ---
-title: "Özbekistan enerji anlaşmaları ve nükleer planları"
+title: "Özbekistan Enerji Anlaşmaları ve Nükleer Planları"
 description: "Özbekistan, toplam 4,7 milyar dolar değerinde altı yeni enerji anlaşması imzaladı ve iki nükleer santral daha yapmayı planlıyor. Cumhurbaşkanı Şevket Mirziyoyev, ülkenin artan sanayi ve veri merkezi talebini karşılamak için yabancı yatırımları çektiğini belirtti."
 date: 2026-10-16T14:44:49.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de tüketici güveninde son on yılın en büyük düşüşü yaşandı"
+title: "İngiltere'de Tüketici Güveninde Son On Yılın En Büyük Düşüşü Yaşandı"
 description: "İngiltere'de tüketici güveni ekim ayında 11 puan düşerek eksi 24'e geriledi ve son on yılın en sert düşüşünü kaydetti. Piyasa araştırmacısı GfK, bu durumu olağanüstü bir çöküş olarak nitelendirdi."
 date: 2026-10-23T06:00:49.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Varlığa dayalı borç satışları küresel finans krizinden bu yana en yüksek seviyeye ulaştı"
+title: "Varlığa Dayalı Borç Satışları Küresel Finans Krizinden Bu Yana En Yüksek Seviyeye Ulaştı"
 description: "Yapay zekâ altyapısı yatırımları ve sigorta şirketlerinin yüksek getiri arayışıyla varlığa dayalı menkul kıymet satışları üç yıl üst üste en yüksek seviyesini gördü. Bu hafta itibarıyla toplam satışlar 380 milyar doları aştı."
 date: 2026-11-20T20:17:33.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "21 Kasım 2026"
   olay: "En az beş yeni anlaşmanın veri merkezi ve fiber teklifi dahil olmak üzere fiyatlandırılması bekleniyor"
-grafik: {"baslik":"Varlığa dayalı menkul kıymet satışları","simge":"banka","birimEtiket":"milyar dolar","birim":20,"satirlar":[{"etiket":"2024","metin":"337","deger":337},{"etiket":"2025","metin":"367","deger":367},{"etiket":"2026","metin":"380","deger":380}]}
+grafik: {"baslik":"Varlığa Dayalı Menkul Kıymet Satışları","simge":"banka","birimEtiket":"milyar dolar","birim":20,"satirlar":[{"etiket":"2024","metin":"337","deger":337},{"etiket":"2025","metin":"367","deger":367},{"etiket":"2026","metin":"380","deger":380}]}
 why_matters: "Yapay zekâ altyapı yatırımları ve sigorta şirketlerinin yüksek getiri talebi, varlığa dayalı borç piyasasında rekor kırılmasını sağlarken küresel finansal akışların yönünü etkiliyor."
 key_points:
   - "Varlığa dayalı menkul kıymet satışları bu yıl 380 milyar doları aştı"

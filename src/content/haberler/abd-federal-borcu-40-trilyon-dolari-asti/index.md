@@ -1,5 +1,5 @@
 ---
-title: "ABD federal borcu 40 trilyon doları aştı"
+title: "ABD Federal Borcu 40 Trilyon Doları Aştı"
 description: "Amerika Birleşik Devletleri'nin toplam federal borcu Ağustos ayı sonunda 40 trilyon dolar seviyesini geçerek yeni bir eşiğe ulaştı. Uzmanlar, sosyal sigorta yükümlülükleri de eklendiğinde toplam mali yükün 147 trilyon dolara ulaştığını tahmin ediyor."
 date: 2026-11-07T10:00:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 124"
   - etiket: "Faiz / Gelir Vergisi"
     deger: "yüzde 36,5"
-tablo: {"baslik":"ABD federal borç ve yükümlülüklerinin GSYH oranları","sutunlar":["Gösterge","2000 Yılı","2026 Yılı"],"satirlar":[["Toplam Federal Borç / GSYH","yüzde 56","yüzde 124"],["Toplam Yükümlülükler / GSYH","yüzde 199","yüzde 452"]]}
+tablo: {"baslik":"ABD Federal Borç ve Yükümlülüklerinin GSYH Oranları","sutunlar":["Gösterge","2000 Yılı","2026 Yılı"],"satirlar":[["Toplam Federal Borç / GSYH","yüzde 56","yüzde 124"],["Toplam Yükümlülükler / GSYH","yüzde 199","yüzde 452"]]}
 why_matters: "ABD'nin artan borç yükü ve faiz ödemeleri, toplanan vergilerin kamu hizmetleri yerine borç servisine gitmesine neden olarak ekonomik sürdürülebilirliği ve ulusal güvenliği etkileyebilir."
 key_points:
   - "ABD federal borcu Ağustos 2026 sonunda 40 trilyon doları geçti."

@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankası başkan adayı De Cos'tan değişen zemin vurgusu"
+title: "Avrupa Merkez Bankası Başkan Adayı De Cos'tan Değişen Zemin Vurgusu"
 description: "Avrupa Merkez Bankası başkanlığına aday gösterilen Pablo Hernández de Cos, merkez bankalarının faaliyet gösterdiği zeminin değiştiğini belirtti. De Cos, fiyat istikrarını korumak için kararlı adımlar atma sözü verdi."
 date: 2026-12-07T16:12:29.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "Avrupa Merkez Bankası faiz toplantısı"
-tablo: {"baslik":"Euro Bölgesi ekonomik göstergeleri","sutunlar":["Gösterge","Oran"],"satirlar":[["Enflasyon (Kasım)","yüzde 3,7"],["ECB Mevduat Faizi","yüzde 2,50"],["ECB Hedefi","yüzde 2"]]}
+tablo: {"baslik":"Euro Bölgesi Ekonomik Göstergeleri","sutunlar":["Gösterge","Oran"],"satirlar":[["Enflasyon (Kasım)","yüzde 3,7"],["ECB Mevduat Faizi","yüzde 2,50"],["ECB Hedefi","yüzde 2"]]}
 why_matters: "Merkez bankalarının küresel ekonomik koşullara karşı alacağı kararlar, Euro Bölgesi'ndeki borçlanma maliyetlerini ve ekonomik büyümeyi etkiliyor."
 key_points:
   - "Euro Bölgesi enflasyonu Kasım ayında yüzde 3,7 olarak gerçekleşti."

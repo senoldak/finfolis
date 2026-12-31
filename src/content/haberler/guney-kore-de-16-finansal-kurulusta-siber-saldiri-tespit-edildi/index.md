@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore'de 16 finansal kuruluşta siber saldırı tespit edildi"
+title: "Güney Kore'de 16 Finansal Kuruluşta Siber Saldırı Tespit Edildi"
 description: "Güney Kore'de toplam 16 finans kuruluşunda siber saldırı ve yaklaşık 100.000 veri sızıntısı vakası belirlendi. Finansal Hizmetler Komisyonu, olayla ilgili incelemelerin sürdüğünü açıkladı."
 date: 2026-10-14T06:26:07.000Z
 category: "ekonomi"

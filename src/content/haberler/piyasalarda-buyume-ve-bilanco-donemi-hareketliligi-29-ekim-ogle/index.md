@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda büyüme ve bilanço dönemi hareketliliği · 29 Ekim, öğle"
+title: "Piyasalarda Büyüme ve Bilanço Dönemi Hareketliliği · 29 Ekim, Öğle"
 description: "Küresel piyasalarda şirket bilançoları ve büyüme verileri açıklanıyor. Merkez bankasının kararları izleniyor."
 date: 2026-10-29T13:26:27.000Z
 category: "piyasalar"

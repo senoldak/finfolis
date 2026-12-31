@@ -1,5 +1,5 @@
 ---
-title: "Irak'ın gaz ithalatı planı ABD-İran çatışmasının bitmesine bağlı"
+title: "Irak'ın Gaz İthalatı Planı ABD-İran Çatışmasının Bitmesine Bağlı"
 description: "Irak'ın ABD merkezli Excelerate Energy şirketiyle yaptığı gaz anlaşması çatışmalar nedeniyle aksadı. Uzmanlara göre projenin hayata geçmesi mevcut çatışmaların son bulmasına bağlı."
 date: 2026-10-22T10:00:37.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatlarında haziran ayından bu yana ilk aylık düşüş bekleniyor"
+title: "Petrol Fiyatlarında Haziran Ayından Bu Yana İlk Aylık Düşüş Bekleniyor"
 description: "OPEC+ toplantısında yaşanan anlaşmazlıklar ve Orta Doğu ihracatındaki toparlanmanın etkisiyle petrol fiyatlarının kasım ayında yüzde 20 civarında gerilemesi bekleniyor. Karar haziran ayına ertelendi."
 date: 2026-11-30T09:24:57.000Z
 category: "piyasalar"

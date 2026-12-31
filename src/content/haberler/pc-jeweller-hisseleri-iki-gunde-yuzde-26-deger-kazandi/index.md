@@ -1,5 +1,5 @@
 ---
-title: "PC Jeweller hisseleri iki günde yüzde 26 değer kazandı"
+title: "PC Jeweller Hisseleri İki Günde Yüzde 26 Değer Kazandı"
 description: "PC Jeweller hisseleri, Cupid yöneticisi Aditya Kumar Halwasiya'nın hisse alımının ardından iki günde yüzde 26 yükseldi. Şirket, banka borçlarını kapatarak borçsuz bir yapıya ulaştı."
 date: 2026-10-19T05:21:56.000Z
 category: "piyasalar"

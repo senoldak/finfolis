@@ -1,5 +1,5 @@
 ---
-title: "SoftBank'ın tahvil ihracı"
+title: "SoftBank'ın Tahvil İhracı"
 description: "SoftBank, rekor düzeyde 11 milyar dolar değerinde yüksek getirili tahvil ihracı gerçekleştirdi. Bu adım, Üst Yönetici Masayoshi Son'un yapay zeka yatırımları üzerindeki baskıyı artırıyor."
 date: 2026-10-14T00:05:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "S&P 500 son bir yılın zirvesinden yüzde 10'un üzerinde geriledi"
+title: "S&P 500 Son Bir Yılın Zirvesinden Yüzde 10'un Üzerinde Geriledi"
 description: "S&P 500, son 12 ayın en yüksek kapanışı olan 7.818,93 puan seviyesinin yüzde 11,6 altında; son kapanış 6.910,39 puan."
 date: 2026-11-19T21:00:00.000Z
 category: "borsa"

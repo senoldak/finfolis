@@ -27,7 +27,7 @@ const { konu, page } = Astro.props;
 const items = page.data;
 const ilkSayfa = page.currentPage === 1;
 const sayfaEki = ilkSayfa ? '' : ` · Sayfa ${page.currentPage}`;
-const baslik = `${konu.ad} haberleri${sayfaEki}`;
+const baslik = `${konu.ad} Haberleri${sayfaEki}`;
 const description = ilkSayfa
   ? kisalt(`${konu.ad} ile ilgili son haberler. ${konu.giris.split(/(?<=\.)\s/)[0]}`, 160)
   : `${konu.ad} ile ilgili haberler, sayfa ${page.currentPage}.`;

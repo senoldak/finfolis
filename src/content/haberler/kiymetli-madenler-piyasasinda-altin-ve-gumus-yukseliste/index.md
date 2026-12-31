@@ -1,5 +1,5 @@
 ---
-title: "Kıymetli madenler piyasasında altın ve gümüş yükselişte"
+title: "Kıymetli Madenler Piyasasında Altın ve Gümüş Yükselişte"
 description: "Altın ve gümüş fiyatları, ABD tatil dönemi ve azalan satış baskısının etkisiyle toparlanma kaydetti. Altın fiyatları yüzde 1,6 artışla ons başına 3.622,91 dolara çıktı."
 date: 2026-11-27T03:29:30.000Z
 category: "piyasalar"

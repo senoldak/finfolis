@@ -1,5 +1,5 @@
 ---
-title: "Grand Theft Auto VI ilk gününde 3,79 milyar dolarlık satış rakamına ulaştı"
+title: "Grand Theft Auto VI İlk Gününde 3,79 Milyar Dolarlık Satış Rakamına Ulaştı"
 description: "Oyun geliştiricisi Rockstar Games, Grand Theft Auto VI'nın çıkışının ilk gününde 3,79 milyar dolarlık perakende satışı yakaladığını duyurdu. Bu tutar, eğlence sektöründeki tüm zamanların en büyük çıkış rekoru olarak kayıtlara geçti."
 date: 2026-11-21T03:51:03.000Z
 category: "ekonomi"

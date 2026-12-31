@@ -1,5 +1,5 @@
 ---
-title: "Tesla, Cybercab satışlarına başladı"
+title: "Tesla, Cybercab Satışlarına Başladı"
 description: "Tesla, iki kişilik robotaksi modeli Cybercab için müşteri siparişlerini almaya başladı. Araç için belirlenen perakende satış fiyatı yaklaşık 29.990 dolar seviyesinde."
 date: 2026-11-22T07:10:15.000Z
 category: "borsa"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Aralık 2026"
   olay: "Austin, Teksas'ta ilk Cybercab teslimatlarının başlaması."
-tablo: {"baslik":"Robotaksi filosu büyüme projeksiyonu","sutunlar":["Dönem","Araç Sayısı"],"satirlar":[["Kasım 2026","1.500+"],["2027 Tahmini","18.000"]]}
-grafik: {"baslik":"Robotaksi filosu büyüme projeksiyonu","simge":"banka","birimEtiket":"adet","birim":1000,"satirlar":[{"etiket":"Kasım 2026 (Mevcut)","metin":"1.500","deger":1500},{"etiket":"2027 (Tahmini)","metin":"18.000","deger":18000}]}
+tablo: {"baslik":"Robotaksi Filosu Büyüme Projeksiyonu","sutunlar":["Dönem","Araç Sayısı"],"satirlar":[["Kasım 2026","1.500+"],["2027 Tahmini","18.000"]]}
+grafik: {"baslik":"Robotaksi Filosu Büyüme Projeksiyonu","simge":"banka","birimEtiket":"adet","birim":1000,"satirlar":[{"etiket":"Kasım 2026 (Mevcut)","metin":"1.500","deger":1500},{"etiket":"2027 (Tahmini)","metin":"18.000","deger":18000}]}
 why_matters: "Tesla'nın robotaksi hizmetini genişletme stratejisi ve abonelik modeli, şirketin gelecekteki yazılım geliri akışını ve otonom araç pazarındaki rekabet gücünü belirleyecek kritik bir adım olarak görülüyor."
 key_points:
   - "Cybercab için belirlenen perakende satış fiyatı yaklaşık 29.990 dolar seviyesinde."

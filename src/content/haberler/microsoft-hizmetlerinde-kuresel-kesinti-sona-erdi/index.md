@@ -1,5 +1,5 @@
 ---
-title: "Microsoft hizmetlerinde küresel kesinti sona erdi"
+title: "Microsoft Hizmetlerinde Küresel Kesinti Sona Erdi"
 description: "Microsoft 365 hizmetlerinde 12 Kasım 2026'da başlayan ve 70'ten fazla ülkeyi etkileyen küresel kesinti, 14 Kasım 2026 itibarıyla giderildi. Outlook, Teams ve Copilot gibi uygulamalarda yaşanan sorunlar dünya genelinde iş süreçlerini etkiledi."
 date: 2026-11-14T11:47:13.000Z
 category: "ekonomi"

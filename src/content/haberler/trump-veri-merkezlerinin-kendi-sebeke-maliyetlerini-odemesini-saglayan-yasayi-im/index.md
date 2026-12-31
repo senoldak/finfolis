@@ -1,5 +1,5 @@
 ---
-title: "Trump veri merkezlerinin kendi şebeke maliyetlerini ödemesini sağlayan yasayı imzaladı"
+title: "Trump Veri Merkezlerinin Kendi Şebeke Maliyetlerini Ödemesini Sağlayan Yasayı İmzaladı"
 description: "ABD Başkanı Donald Trump, yapay zekâ veri merkezleri ve kripto madencilik sitelerini kapsayan yeni bir yasayı imzaladı. Yasa, bu tesislerin elektrik iletim maliyetlerini karşılamasını zorunlu kılıyor."
 date: 2026-12-04T00:37:19.000Z
 category: "kripto"

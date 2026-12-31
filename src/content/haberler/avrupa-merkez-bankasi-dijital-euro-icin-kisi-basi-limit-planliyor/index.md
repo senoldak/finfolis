@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankası dijital euro için kişi başı limit planlıyor"
+title: "Avrupa Merkez Bankası Dijital Euro İçin Kişi Başı Limit Planlıyor"
 description: "Avrupa Merkez Bankası, ticari bankalardaki mevduatların korunması amacıyla dijital euro varlıklarını kişi başı 3.000 euro ile sınırlandırmayı hedefliyor. Söz konusu plan, 9 Aralık 2026'da Avrupa Merkez Bankası Başkanı Christine Lagarde tarafından açıklandı."
 date: 2026-12-09T12:48:55.000Z
 category: "ekonomi"

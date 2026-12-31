@@ -1,5 +1,5 @@
 ---
-title: "Asyalı yapay zeka çip ve donanım tedarikçilerinin hisselerinde düşüş yaşandı"
+title: "Asyalı Yapay Zeka Çip ve Donanım Tedarikçilerinin Hisselerinde Düşüş Yaşandı"
 description: "ABD teknoloji hisselerindeki satış dalgası ve artan petrol fiyatları, Asyalı yapay zeka donanım tedarikçilerinin hisselerinde düşüşe yol açtı. Goldman Sachs Group tarafından hazırlanan bölgesel yapay zeka donanım sepeti geçen hafta yüzde 11 geriledi."
 date: 2026-10-18T01:55:00.000Z
 category: "ekonomi"

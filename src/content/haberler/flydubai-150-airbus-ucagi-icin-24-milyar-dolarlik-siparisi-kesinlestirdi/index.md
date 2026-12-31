@@ -1,5 +1,5 @@
 ---
-title: "Flydubai 150 Airbus uçağı için 24 milyar dolarlık siparişi kesinleştirdi"
+title: "Flydubai 150 Airbus Uçağı İçin 24 Milyar Dolarlık Siparişi Kesinleştirdi"
 description: "Dubai merkezli havayolu şirketi Flydubai, 150 adet Airbus A321neo uçağı kapsayan 24 milyar dolar değerindeki sipariş anlaşmasını resmiyete döktü. Teslimatların 2031 yılında başlaması planlanıyor."
 date: 2026-12-08T12:02:05.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Barclays'ten hisse senedi piyasaları için uyarı"
+title: "Barclays'ten Hisse Senedi Piyasaları İçin Uyarı"
 description: "Barclays, Federal Reserve'ün iletişiminin şahinleşmesi veya enflasyon verilerinin yüksek gelmesi durumunda hisse senetlerinde yıl sonuna kadar zayıflamanın sürebileceğini belirtti. Kurum, piyasaların aralık ayında bir faiz artışını tamamen fiyatladığına dikkat çekti."
 date: 2026-11-22T18:00:56.000Z
 category: "piyasalar"

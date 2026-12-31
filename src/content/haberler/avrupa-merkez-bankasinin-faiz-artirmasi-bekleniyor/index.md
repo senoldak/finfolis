@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankasının faiz artırması bekleniyor"
+title: "Avrupa Merkez Bankasının Faiz Artırması Bekleniyor"
 description: "Banka son altı ayda iki kez faiz artırırken, yetkililer enerji şokunun gıda gibi diğer sektörlere yayılmasından endişe duyuyor."
 date: 2026-12-13T06:00:00.000Z
 category: "ekonomi"

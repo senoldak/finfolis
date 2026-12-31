@@ -1,5 +1,5 @@
 ---
-title: "AB ve Birleşik Krallık çelik tarifelerinde yıl sonuna kadar anlaşmayı hedefliyor"
+title: "AB ve Birleşik Krallık Çelik Tarifelerinde Yıl Sonuna Kadar Anlaşmayı Hedefliyor"
 description: "Avrupa Birliği ve Birleşik Krallık, çelik ithalatındaki yüzde 50 vergiyi düzenlemek için görüşmelerini sürdürüyor. Taraflar, yıl sonuna kadar bir uzlaşıya varmayı amaçlıyor."
 date: 2026-12-18T11:00:27.000Z
 category: "piyasalar"

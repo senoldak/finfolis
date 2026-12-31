@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Arap Emirlikleri ve Fransa savunma ve ekonomi bağlarını güçlendirdi"
+title: "Birleşik Arap Emirlikleri ve Fransa Savunma ve Ekonomi Bağlarını Güçlendirdi"
 description: "Birleşik Arap Emirlikleri ve Fransa, Rafale F5 savaş uçağı programı dahil olmak üzere savunma, enerji ve yapay zeka alanlarında yeni anlaşmalar imzaladı. Fransa'dan Birleşik Arap Emirlikleri'ne yıllık 4 milyar dolar değerinde mal ihraç ediliyor."
 date: 2026-10-20T13:26:46.000Z
 category: "ekonomi"

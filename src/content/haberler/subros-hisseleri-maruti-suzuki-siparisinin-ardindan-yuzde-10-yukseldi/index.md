@@ -1,5 +1,5 @@
 ---
-title: "Subros hisseleri Maruti Suzuki siparişinin ardından yüzde 10 yükseldi"
+title: "Subros Hisseleri Maruti Suzuki Siparişinin Ardından Yüzde 10 Yükseldi"
 description: "Subros hisseleri, Maruti Suzuki'den alınan 12,25 milyar rupi değerindeki siparişin ardından yüzde 10 oranında artış gösterdi. Şirket ayrıca Noida'da yeni bir inovasyon merkezi kurdu."
 date: 2026-10-28T04:26:04.000Z
 category: "piyasalar"

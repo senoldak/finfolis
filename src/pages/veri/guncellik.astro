@@ -37,7 +37,7 @@ const sayac = (d: string) => liste.filter((x) => x.durum === d).length;
 const isoGun = (d: Date | null) => (d ? d.toISOString().slice(0, 10) : null);
 const derleme = new Date().toISOString();
 
-const baslik = 'Veri güncelliği';
+const baslik = 'Veri Güncelliği';
 const description = `finfolis veri sayfalarındaki ${liste.length} veri setinin son gözlem tarihi ve yayın takvimine göre güncel olup olmadığı.`;
 const yol = [
   { ad: 'Anasayfa', href: '/' },
@@ -47,7 +47,7 @@ const yol = [
 const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama: description, sayfaEk: { dateModified: derleme } });
 ---
 
-<Base title={`${baslik}: veri setlerinin son gözlemleri`} description={description}>
+<Base title={`${baslik}: Veri Setlerinin Son Gözlemleri`} description={description}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -64,7 +64,7 @@ const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama: description, sayfaEk: { 
     <p class="veri-notu">Sayfanın hesaplandığı zaman: {zamanYaz(derleme)}.</p>
 
     <section class="bolum">
-      <h2 class="bolum-baslik">Veri setleri</h2>
+      <h2 class="bolum-baslik">Veri Setleri</h2>
       <div class="tablo-kaydir">
         <table class="cizelge veri-tablo guncellik-tablo">
           <thead>
@@ -100,7 +100,7 @@ const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama: description, sayfaEk: { 
     </section>
 
     <section class="bolum prose veri-aciklama">
-      <h2 class="bolum-baslik">Güncellik nasıl hesaplanıyor?</h2>
+      <h2 class="bolum-baslik">Güncellik Nasıl Hesaplanıyor?</h2>
       <p>
         Yaş, serinin son gözleminin ait olduğu dönemin bitişinden bugüne geçen gün sayısıdır. Eylül ayı verisinin dönem
         sonu 30 Eylül, haftalık bir verinin dönem sonu o haftanın tarihidir.

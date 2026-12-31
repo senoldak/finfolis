@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Yemenli Husilerin saldırı açıklamasının ardından yüzde 1'den fazla yükseldi"
+title: "Petrol Fiyatları Yemenli Husilerin Saldırı Açıklamasının Ardından Yüzde 1'den Fazla Yükseldi"
 description: "Yemenli Husilerin Suudi Arabistan'ın en büyük petrol rafinerisine saldırı düzenlediklerini açıklamasının ardından ham petrol fiyatları yüzde 1'den fazla arttı. Brent ham petrol vadeli işlemleri varil başına 93,20 dolara yükseldi."
 date: 2026-11-25T15:30:00.000Z
 category: "ekonomi"

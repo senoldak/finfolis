@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka endişeleri küresel tahvil piyasalarında risk algısını artırdı"
+title: "Yapay Zeka Endişeleri Küresel Tahvil Piyasalarında Risk Algısını Artırdı"
 description: "Yapay zeka hisselerindeki düşüş ve artan jeopolitik gerilimler, yatırımcıların güvenli limanlara yönelmesine yol açtı. Küresel kurumsal tahvil getiri primleri mayıs 2025'ten bu yana en geniş seviye olan 129 baz puana ulaştı."
 date: 2026-10-23T02:41:56.000Z
 category: "piyasalar"

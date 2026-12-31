@@ -1,5 +1,5 @@
 ---
-title: "Küresel kömür talebi 2026 yılında rekor seviyeye ulaşıyor"
+title: "Küresel Kömür Talebi 2026 Yılında Rekor Seviyeye Ulaşıyor"
 description: "Uluslararası Enerji Ajansı'nın (IEA) raporuna göre, Orta Doğu'daki çatışmaların etkisiyle yükselen LNG fiyatları kömür kullanımını artırıyor. Küresel kömür talebinin 2026 yılında 8,9 milyar tona ulaşması bekleniyor."
 date: 2026-12-17T09:45:00.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 7"
   - etiket: "ABD talep düşüşü"
     deger: "yüzde 8"
-tablo: {"baslik":"Ülkelere göre kömür talebi beklentisi","sutunlar":["Ülke/Bölge","Beklenti"],"satirlar":[["Hindistan","Yüzde 7 artış"],["ABD","Yüzde 8 düşüş"],["Çin","Yatay seyir"]]}
+tablo: {"baslik":"Ülkelere Göre Kömür Talebi Beklentisi","sutunlar":["Ülke/Bölge","Beklenti"],"satirlar":[["Hindistan","Yüzde 7 artış"],["ABD","Yüzde 8 düşüş"],["Çin","Yatay seyir"]]}
 why_matters: "Yüksek LNG fiyatları, enerji arz güvenliği ve maliyetleri üzerindeki baskı nedeniyle ülkelerin enerji politikalarında kömüre yönelmesine neden oluyor."
 key_points:
   - "Küresel kömür talebi 2026'da 8,9 milyar tonla rekor kıracak"

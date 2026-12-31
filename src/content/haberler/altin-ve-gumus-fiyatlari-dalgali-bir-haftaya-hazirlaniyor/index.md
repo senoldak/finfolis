@@ -1,5 +1,5 @@
 ---
-title: "Altın ve gümüş fiyatları dalgalı bir haftaya hazırlanıyor"
+title: "Altın ve Gümüş Fiyatları Dalgalı Bir Haftaya Hazırlanıyor"
 description: "Altın ve gümüş, ham petrol fiyatlarındaki artış ve Batı Asya'daki endişeler nedeniyle dalgalı bir haftaya hazırlanıyor. Küresel piyasalarda aralık vadeli altın kontratları 4.181,1 dolar seviyesinden kapandı."
 date: 2026-10-18T13:13:00.000Z
 category: "piyasalar"

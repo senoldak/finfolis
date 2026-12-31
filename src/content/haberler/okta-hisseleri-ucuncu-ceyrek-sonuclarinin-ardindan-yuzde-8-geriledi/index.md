@@ -1,5 +1,5 @@
 ---
-title: "Okta hisseleri üçüncü çeyrek sonuçlarının ardından yüzde 8 geriledi"
+title: "Okta Hisseleri Üçüncü Çeyrek Sonuçlarının Ardından Yüzde 8 Geriledi"
 description: "Şirket, 2027 mali yılının üçüncü çeyreğinde beklentilerin üzerinde gelir elde etmesine rağmen dördüncü çeyrek için piyasa tahminlerinin altında bir öngörü paylaştı. Bu açıklamanın ardından Okta hisseleri yüzde 8 değer kaybetti."
 date: 2026-12-01T21:33:05.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "121 milyon dolar"
   - etiket: "Hisse Değişimi"
     deger: "Yüzde 8"
-tablo: {"baslik":"Üçüncü çeyrek finansal sonuçları","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["Gelir","834 milyon dolar","816 milyon dolar"],["Hisse başına kâr","1,04 dolar","93 sent"]]}
-grafik: {"baslik":"Üçüncü çeyrek gelirleri (milyon dolar)","simge":"lira","birimEtiket":"milyon dolar","birim":50,"satirlar":[{"etiket":"Gerçekleşen","metin":"834","deger":834},{"etiket":"Beklenen","metin":"816","deger":816}]}
+tablo: {"baslik":"Üçüncü Çeyrek Finansal Sonuçları","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["Gelir","834 milyon dolar","816 milyon dolar"],["Hisse başına kâr","1,04 dolar","93 sent"]]}
+grafik: {"baslik":"Üçüncü Çeyrek Gelirleri (Milyon Dolar)","simge":"lira","birimEtiket":"milyon dolar","birim":50,"satirlar":[{"etiket":"Gerçekleşen","metin":"834","deger":834},{"etiket":"Beklenen","metin":"816","deger":816}]}
 why_matters: "Bu gelişme, siber güvenlik sektöründeki şirketlerin yapay zekâ çağında artan talepten faydalanmasına rağmen, yatırımcıların yüksek büyüme beklentilerini karşılamakta zorlanabileceğini gösteriyor."
 key_points:
   - "Okta hisseleri, zayıf dördüncü çeyrek öngörüsü nedeniyle yüzde 8 düştü."

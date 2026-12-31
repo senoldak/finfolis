@@ -1,5 +1,5 @@
 ---
-title: "Asya borsaları yapay zekâ endişeleriyle geriledi"
+title: "Asya Borsaları Yapay Zekâ Endişeleriyle Geriledi"
 description: "Yapay zekâ yatırımlarının finansman maliyetine dair artan endişeler, Asya piyasalarında teknoloji hisselerini aşağı çekti. MSCI Asya Pasifik endeksi 11 Aralık 2026 itibarıyla yüzde 1,3 oranında değer kaybetti."
 date: 2026-12-11T00:41:05.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "14 Aralık 2026"
   olay: "Hindistan'ın ilk nadir toprak elementi kalıcı mıknatıs tesisinin faaliyete geçmesi"
-tablo: {"baslik":"Asya piyasalarında öne çıkan endeks değişimleri","sutunlar":["Endeks","Değişim Oranı"],"satirlar":[["MSCI Asya Pasifik","yüzde 1,3"],["Kospi","yüzde 4,9"]]}
-grafik: {"baslik":"Piyasalardaki günlük değer kayıpları","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Kospi Endeksi","metin":"4,9","deger":4.9},{"etiket":"ABD Yarı İletken Göstergesi","metin":"4,7","deger":4.7},{"etiket":"MSCI Asya Pasifik Endeksi","metin":"1,3","deger":1.3}]}
+tablo: {"baslik":"Asya Piyasalarında Öne Çıkan Endeks Değişimleri","sutunlar":["Endeks","Değişim Oranı"],"satirlar":[["MSCI Asya Pasifik","yüzde 1,3"],["Kospi","yüzde 4,9"]]}
+grafik: {"baslik":"Piyasalardaki Günlük Değer Kayıpları","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Kospi Endeksi","metin":"4,9","deger":4.9},{"etiket":"ABD Yarı İletken Göstergesi","metin":"4,7","deger":4.7},{"etiket":"MSCI Asya Pasifik Endeksi","metin":"1,3","deger":1.3}]}
 why_matters: "Fed'in sıkılaşma politikaları ve yapay zekâ sektöründeki maliyet endişeleri, küresel piyasalarda risk iştahını baskılayarak yatırımcıların güvenli limanlara yönelmesine neden oluyor."
 key_points:
   - "MSCI Asya Pasifik endeksi yüzde 1,3 oranında değer kaybetti."
@@ -33,11 +33,11 @@ coverSitede: false
 
 Asya borsaları, 11 Aralık 2026'da ABD teknoloji hisselerindeki düşüşlerin etkisiyle geriledi. MSCI Asya Pasifik endeksi, Güney Kore ve Japonya piyasalarındaki kayıpların öncülüğünde yüzde 1,3 değer kaybetti. Bu düşüş, yapay zekâ projelerinin finansman maliyetlerine ilişkin artan endişeler ve ABD Merkez Bankası'nın (Fed) para politikasını daha da sıkılaştırabileceği beklentileriyle tetiklendi.
 
-### Yapay zekâ yatırımlarında sürdürülebilirlik tartışması
+### Yapay Zekâ Yatırımlarında Sürdürülebilirlik Tartışması
 Sektördeki büyümenin sürdürülebilirliğine dair soru işaretleri, yatırımcıların teknoloji şirketlerinin yüksek piyasa değerlemelerini sorgulamasına neden oldu. XS.com'dan Antonio Di Giacomo, durumun milyarlarca dolarlık yapay zekâ altyapı yatırımlarının gelecekteki gelirlerle karşılanıp karşılanamayacağına dair şüpheleri yoğunlaştırdığını belirtti. Bu endişeler, Nscale Plc'nin bir projeyi durdurması ve Blue Owl Capital Inc.'in Stack Infrastructure'a ait veri merkezlerinin satışını ertelemesi gibi somut gelişmelerle derinleşti.
 
-### Fed ve enflasyonun etkisi
+### Fed ve Enflasyonun Etkisi
 Kasım ayında yıllık enflasyon oranı yüzde 3,7 seviyesinde gerçekleşti. Bu oran, merkez bankasının hedefinin yaklaşık iki katına denk geliyor. Scotiabank'tan Derek Holt, açıklanan enflasyon verilerinin Fed'in şahin eğilimini güçlendirdiğini ifade etti. Para piyasaları, bu verilerin ardından Ocak ayında bir faiz artışı ihtimalini yaklaşık yüzde 80 olarak fiyatlıyor. Fed'in faiz artırımına gitmesi ve gelecekte daha fazla sıkılaşma sinyali vermesi, teknoloji hisselerindeki satış baskısını artırdı.
 
-### Piyasalarda güvenli liman arayışı
+### Piyasalarda Güvenli Liman Arayışı
 Yaşanan satış dalgası, yatırımcıları güvenli limanlara yöneltti. Dolar, Nisan 2025'ten bu yana en yüksek seviyesine ulaşırken, altın ons başına 3.700 dolar seviyelerinde seyretti. Teknoloji sektöründeki olumsuz hava, Kospi endeksini yüzde 4,9 aşağı çekti. ABD'de yarı iletken hisselerini takip eden bir gösterge yüzde 4,7 düştü. Nvidia hisseleri de normal işlem saatlerinde yüzde 5,5 değer kaybetti.

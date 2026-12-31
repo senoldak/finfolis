@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda yoğun veri ve bilanço haftası"
+title: "Piyasalarda Yoğun Veri ve Bilanço Haftası"
 description: "Hisse senedi piyasalarında bu hafta şirket bilançoları ve enflasyon verileri öne çıkıyor. FactSet anketine katılan ekonomistler, yıllık manşet TÜFE artışının yüzde 3,6 olmasını bekliyor."
 date: 2026-10-11T19:46:05.000Z
 category: "piyasalar"

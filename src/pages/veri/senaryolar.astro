@@ -10,7 +10,7 @@ import { sayfaSemasi } from '../../lib/seo';
 import { jsonLdMetni } from '../../lib/json-ld.mjs';
 import { KAYNAKLAR, cariOnIkiAy } from '../../lib/hesap/stres-testi.mjs';
 
-const baslik = 'Şok duyarlılığı: Petrol, asgari ücret ve kur';
+const baslik = 'Şok Duyarlılığı: Petrol, Asgari Ücret ve Kur';
 const aciklama =
   "Brent petrol, asgari ücret ve döviz kuru değişiminin TÜFE'ye ve cari dengeye etkisini TCMB'nin yayımladığı katsayılarla hesaplayın.";
 
@@ -37,7 +37,7 @@ const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama });
         <span class="etiket">Hesaplayıcı</span>
         <span class="etiket vurgu">TCMB katsayıları</span>
       </div>
-      <h1>Şok duyarlılığı: Petrol, asgari ücret ve kur</h1>
+      <h1>Şok Duyarlılığı: Petrol, Asgari Ücret ve Kur</h1>
       <p class="ozet">
         Brent petrol fiyatı, asgari ücret ya da döviz kuru değişirse enflasyon kaç puan oynar? Kaydırıcılar şoku
         belirler; hesaplayıcı TCMB'nin kendi çalışmalarında yayımladığı katsayıları uygular. Her katsayının kaynağı
@@ -134,7 +134,7 @@ const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama });
 
       {(sonTufe || cari) && (
         <div class="guncel-kutu">
-          <h3>Karşılaştırma için güncel değerler</h3>
+          <h3>Karşılaştırma İçin Güncel Değerler</h3>
           <ul>
             {sonTufe && (
               <li>
@@ -153,7 +153,7 @@ const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama });
     </section>
 
     <section class="metodoloji-notu">
-      <h2>Hesap nasıl yapılıyor</h2>
+      <h2>Hesap Nasıl Yapılıyor</h2>
       <p>
         Her şokun etkisi ayrı hesaplanır ve toplanır. Katsayılar ortalama etkidir: şokun büyüklüğü, ekonominin o
         anki durumu ve vergi ayarlamaları gerçek sonucu değiştirir. TCMB'nin 2025 çalışması, büyük kur şoklarında

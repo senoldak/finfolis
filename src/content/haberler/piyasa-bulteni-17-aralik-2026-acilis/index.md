@@ -1,5 +1,5 @@
 ---
-title: "Piyasa bülteni · 17 Aralık 2026, açılış"
+title: "Piyasa Bülteni · 17 Aralık 2026, Açılış"
 description: "Önceki bültenden bu yana öne çıkan gelişmeler, bölge bölge."
 date: 2026-12-17T07:41:35.531Z
 category: "piyasalar"

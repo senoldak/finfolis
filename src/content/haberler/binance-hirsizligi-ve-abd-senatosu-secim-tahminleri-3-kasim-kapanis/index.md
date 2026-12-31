@@ -1,5 +1,5 @@
 ---
-title: "Binance hırsızlığı ve ABD Senatosu seçim tahminleri · 3 Kasım, kapanış"
+title: "Binance Hırsızlığı ve ABD Senatosu Seçim Tahminleri · 3 Kasım, Kapanış"
 description: "Binance borsasında yaşanan büyük soygunun detayları şirket tarafından açıklanırken, veri bilimci Thomas Miller'ın modeli Senato seçimlerinde Demokratların şansını yüzde 90 olarak gösterdi. Küresel piyasalarda güncel gelişmeler takip ediliyor."
 date: 2026-11-03T21:20:14.000Z
 category: "piyasalar"

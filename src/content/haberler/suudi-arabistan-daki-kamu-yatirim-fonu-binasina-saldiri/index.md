@@ -1,5 +1,5 @@
 ---
-title: "Suudi Arabistan'daki Kamu Yatırım Fonu binasına saldırı"
+title: "Suudi Arabistan'daki Kamu Yatırım Fonu Binasına Saldırı"
 description: "Suudi Arabistan'ın başkenti Riyad'da bulunan Kamu Yatırım Fonu binasına saldırı düzenlendi. Saldırıda 11 kişi yaralandı."
 date: 2026-11-25T02:36:43.000Z
 category: "piyasalar"

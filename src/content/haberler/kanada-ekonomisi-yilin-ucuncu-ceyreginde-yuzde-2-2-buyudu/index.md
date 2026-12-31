@@ -1,5 +1,5 @@
 ---
-title: "Kanada ekonomisi yılın üçüncü çeyreğinde yüzde 2,2 büyüdü"
+title: "Kanada Ekonomisi Yılın Üçüncü Çeyreğinde Yüzde 2,2 Büyüdü"
 description: "Kanada ekonomisi üçüncü çeyrekte yıllıklandırılmış olarak yüzde 2,2 büyüdü ve yüzde 1,5'lik beklentiyi aştı, ancak aylık veriler ekonomideki zayıflığı gösteriyor."
 date: 2026-11-30T13:30:09.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ işlem araçlarında geriye dönük test yöntemi üzerine çalışma"
+title: "Yapay Zekâ İşlem Araçlarında Geriye Dönük Test Yöntemi Üzerine Çalışma"
 description: "Everesteer tarafından yapılan bir araştırmada, yapay zekâ tabanlı işlem araçlarının performans testlerinde verilerin birbirine karışabildiği tespit edildi. Bu durum, modellerin başarı skorlarının olduğundan yüksek görünmesine yol açıyor."
 date: 2026-12-02T00:50:25.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 33"
   - etiket: "Skor farkı (rastgele)"
     deger: "0,2"
-tablo: {"baslik":"New York hackathon sanal bakiye artışları","sutunlar":["Model","Bakiye Artışı"],"satirlar":[["Everesteer kıyaslama","yüzde 94,6"],["En iyi yapay zekâ aracı","yüzde 75,6"],["Medyan yapay zekâ aracı","yüzde 33"]]}
+tablo: {"baslik":"New York Hackathon Sanal Bakiye Artışları","sutunlar":["Model","Bakiye Artışı"],"satirlar":[["Everesteer kıyaslama","yüzde 94,6"],["En iyi yapay zekâ aracı","yüzde 75,6"],["Medyan yapay zekâ aracı","yüzde 33"]]}
 why_matters: "Everesteer'e göre, yapay zekâ modellerinin performans testlerindeki bu durum, modellerin başarısının olduğundan yüksek görünmesine ve yatırımcıların hatalı verilere dayanmasına yol açabilir."
 key_points:
   - "Everesteer'in simüle edilmiş kıyaslama modeli, New York'taki hackathon etkinliğinde yüzde 94,6 bakiye artışı sağladı."

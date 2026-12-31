@@ -1,5 +1,5 @@
 ---
-title: "Veri merkezlerinin elektrik tüketimi 2030 yılına kadar iki katına çıkabilir"
+title: "Veri Merkezlerinin Elektrik Tüketimi 2030 Yılına Kadar İki Katına Çıkabilir"
 description: "Uluslararası Enerji Ajansı, veri merkezlerinin artan elektrik talebinin şebekeler üzerinde baskı oluşturabileceği uyarısında bulundu. Ajans, bu durumun yeni projelerin hayata geçmesini geciktirebileceğini belirtiyor."
 date: 2026-11-19T11:34:24.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2035"
   olay: "Yeni şebeke hatlarının kurulması ve mevcut hatların yenilenmesi hedefleniyor"
-grafik: {"baslik":"2035 yılına kadar şebeke altyapısı hedefleri","simge":"banka","birimEtiket":"milyon kilometre","birim":2,"satirlar":[{"etiket":"Yeni hat yapımı","metin":"26","deger":26},{"etiket":"Yenilenen hatlar","metin":"16","deger":16}]}
+grafik: {"baslik":"2035 Yılına Kadar Şebeke Altyapısı Hedefleri","simge":"banka","birimEtiket":"milyon kilometre","birim":2,"satirlar":[{"etiket":"Yeni hat yapımı","metin":"26","deger":26},{"etiket":"Yenilenen hatlar","metin":"16","deger":16}]}
 why_matters: "Veri merkezlerinin artan enerji ihtiyacı, küresel şebekelerin kapasitesini zorlayarak altyapı yatırımlarının önemini artırıyor."
 key_points:
   - "Veri merkezlerinin elektrik tüketimi 2030'a kadar 1.000 terawatt-saate çıkabilir"

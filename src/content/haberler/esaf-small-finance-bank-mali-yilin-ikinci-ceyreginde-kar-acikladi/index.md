@@ -1,5 +1,5 @@
 ---
-title: "Esaf Small Finance Bank mali yılın ikinci çeyreğinde kar açıkladı"
+title: "Esaf Small Finance Bank Mali Yılın İkinci Çeyreğinde Kar Açıkladı"
 description: "Esaf Small Finance Bank, ikinci çeyrekte 1,6 milyar rupi net kar elde etti. Varlık kalitesindeki iyileşme ve azalan karşılıklar bankanın karlılığa dönmesini destekledi."
 date: 2026-10-29T11:14:40.000Z
 category: "piyasalar"

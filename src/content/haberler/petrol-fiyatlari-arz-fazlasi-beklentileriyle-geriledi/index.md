@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları arz fazlası beklentileriyle geriledi"
+title: "Petrol Fiyatları Arz Fazlası Beklentileriyle Geriledi"
 description: "Orta Doğu'da ticari gemilere yönelik saldırılar ile küresel arz fazlası beklentileri arasında kalan petrol fiyatları düşüş kaydetti. Brent petrolün varil fiyatı yüzde 0,7 gerileyerek 90,15 dolara indi."
 date: 2026-12-09T11:00:27.000Z
 category: "piyasalar"

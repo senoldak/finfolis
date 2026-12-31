@@ -1,5 +1,5 @@
 ---
-title: "Fed faiz kararı ve aralık beklentileri bitcoin'in toparlanma sürecini tehdit ediyor"
+title: "Fed Faiz Kararı ve Aralık Beklentileri Bitcoin'in Toparlanma Sürecini Tehdit Ediyor"
 description: "Amerikan Merkez Bankası faiz oranını yüzde 3,75 ile yüzde 4 aralığında sabit tuttu. Piyasalar aralık ayında yeni bir faiz artışı ihtimalini yüzde 87 olarak fiyatlıyor."
 date: 2026-10-29T08:30:16.000Z
 category: "kripto"

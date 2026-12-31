@@ -1,5 +1,5 @@
 ---
-title: "Anthropic'in yıllıklandırılmış gelir oranı 80 milyar doları aştı"
+title: "Anthropic'in Yıllıklandırılmış Gelir Oranı 80 Milyar Doları Aştı"
 description: "Yapay zeka şirketi Anthropic'in yıllıklandırılmış gelir oranı Ekim ayında 80 milyar dolar seviyesini geçti. Şirketin halka arz planlarında ise küçülme ve gecikme ihtimali gündeme geldi."
 date: 2026-11-06T06:22:44.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Kasım 2026 ortası"
   olay: "Halka arzın gerçekleşme ihtimali"
-tablo: {"baslik":"Anthropic gelir karşılaştırması (milyar dolar)","sutunlar":["Dönem","Gelir"],"satirlar":[["2025 ilk yarı","1,16"],["2026 ilk yarı","16,3"],["2026 üçüncü çeyrek","16,8 - 17"]]}
+tablo: {"baslik":"Anthropic Gelir Karşılaştırması (Milyar Dolar)","sutunlar":["Dönem","Gelir"],"satirlar":[["2025 ilk yarı","1,16"],["2026 ilk yarı","16,3"],["2026 üçüncü çeyrek","16,8 - 17"]]}
 why_matters: "Anthropic'in finansal verileri, yapay zeka sektöründeki hızlı büyüme trendini ve bu şirketlerin halka arz süreçlerinde karşılaştığı piyasa dinamiklerini yansıtması açısından önem taşıyor."
 key_points:
   - "Yıllıklandırılmış gelir oranı Ekim 2026'da 80 milyar doları aştı."

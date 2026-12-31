@@ -1,5 +1,5 @@
 ---
-title: "Samsung 14,5 milyar dolarla Modexus'u satın alıyor"
+title: "Samsung 14,5 Milyar Dolarla Modexus'u Satın Alıyor"
 description: "Güney Koreli teknoloji devi, yapay zekâ veri merkezi soğutma pazarındaki varlığını genişletmek için Modexus Solutions'ı bünyesine katmaya hazırlanıyor. Bu hamle, şirket tarihinin en büyük yurt dışı satın alımı olma özelliğini taşıyor."
 date: 2026-12-09T02:05:00.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Coinbase CEO'su Armstrong: Bitcoin döngüsel dip noktayı görmüş olabilir"
+title: "Coinbase CEO'su Armstrong: Bitcoin Döngüsel Dip Noktayı Görmüş Olabilir"
 description: "Coinbase Üst Yöneticisi Brian Armstrong, bitcoin'in mevcut dört yıllık döngüsünde dip noktayı geride bırakmış olabileceğini belirtti. Armstrong, 2030 yılına kadar bitcoin'in 400.000 dolar seviyesine ulaşabileceği ihtimaline değindi."
 date: 2026-12-01T02:01:14.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2028"
   olay: "Bir sonraki bitcoin madencilik ödülü yarılanması (halving) bekleniyor."
-tablo: {"baslik":"Bitcoin döngüsel dip seviyeleri karşılaştırması","sutunlar":["Dönem","Dip Seviye (Dolar)"],"satirlar":[["Kasım 2022","15.500"],["Kasım 2026","55.100"]]}
+tablo: {"baslik":"Bitcoin Döngüsel Dip Seviyeleri Karşılaştırması","sutunlar":["Dönem","Dip Seviye (Dolar)"],"satirlar":[["Kasım 2022","15.500"],["Kasım 2026","55.100"]]}
 why_matters: "Bitcoin'in kurumsal benimsenmesi ve makroekonomik döngülerle olan ilişkisi, piyasa genelindeki yatırımcı eğilimlerini anlamak açısından takip ediliyor."
 key_points:
   - "Bitcoin Kasım ayında yaklaşık yüzde 23 değer kaybetti."

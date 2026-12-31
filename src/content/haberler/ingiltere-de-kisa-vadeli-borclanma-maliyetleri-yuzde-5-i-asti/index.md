@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de kısa vadeli borçlanma maliyetleri yüzde 5'i aştı"
+title: "İngiltere'de Kısa Vadeli Borçlanma Maliyetleri Yüzde 5'i Aştı"
 description: "İngiltere hükümetinin kısa vadeli borçlanma maliyetleri, yatırımcıların faiz artışı beklentileriyle 2023'ten bu yana ilk kez yüzde 5 seviyesini geçti. Piyasalar, İngiltere Merkez Bankası'nın önümüzdeki dönemde faiz oranlarını daha fazla artıracağını fiyatlıyor."
 date: 2026-11-16T16:15:38.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "Yüzde 84"
   - etiket: "Kamu borçlanma paketi"
     deger: "20,4 milyar sterlin"
-grafik: {"baslik":"Faiz artışı beklentileri","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Gelecek ay faiz artışı","metin":"84","deger":84},{"etiket":"Nisan sonuna kadar 4. artış","metin":"84","deger":84}]}
+grafik: {"baslik":"Faiz Artışı Beklentileri","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Gelecek ay faiz artışı","metin":"84","deger":84},{"etiket":"Nisan sonuna kadar 4. artış","metin":"84","deger":84}]}
 why_matters: "Artan borçlanma maliyetleri, hem hükümetin kamu harcamalarını finanse etme maliyetini yükseltiyor hem de İngiltere Merkez Bankası'nın enflasyonla mücadele stratejisi doğrultusunda ekonomideki faiz beklentilerini şekillendiriyor."
 key_points:
   - "Kısa vadeli borçlanma maliyetleri 2023'ten bu yana ilk kez yüzde 5'i aştı."

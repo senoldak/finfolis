@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği, Endonezya ile ticaret anlaşmasının imzalanmasına onay verdi"
+title: "Avrupa Birliği, Endonezya ile Ticaret Anlaşmasının İmzalanmasına Onay Verdi"
 description: "Avrupa Birliği Konseyi, Endonezya ile yürütülen ticaret anlaşmasının imzalanması sürecini onayladı. Anlaşma, Avrupa Birliği'nden Endonezya'ya yapılan ihracatta gümrük vergilerinin yüzde 98,5'inin kaldırılmasını öngörüyor."
 date: 2026-11-18T09:32:22.000Z
 category: "ekonomi"

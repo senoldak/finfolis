@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatında sert düşüş"
+title: "Bitcoin Fiyatında Sert Düşüş"
 description: "Bitcoin, 53.000 dolar sınırının altına gerileyerek son dönemde büyük bir değer kaybı yaşadı. Bu düşüşle birlikte kripto para piyasasında aylık kayıp yüzde 32 seviyesine ulaştı."
 date: 2026-12-03T12:57:32.000Z
 category: "piyasalar"

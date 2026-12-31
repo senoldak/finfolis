@@ -1,5 +1,5 @@
 ---
-title: "Nice 2026 yılı üçüncü çeyreğinde 790,7 milyon dolar gelir elde etti"
+title: "Nice 2026 Yılı Üçüncü Çeyreğinde 790,7 Milyon Dolar Gelir Elde Etti"
 description: "Müşteri deneyimi yazılımı üreticisi Nice, 2026 yılının üçüncü çeyreğinde beklentileri aşan 790,7 milyon dolar gelir açıkladı. Şirket, yapay zekâ alanındaki büyümesine rağmen küresel iş gücünün yaklaşık yüzde 5'ini azaltma kararı aldı."
 date: 2026-11-29T15:09:08.000Z
 category: "borsa"

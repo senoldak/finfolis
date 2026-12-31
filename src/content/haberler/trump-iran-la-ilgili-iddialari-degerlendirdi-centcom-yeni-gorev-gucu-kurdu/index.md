@@ -1,5 +1,5 @@
 ---
-title: "Trump İran'la ilgili iddiaları değerlendirdi, CENTCOM yeni görev gücü kurdu"
+title: "Trump İran'la İlgili İddiaları Değerlendirdi, CENTCOM Yeni Görev Gücü Kurdu"
 description: "Başkan Donald Trump, İran'ın Washington'da saldırı planladığına dair haberleri çok ciddiye aldıklarını söyledi. ABD Merkez Komutanlığı ise İran'ın tedarik ağlarını engellemek için yeni bir görev gücü oluşturdu."
 date: 2026-11-17T17:49:45.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Küresel ekonomide enflasyon ve büyüme görünümü · 14 Aralık, kapanış"
+title: "Küresel Ekonomide Enflasyon ve Büyüme Görünümü · 14 Aralık, Kapanış"
 description: "Kanada'da enflasyon verileri gerilerken, Singapur'da ekonomik büyüme tahminleri yukarı yönlü revize edildi. Hollanda ise ABD'nin çip ekipmanı kısıtlamalarına karşı diplomatik girişimlerde bulunuyor."
 date: 2026-12-15T04:00:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "14 Aralık 2026"
   olay: "ABD Temsilciler Meclisi Kurallar Komitesi, savunma yasa tasarısını yeniden görüşecek."
-tablo: {"baslik":"Kanada enflasyon oranları","sutunlar":["Dönem","Enflasyon Oranı"],"satirlar":[["Ekim 2026","yüzde 3,1"],["Kasım 2026","yüzde 2,4"]]}
+tablo: {"baslik":"Kanada Enflasyon Oranları","sutunlar":["Dönem","Enflasyon Oranı"],"satirlar":[["Ekim 2026","yüzde 3,1"],["Kasım 2026","yüzde 2,4"]]}
 why_matters: "Küresel ekonomideki enflasyon verileri ve merkez bankalarının politikaları piyasa yönünü belirlerken, jeopolitik gelişmeler ticaret ve enerji arzı üzerinde etkili olmaktadır."
 key_points:
   - "Kanada'da yıllık enflasyon kasım ayında yüzde 2,4'e geriledi."

@@ -1,5 +1,5 @@
 ---
-title: "Singapur'da yatırım bağlantılı sigorta poliçelerine talep artıyor"
+title: "Singapur'da Yatırım Bağlantılı Sigorta Poliçelerine Talep Artıyor"
 description: "Singapur'da yatırım bağlantılı sigorta poliçeleri ve kâr paylı planlara olan ilgi büyüyor. İlk dokuz ayda yatırım bağlantılı poliçeler 2,51 milyar dolar ile satışlarda liderlik etti."
 date: 2026-11-26T08:15:00.000Z
 category: "ekonomi"

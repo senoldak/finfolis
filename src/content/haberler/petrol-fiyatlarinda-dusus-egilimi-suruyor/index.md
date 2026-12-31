@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatlarında düşüş eğilimi sürüyor"
+title: "Petrol Fiyatlarında Düşüş Eğilimi Sürüyor"
 description: "Petrol fiyatları, artan arz verileri ve ABD ekonomisine yönelik belirsizliklerin etkisiyle üst üste üçüncü işlem gününde de geriledi. Brent petrolün varil fiyatı 91,60 dolar seviyesine indi."
 date: 2026-12-07T02:01:06.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Saudi Aramco'nun Asyalı müşteriler için indirimli fiyat uygulaması"
-grafik: {"baslik":"Petrol fiyatlarında son durum","simge":"lira","birimEtiket":"Dolar","birim":5,"satirlar":[{"etiket":"Brent Petrol","metin":"91,60","deger":91.6},{"etiket":"WTI Petrol","metin":"83,10","deger":83.1}]}
+grafik: {"baslik":"Petrol Fiyatlarında Son Durum","simge":"lira","birimEtiket":"Dolar","birim":5,"satirlar":[{"etiket":"Brent Petrol","metin":"91,60","deger":91.6},{"etiket":"WTI Petrol","metin":"83,10","deger":83.1}]}
 why_matters: "Petrol fiyatlarındaki bu seyir, küresel arz-talep dengesindeki değişimi ve yatırımcıların ekonomik belirsizlikler karşısındaki temkinli duruşunu yansıtması açısından önem taşıyor."
 key_points:
   - "Brent ham petrol 91,60 dolar seviyesine geriledi."

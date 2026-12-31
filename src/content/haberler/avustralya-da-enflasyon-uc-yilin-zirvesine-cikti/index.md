@@ -1,5 +1,5 @@
 ---
-title: "Avustralya'da enflasyon üç yılın zirvesine çıktı"
+title: "Avustralya'da Enflasyon Üç Yılın Zirvesine Çıktı"
 description: "Avustralya'da yıllık enflasyon, Ekim ayında yüzde 4,9 seviyesine yükselerek son üç yılın en yüksek seviyesine ulaştı. Tüketici fiyatları aylık bazda yüzde 0,5 oranında artış gösterdi."
 date: 2026-11-25T08:15:28.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "8 Aralık 2026"
   olay: "Avustralya Merkez Bankası'nın faiz kararı açıklaması"
-tablo: {"baslik":"Avustralya enflasyon göstergeleri","sutunlar":["Gösterge","Ekim","Eylül"],"satirlar":[["Yıllık enflasyon","%4,9","%4,3"],["Kırpılmış ortalama","%3,8","%3,6"]]}
-grafik: {"baslik":"Bazı kalemlerde yıllık fiyat artışları","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Elektrik","metin":"25,2","deger":25.2},{"etiket":"Yakıt","metin":"6,3","deger":6.3},{"etiket":"Yıllık Enflasyon","metin":"4,9","deger":4.9}]}
+tablo: {"baslik":"Avustralya Enflasyon Göstergeleri","sutunlar":["Gösterge","Ekim","Eylül"],"satirlar":[["Yıllık enflasyon","%4,9","%4,3"],["Kırpılmış ortalama","%3,8","%3,6"]]}
+grafik: {"baslik":"Bazı Kalemlerde Yıllık Fiyat Artışları","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Elektrik","metin":"25,2","deger":25.2},{"etiket":"Yakıt","metin":"6,3","deger":6.3},{"etiket":"Yıllık Enflasyon","metin":"4,9","deger":4.9}]}
 why_matters: "Enflasyonun hedef aralığın üzerinde seyretmesi, merkez bankasının faiz politikası kararlarını ve ekonomik aktivite üzerindeki baskıyı doğrudan etkilemektedir."
 key_points:
   - "Yıllık enflasyon Ekim ayında yüzde 4,9 ile üç yılın zirvesine ulaştı."

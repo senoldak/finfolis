@@ -1,5 +1,5 @@
 ---
-title: "Scotchstone, PTSB için teklif hazırlığına başlıyor"
+title: "Scotchstone, PTSB İçin Teklif Hazırlığına Başlıyor"
 description: "PTSB'nin hissedarı Scotchstone, banka için olası bir teklif sürecinde yatırımcılarla görüşeceğini açıkladı. Yüksek Mahkeme'nin satış sürecine ilişkin kararı sonrası şirket, stratejik ortak arayışını hızlandırdı."
 date: 2026-12-14T13:09:57.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "14 Aralık 2026"
   olay: "Scotchstone'un yatırımcılarla görüşme planı ve PTSB'nin Yüksek Mahkeme kararına itiraz süreci."
-tablo: {"baslik":"PTSB için teklif ve piyasa değerleri","sutunlar":["Öğe","Değer"],"satirlar":[["Bawag teklifi","2,97 euro"],["Doras Capital teklif olasılığı","3,20 euro"],["Güncel hisse fiyatı","3,12 euro"],["Hükümet hisse payı","yüzde 57,5"]]}
+tablo: {"baslik":"PTSB İçin Teklif ve Piyasa Değerleri","sutunlar":["Öğe","Değer"],"satirlar":[["Bawag teklifi","2,97 euro"],["Doras Capital teklif olasılığı","3,20 euro"],["Güncel hisse fiyatı","3,12 euro"],["Hükümet hisse payı","yüzde 57,5"]]}
 why_matters: "Yüksek Mahkeme'nin satış kararının ardından banka hisseleri üzerindeki hareketlilik ve olası yeni teklifler piyasaların yönünü etkiliyor."
 key_points:
   - "Scotchstone, PTSB için potansiyel yatırımcılarla görüşeceğini açıkladı."

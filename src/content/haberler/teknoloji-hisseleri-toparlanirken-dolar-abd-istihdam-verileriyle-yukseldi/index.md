@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji hisseleri toparlanırken dolar ABD istihdam verileriyle yükseldi"
+title: "Teknoloji Hisseleri Toparlanırken Dolar ABD İstihdam Verileriyle Yükseldi"
 description: "Teknoloji ağırlıklı Nasdaq endeksi, bir önceki gün yaşanan düşüşün ardından kısmi bir toparlanma kaydetti. ABD'de açıklanan istihdam verilerinin ardından dolar diğer para birimleri karşısında değer kazandı."
 date: 2026-11-06T21:43:00.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "Aralık 2026"
   olay: "Fed'in faiz toplantısı"
-tablo: {"baslik":"Bazı piyasa ve şirketlerdeki günlük değişimler","sutunlar":["Varlık/Borsa","Değişim Oranı"],"satirlar":[["SK hynix","yüzde -10"],["Samsung","yüzde -6,4"],["Tokyo Borsası","yüzde -6"],["Seoul Borsası","yüzde -6"]]}
+tablo: {"baslik":"Bazı Piyasa ve Şirketlerdeki Günlük Değişimler","sutunlar":["Varlık/Borsa","Değişim Oranı"],"satirlar":[["SK hynix","yüzde -10"],["Samsung","yüzde -6,4"],["Tokyo Borsası","yüzde -6"],["Seoul Borsası","yüzde -6"]]}
 why_matters: "ABD'den gelen istihdam verileri Fed'in faiz politikasına dair beklentileri etkilerken, teknoloji sektöründeki yatırımlara yönelik endişeler küresel piyasalarda dalgalanmaya yol açıyor."
 key_points:
   - "ABD ekonomisi geçen ay 165.000 kişiye istihdam sağladı."

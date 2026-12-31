@@ -1,5 +1,5 @@
 ---
-title: "Unilever ve McCormick birleşmesinde Colman's satışı gündemde"
+title: "Unilever ve McCormick Birleşmesinde Colman's Satışı Gündemde"
 description: "İngiltere Rekabet ve Pazarlar Kurumu, Unilever'in Colman's markasını elden çıkarma planının McCormick ile planlanan 33,8 milyar sterlinlik birleşmeye yönelik rekabet endişelerini giderebileceğini açıkladı."
 date: 2026-11-25T09:25:51.000Z
 category: "ekonomi"

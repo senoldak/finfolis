@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği ve Hindistan serbest ticaret anlaşması için onay verdi"
+title: "Avrupa Birliği ve Hindistan Serbest Ticaret Anlaşması İçin Onay Verdi"
 description: "Avrupa Birliği üye ülkeleri, Hindistan ile varılan ticaret anlaşmasının imzalanmasını onayladı. Yaklaşık 2 milyar insanı kapsayacak bu mutabakat, tarafların bugüne kadar imzaladığı en büyük ticaret anlaşmasıdır."
 date: 2026-12-10T09:16:43.000Z
 category: "ekonomi"

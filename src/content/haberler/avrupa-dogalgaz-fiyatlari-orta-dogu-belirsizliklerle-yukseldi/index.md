@@ -1,5 +1,5 @@
 ---
-title: "Avrupa doğalgaz fiyatları Orta Doğu'daki belirsizliklerle yükseldi"
+title: "Avrupa Doğalgaz Fiyatları Orta Doğu'daki Belirsizliklerle Yükseldi"
 description: "Avrupa doğalgaz vadeli işlemleri, Orta Doğu'daki tedarik endişeleri ve diplomatik süreçlerin etkisiyle megavat-saat başına 69 euro seviyesine yakın işlem görüyor. Fiyatlar, bölgedeki jeopolitik gelişmelerin etkisiyle bir önceki seansta ağustos ayından bu yana en düşük seviyelerini görmüştü."
 date: 2026-12-23T04:07:42.000Z
 category: "piyasalar"

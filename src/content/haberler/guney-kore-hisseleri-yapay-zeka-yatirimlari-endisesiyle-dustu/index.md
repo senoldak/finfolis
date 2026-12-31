@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore hisseleri yapay zeka yatırımları endişesiyle düştü"
+title: "Güney Kore Hisseleri Yapay Zeka Yatırımları Endişesiyle Düştü"
 description: "Güney Kore borsası, yapay zeka yatırımlarının sürdürülebilirliğine yönelik endişelerin teknoloji hisselerinde satış yaratmasıyla geriledi. Kospi endeksi 34,04 puan düşüşle 5.634,01 seviyesine indi."
 date: 2026-10-19T06:19:13.000Z
 category: "piyasalar"

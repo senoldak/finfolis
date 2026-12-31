@@ -1,5 +1,5 @@
 ---
-title: "NYSE, tokenlaştırılmış hisseler için Avalanche ağını test ediyor"
+title: "NYSE, Tokenlaştırılmış Hisseler İçin Avalanche Ağını Test Ediyor"
 description: "New York Menkul Kıymetler Borsası (NYSE), tokenlaştırılmış hisselerin takası için Avalanche blokzinciri üzerinde yaklaşık bir yıldır testler yürütüyor. Henüz nihai bir seçim yapılmayan süreç, düzenleyici kurumların onayına bağlı."
 date: 2026-11-09T13:40:06.000Z
 category: "piyasalar"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "T+1"
   - etiket: "Tokenlaştırılan hisse değeri"
     deger: "295 milyon dolar"
-tablo: {"baslik":"Platform hedefleri ve mevcut durum","sutunlar":["Özellik","Mevcut Durum","Hedeflenen"],"satirlar":[["İşlem süresi","T+1","Anlık"],["Erişim","Belirli saatler","7/24"]]}
+tablo: {"baslik":"Platform Hedefleri ve Mevcut Durum","sutunlar":["Özellik","Mevcut Durum","Hedeflenen"],"satirlar":[["İşlem süresi","T+1","Anlık"],["Erişim","Belirli saatler","7/24"]]}
 why_matters: "Bu gelişme, geleneksel finans piyasalarının blokzinciri teknolojisini kullanarak işlem hızını artırma ve 7/24 erişim sağlama yönündeki stratejik adımlarını yansıtıyor."
 key_points:
   - "NYSE ve ICE, yaklaşık bir yıldır Avalanche ağını test ediyor."

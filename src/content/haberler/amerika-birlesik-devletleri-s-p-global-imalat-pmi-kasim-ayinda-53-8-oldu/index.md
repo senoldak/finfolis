@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri S&P Global imalat PMI kasım ayında 53,8 oldu"
+title: "Amerika Birleşik Devletleri S&P Global İmalat PMI Kasım Ayında 53,8 Oldu"
 description: "Kasım ayı nihai S&P Global imalat PMI verisi, öncü açıklamadaki 54,5 seviyesinden aşağı yönlü revize edildi. Bu sonuç, mart ayından bu yana görülen en zayıf okumaya işaret etti."
 date: 2026-12-01T14:47:09.000Z
 category: "ekonomi"

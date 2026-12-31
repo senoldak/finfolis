@@ -1,5 +1,5 @@
 ---
-title: "Amerikan tahvilleri küresel endişelerle yükseldi"
+title: "Amerikan Tahvilleri Küresel Endişelerle Yükseldi"
 description: "Küresel piyasalardaki belirsizlikler ve yapay zeka endişeleri, yatırımcıların güvenli liman olarak Amerikan devlet tahvillerine yönelmesine yol açtı. Gelişmelerin ardından tahvil getirilerinde önemli düşüşler görüldü."
 date: 2026-10-23T00:10:00.000Z
 category: "ekonomi"

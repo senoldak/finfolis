@@ -1,5 +1,5 @@
 ---
-title: "Hint bilişim hisseleri ABD'nin asgari ücret kararıyla geriledi"
+title: "Hint Bilişim Hisseleri ABD'nin Asgari Ücret Kararıyla Geriledi"
 description: "ABD Çalışma Bakanlığının yabancı çalışanlar için asgari ücret kıstaslarını yükseltmesi, Hint bilişim şirketlerinin hisselerinde düşüşe yol açtı. Nifty IT endeksi 11 Aralık 2026 tarihinde gün içinde yüzde 0,96 geriledi."
 date: 2026-12-11T06:44:37.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "9 Şubat 2027"
   olay: "Kuralın yeni başvurular için yürürlüğe girmesi"
-tablo: {"baslik":"Hint bilişim hisselerindeki değişimler","sutunlar":["Şirket","Oran"],"satirlar":[["Oracle Financial Services Software","yüzde -1,71"],["Infosys","yüzde -1,49"],["Mphasis","yüzde -1,48"],["HCLTech","yüzde -1,37"],["Tata Consultancy Services (TCS)","yüzde -0,63"],["Coforge","yüzde 0,60"]]}
+tablo: {"baslik":"Hint Bilişim Hisselerindeki Değişimler","sutunlar":["Şirket","Oran"],"satirlar":[["Oracle Financial Services Software","yüzde -1,71"],["Infosys","yüzde -1,49"],["Mphasis","yüzde -1,48"],["HCLTech","yüzde -1,37"],["Tata Consultancy Services (TCS)","yüzde -0,63"],["Coforge","yüzde 0,60"]]}
 why_matters: "ABD'nin yabancı çalışanlar için getirdiği yeni asgari ücret kıstasları, Hint bilişim sektörünün maliyet yapısını etkileyerek şirket hisselerinde dalgalanmalara yol açıyor."
 key_points:
   - "Nifty IT endeksi yüzde 0,96 oranında geriledi"

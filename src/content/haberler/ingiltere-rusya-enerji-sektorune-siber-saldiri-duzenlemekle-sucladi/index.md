@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Rusya'yı enerji sektörüne siber saldırı düzenlemekle suçladı"
+title: "İngiltere Rusya'yı Enerji Sektörüne Siber Saldırı Düzenlemekle Suçladı"
 description: "İngiltere Başbakanı Andy Burnham, Haziran ayında enerji sektörüne yönelik gerçekleştirilen siber saldırının arkasında Rusya'nın olduğunu açıkladı. Bu gelişmenin ardından İngiltere, FSB Centre 16'ya yaptırım uygulayacağını duyurdu."
 date: 2026-12-14T07:00:28.000Z
 category: "ekonomi"

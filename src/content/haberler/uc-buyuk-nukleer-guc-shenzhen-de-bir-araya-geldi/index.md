@@ -1,5 +1,5 @@
 ---
-title: "Üç büyük nükleer güç Shenzhen'de bir araya geldi"
+title: "Üç Büyük Nükleer Güç Shenzhen'de Bir Araya Geldi"
 description: "ABD, Çin ve Rusya liderleri, APEC zirvesi kapsamında düzenlenen üçlü görüşmede bir araya geldi. Zirve, nükleer risklerin azaltılması konusunda sembolik bir uzlaşı sağlasa da büyük sorunlarda somut bir ilerleme kaydedilmedi."
 date: 2026-11-20T15:00:00.000Z
 category: "piyasalar"

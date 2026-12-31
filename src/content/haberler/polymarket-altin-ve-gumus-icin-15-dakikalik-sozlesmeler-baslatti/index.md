@@ -1,5 +1,5 @@
 ---
-title: "Polymarket altın ve gümüş için 15 dakikalık sözleşmeler başlattı"
+title: "Polymarket Altın ve Gümüş İçin 15 Dakikalık Sözleşmeler Başlattı"
 description: "Polymarket, altın ve gümüş fiyatları için 15 dakikalık sözleşmeleri kullanıma sundu. Kripto varlıklardaki benzer kısa vadeli bahisler platformda 11 milyar dolar işlem hacmine ulaştı."
 date: 2026-10-29T20:07:53.000Z
 category: "ekonomi"

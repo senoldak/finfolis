@@ -1,5 +1,5 @@
 ---
-title: "Haftalık piyasa karnesi · 12–16 Ekim 2026"
+title: "Haftalık Piyasa Karnesi · 12–16 Ekim 2026"
 description: "Geçen hafta en çok FTSE 100 yükseldi (+%3,1), en çok Nikkei 225 geriledi (−%6,7)."
 date: 2026-10-16T21:06:23.859Z
 category: "piyasalar"

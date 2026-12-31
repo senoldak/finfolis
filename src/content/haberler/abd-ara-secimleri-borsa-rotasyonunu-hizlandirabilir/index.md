@@ -1,5 +1,5 @@
 ---
-title: "ABD ara seçimleri borsa rotasyonunu hızlandırabilir"
+title: "ABD Ara Seçimleri Borsa Rotasyonunu Hızlandırabilir"
 description: "ABD ara seçimlerinin piyasalardaki hisse senedi rotasyonunu hızlandırabileceği belirtiliyor. Sağlık sektörünün ise yapay zeka yatırımlarının bir sonraki aşamasında savunmacı bir seçenek olarak öne çıkabileceği ifade ediliyor."
 date: 2026-11-07T09:35:43.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "ABD Merkez Bankası Fed politika kararı"
-grafik: {"baslik":"Yapay zeka bağlantılı hisselerdeki düşüşler","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Veri merkezi","metin":"36","deger":36},{"etiket":"Bellek","metin":"42","deger":42},{"etiket":"Optik ağ","metin":"46","deger":46},{"etiket":"NeoCloud","metin":"57","deger":57}]}
+grafik: {"baslik":"Yapay Zeka Bağlantılı Hisselerdeki Düşüşler","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Veri merkezi","metin":"36","deger":36},{"etiket":"Bellek","metin":"42","deger":42},{"etiket":"Optik ağ","metin":"46","deger":46},{"etiket":"NeoCloud","metin":"57","deger":57}]}
 why_matters: "Piyasalardaki belirsizlik ortamında yatırımcıların savunmacı sektörlere yönelmesi ve yapay zeka odaklı hisselerdeki düzeltmenin yeni yatırım temalarını şekillendirmesi açısından önem taşıyor."
 key_points:
   - "Veri merkezi hisseleri yıl başındaki zirvesinden yüzde 36 geriledi."

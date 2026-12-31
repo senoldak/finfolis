@@ -1,5 +1,5 @@
 ---
-title: "Türkiye'nin LPG ithalatı ekim ayında arttı"
+title: "Türkiye'nin LPG İthalatı Ekim Ayında Arttı"
 description: "Enerji Piyasası Düzenleme Kurumu verilerine göre ekim ayında LPG ithalatı yüzde 27,81 yükseldi."
 date: 2026-12-14T06:40:36.000Z
 category: "ekonomi"

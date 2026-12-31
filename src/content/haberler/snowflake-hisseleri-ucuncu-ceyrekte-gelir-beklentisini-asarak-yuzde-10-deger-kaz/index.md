@@ -1,5 +1,5 @@
 ---
-title: "Snowflake hisseleri üçüncü çeyrekte gelir beklentisini aşarak yüzde 10 değer kazandı"
+title: "Snowflake Hisseleri Üçüncü Çeyrekte Gelir Beklentisini Aşarak Yüzde 10 Değer Kazandı"
 description: "Veri analitiği yazılımı üreticisi Snowflake, 31 Ekim 2026 tarihinde sona eren mali üçüncü çeyrekte gelirini yıllık bazda yüzde 43 artırdı. Şirket, hisse başına düzeltilmiş kârda ise beklentinin altında kaldı."
 date: 2026-12-02T21:37:38.000Z
 category: "piyasalar"

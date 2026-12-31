@@ -1,5 +1,5 @@
 ---
-title: "Basra Körfezi'nden ham petrol ihracatı 2026'da geriledi"
+title: "Basra Körfezi'nden Ham Petrol İhracatı 2026'da Geriledi"
 description: "Bölgedeki savaşın etkisiyle Basra Körfezi'nden yapılan ham petrol ihracatı, 2026'nın ilk 10 ayında yüzde 27,6 azaldı. Bu dönemde küresel ham petrol yüklemelerinde de yüzde 5,8 düşüş kaydedildi."
 date: 2026-11-20T22:00:59.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1.738,8 milyon ton"
   - etiket: "Küresel Pay"
     deger: "yüzde 30,6"
-tablo: {"baslik":"Basra Körfezi'ndeki başlıca ham petrol ihracat terminalleri (Ocak-Ekim 2026)","sutunlar":["Terminal","Miktar (milyon ton)"],"satirlar":[["Fujairah","137,8"],["Yanbu","104,0"],["Ras Tanura","59,2"],["Basrah","52,6"],["Sohar","49,8"]]}
+tablo: {"baslik":"Basra Körfezi'ndeki Başlıca Ham Petrol İhracat Terminalleri (Ocak-Ekim 2026)","sutunlar":["Terminal","Miktar (milyon ton)"],"satirlar":[["Fujairah","137,8"],["Yanbu","104,0"],["Ras Tanura","59,2"],["Basrah","52,6"],["Sohar","49,8"]]}
 why_matters: "Basra Körfezi'ndeki ihracat düşüşü ve rota değişiklikleri, küresel enerji tedarik zincirlerinin bölgesel çatışmalardan nasıl etkilendiğini ve lojistik önceliklerin nasıl değiştiğini göstermesi açısından önem taşıyor."
 key_points:
   - "Basra Körfezi'nden ham petrol ihracatı 2026'nın ilk 10 ayında yüzde 27,6 azaldı."

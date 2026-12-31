@@ -1,5 +1,5 @@
 ---
-title: "Çip hisselerinde düşüş yaşandı"
+title: "Çip Hisselerinde Düşüş Yaşandı"
 description: "Çin merkezli ChangXin Memory Technologies şirketinin kârındaki artış ve Intel ile Amazon'un beklentilerin gerisinde kalan finansal sonuçları çip hisselerinde düşüşe yol açtı. Kayıplara yüzde 30'luk düşüşle Intel liderlik etti."
 date: 2026-10-30T18:02:22.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "118,71 milyar yuan"
   - etiket: "Amazon harcama"
     deger: "77 milyar dolar"
-grafik: {"baslik":"Çip hisselerindeki değişim oranları","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Intel","metin":"30","deger":30},{"etiket":"AMD","metin":"12","deger":12},{"etiket":"Broadcom","metin":"5","deger":5},{"etiket":"Nvidia","metin":"4,86","deger":4.86}]}
+grafik: {"baslik":"Çip Hisselerindeki Değişim Oranları","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Intel","metin":"30","deger":30},{"etiket":"AMD","metin":"12","deger":12},{"etiket":"Broadcom","metin":"5","deger":5},{"etiket":"Nvidia","metin":"4,86","deger":4.86}]}
 why_matters: "Çip üreticilerinin finansal sonuçları ve yapay zeka harcamaları, küresel teknoloji hisselerindeki genel eğilimi ve piyasa güvenliğini doğrudan etkiliyor."
 key_points:
   - "Intel hisseleri yüzde 30 oranında düştü."

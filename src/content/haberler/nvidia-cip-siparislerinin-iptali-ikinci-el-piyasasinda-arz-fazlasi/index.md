@@ -1,5 +1,5 @@
 ---
-title: "Nvidia çip siparişlerinin iptali ikinci el piyasasında arz fazlası yarattı"
+title: "Nvidia Çip Siparişlerinin İptali İkinci el Piyasasında Arz Fazlası Yarattı"
 description: "ABD'nin ihracat kısıtlamaları nedeniyle iptal edilen Nvidia çip siparişleri, ikinci el piyasasında arz fazlasına yol açtı. Bu durum, yapay zekâ çiplerinin teminat olarak kullanıldığı borç piyasası için bir risk unsuru olarak değerlendiriliyor."
 date: 2026-12-23T14:38:20.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "25 milyar dolar"
   - etiket: "Şirketlerin çip stoku (üst sınır)"
     deger: "50 milyar dolar"
-tablo: {"baslik":"Çip piyasasına ilişkin finansal veriler","sutunlar":["Gösterge","Değer"],"satirlar":[["Yıllık ikinci el çip işlem hacmi","1 milyar dolar"],["Şirketlerin elindeki çip stoku (alt sınır)","25 milyar dolar"],["Şirketlerin elindeki çip stoku (üst sınır)","50 milyar dolar"]]}
+tablo: {"baslik":"Çip Piyasasına İlişkin Finansal Veriler","sutunlar":["Gösterge","Değer"],"satirlar":[["Yıllık ikinci el çip işlem hacmi","1 milyar dolar"],["Şirketlerin elindeki çip stoku (alt sınır)","25 milyar dolar"],["Şirketlerin elindeki çip stoku (üst sınır)","50 milyar dolar"]]}
 why_matters: "İkinci el yapay zekâ çip piyasasındaki arz fazlası, bu çiplerin teminat olarak gösterildiği milyarlarca dolarlık kurumsal borçların ve emeklilik fonlarının geleceğini etkileyebilecek bir unsur olarak görülüyor."
 key_points:
   - "ABD Sanayi ve Güvenlik Bürosu yeni ihracat kısıtlamalarını yürürlüğe koydu."

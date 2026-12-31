@@ -1,5 +1,5 @@
 ---
-title: "Nvidia çip satıcıları yeni alıcılar arıyor"
+title: "Nvidia Çip Satıcıları Yeni Alıcılar Arıyor"
 description: "Amerika Birleşik Devletleri'nin yapay zekâ çiplerine uzaktan erişimi kısıtlayan yeni kurallarının ardından çip satıcıları piyasaya yöneldi. B300 grafik işlemcileri için binlerce yeni alıcı arayışı başladı."
 date: 2026-11-25T17:28:24.000Z
 category: "piyasalar"

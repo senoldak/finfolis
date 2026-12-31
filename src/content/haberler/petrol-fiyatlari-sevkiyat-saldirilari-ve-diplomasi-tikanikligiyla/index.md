@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları, sevkiyat saldırıları ve diplomasi tıkanıklığıyla yükseldi"
+title: "Petrol Fiyatları, Sevkiyat Saldırıları ve Diplomasi Tıkanıklığıyla Yükseldi"
 description: "Orta Doğu'daki sevkiyat saldırıları ve ABD-İran diplomasisindeki tıkanıklık petrol fiyatlarını etkiledi. Küresel gösterge Brent, 29 Aralık 2026'da 91 doların üzerine çıktı."
 date: 2026-12-29T05:31:50.000Z
 category: "piyasalar"

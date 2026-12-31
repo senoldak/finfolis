@@ -1,5 +1,5 @@
 ---
-title: "Deutsche Bank riskli müşteri ilişkileri konusunda uyarıları göz ardı etmekle suçlanıyor"
+title: "Deutsche Bank Riskli Müşteri İlişkileri Konusunda Uyarıları Göz Ardı Etmekle Suçlanıyor"
 description: "Deutsche Bank'ın riskli müşterilerle olan ilişkilerine dair kurum içi uyarıları kârı korumak amacıyla göz ardı ettiği öne sürüldü. Bankanın hisseleri, sızdırılan belgelerin ardından 17 Kasım 2026'da yüzde 4 değer kaybetti."
 date: 2026-11-17T13:35:39.000Z
 category: "ekonomi"

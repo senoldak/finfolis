@@ -1,5 +1,5 @@
 ---
-title: "Brent petrolün 95 doları aşmasıyla Hindistan tahvillerinde değer kaybı"
+title: "Brent Petrolün 95 Doları Aşmasıyla Hindistan Tahvillerinde Değer Kaybı"
 description: "Brent petrol fiyatlarının 95 doların üzerine çıkması ve Hindistan Merkez Bankası'nın gıda enflasyonu uyarıları, ülke tahvillerinde değer kaybına yol açtı. Gösterge tahvilin getirisi 26 Kasım 2026 itibarıyla yüzde 7,2125 seviyesine ulaştı."
 date: 2026-11-26T05:46:13.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "4 Aralık 2026"
   olay: "Hindistan Merkez Bankası para politikası kararı"
-tablo: {"baslik":"Gecelik takas faiz oranları değişimi","sutunlar":["Vade","Faiz Oranı (yüzde)","Değişim (bps)"],"satirlar":[["2 Yıllık","6,45","+6"],["5 Yıllık","6,44","+6"]]}
-grafik: {"baslik":"Tahvil ve swap faizlerindeki değişim","simge":"banka","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"2 yıllık swap oranı","metin":"6,45","deger":6.45},{"etiket":"5 yıllık swap oranı","metin":"6,44","deger":6.44}]}
+tablo: {"baslik":"Gecelik Takas Faiz Oranları Değişimi","sutunlar":["Vade","Faiz Oranı (yüzde)","Değişim (bps)"],"satirlar":[["2 Yıllık","6,45","+6"],["5 Yıllık","6,44","+6"]]}
+grafik: {"baslik":"Tahvil ve Swap Faizlerindeki Değişim","simge":"banka","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"2 yıllık swap oranı","metin":"6,45","deger":6.45},{"etiket":"5 yıllık swap oranı","metin":"6,44","deger":6.44}]}
 why_matters: "Petrol fiyatlarındaki artış ve gıda enflasyonu, Hindistan ekonomisinde cari açık ve para politikası üzerinde baskı oluşturarak tahvil piyasasında dalgalanmalara neden oluyor."
 key_points:
   - "Gösterge 2036 vadeli tahvilin getirisi yüzde 7,2125 seviyesine yükseldi."

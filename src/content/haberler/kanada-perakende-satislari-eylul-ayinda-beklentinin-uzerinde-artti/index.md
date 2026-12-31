@@ -1,5 +1,5 @@
 ---
-title: "Kanada perakende satışları eylül ayında beklentinin üzerinde arttı"
+title: "Kanada Perakende Satışları Eylül Ayında Beklentinin Üzerinde Arttı"
 description: "Kanada'da perakende satışlar eylül ayında yüzde 0,8 arttı. Beklenti ise yüzde 0,7 seviyesindeydi."
 date: 2026-11-20T13:30:24.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "18 Aralık 2026"
   olay: "Ekim ayı perakende satış raporunun tamamının açıklanması"
-tablo: {"baslik":"Eylül ayı perakende satış değişimleri","sutunlar":["Sektör","Değişim (yüzde)"],"satirlar":[["Benzin istasyonları","+6,9"],["Genel mağazacılık","+1,5"],["Gıda ve içecek","-0,4"]]}
-grafik: {"baslik":"Eylül 2026 perakende satış değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.05,"satirlar":[{"etiket":"Genel Perakende Satışlar","metin":"0,8","deger":0.8},{"etiket":"Temel Perakende Satışlar","metin":"0,1","deger":0.1},{"etiket":"Satış Hacimleri","metin":"0,1","deger":0.1}]}
+tablo: {"baslik":"Eylül Ayı Perakende Satış Değişimleri","sutunlar":["Sektör","Değişim (yüzde)"],"satirlar":[["Benzin istasyonları","+6,9"],["Genel mağazacılık","+1,5"],["Gıda ve içecek","-0,4"]]}
+grafik: {"baslik":"Eylül 2026 Perakende Satış Değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.05,"satirlar":[{"etiket":"Genel Perakende Satışlar","metin":"0,8","deger":0.8},{"etiket":"Temel Perakende Satışlar","metin":"0,1","deger":0.1},{"etiket":"Satış Hacimleri","metin":"0,1","deger":0.1}]}
 why_matters: "Perakende satış verileri, tüketici talebinin gücünü ölçmek için izlenir ve Kanada Merkez Bankası'nın para politikası kararları üzerinde etkili olabilir."
 key_points:
   - "Eylül ayında perakende satışlar yüzde 0,8 artışla 75,3 milyar Kanada dolarına ulaştı."

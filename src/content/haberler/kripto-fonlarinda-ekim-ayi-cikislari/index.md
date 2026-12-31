@@ -1,5 +1,5 @@
 ---
-title: "Kripto fonlarında ekim ayı çıkışları"
+title: "Kripto Fonlarında Ekim Ayı Çıkışları"
 description: "Amerika Birleşik Devletleri'ndeki spot Bitcoin fonlarından 16 Ekim 2026 tarihinde 82,39 milyon dolar net çıkış yaşandı. Ethereum fonları da aynı gün 69,68 milyon dolar kaybetti."
 date: 2026-10-17T05:22:20.000Z
 category: "kripto"

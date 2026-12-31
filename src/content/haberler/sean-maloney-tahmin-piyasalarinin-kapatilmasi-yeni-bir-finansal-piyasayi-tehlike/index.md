@@ -1,5 +1,5 @@
 ---
-title: "Sean Maloney: tahmin piyasalarının kapatılması yeni bir finansal piyasayı tehlikeye atar"
+title: "Sean Maloney: Tahmin Piyasalarının Kapatılması Yeni Bir Finansal Piyasayı Tehlikeye Atar"
 description: "Tahmin piyasalarının kapatılması girişiminin yeni bir finansal piyasayı ve kamusal malı tehdit ettiği belirtildi."
 date: 2026-12-01T13:30:00.000Z
 category: "ekonomi"

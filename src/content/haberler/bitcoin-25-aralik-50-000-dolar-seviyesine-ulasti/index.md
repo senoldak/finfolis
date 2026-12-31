@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 25 Aralık'ta 50.000 dolar seviyesine ulaştı"
+title: "Bitcoin 25 Aralık'ta 50.000 Dolar Seviyesine Ulaştı"
 description: "Bitcoin, 25 Aralık 2026 tarihinde 50.200 dolar seviyesini görerek 10 Aralık'tan bu yana en yüksek değerine ulaştı. ABD spot Bitcoin borsa yatırım fonlarına Noel arifesinde 281,7 milyon dolarlık net giriş kaydedildi."
 date: 2026-12-25T09:42:25.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Haftalık grafikte teknik bir formasyon oluşma ihtimali"
-tablo: {"baslik":"Kripto piyasası verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Bitcoin fiyatı","50.200 dolar"],["ETF net girişi","281,7 milyon dolar"],["Kısa pozisyon tasfiyesi","260 milyon dolar"]]}
+tablo: {"baslik":"Kripto Piyasası Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Bitcoin fiyatı","50.200 dolar"],["ETF net girişi","281,7 milyon dolar"],["Kısa pozisyon tasfiyesi","260 milyon dolar"]]}
 why_matters: "Bitcoin'in 50.000 dolar seviyesini yeniden test etmesi, kurumsal yatırımcı ilgisi ve piyasadaki teknik göstergelerin gelecekteki yönü açısından takip ediliyor."
 key_points:
   - "Bitcoin 25 Aralık'ta 50.200 dolar seviyesine ulaştı."

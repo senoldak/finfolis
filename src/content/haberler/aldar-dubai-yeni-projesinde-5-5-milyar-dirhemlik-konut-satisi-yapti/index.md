@@ -1,5 +1,5 @@
 ---
-title: "Aldar, Dubai'deki yeni projesinde 5,5 milyar dirhemlik konut satışı yaptı"
+title: "Aldar, Dubai'deki Yeni Projesinde 5,5 Milyar Dirhemlik Konut Satışı Yaptı"
 description: "Abu Dabi merkezli gayrimenkul geliştiricisi Aldar, Dubai'de hayata geçirdiği 30 milyar dirhem değerindeki The Grounds projesinin lansmanında 1.575 konut sattı. Satışların 3,25 milyar dirhemlik kısmı tek bir günde gerçekleşti."
 date: 2026-12-22T07:37:24.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Eylül 2029"
   olay: "Dubai Metro Mavi Hattı'nın açılması ve projenin bağlantısının tamamlanması"
-tablo: {"baslik":"The Grounds projesi alıcı profili","sutunlar":["Kategori","Oran"],"satirlar":[["Gurbetçi ve yurt dışı alıcılar","yüzde 85"],["İlk kez Aldar'dan alanlar","yüzde 87"],["45 yaş altı alıcılar","yüzde 49"]]}
+tablo: {"baslik":"The Grounds Projesi Alıcı Profili","sutunlar":["Kategori","Oran"],"satirlar":[["Gurbetçi ve yurt dışı alıcılar","yüzde 85"],["İlk kez Aldar'dan alanlar","yüzde 87"],["45 yaş altı alıcılar","yüzde 49"]]}
 why_matters: "Bu gelişme, Dubai gayrimenkul piyasasındaki yüksek talebi ve büyük ölçekli altyapı projelerinin yatırımcı ilgisi üzerindeki etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Lansmanda 5,5 milyar dirhem değerinde 1.575 konut satıldı."

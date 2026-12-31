@@ -1,5 +1,5 @@
 ---
-title: "Kanada, otomotiv sektörü için Çinli üreticilerle iş birliğini değerlendirebilir"
+title: "Kanada, Otomotiv Sektörü İçin Çinli Üreticilerle İş Birliğini Değerlendirebilir"
 description: "Kanada Başbakanı Mark Carney, ABD ile yürütülen ticaret görüşmelerinin otomotiv sektörünü korumada yetersiz kalması durumunda Çinli üreticilere yönelebileceklerini açıkladı. Carney, önceliğin ABD ile anlaşma olduğunu ancak alternatiflerin değerlendirilebileceğini belirtti."
 date: 2026-11-16T04:40:06.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "49.000"
   - etiket: "Tarih"
     deger: "16 Kasım 2026"
-tablo: {"baslik":"Çin menşeli elektrikli araçlara uygulanan gümrük vergisi","sutunlar":["Dönem","Vergi Oranı"],"satirlar":[["Ocak 2026 öncesi","yüzde 100"],["Ocak 2026 sonrası","yüzde 6,1"]]}
+tablo: {"baslik":"Çin Menşeli Elektrikli Araçlara Uygulanan Gümrük Vergisi","sutunlar":["Dönem","Vergi Oranı"],"satirlar":[["Ocak 2026 öncesi","yüzde 100"],["Ocak 2026 sonrası","yüzde 6,1"]]}
 why_matters: "ABD ve Kanada arasındaki otomotiv sektörü entegrasyonunun durumu, küresel tedarik zincirlerini ve istihdamı etkileyen bir gelişme olarak değerlendiriliyor."
 key_points:
   - "Kanada, ABD ile ticaret görüşmeleri sonuçsuz kalırsa Çinli üreticilerle iş birliğini değerlendirecek."

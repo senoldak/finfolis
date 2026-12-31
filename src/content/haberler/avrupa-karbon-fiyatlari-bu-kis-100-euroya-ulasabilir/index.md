@@ -1,5 +1,5 @@
 ---
-title: "Avrupa karbon fiyatları bu kış 100 euroya ulaşabilir"
+title: "Avrupa Karbon Fiyatları Bu Kış 100 Euroya Ulaşabilir"
 description: "BofA Global Research raporuna göre, Avrupa'da karbon fiyatları bu kış ton başına 100 euroya kadar çıkabilir. İran savaşı nedeniyle artan doğal gaz maliyetleri, elektrik üreticilerini kömür kullanımına yönlendiriyor."
 date: 2026-10-23T07:34:13.000Z
 category: "piyasalar"

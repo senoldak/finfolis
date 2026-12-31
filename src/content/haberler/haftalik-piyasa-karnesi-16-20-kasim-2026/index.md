@@ -1,5 +1,5 @@
 ---
-title: "Haftalık piyasa karnesi · 16–20 Kasım 2026"
+title: "Haftalık Piyasa Karnesi · 16–20 Kasım 2026"
 description: "Geçen hafta en çok Dolar endeksi yükseldi (+%0,5), en çok Nasdaq geriledi (−%10,0)."
 date: 2026-11-21T03:41:04.129Z
 category: "piyasalar"

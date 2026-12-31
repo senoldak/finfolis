@@ -1,5 +1,5 @@
 ---
-title: "Norveç'in doğalgaz üretimi eylül ayında geriledi"
+title: "Norveç'in Doğalgaz Üretimi Eylül Ayında Geriledi"
 description: "Norveç'in doğalgaz üretimi eylül ayında ağustos ayına göre yüzde 12,6 azaldı. Düşüş, Avrupa'nın kış sezonuna hazırlandığı döneme denk geldi."
 date: 2026-10-20T18:31:00.000Z
 category: "piyasalar"

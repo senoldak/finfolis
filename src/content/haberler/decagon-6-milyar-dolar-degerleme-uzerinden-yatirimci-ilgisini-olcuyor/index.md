@@ -1,5 +1,5 @@
 ---
-title: "Decagon 6 milyar dolar değerleme üzerinden yatırımcı ilgisini ölçüyor"
+title: "Decagon 6 Milyar Dolar Değerleme Üzerinden Yatırımcı İlgisini Ölçüyor"
 description: "Yapay zekâ tabanlı müşteri hizmetleri girişimi Decagon, hem yatırımcılar hem de potansiyel alıcılarla görüşmeler yürütüyor. Şirket, bu değerleme hedefiyle hem yeni bir finansman turunu hem de satış seçeneğini değerlendiriyor."
 date: 2026-11-30T17:13:42.000Z
 category: "borsa"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "30 Kasım 2026"
   olay: "Şirketin potansiyel alıcılar ve yatırımcılarla görüşmeleri devam ediyor."
-tablo: {"baslik":"Decagon değerleme geçmişi","sutunlar":["Dönem","Değerleme (Milyar Dolar)"],"satirlar":[["Haziran 2025 (Seri C)","1,5"],["Ocak 2026 (Seri D)","4,5"],["Güncel Hedef","6,0"]]}
-grafik: {"baslik":"Decagon değerleme gelişimi (milyar dolar)","simge":"lira","birimEtiket":"Milyar Dolar","birim":0.5,"satirlar":[{"etiket":"Haziran 2025","metin":"1,5","deger":1.5},{"etiket":"Ocak 2026","metin":"4,5","deger":4.5},{"etiket":"Hedeflenen","metin":"6","deger":6}]}
+tablo: {"baslik":"Decagon Değerleme Geçmişi","sutunlar":["Dönem","Değerleme (Milyar Dolar)"],"satirlar":[["Haziran 2025 (Seri C)","1,5"],["Ocak 2026 (Seri D)","4,5"],["Güncel Hedef","6,0"]]}
+grafik: {"baslik":"Decagon Değerleme Gelişimi (Milyar Dolar)","simge":"lira","birimEtiket":"Milyar Dolar","birim":0.5,"satirlar":[{"etiket":"Haziran 2025","metin":"1,5","deger":1.5},{"etiket":"Ocak 2026","metin":"4,5","deger":4.5},{"etiket":"Hedeflenen","metin":"6","deger":6}]}
 why_matters: "Decagon'un 6 milyar dolarlık değerleme arayışı, yapay zekâ sektöründeki girişimlerin piyasa değerlerinin kısa sürede nasıl değişebileceğini ve şirketlerin büyüme stratejilerinde satış ile yeni yatırım seçeneklerini nasıl eş zamanlı değerlendirebildiğini gösteriyor."
 key_points:
   - "Decagon, 6 milyar dolar değerleme üzerinden hem satış hem de yeni yatırım seçeneklerini değerlendiriyor."
@@ -31,14 +31,14 @@ coverAlt: "Küresel · Decagon 6 milyar dolar değerleme üzerinden yatırımcı
 coverSitede: false
 ---
 
-### Değerleme arayışı ve strateji
+### Değerleme Arayışı ve Strateji
 
 San Francisco merkezli yapay zekâ girişimi Decagon, 6 milyar dolar değerleme üzerinden yatırımcı ilgisini ölçüyor. Şirket, Ekim 2026 itibarıyla potansiyel alıcıların ilgisini değerlendirmek üzere bir banka ile çalışmaya başladı. Kurucuları Jesse Zhang ve Ashwin Sreenivas tarafından yönetilen girişim, müşterilerine sohbet, e-posta ve sesli kanallar üzerinden hizmet veren yapay zekâ temsilcileri sunuyor. Şirketin bu değerleme seviyesini hem yatırımcılar hem de potansiyel alıcılar için gündeme getirmesi, kurucuların piyasanın fiyatlamasını bekleyerek satış veya yeni bir finansman turu arasında tercih yapacağını gösteriyor.
 
-### Büyüme ve müşteri portföyü
+### Büyüme ve Müşteri Portföyü
 
 Decagon'un müşteri portföyünde Avis Budget Group, Chime ve Deutsche Telekom gibi büyük markalar yer alıyor. Kullanım verilerine göre Decagon, 2025 yılı sonuna kadar yaklaşık 80 milyon müşteri etkileşimi gerçekleştirdi. Şirketin Aralık 2025 itibarıyla yaklaşık 30 milyon dolar gelir bildirdiği ve yıllık düzenli gelirinin 2026 yılı ortası itibarıyla 100 milyon doları aşmasının beklendiği belirtiliyor. Üç yıl önce kurulan girişim, bugüne kadar çeşitli yatırım turlarında toplamda yaklaşık 481 milyon dolar fon sağladı.
 
-### Geçmiş değerleme turları
+### Geçmiş Değerleme Turları
 
 Decagon'un hedeflediği 6 milyar dolarlık değerleme, şirketin geçmişteki değerleme artışlarını da ortaya koyuyor. Girişim, Ocak 2026'da Coatue Management ve Index Ventures liderliğinde tamamlanan D serisi yatırım turunda 4,5 milyar dolarlık değerlemeye ulaştı. Bu rakam, şirketin Haziran 2025'te gerçekleşen C serisi yatırım turundaki 1,5 milyar dolarlık değerlemesinin üzerindeydi. Mevcut 6 milyar dolarlık hedef, gerçekleşmesi durumunda şirketin son değerlemesine göre 1,5 milyar dolarlık bir artış anlamına geliyor.

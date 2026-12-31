@@ -1,5 +1,5 @@
 ---
-title: "Elon Musk Tesla ve SpaceX birleşmesini değerlendiriyor"
+title: "Elon Musk Tesla ve SpaceX Birleşmesini Değerlendiriyor"
 description: "Elon Musk Tesla ve SpaceX şirketlerini birleştirmeyi değerlendirdiğini belirtti ancak kararın kendisinde olmadığını ifade etti. Birleşme olasılığı piyasalarda konuşulurken hisseler ön piyasa işlemlerinde değer kazandı."
 date: 2026-10-21T11:39:00.000Z
 category: "piyasalar"

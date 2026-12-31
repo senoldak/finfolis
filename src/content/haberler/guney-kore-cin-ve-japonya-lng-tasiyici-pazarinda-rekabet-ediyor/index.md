@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore, Çin ve Japonya LNG taşıyıcı pazarında rekabet ediyor"
+title: "Güney Kore, Çin ve Japonya LNG Taşıyıcı Pazarında Rekabet Ediyor"
 description: "Küresel gemi inşa sipariş pazarındaki daralmaya rağmen sıvılaştırılmış doğalgaz taşıyıcı talebinin 2027 yılında artması bekleniyor. Clarkson Research verilerine göre toplam gemi siparişlerinin yüzde 20 düşüşle 2.790 adede gerileyeceği öngörülüyor."
 date: 2026-12-29T22:00:47.000Z
 category: "piyasalar"

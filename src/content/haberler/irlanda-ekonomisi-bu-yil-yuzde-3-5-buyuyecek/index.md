@@ -1,5 +1,5 @@
 ---
-title: "İrlanda ekonomisi bu yıl yüzde 3,5 büyüyecek"
+title: "İrlanda Ekonomisi Bu Yıl Yüzde 3,5 Büyüyecek"
 description: "İşveren örgütü IBEC, yerel ekonominin bu yıl yüzde 3,5 ve 2027 yılında yüzde 4 büyüyeceğini öngördü. Örgüt, istihdam edilen kişi sayısının gelecek yıl 2,9 milyona ulaşmasının beklendiğini açıkladı."
 date: 2026-11-16T00:01:00.000Z
 category: "ekonomi"

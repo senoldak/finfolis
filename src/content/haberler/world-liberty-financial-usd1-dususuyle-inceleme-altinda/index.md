@@ -1,5 +1,5 @@
 ---
-title: "World Liberty Financial USD1 düşüşüyle inceleme altında"
+title: "World Liberty Financial USD1 Düşüşüyle İnceleme Altında"
 description: "World Liberty Financial projesinin USD1 adlı sabit coini, Binance üzerinde 0,94 dolara kadar gerileyerek sabitleme sorununa yol açtı. Yaşanan bu düşüş ve büyük para çekme işlemleri, projeyi ve saklama hizmeti veren BitGo'yu inceleme altına soktu."
 date: 2026-11-29T01:38:44.000Z
 category: "kripto"

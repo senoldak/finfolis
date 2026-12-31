@@ -1,5 +1,5 @@
 ---
-title: "İran ve Suudi Arabistan tesislerine yönelik saldırılarla bölgede gelişmeler yaşanıyor"
+title: "İran ve Suudi Arabistan Tesislerine Yönelik Saldırılarla Bölgede Gelişmeler Yaşanıyor"
 description: "İran, Amerikan savaş gemilerini hedef almak için an saydığını belirtirken Suudi Arabistan'daki Saudi Aramco tesisleri hedef alındı."
 date: 2026-10-14T12:20:05.000Z
 category: "piyasalar"

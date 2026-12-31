@@ -1,5 +1,5 @@
 ---
-title: "Warren Buffett'a göre ev sahibi olmak"
+title: "Warren Buffett'a Göre Ev Sahibi Olmak"
 description: "Warren Buffett, kendi evini satın almasını en iyi yatırımları arasında sayarken bunun nedeninin para kazandırması olmadığını belirtti. Evini 1958 yılında satın alan Buffett, 2010 yılındaki mektubunda görüşlerini paylaştı."
 date: 2026-12-04T20:11:40.000Z
 category: "piyasalar"

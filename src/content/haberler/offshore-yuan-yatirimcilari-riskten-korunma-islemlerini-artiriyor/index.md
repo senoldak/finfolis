@@ -1,5 +1,5 @@
 ---
-title: "Offshore yuan yatırımcıları riskten korunma işlemlerini artırıyor"
+title: "Offshore Yuan Yatırımcıları Riskten Korunma İşlemlerini Artırıyor"
 description: "Yurt dışındaki yatırımcılar, ABD'de faiz artışı beklentileri ve Çin'in para birimindeki yükselişi yavaşlatma çabaları nedeniyle yuanın değer kaybına karşı önlem alıyor. Kasım ayında yuanın değer kaybından kazanç sağlayan opsiyon işlemleri, değer kazanımına odaklananları 13,3 milyar dolar farkla geride bıraktı."
 date: 2026-12-06T23:41:22.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Dolar endeksi 2022'den bu yana en iyi yıllık performansına ilerliyor"
+title: "Dolar Endeksi 2022'den Bu Yana En İyi Yıllık Performansına İlerliyor"
 description: "ABD doları, Fed'in faiz artırımı beklentileriyle yılı yüzde 7,9 yükselişle kapatmaya hazırlanıyor. Çin yuanı ise ABD ile ticaret ateşkesinin uzatılmasının ardından değer kazandı."
 date: 2026-12-24T18:56:49.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 0,42"
   - etiket: "Bitcoin artış"
     deger: "yüzde 4,21"
-tablo: {"baslik":"Para birimlerinin dolar karşısındaki yıllık değişimi","sutunlar":["Para Birimi","Yıllık Değişim (Yüzde)"],"satirlar":[["Euro","-8,8"],["Norveç Kronu","+1,8"],["Çin Yuanı","+0,42"]]}
+tablo: {"baslik":"Para Birimlerinin Dolar Karşısındaki Yıllık Değişimi","sutunlar":["Para Birimi","Yıllık Değişim (Yüzde)"],"satirlar":[["Euro","-8,8"],["Norveç Kronu","+1,8"],["Çin Yuanı","+0,42"]]}
 why_matters: "Doların küresel piyasalardaki seyri, Fed'in faiz politikaları ve ticaret anlaşmaları gibi makroekonomik faktörlerin yatırımcı kararları üzerindeki etkisini yansıtıyor."
 key_points:
   - "Dolar endeksi yılı yüzde 7,9 artışla kapatmaya hazırlanıyor."

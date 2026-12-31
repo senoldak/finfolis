@@ -1,5 +1,5 @@
 ---
-title: "Tayvan Adil Ticaret Komisyonu Grab'in Foodpanda anlaşmasını durdurdu"
+title: "Tayvan Adil Ticaret Komisyonu Grab'in Foodpanda Anlaşmasını Durdurdu"
 description: "Tayvan Adil Ticaret Komisyonu, Uber'in ortaklık bağları gerekçesiyle Grab'in 600 milyon dolarlık Foodpanda satın alma anlaşmasını engelledi. Kararla birlikte Grab'in Güneydoğu Asya dışına açılma girişimi askıya alındı."
 date: 2026-10-22T09:56:10.000Z
 category: "ekonomi"

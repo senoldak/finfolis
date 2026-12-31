@@ -1,5 +1,5 @@
 ---
-title: "NHS ve Palantir arasındaki veri platformu sözleşmesinin maliyeti arttı"
+title: "NHS ve Palantir Arasındaki Veri Platformu Sözleşmesinin Maliyeti Arttı"
 description: "Ulusal Denetim Ofisi raporuna göre, NHS İngiltere'nin Palantir ile yaptığı veri platformu sözleşmesinin maliyeti, başlangıçtaki tahminlerin yaklaşık üç buçuk katına çıktı. Sözleşme 2029 yılına kadar uzatıldı."
 date: 2026-12-11T12:14:37.000Z
 category: "ekonomi"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "Ocak ayı"
   olay: "Yeniden ihale süreci başlayacak."
-tablo: {"baslik":"Sözleşme maliyet tahminleri","sutunlar":["Dönem","Tahmini Harcama"],"satirlar":[["Başlangıç tahmini","163 milyon sterlin"],["Güncel tahmin","570 milyon sterlin"]]}
-grafik: {"baslik":"Sözleşme maliyeti tahminleri","simge":"lira","birimEtiket":"milyon sterlin","birim":50,"satirlar":[{"etiket":"Başlangıç Tahmini","metin":"163","deger":163},{"etiket":"Güncel Tahmin","metin":"570","deger":570}]}
+tablo: {"baslik":"Sözleşme Maliyet Tahminleri","sutunlar":["Dönem","Tahmini Harcama"],"satirlar":[["Başlangıç tahmini","163 milyon sterlin"],["Güncel tahmin","570 milyon sterlin"]]}
+grafik: {"baslik":"Sözleşme Maliyeti Tahminleri","simge":"lira","birimEtiket":"milyon sterlin","birim":50,"satirlar":[{"etiket":"Başlangıç Tahmini","metin":"163","deger":163},{"etiket":"Güncel Tahmin","metin":"570","deger":570}]}
 why_matters: "NHS'in dijitalleşme sürecindeki teknoloji harcamalarının şeffaflığı ve kamu kaynaklarının yönetimi açısından bir gelişmedir."
 key_points:
   - "Sözleşme maliyeti 163 milyon sterlinden 570 milyon sterline yükseldi."

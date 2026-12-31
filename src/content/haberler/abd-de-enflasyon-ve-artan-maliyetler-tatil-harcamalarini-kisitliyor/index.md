@@ -1,5 +1,5 @@
 ---
-title: "ABD'de enflasyon ve artan maliyetler tatil harcamalarını kısıtlıyor"
+title: "ABD'de Enflasyon ve Artan Maliyetler Tatil Harcamalarını Kısıtlıyor"
 description: "ABD'de gıda, enerji ve hediye fiyatlarındaki artış nedeniyle tüketiciler tatil sezonu planlarını küçültüyor. Amerikan Çiftlik Bürosu Federasyonu verilerine göre 10 kişilik bir Şükran Günü yemeğinin maliyeti 2026 yılında yüzde 6 artarak 58,63 dolara yükseldi."
 date: 2026-11-25T13:36:06.000Z
 category: "ekonomi"

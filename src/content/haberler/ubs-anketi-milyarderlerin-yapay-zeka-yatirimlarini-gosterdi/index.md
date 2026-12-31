@@ -1,5 +1,5 @@
 ---
-title: "UBS anketi milyarderlerin yapay zekâ yatırımlarını gösterdi"
+title: "UBS Anketi Milyarderlerin Yapay Zekâ Yatırımlarını Gösterdi"
 description: "UBS tarafından yayınlanan yıllık milyarderler anketi, dünyanın en zengin yatırımcılarının yapay zekâ sektörüne temkinli yaklaştığını ortaya koydu. Zengin yatırımcılar riskleri dengelemek için varlıklarını gelişmiş piyasa hisseleri, altyapı ve altına yönlendiriyor."
 date: 2026-12-28T13:39:51.000Z
 category: "piyasalar"

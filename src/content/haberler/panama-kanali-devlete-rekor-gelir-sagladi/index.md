@@ -1,5 +1,5 @@
 ---
-title: "Panama Kanalı devlete rekor gelir sağladı"
+title: "Panama Kanalı Devlete Rekor Gelir Sağladı"
 description: "Panama Kanalı hükümete 3,73 milyar dolar aktardı. Bu tutar eylülde sona eren mali yılda elde edildi."
 date: 2026-12-18T06:19:57.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Hindistan devlet tahvilleri petrol fiyatları ve arz baskısıyla değer kaybetti"
+title: "Hindistan Devlet Tahvilleri Petrol Fiyatları ve Arz Baskısıyla Değer Kaybetti"
 description: "Hindistan devlet tahvilleri, artan petrol fiyatları ve piyasadaki arz beklentisiyle üst üste üçüncü gününde de değer kaybetti. Gösterge tahvilin getirisi 18 Aralık 2026 itibarıyla yüzde 7,2488 seviyesine yükseldi."
 date: 2026-12-18T06:12:28.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3,06 trilyon rupi"
   - etiket: "Borç satışı"
     deger: "330 milyar rupi"
-grafik: {"baslik":"Bazı ekonomik göstergeler","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Kasım enflasyonu","metin":"6,17","deger":6.17},{"etiket":"Brent petrol artışı","metin":"4,04","deger":4.04}]}
+grafik: {"baslik":"Bazı Ekonomik Göstergeler","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Kasım enflasyonu","metin":"6,17","deger":6.17},{"etiket":"Brent petrol artışı","metin":"4,04","deger":4.04}]}
 why_matters: "Artan petrol fiyatları ve likidite sıkışıklığı, Hindistan'ın ithalat maliyetlerini ve enflasyon risklerini etkileyerek tahvil piyasasında hareketliliğe neden olmaktadır."
 key_points:
   - "2036 vadeli gösterge tahvilin getirisi yüzde 7,2488 seviyesine yükseldi."

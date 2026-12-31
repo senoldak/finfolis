@@ -1,5 +1,5 @@
 ---
-title: "Target son beş yılın en yüksek satış büyümesini kaydetti"
+title: "Target Son Beş Yılın En Yüksek Satış Büyümesini Kaydetti"
 description: "Target, üçüncü çeyrekte satış beklentilerini aşarak yıllık büyüme hedeflerini yukarı yönlü revize etti. Şirket, uyguladığı dönüşüm stratejisiyle net satışlarını yüzde 7,1 oranında artırdı."
 date: 2026-11-18T11:30:28.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3,8 milyar dolar"
   - etiket: "Hisse başına kazanç"
     deger: "2,65 dolar"
-tablo: {"baslik":"Üçüncü çeyrek finansal sonuçları","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["Gelir (milyar dolar)","27,07","26,56"],["Karşılaştırılabilir satış (yüzde)","5,6","3,8"]]}
+tablo: {"baslik":"Üçüncü Çeyrek Finansal Sonuçları","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["Gelir (milyar dolar)","27,07","26,56"],["Karşılaştırılabilir satış (yüzde)","5,6","3,8"]]}
 why_matters: "Şirketin açıkladığı veriler, uygulanan dönüşüm stratejisinin ve fiyat indirimlerinin tüketici davranışları üzerindeki etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Net satışlar yüzde 7,1 oranında arttı."

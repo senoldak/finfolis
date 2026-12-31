@@ -1,5 +1,5 @@
 ---
-title: "Nasdaq 100 endeksinde son beş günde en yüksek hareketlilik yaşandı"
+title: "Nasdaq 100 Endeksinde Son Beş Günde En Yüksek Hareketlilik Yaşandı"
 description: "Nasdaq 100 endeksi, Nisan 2025'ten bu yana en yüksek beş günlük ortalama seans içi hareket aralığına ulaştı. Endeksi takip eden fonun bu dönemdeki ortalama seans içi değişim oranı yüzde 4,1 olarak kaydedildi."
 date: 2026-11-26T22:53:55.000Z
 category: "borsa"

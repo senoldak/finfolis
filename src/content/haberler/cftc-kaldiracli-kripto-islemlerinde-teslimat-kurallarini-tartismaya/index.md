@@ -1,5 +1,5 @@
 ---
-title: "CFTC kaldıraçlı kripto işlemlerinde teslimat kurallarını tartışmaya açtı"
+title: "CFTC Kaldıraçlı Kripto İşlemlerinde Teslimat Kurallarını Tartışmaya Açtı"
 description: "ABD Emtia Vadeli İşlemler Ticaret Komisyonu (CFTC), kredili Bitcoin alımlarında varlığın ne zaman fiilen teslim edilmiş sayılacağına dair görüş topluyor. Kurum, 14 Aralık 2026 tarihine kadar, borç veren tarafın hakları sürerken alıcının varlık üzerinde nasıl kontrol sağlayabileceğini inceliyor."
 date: 2026-12-10T13:30:55.000Z
 category: "kripto"

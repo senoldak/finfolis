@@ -1,5 +1,5 @@
 ---
-title: "Büyük teknoloji şirketlerinin enerji emisyonları yapay zekâ talebiyle arttı"
+title: "Büyük Teknoloji Şirketlerinin Enerji Emisyonları Yapay Zekâ Talebiyle Arttı"
 description: "Dünyanın en büyük teknoloji şirketlerinin enerji kullanımından kaynaklanan emisyonları, 2025 yılında bir önceki yıla göre beşte bir yükseldi. Bu artış, şirketlerin elektrik ihtiyacını karşılayan tesislerin doğal gaz kullanımını artırması ve kömür santrallerinin kapatılmasını ertelemesiyle ilişkilendiriliyor."
 date: 2026-12-22T15:30:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 11"
   - etiket: "Küresel Emisyon Azalış Tahmini"
     deger: "yüzde 1,4"
-tablo: {"baslik":"Büyük teknoloji şirketlerinde emisyon verileri","sutunlar":["Şirket","Emisyon Durumu"],"satirlar":[["Google","Yüzde 37 artış"],["Amazon","21,8 milyon ton"]]}
+tablo: {"baslik":"Büyük Teknoloji Şirketlerinde Emisyon Verileri","sutunlar":["Şirket","Emisyon Durumu"],"satirlar":[["Google","Yüzde 37 artış"],["Amazon","21,8 milyon ton"]]}
 why_matters: "Yapay zekâ altyapısına yönelik artan enerji talebi, teknoloji şirketlerinin karbon ayak izi hedeflerini etkileyerek enerji üretim yöntemleri üzerinde yeni tartışmalar yaratıyor."
 key_points:
   - "Teknoloji şirketlerinin enerji kaynaklı emisyonları 2025'te beşte bir oranında arttı."

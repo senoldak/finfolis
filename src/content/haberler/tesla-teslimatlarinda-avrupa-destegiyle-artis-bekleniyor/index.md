@@ -1,5 +1,5 @@
 ---
-title: "Tesla teslimatlarında Avrupa desteğiyle artış bekleniyor"
+title: "Tesla Teslimatlarında Avrupa Desteğiyle Artış Bekleniyor"
 description: "Wall Street analistleri, Tesla'nın dördüncü çeyrek teslimatlarının yüzde 14,6 artacağını ve şirketin üç yıl aradan sonra teslimatlarda ilk kez yıllık artış kaydedeceğini öngörüyor."
 date: 2026-12-30T11:32:17.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "5 Ocak 2027"
   olay: "Çoğu otomobil üreticisinin yıl sonu satış rakamlarını açıklaması bekleniyor."
-tablo: {"baslik":"Tesla teslimat verileri ve beklentileri","sutunlar":["Dönem","Teslimat Adedi","Değişim"],"satirlar":[["2026 4. Çeyrek (Beklenen)","479.000","yüzde 14,6"],["2026 Toplam (Beklenen)","1.800.000","yüzde 9,8"],["2023 Toplam (Rekor)","1.810.000","-"]]}
+tablo: {"baslik":"Tesla Teslimat Verileri ve Beklentileri","sutunlar":["Dönem","Teslimat Adedi","Değişim"],"satirlar":[["2026 4. Çeyrek (Beklenen)","479.000","yüzde 14,6"],["2026 Toplam (Beklenen)","1.800.000","yüzde 9,8"],["2023 Toplam (Rekor)","1.810.000","-"]]}
 why_matters: "Tesla'nın ana gelir kaynağı olan otomobil satışlarındaki toparlanma, şirketin robotaksi ve otonom sürüş gibi yeni teknolojilere yaptığı yatırımları finanse etme kapasitesi açısından önem taşıyor."
 key_points:
   - "Dördüncü çeyrek teslimat beklentisi: 479.000 adet"

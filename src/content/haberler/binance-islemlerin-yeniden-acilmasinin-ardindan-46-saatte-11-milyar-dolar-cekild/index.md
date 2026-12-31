@@ -1,5 +1,5 @@
 ---
-title: "Binance işlemlerin yeniden açılmasının ardından 46 saatte 11 milyar dolar çekildiğini bildirdi"
+title: "Binance İşlemlerin Yeniden Açılmasının Ardından 46 Saatte 11 Milyar Dolar Çekildiğini Bildirdi"
 description: "Kripto para borsası Binance, güvenlik ihlalinin ardından hizmetlerin yeniden açılmasından sonraki 46 saatlik sürede yaklaşık 11 milyar dolar tutarında çekim işlemi gerçekleştirdi. Yaklaşık 6 milyar dolarlık yatırımlar bu çekimlerin yarısından fazlasını karşıladı."
 date: 2026-11-04T11:10:32.000Z
 category: "kripto"

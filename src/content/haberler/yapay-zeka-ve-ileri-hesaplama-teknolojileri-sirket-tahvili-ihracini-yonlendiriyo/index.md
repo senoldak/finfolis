@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ ve ileri hesaplama teknolojileri şirket tahvili ihracını yönlendiriyor"
+title: "Yapay Zekâ ve İleri Hesaplama Teknolojileri Şirket Tahvili İhracını Yönlendiriyor"
 description: "St. Louis Fed raporuna göre, yapay zekâ ve ileri hesaplama teknolojilerine yönelik yatırımlar, ABD'deki finans dışı şirketlerin yatırım yapılabilir seviyedeki tahvil ihraçlarının yüzde 31'ini oluşturuyor. Büyük teknoloji şirketleri, veri merkezi ve altyapı harcamalarını finanse etmek için borçlanmaya daha fazla başvuruyor."
 date: 2026-11-13T21:06:07.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Büyük teknoloji şirketlerinin tahvil ihracının 440 milyar dolar seviyesinde gerçekleşmesi öngörülüyor."
-tablo: {"baslik":"Yapay zeka bağlantılı tahvil ihracı projeksiyonları","sutunlar":["Yıl","Tahvil İhracı (milyar dolar)"],"satirlar":[["2026","500"],["2027","440"]]}
+tablo: {"baslik":"Yapay Zeka Bağlantılı Tahvil İhracı Projeksiyonları","sutunlar":["Yıl","Tahvil İhracı (milyar dolar)"],"satirlar":[["2026","500"],["2027","440"]]}
 why_matters: "Şirketlerin öz kaynak yerine borçlanmaya yönelmesi, riskin hissedarlardan tahvil sahiplerine kaymasına neden oluyor. Bu durum, kredi piyasasının tek bir sektörün harcama planlarına karşı daha hassas hale gelmesine yol açıyor."
 key_points:
   - "Yatırım yapılabilir tahvil ihracının yüzde 31'i yapay zekâ altyapısına bağlı."
@@ -30,15 +30,15 @@ coverAlt: "AI Tahvil Payı %31"
 coverSitede: false
 ---
 
-### Borçlanma tercihleri değişiyor
+### Borçlanma Tercihleri Değişiyor
 
 St. Louis Fed tarafından 10 Kasım 2026 tarihinde yayımlanan rapora göre, yapay zekâ ve ileri hesaplama teknolojilerine yönelik yatırımlar, şirketlerin borçlanma tercihlerini belirgin şekilde değiştiriyor. ABD'de finans dışı sektörlerde faaliyet gösteren şirketlerin gerçekleştirdiği yatırım yapılabilir seviyedeki tahvil ihraçlarının yüzde 31'i, yapay zekâ altyapısını kurmaya yönelik projelerle bağlantılı durumda. Bu durum, şirketlerin kendi nakit kaynaklarını kullanmak yerine borçlanma piyasalarına daha fazla yöneldiğini gösteriyor.
 
-### Nakit yerine borçlanma
+### Nakit Yerine Borçlanma
 
 Microsoft ve Amazon gibi büyük bulut ve teknoloji operatörleri, veri merkezleri, yarı iletken çipler ve enerji altyapısı için yoğun harcama yapıyor. St. Louis Fed verileri, bu şirketlerin nakit varlıklarının toplam varlıklarına oranının 2018 yılında yüzde 35 seviyesindeyken, 2026 itibarıyla yüzde 16'ya gerilediğini ortaya koyuyor. Aynı dönemde, bu şirketlerin yatırım-varlık oranının ise neredeyse iki katına çıktığı gözlemleniyor. Goldman Sachs'ın 2025 sonundaki analizinde de benzer bir eğilim tespit edilmiş ve yapay zekâ bağlantılı borçlanmanın, net yatırım yapılabilir şirket tahvili ihracının yaklaşık yüzde 30'unu oluşturduğu belirtilmişti.
 
-### Tarihi seviyelerde tahvil arzı
+### Tarihi Seviyelerde Tahvil Arzı
 
 Bu borçlanma eğilimi, yatırım yapılabilir tahvil arzını 2025 ve 2026 yıllarında tarihi seviyelere taşıdı. Goldman Sachs verilerine göre, ABD'de yatırım yapılabilir tahvil ihracı 2025 yılında 1,7 trilyon doların üzerine çıktı. Kurumun tahminlerine göre, 2026 yılında yapay zekâ ile ilgili borçlanma ihracının yaklaşık 500 milyar dolar olması bekleniyor. 2027 yılı için ise bu rakamın 440 milyar dolar civarında olacağı öngörülüyor.
 

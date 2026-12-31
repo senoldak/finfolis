@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası Noel öncesi faiz artırımına hazırlanıyor"
+title: "İngiltere Merkez Bankası Noel Öncesi Faiz Artırımına Hazırlanıyor"
 description: "Banka, enflasyonu kontrol altına almak amacıyla borçlanma maliyetlerini yükseltmeyi değerlendiriyor. Enflasyon ise resmi hedef olan yüzde 2 oranının neredeyse iki katı seviyesinde seyrediyor."
 date: 2026-12-13T07:00:49.000Z
 category: "piyasalar"

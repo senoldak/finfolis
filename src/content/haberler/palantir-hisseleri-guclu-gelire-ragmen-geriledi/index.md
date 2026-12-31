@@ -1,5 +1,5 @@
 ---
-title: "Palantir hisseleri güçlü gelire rağmen geriledi"
+title: "Palantir Hisseleri Güçlü Gelire Rağmen Geriledi"
 description: "Palantir, beklentileri aşan üçüncü çeyrek geliri ve yapay zeka talebiyle güçlü dördüncü çeyrek tahmini açıklamasına rağmen hisselerinde düşüş yaşadı. Şirketin dördüncü çeyrek gelirinin 2,649 milyar dolar ile 2,653 milyar dolar arasında olması bekleniyor."
 date: 2026-11-03T00:59:00.000Z
 category: "piyasalar"

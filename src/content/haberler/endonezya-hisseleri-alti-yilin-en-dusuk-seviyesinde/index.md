@@ -1,5 +1,5 @@
 ---
-title: "Endonezya hisseleri altı yılın en düşük seviyesinde"
+title: "Endonezya Hisseleri Altı Yılın En Düşük Seviyesinde"
 description: "Endonezya borsası, MSCI'ın küresel endekslerden çıkarılma uyarısının ardından altı yılın en düşük seviyesine geriledi. Cuma günü yaşanan yüzde 11,6'lık düşüşün ardından pazartesi günü erken saatlerde hisseler yüzde 5'ten fazla değer kaybetti."
 date: 2026-10-19T03:46:00.000Z
 category: "ekonomi"

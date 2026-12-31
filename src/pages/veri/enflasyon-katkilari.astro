@@ -38,15 +38,15 @@ function cubuklar(degerler: number[]) {
 const yillik = cubuklar(son.yillikKatki);
 const aylik = cubuklar(son.aylikKatki);
 const bolumler = [
-  { baslik: 'Yıllık enflasyona katkı', cubuk: yillik, toplam: son.yillikToplam, manset: son.manset.yillik, mansetAd: 'manşet yıllık enflasyon' },
-  { baslik: 'Aylık enflasyona katkı', cubuk: aylik, toplam: son.aylikToplam, manset: son.manset.aylik, mansetAd: 'manşet aylık değişim' },
+  { baslik: 'Yıllık Enflasyona Katkı', cubuk: yillik, toplam: son.yillikToplam, manset: son.manset.yillik, mansetAd: 'manşet yıllık enflasyon' },
+  { baslik: 'Aylık Enflasyona Katkı', cubuk: aylik, toplam: son.aylikToplam, manset: son.manset.aylik, mansetAd: 'manşet aylık değişim' },
 ];
 
 const tablo = [...satirlar].reverse();
 const enBuyuk = yillik.liste[0];
 const enSapma = Math.max(...satirlar.map((s) => Math.abs(s.yillikFark)));
 const kucukHarf = (s: string) => s.charAt(0).toLocaleLowerCase('tr-TR') + s.slice(1);
-const baslik = 'Enflasyonun kaynakları';
+const baslik = 'Enflasyonun Kaynakları';
 const description = `${ayAdi(son)} yıllık TÜFE ${yuzde(son.manset.yillik)}: en büyük katkı ${kucukHarf(enBuyuk.ad)} grubundan, ${puan(enBuyuk.deger)} puan. 13 ana harcama grubunun yıllık ve aylık enflasyona katkısı, son 24 ay, ağırlıklar.`;
 const yol = [
   { ad: 'Anasayfa', href: '/' },
@@ -77,7 +77,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Enflasyonun kaynakları: ${ayAdi(son)} TÜFE’ye hangi grup ne kadar katkı yaptı`} description={description}>
+<Base title={`Enflasyonun Kaynakları: ${ayAdi(son)} TÜFE’ye Hangi Grup Ne Kadar Katkı Yaptı`} description={description}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -137,7 +137,7 @@ const jsonLd = sayfaSemasi({
     </div>
 
     <section class="bolum">
-      <h2 class="bolum-baslik">Gruplar: ağırlık ve değişim</h2>
+      <h2 class="bolum-baslik">Gruplar: Ağırlık ve Değişim</h2>
       <div class="tablo-kaydir">
         <table class="cizelge veri-tablo veri-tablo-genis">
           <thead>
@@ -179,8 +179,8 @@ const jsonLd = sayfaSemasi({
 
     {
       [
-        { baslik: 'Son 24 ayda yıllık enflasyona katkı', alan: 'yillikKatki', toplam: 'yillikToplam', manset: 'yillik', ad: 'yıllık' },
-        { baslik: 'Son 24 ayda aylık enflasyona katkı', alan: 'aylikKatki', toplam: 'aylikToplam', manset: 'aylik', ad: 'aylık' },
+        { baslik: 'Son 24 Ayda Yıllık Enflasyona Katkı', alan: 'yillikKatki', toplam: 'yillikToplam', manset: 'yillik', ad: 'yıllık' },
+        { baslik: 'Son 24 Ayda Aylık Enflasyona Katkı', alan: 'aylikKatki', toplam: 'aylikToplam', manset: 'aylik', ad: 'aylık' },
       ].map((t) => (
         <section class="bolum">
           <h2 class="bolum-baslik">{t.baslik}</h2>
@@ -220,7 +220,7 @@ const jsonLd = sayfaSemasi({
     }
 
     <section class="bolum prose veri-aciklama">
-      <h2 class="bolum-baslik">Nasıl hesaplanıyor?</h2>
+      <h2 class="bolum-baslik">Nasıl Hesaplanıyor?</h2>
       <p>
         Katkı, bir grubun fiyat artışının toplam enflasyondaki payıdır. Ağırlığı büyük bir grupta orta düzeyde bir artış, ağırlığı
         küçük bir gruptaki yüksek artıştan daha fazla katkı yapabilir. Bu yüzden grubun kendi değişimi ile katkısı ayrı okunmalıdır.

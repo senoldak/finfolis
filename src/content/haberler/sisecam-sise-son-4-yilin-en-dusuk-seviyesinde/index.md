@@ -1,5 +1,5 @@
 ---
-title: "Şişecam (SISE) son 4 yılın en düşük seviyesinde"
+title: "Şişecam (SISE) Son 4 Yılın En Düşük Seviyesinde"
 description: "Şişecam (SISE), 30 Ekim 2026 kapanışında 32,04 TL ile son 4 yılın en düşük seviyesinde."
 date: 2026-10-29T21:00:00.000Z
 category: "borsa"

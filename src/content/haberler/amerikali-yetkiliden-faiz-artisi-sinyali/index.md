@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı yetkiliden faiz artışı sinyali"
+title: "Amerikalı Yetkiliden Faiz Artışı Sinyali"
 description: "New York Merkez Bankası Başkanı John Williams, enflasyonun yüksek kaldığını belirterek yeni faiz artışlarının olasılık dahilinde olduğunu söyledi. Enflasyonun 2026 sonunda yüzde 3,5 olacağı öngörülüyor."
 date: 2026-11-23T23:14:00.000Z
 category: "ekonomi"

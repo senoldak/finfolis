@@ -1,5 +1,5 @@
 ---
-title: "Hint tahvilleri yeni borç satışına hazırlanıyor"
+title: "Hint Tahvilleri Yeni Borç Satışına Hazırlanıyor"
 description: "Hint devlet tahvilleri, Cuma günkü ihale öncesi satış baskısıyla karşı karşıya kalmaya hazırlanıyor. Gösterge tahvil getirisinin yüzde 7,38 ile yüzde 7,42 arasında işlem görmesi bekleniyor."
 date: 2026-10-17T03:54:45.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de tüketici güveni kasım ayında son üç yılın en düşük seviyesine geriledi"
+title: "İngiltere'de Tüketici Güveni Kasım Ayında Son Üç Yılın En Düşük Seviyesine Geriledi"
 description: "YouGov ve Cebr tarafından hazırlanan endeks kasım ayında 101,9 puana düşerek son üç yıldan uzun sürenin en düşük seviyesine indi. Araştırmada ev sahiplerinin konut fiyatı beklentileri de geriledi."
 date: 2026-12-03T14:25:49.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "106,9"
   - etiket: "Gösterge Faiz Oranı"
     deger: "%4"
-tablo: {"baslik":"Konut fiyatı algı ve beklenti endeksleri","sutunlar":["Gösterge","Önceki Dönem","Kasım"],"satirlar":[["Gelecek 12 Ay Beklentisi","127,3","121,7"],["Son 30 Gün Algısı","108,9","106,9"]]}
+tablo: {"baslik":"Konut Fiyatı Algı ve Beklenti Endeksleri","sutunlar":["Gösterge","Önceki Dönem","Kasım"],"satirlar":[["Gelecek 12 Ay Beklentisi","127,3","121,7"],["Son 30 Gün Algısı","108,9","106,9"]]}
 why_matters: "Tüketici güveni ve konut fiyat beklentilerindeki düşüş, ev sahiplerinin taşınma ve mülk kaynaklı harcama kararlarını ertelemesine yol açarak genel ekonomideki harcamaları olumsuz etkileyebilir."
 key_points:
   - "Kasım ayında genel tüketici güveni endeksi 101,9 puana düşerek Eylül 2023'ten bu yana en düşük seviyeyi gördü."

@@ -1,5 +1,5 @@
 ---
-title: "Deutsche Bank yapay zekâ balonunun doları zayıflatabileceği uyarısında bulundu"
+title: "Deutsche Bank Yapay Zekâ Balonunun Doları Zayıflatabileceği Uyarısında Bulundu"
 description: "Deutsche Bank stratejistleri, yapay zekâ sektörüne olan güvenin azalması durumunda ABD dolarının dot-com krizindekinden daha hızlı değer kaybedebileceğini öngörüyor. Banka, bu durumun temel nedenleri arasında daha düşük faiz avantajını ve sermaye akışlarının değişkenliğini gösteriyor."
 date: 2026-12-11T04:15:43.000Z
 category: "piyasalar"
@@ -20,13 +20,13 @@ coverAlt: "Dot-com sonrası direnç süresi 18 ay"
 coverSitede: false
 ---
 
-### Tarihsel kıyaslama ve değişen dinamikler
+### Tarihsel Kıyaslama ve Değişen Dinamikler
 
 Deutsche Bank stratejistleri Lachlan Dynan ve George Saravelos, 11 Aralık 2026 tarihli notlarında, yapay zekâ sektöründeki iyimserliğin azalması durumunda ABD dolarının dot-com krizindekinden daha hızlı değer kaybedebileceği uyarısında bulundu. Banka, yatırımcıların yapay zekâ sektörünün kazanç görünümüne olan güvenlerini kaybetmelerinin, para biriminin kaderinde daha hızlı bir tersine dönüşü tetikleyebileceğini belirtti. Stratejistler, doların ABD hisse senedi piyasalarındaki olası bir düşüşe karşı 2000'lerin ortalarına kıyasla çok daha savunmasız olduğunu vurguluyor.
 
 Dot-com balonunun patladığı dönemde dolar, teknoloji sektörüne yönelik piyasa duyarlılığı bozulduktan sonra bile yaklaşık 18 ay boyunca dirençli kalmayı başarmıştı. O dönemde dolar, hisse senetleriyle birlikte yükseliş eğilimini korumuştu. Ancak banka, bu kez hisse senedi piyasalarındaki düşüş ile doların zayıflaması arasındaki sürenin çok daha kısa olabileceğini öngörüyor. Bu beklentinin temelinde, sermaye kaynaklarının daha değişken olması, emtia fiyatlarıyla kurulan yeni ilişki ve geçmişe kıyasla daha az istisnai getiri desteği gibi faktörler yatıyor.
 
-### Faiz avantajı ve sermaye akışları
+### Faiz Avantajı ve Sermaye Akışları
 
 Deutsche Bank'a göre, doların faiz avantajı dot-com dönemine kıyasla artık daha az koruma sağlıyor. O dönemde piyasalar daha düşük faiz oranlarını fiyatlamaya başlasa dahi, dolar büyük para birimleri karşısında en yüksek getiriyi sunan para birimi olmaya devam ederek hisse senetlerindeki düşüşü dengelemişti. Fed'in sıkılaşmacı duruşu doları desteklese de getiri avantajı daha sınırlı ve enflasyon oranları daha yüksek seviyede seyrediyor.
 

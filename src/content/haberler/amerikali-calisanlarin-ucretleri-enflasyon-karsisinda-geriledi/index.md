@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı çalışanların ücretleri enflasyon karşısında geriledi"
+title: "Amerikalı Çalışanların Ücretleri Enflasyon Karşısında Geriledi"
 description: "Amerikalı çalışanlar daha fazla üretim yaparken, üçüncü çeyrekte medyan haftalık kazançlar enflasyonun gerisinde kaldı. Çalışanlar, hükümetin 1947 yılındaki kayıtlarından bu yana işletmelerin ürettiği değerden en küçük payı aldı."
 date: 2026-12-26T23:00:08.000Z
 category: "ekonomi"

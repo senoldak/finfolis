@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin geliştiricileri kuantum sonrası imzaları öncelik haline getirdi"
+title: "Bitcoin Geliştiricileri Kuantum Sonrası İmzaları Öncelik Haline Getirdi"
 description: "Dokuz önde gelen Bitcoin geliştiricisi, kuantum sonrası imza teknolojisini ağ için en önemli öncelik olarak belirledi. Geliştiriciler, bu teknolojiye yönelik ilk teklif taslaklarını Ocak 2027 sonuna kadar hazırlamayı hedefliyor."
 date: 2026-12-04T02:39:51.000Z
 category: "kripto"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Kuantum sonrası imza teknolojisine yönelik teklif taslaklarının hazırlanması."
-tablo: {"baslik":"Kritik gelişmeler takvimi","sutunlar":["Tarih","Olay"],"satirlar":[["2 Aralık 2026","ABD kurumlarının kriptografi uyarısı"],["3 Aralık 2026","Geliştiricilerin ortak açıklaması"],["Ocak 2027","Teklif taslaklarının hedeflenen tarihi"]]}
+tablo: {"baslik":"Kritik Gelişmeler Takvimi","sutunlar":["Tarih","Olay"],"satirlar":[["2 Aralık 2026","ABD kurumlarının kriptografi uyarısı"],["3 Aralık 2026","Geliştiricilerin ortak açıklaması"],["Ocak 2027","Teklif taslaklarının hedeflenen tarihi"]]}
 why_matters: "Bitcoin'in mevcut kriptografik güvenliğinin, yapay zekâ destekli yeni keşifler karşısında güncellenmesi ihtiyacı, ağın uzun vadeli güvenliği açısından kritik bir gelişme olarak değerlendiriliyor."
 key_points:
   - "Dokuz geliştirici kuantum sonrası imzaları en üst öncelik olarak belirledi."

@@ -6,7 +6,7 @@ cover: ./cover.png
 coverAlt: "Yeniden değerleme oranı nedir: ortalama üretici fiyatı artışı"
 coverSitede: false
 uretim: yazi-isleri
-title: "Yeniden değerleme oranı nedir: ortalama üretici fiyatı artışı"
+title: "Yeniden Değerleme Oranı Nedir: Ortalama Üretici Fiyatı Artışı"
 description: "2026 yılı için ilan edilen %27,83, Yİ-ÜFE'nin on iki aylık ortalamasındaki artışa eşit. Ekim 2026'da yıllık tüketici enflasyonu ise %29,77 idi."
 category: kisisel-finans
 why_matters: "Motorlu taşıtlar vergisinin, maktu harçların ve bazı idari para cezalarının yıl başındaki artışında bu oran esas alınıyor. Cumhurbaşkanı kararıyla farklı bir oran uygulanabildiği için ilan edilen oran ile ödenen tutardaki artış aynı olmayabiliyor."
@@ -19,7 +19,7 @@ key_points:
 
 Lira olarak belirlenmiş vergi, harç ve ceza tutarlarının yeni yıla taşınmasında kullanılan yeniden değerleme oranı, yurt içi üretici fiyatlarının on iki aylık ortalamasının bir yılda ne kadar arttığını gösterir ve 2026 yılı için %27,83 olarak ilan edildi. Ekim 2026'da yıllık tüketici enflasyonu ise %29,77 idi. İki rakam ayrışıyor, çünkü dayandıkları endeks de hesap yöntemi de farklı.
 
-## Oran, ekimde biten on iki ayın ortalamasından çıkıyor
+## Oran, Ekimde Biten On İki Ayın Ortalamasından Çıkıyor
 
 Hesabın tarifi, 24 Kasım 2026'da Resmî Gazete'de yayımlanan Vergi Usul Kanunu Genel Tebliği'nde yer alıyor. Tebliğ bu oranı, ekim ayı itibarıyla bir önceki yılın aynı dönemine göre “Türkiye İstatistik Kurumunun Yurt İçi Üretici Fiyat Endeksinde meydana gelen ortalama fiyat artış oranı” olarak tanımlıyor. Oranı Resmî Gazete'de Hazine ve Maliye Bakanlığı ilan eder.
 
@@ -32,7 +32,7 @@ Türkiye İstatistik Kurumu (TÜİK) bu rakamı ekim bülteninde ayrı bir satı
 
 Hesap ekimde kapandığı için kasım verisi oranı değiştirmiyor: Kasım 2026'da on iki aylık ortalama artış %27,89'a çıktı, ama ilan edilen oran %27,83'te kaldı.
 
-## Oran neden 2026'da yıllık tüketici enflasyonunun altında?
+## Oran Neden 2026'da Yıllık Tüketici Enflasyonunun Altında?
 
 İki endeks farklı fiyatlara bakıyor. Türkiye Cumhuriyet Merkez Bankasının (TCMB) tanımıyla Yİ-ÜFE, “Türkiye’de üretilen ürünlerin vergiler hariç satış fiyatlarını kapsar”. Tüketici Fiyat Endeksi'nde (TÜFE) ise örnek bir hane halkının satın aldığı mal ve hizmetlerin fiyatları dikkate alınıyor. TCMB'ye göre iki göstergenin seyri, bu kapsam farkı nedeniyle bazen ayrışabiliyor.
 
@@ -47,7 +47,7 @@ Hesap ekimde kapandığı için kasım verisi oranı değiştirmiyor: Kasım 202
 
 Tabloda ortalama hesabı iki endekste de yıllık değişimden yüksek çıkıyor. Demek ki 2026'da oranı yıllık TÜFE'nin altında bırakan, üretici endeksinin kullanılması; bu sonucun kaynağı ortalama hesabı değil. Tablodaki satırlar iki endeksin geneline ait; [çekirdek enflasyonun B ve C endeksleri](/haber/cekirdek-enflasyon-nedir-b-ve-c-endeksleri/) burada yer almıyor.
 
-## Fiyat artışı hızla değiştiğinde oran yıllık rakamdan uzaklaşıyor
+## Fiyat Artışı Hızla Değiştiğinde Oran Yıllık Rakamdan Uzaklaşıyor
 
 Ekim 2018'de yıllık Yİ-ÜFE %45,01'e ulaşmışken o yılın yeniden değerleme oranı %23,73'tü. Bir yıl sonra tablo tersine döndü: yıllık artış %1,70'e indi, oran %22,58 oldu. Yıllık rakam sert biçimde oynarken on iki ayın ortalamasına dayanan oran neredeyse yerinde kaldı.
 
@@ -71,7 +71,7 @@ Ekim 2018'de yıllık Yİ-ÜFE %45,01'e ulaşmışken o yılın yeniden değerle
 
 *Yüzde. Oran o yıl için ilan edilir, izleyen yılın başında uygulanır. Kaynak: Gelir İdaresi Başkanlığı, TCMB EVDS.*
 
-## Yuvarlama kuralı 2027 yılı tutarlarındaki artışı %27,83'ün altına çekebiliyor
+## Yuvarlama Kuralı 2027 Yılı Tutarlarındaki Artışı %27,83'ün Altına Çekebiliyor
 
 Türk Ticaret Kanunu'ndaki idari para cezalarından biri oranı olduğu gibi yansıtıyor: 2026 yılında 22.194 TL olan tutar 2027 yılı için 28.370 TL olarak ilan edildi. Satıcılardan ve ürünü piyasaya sürenlerden alınan geri kazanım katılım payında ise hesaplanan tutarın %5'ini aşmayan kesirler dikkate alınmıyor ve artış kalemden kaleme değişiyor.
 
@@ -85,7 +85,7 @@ Türk Ticaret Kanunu'ndaki idari para cezalarından biri oranı olduğu gibi yan
 
 Motorlu taşıtlar vergisi ile harçların 2027 yılı tutarları ve [gecikme zammı ile tecil faizi oranları](/haber/gecikme-zammi-orani-tecil-faizi/) bu tablonun dışında.
 
-## 2026 yılı başında vergi ve harçlara ilan edilenden düşük bir oran uygulandı
+## 2026 Yılı Başında Vergi ve Harçlara İlan Edilenden Düşük Bir Oran Uygulandı
 
 Motorlu taşıtlar vergisinde kural, tutarların her takvim yılı başında yeniden değerleme oranında artırılmasıdır. Kanun, Cumhurbaşkanı kararıyla farklı bir oran belirlenmesine de alan tanıyor: yeni oran, yeniden değerleme oranının %50 fazlasını aşamıyor ve %20'sinden az olamıyor.
 
@@ -96,7 +96,7 @@ Motorlu taşıtlar vergisinde kural, tutarların her takvim yılı başında yen
 
 Geri kazanım payında da benzer bir yetki var. Tebliğde aktarılan hükme göre Cumhurbaşkanı, belirlenen tutarları “iki katına kadar artırmaya veya yarısına kadar indirmeye yetkilidir”.
 
-## Bu ne demek?
+## Bu Ne Demek?
 
 Yeniden değerleme oranı üretici fiyatlarının on iki aylık ortalamasını izler, bir hanenin alışveriş sepetindeki artışı ölçmez. Bu yüzden pasaport harcındaki ya da taşıt vergisindeki artış, aynı günlerde duyulan yıllık enflasyonla örtüşmeyebilir.
 

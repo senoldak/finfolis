@@ -1,5 +1,5 @@
 ---
-title: "ABD spot Bitcoin borsa yatırım fonlarında yatırımcıların durumu"
+title: "ABD Spot Bitcoin Borsa Yatırım Fonlarında Yatırımcıların Durumu"
 description: "ABD'de işlem gören spot Bitcoin borsa yatırım fonu (ETF) yatırımcılarının ortalama maliyetleri ile güncel fiyat arasındaki fark yüzde 41'e ulaştı. Bianco Research verilerine göre, bu durum fonlardan yaşanan çıkışların hızlandığı bir dönemde gerçekleşti."
 date: 2026-12-05T00:43:28.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "28,22 milyar dolar"
   - etiket: "Kasım ayı net çıkış"
     deger: "6,2 milyar dolar"
-tablo: {"baslik":"Fon çıkışları karşılaştırması","sutunlar":["Dönem","Miktar"],"satirlar":[["Kasım 2026","6,2 milyar dolar"],["3 Aralık 2026","715,6 milyon dolar"]]}
+tablo: {"baslik":"Fon Çıkışları Karşılaştırması","sutunlar":["Dönem","Miktar"],"satirlar":[["Kasım 2026","6,2 milyar dolar"],["3 Aralık 2026","715,6 milyon dolar"]]}
 why_matters: "Bu veriler, kurumsal yatırımcıların piyasa nötr stratejilerinden çıkışının ve bireysel yatırımcıların yüksek maliyetli alımlarının piyasa üzerindeki etkisini anlamak açısından önem taşıyor."
 key_points:
   - "Spot Bitcoin ETF yatırımcılarının ortalama maliyet bazı 84.049 dolar seviyesinde."

@@ -1,5 +1,5 @@
 ---
-title: "İngiliz vergi dairesinin tahsil edemediği borçlar 27 milyar sterline ulaştı"
+title: "İngiliz Vergi Dairesinin Tahsil Edemediği Borçlar 27 Milyar Sterline Ulaştı"
 description: "Birleşik Krallık Gelir ve Gümrük İdaresinin (HMRC) kurumlar vergisi, KDV ve gelir vergisi kalemlerindeki vadesi geçmiş alacakları bu sonbahar itibarıyla 27,3 milyar sterline ulaştı."
 date: 2026-12-25T08:00:47.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 8"
   - etiket: "Yapılandırılan Borç"
     deger: "4 milyar £"
-tablo: {"baslik":"Birleşik Krallık vergi borcu gelişimi","sutunlar":["Dönem","Toplam Borç Tutarı"],"satirlar":[["Temmuz-Eylül 2020","51,3 milyar £"],["Eylül 2026","27,3 milyar £"]]}
+tablo: {"baslik":"Birleşik Krallık Vergi Borcu Gelişimi","sutunlar":["Dönem","Toplam Borç Tutarı"],"satirlar":[["Temmuz-Eylül 2020","51,3 milyar £"],["Eylül 2026","27,3 milyar £"]]}
 why_matters: "Vergi borçlarındaki artış ve tahsilat sürelerinin uzaması, işletmelerin nakit akışında yaşadığı zorlukları ve genel ekonomik durgunluğun derinliğini göstermesi açısından kritik bir göstergedir."
 key_points:
   - "Vadesi geçmiş toplam vergi borcu 27,3 milyar sterlin oldu."

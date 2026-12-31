@@ -1,5 +1,5 @@
 ---
-title: "Nvidia, Microsoft ve Alphabet hisseleri 2026 yılında değer kaybetti"
+title: "Nvidia, Microsoft ve Alphabet Hisseleri 2026 Yılında Değer Kaybetti"
 description: "Yapay zekâ altyapı harcamalarının getirileri aşmasıyla teknoloji hisseleri baskı altında kaldı. S&P 500 Endeksi 6 Ekim tarihinde gördüğü zirvenin ardından piyasa değerinden 4,5 trilyon dolardan fazla kaybetti."
 date: 2026-12-20T03:22:35.000Z
 category: "piyasalar"

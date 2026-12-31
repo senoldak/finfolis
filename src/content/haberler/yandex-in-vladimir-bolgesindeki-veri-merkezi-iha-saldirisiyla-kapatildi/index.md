@@ -1,5 +1,5 @@
 ---
-title: "Yandex'in Vladimir bölgesindeki veri merkezi İHA saldırısıyla kapatıldı"
+title: "Yandex'in Vladimir Bölgesindeki Veri Merkezi İHA Saldırısıyla Kapatıldı"
 description: "Rus teknoloji şirketi Yandex, Vladimir bölgesindeki veri merkezinin insansız hava aracı saldırısı sonucu kapatıldığını açıkladı. Bu olay, şirketin tesislerine yönelik son günlerde gerçekleşen üçüncü büyük saldırı oldu."
 date: 2026-10-11T14:38:10.000Z
 category: "ekonomi"

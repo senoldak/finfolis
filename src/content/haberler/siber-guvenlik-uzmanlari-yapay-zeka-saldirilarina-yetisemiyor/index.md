@@ -1,5 +1,5 @@
 ---
-title: "Siber güvenlik uzmanları yapay zekâ saldırılarına yetişemiyor"
+title: "Siber Güvenlik Uzmanları Yapay Zekâ Saldırılarına Yetişemiyor"
 description: "CrowdStrike verilerine göre siber saldırılar 91 kat arttı. Uzmanlar hafta boyunca 80 saate varan mesailer yapıyor."
 date: 2026-12-18T20:27:21.000Z
 category: "ekonomi"

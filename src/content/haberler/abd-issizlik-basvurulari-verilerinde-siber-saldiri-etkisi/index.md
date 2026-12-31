@@ -1,5 +1,5 @@
 ---
-title: "ABD'de işsizlik başvuruları verilerinde siber saldırı etkisi"
+title: "ABD'de İşsizlik Başvuruları Verilerinde Siber Saldırı Etkisi"
 description: "ABD Çalışma Bakanlığı, haftalık işsizlik başvurularının 181.000 seviyesine gerilediğini açıkladı. Uzmanlar, 17 eyalette yaşanan siber saldırıların verileri olduğundan iyi gösterdiğini belirtiyor."
 date: 2026-12-18T11:58:58.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Aralık 2026"
   olay: "17 eyaletteki işsizlik sistemlerinin siber saldırılardan etkilendiği rapor edildi."
-grafik: {"baslik":"Eyaletlerde işsizlik başvurularındaki haftalık değişim","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Etkilenen 9 eyalet","metin":"35","deger":35},{"etiket":"Diğer eyaletler","metin":"18","deger":18}]}
+grafik: {"baslik":"Eyaletlerde İşsizlik Başvurularındaki Haftalık Değişim","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Etkilenen 9 eyalet","metin":"35","deger":35},{"etiket":"Diğer eyaletler","metin":"18","deger":18}]}
 why_matters: "İşsizlik verileri, Fed'in enflasyonla mücadele ve istihdamı koruma dengesini kurarken kullandığı temel göstergelerden biri olduğu için piyasalar tarafından yakından takip ediliyor."
 key_points:
   - "Haftalık işsizlik başvuruları 181.000 seviyesine geriledi."

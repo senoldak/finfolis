@@ -1,5 +1,5 @@
 ---
-title: "Currys hisseleri kâr artışına rağmen yüzde 11 değer kaybetti"
+title: "Currys Hisseleri Kâr Artışına Rağmen Yüzde 11 Değer Kaybetti"
 description: "Elektrikli ev aletleri perakendecisi Currys'in hisse fiyatı, yılın ikinci yarısında vergi öncesi kârın yüzde 55 artmasına rağmen 124,4 peniye geriledi."
 date: 2026-12-17T08:33:46.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Ekonomik belirsizliklerin ve hanehalkı bütçesi üzerindeki baskıların perakende sektöründe etkisini artırması bekleniyor."
-tablo: {"baslik":"Currys finansal veriler karşılaştırması","sutunlar":["Dönem/Kriter","Değer","Değişim"],"satirlar":[["Yılın İkinci Yarısı Kârı","34 milyon £","yüzde 55"],["Mayıs 2026 Yıllık Kâr","153 milyon £","yüzde 15"],["Hisse Fiyatı","124,4p","yüzde -11"],["CEO Ödeme Paketi","6,3 milyon £","yüzde 54"]]}
+tablo: {"baslik":"Currys Finansal Veriler Karşılaştırması","sutunlar":["Dönem/Kriter","Değer","Değişim"],"satirlar":[["Yılın İkinci Yarısı Kârı","34 milyon £","yüzde 55"],["Mayıs 2026 Yıllık Kâr","153 milyon £","yüzde 15"],["Hisse Fiyatı","124,4p","yüzde -11"],["CEO Ödeme Paketi","6,3 milyon £","yüzde 54"]]}
 why_matters: "Büyük bir perakendecinin kâr artışına rağmen beklentileri karşılayamaması, artan maliyetlerin ve değişen tüketici harcamalarının piyasa değeri üzerindeki doğrudan etkisini göstermektedir."
 key_points:
   - "Vergi öncesi kâr yüzde 55 artışla 34 milyon sterline ulaştı."

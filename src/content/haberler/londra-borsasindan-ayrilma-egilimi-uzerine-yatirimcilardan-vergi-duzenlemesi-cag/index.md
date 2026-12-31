@@ -1,5 +1,5 @@
 ---
-title: "Londra borsasından ayrılma eğilimi üzerine yatırımcılardan vergi düzenlemesi çağrısı"
+title: "Londra Borsasından Ayrılma Eğilimi Üzerine Yatırımcılardan Vergi Düzenlemesi Çağrısı"
 description: "Londra borsasında işlem gören şirketlerin New York'a taşınma eğilimi, yatırımcıları harekete geçirdi. Yatırımcılar, bu çıkışları durdurmak için hisse senedi alım satımındaki damga vergisinin kaldırılmasını talep ediyor."
 date: 2026-11-26T05:00:00.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "2028"
   olay: "Compass'ın New York'a geçiş yapmayı planladığı yıl."
-tablo: {"baslik":"İngiliz şirketlerinin ABD borsa performansı","sutunlar":["Durum","Şirket Sayısı"],"satirlar":[["Toplam listelenen","21"],["Kotasyondan çıkan","13"],["IPO fiyatı üzerinde","3"]]}
+tablo: {"baslik":"İngiliz Şirketlerinin ABD Borsa Performansı","sutunlar":["Durum","Şirket Sayısı"],"satirlar":[["Toplam listelenen","21"],["Kotasyondan çıkan","13"],["IPO fiyatı üzerinde","3"]]}
 why_matters: "Şirketlerin Londra'dan ayrılma eğilimi, İngiltere sermaye piyasalarının derinliği ve vergi gelirleri üzerinde tartışılan bir konu haline geldi."
 key_points:
   - "Compass Group, hissedar onayına bağlı olarak New York'a taşınmayı planlıyor."

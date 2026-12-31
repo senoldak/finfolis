@@ -1,5 +1,5 @@
 ---
-title: "Hint hisse senedi piyasaları geriledi"
+title: "Hint Hisse Senedi Piyasaları Geriledi"
 description: "Hint hisse senedi piyasaları hafta başındaki işlemlerde zayıf küresel ipuçları ve hisse satışlarıyla geriledi. Yatırımcılar tek bir seansta büyük miktarda varlık kaybı yaşadı."
 date: 2026-10-19T08:19:09.000Z
 category: "piyasalar"

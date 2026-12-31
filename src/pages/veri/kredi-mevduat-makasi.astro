@@ -43,7 +43,7 @@ const tablo = satirlar.slice(-12).reverse();
 const puan = (n: number) => `${n < 0 ? '−' : ''}${sayiYaz(Math.abs(n), 1)} puan`;
 const yuzde = (n: number) => `%${sayiYaz(n, 2)}`;
 
-const baslik = 'Kredi-mevduat makası';
+const baslik = 'Kredi-Mevduat Makası';
 const description = son
   ? `TCMB verisine göre ${gunYaz(son.tarih)} haftasında ihtiyaç kredisi faizi ${yuzde(son.ihtiyac)}, 3 aya kadar TL mevduat faizi ${yuzde(son.mevduat)}; aradaki fark ${puan(son.ihtiyac - son.mevduat)}. Konut ve taşıt kredisiyle 2018’den bu yana makas.`
   : 'Kredi ve mevduat faizi arasındaki fark: TCMB haftalık akım faizlerinden finfolis hesaplaması.';
@@ -60,7 +60,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Kredi-mevduat makası: ${son ? gunYaz(son.tarih) : 'TCMB verisi'}`} description={description} noindex={!son}>
+<Base title={`Kredi-Mevduat Makası: ${son ? gunYaz(son.tarih) : 'TCMB verisi'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -96,7 +96,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Kredi faizi ile mevduat faizi arasındaki fark"
+            baslik="Kredi Faizi ile Mevduat Faizi Arasındaki Fark"
             ipucu="Puan, haftalık · Serileri açıp kapatmak için adlarına dokunun"
             kaynak="Kaynak: TCMB ağırlıklı ortalama kredi ve mevduat faizleri, akım (EVDS). Hesaplama: finfolis."
             siklik="hafta"
@@ -110,7 +110,7 @@ const jsonLd = sayfaSemasi({
           />
 
           <ZamanGrafik
-            baslik="Kredi ve mevduat faizleri"
+            baslik="Kredi ve Mevduat Faizleri"
             ipucu="Yıllık %, haftalık"
             kaynak="Kaynak: TCMB ağırlıklı ortalama kredi ve mevduat faizleri, akım (EVDS)."
             siklik="hafta"
@@ -125,7 +125,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 hafta</h2>
+              <h2 class="bolum-baslik">Son 12 Hafta</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -153,7 +153,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar nasıl hesaplanıyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Nasıl Hesaplanıyor?</h2>
               <p>
                 TCMB her hafta, bankaların o hafta yeni açtığı TL kredilere ve mevduatlara uyguladığı ağırlıklı ortalama
                 faizi yayımlar. Makas, kredi faizinden 3 aya kadar vadeli TL mevduat faizinin çıkarılmasıdır ve puan olarak

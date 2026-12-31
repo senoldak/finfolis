@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği Netflix ve diğer platformların kurallarını inceliyor"
+title: "Avrupa Birliği Netflix ve Diğer Platformların Kurallarını İnceliyor"
 description: "Brüksel, akış hizmetlerinin kataloglarının en az yüzde 30'unun Avrupa yapımlarından oluşmasını zorunlu kılan kuralları gözden geçiriyor."
 date: 2026-12-18T12:18:15.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği'nin Rus sıvılaştırılmış doğalgaz faturası 10 milyar avroya ulaştı"
+title: "Avrupa Birliği'nin Rus Sıvılaştırılmış Doğalgaz Faturası 10 Milyar Avroya Ulaştı"
 description: "Avrupa Birliği, Rusya'nın Yamal projesinden sıvılaştırılmış doğalgaz ithalatına yılın ilk 11 ayında 10,3 milyar avro harcadı. İthalat yasağının 1 Ocak 2027 tarihinde yürürlüğe girmesi planlanıyor."
 date: 2026-12-07T11:00:23.000Z
 category: "piyasalar"

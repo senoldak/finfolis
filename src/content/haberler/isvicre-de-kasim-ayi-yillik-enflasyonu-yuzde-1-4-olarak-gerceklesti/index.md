@@ -1,5 +1,5 @@
 ---
-title: "İsviçre'de kasım ayı yıllık enflasyonu yüzde 1,4 olarak gerçekleşti"
+title: "İsviçre'de Kasım Ayı Yıllık Enflasyonu Yüzde 1,4 Olarak Gerçekleşti"
 description: "Federal İstatistik Ofisi tarafından açıklanan verilere göre kasım ayında yıllık enflasyon piyasa beklentilerine paralel geldi. Aylık bazda ise tüketici fiyatları yüzde 0,3 geriledi."
 date: 2026-12-02T07:30:06.000Z
 category: "ekonomi"

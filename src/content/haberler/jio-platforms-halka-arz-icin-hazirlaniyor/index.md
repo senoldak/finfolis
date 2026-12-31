@@ -1,5 +1,5 @@
 ---
-title: "Jio platforms halka arz için hazırlanıyor"
+title: "Jio Platforms Halka Arz İçin Hazırlanıyor"
 description: "Meta ve Google destekli Jio Platforms, halka arz yoluyla 3,2 milyar dolar toplamaya hazırlanıyor. Bu hamle, şirketin hisse başına 1.065 rupi ile 1.119 rupi arasında fiyatlandırılmasını öngörüyor."
 date: 2026-10-15T01:56:53.000Z
 category: "piyasalar"

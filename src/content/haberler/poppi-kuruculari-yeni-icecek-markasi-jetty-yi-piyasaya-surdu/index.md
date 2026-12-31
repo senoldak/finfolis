@@ -1,5 +1,5 @@
 ---
-title: "Poppi kurucuları yeni içecek markası Jetty'yi piyasaya sürdü"
+title: "Poppi Kurucuları Yeni İçecek Markası Jetty'yi Piyasaya Sürdü"
 description: "Poppi'yi 1,95 milyar dolara PepsiCo'ya satan Allison ve Stephen Ellsworth, yeni şirketleri Jetty ile içecek sektörüne geri döndü. Çiftin yeni girişimi, günlük hidrasyon odaklı ürünleriyle pazarın farklı bir kesimini hedefliyor."
 date: 2026-11-19T10:12:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 9,1"
   - etiket: "Jetty sodyum miktarı"
     deger: "100 miligram"
-tablo: {"baslik":"İçecek içerik karşılaştırması","sutunlar":["Ürün","Sodyum (mg)","Şeker (g)"],"satirlar":[["Jetty","100","6"],["Gatorade","270","34"]]}
+tablo: {"baslik":"İçecek İçerik Karşılaştırması","sutunlar":["Ürün","Sodyum (mg)","Şeker (g)"],"satirlar":[["Jetty","100","6"],["Gatorade","270","34"]]}
 why_matters: "Tüketici tercihlerinin ve pazar verilerinin değişmesi, şirketlerin yeni ürün kategorilerine yönelmesinde etkili oluyor."
 key_points:
   - "Jetty markası, 9 Kasım 2026 tarihinde günlük hidrasyon odaklı ürünlerle piyasaya sürüldü."

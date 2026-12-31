@@ -1,5 +1,5 @@
 ---
-title: "ABD Senatosu'nda görüşülen enerji tasarısı veri merkezlerinin önünü açabilir"
+title: "ABD Senatosu'nda Görüşülen Enerji Tasarısı Veri Merkezlerinin Önünü Açabilir"
 description: "ABD Senatosu, yapay zekâ veri merkezlerinin enerji altyapısı kurmasını kolaylaştırmayı amaçlayan Bipartisan Affordability and Jobs Act (BAAJA) tasarısını ön oylamada kabul etti. Tasarı, enerji projelerine yönelik yasal itirazları sınırlamayı ve yeni üretim kapasiteleri oluşturmayı hedefliyor."
 date: 2026-11-13T21:00:00.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "16 Kasım 2026"
   olay: "Tasarının nihai oylamasının yapılması bekleniyor"
-tablo: {"baslik":"Teksas ERCOT şebeke bağlantı talepleri (gigavat)","sutunlar":["Enerji Türü","Kapasite"],"satirlar":[["Güneş Enerjisi","158"],["Batarya","166"],["Rüzgar Enerjisi","49"]]}
-grafik: {"baslik":"Teksas şebekesine bağlanmayı bekleyen projeler","simge":"banka","birimEtiket":"gigavat","birim":10,"satirlar":[{"etiket":"Batarya","metin":"166","deger":166},{"etiket":"Güneş enerjisi","metin":"158","deger":158},{"etiket":"Rüzgar enerjisi","metin":"49","deger":49}]}
+tablo: {"baslik":"Teksas ERCOT Şebeke Bağlantı Talepleri (Gigavat)","sutunlar":["Enerji Türü","Kapasite"],"satirlar":[["Güneş Enerjisi","158"],["Batarya","166"],["Rüzgar Enerjisi","49"]]}
+grafik: {"baslik":"Teksas Şebekesine Bağlanmayı Bekleyen Projeler","simge":"banka","birimEtiket":"gigavat","birim":10,"satirlar":[{"etiket":"Batarya","metin":"166","deger":166},{"etiket":"Güneş enerjisi","metin":"158","deger":158},{"etiket":"Rüzgar enerjisi","metin":"49","deger":49}]}
 why_matters: "Bu tasarı, enerji altyapısı üzerindeki yasal denetimleri değiştirerek yapay zekâ sektörünün enerji ihtiyacını karşılama biçimini ve kamu hizmeti sunan şirketlerin piyasa dinamiklerini etkileyebilir."
 key_points:
   - "Senato, BAAJA tasarısını 73'e karşı 25 oyla ön aşamada kabul etti."

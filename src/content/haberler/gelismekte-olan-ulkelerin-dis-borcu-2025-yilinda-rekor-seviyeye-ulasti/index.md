@@ -1,5 +1,5 @@
 ---
-title: "Gelişmekte olan ülkelerin dış borcu 2025 yılında rekor seviyeye ulaştı"
+title: "Gelişmekte Olan Ülkelerin Dış Borcu 2025 Yılında Rekor Seviyeye Ulaştı"
 description: "Dünya Bankası raporuna göre gelişmekte olan ülkelerin dış borç stoku 2025'te yüzde 5,5 artarak 9,4 trilyon dolara yükseldi. Ülkeler aynı yıl anapara ve faiz ödemeleri için rekor düzeyde 1,4 trilyon dolar ödeme yaptı."
 date: 2026-11-06T06:39:02.000Z
 category: "ekonomi"

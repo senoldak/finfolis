@@ -1,5 +1,5 @@
 ---
-title: "Anthropic hisseleri için aracı kurumlar değerlendirme başlattı"
+title: "Anthropic Hisseleri İçin Aracı Kurumlar Değerlendirme Başlattı"
 description: "Halka arz sonrası araştırma kısıtlamalarının sona ermesiyle birlikte aracı kurumlar Anthropic hisseleri için derecelendirme yayımlamaya başladı. Analistler şirket için 148 dolar ile 175 dolar arasında fiyat hedefleri belirledi."
 date: 2026-12-14T15:37:55.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 2,6"
   - etiket: "Alım tavsiyesi sayısı"
     deger: "33"
-tablo: {"baslik":"Anthropic için analist derecelendirmeleri","sutunlar":["Derecelendirme Türü","Sayı"],"satirlar":[["Alım","33"],["Tut","4"],["Satış","0"]]}
+tablo: {"baslik":"Anthropic İçin Analist Derecelendirmeleri","sutunlar":["Derecelendirme Türü","Sayı"],"satirlar":[["Alım","33"],["Tut","4"],["Satış","0"]]}
 grafik: {"baslik":"Analist Derecelendirmeleri","simge":"banka","birimEtiket":"adet","birim":2,"satirlar":[{"etiket":"Alım","metin":"33","deger":33},{"etiket":"Tut","metin":"4","deger":4}]}
 why_matters: "Yapay zekâ sektöründeki şirketlere yönelik analist değerlendirmeleri, piyasanın kurumsal benimsenme ve altyapı yatırımlarına bakışını yansıtmaktadır."
 key_points:

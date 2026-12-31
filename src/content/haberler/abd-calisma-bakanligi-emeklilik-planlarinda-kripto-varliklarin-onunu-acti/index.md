@@ -1,5 +1,5 @@
 ---
-title: "ABD Çalışma Bakanlığı emeklilik planlarında kripto varlıkların önünü açtı"
+title: "ABD Çalışma Bakanlığı Emeklilik Planlarında Kripto Varlıkların Önünü Açtı"
 description: "ABD Çalışma Bakanlığı tarafından yayımlanan yeni düzenleme, yaklaşık 90 milyon çalışanın emeklilik hesaplarında kripto varlıklara yer vermesine imkân tanıyor. Düzenleme ile kripto varlıklar alternatif yatırım araçları sınıfına dahil ediliyor."
 date: 2026-12-09T13:02:58.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "12 Aralık 2026"
   olay: "Düzenlemenin Federal Register'da yayımlanması"
-tablo: {"baslik":"Piyasa hareketleri ve ETF akışları","sutunlar":["Varlık","Fiyat / Değer","Günlük Değişim"],"satirlar":[["Bitcoin (BTC)","49.623 dolar","yüzde 4,64"],["Ethereum (ETH)","1.473,86 dolar","yüzde 2,32"],["BTC ETF Girişi","418 milyon dolar","-"]]}
+tablo: {"baslik":"Piyasa Hareketleri ve ETF Akışları","sutunlar":["Varlık","Fiyat / Değer","Günlük Değişim"],"satirlar":[["Bitcoin (BTC)","49.623 dolar","yüzde 4,64"],["Ethereum (ETH)","1.473,86 dolar","yüzde 2,32"],["BTC ETF Girişi","418 milyon dolar","-"]]}
 why_matters: "Bu karar, trilyonlarca dolarlık emeklilik fonu piyasasının kapılarını kripto varlıklara açarak, kurumsal ve uzun vadeli yeni bir talep kaynağı oluşturma potansiyeli taşıyor."
 key_points:
   - "90 milyon çalışanı ve 8,8 trilyon dolarlık piyasayı etkileyebilir."

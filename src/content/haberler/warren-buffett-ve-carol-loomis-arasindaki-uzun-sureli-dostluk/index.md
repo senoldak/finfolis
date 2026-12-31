@@ -1,5 +1,5 @@
 ---
-title: "Warren Buffett ve Carol Loomis arasındaki uzun süreli dostluk"
+title: "Warren Buffett ve Carol Loomis Arasındaki Uzun Süreli Dostluk"
 description: "1 Aralık 2026'da 96 yaşında hayatını kaybeden Warren Buffett, finans dünyasında yatırımcı kimliği ve hissedar mektuplarıyla tanınıyordu. Buffett'ın bu mektuplarının arkasında, uzun yıllar boyunca editörlüğünü üstlenen finans gazetecisi Carol Loomis ile olan yakın dostluğu yer alıyordu."
 date: 2026-12-05T11:00:00.000Z
 category: "ekonomi"

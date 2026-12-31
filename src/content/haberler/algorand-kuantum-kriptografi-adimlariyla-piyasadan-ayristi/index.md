@@ -1,5 +1,5 @@
 ---
-title: "Algorand kuantum kriptografi adımlarıyla piyasadan ayrıştı"
+title: "Algorand Kuantum Kriptografi Adımlarıyla Piyasadan Ayrıştı"
 description: "Kripto para piyasalarındaki genel düşüşe rağmen ALGO token, kuantum bilgisayar ve yapay zekâ saldırılarına karşı alınan önlemlerin etkisiyle 3 Aralık 2026'da yüzde 19 değer kazandı."
 date: 2026-12-03T11:16:17.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1,92 trilyon dolar"
   - etiket: "Bitcoin fiyatı"
     deger: "52.946 dolar"
-tablo: {"baslik":"Kripto para piyasası günlük değişimler","sutunlar":["Varlık","Fiyat","Değişim"],"satirlar":[["STRK","0,032 dolar","+yüzde 22,1"],["ALGO","0,093 dolar","+yüzde 16,3"],["Bitcoin","52.946 dolar","-yüzde 11,4"],["Solana","65 dolar","-yüzde 10,9"],["Ethereum","1.524 dolar","-yüzde 8,8"]]}
+tablo: {"baslik":"Kripto Para Piyasası Günlük Değişimler","sutunlar":["Varlık","Fiyat","Değişim"],"satirlar":[["STRK","0,032 dolar","+yüzde 22,1"],["ALGO","0,093 dolar","+yüzde 16,3"],["Bitcoin","52.946 dolar","-yüzde 11,4"],["Solana","65 dolar","-yüzde 10,9"],["Ethereum","1.524 dolar","-yüzde 8,8"]]}
 why_matters: "Kripto para piyasalarında artan kuantum ve yapay zekâ güvenliği endişeleri, yatırımcıların bu alanda somut teknolojik altyapıya sahip ağlara yöneldiğini gösteriyor."
 cover: kapak.png
 coverAlt: "ALGO günlük artış %19"

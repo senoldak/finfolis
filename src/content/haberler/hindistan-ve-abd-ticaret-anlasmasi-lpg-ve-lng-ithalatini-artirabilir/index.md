@@ -1,5 +1,5 @@
 ---
-title: "Hindistan ve ABD ticaret anlaşması LPG ve LNG ithalatını artırabilir"
+title: "Hindistan ve ABD Ticaret Anlaşması LPG ve LNG İthalatını Artırabilir"
 description: "Hindistan ile ABD arasında yapılan ticaret anlaşmasının sıvılaştırılmış petrol gazı (LPG) ve sıvılaştırılmış doğal gaz (LNG) ticaretini desteklemesi bekleniyor. Enerji analitiği firması Kpler, ham petrol alımlarının ise fiyat ve lojistik gibi ticari faktörlere bağlı kalmaya devam edeceğini belirtiyor."
 date: 2026-12-16T08:07:17.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 24"
   - etiket: "Kasım 2026 Rusya Ham Petrol Payı"
     deger: "yüzde 32,4"
-tablo: {"baslik":"Kasım 2026 Hindistan ham petrol ithalat kaynakları","sutunlar":["Bölge/Ülke","Pay (yüzde)"],"satirlar":[["Orta Doğu","42,4"],["Rusya","32,4"],["Güney Amerika","16,6"],["Kuzey Amerika","2,9"]]}
+tablo: {"baslik":"Kasım 2026 Hindistan Ham Petrol İthalat Kaynakları","sutunlar":["Bölge/Ülke","Pay (yüzde)"],"satirlar":[["Orta Doğu","42,4"],["Rusya","32,4"],["Güney Amerika","16,6"],["Kuzey Amerika","2,9"]]}
 why_matters: "Hindistan'ın enerji ithalatındaki çeşitlenme, küresel enerji ticaret akışlarını ve bölgesel fiyat farklılıklarını etkileyebilecek bir gelişme olarak değerlendiriliyor."
 key_points:
   - "Kasım 2026'da ABD, Hindistan'ın en büyük LNG tedarikçisi oldu."

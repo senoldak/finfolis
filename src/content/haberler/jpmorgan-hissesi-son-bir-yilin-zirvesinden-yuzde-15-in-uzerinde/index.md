@@ -1,5 +1,5 @@
 ---
-title: "JPMorgan hissesi son bir yılın zirvesinden yüzde 15'in üzerinde geriledi"
+title: "JPMorgan Hissesi Son Bir Yılın Zirvesinden Yüzde 15'in Üzerinde Geriledi"
 description: "JPMorgan hissesi, son 12 ayın en yüksek kapanışı olan $365,18 seviyesinin yüzde 17 altında; son kapanış $303,18."
 date: 2026-12-09T21:00:00.000Z
 category: "borsa"

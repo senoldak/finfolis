@@ -1,5 +1,5 @@
 ---
-title: "Bakır %3,6 yükseldi, son 8 ayın en sert günlük yükselişi"
+title: "Bakır %3,6 Yükseldi, Son 8 Ayın En Sert Günlük Yükselişi"
 description: "Bakır, 17 Aralık 2026 günü bir önceki kapanışa göre yüzde 3,6 yükselerek $5,412 seviyesinden kapandı."
 date: 2026-12-16T21:00:00.000Z
 category: "piyasalar"

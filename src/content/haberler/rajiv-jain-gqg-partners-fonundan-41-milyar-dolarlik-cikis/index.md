@@ -1,5 +1,5 @@
 ---
-title: "Rajiv Jain'in GQG Partners fonundan 41 milyar dolarlık çıkış"
+title: "Rajiv Jain'in GQG Partners Fonundan 41 Milyar Dolarlık Çıkış"
 description: "Yatırımcılar, yapay zekâ hisselerine yönelik stratejisi nedeniyle bu yıl fonu terk etti. Şirketin yönetilen varlıkları şubat ayındaki zirvesinden yüzde 34 azaldı."
 date: 2026-12-21T04:15:38.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 34"
   - etiket: "Teknoloji ağırlığı"
     deger: "yüzde 30"
-tablo: {"baslik":"Teknoloji hisselerinin portföydeki ağırlığı","sutunlar":["Dönem","Ağırlık (Yüzde)"],"satirlar":[["Temmuz","5,4"],["Kasım","30"]]}
+tablo: {"baslik":"Teknoloji Hisselerinin Portföydeki Ağırlığı","sutunlar":["Dönem","Ağırlık (Yüzde)"],"satirlar":[["Temmuz","5,4"],["Kasım","30"]]}
 why_matters: "Bu gelişme, büyük ölçekli yatırım fonlarının yapay zekâ gibi hızlı değişen sektörlerdeki stratejik kararlarının ve yatırımcı güveninin piyasa üzerindeki etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Yatırımcılar bu yıl fondan 41 milyar dolar çekti."

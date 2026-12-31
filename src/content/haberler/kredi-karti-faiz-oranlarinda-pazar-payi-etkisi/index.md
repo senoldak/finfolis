@@ -1,5 +1,5 @@
 ---
-title: "Kredi kartı faiz oranlarında pazar payı etkisi"
+title: "Kredi Kartı Faiz Oranlarında Pazar Payı Etkisi"
 description: "Kredi kartı veren kuruluşların pazar payı, müşterilere sunulan faiz oranlarını etkiliyor. Araştırmalar, büyük pazar payına sahip kuruluşların maliyet düşüşlerini faizlere daha az yansıttığını gösteriyor."
 date: 2026-11-04T12:00:00.000Z
 category: "ekonomi"

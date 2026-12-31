@@ -1,5 +1,5 @@
 ---
-title: "Singapur yabancı merkez bankaları için altın kasasını açtı"
+title: "Singapur Yabancı Merkez Bankaları İçin Altın Kasasını Açtı"
 description: "Singapur Para Otoritesi (MAS), yabancı merkez bankaları ve uluslararası kuruluşların altın rezervlerini Singapur'da saklamalarına olanak tanıyan yeni bir hizmet başlattı. Ülkenin ulusal para kasasında 500 tona kadar altın depolanabilecek."
 date: 2026-11-10T08:02:00.000Z
 category: "ekonomi"

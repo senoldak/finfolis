@@ -1,5 +1,5 @@
 ---
-title: "Demiryolu kamulaştırmaları ve yaşanan zorluklar"
+title: "Demiryolu Kamulaştırmaları ve Yaşanan Zorluklar"
 description: "İngiltere'de yolcu treni seferlerinin kamuya devredilmesi süreci sürerken uzmanlar politikanın etkilerini değerlendiriyor. YouGov anketine göre halkın neredeyse üçte ikisi kamu mülkiyetini destekliyor."
 date: 2026-10-12T23:37:00.000Z
 category: "ekonomi"

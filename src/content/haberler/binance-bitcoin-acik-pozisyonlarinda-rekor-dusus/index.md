@@ -1,5 +1,5 @@
 ---
-title: "Binance bitcoin açık pozisyonlarında rekor düşüş"
+title: "Binance Bitcoin Açık Pozisyonlarında Rekor Düşüş"
 description: "Binance borsasında bitcoin açık pozisyonları geçtiğimiz yıl yaklaşık yüzde 40 oranında azaldı. Bu düşüş, 4,5 milyar dolarlık kaldıraçlı işlemin piyasadan çıkmasıyla şimdiye kadarki en büyük kaldıraç azaltma olayı olarak kayda geçti."
 date: 2026-11-23T07:52:37.000Z
 category: "kripto"

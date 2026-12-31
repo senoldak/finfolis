@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği doğal gaz depolama hedeflerini kaldırmaya hazırlanıyor"
+title: "Avrupa Birliği Doğal Gaz Depolama Hedeflerini Kaldırmaya Hazırlanıyor"
 description: "Avrupa Birliği, yüksek fiyatlar ve piyasa koşulları nedeniyle doğal gaz depolama hedeflerini zorunlu olmaktan çıkarmayı planlıyor. Bölgedeki mevcut gaz stokları yüzde 61 seviyesinde bulunuyor."
 date: 2026-12-08T23:00:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 77"
   - etiket: "Kışın depolardan karşılanan gaz"
     deger: "yüzde 25-30"
-grafik: {"baslik":"Avrupa'da doğal gaz stok seviyeleri","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"AB ortalaması","metin":"61","deger":61},{"etiket":"Almanya","metin":"47","deger":47},{"etiket":"Yaz döneminde ulaşılan en yüksek seviye","metin":"76","deger":76}]}
+grafik: {"baslik":"Avrupa'da Doğal Gaz Stok Seviyeleri","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"AB ortalaması","metin":"61","deger":61},{"etiket":"Almanya","metin":"47","deger":47},{"etiket":"Yaz döneminde ulaşılan en yüksek seviye","metin":"76","deger":76}]}
 why_matters: "Avrupa'nın enerji güvenliği stratejisini yasal zorunluluklardan piyasa odaklı bir modele kaydırması, kıtanın LNG fiyatlarındaki dalgalanmalara karşı daha açık hale gelmesine neden olabilir."
 key_points:
   - "Avrupa Birliği'nde doğal gaz stokları yüzde 61 seviyesinde"

@@ -1,5 +1,5 @@
 ---
-title: "Kripto geri alım programları 2026'da Bitcoin'i geride bıraktı"
+title: "Kripto Geri Alım Programları 2026'da Bitcoin'i Geride Bıraktı"
 description: "En büyük 10 kripto projesi 21 Aralık 2026 tarihine kadar geri alımlar için 1,17 milyar dolar harcarken, bu projelerin altısında token fiyatları geriledi."
 date: 2026-12-26T15:06:44.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2 Ocak 2027"
   olay: "Lighter projesinin getiri verilerinin hesaplanmaya başlanması"
-tablo: {"baslik":"Geri alım harcamaları ve fiyat değişimi","sutunlar":["Token","Harcama (Milyon $)","Fiyat Değişimi"],"satirlar":[["Hyperliquid","643,4","yüzde 156,3"],["Pump.fun","295,6","yüzde 35,6"],["Uniswap","72,8","yüzde -23,8"],["Aave","14,3","yüzde -37,1"]]}
+tablo: {"baslik":"Geri Alım Harcamaları ve Fiyat Değişimi","sutunlar":["Token","Harcama (Milyon $)","Fiyat Değişimi"],"satirlar":[["Hyperliquid","643,4","yüzde 156,3"],["Pump.fun","295,6","yüzde 35,6"],["Uniswap","72,8","yüzde -23,8"],["Aave","14,3","yüzde -37,1"]]}
 why_matters: "Kripto projelerinin geri alım stratejileri, piyasadaki sert düşüşlere karşı token değerini korumaya çalışsa da fiyat artışını her zaman garanti etmiyor."
 key_points:
   - "En büyük 10 geri alım programı toplam 1,17 milyar dolar harcadı."

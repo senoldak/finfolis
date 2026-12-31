@@ -1,5 +1,5 @@
 ---
-title: "Yüksek getirili tahvil piyasasında riskli borçlanma maliyetleri arttı"
+title: "Yüksek Getirili Tahvil Piyasasında Riskli Borçlanma Maliyetleri Arttı"
 description: "Yüksek getirili tahvil piyasasında, özellikle en düşük dereceli borçlanma araçlarında 2026 yılının en büyük spread genişlemesi yaşandı. CCC dereceli tahvillerin getirileri kasım ayı ortasında yüzde 16,15 seviyesine ulaştı."
 date: 2026-11-23T03:46:07.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "5 milyar dolar"
   - etiket: "Eylül ayı tahvil ihracı"
     deger: "51 milyar dolar"
-tablo: {"baslik":"Yüksek getirili tahvil piyasasında göstergeler","sutunlar":["Gösterge","Değer"],"satirlar":[["CCC Tahvil Getirisi","16,15%"],["Endeks Spreadi","3,52%"],["CCC Spreadi","1.135 baz puan"]]}
+tablo: {"baslik":"Yüksek Getirili Tahvil Piyasasında Göstergeler","sutunlar":["Gösterge","Değer"],"satirlar":[["CCC Tahvil Getirisi","16,15%"],["Endeks Spreadi","3,52%"],["CCC Spreadi","1.135 baz puan"]]}
 why_matters: "Piyasadaki bu ayrışma, kredi piyasasında yaşanan baskının genele yayılmadığını ancak kredi notu düşük borçluların maliyetlerinin önemli ölçüde arttığını gösteriyor."
 key_points:
   - "CCC dereceli tahvil spreadleri 1.135 baz puanla Temmuz 2020'den bu yana en yüksek seviyeye çıktı."

@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ şirketlerinin bilanço dışı taahhütleri 4,11 trilyon dolara ulaştı"
+title: "Yapay Zekâ Şirketlerinin Bilanço Dışı Taahhütleri 4,11 Trilyon Dolara Ulaştı"
 description: "Büyük yapay zekâ harcamaları yapan şirketlerin bilanço dışı taahhütleri yaklaşık 90 günde 1 trilyon dolar artış gösterdi. Toplam tutar 10 Aralık 2026 itibarıyla 4,11 trilyon dolara ulaştı."
 date: 2026-12-10T21:03:26.000Z
 category: "borsa"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 23"
   - etiket: "Bilanço borçları"
     deger: "1 trilyon dolar"
-tablo: {"baslik":"Bilanço dışı taahhütlerde değişim","sutunlar":["Dönem","Tutar"],"satirlar":[["İkinci çeyrek sonu","3,1 trilyon dolar"],["Üçüncü çeyrek sonu","4,11 trilyon dolar"]]}
+tablo: {"baslik":"Bilanço Dışı Taahhütlerde Değişim","sutunlar":["Dönem","Tutar"],"satirlar":[["İkinci çeyrek sonu","3,1 trilyon dolar"],["Üçüncü çeyrek sonu","4,11 trilyon dolar"]]}
 why_matters: "Bilanço dışı yükümlülüklerin raporlanan borçlardan büyük olması, şirketlerin gerçek borçluluk durumunun standart ölçütlerle tam anlaşılamamasına neden olabilir."
 key_points:
   - "Bilanço dışı taahhütler 4,11 trilyon dolara ulaştı."

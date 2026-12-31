@@ -1,5 +1,5 @@
 ---
-title: "Japan Tobacco hisseleri Imperial Brands ile ortaklık söylentileriyle yükseldi"
+title: "Japan Tobacco Hisseleri Imperial Brands ile Ortaklık Söylentileriyle Yükseldi"
 description: "Japan Tobacco hisseleri, şirketin Altria ile birlikte İngiliz tütün üreticisi Imperial Brands'i satın alabileceğine yönelik haberlerin ardından değer kazandı. 27 Kasım öğleden sonraki işlemlerde JT hisseleri yüzde 4 değer kazandı."
 date: 2026-11-27T00:40:16.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "887,3 milyar yen"
   - etiket: "TOPIX endeks artışı"
     deger: "yüzde 1,8"
-tablo: {"baslik":"Tütün şirketlerine dair temel veriler","sutunlar":["Gösterge","Değer"],"satirlar":[["Imperial Brands Piyasa Değeri","25,90 milyar sterlin"],["JT Nakit Varlığı (Eylül sonu)","887,3 milyar yen"],["JT Hisse Artışı","yüzde 4"],["TOPIX Endeks Artışı","yüzde 1,8"]]}
+tablo: {"baslik":"Tütün Şirketlerine Dair Temel Veriler","sutunlar":["Gösterge","Değer"],"satirlar":[["Imperial Brands Piyasa Değeri","25,90 milyar sterlin"],["JT Nakit Varlığı (Eylül sonu)","887,3 milyar yen"],["JT Hisse Artışı","yüzde 4"],["TOPIX Endeks Artışı","yüzde 1,8"]]}
 why_matters: "Azalan sigara tüketimi ve sektördeki küresel dönüşüm, tütün üreticilerinin yeni büyüme ve birleşme adımları atmasına neden oluyor."
 key_points:
   - "Cuma günü öğleden sonraki işlemlerde JT hisseleri yüzde 4 değer kazandı."

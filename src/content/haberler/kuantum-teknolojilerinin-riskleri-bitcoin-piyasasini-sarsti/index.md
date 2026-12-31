@@ -1,5 +1,5 @@
 ---
-title: "Kuantum teknolojilerinin riskleri Bitcoin piyasasını sarstı"
+title: "Kuantum Teknolojilerinin Riskleri Bitcoin Piyasasını Sarstı"
 description: "Kripto para piyasasında yaşanan endişeler, dolaşımdaki tüm Bitcoin'lerin yaklaşık üçte birinin kuantum bilgisayarların hedefi olabileceği yönündeki uyarılarla derinleşti. ABD istihbarat birimleri ve büyük teknoloji şirketlerinin çağrısının ardından Bitcoin 4 Aralık 2026 tarihinde iki yılın en düşük seviyesine geriledi."
 date: 2026-12-03T21:25:11.000Z
 category: "piyasalar"

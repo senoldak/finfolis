@@ -1,5 +1,5 @@
 ---
-title: "Lego'nun sahibi Merlin Entertainments'ın kalan hisselerini satın alıyor"
+title: "Lego'nun Sahibi Merlin Entertainments'ın Kalan Hisselerini Satın Alıyor"
 description: "Lego'nun sahibi Kirk Kristiansen ailesi, London Eye ve Madame Tussauds gibi turistik merkezleri bünyesinde bulunduran Merlin Entertainments'ın kalan hisselerini devralmak için anlaşmaya vardı. İşlemin 2027 yılının ilk yarısında tamamlanması bekleniyor."
 date: 2026-12-12T08:28:50.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 2,8"
   - etiket: "Merlin borç yükü"
     deger: "4 milyar sterlin"
-tablo: {"baslik":"Merlin Entertainments'ın son verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Satış düşüşü","yüzde 2,8"],["Ziyaretçi kaybı","2,3 milyon"],["Toplam ziyaretçi","60,5 milyon"],["Borç yükü","4 milyar sterlin"]]}
+tablo: {"baslik":"Merlin Entertainments'ın Son Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Satış düşüşü","yüzde 2,8"],["Ziyaretçi kaybı","2,3 milyon"],["Toplam ziyaretçi","60,5 milyon"],["Borç yükü","4 milyar sterlin"]]}
 why_matters: "Bu satın alma, oyuncak üreticisi Lego'nun sahibi olan ailenin, turizm ve eğlence sektöründeki varlığını yeniden genişleterek portföyünü çeşitlendirmesi açısından önem taşıyor."
 key_points:
   - "Lego'nun sahibi, Merlin Entertainments'ın yüzde 52,5 hissesini satın alıyor"

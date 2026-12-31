@@ -1,5 +1,5 @@
 ---
-title: "Orta Doğu'daki saldırılarla petrol fiyatları yükselişe geçti"
+title: "Orta Doğu'daki Saldırılarla Petrol Fiyatları Yükselişe Geçti"
 description: "Brent petrolün varili 14 Aralık 2026'da 85,39 dolardan işlem gördü. Her iki referans petrol türü de cuma günü son dört ayın en düşük seviyelerini görmüştü."
 date: 2026-12-14T01:53:06.000Z
 category: "ekonomi"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "ABD Temsilciler Meclisi'nde Demokratların çoğunluğu sağlamasıyla yeni dönem başlayacak."
-tablo: {"baslik":"Petrol fiyatları karşılaştırması","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent","85,39","0,7"],["Batı Teksas","77,82","0,8"]]}
+tablo: {"baslik":"Petrol Fiyatları Karşılaştırması","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent","85,39","0,7"],["Batı Teksas","77,82","0,8"]]}
 why_matters: "Orta Doğu'daki jeopolitik riskler ve enerji altyapısına yönelik saldırılar, küresel arz güvenliği endişelerini tetikleyerek petrol fiyatlarında dalgalanmalara yol açıyor."
 key_points:
   - "Brent petrol 85,39 dolara yükseldi."

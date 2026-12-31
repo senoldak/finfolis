@@ -1,5 +1,5 @@
 ---
-title: "Tanker piyasasında navlun oranları geriliyor"
+title: "Tanker Piyasasında Navlun Oranları Geriliyor"
 description: "Tanker navlun oranları Ekim ayındaki zirve seviyelerinden düşüş gösterirken, kuru yük piyasasında Capesize oranları haftalık bazda yüzde 3 geriledi. 20 Kasım 2026 tarihli verilere göre, piyasa hareketliliği jeopolitik gerilimler ve Çin'in üretim verileriyle şekilleniyor."
 date: 2026-11-20T18:00:12.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "46.100 dolar"
   - etiket: "Çin ham demir üretimi düşüşü"
     deger: "yüzde 4,1"
-tablo: {"baslik":"Bazı tanker türlerinde günlük kazançlar","sutunlar":["Gemi Tipi","Günlük Kazanç (Dolar)"],"satirlar":[["VLCC","270.000"],["Suezmax","153.000"],["Aframax","141.500"],["LR2","127.300"],["MR","46.100"]]}
+tablo: {"baslik":"Bazı Tanker Türlerinde Günlük Kazançlar","sutunlar":["Gemi Tipi","Günlük Kazanç (Dolar)"],"satirlar":[["VLCC","270.000"],["Suezmax","153.000"],["Aframax","141.500"],["LR2","127.300"],["MR","46.100"]]}
 why_matters: "Tanker navlun oranlarındaki değişimler ve Çin'in üretim verileri, küresel enerji ve hammadde ticaretinin maliyetlerini doğrudan etkileyerek deniz taşımacılığı sektörünün genel görünümünü belirliyor."
 key_points:
   - "VLCC tipi tankerlerin günlük kazançları haftalık bazda yüzde 11,5 düşüşle 270.000 dolar seviyesine indi"

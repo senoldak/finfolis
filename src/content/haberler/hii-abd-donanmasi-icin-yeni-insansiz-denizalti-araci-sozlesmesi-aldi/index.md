@@ -1,5 +1,5 @@
 ---
-title: "HII, ABD Donanması için yeni insansız denizaltı aracı sözleşmesi aldı"
+title: "HII, ABD Donanması İçin Yeni İnsansız Denizaltı Aracı Sözleşmesi Aldı"
 description: "HII, ABD Donanması'nın Lionfish tipi insansız denizaltı araçları için 82 adetlik yeni bir üretim sözleşmesi imzaladı. Beş yıllık program kapsamındaki toplam potansiyel sözleşme bedeli 347 milyon doları aşıyor."
 date: 2026-11-16T20:00:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "347 milyon dolar"
   - etiket: "Teslim edilen (21 Ekim 2026)"
     deger: "50 adet"
-grafik: {"baslik":"Lionfish üretim hedefleri","simge":"banka","birimEtiket":"adet","birim":10,"satirlar":[{"etiket":"Teslim edilen","metin":"50","deger":50},{"etiket":"Yeni sipariş","metin":"82","deger":82},{"etiket":"Toplam hedef","metin":"175","deger":175}]}
+grafik: {"baslik":"Lionfish Üretim Hedefleri","simge":"banka","birimEtiket":"adet","birim":10,"satirlar":[{"etiket":"Teslim edilen","metin":"50","deger":50},{"etiket":"Yeni sipariş","metin":"82","deger":82},{"etiket":"Toplam hedef","metin":"175","deger":175}]}
 why_matters: "Bu gelişme, otonom deniz sistemlerine yönelik artan savunma yatırımlarını ve insansız su altı teknolojilerinin operasyonel kullanımdaki yerini göstermesi açısından önem taşıyor."
 key_points:
   - "HII, 82 adet ek Lionfish insansız denizaltı aracı için sözleşme imzaladı."

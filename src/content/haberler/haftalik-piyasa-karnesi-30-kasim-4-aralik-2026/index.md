@@ -1,5 +1,5 @@
 ---
-title: "Haftalık piyasa karnesi · 30 Kasım – 4 Aralık 2026"
+title: "Haftalık Piyasa Karnesi · 30 Kasım – 4 Aralık 2026"
 description: "Geçen hafta en çok Gümüş yükseldi (+%5,8), en çok Bitcoin geriledi (−%24,2)."
 date: 2026-12-05T07:41:14.281Z
 category: "piyasalar"

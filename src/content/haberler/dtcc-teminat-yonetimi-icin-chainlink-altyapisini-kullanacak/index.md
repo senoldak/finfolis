@@ -1,5 +1,5 @@
 ---
-title: "DTCC, teminat yönetimi için Chainlink altyapısını kullanacak"
+title: "DTCC, Teminat Yönetimi İçin Chainlink Altyapısını Kullanacak"
 description: "Takas ve saklama kuruluşu DTCC, Collateral AppChain platformunda otomasyon ve veri akışı sağlamak amacıyla Chainlink'in Runtime Environment teknolojisini entegre etmeyi planlıyor. İlk uygulamanın 2026 yılının dördüncü çeyreğinde hayata geçirilmesi hedefleniyor."
 date: 2026-12-06T15:11:42.000Z
 category: "kripto"

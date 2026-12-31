@@ -1,5 +1,5 @@
 ---
-title: "Avrupa borsaları Fransa'daki olayların etkisiyle geriledi"
+title: "Avrupa Borsaları Fransa'daki Olayların Etkisiyle Geriledi"
 description: "Paris ve Milano hisseleri Fransa'daki artan şiddet olayları nedeniyle Avrupa genelindeki düşüşe öncülük etti. Olaylarda cumartesi günü yaklaşık 2.400 kişi gözaltına alındı."
 date: 2026-10-19T11:38:06.000Z
 category: "ekonomi"

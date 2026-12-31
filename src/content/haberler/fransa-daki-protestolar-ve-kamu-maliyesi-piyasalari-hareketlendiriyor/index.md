@@ -1,5 +1,5 @@
 ---
-title: "Fransa'daki protestolar ve kamu maliyesi piyasaları hareketlendiriyor"
+title: "Fransa'daki Protestolar ve Kamu Maliyesi Piyasaları Hareketlendiriyor"
 description: "Fransa'da artan huzursuzluk ve protestolar yatırımcıların kamu maliyesi ile büyüme görünümüne yönelik endişelerini artırıyor. Moody's Fransa'nın Aa3 kredi notunu korurken, tahvil faizleri 2002 yılından bu yana en yüksek seviyesine ulaştı."
 date: 2026-10-24T06:23:02.000Z
 category: "piyasalar"

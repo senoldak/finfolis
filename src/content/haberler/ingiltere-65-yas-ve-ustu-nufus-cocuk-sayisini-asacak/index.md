@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de 65 yaş ve üstü nüfus çocuk sayısını aşacak"
+title: "İngiltere'de 65 Yaş ve Üstü Nüfus Çocuk Sayısını Aşacak"
 description: "PwC analizine göre Birleşik Krallık nüfusu 2027 yılında 47.000 artışla bu yüzyılın en düşük seviyesini görecek. 65 yaş ve üzerindekiler ilk kez çocuk sayısını geride bırakacak."
 date: 2026-12-29T13:01:56.000Z
 category: "ekonomi"

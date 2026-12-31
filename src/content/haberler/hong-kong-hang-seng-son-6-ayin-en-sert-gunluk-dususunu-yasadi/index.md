@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Hang Seng son 6 ayın en sert günlük düşüşünü yaşadı"
+title: "Hong Kong Hang Seng Son 6 Ayın En Sert Günlük Düşüşünü Yaşadı"
 description: "Hong Kong Hang Seng, 22 Ekim 2026 günü bir önceki kapanışa göre yüzde 3 gerileyerek 22.934,68 puan seviyesinden kapandı."
 date: 2026-10-21T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Nvidia'dan İngiltere'nin yapay zeka güvenliği araştırmalarına kaynak desteği"
+title: "Nvidia'dan İngiltere'nin Yapay Zeka Güvenliği Araştırmalarına Kaynak Desteği"
 description: "Nvidia, yapay zeka güvenliği araştırmalarını finanse etmek üzere İngiltere'ye 250 milyon dolarlık kaynak sağlama taahhüdünde bulundu. Bu kaynak beş yıla yayılacak."
 date: 2026-10-14T06:21:17.000Z
 category: "ekonomi"

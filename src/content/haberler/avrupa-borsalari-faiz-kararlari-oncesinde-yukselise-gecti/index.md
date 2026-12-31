@@ -1,5 +1,5 @@
 ---
-title: "Avrupa borsaları faiz kararları öncesinde yükselişe geçti"
+title: "Avrupa Borsaları Faiz Kararları Öncesinde Yükselişe Geçti"
 description: "Avrupa hisse senetleri, beş gündür süren düşüş eğilimini sonlandırarak yüzde 0,8 değer kazandı. Yatırımcılar, Avrupa Merkez Bankası ve İngiltere Merkez Bankası'nın beklenen faiz artışlarına odaklandı."
 date: 2026-12-17T11:00:19.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 2,75"
   - etiket: "BoE beklenen faiz"
     deger: "yüzde 4,25"
-tablo: {"baslik":"Avrupa borsalarında günlük değişim","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["DAX","1,3"],["IBEX 35","0,7"],["CAC 40","0,3"],["FTSE 100","0,2"]]}
+tablo: {"baslik":"Avrupa Borsalarında Günlük Değişim","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["DAX","1,3"],["IBEX 35","0,7"],["CAC 40","0,3"],["FTSE 100","0,2"]]}
 why_matters: "Faiz kararları, borçlanma maliyetlerini etkileyerek hem şirketlerin yatırım kapasitesini hem de tüketicilerin harcama gücünü doğrudan belirlediği için piyasalar tarafından yakından takip ediliyor."
 cover: kapak.png
 coverAlt: "Avrupa borsaları artış %0,8"

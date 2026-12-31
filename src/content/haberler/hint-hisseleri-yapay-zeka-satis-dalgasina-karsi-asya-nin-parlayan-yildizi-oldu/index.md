@@ -1,5 +1,5 @@
 ---
-title: "Hint hisseleri yapay zeka satış dalgasına karşı Asya'nın parlayan yıldızı oldu"
+title: "Hint Hisseleri Yapay Zeka Satış Dalgasına Karşı Asya'nın Parlayan Yıldızı Oldu"
 description: "Yapay zeka odaklı hisselerdeki küresel düşüşün ardından Hint hisse senedi piyasası güçlü bir haftalık performans sergiledi. NSE Nifty 50 Endeksi cuma günü yüzde 1,2 oranında artış kaydetti."
 date: 2026-11-06T10:07:14.000Z
 category: "piyasalar"

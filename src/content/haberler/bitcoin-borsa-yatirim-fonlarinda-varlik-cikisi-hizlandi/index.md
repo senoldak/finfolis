@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin borsa yatırım fonlarında varlık çıkışı hızlandı"
+title: "Bitcoin Borsa Yatırım Fonlarında Varlık Çıkışı Hızlandı"
 description: "ABD'de işlem gören spot Bitcoin borsa yatırım fonlarındaki net varlıklar, kuantum teknolojilerine yönelik endişelerin etkisiyle bir haftada yüzde 21'den fazla azaldı. Fonlardan gerçekleşen 1,8 milyar dolarlık net çıkış, kayıtlara geçen en büyük ikinci haftalık düşüş oldu."
 date: 2026-12-07T08:40:22.000Z
 category: "kripto"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Kuantum güvenli Bitcoin önerisinin beklenmesi"
-tablo: {"baslik":"Bitcoin ETF çıkış verileri","sutunlar":["Kategori","Tutar (Milyar Dolar)"],"satirlar":[["Haftalık Net Çıkış","1,8"],["6 Haftalık Toplam Çıkış","7,8"],["Yılbaşından Bu Yana Çıkış","7,2"]]}
-grafik: {"baslik":"Spot Bitcoin ETF net varlık değişimi","simge":"sepet","birimEtiket":"milyar dolar","birim":5,"satirlar":[{"etiket":"Önceki hafta","metin":"71,34","deger":71.34},{"etiket":"Geçen hafta sonu","metin":"56","deger":56}]}
+tablo: {"baslik":"Bitcoin ETF Çıkış Verileri","sutunlar":["Kategori","Tutar (Milyar Dolar)"],"satirlar":[["Haftalık Net Çıkış","1,8"],["6 Haftalık Toplam Çıkış","7,8"],["Yılbaşından Bu Yana Çıkış","7,2"]]}
+grafik: {"baslik":"Spot Bitcoin ETF Net Varlık Değişimi","simge":"sepet","birimEtiket":"milyar dolar","birim":5,"satirlar":[{"etiket":"Önceki hafta","metin":"71,34","deger":71.34},{"etiket":"Geçen hafta sonu","metin":"56","deger":56}]}
 why_matters: "Kuantum teknolojilerine yönelik endişeler, dijital varlık piyasasında yatırımcı davranışlarını ve fon varlıklarını doğrudan etkileyerek kısa vadeli fiyat dalgalanmalarına yol açabiliyor."
 key_points:
   - "Spot Bitcoin ETF varlıkları 56 milyar dolara geriledi."

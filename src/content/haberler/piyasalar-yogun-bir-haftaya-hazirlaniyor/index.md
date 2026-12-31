@@ -1,5 +1,5 @@
 ---
-title: "Piyasalar yoğun bir haftaya hazırlanıyor"
+title: "Piyasalar Yoğun Bir Haftaya Hazırlanıyor"
 description: "Yatırımcılar Eli Lilly ve Johnson & Johnson etkinlikleri, Micron'un hisse geri alım kısıtlamalarının kalkması, Merkez Bankası kararı ve Costco bilançosunu takip edecek. Gelişmeler 7 Aralık 2026 ile başlayan haftada yaşanacak."
 date: 2026-12-06T16:09:14.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Çin kripto madenciliği tanımını genişleten taslak duyurdu"
+title: "Çin Kripto Madenciliği Tanımını Genişleten Taslak Duyurdu"
 description: "Çin Ulusal Kalkınma ve Reform Komisyonu madencilik tanımını ithalat, üretim, satış ve onarım faaliyetlerini alacak şekilde genişleten bir taslak duyuru yayımladı. Taslak için kamuoyu görüşü 21 Ocak 2027 tarihine kadar alınacak."
 date: 2026-12-23T16:00:00.000Z
 category: "kripto"

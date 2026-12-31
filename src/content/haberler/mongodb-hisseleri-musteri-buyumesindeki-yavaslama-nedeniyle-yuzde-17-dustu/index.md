@@ -1,5 +1,5 @@
 ---
-title: "MongoDB hisseleri müşteri büyümesindeki yavaşlama nedeniyle yüzde 17 düştü"
+title: "MongoDB Hisseleri Müşteri Büyümesindeki Yavaşlama Nedeniyle Yüzde 17 Düştü"
 description: "Veritabanı şirketi gelir ve kâr beklentilerini aşmasına rağmen net yeni müşteri eklemelerindeki keskin düşüş yatırımcıları endişelendirdi. Şirket hisseleri 2 Aralık 2026 tarihinde yayımlanan rapordan sonra yüzde 15 ile yüzde 17 arasında geriledi."
 date: 2026-12-02T17:40:13.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2 Aralık 2026"
   olay: "Mali üçüncü çeyrek raporunun yayımlanması"
-grafik: {"baslik":"Mali üçüncü çeyrekte net yeni müşteri kazanımı","simge":"sepet","birimEtiket":"kişi","birim":200,"satirlar":[{"etiket":"Önceki Çeyrekler","metin":"2.500","deger":2500},{"etiket":"Mali 3. Çeyrek 2027","metin":"1.300","deger":1300}]}
+grafik: {"baslik":"Mali Üçüncü Çeyrekte Net Yeni Müşteri Kazanımı","simge":"sepet","birimEtiket":"kişi","birim":200,"satirlar":[{"etiket":"Önceki Çeyrekler","metin":"2.500","deger":2500},{"etiket":"Mali 3. Çeyrek 2027","metin":"1.300","deger":1300}]}
 why_matters: "Şirketin gelir ve kâr hedeflerini aşmasına rağmen müşteri kazanım hızındaki düşüş, yatırımcılar tarafından büyüme potansiyeline dair bir uyarı işareti olarak algılandı."
 key_points:
   - "MongoDB hisseleri, müşteri büyümesindeki yavaşlama nedeniyle yüzde 15 ile yüzde 17 arasında değer kaybetti."

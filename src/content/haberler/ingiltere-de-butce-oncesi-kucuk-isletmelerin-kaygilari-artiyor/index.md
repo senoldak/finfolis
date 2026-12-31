@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de bütçe öncesi küçük işletmelerin kaygıları artıyor"
+title: "İngiltere'de Bütçe Öncesi Küçük İşletmelerin Kaygıları Artıyor"
 description: "Bütçe açıklamasına günler kala, Hazine Bakanı John Healey'nin seçim bölgesindeki küçük işletme sahipleri artan maliyetler ve vergiler nedeniyle istihdam yaratmakta zorlandıklarını belirtiyor. Barnsley ve Rotherham Ticaret Odası, genç işsizliği kriziyle mücadele için doğrudan adım çağrısında bulundu."
 date: 2026-10-25T07:01:05.000Z
 category: "piyasalar"

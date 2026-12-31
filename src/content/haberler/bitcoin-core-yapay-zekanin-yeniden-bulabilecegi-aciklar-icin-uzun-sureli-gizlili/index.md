@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin Core yapay zekanın yeniden bulabileceği açıklar için uzun süreli gizlilik kısıtlamalarını kaldırdı"
+title: "Bitcoin Core Yapay Zekanın Yeniden Bulabileceği Açıklar İçin Uzun Süreli Gizlilik Kısıtlamalarını Kaldırdı"
 description: "Bitcoin Core, büyük dil modellerinin kolayca bulabileceği güvenlik açıklarında düzeltme ve duyuru süreçlerini hızlandırmak için güvenlik politikasını değiştirdi. Chaincode Labs geliştiricisi Antoine Poinsot tarafından duyurulan bu karar perşembe günü alındı."
 date: 2026-10-23T17:06:32.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Husilerin Taiz saldırısında bir kadın hayatını kaybetti"
+title: "Husilerin Taiz Saldırısında Bir Kadın Hayatını Kaybetti"
 description: "Husilerin Yemen'in Taiz kentinde düzenlediği saldırılarda bir kadın hayatını kaybetti, beş sivil yaralandı. Aden'e giriş olasılığı piyasalar tarafından takip ediliyor."
 date: 2026-10-17T04:59:47.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "Husi güçlerinin Aden'e giriş ihtimaline yönelik piyasa vade tarihi"
-tablo: {"baslik":"Aden'e Husi giriş olasılığı sözleşme oranları","sutunlar":["Tarih","Oran"],"satirlar":[["31 Ekim 2026","yüzde 4,3"],["1 Aralık 2026","yüzde 14,5"],["31 Aralık 2026","yüzde 26"]]}
+tablo: {"baslik":"Aden'e Husi Giriş Olasılığı Sözleşme Oranları","sutunlar":["Tarih","Oran"],"satirlar":[["31 Ekim 2026","yüzde 4,3"],["1 Aralık 2026","yüzde 14,5"],["31 Aralık 2026","yüzde 26"]]}
 why_matters: "Taiz'deki çatışmaların derinleşmesi ve Husi güçlerinin stratejik noktalar ile Aden'e yönelik hareketlilik ihtimali, bölgedeki jeopolitik gerilimi artırarak piyasalarda farklı vadelerde fiyatlanıyor."
 key_points:
   - "Taiz'deki saldırılarda bir kadın hayatını kaybetti, beş sivil yaralandı."

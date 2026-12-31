@@ -11,7 +11,7 @@ dizi:
   sira: 2
   toplam: 6
 uretim: yazi-isleri
-title: "BIS: borcu yüksek gelişmiş ülkelerde tahvil faizi daha çok arttı"
+title: "BIS: Borcu Yüksek Gelişmiş Ülkelerde Tahvil Faizi Daha Çok Arttı"
 description: "BIS'in Aralık 2026 raporuna göre uzun vadeli tahvil faizleri kamu borcu yüksek gelişmiş ülkelerde daha çok yükseldi. ECB ve IMF verileri sekiz Avrupa ülkesinde benzer bir ayrım gösteriyor."
 category: "piyasalar"
 why_matters: "Gelişmiş ülkeler borçlarının bir bölümünü 2026 ve 2027'de yeniden finanse edecek. BIS raporu, yükselen faizin borç servisi maliyetini de yukarı çektiğini gösteriyor."
@@ -27,7 +27,7 @@ Avrupa ülkeleri arasında da bu ayrımın örnekleri var. Fransa'nın on yıl v
 
 Kutunun yazarları, borcun faizi hangi yollardan yukarı itebileceğini anlatırken faiz artışının tamamını borca bağlamıyor: Çoğu gelişmiş ülkede ağırlık, beklenen politika faizindeki yükselişte. Türkiye'deki okuru ilgilendiren yan, gelişmiş ve yükselen piyasa ekonomileri arasındaki ayrım: Gelişmiş ülkeler için ölçülen bağ, başka bir ülke grubuna olduğu gibi taşınamıyor.
 
-## Net borcu yüksek dört ülkede faiz daha çok yükseldi
+## Net Borcu Yüksek Dört Ülkede Faiz Daha Çok Yükseldi
 
 BIS'in bulgusunu, Avrupa Merkez Bankası'nın (ECB) aylık faiz istatistikleri ile IMF'nin borç verilerini yan yana koyarak sınadık. Baktığımız sekiz ülkeden İtalya, Fransa, Belçika ve İspanya net borcu yüksek dörtlüyü oluşturuyor; Almanya, Hollanda, İsveç ve Lüksemburg'da oran daha düşük. Net borç, devletin borç araçlarına karşılık gelen finansal varlıkları brüt borçtan düşülerek bulunuyor.
 
@@ -50,7 +50,7 @@ Borcu düşük grupta da benzer bir sapma var. Lüksemburg'un net borcu sıfıra
 
 Avrupa dışından bir örnek olan ABD'de net borç oranı %98,4; on yıllık Hazine tahvili getirisi aynı aylar arasında 0,83 puan arttı. ABD serisi farklı tanımla hesaplandığı için ortalamalara katmadık; [ABD Hazine tahvili faizlerindeki yükseliş](/haber/abd-hazine-tahvili-faizlerinde-yukselis/) ayrı bir haberde yer alıyor.
 
-## BIS'in ölçtüğü ilişki güçlü, nedeni ise ayrıca tartışılıyor
+## BIS'in Ölçtüğü İlişki Güçlü, Nedeni İse Ayrıca Tartışılıyor
 
 Kutudaki grafik sekiz ülkeyle sınırlı değil; ABD, Japonya, Birleşik Krallık, Kanada, Avustralya ve İsviçre de aynı düzlemde yer alıyor. Yatay eksende genel yönetim borcunun GSYH'ye oranı, dikey eksende on yıllık faizin 2025 yılının sonundan bu yana değişimi bulunuyor.
 
@@ -58,7 +58,7 @@ Gelişmiş ülkeler için çizilen doğrunun R-kare değeri 0,67; bu ölçü bir
 
 Yazarlar da mali kaygıların etkisini olasılık kipiyle anlatıyor: “growing concerns about fiscal sustainability may have put upward pressure on yields in some countries”. Türkçesiyle, kamu maliyesinin sürdürülebilirliğine ilişkin artan kaygılar bazı ülkelerde faizleri yukarı itmiş olabilir.
 
-## Borç kaygısı faizin iki bileşenini de yükseltebilir
+## Borç Kaygısı Faizin İki Bileşenini de Yükseltebilir
 
 Uzun vadeli tahvil faizi çoğu zaman iki parçaya ayrılarak inceleniyor. ABD Merkez Bankası (Fed) çalışanlarının hazırladığı bir nota göre ilk parça politika faizinin beklenen seyri, ikincisi vade primi, yani uzun vadeli tahvil tutan yatırımcının üstlendiği faiz riskinin karşılığı. Aynı not, bu ayrımın piyasa fiyatlarında doğrudan görünmediğini ve modellerle tahmin edildiğini söylüyor.
 
@@ -68,7 +68,7 @@ Yazarlar 2026'daki artışta iki bileşenin de payı olduğunu, çoğu gelişmi�
 
 Vade primi için de tek bir açıklama verilmiyor; gelecekteki para politikasına ve doğal faize ilişkin belirsizlik, mali kaygılarla aynı listede yer alıyor. Kamu borcu bu çerçevede faiz artışının olası kaynaklarından biri ve ülkeler arasındaki farkı anlamaya yarıyor; ortak yükselişin bütününü açıklamıyor.
 
-## Fransa ile Almanya arasındaki makas eylülden sonra açıldı
+## Fransa ile Almanya Arasındaki Makas Eylülden Sonra Açıldı
 
 Biri yüksek, öteki düşük borçlu iki büyük euro bölgesi ülkesi yan yana konduğunda ayrışmanın zamanı da görünüyor. Aralık 2025'te Fransa'nın on yıllık faizi Almanya'nınkinden 0,75 puan yüksekti. Kasım 2026'da fark 1,52 puana ulaştı.
 
@@ -81,7 +81,7 @@ Rapor bu dönemi ülkeye özgü gelişmelerle anlatıyor: Eylül sonundan itibar
 
 Fransa örneği, borç oranının neden tek başına yeterli bir ölçü olmadığını da gösteriyor. Net borcu daha yüksek olan İtalya'da faiz Kasım 2026'da ortalama %4,50 ile Fransa'nın altındaydı. Faiz düzeyi borç sırasını izlemiyor; BIS'in Fransa anlatımında da mali kaygıların yanına ülke içindeki belirsizlik ekleniyor.
 
-## Yükselen faiz borcun maliyetine de yansıyor
+## Yükselen Faiz Borcun Maliyetine de Yansıyor
 
 İlişki ters yönde de işleyebilir. BIS kutusuna göre mali sürdürülebilirliğin bozulması faizleri yukarı itebilir, bu da borçlanma maliyeti ile kamu maliyesi arasında birbirini besleyen olumsuz bir döngü yaratabilir. Döngü, yazarların kurduğu bir olasılık; gerçekleştiği söylenmiyor.
 
@@ -94,7 +94,7 @@ IMF, Ekim 2026 tarihli Dünya Ekonomik Görünümü'nde borç oranının yüksel
 ![Eğim grafiği: IMF iki ülke grubunda da brüt borç oranının yükseleceğini öngörüyor: 2025 yılında: Gelişmiş ekonomiler: %108, Yükselen ve gelişmekte: %74; 2031 yılında: Gelişmiş ekonomiler: %115, Yükselen ve gelişmekte: %84.](./graf-5.svg)
 *Brüt kamu borcunun GSYH'ye oranı, yüzde; son yıl IMF tahmini. Kaynak: IMF.*
 
-## Türkiye'nin borç oranı düşük, gelişmiş ülke örüntüsü ona uygulanamıyor
+## Türkiye'nin Borç Oranı Düşük, Gelişmiş Ülke Örüntüsü Ona Uygulanamıyor
 
 IMF, Türkiye'de genel yönetim net borcunun 2026'da GSYH'nin %18,3'ü olacağını tahmin ediyor; 2025 yılında oran %18,0 düzeyindeydi. Gelişmiş ekonomiler için 2026 yılı tahmini ise %79,1. Brüt borçta da benzer bir mesafe var: Türkiye'de %22,5, gelişmiş ekonomilerde %107,8.
 
@@ -105,7 +105,7 @@ Türkiye'nin net borç oranı, incelediğimiz ülkelerden İsveç ile Hollanda'n
 
 [Politika faizi ile enflasyon arasındaki fark](/haber/politika-faizi-ile-enflasyon-farki-eylul-2026/) ve [TCMB'nin ekim ayı faiz kararı](/haber/tcmb-faiz-karari-ekim-2026-fonlama-maliyeti/) ayrı haberlerde yer alıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Bu bölüm için Aralık 2026 tarihli Üç Aylık Değerlendirme'nin basılı beşinci ve altıncı sayfalarını okuduk. Borç ile faiz ilişkisini anlatan kutu imzalı; sayfadaki nota göre görüşler yazarlarına ait ve BIS'in ya da üye merkez bankalarının görüşünü yansıtmayabilir.
 

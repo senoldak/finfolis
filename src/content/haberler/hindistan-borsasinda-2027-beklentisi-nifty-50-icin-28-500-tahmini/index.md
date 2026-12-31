@@ -1,5 +1,5 @@
 ---
-title: "Hindistan borsasında 2027 beklentisi: Nifty 50 için 28.500 tahmini"
+title: "Hindistan Borsasında 2027 Beklentisi: Nifty 50 İçin 28.500 Tahmini"
 description: "Goldman Sachs, Hindistan borsasının 2027 yılında güçlü bir toparlanma sürecine gireceğini öngörüyor. Kurum, Nifty 50 endeksinin 2027 sonuna kadar 28.500 seviyesine ulaşmasını bekliyor."
 date: 2026-12-05T03:47:38.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "25.607"
   - etiket: "Kâr büyümesi (2026)"
     deger: "yüzde 11"
-tablo: {"baslik":"Şirket kâr büyüme beklentileri","sutunlar":["Dönem","Büyüme Oranı"],"satirlar":[["2026","yüzde 11"],["2027","yüzde 15"],["2028","yüzde 15"]]}
-grafik: {"baslik":"Şirket kâr büyüme tahmini","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"2026","metin":"11","deger":11},{"etiket":"2027","metin":"15","deger":15},{"etiket":"2028","metin":"15","deger":15}]}
+tablo: {"baslik":"Şirket Kâr Büyüme Beklentileri","sutunlar":["Dönem","Büyüme Oranı"],"satirlar":[["2026","yüzde 11"],["2027","yüzde 15"],["2028","yüzde 15"]]}
+grafik: {"baslik":"Şirket Kâr Büyüme Tahmini","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"2026","metin":"11","deger":11},{"etiket":"2027","metin":"15","deger":15},{"etiket":"2028","metin":"15","deger":15}]}
 why_matters: "Hindistan piyasalarındaki bu beklenti, küresel yatırımcıların çeşitlendirme arayışları ve bölgedeki ekonomik toparlanma potansiyeli açısından önem taşıyor."
 key_points:
   - "Nifty 50 endeksinin 2027 sonuna kadar 28.500 seviyesine ulaşması öngörülüyor."

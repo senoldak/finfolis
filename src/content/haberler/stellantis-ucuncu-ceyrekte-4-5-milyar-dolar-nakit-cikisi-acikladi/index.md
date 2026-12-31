@@ -1,5 +1,5 @@
 ---
-title: "Stellantis üçüncü çeyrekte 4,5 milyar dolar nakit çıkışı açıkladı"
+title: "Stellantis Üçüncü Çeyrekte 4,5 Milyar Dolar Nakit Çıkışı Açıkladı"
 description: "Otomotiv devi Stellantis, yılın üçüncü çeyreğinde 4,5 milyar dolar nakit açığı yaşadı. Şirket, kârlılığı artırma stratejisini sürdürüyor."
 date: 2026-10-28T11:39:48.000Z
 category: "piyasalar"

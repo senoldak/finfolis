@@ -1,5 +1,5 @@
 ---
-title: "Doğal gaz stokları beklentinin üzerinde azaldı"
+title: "Doğal Gaz Stokları Beklentinin Üzerinde Azaldı"
 description: "Enerji Bilgi İdaresi'nin (EIA) 28 Aralık 2026 tarihli raporuna göre, doğal gaz stokları 101 milyar fit küp azaldı. Bu düşüş, 100 milyar fit küplük piyasa beklentisini geride bıraktı."
 date: 2026-12-28T11:00:25.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "100 milyar fit küp"
   - etiket: "Önceki hafta düşüşü"
     deger: "55 milyar fit küp"
-grafik: {"baslik":"Doğal gaz stoklarındaki haftalık düşüş","simge":"sepet","birimEtiket":"milyar fit küp","birim":10,"satirlar":[{"etiket":"Önceki hafta","metin":"55","deger":55},{"etiket":"Bu hafta","metin":"101","deger":101}]}
+grafik: {"baslik":"Doğal Gaz Stoklarındaki Haftalık Düşüş","simge":"sepet","birimEtiket":"milyar fit küp","birim":10,"satirlar":[{"etiket":"Önceki hafta","metin":"55","deger":55},{"etiket":"Bu hafta","metin":"101","deger":101}]}
 why_matters: "Enerji stoklarındaki değişim, arz-talep dengesini yansıttığı için piyasalarda fiyat hareketlerini tetikleyebilir ve enerji sektörüne dayalı ekonomileri etkileyebilir."
 key_points:
   - "Doğal gaz stoklarında 101 milyar fit küplük düşüş yaşandı."

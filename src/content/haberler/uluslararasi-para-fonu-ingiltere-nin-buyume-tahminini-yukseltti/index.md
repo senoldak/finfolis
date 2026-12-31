@@ -1,5 +1,5 @@
 ---
-title: "Uluslararası Para Fonu İngiltere'nin büyüme tahminini yükseltti"
+title: "Uluslararası Para Fonu İngiltere'nin Büyüme Tahminini Yükseltti"
 description: "Uluslararası Para Fonu, İngiltere'nin bu yıla ilişkin büyüme tahminini yukarı yönlü revize etti. Fon, bu yıl gayri safi yurt içi hasıla büyümesinin yüzde 1,3 olacağını öngörüyor."
 date: 2026-10-13T06:20:03.000Z
 category: "ekonomi"

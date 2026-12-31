@@ -1,5 +1,5 @@
 ---
-title: "Hint bilişim hisseleri yükselişte"
+title: "Hint Bilişim Hisseleri Yükselişte"
 description: "Hint bilişim hisseleri, 21 Ekim 2026 tarihinde güçlü bilanço açıklamaları ve küresel aracı kurum Jefferies'in olumlu değerlendirmeleriyle yükseliş yaşadı. Nifty IT endeksi yüzde 2,6 oranında değer kazandı."
 date: 2026-10-21T05:36:15.000Z
 category: "piyasalar"

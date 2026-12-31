@@ -1,5 +1,5 @@
 ---
-title: "Suudi Arabistan liderliğindeki koalisyon Riyad'a yönelik füzelerin imha edildiğini açıkladı"
+title: "Suudi Arabistan Liderliğindeki Koalisyon Riyad'a Yönelik Füzelerin İmha Edildiğini Açıkladı"
 description: "İran destekli Husilerin Suudi Arabistan'ın başkenti Riyad'a doğru seyir füzeleri ve dronlar fırlattığı bildirildi. Çatışmaların tırmandığı dönemde petrol fiyatlarında yaşanan değişimler piyasalarda takip ediliyor."
 date: 2026-12-01T04:06:48.000Z
 category: "piyasalar"

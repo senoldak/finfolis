@@ -1,5 +1,5 @@
 ---
-title: "Nvidia yönetim kurulunun sigorta tercihleri dava sürecinde tartışma yaratıyor"
+title: "Nvidia Yönetim Kurulunun Sigorta Tercihleri Dava Sürecinde Tartışma Yaratıyor"
 description: "Nvidia, yöneticilerini ve yönetim kurulunu korumak amacıyla yaklaşık 1 milyar dolar değerinde yönetici sorumluluk sigortası teminatı oluşturdu. Şirkete yönelik devam eden davalar ve soruşturmalar sürerken, bu sigorta hamlesi hissedarlar arasında soru işaretlerine yol açıyor."
 date: 2026-11-25T22:04:58.000Z
 category: "piyasalar"

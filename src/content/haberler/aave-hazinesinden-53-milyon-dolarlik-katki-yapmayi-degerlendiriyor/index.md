@@ -1,5 +1,5 @@
 ---
-title: "Aave hazinesinden 53 milyon dolarlık katkı yapmayı değerlendiriyor"
+title: "Aave Hazinesinden 53 Milyon Dolarlık Katkı Yapmayı Değerlendiriyor"
 description: "Teklif, Kelp saldırısının ardından Ethereum'daki batık borçların kapatılmasını hedefliyor. Süreç, aralık ayındaki piyasa hareketleriyle desteklendi."
 date: 2026-12-18T12:00:07.000Z
 category: "kripto"

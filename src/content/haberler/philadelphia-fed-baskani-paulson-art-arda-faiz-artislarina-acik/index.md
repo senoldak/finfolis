@@ -1,5 +1,5 @@
 ---
-title: "Philadelphia Fed Başkanı Paulson art arda faiz artışlarına açık"
+title: "Philadelphia Fed Başkanı Paulson Art Arda Faiz Artışlarına Açık"
 description: "Philadelphia Fed Başkanı Anna Paulson, enflasyonla mücadele kapsamında önümüzdeki dönemde art arda faiz artışlarını değerlendirebileceğini belirtti. Paulson, hanehalkı ve işletmelerin uyum sağlaması için planlı bir ilerleyişin önemine dikkat çekti."
 date: 2026-11-22T18:00:50.000Z
 category: "piyasalar"

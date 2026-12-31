@@ -1,5 +1,5 @@
 ---
-title: "Amerikan Merkez Bankası faiz oranlarını sabit tuttu"
+title: "Amerikan Merkez Bankası Faiz Oranlarını Sabit Tuttu"
 description: "Amerika Birleşik Devletleri Merkez Bankası, artan enflasyona rağmen faiz oranlarını yüzde 3,75 ila yüzde 4,00 aralığında sabit tuttu. Karar, 3 Kasım 2026 tarihinde yapılacak ara seçimlere günler kala alındı."
 date: 2026-10-29T04:45:00.000Z
 category: "ekonomi"

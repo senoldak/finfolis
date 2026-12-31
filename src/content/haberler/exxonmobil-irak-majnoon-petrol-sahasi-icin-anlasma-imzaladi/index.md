@@ -1,5 +1,5 @@
 ---
-title: "ExxonMobil, Irak'taki Majnoon petrol sahası için anlaşma imzaladı"
+title: "ExxonMobil, Irak'taki Majnoon Petrol Sahası İçin Anlaşma İmzaladı"
 description: "Irak'ın güneyindeki Majnoon petrol sahasında üretimi artırmak amacıyla ExxonMobil ile bir ön protokol imzalandı. Anlaşma, sahadaki günlük üretimin 970.000 varile çıkarılmasını hedefliyor."
 date: 2026-12-17T14:58:55.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "38 milyar varil"
   - etiket: "Kurtarılabilir Rezerv"
     deger: "12,6 milyar varil"
-tablo: {"baslik":"Majnoon Petrol sahası verileri","sutunlar":["Veri Türü","Miktar"],"satirlar":[["Yerinde Petrol Rezervi","38 milyar varil"],["Geri Kazanılabilir Rezerv","12,6 milyar varil"],["Mevcut Günlük Üretim","200.000 varil"],["Hedeflenen Günlük Üretim","970.000 varil"]]}
+tablo: {"baslik":"Majnoon Petrol Sahası Verileri","sutunlar":["Veri Türü","Miktar"],"satirlar":[["Yerinde Petrol Rezervi","38 milyar varil"],["Geri Kazanılabilir Rezerv","12,6 milyar varil"],["Mevcut Günlük Üretim","200.000 varil"],["Hedeflenen Günlük Üretim","970.000 varil"]]}
 why_matters: "Bu anlaşma, Irak'ın petrol üretim kapasitesini artırma hedefinin yanı sıra, ABD ile siyasi ilişkileri güçlendirme potansiyeli taşıyor."
 key_points:
   - "Majnoon sahasında günlük üretim hedefi 970.000 varil olarak belirlendi."

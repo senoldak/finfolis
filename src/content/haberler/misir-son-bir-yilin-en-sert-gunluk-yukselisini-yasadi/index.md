@@ -1,5 +1,5 @@
 ---
-title: "Mısır son bir yılın en sert günlük yükselişini yaşadı"
+title: "Mısır Son Bir Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "Mısır, 27 Kasım 2026 günü bir önceki kapanışa göre yüzde 5,3 yükselerek 463,00 sent seviyesinden kapandı."
 date: 2026-11-26T21:00:00.000Z
 category: "piyasalar"

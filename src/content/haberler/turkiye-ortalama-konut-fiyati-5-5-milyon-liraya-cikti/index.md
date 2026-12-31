@@ -1,5 +1,5 @@
 ---
-title: "Türkiye'de ortalama konut fiyatı 5,5 milyon liraya çıktı"
+title: "Türkiye'de Ortalama Konut Fiyatı 5,5 Milyon Liraya Çıktı"
 description: "Endeksa verilerine göre kasım ayında konut fiyatları nominal olarak yüzde 19,2 arttı, reel olarak ise yüzde 8,4 geriledi."
 date: 2026-12-25T07:26:13.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.IRwPI9YG3xvMURco.i7iZdyQ3CExQdQbj2axzCUOIlgUMF7dATJyxCvb4cykgu0l4Wak9U504UDEV1g0oTACd4BP1zLCYFgA8xsQPPdJ0uU8yRgboXfHl/p9Dn8lmpEqZ2LblpkxttMKIOS+6FMfmiLSHHIC3TOq0XBOrmbMEwQfi1jRUC6ZD5JfyHdUUPWPp9uzuclaRs7Y81/bkN7nAxpvwNyohMc048yVTb5ExMoQaQhj4"
-tablo: {"baslik":"Şehirlere göre ortalama Konut fiyatları","sutunlar":["Şehir","Ortalama Fiyat (Milyon Lira)"],"satirlar":[["İstanbul","7,85"],["İzmir","6,77"],["Antalya","6,24"],["Ankara","5,43"],["Bursa","4,96"]]}
+tablo: {"baslik":"Şehirlere Göre Ortalama Konut Fiyatları","sutunlar":["Şehir","Ortalama Fiyat (Milyon Lira)"],"satirlar":[["İstanbul","7,85"],["İzmir","6,77"],["Antalya","6,24"],["Ankara","5,43"],["Bursa","4,96"]]}
 why_matters: "Konut fiyatlarındaki nominal artış ve reel gerileme, yüksek enflasyon ortamında gayrimenkul piyasasının alım gücü ve yatırım dinamikleri açısından yakından izleniyor."
 cover: kapak.png
 coverAlt: "Küresel · Türkiye'de ortalama konut fiyatı 5,5 milyon liraya çıktı"

@@ -1,5 +1,5 @@
 ---
-title: "Yapı Kredi (YKBNK) son bir yılın zirvesinden yüzde 30'un üzerinde geriledi"
+title: "Yapı Kredi (YKBNK) Son Bir Yılın Zirvesinden Yüzde 30'un Üzerinde Geriledi"
 description: "Yapı Kredi (YKBNK), son 12 ayın en yüksek kapanışı olan 44,02 TL seviyesinin yüzde 30,5 altında; son kapanış 30,60 TL."
 date: 2026-12-15T21:00:00.000Z
 category: "borsa"

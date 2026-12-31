@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve kripto paralar düşüşte · 21 Kasım, açılış"
+title: "Küresel Piyasalar ve Kripto Paralar Düşüşte · 21 Kasım, Açılış"
 description: "Küresel piyasalarda yaşanan gerileme ile birlikte Bitcoin ve diğer kripto paralar değer kaybetti. Diğer taraftan hisse senedi piyasalarında da hareketlilik sürüyor."
 date: 2026-11-21T09:15:00.000Z
 category: "ekonomi"

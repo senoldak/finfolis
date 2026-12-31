@@ -1,5 +1,5 @@
 ---
-title: "Charter büyüme için maliyetleri azaltacak"
+title: "Charter Büyüme İçin Maliyetleri Azaltacak"
 description: "Charter Communications, büyümeyi yeniden canlandırmak amacıyla önümüzdeki 18 ay içinde 2 milyar dolar tutarında yıllık işletme maliyeti tasarrufu yapacağını açıkladı. Şirket, üçüncü çeyrekte 14,9 milyar dolar gelir bildirdi."
 date: 2026-11-06T14:33:16.000Z
 category: "ekonomi"

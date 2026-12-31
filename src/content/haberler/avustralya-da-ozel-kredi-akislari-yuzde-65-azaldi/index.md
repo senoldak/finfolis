@@ -1,5 +1,5 @@
 ---
-title: "Avustralya'da özel kredi akışları yüzde 65 azaldı"
+title: "Avustralya'da Özel Kredi Akışları Yüzde 65 Azaldı"
 description: "Ülkenin özel borç fonları, yılın başından eylüle kadar olan dönemde net 2,2 milyar Avustralya doları çekti. Bu rakam geçen yılın aynı dönemine göre yüzde 65 düşüş gösterdi."
 date: 2026-12-08T20:52:25.000Z
 category: "piyasalar"

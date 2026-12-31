@@ -1,5 +1,5 @@
 ---
-title: "Japonya 938 milyar dolarlık rekor bütçe hazırladı"
+title: "Japonya 938 Milyar Dolarlık Rekor Bütçe Hazırladı"
 description: "Japonya hükümeti, gelecek mali yıl için 151,7 trilyon yenlik rekor bir bütçe planlıyor. Güçlü vergi gelirleri sayesinde yeni borçlanma miktarı 39,5 trilyon yen ile sınırlandırıldı."
 date: 2026-12-23T05:07:14.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "100 trilyon yen"
   - etiket: "Ekonomik büyüme desteği"
     deger: "13 trilyon yen"
-tablo: {"baslik":"Bütçe ve borçlanma verileri","sutunlar":["Kalem","Tutar (Trilyon Yen)"],"satirlar":[["Gelecek mali yıl bütçesi","151,7"],["Bu mali yıl bütçesi","122,3"],["Yeni borçlanma hedefi","39,5"],["Beklenen vergi geliri","100"]]}
+tablo: {"baslik":"Bütçe ve Borçlanma Verileri","sutunlar":["Kalem","Tutar (Trilyon Yen)"],"satirlar":[["Gelecek mali yıl bütçesi","151,7"],["Bu mali yıl bütçesi","122,3"],["Yeni borçlanma hedefi","39,5"],["Beklenen vergi geliri","100"]]}
 why_matters: "Japonya'nın borçlanma limitlerini koruma çabası, ülkenin mali sürdürülebilirliğine dair piyasa güvenini yönetmek açısından kritik bir öneme sahip."
 key_points:
   - "Gelecek mali yıl bütçesi 151,7 trilyon yen olarak belirlendi"

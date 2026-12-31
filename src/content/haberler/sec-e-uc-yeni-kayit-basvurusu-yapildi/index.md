@@ -1,5 +1,5 @@
 ---
-title: "SEC'e üç yeni kayıt başvurusu yapıldı"
+title: "SEC'e Üç Yeni Kayıt Başvurusu Yapıldı"
 description: "ABD Menkul Kıymetler ve Borsa Komisyonu'na (SEC) 3 Aralık 2026 tarihinde üç farklı şirket kayıt başvurusu yaptı. Başvurular arasında halka arz ve borsa yatırım fonlarına ilişkin dosyalar yer alıyor."
 date: 2026-12-03T22:27:19.000Z
 category: "borsa"

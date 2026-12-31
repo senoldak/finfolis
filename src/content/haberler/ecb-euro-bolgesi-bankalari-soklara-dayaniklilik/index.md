@@ -11,7 +11,7 @@ dizi:
   sira: 5
   toplam: 5
 uretim: yazi-isleri
-title: "ECB'ye göre euro bölgesi bankaları şoklara dayanacak konumda"
+title: "ECB'ye Göre Euro Bölgesi Bankaları Şoklara Dayanacak Konumda"
 description: "ECB'nin Kasım 2026 raporu bankaların şoklara dayanacak konumda olduğunu söylüyor. Kârlılık bir yılda arttı; sermaye ve likidite oranları geriledi ama eşiğin üzerinde kaldı."
 category: ekonomi
 why_matters: "Kârlılık, sorunlu kredi ve sermaye oranları, euro bölgesi bankalarının durumunu farklı yönlerden gösteriyor. Bu oranların hepsi aynı yönde ilerlemiyor ve ülkeden ülkeye farklılaşıyor."
@@ -27,7 +27,7 @@ Euro bölgesindeki büyük bankaların özkaynak kârlılığı 2026'nın üçü
 
 Kârlılık ve sermayenin yanında iki ölçü daha var: likidite oranı ile geri ödenmesi şüpheli hâle gelen borçları gösteren sorunlu kredi oranı. Sermaye ve likidite oranları, bankalardan istenen düzeylerle karşılaştırılabiliyor. Bu dört ölçü birbirinden ayrıldığında, Avrupa bankalarıyla ilgili bir haberin hangisinden söz ettiği Türkiye'deki okur için de netleşiyor.
 
-## Kârlılık, 2015'ten bu yana ikinci çeyreklerin en yükseğinde
+## Kârlılık, 2015'ten Bu Yana İkinci Çeyreklerin En Yükseğinde
 
 Özkaynak kârlılığı, ECB'nin denetim istatistiklerinde yıl içinde biriken kâr üzerinden hesaplanıp yıllık orana çevriliyor. İkinci çeyrekler yan yana konduğunda 2026'nın %10,72'lik oranı, 2015'te başlayan karşılaştırmanın en yüksek değeri.
 
@@ -42,13 +42,13 @@ Maliyet/gelir oranı, bankanın her birim gelir için ne kadar gider yaptığın
 
 Hesapladığımız uzun dönem farkları daha büyük: 2015'in ikinci çeyreğinden 2026'nın aynı çeyreğine kârlılık 4,56 puan arttı, maliyetlerin gelire oranındaki düşüş 7,55 puan oldu. İki değişim aynı döneme denk geliyor; bu veri, birinin ötekini ne ölçüde açıkladığını göstermiyor.
 
-## Faaliyet kârındaki artış, yükselen karşılıkları telafi etti
+## Faaliyet Kârındaki Artış, Yükselen Karşılıkları Telafi Etti
 
 Bankaların, geri dönmeyebilecek krediler için kârlarından önceden ayırdığı paya kredi zarar karşılığı deniyor. ECB'nin raporuna göre bu pay 2026'nın ilk iki çeyreğinde yıllık %12 arttı.
 
 Aynı rapor, karşılıklar ayrılmadan önceki faaliyet kârındaki artışın bu yükselişi fazlasıyla telafi ettiğini yazıyor. Karşılıkların toplam kredilere oranı ise 2025'in sonundaki düzeyine göre çok az yükseldi. İlk bakışta çelişkili duran bu iki bilgi farklı şeyleri ölçüyor: biri karşılık tutarının yıllık değişimini, öteki karşılıkların kredilere oranının yıl sonundan bu yana değişimini.
 
-## Sorunlu kredi oranı şirket kredilerinde hanehalkı kredilerinden daha yüksek
+## Sorunlu Kredi Oranı Şirket Kredilerinde Hanehalkı Kredilerinden Daha Yüksek
 
 ECB'nin tanımına göre bir kredi, borçlunun geri ödeme yapmasının olası görünmediğine dair işaretler varsa ya da taksitlerdeki gecikme tanımda belirlenen süreyi aşmışsa sorunlu sayılıyor. Rapor, bu kredilerin oranının 2026'nın ikinci çeyreğinde %2,2 ile kaydedilen en düşük düzeyde olduğunu belirtiyor. Oranı iki ondalıkla veren seriye göre 2020'nin ikinci çeyreğinden 2026'nın aynı çeyreğine düşüş 1,33 puan.
 
@@ -62,7 +62,7 @@ Henüz sorunlu sayılmayan ama kredi riski belirgin biçimde artmış krediler a
 
 Rapora göre euro bölgesi dışına verilen krediler, tüketici kredilerinin yaklaşık %30'unu, sorunlu tüketici kredilerinin ise yaklaşık %40'ını oluşturuyor. Tüketici kredilerinin toplam krediler içindeki payı Haziran 2026'da %6,2 ile sınırlıydı.
 
-## Sermaye ve likidite eşiğin üzerinde, bir yıl öncesinin altında
+## Sermaye ve Likidite Eşiğin Üzerinde, Bir Yıl Öncesinin Altında
 
 Sermaye, ECB'nin benzetmesiyle zararlara karşı mali bir yastık. Bu yastığın en nitelikli bölümü, zararı oluştuğu anda karşılayan çekirdek sermaye (CET1); çekirdek sermaye oranı da bu sermayenin risk ağırlıklı varlıklara bölünmesiyle bulunuyor.
 
@@ -82,7 +82,7 @@ Uzun dönemde iki oran farklı seyrediyor. Çekirdek sermaye oranı 2015'in ikin
 
 Bankalar kredilerinin bir bölümünü sentetik risk transferi denen işlemlerle koruma altına alıyor. Rapora göre yaklaşık 630 milyar euroluk krediyi koruyan bu işlemler, bankaların sermaye yükünü hafifletiyor. Dolayısıyla sermaye oranında, bankaların tuttuğu sermayenin yanında bu işlemlerin de payı var.
 
-## Stres testinde en büyük kayıp kredilerden geliyor
+## Stres Testinde En Büyük Kayıp Kredilerden Geliyor
 
 Eşikle üçüncü çeyrekteki sermaye oranı arasındaki fark, oranın bir şokta ne kadar daralacağını söylemiyor; bunu ECB'nin 2025 yılındaki stres testi sınıyor. Bankaların, varsayılan ağır bir ekonomik daralmada üç yıl boyunca ne kaybedeceğini hesaplayan bu test bir tahmin değil.
 
@@ -99,7 +99,7 @@ Kredi zarar karşılıkları sermaye oranını 5,0 puan aşağı çekerken net g
 
 ECB'nin 31 Temmuz 2026 tarihli bültenine göre likidite, stres senaryolarında genel olarak yasal asgari düzeyin üzerinde kaldı; ancak birkaç banka, senaryodaki belirgin sermaye kaybına rağmen likidite ölçülerinde çok az değişiklik hesapladı. Bankalar, jeopolitik gerilimin sermayelerini nasıl azaltacağını anlatırken sık sık kredilerdeki değer kayıplarını öne çıkardı; bu özellikle jeopolitik gelişmelere açık imalat, enerji ve ulaştırma gibi sektörler için geçerliydi. ECB, olumsuz piyasa koşullarında yüksek fiyatla kredi portföyü satılabileceği ya da sermaye bulunabileceği gibi varsayımların fazla iyimser göründüğü örnekler de saptadı.
 
-## Beş büyük ülkede kârlılık ile sermaye oranı aynı sırayı izlemiyor
+## Beş Büyük Ülkede Kârlılık ile Sermaye Oranı Aynı Sırayı İzlemiyor
 
 Euro bölgesi ortalamasının arkasında birbirinden uzak ülke değerleri var: 2026'nın üçüncü çeyreğinde özkaynak kârlılığı İspanya'da %16,04, Almanya'da %7,21'di; aradaki fark 8,83 puan.
 
@@ -112,7 +112,7 @@ Bu eşleşme bir kurala dönüşmüyor. İtalya'da kârlılık %14,66 ile İspan
 
 Kredi bileşimi de ülkeden ülkeye değişiyor; rapora göre tüketici kredilerinin payı Haziran 2026'da Hollanda'da %1,4, İspanya'da %13,2'ydi. Aynı rapor, kârlılığı medyanın üzerindeki ülkelerde müşteri kredilerinin payını %50, medyanın altındakilerde %40 olarak veriyor. Bu yüzden euro bölgesinin geneli için kurulan bir cümle, her ülkenin bankaları için aynı ağırlığı taşımıyor.
 
-## ECB'nin bankalara ilişkin değerlendirmesi banka dışı kuruluşları kapsamıyor
+## ECB'nin Bankalara İlişkin Değerlendirmesi Banka Dışı Kuruluşları Kapsamıyor
 
 Değerlendirmenin ilk sınırı kapsamıyla ilgili: bankalar için söylenen, finansal sistemin tamamı için söylenmiyor. ECB Başkan Yardımcısı'na göre risklerin büyüdüğü bazı banka dışı kuruluşlarda önlemler daha az gelişmiş durumda. Buradaki oranların hiçbiri o kuruluşları ölçmüyor.
 
@@ -124,7 +124,7 @@ Bu üç sınırın yanında ECB'nin kendi uyarısı da duruyor: kurum, bankalar�
 
 Türkiye tarafında faiz ve kredi koşulları başka göstergelerle izleniyor; [politika faizi ile enflasyon arasındaki fark](/haber/politika-faizi-ile-enflasyon-farki-eylul-2026/) ve [kredi kartı faizinin nasıl belirlendiği](/haber/kredi-karti-faizi-nasil-belirlenir-referans-oran-dilimler/) ayrı yazıların konusu.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Finansal İstikrar Raporu'nun Kasım 2026 sayısında kârlılık için basılı 56. sayfadan 59. sayfaya, kredi kalitesi için 64. sayfadan 66. sayfaya kadar olan bölümleri, petrol arzının etkisi için 71. sayfayı, sermaye tamponu uyarısı için 72. sayfayı, risk transferi için 73. sayfayı okuduk. Rapordaki değerlendirmeleri ECB'nin denetim istatistikleri, basın bültenleri ve tanım sayfalarıyla yan yana koyduk.
 

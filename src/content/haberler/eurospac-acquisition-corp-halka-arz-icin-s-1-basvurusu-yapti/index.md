@@ -1,5 +1,5 @@
 ---
-title: "Eurospac Acquisition Corp. halka arz için S-1 başvurusu yaptı"
+title: "Eurospac Acquisition Corp. Halka Arz İçin S-1 Başvurusu Yaptı"
 description: "EuroSPAC Acquisition Corp., halka arz süreci kapsamında 13 Ekim 2026 tarihinde ABD Menkul Kıymetler ve Borsa Komisyonu'na (SEC) S-1 Formu ile kayıt başvurusunda bulundu."
 date: 2026-10-13T20:01:48.000Z
 category: "borsa"

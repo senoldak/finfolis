@@ -135,7 +135,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Salatanın hal maliyeti"
+            baslik="Salatanın Hal Maliyeti"
             ipucu="TL, dört kişilik tarif · Ayın maliyeti mevsimle dalgalanır, kesikli çizgi son on iki ayın ortalamasıdır"
             kaynak="Kaynak: İzmir Büyükşehir Belediyesi hal fiyatları (açık veri), finfolis hesabı."
             siklik="ay"
@@ -148,7 +148,7 @@ const jsonLd = sayfaSemasi({
           />
 
           <ZamanGrafik
-            baslik="Yıllık değişim"
+            baslik="Yıllık Değişim"
             ipucu="Yüzde, bir yıl öncesinin aynı ayına göre · Aynı mevsim karşılaştırıldığı için yaz-kış farkı burada görünmez"
             kaynak="Kaynak: İzmir Büyükşehir Belediyesi hal fiyatları (açık veri), finfolis hesabı."
             siklik="ay"
@@ -161,7 +161,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">{ayYaz(son.ay)}: tabaktaki malzemeler</h2>
+              <h2 class="bolum-baslik">{ayYaz(son.ay)}: Tabaktaki Malzemeler</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -212,7 +212,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 13 ay</h2>
+              <h2 class="bolum-baslik">Son 13 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -237,7 +237,7 @@ const jsonLd = sayfaSemasi({
                   </tbody>
                 </table>
               </div>
-              <h3 class="alt-baslik">Aynı ay, önceki yıllar</h3>
+              <h3 class="alt-baslik">Aynı Ay, Önceki Yıllar</h3>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -262,7 +262,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <section class="bolum prose veri-aciklama">
-            <h2 class="bolum-baslik">Endeks nasıl hesaplanıyor?</h2>
+            <h2 class="bolum-baslik">Endeks Nasıl Hesaplanıyor?</h2>
             <p>
               <strong>Tarif.</strong> Dört kişilik, yaklaşık bir kiloluk bir çoban salatası:{' '}
               {TARIF.map((k) => `${miktarYaz(k)} ${kucuk(k.ad)}`).join(', ')}. Miktarlar finfolis’in seçimidir ve

@@ -1,5 +1,5 @@
 ---
-title: "Costco hisseleri kazanç raporu öncesi değerleniyor"
+title: "Costco Hisseleri Kazanç Raporu Öncesi Değerleniyor"
 description: "Costco hisseleri, 10 Aralık 2026 tarihinde açıklanacak kazanç raporu öncesinde yaklaşık 1.100 dolar seviyesinden işlem görüyor. Şirket hisseleri son 10 yılda temettüler dahil yüzde 774 getiri sağladı."
 date: 2026-11-30T21:36:00.000Z
 category: "piyasalar"

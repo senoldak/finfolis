@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de konut kredisi ödemelerinde artış beklentisi"
+title: "İngiltere'de Konut Kredisi Ödemelerinde Artış Beklentisi"
 description: "İngiltere Merkez Bankası verilerine göre, 2027 yılına kadar yaklaşık 400.000 ev sahibinin aylık konut kredisi ödemeleri 500 sterlin artabilir."
 date: 2026-11-27T09:29:08.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "İngiltere Merkez Bankası Para Politikası Kurulu faiz kararı oylaması"
-tablo: {"baslik":"Konut kredisi ödemelerindeki tahmini artışlar","sutunlar":["Kapsam","Hane sayısı","Aylık artış miktarı"],"satirlar":[["Yüksek artış beklenenler","400.000","500 sterlin"],["Genel artış beklenenler","6,5 milyon","100 sterlin"]]}
+tablo: {"baslik":"Konut Kredisi Ödemelerindeki Tahmini Artışlar","sutunlar":["Kapsam","Hane sayısı","Aylık artış miktarı"],"satirlar":[["Yüksek artış beklenenler","400.000","500 sterlin"],["Genel artış beklenenler","6,5 milyon","100 sterlin"]]}
 why_matters: "Yükselen faiz oranları ve enerji maliyetleri, İngiltere'deki milyonlarca hanenin harcanabilir gelirini azaltarak ekonomik baskıyı artırıyor."
 key_points:
   - "400.000 hanenin aylık kredi ödemesi 500 sterlin artabilir."

@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arzı ve tahmin piyasalarının performansı"
+title: "Anthropic Halka Arzı ve Tahmin Piyasalarının Performansı"
 description: "Yapay zekâ şirketi Anthropic'in halka arz tarihi tahmin piyasalarında büyük oranda doğru tahmin edilirken, hisseler işlem görmeye başladıktan kısa süre sonra değer kaybetti. Şirket hisseleri, ilk günkü kapanışının ardından 85 doların altına geriledi."
 date: 2026-11-20T21:35:44.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1,27 trilyon dolar"
   - etiket: "Halka arz geliri"
     deger: "81,3 milyar dolar"
-tablo: {"baslik":"Anthropic hisse fiyatı değişimi","sutunlar":["Dönem","Fiyat (Dolar)"],"satirlar":[["Halka arz fiyatı","83"],["19 Kasım açılış","111,50"],["19 Kasım kapanış","97,17"],["20 Kasım seviyesi","85'in altı"]]}
+tablo: {"baslik":"Anthropic Hisse Fiyatı Değişimi","sutunlar":["Dönem","Fiyat (Dolar)"],"satirlar":[["Halka arz fiyatı","83"],["19 Kasım açılış","111,50"],["19 Kasım kapanış","97,17"],["20 Kasım seviyesi","85'in altı"]]}
 why_matters: "Tahmin piyasaları, takvime dayalı net olaylarda yüksek doğruluk sergilerken, değerleme tahminlerinde farklı sonuçlar ortaya koyarak yatırımcılar için bir veri kaynağı işlevi görüyor."
 key_points:
   - "Anthropic, 81,3 milyar dolar gelirle döneminin en büyük halka arzını gerçekleştirdi."

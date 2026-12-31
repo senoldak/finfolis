@@ -1,5 +1,5 @@
 ---
-title: "ABD çelik ithalatı 2027'de gümrük vergisi öncesi seviyelere dönüyor"
+title: "ABD Çelik İthalatı 2027'de Gümrük Vergisi Öncesi Seviyelere Dönüyor"
 description: "ABD'li alıcılar, yüksek yerel fiyatlar ve uzun teslimat süreleri nedeniyle yabancı tedarikçilere yöneliyor. Ülkenin çelik ithalatı 2026'nın üçüncü çeyreğinde 6,5 milyon tona ulaştı."
 date: 2026-12-17T11:00:35.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 64,9"
   - etiket: "Teslimat süresi artışı"
     deger: "yüzde 55,9"
-tablo: {"baslik":"ABD'ye çelik ithalatı (Ocak-Ekim dönemi)","sutunlar":["Ülke","2025 (milyon ton)","2026 (milyon ton)"],"satirlar":[["Güney Kore","2,1","3,5"],["Kanada","3,7","2,4"]]}
+tablo: {"baslik":"ABD'ye Çelik İthalatı (Ocak-Ekim Dönemi)","sutunlar":["Ülke","2025 (milyon ton)","2026 (milyon ton)"],"satirlar":[["Güney Kore","2,1","3,5"],["Kanada","3,7","2,4"]]}
 why_matters: "ABD'nin çelik ithalatındaki bu normalleşme, yerel üretim kapasitesindeki kısıtlar ve fiyat farkları nedeniyle küresel tedarik zincirlerinin yeniden şekillendiğini gösteriyor."
 key_points:
   - "ABD çelik ithalatı 2026'nın üçüncü çeyreğinde 6,5 milyon metrik tona ulaştı."

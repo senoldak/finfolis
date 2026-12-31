@@ -1,5 +1,5 @@
 ---
-title: "ABD özel kredi piyasasında 107 milyar dolarlık borç ödeme takvimi yaklaşıyor"
+title: "ABD Özel Kredi Piyasasında 107 Milyar Dolarlık Borç Ödeme Takvimi Yaklaşıyor"
 description: "ABD'de orta ölçekli şirketlerin 2027 yılında ödemesi gereken 107 milyar dolarlık özel kredi borcu bulunuyor. Bu tutar, 2026 yılındaki 26,9 milyar dolarlık borç yükünün yaklaşık dört katına denk geliyor."
 date: 2026-12-11T12:03:29.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 5,8"
   - etiket: "Genel piyasa stresi"
     deger: "yüzde 3,9"
-tablo: {"baslik":"Yıllara göre vadesi gelen özel kredi borçları","sutunlar":["Yıl","Borç Tutarı (Milyar $)","Şirket Sayısı"],"satirlar":[["2026","26,9","115"],["2027","107","350"]]}
+tablo: {"baslik":"Yıllara Göre Vadesi Gelen Özel Kredi Borçları","sutunlar":["Yıl","Borç Tutarı (Milyar $)","Şirket Sayısı"],"satirlar":[["2026","26,9","115"],["2027","107","350"]]}
 why_matters: "Yüksek faiz ortamında vadesi gelen bu borç yükü, şirketlerin yeniden finansman maliyetlerini artırarak piyasadaki temerrüt riskini ve kredi verenlerin seçiciliğini etkiliyor."
 key_points:
   - "2027'de 350 şirketin 107 milyar dolarlık özel kredi borcunun vadesi doluyor"

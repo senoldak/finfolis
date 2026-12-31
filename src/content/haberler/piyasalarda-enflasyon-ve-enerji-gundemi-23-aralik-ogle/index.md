@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda enflasyon ve enerji gündemi · 23 Aralık, öğle"
+title: "Piyasalarda Enflasyon ve Enerji Gündemi · 23 Aralık, Öğle"
 description: "Kasım ayı enflasyon verileri beklentilerin üzerinde seyrederken, küresel piyasalarda enerji arzı ve tedarik zinciri güvenliği öne çıkıyor."
 date: 2026-12-23T13:37:35.000Z
 category: "piyasalar"

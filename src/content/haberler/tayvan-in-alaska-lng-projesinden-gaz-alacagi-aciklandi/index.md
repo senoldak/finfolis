@@ -1,5 +1,5 @@
 ---
-title: "Tayvan'ın Alaska LNG projesinden gaz alacağı açıklandı"
+title: "Tayvan'ın Alaska LNG Projesinden Gaz Alacağı Açıklandı"
 description: "Amerika Birleşik Devletleri Başkanı Donald Trump, Tayvan'ın Alaska'daki boru hatlarından çıkacak gazın yüzde 30'unu satın almayı kabul ettiğini belirtti. Anlaşmanın koşullarının ise henüz netleşmediği ifade edildi."
 date: 2026-10-14T02:09:00.000Z
 category: "piyasalar"

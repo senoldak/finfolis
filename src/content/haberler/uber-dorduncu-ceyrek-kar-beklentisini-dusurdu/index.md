@@ -1,5 +1,5 @@
 ---
-title: "Uber dördüncü çeyrek kâr beklentisini düşürdü"
+title: "Uber Dördüncü Çeyrek Kâr Beklentisini Düşürdü"
 description: "Uber, Orta Doğu'daki çatışmalar, artan yakıt maliyetleri ve sürücü sıkıntısı nedeniyle dördüncü çeyrek kâr tahminini piyasa beklentilerinin altında açıkladı. Şirket, sürücü sayısını artırmak için harcamalarını yükseltiyor."
 date: 2026-11-04T12:01:31.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 10"
   - etiket: "Teslimat büyümesi"
     deger: "yüzde 22"
-tablo: {"baslik":"Uber finansal beklentiler ve gerçekleşmeler","sutunlar":["Gösterge","Tahmin","Beklenti"],"satirlar":[["4. çeyrek kâr (hisse başı)","95-99 sent","1,06 dolar"],["Brüt rezervasyon","63,25-65,25 milyar dolar","64,42 milyar dolar"],["Düzeltilmiş çekirdek kâr","3,13-3,23 milyar dolar","3,19 milyar dolar"]]}
+tablo: {"baslik":"Uber Finansal Beklentiler ve Gerçekleşmeler","sutunlar":["Gösterge","Tahmin","Beklenti"],"satirlar":[["4. çeyrek kâr (hisse başı)","95-99 sent","1,06 dolar"],["Brüt rezervasyon","63,25-65,25 milyar dolar","64,42 milyar dolar"],["Düzeltilmiş çekirdek kâr","3,13-3,23 milyar dolar","3,19 milyar dolar"]]}
 why_matters: "Uber'in yaşadığı sürücü sıkıntısı ve bölgesel çatışmaların etkisi, küresel ulaşım ağlarının operasyonel maliyetlerini ve büyüme hızını doğrudan etkileyen önemli bir gösterge olarak izleniyor."
 cover: kapak.png
 coverAlt: "Avrupa · Uber dördüncü çeyrek kâr beklentisini düşürdü"

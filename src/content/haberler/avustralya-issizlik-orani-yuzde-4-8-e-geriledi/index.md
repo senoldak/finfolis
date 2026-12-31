@@ -1,5 +1,5 @@
 ---
-title: "Avustralya'da işsizlik oranı yüzde 4,8'e geriledi"
+title: "Avustralya'da İşsizlik Oranı Yüzde 4,8'e Geriledi"
 description: "Avustralya ekonomisinde Kasım ayında 17.900 kişilik istihdam artışı yaşanırken, işsizlik oranı yüzde 4,9'dan yüzde 4,8'e düştü. Ancak bu artışın tamamı yarı zamanlı işlerden kaynaklandı ve tam zamanlı istihdam 41.800 kişi azaldı."
 date: 2026-12-17T01:07:32.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "22 Aralık 2026"
   olay: "Avustralya Merkez Bankası'nın Aralık ayı toplantı tutanakları yayımlanacak"
-tablo: {"baslik":"Kasım ayı istihdam değişimleri","sutunlar":["İstihdam Türü","Değişim"],"satirlar":[["Tam Zamanlı","-41.800"],["Yarı Zamanlı","+59.700"]]}
+tablo: {"baslik":"Kasım Ayı İstihdam Değişimleri","sutunlar":["İstihdam Türü","Değişim"],"satirlar":[["Tam Zamanlı","-41.800"],["Yarı Zamanlı","+59.700"]]}
 why_matters: "İş gücü piyasasındaki bu zayıf görünüm, Avustralya Merkez Bankası'nın enflasyonla mücadele kapsamında uyguladığı faiz politikası üzerinde belirleyici bir rol oynuyor."
 key_points:
   - "İşsizlik oranı yüzde 4,8'e geriledi."

@@ -1,5 +1,5 @@
 ---
-title: "Fairfax şirketinin IDBI Bank'ı devralma planı çalışanlar ve siyasetçilerden tepki görüyor"
+title: "Fairfax Şirketinin IDBI Bank'ı Devralma Planı Çalışanlar ve Siyasetçilerden Tepki Görüyor"
 description: "Kanadalı Fairfax şirketinin IDBI Bank'ın çoğunluk hissesini satın almak için yaptığı 5,5 milyar dolarlık teklif çalışanlar ve muhalefetin tepkisiyle karşılaştı. Onaylandığı takdirde bu işlem, Hindistan'ın finans sektöründeki en büyük doğrudan yabancı yatırım olacak."
 date: 2026-11-02T04:09:34.000Z
 category: "piyasalar"

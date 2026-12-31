@@ -1,5 +1,5 @@
 ---
-title: "Dolar endeksi 19 ayın zirvesine yükseldi"
+title: "Dolar Endeksi 19 Ayın Zirvesine Yükseldi"
 description: "ABD doları, Fed'in faiz artırımına gideceği beklentileriyle son 19 ayın en yüksek seviyesine ulaştı. Yapay zekâ hisselerindeki küresel satışlar piyasa duyarlılığını etkiliyor."
 date: 2026-11-17T01:52:42.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "17 Kasım 2026"
   olay: "Nvidia kazanç raporunun açıklanması"
-tablo: {"baslik":"Bazı para birimlerinin dolar karşısındaki değerleri","sutunlar":["Para Birimi","Değer"],"satirlar":[["Euro","1,0985"],["Avustralya Doları","0,6725"],["İsviçre Frangı","0,84075"],["Japon Yeni","159,49"]]}
+tablo: {"baslik":"Bazı Para Birimlerinin Dolar Karşısındaki Değerleri","sutunlar":["Para Birimi","Değer"],"satirlar":[["Euro","1,0985"],["Avustralya Doları","0,6725"],["İsviçre Frangı","0,84075"],["Japon Yeni","159,49"]]}
 why_matters: "ABD dolarının güçlenmesi, Fed'in faiz politikasına dair beklentileri yansıtarak küresel piyasalardaki risk iştahını ve diğer para birimlerinin değerini doğrudan etkiliyor."
 key_points:
   - "Dolar endeksi 103,66 ile 19 ayın zirvesine ulaştı."

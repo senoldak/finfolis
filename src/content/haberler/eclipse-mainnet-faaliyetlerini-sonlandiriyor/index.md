@@ -1,5 +1,5 @@
 ---
-title: "Eclipse Mainnet faaliyetlerini sonlandırıyor"
+title: "Eclipse Mainnet Faaliyetlerini Sonlandırıyor"
 description: "Eclipse Vakfı, Ethereum katman-2 ağı Eclipse Mainnet'i kapatma kararı aldı. Kullanıcıların varlıklarını çekmeleri için 15 Şubat 2027 tarihine kadar süre tanındı."
 date: 2026-12-22T10:53:12.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "15 Ocak 2027"
   olay: "Eclipse Mainnet'te para yatırma işlemlerinin durdurulması"
-grafik: {"baslik":"Eclipse Labs finansman miktarı","simge":"sepet","birimEtiket":"milyon dolar","birim":5,"satirlar":[{"etiket":"Seri A Yatırımı","metin":"50","deger":50},{"etiket":"Toplam Fon","metin":"65","deger":65}]}
+grafik: {"baslik":"Eclipse Labs Finansman Miktarı","simge":"sepet","birimEtiket":"milyon dolar","birim":5,"satirlar":[{"etiket":"Seri A Yatırımı","metin":"50","deger":50},{"etiket":"Toplam Fon","metin":"65","deger":65}]}
 why_matters: "Kullanıcıların varlıklarını belirli bir takvim dahilinde ağ dışına taşıması gerekliliği nedeniyle önem taşıyor."
 key_points:
   - "Eclipse Mainnet 31 Mart 2027 tarihinde tamamen kapanacak."

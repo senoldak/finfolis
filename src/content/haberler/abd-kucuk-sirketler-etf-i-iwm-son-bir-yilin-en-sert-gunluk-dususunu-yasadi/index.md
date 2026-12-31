@@ -1,5 +1,5 @@
 ---
-title: "ABD küçük şirketler ETF'i (IWM) son bir yılın en sert günlük düşüşünü yaşadı"
+title: "ABD Küçük Şirketler ETF'i (IWM) Son Bir Yılın En Sert Günlük Düşüşünü Yaşadı"
 description: "ABD küçük şirketler ETF'i (IWM), 5 Kasım 2026 günü bir önceki kapanışa göre yüzde 4,6 gerileyerek $270,98 seviyesinden kapandı."
 date: 2026-11-04T21:00:00.000Z
 category: "borsa"

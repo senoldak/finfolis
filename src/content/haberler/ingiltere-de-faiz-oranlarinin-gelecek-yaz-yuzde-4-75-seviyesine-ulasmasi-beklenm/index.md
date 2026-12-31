@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de faiz oranlarının gelecek yaz yüzde 4,75 seviyesine ulaşması beklenmiyor"
+title: "İngiltere'de Faiz Oranlarının Gelecek Yaz Yüzde 4,75 Seviyesine Ulaşması Beklenmiyor"
 description: "Şehir ekonomistleri, finansal piyasaların İngiltere Merkez Bankasının faizleri gelecek yaz yüzde 4,75 seviyesine çıkaracağı yönündeki beklentilerinin gerçeği yansıtmadığını belirtiyor. Bankanın politika faizini gelecek ay yüzde 4 seviyesine yükseltmesi bekleniyor."
 date: 2026-10-25T12:00:05.000Z
 category: "ekonomi"

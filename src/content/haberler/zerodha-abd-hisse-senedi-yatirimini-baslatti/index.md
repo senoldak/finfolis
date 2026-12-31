@@ -1,5 +1,5 @@
 ---
-title: "Zerodha ABD hisse senedi yatırımını başlattı"
+title: "Zerodha ABD Hisse Senedi Yatırımını Başlattı"
 description: "Aracı kurum Zerodha, Kite platformu üzerinden ABD hisse senedi ve borsa yatırım fonu yatırımını beta modunda hizmete sundu. Hizmet, 1 dolardan başlayan kesirli yatırımlarla 2.000 şirkete ve 1.000 fona erişim sağlıyor."
 date: 2026-10-21T15:40:38.000Z
 category: "piyasalar"

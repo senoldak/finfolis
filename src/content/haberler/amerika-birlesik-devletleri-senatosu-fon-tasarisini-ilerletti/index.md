@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri Senatosu fon tasarısını ilerletti"
+title: "Amerika Birleşik Devletleri Senatosu Fon Tasarısını İlerletti"
 description: "Hükümetin kapanmasını önlemeyi amaçlayan bütçe tasarısı 10 Kasım 2026'da Temsilciler Meclisinden geçti. Tasarının nihai Senato oylamasının 12 Kasım 2026'da yapılması bekleniyor."
 date: 2026-12-11T18:56:00.000Z
 category: "piyasalar"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "19 Mart 2027"
   olay: "Hükümetin geri kalanının finanse edilmesi için yeni bütçe süreci"
-tablo: {"baslik":"Bütçe tasarısındaki önemli tarihler","sutunlar":["Kapsam","Tarih"],"satirlar":[["Çoğu federal kurum","19 Mart 2027"],["Sağlık hükümleri","31 Mart 2027"]]}
+tablo: {"baslik":"Bütçe Tasarısındaki Önemli Tarihler","sutunlar":["Kapsam","Tarih"],"satirlar":[["Çoğu federal kurum","19 Mart 2027"],["Sağlık hükümleri","31 Mart 2027"]]}
 why_matters: "Hükümetin kapanma riskinin ortadan kalkması, federal operasyonların aksamadan devam etmesini sağlarken, bütçe tartışmalarının gelecek yıla ertelenmesi siyasi müzakerelerin süreceğini gösteriyor."
 key_points:
   - "Tasarı, çoğu federal kurumu 19 Mart 2027'ye kadar finanse ediyor."

@@ -1,5 +1,5 @@
 ---
-title: "FCA yapay zeka tabanlı finansal tavsiyeler konusunda uyarıda bulundu"
+title: "FCA Yapay Zeka Tabanlı Finansal Tavsiyeler Konusunda Uyarıda Bulundu"
 description: "İngiltere'de tüketicilerin finansal kararlar ve yatırım tavsiyesi için yapay zeka sohbet botlarına yönelmesi denetim kurumunu harekete geçirdi. Genç yatırımcıların yüzde 40'ı bu botların kurum tarafından denetlendiğini düşünüyor."
 date: 2026-10-19T10:27:40.000Z
 category: "piyasalar"

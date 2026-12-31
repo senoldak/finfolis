@@ -1,5 +1,5 @@
 ---
-title: "ABD borsaları işlem saatlerini 23 saate çıkarıyor"
+title: "ABD Borsaları İşlem Saatlerini 23 Saate Çıkarıyor"
 description: "Nasdaq ve New York Borsası'nın da aralarında bulunduğu büyük borsalar, 6 Aralık 2026'dan itibaren hafta içi 23 saat işlem görmeye başlayacak. Bu düzenleme, farklı zaman dilimlerindeki uluslararası yatırımcıların piyasalara erişimini kolaylaştırmayı amaçlıyor."
 date: 2026-12-06T22:02:21.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "6 Aralık 2026"
   olay: "ABD borsalarında 23 saatlik işlem düzeninin başlaması."
-grafik: {"baslik":"Gece işlem hacminin toplam hacim içindeki payı","simge":"banka","birimEtiket":"yüzde","birim":0.05,"satirlar":[{"etiket":"2021","metin":"0,1","deger":0.1},{"etiket":"2026 (Nisan-Haziran)","metin":"0,8","deger":0.8}]}
+grafik: {"baslik":"Gece İşlem Hacminin Toplam Hacim İçindeki Payı","simge":"banka","birimEtiket":"yüzde","birim":0.05,"satirlar":[{"etiket":"2021","metin":"0,1","deger":0.1},{"etiket":"2026 (Nisan-Haziran)","metin":"0,8","deger":0.8}]}
 why_matters: "Bu düzenleme, küresel yatırımcıların ABD piyasalarına kendi zaman dilimlerinde erişimini artırarak piyasa şeffaflığını ve işlem derinliğini değiştirmeyi hedefliyor."
 key_points:
   - "ABD borsaları 6 Aralık 2026 itibarıyla hafta içi 23 saat işlem görecek."

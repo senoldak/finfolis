@@ -1,5 +1,5 @@
 ---
-title: "İskoçya'nın bütçe tasarısına muhalefetten destek çıkmadı"
+title: "İskoçya'nın Bütçe Tasarısına Muhalefetten Destek Çıkmadı"
 description: "Birinci Bakan Yardımcısı ve Maliye Sekreteri Jenny Gilruth'un sunduğu yeni bütçe planı, muhalefet partilerinden onay alamadı. İskoç Ulusal Partisi'nin (SNP) bütçeyi yasalaştırmak için parlamentoda en az yedi oya daha ihtiyacı bulunuyor."
 date: 2026-12-03T18:40:21.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "2028"
   olay: "Özel jet uçuşlarına vergi getirilmesi ve alkol satan mağazalar için istişare süreci"
-tablo: {"baslik":"Bütçe müzakerelerinde muhalefet durumu","sutunlar":["Parti","Destek Durumu"],"satirlar":[["İşçi Partisi","Desteklemiyor"],["Yeşiller","Desteklemiyor"],["Liberal Demokratlar","Desteklemiyor"]]}
+tablo: {"baslik":"Bütçe Müzakerelerinde Muhalefet Durumu","sutunlar":["Parti","Destek Durumu"],"satirlar":[["İşçi Partisi","Desteklemiyor"],["Yeşiller","Desteklemiyor"],["Liberal Demokratlar","Desteklemiyor"]]}
 why_matters: "Hükümetin bütçeyi yasalaştırmak için parlamentoda yeterli çoğunluğu bulunmuyor ve kamu harcamalarındaki kesintiler konusunda uzmanlar ile hükümet arasında görüş ayrılıkları yaşanıyor."
 key_points:
   - "İskoçya'nın yeni bütçe tasarısı muhalefetten destek bulamadı."

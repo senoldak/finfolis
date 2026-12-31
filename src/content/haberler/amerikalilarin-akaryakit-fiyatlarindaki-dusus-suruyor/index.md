@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların akaryakıt fiyatlarındaki düşüş sürüyor"
+title: "Amerikalıların Akaryakıt Fiyatlarındaki Düşüş Sürüyor"
 description: "Amerika Birleşik Devletleri'nde ortalama perakende motorin fiyatı ağustos ayından bu yana ilk kez 5,50 doların altına geriledi. Fiyatlar 7 Aralık 2026 itibarıyla galon başına 5,4609 dolar seviyesine indi."
 date: 2026-12-07T14:30:00.000Z
 category: "piyasalar"

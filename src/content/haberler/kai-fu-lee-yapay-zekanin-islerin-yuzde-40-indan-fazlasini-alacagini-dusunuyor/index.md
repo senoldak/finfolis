@@ -1,5 +1,5 @@
 ---
-title: "Kai-Fu Lee, yapay zekânın işlerin yüzde 40'ından fazlasını alacağını düşünüyor"
+title: "Kai-Fu Lee, Yapay Zekânın İşlerin Yüzde 40'ından Fazlasını Alacağını Düşünüyor"
 description: "Çinli yapay zekâ girişimi 01.AI'ın kurucusu Kai-Fu Lee, 2019 yılındaki öngörüsünü güncelleyerek bu oranın çok muhafazakâr kaldığını belirtti. Lee, büyük dil modelleri ile ajanların hızının tahminini aştığını ifade etti."
 date: 2026-12-02T10:42:50.000Z
 category: "ekonomi"

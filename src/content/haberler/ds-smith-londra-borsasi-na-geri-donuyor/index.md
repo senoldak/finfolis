@@ -1,5 +1,5 @@
 ---
-title: "DS Smith Londra Borsası'na geri dönüyor"
+title: "DS Smith Londra Borsası'na Geri Dönüyor"
 description: "Ambalaj şirketi DS Smith, yaklaşık iki yıllık aranın ardından 7 Aralık'ta Londra Borsası'nın ana pazarına yeniden kote oluyor. Şirketin dönüşü, borsanın son dönemde yaşadığı şirket çıkışları sürecinde gerçekleşiyor."
 date: 2026-12-06T09:00:00.000Z
 category: "piyasalar"

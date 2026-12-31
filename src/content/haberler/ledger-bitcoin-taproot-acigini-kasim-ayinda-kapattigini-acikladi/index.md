@@ -1,5 +1,5 @@
 ---
-title: "Ledger, Bitcoin Taproot açığını Kasım ayında kapattığını açıkladı"
+title: "Ledger, Bitcoin Taproot Açığını Kasım Ayında Kapattığını Açıkladı"
 description: "Donanım cüzdan üreticisi Ledger, Bitcoin Taproot adreslerini etkileyen güvenlik açığını 12 Kasım 2026 tarihinde giderdiğini duyurdu. Şirket, söz konusu açığın Kasım ayındaki genel bir güvenlik güncellemesiyle kapatıldığını belirtti."
 date: 2026-12-11T11:52:08.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1.211 BTC"
   - etiket: "Boşaltılan adres sayısı"
     deger: "22"
-tablo: {"baslik":"Potansiyel riskli adres ve varlık verileri","sutunlar":["Kategori","Miktar"],"satirlar":[["Potansiyel riskli adres sayısı","52.000"],["Potansiyel riskli varlık (BTC)","1.211"]]}
+tablo: {"baslik":"Potansiyel Riskli Adres ve Varlık Verileri","sutunlar":["Kategori","Miktar"],"satirlar":[["Potansiyel riskli adres sayısı","52.000"],["Potansiyel riskli varlık (BTC)","1.211"]]}
 why_matters: "Bu gelişme, donanım cüzdanı kullanıcılarının güvenlik güncellemelerini takip etmesinin ve yazılımlarını güncel tutmasının varlık güvenliği açısından önemini ortaya koyuyor."
 key_points:
   - "Ledger, Bitcoin Taproot açığını 12 Kasım 2026'da kapattı."

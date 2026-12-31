@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka veri merkezleri ikinci el türbinlere yöneliyor"
+title: "Yapay Zeka Veri Merkezleri İkinci el Türbinlere Yöneliyor"
 description: "Yapay zeka veri merkezlerinin enerji ihtiyacı, yeni türbin tedarikinde yaşanan gecikmeler nedeniyle ikinci el ve yenilenmiş ekipman piyasasını hareketlendirdi. Şirketler, teslimat süreleri 2030'lu yılları bulan yeni cihazlar yerine hızlı çözümler arıyor."
 date: 2026-11-09T06:55:17.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.GScUeAg/y4s7eHIE.A2HrzEo1xS0Dc9tURnk1iwzzQDXGPZm9bZHwxpMYpfKhGbj4H5vBXcRCHgFLoMNyswkxLL5Mm1boYkrFcF/1eSZy06PPuwuK9N6h5/ZTphcwrenHyeGTcx+84hsson2eNlJBCA+yXCUbCB/bgz0/iZpKDVWhKJvlSZAqCA7+IJeYzAAF+ibQmD5eiED7DtmWTFu5lgT+/ZeYT+p0HomoZ4CaJ+ypxvEsD13QlOLoqZNHzbIHbpUGOAzNJMCFxGzvOBheoyVcgW1WMvkYp3lpccfabpBpvmKg2eRBLn+0CdP3A720SiSuWjlbbB3tNPsZnTOtFuJEYd+7ZxPY6t1AkR7Naimas6ro288uzoB4SvvTU7OMypulyRTIdOiIh/Q9Ipap/j9SXfx4E0Nq8MBKYQKiNFBaIIYpCIuu6o1xYnVlrnQzM9Gpcj0UPzxFo/VEO6LNZhSiRfT7T6NRfOHyG6HT9lFEs6gy6x20KRD6Vb1qdb4coWcj192PsmaO0JY="
-tablo: {"baslik":"Türbin maliyetleri (MW başına dolar)","sutunlar":["Ekipman Türü","Maliyet (Milyon Dolar)"],"satirlar":[["Yeni","2,0 - 2,5"],["İkinci El","1,5 - 1,7"],["Yenilenmiş","1,3"]]}
+tablo: {"baslik":"Türbin Maliyetleri (MW Başına Dolar)","sutunlar":["Ekipman Türü","Maliyet (Milyon Dolar)"],"satirlar":[["Yeni","2,0 - 2,5"],["İkinci El","1,5 - 1,7"],["Yenilenmiş","1,3"]]}
 why_matters: "Veri merkezlerinin enerji altyapısına olan yoğun talebi, enerji ekipmanları piyasasında arz sıkışıklığına ve alternatif tedarik kanallarının doğmasına yol açarak enerji maliyetlerini ve yatırım stratejilerini etkiliyor. Bu durum, teknoloji yatırımlarının fiziksel altyapı üzerindeki baskısını gözler önüne seriyor."
 cover: kapak.png
 coverAlt: "Küresel · Yapay zeka veri merkezleri ikinci el türbinlere yöneliyor"

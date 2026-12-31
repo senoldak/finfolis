@@ -1,5 +1,5 @@
 ---
-title: "Hindistan piyasa düzenleyicisinden yabancı yatırımcılara vergi indirimi önerisi"
+title: "Hindistan Piyasa Düzenleyicisinden Yabancı Yatırımcılara Vergi İndirimi Önerisi"
 description: "Hindistan Menkul Kıymetler ve Borsa Kurulu, yabancı yatırımcılar üzerindeki uzun vadeli sermaye kazancı vergisinin kaldırılmasını önerdi. Öneri, ülkenin sermaye piyasalarına olan ilgiyi artırmayı amaçlıyor."
 date: 2026-11-02T06:40:32.000Z
 category: "piyasalar"

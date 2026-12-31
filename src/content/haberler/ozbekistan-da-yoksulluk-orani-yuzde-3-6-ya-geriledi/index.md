@@ -1,5 +1,5 @@
 ---
-title: "Özbekistan'da yoksulluk oranı yüzde 3,6'ya geriledi"
+title: "Özbekistan'da Yoksulluk Oranı Yüzde 3,6'ya Geriledi"
 description: "Dünya Bankası verilerine göre Özbekistan'da yoksulluk oranı 2021'deki yüzde 17 seviyesinden 2025'te yüzde 5,8'e düştü. Özbekistan İstihdam ve Yoksulluğu Azaltma Bakanlığı, 2026'nın ilk dokuz ayında bu oranın yüzde 3,6'ya kadar gerilediğini bildirdi."
 date: 2026-11-05T12:01:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 72"
   - etiket: "Cinsiyete dayalı ücret farkı"
     deger: "yüzde 35-40"
-tablo: {"baslik":"Özbekistan'da Yoksulluk ve sınıf göstergeleri","sutunlar":["Gösterge","2021","2025"],"satirlar":[["Ulusal Yoksulluk Oranı","yüzde 17","yüzde 5,8"],["Uluslararası Yoksulluk Oranı ($8,30)","yüzde 38,1","yüzde 12,4"],["Orta Sınıf Payı","yüzde 37","yüzde 72"],["Üst Orta Sınıf Payı","yüzde 8","yüzde 31"]]}
+tablo: {"baslik":"Özbekistan'da Yoksulluk ve Sınıf Göstergeleri","sutunlar":["Gösterge","2021","2025"],"satirlar":[["Ulusal Yoksulluk Oranı","yüzde 17","yüzde 5,8"],["Uluslararası Yoksulluk Oranı ($8,30)","yüzde 38,1","yüzde 12,4"],["Orta Sınıf Payı","yüzde 37","yüzde 72"],["Üst Orta Sınıf Payı","yüzde 8","yüzde 31"]]}
 why_matters: "Özbekistan'ın yoksulluğu azaltmadaki başarısı, ücret artışları ve istihdamın genişlemesiyle desteklenen yapısal bir dönüşümü ve orta sınıfın hızla büyümesini simgeliyor."
 cover: kapak.png
 coverAlt: "Ulusal yoksulluk oranı (2021) %17"

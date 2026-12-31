@@ -1,5 +1,5 @@
 ---
-title: "Çin'deki yapay zekâ iş yüklerinin taşınması enerji kısıtlarını hafifletebilir"
+title: "Çin'deki Yapay Zekâ İş Yüklerinin Taşınması Enerji Kısıtlarını Hafifletebilir"
 description: "New Energy Nexus ve Tsinghua Üniversitesi'nin araştırmasına göre, yapay zekâ işlemlerinin farklı bölgelere kaydırılması maliyetleri yüzde 17,9 düşürebiliyor. Bu yöntemle enerji şebekesindeki sıkışıklığın azaltılması ve emisyonların düşürülmesi hedefleniyor."
 date: 2026-12-17T12:30:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "268 milyon dolar"
   - etiket: "2030 elektrik tüketimi"
     deger: "774 TWh"
-tablo: {"baslik":"Yapay zeka iş yükü yönetiminin etkileri","sutunlar":["Gösterge","Oran"],"satirlar":[["Maliyet düşüşü","yüzde 17,9"],["Emisyon düşüşü","yüzde 8,7"]]}
+tablo: {"baslik":"Yapay Zeka İş Yükü Yönetiminin Etkileri","sutunlar":["Gösterge","Oran"],"satirlar":[["Maliyet düşüşü","yüzde 17,9"],["Emisyon düşüşü","yüzde 8,7"]]}
 why_matters: "Yapay zekâ teknolojilerinin yaygınlaşmasıyla artan enerji talebi, veri merkezlerinin elektrik tüketimini yükseltirken, iş yükü yönetimi gibi stratejiler enerji şebekeleri üzerindeki baskıyı azaltma potansiyeli taşıyor."
 key_points:
   - "Yapay zekâ iş yükü yönetimi maliyetleri yüzde 17,9 oranında düşürdü"

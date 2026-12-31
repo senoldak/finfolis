@@ -1,5 +1,5 @@
 ---
-title: "SpaceX'in yapay zekâ birimi gelirde Starlink'i geçti"
+title: "SpaceX'in Yapay Zekâ Birimi Gelirde Starlink'i Geçti"
 description: "SpaceX'in Super Intelligence birimi, 2026 yılının üçüncü çeyreğinde 7,56 milyar dolar gelir elde ederek şirketin en büyük kazanç kalemi oldu. Bu rakam, şirketin toplam gelirinin yüzde 52'sini oluşturuyor."
 date: 2026-11-27T10:12:43.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "5,25 milyar dolar"
   - etiket: "Net kâr"
     deger: "4,4 milyar dolar"
-tablo: {"baslik":"SpaceX gelir kalemleri karşılaştırması","sutunlar":["Birim","Gelir (Milyar Dolar)"],"satirlar":[["Super Intelligence","7,56"],["Starlink","5,25"]]}
+tablo: {"baslik":"SpaceX Gelir Kalemleri Karşılaştırması","sutunlar":["Birim","Gelir (Milyar Dolar)"],"satirlar":[["Super Intelligence","7,56"],["Starlink","5,25"]]}
 why_matters: "Şirketin ana gelir kaynağının uydu internetinden yapay zekâya kayması, teknoloji sektöründeki iş modellerinin bilgi işlem kapasitesi ve yapay zekâ hizmetlerine doğru evrildiğini gösteriyor."
 cover: kapak.png
 coverAlt: "Küresel · SpaceX'in yapay zekâ birimi gelirde Starlink'i geçti"

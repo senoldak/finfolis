@@ -1,5 +1,5 @@
 ---
-title: "Amerikan çip hisseleri son düşüşle 2 trilyon dolar değer kaybetmeye hazırlanıyor"
+title: "Amerikan Çip Hisseleri Son Düşüşle 2 Trilyon Dolar Değer Kaybetmeye Hazırlanıyor"
 description: "Amerikan yarı iletken hisseleri, son satış dalgasıyla piyasa değerinden 2 trilyon dolar kaybetmeye hazırlanıyor. Philadelphia SE Semiconductor endeksi yüzde 3,3 geriledi."
 date: 2026-10-15T13:54:56.000Z
 category: "ekonomi"

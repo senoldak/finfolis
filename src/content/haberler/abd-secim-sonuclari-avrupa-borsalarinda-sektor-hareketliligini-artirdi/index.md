@@ -1,5 +1,5 @@
 ---
-title: "ABD seçim sonuçları Avrupa borsalarında sektör hareketliliğini artırdı"
+title: "ABD Seçim Sonuçları Avrupa Borsalarında Sektör Hareketliliğini Artırdı"
 description: "ABD ara seçimlerinde Demokratların Kongre'de kontrolü sağlaması, Avrupa piyasalarında sektör bazlı değişimleri beraberinde getirdi. Stoxx 600 endeksi haftayı yüzde 0,4'lük sınırlı bir yükselişle tamamladı."
 date: 2026-11-09T06:45:39.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Kasım 2026"
   olay: "Infineon şirketinin finansal sonuçlarını açıklaması bekleniyor."
-tablo: {"baslik":"Avrupa borsalarında en çok kazanan ve kaybeden hisseler","sutunlar":["Şirket","Değişim"],"satirlar":[["Adyen","yüzde 8,9"],["Bayer","yüzde 7,2"],["Prosus","yüzde 6,5"],["BBVA","yüzde 5,7"],["Saint-Gobain","yüzde 5,4"],["ASML","yüzde -7,3"],["Nokia","yüzde -8,7"],["Siemens Energy","yüzde -9,0"]]}
+tablo: {"baslik":"Avrupa Borsalarında En Çok Kazanan ve Kaybeden Hisseler","sutunlar":["Şirket","Değişim"],"satirlar":[["Adyen","yüzde 8,9"],["Bayer","yüzde 7,2"],["Prosus","yüzde 6,5"],["BBVA","yüzde 5,7"],["Saint-Gobain","yüzde 5,4"],["ASML","yüzde -7,3"],["Nokia","yüzde -8,7"],["Siemens Energy","yüzde -9,0"]]}
 why_matters: "ABD'deki siyasi dengelerin değişmesi, veri merkezi yatırımları ve ekonomik beklentiler üzerindeki etkileriyle Avrupa borsalarında sektörler arası sermaye akışını yeniden şekillendirdi."
 key_points:
   - "Stoxx 600 endeksi haftayı yüzde 0,4 yükselişle kapattı."

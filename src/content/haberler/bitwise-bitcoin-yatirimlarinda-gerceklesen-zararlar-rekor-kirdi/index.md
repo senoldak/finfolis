@@ -1,5 +1,5 @@
 ---
-title: "Bitwise: Bitcoin yatırımlarında gerçekleşen zararlar rekor kırdı"
+title: "Bitwise: Bitcoin Yatırımlarında Gerçekleşen Zararlar Rekor Kırdı"
 description: "Kuantum endişelerinin tetiklediği düşüşle birlikte Bitcoin'de milyarlarca dolarlık gerçekleşen zarar kaydedildi. Bitwise Asset Management raporuna göre yatırımcıların gerçekleşmemiş zararları büyük bir seviyeye ulaştı."
 date: 2026-12-07T23:00:27.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "7 Aralık 2026"
   olay: "Bitwise Asset Management raporunun yayımlanması"
-tablo: {"baslik":"Bitcoin üç günlük gerçekleşen zarar rekorları","sutunlar":["Kategori","Tahmini Gerçekleşen Zararlar"],"satirlar":[["June 2022","8,4 milyar dolar"],["3-5 Aralık 2026","15,7 milyar dolar"]]}
+tablo: {"baslik":"Bitcoin Üç Günlük Gerçekleşen Zarar Rekorları","sutunlar":["Kategori","Tahmini Gerçekleşen Zararlar"],"satirlar":[["June 2022","8,4 milyar dolar"],["3-5 Aralık 2026","15,7 milyar dolar"]]}
 why_matters: "Bitcoin piyasasında kuantum endişeleriyle tetiklenen rekor zararlar ve milyarlarca dolarlık tasfiyeler, yatırımcıların tarihi ayı piyasalarına benzer bir finansal stres yaşamasına yol açtı."
 key_points:
   - "Üç günlük gerçekleşen zarar 15,7 milyar dolara ulaştı."

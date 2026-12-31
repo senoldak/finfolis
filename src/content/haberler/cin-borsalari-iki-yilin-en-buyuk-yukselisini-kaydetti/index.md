@@ -1,5 +1,5 @@
 ---
-title: "Çin borsaları iki yılın en büyük yükselişini kaydetti"
+title: "Çin Borsaları İki Yılın En Büyük Yükselişini Kaydetti"
 description: "Çin hisse senetleri, Pekin yönetiminin piyasa desteğini artıracağı sinyalini vermesinin ardından yaklaşık yüzde 4 arttı. Bu gelişmeyle endeksler iki yıldan uzun sürenin en büyük günlük kazancına ulaştı."
 date: 2026-11-27T08:41:06.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Yeni Zelanda'da kart harcamaları kasım ayında yüzde 3,3 geriledi"
+title: "Yeni Zelanda'da Kart Harcamaları Kasım Ayında Yüzde 3,3 Geriledi"
 description: "Elektronik kart perakende harcamaları bir önceki yılın aynı dönemine göre düşüş kaydetti. Hizmet sektörü ise yavaş büyümesini sürdürdü."
 date: 2026-12-13T22:07:47.000Z
 category: "ekonomi"

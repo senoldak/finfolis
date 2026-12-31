@@ -1,5 +1,5 @@
 ---
-title: "Whitbread pay sahipleri aktivist yatırımcının yönetim kurulu koltuğu teklifini geri çevirdi"
+title: "Whitbread Pay Sahipleri Aktivist Yatırımcının Yönetim Kurulu Koltuğu Teklifini Geri Çevirdi"
 description: "Premier Inn sahibi Whitbread, aktivist yatırımcı Corvex Management'ın yönetim kuruluna üye sokma girişimini pay sahiplerinin oylarıyla engelledi. Oylamada ret oyu yüzde 91 oranında gerçekleşti."
 date: 2026-11-09T17:29:20.000Z
 category: "ekonomi"

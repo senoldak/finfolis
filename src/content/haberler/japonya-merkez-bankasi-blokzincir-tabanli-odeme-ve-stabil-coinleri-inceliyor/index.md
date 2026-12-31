@@ -1,5 +1,5 @@
 ---
-title: "Japonya Merkez Bankası blokzincir tabanlı ödeme ve stabil coinleri inceliyor"
+title: "Japonya Merkez Bankası Blokzincir Tabanlı Ödeme ve Stabil Coinleri İnceliyor"
 description: "Japonya Merkez Bankası blokzincir tabanlı varlıkları geleneksel bankacılık sistemine entegre etme yollarını araştırıyor. Banka yöneticisi Kazushige Kamiyama stabil coinler ile merkez bankası parası arasında daha yakın bağlar kurulması çağrısında bulundu."
 date: 2026-11-28T17:03:33.000Z
 category: "kripto"

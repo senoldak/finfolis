@@ -1,5 +1,5 @@
 ---
-title: "Statnett yeni veri merkezi elektrik rezervasyonlarını askıya aldı"
+title: "Statnett Yeni Veri Merkezi Elektrik Rezervasyonlarını Askıya Aldı"
 description: "Norveç elektrik iletim sistemi operatörü Statnett, veri merkezi güç rezervasyonlarını en az 1 Ağustos 2027 tarihine kadar dondurdu. Hükümet ise yeni kripto madenciliğini engellemek için bir lisans rejimi duyurdu."
 date: 2026-11-29T11:24:20.000Z
 category: "kripto"

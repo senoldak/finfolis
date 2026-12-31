@@ -1,5 +1,5 @@
 ---
-title: "Novo Nordisk hissesi son 6 ayın en sert günlük yükselişini yaşadı"
+title: "Novo Nordisk Hissesi Son 6 Ayın En Sert Günlük Yükselişini Yaşadı"
 description: "Novo Nordisk hissesi, 4 Kasım 2026 günü bir önceki kapanışa göre yüzde 5,6 yükselerek 285,20 DKK seviyesinden kapandı."
 date: 2026-11-03T21:00:00.000Z
 category: "borsa"

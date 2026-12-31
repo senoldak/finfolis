@@ -1,5 +1,5 @@
 ---
-title: "İran savaşı 2026 yılında petrol, altın ve dolar piyasalarını sarstı"
+title: "İran Savaşı 2026 Yılında Petrol, Altın ve Dolar Piyasalarını Sarstı"
 description: "Küresel piyasalarda 2026 yılı beklentileri, Amerika Birleşik Devletleri ve İsrail'in İran'a karşı başlattığı savaş nedeniyle tamamen değişti. Uluslararası piyasalarda petrol fiyatları yükselirken altın ve dolar talebi farklı bir seyir izledi."
 date: 2026-12-14T16:11:15.000Z
 category: "piyasalar"

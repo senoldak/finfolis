@@ -1,5 +1,5 @@
 ---
-title: "ABD tahvil faizleri enflasyon verisi öncesinde yatay seyrediyor"
+title: "ABD Tahvil Faizleri Enflasyon Verisi Öncesinde Yatay Seyrediyor"
 description: "Yatırımcılar, merkez bankasının para politikasına yön verecek kritik enflasyon verisini bekliyor. Piyasalar tatil nedeniyle kısa bir işlem haftası geçiriyor."
 date: 2026-12-22T16:30:11.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "23 Aralık 2026"
   olay: "Kasım ayı kişisel tüketim harcamaları (PCE) endeksi açıklanacak"
-tablo: {"baslik":"Tüketici güven endeksi değişimi","sutunlar":["Dönem","Endeks Değeri"],"satirlar":[["Kasım 2026","102,4"],["Aralık 2026","92,2"]]}
+tablo: {"baslik":"Tüketici Güven Endeksi Değişimi","sutunlar":["Dönem","Endeks Değeri"],"satirlar":[["Kasım 2026","102,4"],["Aralık 2026","92,2"]]}
 grafik: {"baslik":"Tahvil Faizleri","simge":"banka","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"10 Yıllık Tahvil","metin":"5,011","deger":5.011},{"etiket":"30 Yıllık Tahvil","metin":"5,41","deger":5.41},{"etiket":"2 Yıllık Tahvil","metin":"4,841","deger":4.841}]}
 why_matters: "Tahvil faizlerindeki hareketler ve tüketici güvenindeki değişim, merkez bankasının gelecekteki para politikası ve ekonomik büyüme beklentileri açısından izleniyor."
 key_points:

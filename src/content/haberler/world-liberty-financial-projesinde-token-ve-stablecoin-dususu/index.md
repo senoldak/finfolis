@@ -1,5 +1,5 @@
 ---
-title: "World Liberty Financial projesinde token ve stablecoin düşüşü"
+title: "World Liberty Financial Projesinde Token ve Stablecoin Düşüşü"
 description: "Donald Trump ailesinin desteklediği World Liberty Financial projesinin WLFI token'ı sert düşerken, USD1 stablecoin'i dolar sabitliğini kaybetti. Tron kurucusu Justin Sun, varlıkların borsalardan kaldırılması çağrısında bulundu."
 date: 2026-11-28T13:28:00.000Z
 category: "kripto"

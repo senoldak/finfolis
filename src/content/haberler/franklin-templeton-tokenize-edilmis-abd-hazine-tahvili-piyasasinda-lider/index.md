@@ -1,5 +1,5 @@
 ---
-title: "Franklin Templeton tokenize edilmiş ABD hazine tahvili piyasasında lider"
+title: "Franklin Templeton Tokenize Edilmiş ABD Hazine Tahvili Piyasasında Lider"
 description: "Tokenize edilmiş ABD hazine tahvili piyasasının büyüklüğü yaklaşık 14 milyar dolara ulaştı. Franklin Templeton, 4 milyar dolara yaklaşan varlık büyüklüğüyle bu alanda ilk sırada yer alıyor."
 date: 2026-11-19T11:19:58.000Z
 category: "kripto"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "43,5 kat"
   - etiket: "Pazar Payı Yoğunluğu"
     deger: "yüzde 60-70"
-tablo: {"baslik":"Tokenize edilmiş hazine tahvili piyasasında öne çıkan oyuncular","sutunlar":["Kurum","Varlık Büyüklüğü (Milyar Dolar)"],"satirlar":[["Franklin Templeton","3,5"],["Ondo Finance","2,7"],["Circle","2,0"]]}
-grafik: {"baslik":"Tokenize hazine tahvili piyasasında öne çıkanlar","simge":"sepet","birimEtiket":"milyar dolar","birim":0.2,"satirlar":[{"etiket":"Franklin Templeton","metin":"3,5","deger":3.5},{"etiket":"Ondo Finance","metin":"2,7","deger":2.7},{"etiket":"Circle","metin":"2","deger":2}]}
+tablo: {"baslik":"Tokenize Edilmiş Hazine Tahvili Piyasasında Öne Çıkan Oyuncular","sutunlar":["Kurum","Varlık Büyüklüğü (Milyar Dolar)"],"satirlar":[["Franklin Templeton","3,5"],["Ondo Finance","2,7"],["Circle","2,0"]]}
+grafik: {"baslik":"Tokenize Hazine Tahvili Piyasasında Öne Çıkanlar","simge":"sepet","birimEtiket":"milyar dolar","birim":0.2,"satirlar":[{"etiket":"Franklin Templeton","metin":"3,5","deger":3.5},{"etiket":"Ondo Finance","metin":"2,7","deger":2.7},{"etiket":"Circle","metin":"2","deger":2}]}
 why_matters: "Geleneksel varlık yönetimi şirketlerinin blok zinciri teknolojisini kullanarak hazine tahvillerini tokenize etmesi, finansal piyasalarda yeni bir varlık sınıfının büyümesini ve geleneksel ile dijital finansın entegrasyonunu gösteriyor."
 key_points:
   - "Tokenize edilmiş ABD hazine tahvili piyasası 14 milyar dolara ulaştı."
@@ -32,7 +32,7 @@ Token Terminal verilerine göre, tokenize edilmiş ABD hazine tahvili piyasası 
 
 Franklin Templeton, BENJI ürün grubu aracılığıyla 3,5 milyar dolarlık tokenize varlık ihraç etmiş durumda. Şirketin tokenize edilmiş ürünlerindeki toplam varlık büyüklüğü ise 4 milyar dolara yaklaşıyor. Piyasa, geleneksel varlık yöneticileri ile kripto yerlisi platformlar arasında bölünmüş durumda. Token Terminal analizlerine göre, en büyük ürünler toplam piyasa değerinin yüzde 60 ila yüzde 70'ini oluşturuyor. Ayrıca piyasa, 2026 yılı içinde 15 milyar dolar ile 16 milyar dolar arasında bir zirve görmüş, ardından 14 milyar dolar seviyelerinde dengelenmişti.
 
-### Piyasadaki diğer oyuncular
+### Piyasadaki Diğer Oyuncular
 
 Piyasadaki rekabet, geleneksel finans kuruluşları ile kripto yerlisi platformlar arasında şekilleniyor. Franklin Templeton'ın ardından, USDY token'ı ile yaklaşık 2,7 milyar dolarlık değere sahip olan Ondo Finance ikinci sırada yer alıyor. Üçüncü sırada ise yaklaşık 2 milyar dolarlık USYC token varlığıyla Circle bulunuyor. Circle, daha çok USDC ile tanınan bir şirket olmasına rağmen, bu alanda önemli bir faaliyet yürütüyor. BlackRock da bu piyasada rekabet eden diğer kuruluşlar arasında yer alıyor.
 

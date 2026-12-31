@@ -1,5 +1,5 @@
 ---
-title: "Senato Bankacılık Komitesi Başkanı'ndan Lutnick'e Nvidia ifadesi için zorunlu çağrı hazırlığı"
+title: "Senato Bankacılık Komitesi Başkanı'ndan Lutnick'e Nvidia İfadesi İçin Zorunlu Çağrı Hazırlığı"
 description: "Senato Bankacılık Komitesi Başkanı Tim Scott, Ticaret Bakanı Howard Lutnick'in Nvidia hakkındaki oturuma katılma sözünden dönmesi üzerine zorunlu ifade çağrısı yapmaya hazır olduğunu belirtti. Oturumun 10 Aralık 2026 tarihinde yapılması planlanıyordu."
 date: 2026-12-02T02:28:42.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Amazon çalışanlarının devlet yardımı kullanımı arttı"
+title: "Amazon Çalışanlarının Devlet Yardımı Kullanımı Arttı"
 description: "ABD'de şirket kârları artarken çalışanların gelirden aldığı pay düşüş eğilimini sürdürüyor. Amazon bünyesindeki devlet yardımı alan çalışan sayısı 2020 yılına göre yaklaşık üç katına çıktı."
 date: 2026-11-26T12:32:27.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "12.346"
   - etiket: "Amazon sağlık yardımı alan çalışan"
     deger: "11.338"
-tablo: {"baslik":"ABD ekonomisinde pay değişimi (1982-2026)","sutunlar":["Gösterge","1982","Güncel"],"satirlar":[["Şirket kârları (GSYH payı)","Yüzde 8","Yüzde 15,85"],["Çalışan tazminatı (GSYH payı)","Yüzde 66,6","Yüzde 61,9"]]}
+tablo: {"baslik":"ABD Ekonomisinde Pay Değişimi (1982-2026)","sutunlar":["Gösterge","1982","Güncel"],"satirlar":[["Şirket kârları (GSYH payı)","Yüzde 8","Yüzde 15,85"],["Çalışan tazminatı (GSYH payı)","Yüzde 66,6","Yüzde 61,9"]]}
 why_matters: "Şirket kârları ile çalışan ücretleri arasındaki makasın açılması, ekonomik büyümenin refaha yansıması konusunda tartışmaları beraberinde getiriyor."
 key_points:
   - "ABD'de çalışanların ekonomik çıktıdan aldığı pay yüzde 52,8 ile 1947'den bu yana en düşük seviyede."

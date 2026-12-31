@@ -1,5 +1,5 @@
 ---
-title: "Trump ailesinin kripto varlıklarında değer kaybı"
+title: "Trump Ailesinin Kripto Varlıklarında Değer Kaybı"
 description: "Trump ailesinin üç ana kripto varlığındaki kâğıt üzerindeki servet, 2026 yılında yaklaşık 4 milyar dolar azaldı. Bu düşüş, söz konusu varlıkların toplam değerinde yüzde 88'lik bir gerilemeye karşılık geliyor."
 date: 2026-12-16T11:00:02.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "8 Aralık 2026"
   olay: "Analiz verilerinin son tarihi"
-tablo: {"baslik":"2026 yılı değer değişimi karşılaştırması","sutunlar":["Varlık Grubu","Değer Değişimi"],"satirlar":[["Bitcoin","yüzde 46 düşüş"],["Trump bağlantılı varlıklar","yüzde 75-95 düşüş"]]}
-grafik: {"baslik":"2026 yılı değer kaybı karşılaştırması","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Bitcoin","metin":"46","deger":46},{"etiket":"Trump bağlantılı varlıklar","metin":"75-95","deger":75}]}
+tablo: {"baslik":"2026 Yılı Değer Değişimi Karşılaştırması","sutunlar":["Varlık Grubu","Değer Değişimi"],"satirlar":[["Bitcoin","yüzde 46 düşüş"],["Trump bağlantılı varlıklar","yüzde 75-95 düşüş"]]}
+grafik: {"baslik":"2026 Yılı Değer Kaybı Karşılaştırması","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Bitcoin","metin":"46","deger":46},{"etiket":"Trump bağlantılı varlıklar","metin":"75-95","deger":75}]}
 why_matters: "Trump ailesinin kripto varlıklarındaki bu düşüş, ailenin finansal yapısındaki likidite baskılarını ve kripto girişimlerinin piyasa performansındaki zayıflığı yansıtıyor."
 key_points:
   - "Üç ana kripto varlığında yaklaşık 4 milyar dolarlık kâğıt servet kaybı yaşandı."

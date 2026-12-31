@@ -1,5 +1,5 @@
 ---
-title: "Piyasalar toparlanırken vadeli işlemler yükseldi"
+title: "Piyasalar Toparlanırken Vadeli İşlemler Yükseldi"
 description: "Hisse senetleri düzeltme hareketinden sonra toparlanma gösterirken Dow vadeli işlemleri 798 puan arttı. Nasdaq vadeli işlemleri ise yüzde 2,75 yükseldi."
 date: 2026-11-23T02:16:13.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "ABD, İran'ın petrol sevkiyat ağlarına yaptırım uyguladı"
+title: "ABD, İran'ın Petrol Sevkiyat Ağlarına Yaptırım Uyguladı"
 description: "ABD yönetimi, İran'ın petrol ticaretine aracılık ettiği gerekçesiyle bir denizcilik ağını yaptırım listesine aldı. Verilere göre İran'ın ham petrol ihracatı ağustos ayından bu yana sıfır seviyesinde seyrediyor."
 date: 2026-12-09T22:00:49.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "9,5 sent/varil"
   - etiket: "Dubai petrolü farkı (9 Eylül)"
     deger: "31,14 dolar/varil"
-tablo: {"baslik":"Petrol piyasası göstergeleri","sutunlar":["Gösterge","Tarih","Değer"],"satirlar":[["Dubai Petrol Farkı","8 Aralık 2026","9,5 sent/varil"],["Dubai Petrol Farkı","9 Eylül 2026","31,14 dolar/varil"],["Dated Brent Primi","7 Aralık 2026","11,665 dolar/varil"]]}
+tablo: {"baslik":"Petrol Piyasası Göstergeleri","sutunlar":["Gösterge","Tarih","Değer"],"satirlar":[["Dubai Petrol Farkı","8 Aralık 2026","9,5 sent/varil"],["Dubai Petrol Farkı","9 Eylül 2026","31,14 dolar/varil"],["Dated Brent Primi","7 Aralık 2026","11,665 dolar/varil"]]}
 why_matters: "ABD'nin İran'a yönelik yaptırımları, küresel petrol arzı ve denizcilik rotalarındaki ticari faaliyetler üzerinde değişikliklere yol açıyor."
 key_points:
   - "İran'ın ham petrol ihracatı ağustos ayından bu yana sıfır seviyesinde."

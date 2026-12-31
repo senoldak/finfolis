@@ -1,5 +1,5 @@
 ---
-title: "Bakır son bir yılın en sert günlük yükselişini yaşadı"
+title: "Bakır Son Bir Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "Bakır, 26 Kasım 2026 günü bir önceki kapanışa göre yüzde 5,9 yükselerek $5,648 seviyesinden kapandı."
 date: 2026-11-25T21:00:00.000Z
 category: "piyasalar"

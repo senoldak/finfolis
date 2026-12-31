@@ -1,5 +1,5 @@
 ---
-title: "Singapur veri merkezi gayrimenkul yatırım ortaklıkları değer kaybetti"
+title: "Singapur Veri Merkezi Gayrimenkul Yatırım Ortaklıkları Değer Kaybetti"
 description: "Singapur Borsasında işlem gören üç veri merkezi gayrimenkul yatırım ortaklığı, yapay zekâ harcamalarına yönelik artan şüpheler ve ABD Merkez Bankasının kararları doğrultusunda 16 Aralık 2026 tarihinde geriledi."
 date: 2026-12-16T10:25:00.000Z
 category: "ekonomi"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "ABD Merkez Bankası politika yapıcıları en az iki faiz artışı öngörüyor."
-tablo: {"baslik":"Veri merkezi REIT verileri","sutunlar":["Şirket","16 Aralık Kapanış Değeri","Aylık Değişim"],"satirlar":[["Keppel DC REIT","1,99 dolar","yüzde 9'dan fazla düşüş"],["Digital Core REIT","42 Amerikan senti","yüzde 6,7 düşüş"],["NTT DC REIT","90 Amerikan senti","yüzde 4,3 düşüş"]]}
-grafik: {"baslik":"Veri merkezi GYO hisse değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Keppel DC REIT","metin":"2,45","deger":2.45},{"etiket":"Digital Core REIT","metin":"1,18","deger":1.18},{"etiket":"NTT DC REIT","metin":"0,55","deger":0.55}]}
+tablo: {"baslik":"Veri Merkezi REIT Verileri","sutunlar":["Şirket","16 Aralık Kapanış Değeri","Aylık Değişim"],"satirlar":[["Keppel DC REIT","1,99 dolar","yüzde 9'dan fazla düşüş"],["Digital Core REIT","42 Amerikan senti","yüzde 6,7 düşüş"],["NTT DC REIT","90 Amerikan senti","yüzde 4,3 düşüş"]]}
+grafik: {"baslik":"Veri Merkezi GYO Hisse Değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Keppel DC REIT","metin":"2,45","deger":2.45},{"etiket":"Digital Core REIT","metin":"1,18","deger":1.18},{"etiket":"NTT DC REIT","metin":"0,55","deger":0.55}]}
 why_matters: "Yapay zekâ harcamalarına dair belirsizlikler ve ABD Merkez Bankasının faiz kararları, veri merkezi gayrimenkul yatırım ortaklıklarının piyasa değerini ve borçlanma maliyetlerini etkiliyor."
 key_points:
   - "Singapur'daki üç veri merkezi gayrimenkul yatırım ortaklığı 16 Aralık 2026 tarihinde düştü"

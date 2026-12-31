@@ -1,5 +1,5 @@
 ---
-title: "Megaspeed yapay zekâ ekipmanları ve veri merkezleri için yaklaşık 13 milyar dolarlık sözleşmeyi onayladı"
+title: "Megaspeed Yapay Zekâ Ekipmanları ve Veri Merkezleri İçin Yaklaşık 13 Milyar Dolarlık Sözleşmeyi Onayladı"
 description: "Singapur merkezli yapay zekâ bulut firması, ABD makamlarının incelemelerine rağmen büyük harcamalarına devam ediyor. Şirket, yaklaşık 13 milyar dolar değerindeki sözleşmelere onay verdi."
 date: 2026-12-01T08:09:18.000Z
 category: "borsa"

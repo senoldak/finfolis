@@ -1,5 +1,5 @@
 ---
-title: "Texas 500 milyon dolar değerinde külçe altın aldı"
+title: "Texas 500 Milyon Dolar Değerinde Külçe Altın Aldı"
 description: "Texas Maliye Komiseri Don Huffines, eyaletin ekonomik istikrar fonu için yaklaşık 500 milyon dolar değerinde külçe altın alımı gerçekleştirdi. Bu adım, modern eyalet tarihinde ilk kez fiziksel altının doğrudan sahiplenilmesini sağladı."
 date: 2026-12-12T19:01:53.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Emtia piyasaları 7/24 işlem konusunda bölünmüş durumda"
+title: "Emtia Piyasaları 7/24 İşlem Konusunda Bölünmüş Durumda"
 description: "Geleneksel emtia piyasaları sürekli işlem modeline geçiş konusunda fikir ayrılığı yaşıyor. Kripto platformlarında ise Brent ve WTI petrol vadeli işlemlerinde 15 Aralık 2026'ya kadar olan 30 günlük dönemde 4,15 milyar dolarlık hacim kaydedildi."
 date: 2026-12-16T21:19:53.000Z
 category: "kripto"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "4,15 milyar dolar"
   - etiket: "Hafta sonu hacim düşüşü"
     deger: "yüzde 75"
-grafik: {"baslik":"Hafta sonu işlem hacimlerinin günlük hacme oranı","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Altın vadeli işlemleri","metin":"20","deger":20},{"etiket":"Gümüş vadeli işlemleri","metin":"30","deger":30}]}
+grafik: {"baslik":"Hafta Sonu İşlem Hacimlerinin Günlük Hacme Oranı","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Altın vadeli işlemleri","metin":"20","deger":20},{"etiket":"Gümüş vadeli işlemleri","metin":"30","deger":30}]}
 why_matters: "Geleneksel emtia piyasalarının 7/24 sürekli işlemlere geçip geçemeyeceği, kripto platformlarının sunduğu alternatif hacimler ve düzenleyici kurumların yaklaşımları nedeniyle sektörde tartışılıyor."
 key_points:
   - "Brent ve WTI ham petrol sürekli vadeli işlemlerinde 4,15 milyar dolar hacim gerçekleşti"

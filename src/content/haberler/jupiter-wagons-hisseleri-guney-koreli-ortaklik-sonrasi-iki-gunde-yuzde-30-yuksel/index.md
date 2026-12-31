@@ -1,5 +1,5 @@
 ---
-title: "Jupiter Wagons hisseleri Güney Koreli ortaklık sonrası iki günde yüzde 30 yükseldi"
+title: "Jupiter Wagons Hisseleri Güney Koreli Ortaklık Sonrası İki Günde Yüzde 30 Yükseldi"
 description: "Demiryolu ekipmanları üreticisi Jupiter Wagons, Güney Koreli Woojin Industrial Systems ile ortaklık kuracağını duyurmasının ardından borsada değer kazandı. Şirket hisseleri, iki günlük süreçte yüzde 30 artış gösterdi."
 date: 2026-11-26T04:24:55.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 80"
   - etiket: "Woojin payı"
     deger: "yüzde 20"
-tablo: {"baslik":"Jupiter Wagons hisse performansı","sutunlar":["Dönem","Değişim (Yüzde)"],"satirlar":[["Son 2 gün","30"],["Son 1 ay","39"],["Son 5 yıl","629"]]}
-grafik: {"baslik":"Jupiter Wagons hisselerinin iki günlük yükselişi","simge":"lira","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Önceki gün","metin":"20","deger":20},{"etiket":"26 Kasım Perşembe","metin":"8,5","deger":8.5}]}
+tablo: {"baslik":"Jupiter Wagons Hisse Performansı","sutunlar":["Dönem","Değişim (Yüzde)"],"satirlar":[["Son 2 gün","30"],["Son 1 ay","39"],["Son 5 yıl","629"]]}
+grafik: {"baslik":"Jupiter Wagons Hisselerinin İki Günlük Yükselişi","simge":"lira","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Önceki gün","metin":"20","deger":20},{"etiket":"26 Kasım Perşembe","metin":"8,5","deger":8.5}]}
 why_matters: "Bu ortaklık, Jupiter Wagons'ın teknoloji yoğunluklu itki sistemleri pazarına girişini sağlayarak Vande Bharat gibi önemli demiryolu projelerinde rol almasının önünü açıyor."
 key_points:
   - "Jupiter Wagons hisseleri iki günde yüzde 30 değer kazandı."

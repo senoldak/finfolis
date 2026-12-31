@@ -1,5 +1,5 @@
 ---
-title: "BP hisseleri yeni strateji planı sonrasında yüzde 3,5 geriledi"
+title: "BP Hisseleri Yeni Strateji Planı Sonrasında Yüzde 3,5 Geriledi"
 description: "BP, yıllık faaliyet giderlerini 2030'a kadar 16 milyar dolara düşürmeyi ve borçluluğunu yarı yarıya azaltmayı planlıyor. Yeni strateji açıklamasıyla birlikte Londra borsasında işlem gören şirketin hisseleri yüzde 3,5 düştü."
 date: 2026-12-16T15:00:00.000Z
 category: "piyasalar"

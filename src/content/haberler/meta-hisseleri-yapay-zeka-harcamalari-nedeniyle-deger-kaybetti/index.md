@@ -1,5 +1,5 @@
 ---
-title: "Meta hisseleri yapay zeka harcamaları nedeniyle değer kaybetti"
+title: "Meta Hisseleri Yapay Zeka Harcamaları Nedeniyle Değer Kaybetti"
 description: "Meta hisseleri perşembe günü serbest nakit akışının negatife dönmesiyle yüzde 6 geriledi. Şirketin yapay zeka harcamaları artarken tam yıl sermaye harcaması beklentisi güncellendi."
 date: 2026-10-22T15:45:57.000Z
 category: "piyasalar"

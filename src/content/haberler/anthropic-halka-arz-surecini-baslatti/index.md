@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arz sürecini başlattı"
+title: "Anthropic Halka Arz Sürecini Başlattı"
 description: "Yapay zeka şirketi Anthropic, önerilen halka arz değerlemesini yaklaşık 1,4 trilyon dolara kadar belirledi. Şirket, halka arzın ardından teknoloji devlerinin katılımıyla 26 milyar dolarlık özel bir hisse satışı gerçekleştirmeyi planlıyor."
 date: 2026-11-11T13:59:28.000Z
 category: "ekonomi"

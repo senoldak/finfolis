@@ -1,5 +1,5 @@
 ---
-title: "Kripto cüzdanı Aave'den 950 milyon dolar çekerek Sky platformuna aktardı"
+title: "Kripto Cüzdanı Aave'den 950 Milyon Dolar Çekerek Sky Platformuna Aktardı"
 description: "Bir Ethereum cüzdanı, 1-6 Aralık 2026 tarihleri arasında Aave'den 950 milyon dolar değerinde varlık çekti. Çekilen tutarın 850 milyon doları Sky'ın tasarruf kasasına yatırıldı."
 date: 2026-12-08T21:00:42.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 3,80"
   - etiket: "Likidite düşüşü"
     deger: "yüzde 24"
-tablo: {"baslik":"Aave stablecoin rezervlerindeki değişim","sutunlar":["Varlık","30 Kasım (milyar $)","7 Aralık (milyar $)"],"satirlar":[["USDC","0,8744","0,5577"],["USDT","0,5223","0,5034"]]}
+tablo: {"baslik":"Aave Stablecoin Rezervlerindeki Değişim","sutunlar":["Varlık","30 Kasım (milyar $)","7 Aralık (milyar $)"],"satirlar":[["USDC","0,8744","0,5577"],["USDT","0,5223","0,5034"]]}
 why_matters: "Bu gelişme, büyük yatırımcıların getiri arayışıyla DeFi protokolleri arasında yüksek tutarlı fon kaydırmasının, likidite seviyeleri üzerinde nasıl hızlı bir baskı oluşturabileceğini göstermektedir."
 key_points:
   - "Bir cüzdan Aave'den 950 milyon USDC çekti."

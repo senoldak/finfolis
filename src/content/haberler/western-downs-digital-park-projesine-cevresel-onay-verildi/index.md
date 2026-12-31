@@ -1,5 +1,5 @@
 ---
-title: "Western Downs Digital Park projesine çevresel onay verildi"
+title: "Western Downs Digital Park Projesine Çevresel Onay Verildi"
 description: "Avustralya hükümeti, Anthropic destekli 32 milyar dolarlık veri merkezi projesi için çevresel onayı verdi. Ulusal Çevre Koruma Ajansı, projenin ulusal çevre üzerinde önemli bir etkisi olmayacağını belirtti."
 date: 2026-11-26T00:48:51.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3 yıldan fazla"
   - etiket: "Potansiyel emisyon eşdeğeri"
     deger: "3 milyon araç"
-tablo: {"baslik":"Onay süreçlerinin karşılaştırması","sutunlar":["Süreç","Süre"],"satirlar":[["Western Downs projesi","2 ay"],["Eyaletteki ortalama süre","3 yıl"]]}
+tablo: {"baslik":"Onay Süreçlerinin Karşılaştırması","sutunlar":["Süreç","Süre"],"satirlar":[["Western Downs projesi","2 ay"],["Eyaletteki ortalama süre","3 yıl"]]}
 why_matters: "Proje, Avustralya'nın dijital altyapı yatırımları ile çevresel sürdürülebilirlik hedefleri arasındaki dengeyi yansıtan, yüksek bütçeli bir sanayi girişimi olması nedeniyle önem taşıyor."
 key_points:
   - "32 milyar dolarlık veri merkezi projesine federal çevresel onay verildi."

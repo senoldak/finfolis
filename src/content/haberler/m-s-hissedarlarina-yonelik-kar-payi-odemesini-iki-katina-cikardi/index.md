@@ -1,5 +1,5 @@
 ---
-title: "M&S hissedarlarına yönelik kâr payı ödemesini iki katına çıkardı"
+title: "M&S Hissedarlarına Yönelik Kâr Payı Ödemesini İki Katına Çıkardı"
 description: "Perakende şirketi M&S, yılın ikinci yarısında gıda satışlarındaki artışın ardından hissedarlarına yaptığı ödemeleri iki katına çıkarma kararı aldı. Şirket, tam yıl temettü ödemesini 4,2 peniden 8,4 peniye yükseltecek."
 date: 2026-11-10T14:24:30.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Kasım 2026"
   olay: "M&S için yatırımcılar ve analistlere yönelik sermaye piyasaları günü düzenleniyor."
-grafik: {"baslik":"M&S temettü ödemesi (peni)","simge":"lira","birimEtiket":"peni","birim":0.5,"satirlar":[{"etiket":"Önceki","metin":"4,2","deger":4.2},{"etiket":"Yeni","metin":"8,4","deger":8.4}]}
+grafik: {"baslik":"M&S Temettü Ödemesi (Peni)","simge":"lira","birimEtiket":"peni","birim":0.5,"satirlar":[{"etiket":"Önceki","metin":"4,2","deger":4.2},{"etiket":"Yeni","metin":"8,4","deger":8.4}]}
 why_matters: "Şirketin finansal sonuçları ve temettü kararı, perakende sektöründeki satış performansının ve siber saldırı sonrası toparlanma sürecinin yatırımcılar tarafından izlendiğini gösteriyor."
 key_points:
   - "Temettü ödemesi 4,2 peniden 8,4 peniye yükseltildi."

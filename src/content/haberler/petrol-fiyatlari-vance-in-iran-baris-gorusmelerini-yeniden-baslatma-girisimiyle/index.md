@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Vance'in İran barış görüşmelerini yeniden başlatma girişimiyle geriledi"
+title: "Petrol Fiyatları Vance'in İran Barış Görüşmelerini Yeniden Başlatma Girişimiyle Geriledi"
 description: "Amerika Birleşik Devletleri Başkan Yardımcısı JD Vance'in İran ile barış görüşmelerini yeniden başlatma girişimi sonrası petrol fiyatları geriledi. Brent petrolün varil fiyatı 114,14 dolar, Batı Teksas türü petrolün varil fiyatı ise 101,45 dolar seviyesinde işlem gördü."
 date: 2026-10-29T06:05:36.000Z
 category: "piyasalar"

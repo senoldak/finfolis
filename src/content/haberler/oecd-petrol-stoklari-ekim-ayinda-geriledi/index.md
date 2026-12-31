@@ -1,5 +1,5 @@
 ---
-title: "OECD petrol stokları ekim ayında geriledi"
+title: "OECD Petrol Stokları Ekim Ayında Geriledi"
 description: "OECD ticari petrol stokları ekim ayında 38,7 milyon varil azalarak 2,74 milyar varile düştü. ABD Stratejik Petrol Rezervi ise kasım ayında 270,5 milyon varile geriledi."
 date: 2026-12-14T16:00:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027 başı"
   olay: "ABD Enerji Bakanlığı'nın planları kapsamında Stratejik Petrol Rezervi'ne 216 milyon varilden fazla petrolün geri dönmesi bekleniyor."
-tablo: {"baslik":"ABD kasım ayı stok değişimleri","sutunlar":["Stok Türü","Miktar (Milyar/Milyon Varil)"],"satirlar":[["Toplam Ticari Stok","1,225 milyar"],["Ham Petrol","422,2 milyon"],["Distilat Stokları","106,8 milyon"]]}
+tablo: {"baslik":"ABD Kasım Ayı Stok Değişimleri","sutunlar":["Stok Türü","Miktar (Milyar/Milyon Varil)"],"satirlar":[["Toplam Ticari Stok","1,225 milyar"],["Ham Petrol","422,2 milyon"],["Distilat Stokları","106,8 milyon"]]}
 why_matters: "Petrol stoklarındaki değişimler, küresel arz ve talep dengesini doğrudan etkileyerek enerji piyasalarındaki fiyat oluşumları üzerinde belirleyici bir rol oynamaktadır."
 key_points:
   - "OECD ticari petrol stokları 2,74 milyar varile geriledi."
@@ -30,13 +30,13 @@ coverAlt: "Küresel · OECD petrol stokları ekim ayında geriledi"
 coverSitede: false
 ---
 
-### OECD stoklarında düşüş eğilimi
+### OECD Stoklarında Düşüş Eğilimi
 
 Ekonomik İşbirliği ve Kalkınma Örgütü (OECD) ülkelerinin ticari petrol stokları, ekim ayında 38,7 milyon varil azalarak 2,74 milyar varile geriledi. OPEC'in aylık raporuna göre bu düşüş, stokların 2015-2019 ortalamasının 205,5 milyon varil altında kalmasına neden oldu. Geçen yılın aynı dönemine göre stoklar 89,8 milyon varil daha düşük.
 
 Stoklardaki azalmanın detaylarına bakıldığında, ürün stoklarının 26,9 milyon varil düşüşle 1,426 milyar varile, ham petrol stoklarının ise 11,9 milyon varil azalarak 1,314 milyar varile gerilediği görülüyor. Avrupa Birliği üyesi 15 ülke ile Birleşik Krallık ve Norveç'te ise toplam petrol stokları 10,8 milyon varil azalarak 973,2 milyon varile indi. Bu bölgedeki orta distilat stokları da 5,8 milyon varil düşüşle 362,1 milyon varil seviyesine geldi.
 
-### ABD rezervleri ve ticari stoklar
+### ABD Rezervleri ve Ticari Stoklar
 
 ABD'de Stratejik Petrol Rezervi kasım ayında 11,7 milyon varil düşerek 270,5 milyon varile geriledi. Bu miktar, bir önceki yılın aynı dönemindeki 411,9 milyon varilden 141 milyon varil daha az. Buna karşın ABD ticari stokları kasım ayında 20,4 milyon varil artışla 1,225 milyar varile yükseldi. Bu artışın içinde ham petrol stokları 12,4 milyon varil artarak 422,2 milyon varile, distilat stokları ise 7,6 milyon varil artarak 106,8 milyon varile ulaştı.
 

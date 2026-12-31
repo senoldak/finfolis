@@ -1,5 +1,5 @@
 ---
-title: "Avustralya merkez bankası enflasyon görünümünün kötüleştiğini açıkladı"
+title: "Avustralya Merkez Bankası Enflasyon Görünümünün Kötüleştiğini Açıkladı"
 description: "Avustralya Merkez Bankası Başkan Yardımcısı Andrew Hauser, enflasyon görünümünün kötüleştiğini ve kasım ayında faiz artırılıp artırılmayacağının belirsiz olduğunu belirtti. Banka, 2 ve 3 Kasım 2026 tarihlerinde nakit faiz oranını yüzde 4,60'tan yükseltip yükseltmemeyi görüşmek üzere toplanacak."
 date: 2026-10-21T01:30:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Konut fiyatlarındaki yıllık artış yavaşladı"
+title: "Konut Fiyatlarındaki Yıllık Artış Yavaşladı"
 description: "Yıllık konut fiyatı artışı, artan konut kredisi maliyetleri ve borçlu temkinliliği nedeniyle ocak ayından bu yana en zayıf seviyesine geriledi. Nationwide Building Society, ekim ayında mülk değerlerinin yüzde 0,5 arttığını açıkladı."
 date: 2026-10-30T09:16:34.000Z
 category: "ekonomi"

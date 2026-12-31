@@ -1,5 +1,5 @@
 ---
-title: "WSTS 2026 çip pazarı tahminini 1,8 trilyon dolara yükseltti"
+title: "WSTS 2026 Çip Pazarı Tahminini 1,8 Trilyon Dolara Yükseltti"
 description: "Dünya Yarı İletken Ticareti İstatistikleri (WSTS), bellek satışlarındaki artışın etkisiyle 2026 yılına ilişkin küresel çip pazarı beklentisini 1,8 trilyon dolara çıkardı. Kuruluş, daha önce 1,51 trilyon dolar olarak açıkladığı 2026 tahminine yaklaşık 292 milyar dolarlık bir ekleme yaptı."
 date: 2026-12-01T07:21:59.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
   - etiket: "Bellek Büyüme Beklentisi"
     deger: "Yüzde 345"
 tablo: {"baslik":"2026 ve 2027 Pazar Tahminleri","sutunlar":["Dönem","Eski Tahmin (Trilyon $)","Yeni Tahmin (Trilyon $)"],"satirlar":[["2026","1,51","1,8"],["2027","1,9","2,6"]]}
-grafik: {"baslik":"Yıllara göre çip pazarı tahminleri","simge":"sepet","birimEtiket":"trilyon dolar","birim":0.2,"satirlar":[{"etiket":"2026 Tahmini","metin":"1,8","deger":1.8},{"etiket":"2027 Tahmini","metin":"2,6","deger":2.6}]}
+grafik: {"baslik":"Yıllara Göre Çip Pazarı Tahminleri","simge":"sepet","birimEtiket":"trilyon dolar","birim":0.2,"satirlar":[{"etiket":"2026 Tahmini","metin":"1,8","deger":1.8},{"etiket":"2027 Tahmini","metin":"2,6","deger":2.6}]}
 why_matters: "Çip pazarı büyümesinin yapay zekâ altyapısı ve bellek teknolojileri etrafında yoğunlaşması, teknoloji sektöründeki yatırım ve üretim dinamiklerini doğrudan etkiliyor."
 key_points:
   - "2026 küresel çip pazarı tahmini 1,8 trilyon dolara yükseltildi."

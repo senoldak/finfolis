@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları ABD'nin Küba saldırısı sonrası dengelendi"
+title: "Petrol Fiyatları ABD'nin Küba Saldırısı Sonrası Dengelendi"
 description: "ABD'nin Küba'ya yönelik askeri saldırısının ardından kısa süreli yükseliş kaydeden petrol fiyatları, 28 Aralık 2026'da yatay seyretti."
 date: 2026-12-28T02:23:48.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde -0,19"
   - etiket: "WTI günlük değişim"
     deger: "yüzde 0,05"
-tablo: {"baslik":"Petrol fiyatlarında son durum","sutunlar":["Kontrat Tipi","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent Petrol","90,63","-0,19"],["WTI Ham Petrol","80,97","0,05"]]}
+tablo: {"baslik":"Petrol Fiyatlarında Son Durum","sutunlar":["Kontrat Tipi","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent Petrol","90,63","-0,19"],["WTI Ham Petrol","80,97","0,05"]]}
 why_matters: "Küba'ya düzenlenen saldırı doğrudan arzı etkilemese de jeopolitik riskleri artırırken, Orta Doğu'daki tanker saldırıları küresel petrol sevkiyatının beşte birinin geçtiği Hürmüz Boğazı üzerindeki baskıyı sürdürüyor."
 cover: kapak.png
 coverAlt: "Asya · Petrol fiyatları ABD'nin Küba saldırısı sonrası dengelendi"

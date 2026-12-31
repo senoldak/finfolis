@@ -1,5 +1,5 @@
 ---
-title: "Siemens Energy'nin Suudi Arabistan ile imzaladığı 1,5 milyar dolarlık anlaşma"
+title: "Siemens Energy'nin Suudi Arabistan ile İmzaladığı 1,5 Milyar Dolarlık Anlaşma"
 description: "Siemens Energy, Suudi Arabistan'ın elektrik altyapısını güçlendirmek için 1,5 milyar dolarlık bir anlaşma imzaladı. Anlaşma, ülkenin enerji sektöründe Batılı şirketlerin varlığını artırıyor."
 date: 2026-12-08T20:00:00.000Z
 category: "piyasalar"

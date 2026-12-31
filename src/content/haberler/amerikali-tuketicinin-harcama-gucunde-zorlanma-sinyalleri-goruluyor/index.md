@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı tüketicinin harcama gücünde zorlanma sinyalleri görülüyor"
+title: "Amerikalı Tüketicinin Harcama Gücünde Zorlanma Sinyalleri Görülüyor"
 description: "San Francisco Fed Başkanı Mary Daly, Amerikalı tüketicinin harcama gücünün tükenmek üzere olduğuna dair duyumlar aldığını söyledi. Açıklanan çeşitli göstergeler ekonomide zorlanma emarelerine işaret ediyor."
 date: 2026-11-13T18:11:57.000Z
 category: "ekonomi"

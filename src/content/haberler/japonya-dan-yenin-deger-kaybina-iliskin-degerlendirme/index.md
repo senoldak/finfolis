@@ -1,5 +1,5 @@
 ---
-title: "Japonya'dan yenin değer kaybına ilişkin değerlendirme"
+title: "Japonya'dan Yenin Değer Kaybına İlişkin Değerlendirme"
 description: "Japonya'nın üst düzey döviz yetkilisi Atsushi Mimura, yenin son günlerdeki değer kaybının çok hızlı olduğunu belirtti. Mimura, yaz aylarında gerçekleştirilen piyasa müdahalesinin unutulmaması gerektiği uyarısında bulundu."
 date: 2026-11-12T04:44:00.000Z
 category: "ekonomi"

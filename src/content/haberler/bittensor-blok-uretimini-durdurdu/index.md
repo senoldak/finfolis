@@ -1,5 +1,5 @@
 ---
-title: "Bittensor blok üretimini durdurdu"
+title: "Bittensor Blok Üretimini Durdurdu"
 description: "Merkeziyetsiz yapay zekâ ağı Bittensor, yerel kripto para birimi TAO'yu hedef alan olası bir saldırı şüphesiyle 30 Aralık 2026 tarihinde blok üretimini durdurdu. Olay öncesinde beş hesaptan yaklaşık 39 milyon dolar değerinde TAO çıkışı gerçekleşti."
 date: 2026-12-30T10:01:06.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Aralık 2026"
   olay: "Bittensor blok üretiminin durdurulması"
-tablo: {"baslik":"İşlem gören token miktarları","sutunlar":["Varlık","Miktar"],"satirlar":[["Wrapped TAO","139.204"],["TAO","19.049"]]}
+tablo: {"baslik":"İşlem Gören Token Miktarları","sutunlar":["Varlık","Miktar"],"satirlar":[["Wrapped TAO","139.204"],["TAO","19.049"]]}
 why_matters: "Merkeziyetsiz ağlarda yaşanan güvenlik şüpheleri, blok üretiminin durdurulmasına ve kripto varlıkların piyasa değerlerinde ani dalgalanmalara neden olmaktadır."
 key_points:
   - "Bittensor, 30 Aralık 2026 tarihinde blok üretimini askıya aldı."

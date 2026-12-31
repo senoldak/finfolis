@@ -1,5 +1,5 @@
 ---
-title: "New York'ta sanat müzayedeleri başlıyor"
+title: "New York'ta Sanat Müzayedeleri Başlıyor"
 description: "New York'ta düzenlenecek sanat müzayedelerinde toplam satışların 2,4 milyar doları bulması bekleniyor. Vincent van Gogh'un 180 milyon dolar değer biçilen eseri, piyasadaki koleksiyoncu ilgisini yansıtan önemli parçalar arasında yer alıyor."
 date: 2026-11-14T22:34:07.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "120 milyon dolar"
   - etiket: "İlk Yarı Satış Artışı"
     deger: "yüzde 70"
-tablo: {"baslik":"Öne çıkan eserler ve tahmini değerleri","sutunlar":["Eser","Tahmini Değer (Milyon Dolar)"],"satirlar":[["Van Gogh - Châtaigniers en fleurs","180"],["Cézanne - Arlequin","120"],["Kandinsky - Betonte Ecken","60-80"]]}
+tablo: {"baslik":"Öne Çıkan Eserler ve Tahmini Değerleri","sutunlar":["Eser","Tahmini Değer (Milyon Dolar)"],"satirlar":[["Van Gogh - Châtaigniers en fleurs","180"],["Cézanne - Arlequin","120"],["Kandinsky - Betonte Ecken","60-80"]]}
 why_matters: "Sanat piyasasındaki bu hareketlilik, küresel servet sahiplerinin ekonomik dönemlerde yüksek değerli varlıklara olan ilgisini ve uzun vadeli yatırım yaklaşımlarını yansıtması açısından önem taşıyor."
 key_points:
   - "Toplam müzayede satış beklentisi 2,4 milyar dolar seviyesinde."

@@ -1,5 +1,5 @@
 ---
-title: "Parker Hannifin, CIRCOR Aerospace şirketini satın alma işlemini tamamladı"
+title: "Parker Hannifin, CIRCOR Aerospace Şirketini Satın Alma İşlemini Tamamladı"
 description: "Parker Hannifin, CIRCOR International şirketinin ticari ve savunma havacılık birimini satın alma sürecini tamamladı. Şirket, bu birimin yıllık 270 milyon dolar satış katkısı sağlamasını bekliyor."
 date: 2026-11-24T12:50:07.000Z
 category: "borsa"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.kBmWSbmQE3lmHY1t.5NpyfFji5a4XBTSsClqNQvbhojd1wE3S6crsUbab1OXQidKd6+TbsNl1ot/mK+rMJZipHU3l/+ficxq/0A0rTrMzdXuOJgVteGNpSE89V6Y9dQQBEY4I1x4daHmvN7mID5PspJjHGSatbhK5bE09769ZfNyGjmg4htOP5foPFQKvkIcfzb9qAg=="
-tablo: {"baslik":"CIRCOR Aerospace finansal beklentiler","sutunlar":["Gösterge","Değer"],"satirlar":[["Yıllık net satış tahmini","270 milyon dolar"],["Düzeltilmiş FAVÖK (2026 sonu)","109 milyon dolar"],["Düzeltilmiş FAVÖK marjı","yüzde 40,6"],["Beklenen maliyet sinerjisi","26 milyon dolar"]]}
+tablo: {"baslik":"CIRCOR Aerospace Finansal Beklentiler","sutunlar":["Gösterge","Değer"],"satirlar":[["Yıllık net satış tahmini","270 milyon dolar"],["Düzeltilmiş FAVÖK (2026 sonu)","109 milyon dolar"],["Düzeltilmiş FAVÖK marjı","yüzde 40,6"],["Beklenen maliyet sinerjisi","26 milyon dolar"]]}
 why_matters: "Bu satın alma, Parker Hannifin'in havacılık ve savunma sektöründeki pazar payını genişletmesini ve operasyonel verimliliğini artırmasını amaçlayan stratejik bir büyüme adımı olarak değerlendiriliyor."
 cover: kapak.png
 coverAlt: "Küresel · Parker Hannifin, CIRCOR Aerospace şirketini satın alma işlemini tamamladı"

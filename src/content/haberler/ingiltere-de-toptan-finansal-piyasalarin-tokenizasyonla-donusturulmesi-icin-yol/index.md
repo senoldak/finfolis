@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de toptan finansal piyasaların tokenizasyonla dönüştürülmesi için yol haritası açıklandı"
+title: "İngiltere'de Toptan Finansal Piyasaların Tokenizasyonla Dönüştürülmesi İçin Yol Haritası Açıklandı"
 description: "Finansal Davranış Otoritesi ve İngiltere Merkez Bankası, toptan piyasalarda tokenizasyon için 18 girişimden oluşan ortak bir yol haritası yayımladı."
 date: 2026-12-07T08:30:00.000Z
 category: "ekonomi"

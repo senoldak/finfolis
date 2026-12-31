@@ -1,5 +1,5 @@
 ---
-title: "Türkiye hizmet ve inşaat güven endeksleri aralık ayında arttı"
+title: "Türkiye Hizmet ve İnşaat Güven Endeksleri Aralık Ayında Arttı"
 description: "Türkiye İstatistik Kurumu verilerine göre mevsim etkilerinden arındırılmış hizmet güven endeksi aralık ayında yüzde 0,5 artarak 110,5 oldu."
 date: 2026-12-23T09:50:00.000Z
 category: "ekonomi"

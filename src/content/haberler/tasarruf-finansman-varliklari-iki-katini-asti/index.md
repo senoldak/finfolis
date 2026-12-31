@@ -11,7 +11,7 @@ dizi:
   sira: 2
   toplam: 5
 uretim: yazi-isleri
-title: "Tasarruf finansman varlıkları bir yılda iki katını aştı"
+title: "Tasarruf Finansman Varlıkları Bir Yılda İki Katını Aştı"
 description: "BBVA Research'ün Aralık 2026 raporu, tasarruf finansmanındaki büyümeyi konut kredisi faizi ve borç ödeme baskısıyla açıklıyor."
 category: ekonomi
 why_matters: "Rapora göre konut kredisi faizi ve borç ödeme yükü, hanelerin konut finansmanında tasarruf finansman sözleşmelerine yönelmesinde etkili."
@@ -25,7 +25,7 @@ BBVA Research'ün Aralık 2026 tarihli borç görünümü raporuna göre Türkiy
 
 Ev ya da araç için finansman arayan haneler açısından bu artış, banka kredisinin yanında duran bir kanalın hızla genişlediğini gösteriyor. Rapordaki sektör grafikleri ise büyümenin yalnız varlık tarafında kalmadığını, özkaynakların da arttığını, ancak iki kalemin aynı hızla ilerlemediğini gösteriyor.
 
-## Rapor büyümeyi faize ve ödeme yüküne bağlıyor
+## Rapor Büyümeyi Faize ve Ödeme Yüküne Bağlıyor
 
 BBVA Research'e göre konut kredileri, kredi büyümesine konan sınırların dışında tutuluyor. Buna rağmen konut kredisi faizinin kalıcı biçimde yüksek, yaklaşık %41 olması ve borç servisi baskısının artması, tasarruf finansmanını haneler için giderek öne çıkan bir seçenek haline getiriyor. Borç servisi, bir borcun vadesi geldikçe ödenen anapara ve faiz toplamıdır.
 
@@ -33,7 +33,7 @@ Raporun kurduğu mantıkta iki ayrı yük var. Biri yeni bir konut kredisinin fi
 
 Faiz düzeyini Türkiye Cumhuriyet Merkez Bankası'nın (TCMB) haftalık verisiyle yan yana koyabiliriz. Bankalarca Türk lirası üzerinden açılan konut kredilerine uygulanan ağırlıklı ortalama yıllık faiz, 25 Eylül 2026'daki haftalık veride %41,82, 18 Aralık 2026'daki veride ise %41,44 oldu. Eylül sonundaki düzeyle aralık ortasındaki düzey birbirine yakın, dolayısıyla raporun yaklaşık %41 ifadesi resmî serideki iki haftayla uyumlu görünüyor. TCMB'nin politika faizi tarafındaki son adımlardan birini [Ekim 2026 faiz kararı yazımız](/haber/tcmb-faiz-karari-ekim-2026-fonlama-maliyeti/) anlatıyor.
 
-## Sektörün varlıkları 2023'ün sonundan bu yana kat kat büyüdü
+## Sektörün Varlıkları 2023'ün Sonundan Bu Yana Kat Kat Büyüdü
 
 Varlık büyüklüğü, şirketlerin bilançosunda o tarihte duran toplamı gösterir. Rapordaki seriye göre bu toplam 2023'ün dördüncü çeyreğinde 29 milyar TL, 2024'ün üçüncü çeyreğinde 68 milyar TL idi. İlk iki nokta arasında bir tam yıl bulunmadığı için bu aralığı yıllık bir hız olarak okumuyoruz.
 
@@ -46,7 +46,7 @@ Başlangıç dönemini taban alan bir endeksle bakıldığında tablo daha net g
 
 Endeks, tutarların birbirine oranını tek bir ölçekte gösterdiği için farklı büyüklükteki kalemleri yan yana koymayı kolaylaştırıyor. Buna karşılık mutlak büyüklüğü gizliyor: taban dönemindeki toplam küçük olduğunda yüksek bir endeks değeri, ekonominin bütününe göre büyük bir tutar anlamına gelmek zorunda değil. Bu yüzden endeksi milyar lira cinsinden seriyle birlikte okumak gerekiyor.
 
-## Enflasyondan arındırınca büyüme ne kadar kalıyor
+## Enflasyondan Arındırınca Büyüme Ne Kadar Kalıyor
 
 Yukarıdaki tutarlar cari fiyatlarla yazılı, yani fiyat artışını da içeriyor. Eylül 2026'da yıllık tüketici enflasyonu %29,7 idi; bu yüzden nominal artışın bir bölümü paranın satın alma gücündeki değişimden geliyor. Bu payı ayırmak için 2026'nın üçüncü çeyreğindeki tutarı tüketici fiyat endeksiyle Eylül 2025 fiyatlarına çektik.
 
@@ -59,7 +59,7 @@ Aynı işlemi özkaynaklara uyguladığımızda benzer bir sonuç çıkıyor. Ö
 
 Burada kullandığımız arındırma genel tüketici fiyatlarına dayanıyor. Sözleşmelerin konusu olan konut ve taşıtın fiyatları genel endeksten farklı hızda değişebileceği için reel büyüme, kaç ev ya da aracın finanse edildiğini göstermez. Konut tarafında fiyatların enflasyona göre nasıl seyrettiğini [reel konut fiyatları yazımızda](/haber/reel-konut-fiyatlari-haziran-2023-zirvesinin-altinda/) bulabilirsiniz.
 
-## Özkaynak artıyor, varlıklar içindeki payı ise geriledi
+## Özkaynak Artıyor, Varlıklar İçindeki Payı İse Geriledi
 
 Özkaynak, varlıklardan borçlar düşüldüğünde ortaklara kalan bölümdür. Rapordaki seride sektörün özkaynağı 2023'ün dördüncü çeyreğinde 10 milyar TL, 2026'nın üçüncü çeyreğinde ise 139 milyar TL. Son bir yılda özkaynağa 75 milyar TL eklenirken varlıklardaki artışın tutarı bunun çok üzerinde kaldı.
 
@@ -79,7 +79,7 @@ Güncel oran, sektörün varlıklarının dörtte birinden biraz fazlasının ö
 
 Oran, sektör toplamı için hesaplandı ve tek tek şirketlerin durumuna dair bilgi taşımaz. Varlıkların hangi kalemlerden oluştuğu da grafiklerde ayrı gösterilmediği için payın neden değiştiğini bu seriden söyleyemiyoruz.
 
-## Sözleşme neyi kapsıyor
+## Sözleşme Neyi Kapsıyor
 
 Büyüyen şeyin ne olduğunu yasal tanım gösteriyor. [Resmî Gazete'de 7 Mart 2021'de yayımlanan kanun değişikliğine](https://www.resmigazete.gov.tr/eskiler/2021/03/20210307-10.htm) göre tasarruf finansman sözleşmesi, belirli bir tasarruf tutarına ve dönemine bağlı koşullar gerçekleştiğinde müşteriye konut, çatılı iş yeri ya da taşıt edinmek için finansman kullanma hakkı veriyor.
 
@@ -87,7 +87,7 @@ Büyüyen şeyin ne olduğunu yasal tanım gösteriyor. [Resmî Gazete'de 7 Mart
 
 Bu tanım, raporun açıklamasının neden konut kredisi faizine uzandığını anlamaya yardım ediyor: sözleşmenin kapsadığı edinimler arasında konut da var ve banka kredisinin fiyatı yüksek olduğunda haneler başka bir finansman biçimine bakabiliyor. Bununla birlikte iki yol farklı koşullarla işliyor; birinde kredi faiz karşılığı veriliyor, ötekinde finansman hakkı önceden belirlenmiş tasarruf koşullarına bağlı. Konut fiyatlarının bölgelere göre seyri için [Kasım 2026'ya ait konut fiyat endeksi yazımıza](/haber/konut-fiyat-endeksi-kasim-2026-bolgesel-reel-degisim/) bakılabilir.
 
-## Seri neyi ölçmüyor
+## Seri Neyi Ölçmüyor
 
 Rapordaki sektör grafikleri dört nokta veriyor: bir dördüncü çeyrek ve üç ardışık yılın üçüncü çeyreği. Aradaki çeyreklerde ne olduğu, büyümenin dönem içinde düzenli mi yoksa belirli aylarda mı toplandığı bu noktalardan anlaşılmıyor.
 
@@ -97,7 +97,7 @@ Elimizdeki seri, sektörün varlıklarını banka konut kredilerinin toplamıyla
 
 Geçmiş dönem rakamları sonraki raporlarda güncellenebilir. Faiz tarafında ise BBVA Research yaklaşık bir düzey veriyor, TCMB verisi de haftadan haftaya değişiyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Okuduğumuz metin, BBVA Research'ün Türkiye: Quarterly Debt Outlook başlıklı Aralık 2026 raporunun 12. sayfası. Varlık ve özkaynak tutarları bu sayfadaki sektör grafiklerinden, konut kredisi faizine ilişkin açıklama ve büyüme gerekçesi aynı sayfanın metninden geliyor; grafiklerin kaynak satırı verinin Finansal Kurumlar Birliği'nden ve yayıncının araştırma biriminden geldiğini belirtiyor.
 

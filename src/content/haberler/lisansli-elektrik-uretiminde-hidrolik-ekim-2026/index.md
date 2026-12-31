@@ -11,7 +11,7 @@ dizi:
   sira: 1
   toplam: 5
 uretim: yazi-isleri
-title: "Lisanslı elektrik üretiminde hidrolik Ekim 2026'da ilk sırada"
+title: "Lisanslı Elektrik Üretiminde Hidrolik Ekim 2026'da İlk Sırada"
 description: "EPDK raporuna göre hidroliğin lisanslı elektrik üretimindeki payı Ekim 2025'te %11,08 iken Ekim 2026'da %28,49 oldu. Doğal gazın ve ithal kömürün payı aynı dönemde azaldı."
 category: "ekonomi"
 why_matters: "Hidrolik santrallerin kurulu gücü neredeyse aynı kalırken üretimdeki payı bir yıldan ötekine belirgin biçimde değişebiliyor; tek bir ayın dağılımı bu yüzden önceki yıllarla birlikte okunuyor."
@@ -27,7 +27,7 @@ Lisanslı üretim, elektriğin tamamı değil; rapor, lisans alma ve şirket kur
 
 Hidroliğin payı artarken santrallerinin kurulu gücü neredeyse aynı kaldı. Bir yıllık artışın büyüklüğünde başlangıç noktası da etkili, çünkü Ekim 2025 hidrolik için düşük bir aydı. Önceki yılların ekim ayları eklendiğinde artış küçülüyor, ama kaybolmuyor.
 
-## Dördüncü sıradan birinciliğe
+## Dördüncü Sıradan Birinciliğe
 
 Hidrolikten Ekim 2026'da 7,59 milyon MWh (megavatsaat), ikinci sıradaki ithal kömürden 5,51 milyon MWh elektrik üretildi. Aralarında hesapladığımız fark 2,08 milyon MWh.
 
@@ -40,7 +40,7 @@ Linyit ile rüzgâr yerini korudu. İki dönemde de üçüncü sırada olan liny
 
 Tablonun alt bölümü daha durağan. Jeotermalin payı %3,70, biyokütleninki %3,19; lisanslı güneş bu ikisinin ardından geliyor. Taş kömürü, asfaltit ve fuel oilin her biri üretimin yüzde birinden azını karşılıyor.
 
-## Artışın karşısında doğal gaz ve ithal kömür geriledi
+## Artışın Karşısında Doğal Gaz ve İthal Kömür Geriledi
 
 Toplam lisanslı üretim bir yılda 1,20 milyon MWh, yani %4,71 artarak 26,63 milyon MWh oldu. Hidrolikteki artış ise bunun çok üzerinde, 4,77 milyon MWh; dolayısıyla diğer kaynakların bir bölümünde üretim azalmış olmalı.
 
@@ -53,7 +53,7 @@ Oransal değişimde de sıra aynı: doğal gazdan üretim %42,83 azaldı, ithal 
 
 Bu rakamlar aynı dönemde hidroliğin arttığını, doğal gazın ve ithal kömürün azaldığını gösteriyor; bir kaynağın ötekinin yerini aldığını tek başına kanıtlamıyor.
 
-## Hidrolikten güneşe beş kaynak üretimin yarısına yaklaştı
+## Hidrolikten Güneşe Beş Kaynak Üretimin Yarısına Yaklaştı
 
 Hidrolik, rüzgâr, jeotermal, biyokütle ve güneşi topladığımızda bu beş kaynağın lisanslı üretimdeki payı %31,30'dan %49,78'e çıkıyor. Fark 18,48 puan ve neredeyse tamamı hidrolikten geliyor: hidroliğin kendi payı 17,41 puan arttı.
 
@@ -64,7 +64,7 @@ Kömürde ters yönde bir hareket var: ithal kömür, linyit, taş kömürü ve 
 
 Beş kaynağın toplamı büyürken jeotermal, biyokütle ve lisanslı güneşin payları bir yıl öncesine göre biraz küçüldü. Yarıya yaklaşan toplamı asıl büyüten hidrolik oldu; rüzgârın toplama katkısı ise daha küçük kaldı.
 
-## Santral gücü neredeyse aynı, üretim farklı
+## Santral Gücü Neredeyse Aynı, Üretim Farklı
 
 Üretimdeki artışın akla gelen ilk açıklaması yeni santraller, ancak rapordaki kurulu güç tablosu bunu desteklemiyor. Barajlı hidrolikte kurulu güç, yani santrallerin üretim kapasitesi, bir yılda değişmedi (%0,00); akarsu santrallerinde ise %0,23 arttı.
 
@@ -72,7 +72,7 @@ Kurulu güç neredeyse yerinde sayarken hidrolik üretim bir yılda 2,69 katına
 
 Barajlı ve akarsu santralleri Ekim 2026 sonunda birlikte lisanslı kurulu gücün %31,74'ünü oluşturuyor. Aynı aydaki üretim payı bu orana yakın, biraz altında. Bir yıl önceki üretim payı ise bugünkü kapasite payının çok gerisindeydi. Hidrolikte kapasite payı, belirli bir aydaki üretim payı hakkında sınırlı bilgi veriyor.
 
-## Bahardaki artış yağışa bağlanıyor, ekim için açıklama yok
+## Bahardaki Artış Yağışa Bağlanıyor, Ekim İçin Açıklama Yok
 
 EPDK'nın üretim tablosu miktarları veriyor, ekimdeki artışın nedenini açıklamıyor; incelediğimiz belgelerde de Ekim 2026'ya ilişkin bir neden bulunmuyor.
 
@@ -80,7 +80,7 @@ Yılın daha önceki ayları için ise bir kurum açıklaması var: Türkiye Cum
 
 Hidrolik ile doğal gaz arasındaki bağlantıyı ise Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı kuruyor. Başkanlığın 27 Ekim 2026 tarihli yıllık programına göre doğal gazın elektrik üretimindeki payı, büyük ölçüde hidrolik üretimdeki dalgalanmalara bağlı olarak değişiyor. Ekim tablosundaki ters yönlü hareket bu genel tespitle uyumlu, ancak program ekim rakamlarını ayrıca yorumlamıyor.
 
-## Ekim 2025 düşük bir karşılaştırma ayıydı
+## Ekim 2025 Düşük Bir Karşılaştırma Ayıydı
 
 Bir yıllık artış hesabı, başlangıç noktasına çok duyarlı. EPDK'nın önceki ekim raporlarından derlediğimiz seride hidrolik üretimin en düşük olduğu ay, 2,82 milyon MWh ile Ekim 2025; o dönemde üretim, bir önceki yılın ekim ayına göre %32,78 azalmıştı.
 
@@ -102,7 +102,7 @@ Aynı aylık seri, sıralamanın yıl içinde de değiştiğini gösteriyor. Oca
 
 İthal kömürün yıl içindeki seyri hidroliğinkinin neredeyse tersi. Hidrolik üretimin 11,71 milyon MWh ile en yüksek düzeye çıktığı Mayıs 2026'da ithal kömürden yalnızca 1,09 milyon MWh elektrik üretildi. Toplam üretimin en yüksek olduğu ağustosta ise ithal kömür 6,88 milyon MWh'ye ulaştı. Tek bir ayın sıralaması bu nedenle yılın tamamını temsil etmiyor; mayıs tablosu ile ocak tablosu birbirinden çok farklı iki dağılım gösteriyor.
 
-## Lisanssız üretim eklenince güneşin payı büyüyor
+## Lisanssız Üretim Eklenince Güneşin Payı Büyüyor
 
 Lisanslı tabloda güneşin payı yalnızca %2,62 görünüyor. Bu oran güneşten üretilen elektriğin küçük bir bölümünü anlatıyor, çünkü güneşte üretimin çoğu lisanssız tarafta. EPDK'ya göre Ekim 2026'da lisanssız güneş üretimi 2,35 milyon MWh, lisanslı güneş üretimi 0,70 milyon MWh oldu. Lisanssız üretimin toplamı 2,39 milyon MWh olduğundan, bu tarafın neredeyse tamamı güneşten oluşuyor. Hidroliğin lisanssız üretimdeki yeri ise yok denecek kadar küçük.
 
@@ -112,7 +112,7 @@ Burada kullandığımız rakamlar üretim miktarını gösteriyor, elektriğin f
 
 Eldeki veriler, hidroliğin Ekim 2026'daki birinciliğinin hem bir yıl öncesine hem de önceki ekimlere göre belirgin olduğunu gösteriyor, ancak bu sıralamanın sonraki aylarda sürüp sürmeyeceğine ilişkin bir bilgi içermiyor. Lisanslı ve lisanssız kurulu güçte güneşin ne kadar yer tuttuğu, dizinin ikinci bölümünün sorusu.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Temel kaynak, EPDK'nın Ekim 2026 Elektrik Piyasası Sektör Raporu. Kaynak dağılımı raporun 5. sayfasındaki, kurulu güç 2. sayfasındaki, lisanssız üretim 7. sayfasındaki tablodan alındı. 2026'nın önceki ayları raporun ek Excel dosyasından geliyor.
 

@@ -1,5 +1,5 @@
 ---
-title: "Jim Cramer'ın yardım fonu FedEx Freight ve Meta Platforms hisselerini portföye ekliyor"
+title: "Jim Cramer'ın Yardım Fonu FedEx Freight ve Meta Platforms Hisselerini Portföye Ekliyor"
 description: "Piyasanın aşırı satım bölgesine gerilemesinin ardından Jim Cramer'ın yardım fonu iki yeni alım yapacağını açıkladı. Fon, FedEx Freight ve Meta Platforms hisselerini portföyüne katıyor."
 date: 2026-11-19T14:27:03.000Z
 category: "piyasalar"

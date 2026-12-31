@@ -1,5 +1,5 @@
 ---
-title: "Konut kredisi faizlerinde yüzde 7 seviyesi yeni normal olarak kabul ediliyor"
+title: "Konut Kredisi Faizlerinde Yüzde 7 Seviyesi Yeni Normal Olarak Kabul Ediliyor"
 description: "Konut kredisi faizlerinin yüzde 7 üzerinde seyretmesi yeni normal olarak değerlendiriliyor ve bu durumun 2027 yılı boyunca sürebileceği öngörülüyor."
 date: 2026-10-26T14:00:01.000Z
 category: "piyasalar"

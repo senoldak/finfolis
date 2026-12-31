@@ -1,5 +1,5 @@
 ---
-title: "Goldman yapay zekanın çalışanların işini elinden alabileceğini duyurdu"
+title: "Goldman Yapay Zekanın Çalışanların İşini Elinden Alabileceğini Duyurdu"
 description: "Goldman Sachs yapay zekanın çalışanların yaklaşık onda birini etkileyebileceğini ancak işten çıkarmaların muhtemelen bir resesyonu beklediğini bildirdi."
 date: 2026-10-22T18:20:53.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Singapur ABD'nin gümrük vergisi önerisine tepki gösterdi"
+title: "Singapur ABD'nin Gümrük Vergisi Önerisine Tepki Gösterdi"
 description: "ABD Ticaret Temsilcisi Ofisi, Singapur'a yüzde 20'ye varan gümrük vergisi uygulama önerisinde bulundu. Singapur Ticaret ve Sanayi Bakanlığı, bu kararın ülkenin dışa açık ekonomi yapısını göz ardı ettiğini belirterek karara tepki gösterdi."
 date: 2026-11-26T04:30:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Singapur'un USTR raporundaki konulara ilişkin ek görüşler sunması"
-tablo: {"baslik":"ABD'nin Singapur ile ticaret fazlası (milyar dolar)","sutunlar":["Yıl","Ticaret Fazlası"],"satirlar":[["2024","27"],["2025","33"]]}
+tablo: {"baslik":"ABD'nin Singapur ile Ticaret Fazlası (Milyar Dolar)","sutunlar":["Yıl","Ticaret Fazlası"],"satirlar":[["2024","27"],["2025","33"]]}
 why_matters: "ABD'nin önerdiği gümrük vergisi, Singapur ekonomisinin yapısal unsurlarını ve iki ülke arasındaki ticari ilişkileri etkilemesi açısından takip ediliyor."
 key_points:
   - "ABD, Singapur için yüzde 20'ye varan gümrük vergisi önerdi."

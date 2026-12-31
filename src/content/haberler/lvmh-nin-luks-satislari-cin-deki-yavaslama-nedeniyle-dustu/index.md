@@ -1,5 +1,5 @@
 ---
-title: "Lvmh'nin lüks satışları Çin'deki yavaşlama nedeniyle düştü"
+title: "Lvmh'nin Lüks Satışları Çin'deki Yavaşlama Nedeniyle Düştü"
 description: "LVMH'nin moda ve deri ürünleri satışları, Çin'deki lüks talebinin zayıflamasıyla üçüncü çeyrekte yüzde 5 azaldı. Bu gelişme, sektördeki toparlanma umutlarını sekteye uğrattı."
 date: 2026-10-13T21:56:03.000Z
 category: "ekonomi"

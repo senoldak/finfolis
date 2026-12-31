@@ -1,5 +1,5 @@
 ---
-title: "Kourtney Kardashian Barker vitamin markasını sattı"
+title: "Kourtney Kardashian Barker Vitamin Markasını Sattı"
 description: "Reality TV yıldızı Kourtney Kardashian Barker, vitamin ve takviye markası Lemme'yi Alman rakibi The Quality Group'a devretti. Anlaşma, ABD ticaret yayını Women's Wear Daily tarafından yaklaşık 1 milyar dolar (780 milyon sterlin) olarak değerlendirildi."
 date: 2026-12-16T12:25:49.000Z
 category: "ekonomi"

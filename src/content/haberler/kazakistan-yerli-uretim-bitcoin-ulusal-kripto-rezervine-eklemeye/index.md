@@ -1,5 +1,5 @@
 ---
-title: "Kazakistan yerli üretim Bitcoin'i ulusal kripto rezervine eklemeye başladı"
+title: "Kazakistan Yerli Üretim Bitcoin'i Ulusal Kripto Rezervine Eklemeye Başladı"
 description: "Kazakistan, ülkede üretilen Bitcoin'leri ulusal rezervine dahil etme sürecini başlattı. Ülke, kripto rezervi için iki yıl içinde toplam 700 milyon dolar kaynak ayırdı."
 date: 2026-12-29T12:58:52.000Z
 category: "kripto"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "200 milyon dolar"
   - etiket: "Küresel işlem gücü payı"
     deger: "yüzde 1,5"
-tablo: {"baslik":"Yıllara göre rezerv tahsisatı","sutunlar":["Dönem","Tahsis Edilen Tutar"],"satirlar":[["2025","350 milyon dolar"],["2026","350 milyon dolar"]]}
+tablo: {"baslik":"Yıllara Göre Rezerv Tahsisatı","sutunlar":["Dönem","Tahsis Edilen Tutar"],"satirlar":[["2025","350 milyon dolar"],["2026","350 milyon dolar"]]}
 why_matters: "Bu gelişme, bir ülkenin enerji kaynaklarını kullanarak dijital varlık birikimi yapma stratejisini ve kripto varlıkların ulusal rezerv yönetimine entegrasyonunu göstermesi açısından önem taşıyor."
 key_points:
   - "Kazakistan, yerli madencilikten elde edilen Bitcoin'leri ulusal rezervine eklemeye başladı."

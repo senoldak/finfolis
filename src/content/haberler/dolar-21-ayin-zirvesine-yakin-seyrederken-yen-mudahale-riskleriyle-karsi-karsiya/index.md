@@ -1,5 +1,5 @@
 ---
-title: "Dolar 21 ayın zirvesine yakın seyrederken yen müdahale riskleriyle karşı karşıya"
+title: "Dolar 21 Ayın Zirvesine Yakın Seyrederken Yen Müdahale Riskleriyle Karşı Karşıya"
 description: "Dolar, ABD'den gelen güçlü verilerin ardından 21 ayın en yüksek seviyesine yakın tutunurken, Japon yeni müdahale sınırına yaklaştı. Gelişmeler 2 Aralık 2026 tarihinde piyasalarda yankı buldu."
 date: 2026-12-02T02:36:37.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka denetiminde yurttaş meclisleri modeli"
+title: "Yapay Zeka Denetiminde Yurttaş Meclisleri Modeli"
 description: "Yapay zeka teknolojisinin denetimi ve halkın karar süreçlerine katılımı için Utah'da düzenlenen yurttaş meclisi çalışmaları dikkat çekiyor. Son beş yılda küresel çapta yapay zeka odaklı 80'den fazla halkın katılımı projesi hayata geçirildi."
 date: 2026-10-14T10:00:03.000Z
 category: "ekonomi"

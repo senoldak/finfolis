@@ -1,5 +1,5 @@
 ---
-title: "ABD'de enflasyon eylülde yüzde 3,7'ye yükseldi"
+title: "ABD'de Enflasyon Eylülde Yüzde 3,7'ye Yükseldi"
 description: "ABD'de yıllık enflasyon eylül ayında yüzde 3,7 oranına ulaştı. Açıklanan son verilere göre fiyat artışlarında yakıt maliyetleri etkili oldu."
 date: 2026-10-14T14:29:42.000Z
 category: "piyasalar"

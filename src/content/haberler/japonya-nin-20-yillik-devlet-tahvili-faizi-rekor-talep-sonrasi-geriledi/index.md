@@ -1,5 +1,5 @@
 ---
-title: "Japonya'nın 20 yıllık devlet tahvili faizi rekor talep sonrası geriledi"
+title: "Japonya'nın 20 Yıllık Devlet Tahvili Faizi Rekor Talep Sonrası Geriledi"
 description: "Japonya'nın 20 yıllık devlet tahvili faizi, tarihin en güçlü ihalesinin ardından keskin bir düşüş yaşayarak 9 Eylül'den bu yana en düşük seviyesine geriledi. Tahvil faizi yüzde 3,71 seviyesine indi."
 date: 2026-10-20T06:54:44.000Z
 category: "piyasalar"

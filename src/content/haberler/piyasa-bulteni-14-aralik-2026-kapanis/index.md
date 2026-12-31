@@ -1,5 +1,5 @@
 ---
-title: "Piyasa bülteni · 14 Aralık 2026, kapanış"
+title: "Piyasa Bülteni · 14 Aralık 2026, Kapanış"
 description: "Önceki bültenden bu yana öne çıkan gelişmeler, bölge bölge."
 date: 2026-12-14T15:41:33.366Z
 category: "piyasalar"

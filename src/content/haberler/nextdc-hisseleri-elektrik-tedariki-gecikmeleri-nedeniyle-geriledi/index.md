@@ -1,5 +1,5 @@
 ---
-title: "NextDC hisseleri elektrik tedariki gecikmeleri nedeniyle geriledi"
+title: "NextDC Hisseleri Elektrik Tedariki Gecikmeleri Nedeniyle Geriledi"
 description: "Avustralyalı veri merkezi işletmecisi NextDC, kazanç tahminlerini düşürmesinin ardından hisselerinde sert düşüş yaşadı. Şirket, Melbourne tesisindeki güç kaynağı gecikmeleri nedeniyle gelir beklentilerini aşağı çekti."
 date: 2026-10-21T02:55:38.000Z
 category: "piyasalar"

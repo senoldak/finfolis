@@ -1,5 +1,5 @@
 ---
-title: "Jensen Huang'ın ilişkisi ve Trump yönetimi"
+title: "Jensen Huang'ın İlişkisi ve Trump Yönetimi"
 description: "Yapay zeka çip yöneticisi Jensen Huang'ın Çinli bir iş kadınıyla ilişkisi olduğu ortaya çıktı. Olayın ardından Nvidia'nın piyasa değerinden 300 milyar dolardan fazla silindi."
 date: 2026-11-09T18:51:10.000Z
 category: "ekonomi"

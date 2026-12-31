@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları haftalık kazanca yöneldi"
+title: "Petrol Fiyatları Haftalık Kazanca Yöneldi"
 description: "Brent petrol 89,54 dolar seviyesinde işlem görürken, Orta Doğu'daki tanker saldırıları arz endişelerini yeniden tetikledi."
 date: 2026-12-18T02:08:05.000Z
 category: "piyasalar"

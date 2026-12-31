@@ -1,5 +1,5 @@
 ---
-title: "BP üst yöneticisi Meg O'Neill yeni stratejisini açıkladı"
+title: "BP Üst Yöneticisi Meg O'Neill Yeni Stratejisini Açıkladı"
 description: "Enerji devi BP, borç azaltma hedeflerine erken ulaşırken Kuzey Denizi varlıklarını elden çıkardı. Şirket hisseleri bu yıl yüzde 25 değer kazandı."
 date: 2026-12-15T15:56:39.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 25"
   - etiket: "Temettü Artışı"
     deger: "yüzde 4"
-tablo: {"baslik":"BP'nin gelecek dönem hedefleri","sutunlar":["Gösterge","Hedef"],"satirlar":[["Temettü Büyümesi","Yıllık en az yüzde 4"],["Hisse Geri Alımı","2027 sonuna kadar 1,5 milyar sterlin"],["Hisse Başına Kâr Artışı","Yıllık yüzde 10 üzeri"]]}
+tablo: {"baslik":"BP'nin Gelecek Dönem Hedefleri","sutunlar":["Gösterge","Hedef"],"satirlar":[["Temettü Büyümesi","Yıllık en az yüzde 4"],["Hisse Geri Alımı","2027 sonuna kadar 1,5 milyar sterlin"],["Hisse Başına Kâr Artışı","Yıllık yüzde 10 üzeri"]]}
 why_matters: "BP'nin stratejik değişimi, şirketin enerji piyasasındaki dönüşümünü ve yatırımcı güvenini yeniden kazanma çabasını yansıtması açısından önem taşıyor."
 key_points:
   - "BP net borcunu 10,52 milyar sterline düşürdü."

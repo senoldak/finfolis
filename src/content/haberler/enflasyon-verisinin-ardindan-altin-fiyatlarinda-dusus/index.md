@@ -1,5 +1,5 @@
 ---
-title: "Enflasyon verisinin ardından altın fiyatlarında düşüş"
+title: "Enflasyon Verisinin Ardından Altın Fiyatlarında Düşüş"
 description: "ABD'de tüketici fiyatlarının eylül ayında artmasıyla altın fiyatları geriledi. Çalışma İstatistikleri Bürosu verilerine göre eylül ayında tüketici fiyatları bir önceki aya göre yüzde 0,6 ve yıllık bazda yüzde 3,7 arttı."
 date: 2026-10-15T05:57:00.000Z
 category: "ekonomi"

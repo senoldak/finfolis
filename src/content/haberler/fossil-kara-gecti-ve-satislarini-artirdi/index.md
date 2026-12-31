@@ -1,5 +1,5 @@
 ---
-title: "Fossil kâra geçti ve satışlarını artırdı"
+title: "Fossil Kâra Geçti ve Satışlarını Artırdı"
 description: "Saat üreticisi Fossil, üçüncü çeyrekte kâra geçtiğini ve satışlarında artış sağladığını açıkladı. Şirket, uyguladığı yeniden yapılanma stratejisinin planlanandan bir buçuk yıl ileride olduğunu belirtti."
 date: 2026-11-10T22:39:30.000Z
 category: "piyasalar"

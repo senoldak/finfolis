@@ -1,5 +1,5 @@
 ---
-title: "Avustralya'da iç piyasa gaz rezervasyon planı parlamento onayına ilerliyor"
+title: "Avustralya'da İç Piyasa Gaz Rezervasyon Planı Parlamento Onayına İlerliyor"
 description: "Avustralya'da hane halkı ve işletmelerin enerji maliyetlerini düşürmeyi amaçlayan ulusal gaz rezervasyon planı parlamento onayına yaklaştı. Plan kapsamında gaz ihracatçılarının 2028 yılından itibaren ihracatlarının yüzde 20'sine kadar olan kısmı iç kullanım için ayırması zorunlu tutulacak."
 date: 2026-11-26T06:38:50.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Laurus Labs hisseleri ikinci çeyrek sonuçlarıyla 52 haftanın en yüksek seviyesine ulaştı"
+title: "Laurus Labs Hisseleri İkinci Çeyrek Sonuçlarıyla 52 Haftanın En Yüksek Seviyesine Ulaştı"
 description: "Laurus Labs hisseleri, güçlü ikinci çeyrek sonuçlarının ardından yüzde 3,81 oranında artışla 2.329,60 TL seviyesine yükseldi ve gün içinde 2.343 TL ile yeni bir 52 haftanın en yüksek seviyesini gördü. Şirket, temmuz-eyylül döneminde konsolide net gelirini 22,06 milyar rupiye çıkardı."
 date: 2026-10-30T05:04:03.000Z
 category: "piyasalar"

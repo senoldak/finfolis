@@ -1,5 +1,5 @@
 ---
-title: "Circle hisselerinin token versiyonu piyasada önde"
+title: "Circle Hisselerinin Token Versiyonu Piyasada Önde"
 description: "Circle Internet Group hisselerinin blokzincir versiyonları, 385,7 milyon dolar piyasa değerine ulaştı. Yıllık büyüme oranı yüzde 2.961 olarak kaydedildi."
 date: 2026-10-26T13:31:56.000Z
 category: "kripto"

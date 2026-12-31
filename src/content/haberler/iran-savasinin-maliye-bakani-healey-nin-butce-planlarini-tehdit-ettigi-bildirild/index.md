@@ -1,5 +1,5 @@
 ---
-title: "İran savaşının Maliye Bakanı Healey'nin bütçe planlarını tehdit ettiği bildirildi"
+title: "İran Savaşının Maliye Bakanı Healey'nin Bütçe Planlarını Tehdit Ettiği Bildirildi"
 description: "İran'daki savaşın yol açtığı fiyat artışları, Maliye Bakanı John Healey'nin ilk bütçesini hazırlarken zorluk oluşturuyor. Institute for Fiscal Studies verilerine göre bu durum harcama kesintileri veya vergi artışlarını gündeme getirebilir."
 date: 2026-10-11T23:04:07.000Z
 category: "ekonomi"

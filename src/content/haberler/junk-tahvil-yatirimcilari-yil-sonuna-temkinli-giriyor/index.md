@@ -1,5 +1,5 @@
 ---
-title: "Junk tahvil yatırımcıları yıl sonuna temkinli giriyor"
+title: "Junk Tahvil Yatırımcıları Yıl Sonuna Temkinli Giriyor"
 description: "Ekonomik belirsizlikler ve yaşanan kayıplar nedeniyle yatırımcılar yılın geri kalanında riskli borçlanma araçlarına karşı temkinli bir tutum sergiliyor. Avrupa ve ABD piyasalarında risk primleri yılın ikinci yarısında arttı."
 date: 2026-12-09T02:28:34.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Bankaların ertelenen riskli kurumsal borç satışlarını başlatması bekleniyor."
-tablo: {"baslik":"Bölgelere göre risk primi artışları (Haziran sonundan bu yana)","sutunlar":["Bölge","Artış (Baz Puan)"],"satirlar":[["ABD","85"],["Avrupa","100"]]}
+tablo: {"baslik":"Bölgelere Göre Risk Primi Artışları (Haziran Sonundan Bu Yana)","sutunlar":["Bölge","Artış (Baz Puan)"],"satirlar":[["ABD","85"],["Avrupa","100"]]}
 why_matters: "Risk primlerindeki artış ve yatırımcıların temkinli tutumu, şirketlerin borçlanma maliyetlerinin yükseldiğini ve finansal piyasalardaki belirsizliklerin arttığını gösteriyor."
 key_points:
   - "ABD Kurumsal Yüksek Getirili Endeksi'nde risk primleri 30 Haziran'dan bu yana 85 baz puan arttı."

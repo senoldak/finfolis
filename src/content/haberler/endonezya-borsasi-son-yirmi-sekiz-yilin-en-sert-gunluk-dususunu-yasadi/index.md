@@ -1,5 +1,5 @@
 ---
-title: "Endonezya borsası son yirmi sekiz yılın en sert günlük düşüşünü yaşadı"
+title: "Endonezya Borsası Son Yirmi Sekiz Yılın En Sert Günlük Düşüşünü Yaşadı"
 description: "Endonezya JCI endeksi, 16 Ekim 2026 tarihinde yüzde 11,6 oranında gerileyerek son 28 yılın en büyük günlük düşüşünü kaydetti. Piyasa kapanış verilerine göre endeks 5.185,10 puana geriledi."
 date: 2026-10-19T12:19:39.000Z
 category: "borsa"

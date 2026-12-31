@@ -1,5 +1,5 @@
 ---
-title: "Melbourne ve Sydney'deki boş ofisler konuta dönüştürülebilir"
+title: "Melbourne ve Sydney'deki Boş Ofisler Konuta Dönüştürülebilir"
 description: "Avustralya'nın iki büyük kentindeki boş ofis binalarının konuta dönüştürülmesi, konut arzını artırmak için bir seçenek olarak değerlendiriliyor. Araştırmalar, bu yöntemle Melbourne ve Sydney'de 40.000 konut elde edilebileceğini gösteriyor."
 date: 2026-12-09T18:00:00.000Z
 category: "ekonomi"

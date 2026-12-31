@@ -1,5 +1,5 @@
 ---
-title: "Toyota hissesi son bir yılın dibinden yüzde 25'in üzerinde yükseldi"
+title: "Toyota Hissesi Son Bir Yılın Dibinden Yüzde 25'in Üzerinde Yükseldi"
 description: "Toyota hissesi, son 12 ayın en düşük kapanışı olan 2.686 yen seviyesinin yüzde 30 üzerinde; son kapanış 3.491 yen."
 date: 2026-11-08T21:00:00.000Z
 category: "borsa"

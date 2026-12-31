@@ -1,5 +1,5 @@
 ---
-title: "Lufthansa TAP Air Portugal anlaşması"
+title: "Lufthansa TAP Air Portugal Anlaşması"
 description: "Lufthansa, TAP Air Portugal hisselerinin yüzde 49,9'unu 1,2 milyar euro karşılığında almak için anlaşma sağladı. Şirket bu anlaşmayla yılda yaklaşık 450 milyon euro sinerji bekliyor."
 date: 2026-10-21T10:41:09.000Z
 category: "ekonomi"

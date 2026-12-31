@@ -1,5 +1,5 @@
 ---
-title: "Piyasa bülteni · 11 Aralık 2026, öğle"
+title: "Piyasa Bülteni · 11 Aralık 2026, Öğle"
 description: "Önceki bültenden bu yana öne çıkan gelişmeler, bölge bölge."
 date: 2026-12-11T11:41:44.205Z
 category: "piyasalar"

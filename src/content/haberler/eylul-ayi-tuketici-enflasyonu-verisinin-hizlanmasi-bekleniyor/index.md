@@ -1,5 +1,5 @@
 ---
-title: "Eylül ayı tüketici enflasyonu verisinin hızlanması bekleniyor"
+title: "Eylül Ayı Tüketici Enflasyonu Verisinin Hızlanması Bekleniyor"
 description: "Ekonomistler Eylül ayı tüketici fiyat endeksinin aylık yüzde 0,6 ve yıllık yüzde 3,6 artmasını bekliyor. Bu veriler, fiyat artış hızının Fed'in hedefinden uzaklaştığına işaret ediyor."
 date: 2026-10-13T18:05:57.000Z
 category: "piyasalar"

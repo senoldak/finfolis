@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 45.000 dolar seviyesine geriledi"
+title: "Bitcoin 45.000 Dolar Seviyesine Geriledi"
 description: "Bitcoin fiyatı, 14 Aralık akşamı yaşanan satışlarla 45.000 dolara geriledi. Bu hareketle birlikte kripto para birimi aralık ayında yaklaşık yüzde 24 değer kaybetti."
 date: 2026-12-14T23:10:24.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "15 Aralık 2026"
   olay: "Kasım ayı üretici fiyat endeksi verileri açıklanacak."
-tablo: {"baslik":"ABD borsalarında günlük değişimler","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["S&P 500","-1,15"],["Dow Jones","-1,01"],["Nasdaq","-1,18"]]}
+tablo: {"baslik":"ABD Borsalarında Günlük Değişimler","sutunlar":["Endeks","Değişim (yüzde)"],"satirlar":[["S&P 500","-1,15"],["Dow Jones","-1,01"],["Nasdaq","-1,18"]]}
 why_matters: "Bitcoin'in fiyat hareketleri, küresel piyasalardaki risk iştahını ve merkez bankalarının faiz politikalarına yönelik piyasa beklentilerini yansıtması açısından önem taşıyor."
 key_points:
   - "Bitcoin fiyatı 45.000 dolara geriledi."

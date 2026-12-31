@@ -1,5 +1,5 @@
 ---
-title: "Intel hisselerinde ekim ayında yüzde 45 düşüş yaşandı"
+title: "Intel Hisselerinde Ekim Ayında Yüzde 45 Düşüş Yaşandı"
 description: "Intel hisseleri ekim ayında yüzde 45 düşerek kayıtlardaki en kötü aylık düşüşünü yaşadı. Şirket, zayıflayan kişisel bilgisayar pazarı ve kapasite kısıtlamaları nedeniyle dökümhane stratejisinde zorluklarla karşılaşıyor."
 date: 2026-11-02T21:59:48.000Z
 category: "piyasalar"

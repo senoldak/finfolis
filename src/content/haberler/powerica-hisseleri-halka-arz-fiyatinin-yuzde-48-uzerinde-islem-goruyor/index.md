@@ -1,5 +1,5 @@
 ---
-title: "Powerica hisseleri halka arz fiyatının yüzde 48 üzerinde işlem görüyor"
+title: "Powerica Hisseleri Halka Arz Fiyatının Yüzde 48 Üzerinde İşlem Görüyor"
 description: "Powerica hisseleri halka arz fiyatından yüzde 48'e yakın yükselişle Cuma günü 584,85 liradan kapandı."
 date: 2026-10-19T09:01:45.000Z
 category: "piyasalar"

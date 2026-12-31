@@ -1,5 +1,5 @@
 ---
-title: "Bernard Arnault ve LVMH grubunda yönetim devri süreci"
+title: "Bernard Arnault ve LVMH Grubunda Yönetim Devri Süreci"
 description: "Dünyanın en büyük lüks tüketim grubu LVMH'nin başındaki Bernard Arnault'nun görev süresi uzatıldı. Şirketin gelecekteki liderliğine ilişkin aile içi rekabet iddiaları ise gündemdeki yerini koruyor."
 date: 2026-11-28T05:00:30.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "95"
   - etiket: "Tahmini servet"
     deger: "100 milyar doların üzerinde"
-tablo: {"baslik":"Arnault ailesi üyelerinin LVMH bünyesindeki görevleri","sutunlar":["İsim","Görev"],"satirlar":[["Delphine Arnault","Christian Dior Couture CEO'su"],["Antoine Arnault","İletişim ve strateji sorumlusu"],["Alexandre Arnault","Moët Hennessy başkan yardımcısı"],["Frédéric Arnault","Loro Piana yöneticisi"],["Jean Arnault","Louis Vuitton saat direktörü"]]}
+tablo: {"baslik":"Arnault Ailesi Üyelerinin LVMH Bünyesindeki Görevleri","sutunlar":["İsim","Görev"],"satirlar":[["Delphine Arnault","Christian Dior Couture CEO'su"],["Antoine Arnault","İletişim ve strateji sorumlusu"],["Alexandre Arnault","Moët Hennessy başkan yardımcısı"],["Frédéric Arnault","Loro Piana yöneticisi"],["Jean Arnault","Louis Vuitton saat direktörü"]]}
 why_matters: "LVMH'nin Fransa ekonomisi için önemli bir işveren olması ve grubun yönetimindeki olası değişikliklerin şirketin geleceği üzerindeki etkisi nedeniyle süreç yakından takip ediliyor."
 key_points:
   - "Arnault'nun aile holdingini yönetme süresi 95 yaşına uzatıldı."

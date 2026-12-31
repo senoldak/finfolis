@@ -1,5 +1,5 @@
 ---
-title: "Frasers hisse geri alım programını iki katına çıkardı"
+title: "Frasers Hisse Geri Alım Programını İki Katına Çıkardı"
 description: "Perakende devi Frasers, hisse geri alım programını 200 milyon sterline çıkardı. Bu hamleyle şirket kurucusu Mike Ashley 200 milyon sterlinlik bir kazanç elde etme yoluna girdi."
 date: 2026-12-24T09:12:36.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "4,3 milyar sterlin"
   - etiket: "Harvey Nichols satın alımı"
     deger: "40 milyon sterlin"
-grafik: {"baslik":"Burberry'deki pay değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Önceki Pay","metin":"6","deger":6},{"etiket":"Yeni Pay","metin":"8","deger":8}]}
+grafik: {"baslik":"Burberry'deki Pay Değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Önceki Pay","metin":"6","deger":6},{"etiket":"Yeni Pay","metin":"8","deger":8}]}
 why_matters: "Şirketin hisse geri alım stratejisi, piyasa değerlemesi ve kurumsal yönetim yapısı açısından yatırımcılar için önemli bir gösterge niteliği taşıyor."
 key_points:
   - "Frasers geri alım programını 200 milyon sterline çıkardı"

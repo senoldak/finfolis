@@ -1,5 +1,5 @@
 ---
-title: "ABD'de elektrik fiyatları 2020'den bu yana yüzde 43 arttı"
+title: "ABD'de Elektrik Fiyatları 2020'den Bu Yana Yüzde 43 Arttı"
 description: "ABD'de elektrik fiyatları 2020'den bu yana yüzde 43 yükseldi. Artışın nedenleri arasında veri merkezlerinin artan enerji talebi ve altyapı yatırımları bulunuyor."
 date: 2026-12-14T17:23:23.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027 sonu"
   olay: "Veri merkezlerinin elektrik talebinin 95 gigawatt'a ulaşması bekleniyor."
-tablo: {"baslik":"Veri merkezi elektrik talebi tahminleri","sutunlar":["Yıl","Talep (Gigawatt)"],"satirlar":[["2025","31"],["2026","41"],["2027 sonu","95"]]}
-grafik: {"baslik":"Veri merkezlerinin elektrik talebi tahmini","simge":"sepet","birimEtiket":"gigawatt","birim":5,"satirlar":[{"etiket":"2025","metin":"31","deger":31},{"etiket":"2026","metin":"41","deger":41},{"etiket":"2027","metin":"95","deger":95}]}
+tablo: {"baslik":"Veri Merkezi Elektrik Talebi Tahminleri","sutunlar":["Yıl","Talep (Gigawatt)"],"satirlar":[["2025","31"],["2026","41"],["2027 sonu","95"]]}
+grafik: {"baslik":"Veri Merkezlerinin Elektrik Talebi Tahmini","simge":"sepet","birimEtiket":"gigawatt","birim":5,"satirlar":[{"etiket":"2025","metin":"31","deger":31},{"etiket":"2026","metin":"41","deger":41},{"etiket":"2027","metin":"95","deger":95}]}
 why_matters: "Elektrik fiyatlarındaki artış, veri merkezlerinin enerji talebi ile konut abonelerinin ödediği faturalar arasındaki maliyet paylaşımının nasıl dengeleneceği konusunda tartışmaları beraberinde getiriyor."
 key_points:
   - "ABD'de elektrik fiyatları 2020'den bu yana yüzde 43 arttı."

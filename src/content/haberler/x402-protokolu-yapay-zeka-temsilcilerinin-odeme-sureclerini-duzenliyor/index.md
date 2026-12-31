@@ -1,5 +1,5 @@
 ---
-title: "X402 protokolü yapay zekâ temsilcilerinin ödeme süreçlerini düzenliyor"
+title: "X402 Protokolü Yapay Zekâ Temsilcilerinin Ödeme Süreçlerini Düzenliyor"
 description: "Circle tarafından geliştirilen x402 protokolü, yapay zekâ yazılımlarının insan müdahalesi olmadan USDC ile API ödemeleri yapabilmesini sağlıyor. Sistem, operatörler tarafından belirlenen harcama limitleri çerçevesinde çalışıyor."
 date: 2026-12-04T19:02:26.000Z
 category: "kripto"

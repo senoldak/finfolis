@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 3 Aralık 2026 tarihinde yüzde 13,66 düştü"
+title: "Bitcoin 3 Aralık 2026 Tarihinde Yüzde 13,66 Düştü"
 description: "Kripto para birimi FTX'in çöküşünden bu yana en büyük günlük düşüşünü yaşayarak 53.000 doların altına geriledi. Yaşanan sert gerilemede kriptografi endişeleri ve 1 milyar doları aşan kaldıraçlı pozisyon tasfiyeleri etkili oldu."
 date: 2026-12-03T13:39:01.000Z
 category: "kripto"

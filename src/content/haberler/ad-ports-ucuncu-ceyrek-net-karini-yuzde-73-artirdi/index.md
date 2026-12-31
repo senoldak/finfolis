@@ -1,5 +1,5 @@
 ---
-title: "AD Ports üçüncü çeyrek net kârını yüzde 73 artırdı"
+title: "AD Ports Üçüncü Çeyrek Net Kârını Yüzde 73 Artırdı"
 description: "Abu Dabi merkezli liman işletmecisi AD Ports Group, alternatif ticaret rotaları sayesinde üçüncü çeyrekte 209 milyon dolar net kâr elde etti. Şirketin geliri, çekirdek iş kollarındaki büyümenin etkisiyle yıllık yüzde 48 artış gösterdi."
 date: 2026-11-11T08:05:30.000Z
 category: "ekonomi"

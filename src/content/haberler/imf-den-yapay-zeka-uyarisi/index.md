@@ -1,5 +1,5 @@
 ---
-title: "IMF'den yapay zeka uyarısı"
+title: "IMF'den Yapay Zeka Uyarısı"
 description: "Uluslararası Para Fonu, yapay zekanın küresel iş gücü piyasasını etkileyeceğini belirtti. Küresel çapta işlerin yüzde 40'ının bu durumdan etkileneceği ifade edildi."
 date: 2026-10-12T08:11:46.000Z
 category: "piyasalar"

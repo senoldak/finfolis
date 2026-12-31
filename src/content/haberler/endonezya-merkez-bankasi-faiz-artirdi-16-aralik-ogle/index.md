@@ -1,5 +1,5 @@
 ---
-title: "Endonezya Merkez Bankası faiz artırdı · 16 Aralık, öğle"
+title: "Endonezya Merkez Bankası Faiz Artırdı · 16 Aralık, Öğle"
 description: "Endonezya Merkez Bankası, ulusal para birimini desteklemek amacıyla gösterge faiz oranını 25 baz puan artırarak yüzde 6,25 seviyesine çıkardı. Banka, rupinin temel göstergelerine göre ucuz kaldığını bildirdi."
 date: 2026-12-16T13:30:00.000Z
 category: "piyasalar"

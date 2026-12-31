@@ -1,5 +1,5 @@
 ---
-title: "İrlanda'da doğal gaz talebi Kasım ayında yüzde 30 arttı"
+title: "İrlanda'da Doğal Gaz Talebi Kasım Ayında Yüzde 30 Arttı"
 description: "İrlanda'da hava koşullarının etkisiyle doğal gaz kullanımı geçen ay belirgin bir artış gösterdi. Rüzgâr ve güneş enerjisindeki düşüş, elektrik üretiminde gazın payını artırdı."
 date: 2026-12-23T18:00:51.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 91"
   - etiket: "Yıllık CNG Artışı"
     deger: "yüzde 16"
-tablo: {"baslik":"Kasım ayında sektörlere göre doğal gaz talep artışı","sutunlar":["Sektör","Artış Oranı"],"satirlar":[["Atık yönetimi","yüzde 91"],["Eğlence ve spor","yüzde 46"],["Ofis kompleksleri","yüzde 31"],["İnşaat","yüzde 17"]]}
+tablo: {"baslik":"Kasım Ayında Sektörlere Göre Doğal Gaz Talep Artışı","sutunlar":["Sektör","Artış Oranı"],"satirlar":[["Atık yönetimi","yüzde 91"],["Eğlence ve spor","yüzde 46"],["Ofis kompleksleri","yüzde 31"],["İnşaat","yüzde 17"]]}
 why_matters: "Yenilenebilir enerji kaynaklarının hava koşullarına bağımlılığı, doğal gazın enerji arz güvenliğini sağlamadaki rolünü öne çıkarmaktadır."
 key_points:
   - "İrlanda'da doğal gaz talebi Kasım ayında yüzde 30 arttı."

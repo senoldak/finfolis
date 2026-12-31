@@ -1,5 +1,5 @@
 ---
-title: "Alman otomotiv üreticileri Çin pazarında satış kaybı yaşıyor"
+title: "Alman Otomotiv Üreticileri Çin Pazarında Satış Kaybı Yaşıyor"
 description: "Alman otomobil üreticileri Çin pazarındaki satışların düşmesiyle zorluklarla karşılaşıyor ve istihdam azaltma planları yapıyor. Volkswagen, Eylül sonunda sona eren üç aylık dönemde 5,8 milyar euro (6,5 milyar dolar) zarar açıkladı."
 date: 2026-11-06T06:32:46.000Z
 category: "ekonomi"

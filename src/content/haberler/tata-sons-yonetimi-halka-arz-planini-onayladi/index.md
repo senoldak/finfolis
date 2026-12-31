@@ -1,5 +1,5 @@
 ---
-title: "Tata Sons yönetimi halka arz planını onayladı"
+title: "Tata Sons Yönetimi Halka Arz Planını Onayladı"
 description: "Tata Sons yönetim kurulu halka arz planını onaylayarak çoğunluk hissedarıyla karşı karşıya geldi. Şirket, Hindistan Merkez Bankası düzenlemeleri kapsamında süreç için hazırlanıyor."
 date: 2026-12-01T08:33:20.000Z
 category: "piyasalar"

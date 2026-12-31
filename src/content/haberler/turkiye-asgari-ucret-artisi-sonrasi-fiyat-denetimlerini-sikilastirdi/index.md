@@ -1,5 +1,5 @@
 ---
-title: "Türkiye asgari ücret artışı sonrası fiyat denetimlerini sıkılaştırdı"
+title: "Türkiye Asgari Ücret Artışı Sonrası Fiyat Denetimlerini Sıkılaştırdı"
 description: "Yeni yılda net asgari ücret yüzde 30 artışla 36.521 lira olacak. Kararın ardından süpermarketler başta olmak üzere işletmelere cezalar kesildi."
 date: 2026-12-24T08:41:45.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Federal Reserve büyük teknoloji şirketlerinin yapay zekâ taahhütlerini açıkladı"
+title: "Federal Reserve Büyük Teknoloji Şirketlerinin Yapay Zekâ Taahhütlerini Açıkladı"
 description: "Yedi büyük teknoloji şirketinin gelecekteki kira, garanti ve diğer taahhütlerinin toplamı 3 trilyon doları aşıyor. Bu rakam Federal Reserve'ün kasım 2026 finansal istikrar raporunda yer aldı."
 date: 2026-11-28T19:05:06.000Z
 category: "borsa"

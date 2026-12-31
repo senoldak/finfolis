@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankası Pontes platformu test takvimini duyurdu"
+title: "Avrupa Merkez Bankası Pontes Platformu Test Takvimini Duyurdu"
 description: "Avrupa Merkez Bankası, Pontes token tabanlı takas platformu için test sürecini 3 Mayıs 2027 tarihinde başlatacağını açıkladı. Platforma katılan kurum sayısı ise 34 firmaya ulaştı."
 date: 2026-12-08T14:20:01.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "ABD doları yedinci haftasında da yükselişini sürdürüyor"
+title: "ABD Doları Yedinci Haftasında da Yükselişini Sürdürüyor"
 description: "Yatırımcıların küresel hisse senedi piyasalarından çekilerek güvenli varlıklara yönelmesi, doların değerini destekledi. Dolar, bu haftaki yüzde 0,2'lik artışla üst üste yedinci haftalık yükselişine hazırlanıyor."
 date: 2026-12-11T13:12:53.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Gelecek hafta"
   olay: "Japonya Merkez Bankası'nın politika faizini görüşmek üzere toplanması bekleniyor."
-tablo: {"baslik":"Cuma günü döviz piyasalarındaki değişim","sutunlar":["Para Birimi","Günlük Değişim (Yüzde)"],"satirlar":[["Euro","0,6"],["Sterlin","0,4"],["Dolar Endeksi","-0,5"]]}
+tablo: {"baslik":"Cuma Günü Döviz Piyasalarındaki Değişim","sutunlar":["Para Birimi","Günlük Değişim (Yüzde)"],"satirlar":[["Euro","0,6"],["Sterlin","0,4"],["Dolar Endeksi","-0,5"]]}
 why_matters: "Doların yükselişi, küresel piyasalarda risk iştahının azaldığını ve yatırımcıların güvenli liman arayışında olduğunu gösteriyor; bu durum Fed'in faiz politikalarıyla doğrudan bağlantılı."
 key_points:
   - "Dolar üst üste yedinci haftalık yükselişine hazırlanıyor."

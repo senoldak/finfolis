@@ -1,5 +1,5 @@
 ---
-title: "OpenAI'dan Apple'a karşı dava hamlesi"
+title: "OpenAI'dan Apple'a Karşı Dava Hamlesi"
 description: "OpenAI, ticari sırları çaldığı iddiasıyla kendisini mahkemeye veren Apple'a karşı dava açtı. Dava, 27 Kasım 2026'da duyuruldu."
 date: 2026-11-27T21:18:38.000Z
 category: "ekonomi"

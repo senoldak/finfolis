@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'da güneş enerjisi kurulumları on yıllık büyümenin ardından yavaşladı"
+title: "Avrupa'da Güneş Enerjisi Kurulumları On Yıllık Büyümenin Ardından Yavaşladı"
 description: "Avrupa Birliği güneş enerjisi pazarı, 2026'daki durgun büyümenin ardından gelecek yıl yüzde 12 küçülüyor. Sektör raporuna göre, bu yavaşlama birliğin 2030 yılı için belirlediği güneş enerjisi kapasitesi hedeflerine ulaşılmasını zorlaştırıyor."
 date: 2026-12-15T18:30:00.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Yeni güneş enerjisi kurulumlarının 60,7 gigavata gerilemesi bekleniyor"
-tablo: {"baslik":"Yıllara göre güneş enerjisi kurulumları","sutunlar":["Yıl","Kurulum (Gigavat)"],"satirlar":[["2024","65,5"],["2025","69,1"],["2026","69,2"]]}
-grafik: {"baslik":"Yıllık güneş enerjisi kurulumları","simge":"sepet","birimEtiket":"GW","birim":5,"satirlar":[{"etiket":"2025","metin":"69,1","deger":69.1},{"etiket":"2026","metin":"69,2","deger":69.2},{"etiket":"2027 (Tahmin)","metin":"60,7","deger":60.7},{"etiket":"2028 (Tahmin)","metin":"58,2","deger":58.2}]}
+tablo: {"baslik":"Yıllara Göre Güneş Enerjisi Kurulumları","sutunlar":["Yıl","Kurulum (Gigavat)"],"satirlar":[["2024","65,5"],["2025","69,1"],["2026","69,2"]]}
+grafik: {"baslik":"Yıllık Güneş Enerjisi Kurulumları","simge":"sepet","birimEtiket":"GW","birim":5,"satirlar":[{"etiket":"2025","metin":"69,1","deger":69.1},{"etiket":"2026","metin":"69,2","deger":69.2},{"etiket":"2027 (Tahmin)","metin":"60,7","deger":60.7},{"etiket":"2028 (Tahmin)","metin":"58,2","deger":58.2}]}
 why_matters: "Güneş enerjisi kurulumlarındaki yavaşlama, Avrupa Birliği'nin enerji dönüşümü ve 2030 iklim hedeflerine ulaşma kapasitesini doğrudan etkileyen kritik bir gelişmedir."
 key_points:
   - "2027 yılında kurulumların yüzde 12 azalması bekleniyor"
@@ -33,7 +33,7 @@ coverSitede: false
 
 Avrupa Birliği güneş enerjisi sektörü, son on yılda kaydedilen hızlı büyümenin ardından bir duraklama dönemine girdi. SolarPower Europe tarafından 15 Aralık 2026 tarihinde yayımlanan yıllık pazar görünümü raporuna göre, 2026 yılında toplam 69,2 gigavatlık güneş enerjisi kapasitesi kurulumu gerçekleşti. Bu rakam, 2025 yılındaki 69,1 gigavatlık kurulumun yüzde 0,1 üzerinde. Sektör grubu, 2023 yılında yaklaşık yüzde 50 seviyelerinde seyreden yıllık büyüme oranlarının ardından, 2027 yılında yeni kurulumların 60,7 gigavata gerileyeceğini ve 2028 yılında 58,2 gigavata kadar düşeceğini öngörüyor. Bu projeksiyon, 2027 yılı için yüzde 12'lik bir küçülmeye işaret ediyor.
 
-### Pazar neden yavaşlıyor?
+### Pazar Neden Yavaşlıyor?
 Yavaşlama, Avrupa'nın üç büyük pazarı olan Almanya, Fransa ve İspanya'daki gelişmelerden kaynaklanıyor. SolarPower Europe verilerine göre, 2027 yılında beklenen toplam kurulum düşüşünün yüzde 93'ü bu üç ülkeden kaynaklanıyor. Almanya'da, hükümet desteklerinde yapılabilecek değişiklikler öncesinde yaşanan kurulum yoğunluğunun ardından konut tipi güneş enerjisi talebinde zayıflama gözlemleniyor. Fransa'da çatı tipi sistemlere yönelik teşviklerin azaltılması ve ihalelerin kısıtlanması etkili olurken, İspanya'da güneş enerjisi santrallerinin üretim fazlası nedeniyle elektrik fiyatlarının düşmesi ve şebeke tıkanıklıkları yeni projelerin finansmanını zorlaştırıyor.
 
 ### Hedefler ve Üretim

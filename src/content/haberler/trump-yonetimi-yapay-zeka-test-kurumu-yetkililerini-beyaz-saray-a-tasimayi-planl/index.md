@@ -1,5 +1,5 @@
 ---
-title: "Trump yönetimi yapay zeka test kurumu yetkililerini Beyaz Saray'a taşımayı planlıyor"
+title: "Trump Yönetimi Yapay Zeka Test Kurumu Yetkililerini Beyaz Saray'a Taşımayı Planlıyor"
 description: "Trump yönetimi, Süper Zekada İlerleme ve İnovasyon Standartları Merkezi'nin üç üst düzey yetkilisini Beyaz Saray'a taşımayı planlıyor. Habere göre bu adım, bir Beyaz Saray yetkilisine dayandırıldı."
 date: 2026-10-12T19:01:53.000Z
 category: "ekonomi"

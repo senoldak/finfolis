@@ -1,5 +1,5 @@
 ---
-title: "Brent petrolde ani fiyat hareketleri yaşandı"
+title: "Brent Petrolde Ani Fiyat Hareketleri Yaşandı"
 description: "Brent türü ham petrol, ABD ve İran arasındaki barış müzakerelerine ilişkin çelişkili raporların etkisiyle salı günü sert hareketler kaydetti. Fiyatlar 104 dolar seviyesine doğru yeniden yükseldi."
 date: 2026-11-03T15:35:00.000Z
 category: "piyasalar"

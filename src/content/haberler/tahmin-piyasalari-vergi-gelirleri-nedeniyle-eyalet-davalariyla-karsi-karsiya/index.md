@@ -1,5 +1,5 @@
 ---
-title: "Tahmin piyasaları vergi gelirleri nedeniyle eyalet davalarıyla karşı karşıya"
+title: "Tahmin Piyasaları Vergi Gelirleri Nedeniyle Eyalet Davalarıyla Karşı Karşıya"
 description: "Eyalet hükümetleri, hızla büyüyen tahmin piyasalarından vergi geliri elde etmek için harekete geçerken Kalshi ve diğer platformlar dava yağmuruna tutuluyor. Bernstein verilerine göre tahmin piyasalarının yıllık işlem hacmi 2030 yılına kadar 1 trilyon dolara ulaşabilir."
 date: 2026-11-29T17:33:27.000Z
 category: "ekonomi"

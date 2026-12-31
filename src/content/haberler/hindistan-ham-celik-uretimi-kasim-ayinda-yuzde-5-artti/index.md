@@ -1,5 +1,5 @@
 ---
-title: "Hindistan'ın ham çelik üretimi kasım ayında yüzde 5 arttı"
+title: "Hindistan'ın Ham Çelik Üretimi Kasım Ayında Yüzde 5 Arttı"
 description: "Dünya Çelik Birliği verilerine göre Hindistan, kasım ayında 14,4 milyon ton ham çelik üretimi gerçekleştirdi. Küresel üretim ise aynı dönemde yüzde 2,4 düştü."
 date: 2026-12-22T16:13:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "158,6 milyon ton"
   - etiket: "Çin Kasım Üretimi"
     deger: "67,9 milyon ton"
-tablo: {"baslik":"Kasım ayı ham çelik üretimi değişim oranları","sutunlar":["Ülke","Değişim (yüzde)"],"satirlar":[["Hindistan","+5"],["Çin","-2,9"],["Amerika Birleşik Devletleri","+7,1"],["Rusya","-4,3"],["Güney Kore","-1,1"],["Türkiye","-7,4"]]}
+tablo: {"baslik":"Kasım Ayı Ham Çelik Üretimi Değişim Oranları","sutunlar":["Ülke","Değişim (yüzde)"],"satirlar":[["Hindistan","+5"],["Çin","-2,9"],["Amerika Birleşik Devletleri","+7,1"],["Rusya","-4,3"],["Güney Kore","-1,1"],["Türkiye","-7,4"]]}
 why_matters: "Çelik üretimi, küresel sanayi faaliyetleri ve ekonomik büyüme için temel bir gösterge kabul edildiğinden, üretim verilerindeki değişimler piyasa eğilimlerini anlamak açısından önem taşımaktadır."
 key_points:
   - "Hindistan'ın kasım ayı ham çelik üretimi 14,4 milyon tona ulaştı."

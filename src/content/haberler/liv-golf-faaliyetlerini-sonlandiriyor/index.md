@@ -1,5 +1,5 @@
 ---
-title: "LIV Golf faaliyetlerini sonlandırıyor"
+title: "LIV Golf Faaliyetlerini Sonlandırıyor"
 description: "Suudi Arabistan destekli golf girişimi LIV Golf, borç verenlerin yeniden yapılandırma planını reddetmesi üzerine faaliyetlerini durdurma kararı aldı. Şirket, 2022 yılında başladığı faaliyetlerini tasfiye sürecine taşıyor."
 date: 2026-11-05T20:30:54.000Z
 category: "ekonomi"

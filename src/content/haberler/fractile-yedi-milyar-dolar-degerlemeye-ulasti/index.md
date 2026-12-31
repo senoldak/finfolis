@@ -1,5 +1,5 @@
 ---
-title: "Fractile yedi milyar dolar değerlemeye ulaştı"
+title: "Fractile Yedi Milyar Dolar Değerlemeye Ulaştı"
 description: "İngiltere destekli yapay zekâ çipi girişimi Fractile, düzenlenen yeni fon turunda yedi milyar dolarlık değerlemeye ulaştı. Şirket, yapay zekâ çıkarım süreçlerini hızlandırmayı hedefleyen çipleri geliştiriyor."
 date: 2026-11-11T14:51:42.000Z
 category: "ekonomi"

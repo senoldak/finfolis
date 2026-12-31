@@ -1,5 +1,5 @@
 ---
-title: "Ereğli Demir Çelik (EREGL) son bir yılın en sert günlük düşüşünü yaşadı"
+title: "Ereğli Demir Çelik (EREGL) Son Bir Yılın En Sert Günlük Düşüşünü Yaşadı"
 description: "Ereğli Demir Çelik (EREGL), 23 Ekim 2026 günü bir önceki kapanışa göre yüzde 10 gerileyerek 31,60 TL seviyesinden kapandı."
 date: 2026-10-22T21:00:00.000Z
 category: "borsa"

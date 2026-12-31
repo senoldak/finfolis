@@ -1,5 +1,5 @@
 ---
-title: "Fed faiz politikalarında zorlu bir denge arayışında"
+title: "Fed Faiz Politikalarında Zorlu Bir Denge Arayışında"
 description: "Vadeli işlem piyasaları, Fed'in faiz oranlarını Eylül 2027'de yüzde 4,71 seviyesinde zirveye çıkaracağını ve 2028 başlarında düşüşe geçeceğini öngörüyor."
 date: 2026-12-09T09:09:19.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Kripto piyasalarında sert düşüşler yaşanırken tüketici güveni açıklandı · 5 Aralık, öğle"
+title: "Kripto Piyasalarında Sert Düşüşler Yaşanırken Tüketici Güveni Açıklandı · 5 Aralık, Öğle"
 description: "Kripto para piyasaları bir günde 200 milyar doların üzerinde değer kaybederken, tüketici güveni aralık ayında beklentilerin üzerine çıktı. Piyasalar açıklanan ekonomik verileri ve güvenlik endişelerini takip ediyor."
 date: 2026-12-05T13:15:28.000Z
 category: "kripto"

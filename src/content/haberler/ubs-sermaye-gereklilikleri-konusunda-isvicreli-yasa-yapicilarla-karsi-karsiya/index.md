@@ -1,5 +1,5 @@
 ---
-title: "UBS sermaye gereklilikleri konusunda İsviçreli yasa yapıcılarla karşı karşıya"
+title: "UBS Sermaye Gereklilikleri Konusunda İsviçreli Yasa Yapıcılarla Karşı Karşıya"
 description: "İsviçre'nin en büyük bankası UBS, yabancı iştirakleri için önerilen yeni sermaye gereklilikleri nedeniyle parlamentoyla fikir ayrılığı yaşıyor. Banka, yüzde 90'lık sermaye destek şartının rekabet gücünü olumsuz etkileyeceğini belirtiyor."
 date: 2026-11-26T11:17:39.000Z
 category: "piyasalar"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.i8oKUH/e0n7wPw1Z.xqvUQU4roHqGguLbadqUPtiNl54xaFA7GLh7crDt0HMBPtzm1B+j/7UL9laOZhbLjGH3/isk4cEShA+LKrDK4eXab/X9U3gXOGlqVhwUwfEuQsgLd/oLPsiQeXeGi5MEgd6QvgEtA/oO6OKDTv75fIAskxUQhA=="
-tablo: {"baslik":"UBS sermaye gerekliliği önerileri","sutunlar":["Kurum/Öneri","Önerilen Oran"],"satirlar":[["İsviçre Hükümeti","Yüzde 100"],["Parlamento Komitesi","Yüzde 90"],["UBS","Yüzde 50"]]}
+tablo: {"baslik":"UBS Sermaye Gerekliliği Önerileri","sutunlar":["Kurum/Öneri","Önerilen Oran"],"satirlar":[["İsviçre Hükümeti","Yüzde 100"],["Parlamento Komitesi","Yüzde 90"],["UBS","Yüzde 50"]]}
 why_matters: "Bu gelişme, UBS'in Credit Suisse'i devralmasının ardından sistemik öneminin artmasıyla birlikte, İsviçre'nin bankacılık sektöründe kriz yönetimi ve sermaye yeterliliği kurallarını yeniden şekillendirme çabalarını yansıtıyor."
 cover: kapak.png
 coverAlt: "ABD · UBS sermaye gereklilikleri konusunda İsviçreli yasa yapıcılarla karşı karşıya"

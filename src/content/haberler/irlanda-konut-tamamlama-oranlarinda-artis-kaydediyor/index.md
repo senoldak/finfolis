@@ -1,5 +1,5 @@
 ---
-title: "İrlanda konut tamamlama oranlarında artış kaydediyor"
+title: "İrlanda Konut Tamamlama Oranlarında Artış Kaydediyor"
 description: "İrlanda bu yıl kişi başına 7,2 yeni konut tamamlayarak Avrupa Birliği ortalamasının iki katından fazlasına ulaştı. Ancak gelecekteki arza yönelik endişeler sürmeye devam ediyor."
 date: 2026-12-29T06:00:00.000Z
 category: "ekonomi"

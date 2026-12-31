@@ -1,5 +1,5 @@
 ---
-title: "Mulberry satışlarında yüzde 18 artış"
+title: "Mulberry Satışlarında Yüzde 18 Artış"
 description: "Lüks el çantası üreticisi Mulberry, son altı ayda satışlarında yüzde 18 artış kaydetti. Şirket, mali durumunu güçlendirmek ve kârlılığa dönmek amacıyla geçen yılın başında büyük bir dönüşüm planı başlatmıştı."
 date: 2026-10-19T07:17:03.000Z
 category: "ekonomi"

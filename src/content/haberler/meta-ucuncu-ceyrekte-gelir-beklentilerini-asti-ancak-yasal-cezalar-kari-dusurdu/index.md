@@ -1,5 +1,5 @@
 ---
-title: "Meta üçüncü çeyrekte gelir beklentilerini aştı ancak yasal cezalar kârı düşürdü"
+title: "Meta Üçüncü Çeyrekte Gelir Beklentilerini Aştı Ancak Yasal Cezalar Kârı Düşürdü"
 description: "Meta, temmuz-eylül döneminde 9,86 milyar dolar kâr açıkladı ancak bu rakam yasal cezalar nedeniyle yatırımcı beklentilerinin gerisinde kaldı. Şirket hisseleri sonuçların ardından yüzde 7'ye varan oranlarda yükseldi."
 date: 2026-10-21T23:03:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji hisseleri dönemeçte"
+title: "Teknoloji Hisseleri Dönemeçte"
 description: "Yatırımcılar yoğun bir gündeme dönerken teknoloji hisseleri gelişmelerle karşı karşıya bulunuyor. Nvidia üst yöneticisi Jensen Huang Kongre önünde ifade vermeye hazırlanırken SpaceX ve Tesla şirketlerinin birleşme müzakerelerine yaklaştığı bildirildi."
 date: 2026-11-30T00:10:44.000Z
 category: "ekonomi"

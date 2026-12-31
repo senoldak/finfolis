@@ -1,5 +1,5 @@
 ---
-title: "TSMC hissesi (ADR) son bir yılın zirvesinden yüzde 30'un üzerinde geriledi"
+title: "TSMC Hissesi (ADR) Son Bir Yılın Zirvesinden Yüzde 30'un Üzerinde Geriledi"
 description: "TSMC hissesi (ADR), son 12 ayın en yüksek kapanışı olan $485,80 seviyesinin yüzde 34,4 altında; son kapanış $318,71."
 date: 2026-11-19T21:00:00.000Z
 category: "borsa"

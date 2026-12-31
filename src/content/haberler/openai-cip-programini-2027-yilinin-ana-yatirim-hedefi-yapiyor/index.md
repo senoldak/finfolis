@@ -1,5 +1,5 @@
 ---
-title: "OpenAI çip programını 2027 yılının ana yatırım hedefi yapıyor"
+title: "OpenAI Çip Programını 2027 Yılının Ana Yatırım Hedefi Yapıyor"
 description: "Şirket, kendi geliştirdiği özel çiplerin üretimini önceliklendirerek bu donanımları diğer şirketlere de satmayı hedefliyor. Finans direktörü Sarah Friar, bu stratejinin temel amacının dış donanım tedarikçilerine olan bağımlılığı azaltmak olduğunu belirtti."
 date: 2026-12-08T06:52:57.000Z
 category: "borsa"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "1,9 kat"
   - etiket: "Planlanan kapasite"
     deger: "300 megavat"
-grafik: {"baslik":"Jalapeño ve Nvidia GB200 verimlilik karşılaştırması","simge":"banka","birimEtiket":"kat","birim":0.1,"satirlar":[{"etiket":"Nvidia GB200","metin":"1","deger":1},{"etiket":"Jalapeño","metin":"1,9","deger":1.9}]}
+grafik: {"baslik":"Jalapeño ve Nvidia GB200 Verimlilik Karşılaştırması","simge":"banka","birimEtiket":"kat","birim":0.1,"satirlar":[{"etiket":"Nvidia GB200","metin":"1","deger":1},{"etiket":"Jalapeño","metin":"1,9","deger":1.9}]}
 why_matters: "OpenAI'ın donanım üreticisi konumuna geçme planı, yapay zekâ sektöründeki tedarik zinciri dengelerini değiştirebilecek ve büyük teknoloji şirketlerinin dışa bağımlılığını azaltabilecek stratejik bir dönüşüm sinyali veriyor."
 key_points:
   - "OpenAI, 2027 yılı için en büyük yatırım önceliğini kendi çip programı olarak belirledi."

@@ -1,5 +1,5 @@
 ---
-title: "Güney Koreli emeklilik fonu alternatif varlıklara yöneliyor"
+title: "Güney Koreli Emeklilik Fonu Alternatif Varlıklara Yöneliyor"
 description: "Government Employees Pension Service, yaklaşık 400 milyon doları alternatif varlık yatırımlarına yönlendirmeyi planlıyor. Fon, Eylül ayı itibarıyla 12,7 trilyon won büyüklüğe sahipti."
 date: 2026-12-22T05:54:21.000Z
 category: "piyasalar"

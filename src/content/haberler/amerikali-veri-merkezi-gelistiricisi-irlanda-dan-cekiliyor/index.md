@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı veri merkezi geliştiricisi İrlanda'dan çekiliyor"
+title: "Amerikalı Veri Merkezi Geliştiricisi İrlanda'dan Çekiliyor"
 description: "Avaio Digital, Mayo'daki 1,5 milyar euroluk veri merkezi projesini iptal etmesinin ardından İrlanda'daki faaliyetlerini sonlandırma kararı aldı. Şirket, ülkedeki tek iştiracini tasfiye edeceğini duyurdu."
 date: 2026-12-07T06:00:01.000Z
 category: "ekonomi"

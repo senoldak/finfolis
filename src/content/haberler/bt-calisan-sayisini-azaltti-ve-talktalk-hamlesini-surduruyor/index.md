@@ -1,5 +1,5 @@
 ---
-title: "Bt çalışan sayısını azalttı ve talktalk hamlesini sürdürüyor"
+title: "Bt Çalışan Sayısını Azalttı ve Talktalk Hamlesini Sürdürüyor"
 description: "BT, Telekomünikasyon devindeki yeniden yapılandırma çalışmaları kapsamında iş gücünü yüzde 11 oranında azalttı. Şirket, eylül ayında sona eren altı aylık dönemde vergi öncesi kârını yüzde 12 artırarak 1,1 milyar sterline çıkardı."
 date: 2026-11-05T07:30:01.000Z
 category: "piyasalar"

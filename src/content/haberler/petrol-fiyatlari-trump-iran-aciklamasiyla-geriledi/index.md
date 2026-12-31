@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Trump'ın İran açıklamasıyla geriledi"
+title: "Petrol Fiyatları Trump'ın İran Açıklamasıyla Geriledi"
 description: "ABD Başkanı Donald Trump'ın İran'a yönelik acil bir plan bulunmadığını açıklamasıyla petrol fiyatlarında düşüş görüldü. Brent petrolün varil fiyatı 23 Aralık 2026 itibarıyla 92,94 dolara geriledi."
 date: 2026-12-23T07:36:15.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "23 Aralık 2026"
   olay: "ABD Enerji Bilgi Dairesi'nin resmi haftalık verilerinin açıklanması"
-tablo: {"baslik":"Petrol türlerinde günlük fiyat değişimi","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent","92,94","-1"],["WTI","83,75","-0,7"]]}
-grafik: {"baslik":"Petrol fiyatlarındaki değişim","simge":"lira","birimEtiket":"dolar","birim":5,"satirlar":[{"etiket":"Brent Petrol","metin":"92,94","deger":92.94},{"etiket":"WTI Petrol","metin":"83,75","deger":83.75}]}
+tablo: {"baslik":"Petrol Türlerinde Günlük Fiyat Değişimi","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent","92,94","-1"],["WTI","83,75","-0,7"]]}
+grafik: {"baslik":"Petrol Fiyatlarındaki Değişim","simge":"lira","birimEtiket":"dolar","birim":5,"satirlar":[{"etiket":"Brent Petrol","metin":"92,94","deger":92.94},{"etiket":"WTI Petrol","metin":"83,75","deger":83.75}]}
 why_matters: "Petrol fiyatlarındaki değişimler küresel enerji piyasalarını etkilerken, Orta Doğu'daki jeopolitik gelişmeler arz güvenliği açısından yakından izleniyor."
 key_points:
   - "Brent petrolün varil fiyatı 92,94 dolara geriledi"

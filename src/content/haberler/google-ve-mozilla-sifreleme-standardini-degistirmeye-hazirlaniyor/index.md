@@ -1,5 +1,5 @@
 ---
-title: "Google ve Mozilla, şifreleme standardını değiştirmeye hazırlanıyor"
+title: "Google ve Mozilla, Şifreleme Standardını Değiştirmeye Hazırlanıyor"
 description: "Google ve Mozilla, ABD Ulusal Güvenlik Ajansı'nın (NSA) yapay zekâ destekli keşiflerin şifreleme yöntemleri üzerindeki etkisine dair uyarısının ardından harekete geçti. İki şirket, internette yaygın kullanılan P-256 şifreleme standardını terk etme sürecini başlattı."
 date: 2026-12-05T00:02:11.000Z
 category: "ekonomi"

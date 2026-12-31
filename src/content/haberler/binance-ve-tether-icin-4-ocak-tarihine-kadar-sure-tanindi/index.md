@@ -1,5 +1,5 @@
 ---
-title: "Binance ve Tether için 4 Ocak tarihine kadar süre tanındı"
+title: "Binance ve Tether İçin 4 Ocak Tarihine Kadar Süre Tanındı"
 description: "ABD Senatörü Richard Blumenthal, Binance ve Tether dahil dört kripto şirketine kayıtlarını teslim etmeleri için 4 Ocak 2027 tarihine kadar süre verdi. Şirketlerin istenen belgeleri sağlamaması durumunda mahkeme celbi gibi yasal önlemlerle karşı karşıya kalabileceği belirtildi."
 date: 2026-11-09T09:00:17.000Z
 category: "kripto"

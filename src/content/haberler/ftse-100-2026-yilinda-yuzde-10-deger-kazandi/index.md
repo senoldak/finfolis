@@ -1,5 +1,5 @@
 ---
-title: "FTSE 100 2026 yılında yüzde 10 değer kazandı"
+title: "FTSE 100 2026 Yılında Yüzde 10 Değer Kazandı"
 description: "Londra borsasının temel endeksi, yıl boyunca yaşanan jeopolitik ve ekonomik zorluklara rağmen tarihi zirvelere ulaşarak yüzde 10,3 yıllık artış kaydetti. Endeks, yılı 10.954,15 puandan tamamladı."
 date: 2026-12-31T13:28:09.000Z
 category: "ekonomi"

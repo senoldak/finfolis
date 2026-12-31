@@ -1,5 +1,5 @@
 ---
-title: "İklim finansmanı anlaşmazlığı COP31 müzakerelerini sonuçsuz bıraktı"
+title: "İklim Finansmanı Anlaşmazlığı COP31 Müzakerelerini Sonuçsuz Bıraktı"
 description: "Taraflar fosil yakıt taahhütleri ve iklim finansmanı konusunda uzlaşamayınca COP31, 2009 yılından bu yana ilk kez iklim anlaşması olmadan sona erdi. Yaşanan anlaşmazlıklar ve azalan mali destekler zirvenin başarısızlıkla sonuçlanmasında etkili oldu."
 date: 2026-11-24T00:00:00.000Z
 category: "piyasalar"

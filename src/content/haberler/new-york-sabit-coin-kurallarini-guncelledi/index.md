@@ -1,5 +1,5 @@
 ---
-title: "New York sabit coin kurallarını güncelledi"
+title: "New York Sabit Coin Kurallarını Güncelledi"
 description: "New York Finansal Hizmetler Departmanı, federal düzenlemelerle uyum sağlamak amacıyla sabit coin kurallarını güncelledi. Yeni düzenlemeler 18 Ocak 2027 tarihinde yürürlüğe girecek."
 date: 2026-12-30T19:38:27.000Z
 category: "kripto"

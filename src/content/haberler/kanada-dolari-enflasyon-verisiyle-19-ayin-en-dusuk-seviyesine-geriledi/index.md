@@ -1,5 +1,5 @@
 ---
-title: "Kanada doları enflasyon verisiyle 19 ayın en düşük seviyesine geriledi"
+title: "Kanada Doları Enflasyon Verisiyle 19 Ayın En Düşük Seviyesine Geriledi"
 description: "Kanada doları, beklentilerin altında kalan enflasyon verilerinin ardından ABD doları karşısında değer kaybetti. Bu gelişme, Kanada Merkez Bankası'nın faiz artırım beklentilerini zayıflattı."
 date: 2026-11-16T19:02:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Kanada Merkez Bankası'nın faiz kararı toplantısı"
-grafik: {"baslik":"Kanada doları faiz artırım beklentisi","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Veri öncesi","metin":"54","deger":54},{"etiket":"Veri sonrası","metin":"38","deger":38}]}
+grafik: {"baslik":"Kanada Doları Faiz Artırım Beklentisi","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Veri öncesi","metin":"54","deger":54},{"etiket":"Veri sonrası","metin":"38","deger":38}]}
 why_matters: "Beklentilerin altında gelen enflasyon verisi faiz artış beklentilerini zayıflatırken, Kanada dolarının değer kaybı ülkenin dış ticaret ve tahvil piyasalarını doğrudan etkiliyor."
 key_points:
   - "Kanada'da ekim ayında tüketici fiyatları yıllık yüzde 3,1 arttı."

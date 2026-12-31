@@ -1,5 +1,5 @@
 ---
-title: "Premier Foods Openway Food Group'u satın alıyor"
+title: "Premier Foods Openway Food Group'u Satın Alıyor"
 description: "İngiliz gıda üreticisi Premier Foods, Avustralyalı sağlıklı atıştırmalık üreticisini satın almak üzere anlaşmaya vardı. İşlemin maliyeti 84 milyon sterlin olarak açıklandı."
 date: 2026-12-07T08:56:31.000Z
 category: "ekonomi"

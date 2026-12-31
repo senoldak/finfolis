@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri Temsilciler Meclisi Çin yapımı araçları yasakladı"
+title: "Amerika Birleşik Devletleri Temsilciler Meclisi Çin Yapımı Araçları Yasakladı"
 description: "Tasarı, Çin menşeli otomobillerin ülkeye girişini en az 2042 yılına kadar engellemeyi öngörüyor. Düzenlemenin Senatodaki geleceği ise belirsizliğini koruyor."
 date: 2026-12-10T08:32:58.000Z
 category: "ekonomi"

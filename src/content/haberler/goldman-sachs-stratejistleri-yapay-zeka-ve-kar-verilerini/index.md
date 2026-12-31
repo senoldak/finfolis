@@ -1,5 +1,5 @@
 ---
-title: "Goldman Sachs stratejistleri yapay zekâ ve kâr verilerini değerlendirdi"
+title: "Goldman Sachs Stratejistleri Yapay Zekâ ve Kâr Verilerini Değerlendirdi"
 description: "Goldman Sachs stratejistleri, yapay zekâ yatırımlarının şirket kârlarını olduğundan yüksek göstermiş olabileceği görüşünü paylaştı. Kurum, 2027 yılı için ABD büyüme tahminini aşağı yönlü revize etti."
 date: 2026-12-17T08:00:00.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "28 Aralık 2026"
   olay: "Equifax'in kredi puanı hatasıyla ilgili ödeme başvuruları için son tarih."
-tablo: {"baslik":"Goldman Sachs tahminlerindeki değişim","sutunlar":["Gösterge","Önceki Tahmin","Yeni Tahmin"],"satirlar":[["2027 Büyüme","yüzde 2,23","yüzde 2"],["Resesyon Olasılığı","yüzde 15","yüzde 20"]]}
-grafik: {"baslik":"ABD ekonomik tahminlerindeki değişim","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"2027 Büyüme Tahmini (Eski)","metin":"2,23","deger":2.23},{"etiket":"2027 Büyüme Tahmini (Yeni)","metin":"2,00","deger":2},{"etiket":"Resesyon Olasılığı (Eski)","metin":"15","deger":15},{"etiket":"Resesyon Olasılığı (Yeni)","metin":"20","deger":20}]}
+tablo: {"baslik":"Goldman Sachs Tahminlerindeki Değişim","sutunlar":["Gösterge","Önceki Tahmin","Yeni Tahmin"],"satirlar":[["2027 Büyüme","yüzde 2,23","yüzde 2"],["Resesyon Olasılığı","yüzde 15","yüzde 20"]]}
+grafik: {"baslik":"ABD Ekonomik Tahminlerindeki Değişim","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"2027 Büyüme Tahmini (Eski)","metin":"2,23","deger":2.23},{"etiket":"2027 Büyüme Tahmini (Yeni)","metin":"2,00","deger":2},{"etiket":"Resesyon Olasılığı (Eski)","metin":"15","deger":15},{"etiket":"Resesyon Olasılığı (Yeni)","metin":"20","deger":20}]}
 why_matters: "Yapay zekâ yatırımlarının şirket kârları üzerindeki etkisi ve Fed'in faiz politikası, ekonomik büyüme beklentilerini ve piyasa risk algısını doğrudan etkiliyor."
 key_points:
   - "S&P 500 endeksi, 6 Ekim 2026'daki rekor seviyesinin yüzde 10,7 altında seyrediyor."

@@ -1,5 +1,5 @@
 ---
-title: "ABD'de çocuk bakımı harcamaları ailelerin bütçesini zorluyor"
+title: "ABD'de Çocuk Bakımı Harcamaları Ailelerin Bütçesini Zorluyor"
 description: "Bank of America Institute verilerine göre, ABD'de çocuk bakımı için ayda 2.000 dolardan fazla ödeme yapan hanelerin oranı 2023'ten bu yana iki katından fazla artarak 2026'da yüzde 7,7'ye çıktı."
 date: 2026-12-15T08:05:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "ABD enerji sektörü ETF'i (XLE) üst üste 8 işlem günüdür yükseliyor"
+title: "ABD Enerji Sektörü ETF'i (XLE) Üst Üste 8 İşlem Günüdür Yükseliyor"
 description: "ABD enerji sektörü ETF'i (XLE), üst üste 8 işlem günü yükselerek $62,30 seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 9,4 artış."
 date: 2026-12-27T21:00:00.000Z
 category: "borsa"

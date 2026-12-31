@@ -1,5 +1,5 @@
 ---
-title: "Çin petrol stoklarını artırmak için alımları hızlandırdı"
+title: "Çin Petrol Stoklarını Artırmak İçin Alımları Hızlandırdı"
 description: "Pekin yönetiminin talimatıyla ticari stoklarını yenileyen Çin'in deniz yoluyla ham petrol ithalatı, 10 Aralık 2026 itibarıyla son dokuz ayın en yüksek seviyesi olan günlük 11,37 milyon varile ulaştı."
 date: 2026-12-10T11:00:31.000Z
 category: "piyasalar"

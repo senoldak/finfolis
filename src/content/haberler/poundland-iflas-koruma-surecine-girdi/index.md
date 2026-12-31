@@ -1,5 +1,5 @@
 ---
-title: "Poundland iflas koruma sürecine girdi"
+title: "Poundland İflas Koruma Sürecine Girdi"
 description: "Birleşik Krallık merkezli indirimli perakende zinciri Poundland, alıcı bulamaması üzerine yönetime devredildi. Bu gelişmeyle birlikte yaklaşık 11.000 çalışanın işi risk altına girdi."
 date: 2026-11-26T09:37:21.000Z
 category: "ekonomi"

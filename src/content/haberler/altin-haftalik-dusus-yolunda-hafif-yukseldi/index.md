@@ -1,5 +1,5 @@
 ---
-title: "Altın haftalık düşüş yolunda hafif yükseldi"
+title: "Altın Haftalık Düşüş Yolunda Hafif Yükseldi"
 description: "Altın, son bir yılın en düşük seviyesini görmesinin ardından haftanın sonunda hafif bir artış kaydetti. Kıymetli maden haziran ayından bu yana en kötü haftalık düşüşünü yaşama yolunda ilerliyor."
 date: 2026-11-13T18:40:23.000Z
 category: "piyasalar"

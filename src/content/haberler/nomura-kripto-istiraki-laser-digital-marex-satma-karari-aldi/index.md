@@ -1,5 +1,5 @@
 ---
-title: "Nomura, kripto iştiraki Laser Digital'i Marex'e satma kararı aldı"
+title: "Nomura, Kripto İştiraki Laser Digital'i Marex'e Satma Kararı Aldı"
 description: "Japon finans grubu Nomura Holdings, kripto varlık iştiraki Laser Digital'i İngiliz aracı kurum Marex'e devretmek üzere anlaştı. İşlemin 2027 yılının ilk yarısında tamamlanması bekleniyor."
 date: 2026-12-28T11:39:47.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları Fed'in faiz artırımı beklentileriyle geriledi"
+title: "Altın Fiyatları Fed'in Faiz Artırımı Beklentileriyle Geriledi"
 description: "Altın fiyatları, ABD Merkez Bankası'nın (Fed) faiz oranlarını artıracağına yönelik piyasa beklentilerinin güçlenmesiyle düşüş eğilimi gösterdi. Spot altın, 26 Kasım'da yüzde 0,4 değer kaybederek ons başına 3.566,99 dolar seviyesine geriledi."
 date: 2026-11-26T19:11:53.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1.290,62 dolar"
   - etiket: "Paladyum"
     deger: "873,84 dolar"
-grafik: {"baslik":"Değerli metallerde günlük fiyatlar","simge":"sepet","birimEtiket":"dolar","birim":200,"satirlar":[{"etiket":"Spot altın","metin":"3.566,99","deger":3566.99},{"etiket":"Spot gümüş","metin":"41,54","deger":41.54},{"etiket":"Platin","metin":"1.290,62","deger":1290.62},{"etiket":"Paladyum","metin":"873,84","deger":873.84}]}
+grafik: {"baslik":"Değerli Metallerde Günlük Fiyatlar","simge":"sepet","birimEtiket":"dolar","birim":200,"satirlar":[{"etiket":"Spot altın","metin":"3.566,99","deger":3566.99},{"etiket":"Spot gümüş","metin":"41,54","deger":41.54},{"etiket":"Platin","metin":"1.290,62","deger":1290.62},{"etiket":"Paladyum","metin":"873,84","deger":873.84}]}
 why_matters: "Yüksek faiz oranları, faiz getirmeyen bir varlık olan altının değerini baskılayabiliyor; bu nedenle yatırımcılar merkez bankasının hamlelerini yakından takip ediyor."
 key_points:
   - "Spot altın fiyatı yüzde 0,4 düşüşle 3.566,99 dolara geriledi."

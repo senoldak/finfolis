@@ -1,5 +1,5 @@
 ---
-title: "M&S kârını siber saldırı sonrası toparlanmayla ikiye katladı"
+title: "M&S Kârını Siber Saldırı Sonrası Toparlanmayla İkiye Katladı"
 description: "İngiliz perakende devi Marks & Spencer (M&S), 26 Eylül 2026'ya kadar olan altı aylık dönemde düzeltilmiş vergi öncesi kârını 403,2 milyon sterline yükseltti. Şirket, gıda işindeki güçlü büyüme ve geçen yılki siber saldırının ardından gelen toparlanmayla kârını geçen yılın aynı dönemine göre iki katından fazla artırdı."
 date: 2026-11-04T07:51:53.000Z
 category: "ekonomi"

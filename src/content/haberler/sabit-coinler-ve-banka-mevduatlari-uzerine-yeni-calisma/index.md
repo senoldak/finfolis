@@ -1,5 +1,5 @@
 ---
-title: "Sabit coinler ve banka mevduatları üzerine yeni çalışma"
+title: "Sabit Coinler ve Banka Mevduatları Üzerine Yeni Çalışma"
 description: "Uluslararası Ödemeler Bankası tarafından yayımlanan bir çalışmada, sabit coinler ile banka mevduatlarının kısmi ikame varlıklar olup olmadığı incelendi. Araştırma, yüksek mevduat faizlerinin ardından sabit coin büyümesinin yavaşladığını ortaya koydu."
 date: 2026-10-13T00:00:00.000Z
 category: "ekonomi"

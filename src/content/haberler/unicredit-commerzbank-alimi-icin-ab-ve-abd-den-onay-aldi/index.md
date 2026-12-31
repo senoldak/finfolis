@@ -1,5 +1,5 @@
 ---
-title: "UniCredit Commerzbank alımı için AB ve ABD'den onay aldı"
+title: "UniCredit Commerzbank Alımı İçin AB ve ABD'den Onay Aldı"
 description: "İtalyan bankası UniCredit, Alman Commerzbank'ı 45 milyar avro bedelle satın alma süreci kapsamında Avrupa Birliği ve ABD Merkez Bankasından gerekli onayları aldı."
 date: 2026-11-16T13:06:00.000Z
 category: "ekonomi"

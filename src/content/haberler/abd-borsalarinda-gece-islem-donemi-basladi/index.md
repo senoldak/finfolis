@@ -1,5 +1,5 @@
 ---
-title: "ABD borsalarında gece işlem dönemi başladı"
+title: "ABD Borsalarında Gece İşlem Dönemi Başladı"
 description: "ABD'deki büyük borsalar, yatırımcılara esneklik sağlamak amacıyla gece saatlerinde işlem sunmaya başladı. İlk haftanın verilerine göre, gece ortalama işlem hacmi 8,2 milyar dolar seviyesinde gerçekleşti."
 date: 2026-12-11T18:39:32.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "12 Aralık 2026"
   olay: "Gece işlemlerinin ilk haftasının sona ermesi."
-tablo: {"baslik":"Gece işlem hacimleri karşılaştırması","sutunlar":["Dönem","Hacim (Milyar Dolar)"],"satirlar":[["Ağustos Ortalaması","7,4"],["İlk Hafta Ortalaması","8,2"]]}
+tablo: {"baslik":"Gece İşlem Hacimleri Karşılaştırması","sutunlar":["Dönem","Hacim (Milyar Dolar)"],"satirlar":[["Ağustos Ortalaması","7,4"],["İlk Hafta Ortalaması","8,2"]]}
 why_matters: "ABD borsalarının gece işlem saatlerine geçmesi, finansal piyasaların operasyonel yapısında önemli bir dönüşümü temsil ediyor ve küresel yatırımcıların işlem alışkanlıklarını değiştirme potansiyeli taşıyor."
 key_points:
   - "Gece ortalama işlem hacmi 8,2 milyar dolar oldu."

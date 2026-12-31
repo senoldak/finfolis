@@ -1,5 +1,5 @@
 ---
-title: "CMA, FirstCash'in Ramsdens'i satın alma planına rekabet uyarısı yaptı"
+title: "CMA, FirstCash'in Ramsdens'i Satın Alma Planına Rekabet Uyarısı Yaptı"
 description: "İngiltere merkezli rehinci Ramsdens'in 232 milyon sterlinlik devri, rekabetin azalabileceği endişesiyle incelemeye alındı. Düzenleyici kurum, taraflardan 31 Aralık tarihine kadar çözüm önerilerini bekliyor."
 date: 2026-12-22T12:00:04.000Z
 category: "ekonomi"

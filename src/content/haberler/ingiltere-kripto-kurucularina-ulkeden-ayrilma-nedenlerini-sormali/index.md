@@ -1,5 +1,5 @@
 ---
-title: "İngiltere kripto kurucularına ülkeden ayrılma nedenlerini sormalı"
+title: "İngiltere Kripto Kurucularına Ülkeden Ayrılma Nedenlerini Sormalı"
 description: "İngiltere'den ayrılan kripto kurucularını dinlemek, yeni neslin ülkede kalmasını sağlayacak adımların anlaşılmasına yardımcı olabilir. Ülke, 2021 ve 2025 yılları arasında net 507.000 vatandaşını kaybetti."
 date: 2026-11-11T20:10:49.000Z
 category: "kripto"

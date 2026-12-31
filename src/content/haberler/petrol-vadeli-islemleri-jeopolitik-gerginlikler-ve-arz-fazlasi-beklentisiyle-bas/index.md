@@ -1,5 +1,5 @@
 ---
-title: "Petrol vadeli işlemleri jeopolitik gerginlikler ve arz fazlası beklentisiyle baskı altında kalabilir"
+title: "Petrol Vadeli İşlemleri Jeopolitik Gerginlikler ve Arz Fazlası Beklentisiyle Baskı Altında Kalabilir"
 description: "İhracatın savaş öncesi seviyelere yaklaşmasıyla küresel ham petrol piyasası ekim ayında çatışmanın başlangıcından bu yana ilk kez arz fazlasına geçti; analistler bu durumun petrol ve arıtılmış yakıt fiyatları üzerinde baskı yarattığını belirtti."
 date: 2026-12-06T11:13:30.000Z
 category: "piyasalar"

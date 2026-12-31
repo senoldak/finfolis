@@ -1,5 +1,5 @@
 ---
-title: "Tanker arzını artırabilecek muafiyet ihtimali değerlendiriliyor"
+title: "Tanker Arzını Artırabilecek Muafiyet İhtimali Değerlendiriliyor"
 description: "Amerika Birleşik Devletleri, Rusya, İran veya Venezuela bağlantılı yaptırımlı tankerlerin yaptırımsız petrol taşımasına veya ana akım sahiplere satılmasına izin verecek bir muafiyeti değerlendiriyor. Gemi brokeri Gibson'ın haftalık raporuna göre, bu durum piyasaya yeni bir tanker arzı getirebilir."
 date: 2026-10-18T21:00:59.000Z
 category: "piyasalar"

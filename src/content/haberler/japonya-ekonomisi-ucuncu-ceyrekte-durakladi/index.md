@@ -1,5 +1,5 @@
 ---
-title: "Japonya ekonomisi üçüncü çeyrekte durakladı"
+title: "Japonya Ekonomisi Üçüncü Çeyrekte Durakladı"
 description: "Japonya ekonomisi yılın üçüncü çeyreğinde yıllıklandırılmış bazda yüzde 0,1 daralırken, bu durum Bitcoin pozisyonları üzerindeki yen finansman maliyeti baskısını sürdürüyor."
 date: 2026-11-16T13:30:20.000Z
 category: "kripto"

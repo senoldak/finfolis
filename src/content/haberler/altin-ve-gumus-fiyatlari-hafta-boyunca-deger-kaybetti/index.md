@@ -1,5 +1,5 @@
 ---
-title: "Altın ve gümüş fiyatları hafta boyunca değer kaybetti"
+title: "Altın ve Gümüş Fiyatları Hafta Boyunca Değer Kaybetti"
 description: "MCX borsasında altın yüzde 2, gümüş ise yüzde 5'ten fazla düştü. Fiyatlar, 12 Aralık 2026 haftasında ABD Merkez Bankasının faiz artırımı ve güçlenen dolar nedeniyle baskı altında kaldı."
 date: 2026-12-12T05:21:03.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Hindistan borsasında düşüş"
+title: "Hindistan Borsasında Düşüş"
 description: "Hindistan hisse senedi piyasası 26 Ekim 2026 tarihinde sabah işlemlerinde önemli kayıplar yaşadı. Sensex 600 puandan fazla düşüş kaydetti."
 date: 2026-10-26T04:05:04.000Z
 category: "piyasalar"

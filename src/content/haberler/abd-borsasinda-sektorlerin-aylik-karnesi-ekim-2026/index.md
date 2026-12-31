@@ -1,5 +1,5 @@
 ---
-title: "ABD borsasında sektörlerin aylık karnesi · Ekim 2026"
+title: "ABD Borsasında Sektörlerin Aylık Karnesi · Ekim 2026"
 description: "Ekim'de S&P 500'ün 11 kalemden 9 tanesi yükseldi; en çok Enerji (+%13,9) kazandırdı, en çok İletişim hizmetleri (−%10,0) kaybettirdi."
 date: 2026-10-31T21:41:15.578Z
 category: "borsa"

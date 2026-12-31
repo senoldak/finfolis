@@ -1,5 +1,5 @@
 ---
-title: "Nvidia, çip satış modelini kaçakçılık endişeleri nedeniyle değiştirecek"
+title: "Nvidia, Çip Satış Modelini Kaçakçılık Endişeleri Nedeniyle Değiştirecek"
 description: "Nvidia, yapay zekâ sistemlerinin denizaşırı pazarlara tedarikinde mülkiyeti elinde tutacağı yeni bir modele geçmeyi planlıyor. Şirket, çiplerin Çin'e yasa dışı yollarla gönderilmesini engellemeyi amaçlıyor."
 date: 2026-12-10T21:17:19.000Z
 category: "ekonomi"
@@ -27,7 +27,7 @@ coverAlt: "CEO'nun görevden dönüş süresi 11 gün"
 coverSitede: false
 ---
 
-### Yeni iş modeli ve izleme
+### Yeni İş Modeli ve İzleme
 
 Nvidia Üst Yöneticisi (CEO) Jensen Huang, 10 Aralık 2026 tarihinde ABD Temsilciler Meclisi İstihbarat Komitesi'ne verdiği bilgide, şirketin yapay zekâ sistemlerini denizaşırı pazarlara sunma yönteminde köklü bir değişikliğe gideceğini açıkladı. Huang, yönlendirmeyi durdurmak ve ulusal güvenliği korumak için iş yapma şekillerini değiştirdiklerini söyledi. Bu adım, şirketin çiplerinin yasa dışı yollarla Çin'e ulaştırıldığına dair artan endişelerin ardından geldi.
 

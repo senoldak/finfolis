@@ -1,5 +1,5 @@
 ---
-title: "İngiltere perakende satışları kasım ayında yüzde 0,6 arttı"
+title: "İngiltere Perakende Satışları Kasım Ayında Yüzde 0,6 Arttı"
 description: "Yüksek yaşam maliyeti ve geçim sıkıntısı, Black Friday döneminde perakende sektörüne beklenen canlılığı getirmedi. İngiliz Perakende Konsorsiyumu verilerine göre toplam satışlar kasım ayında yıllık bazda sınırlı bir artış kaydetti."
 date: 2026-12-08T00:01:00.000Z
 category: "ekonomi"

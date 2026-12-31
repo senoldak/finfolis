@@ -1,5 +1,5 @@
 ---
-title: "Rystad Energy: 2026 ABD ara seçimleri enerji piyasalarını etkileyebilir"
+title: "Rystad Energy: 2026 ABD Ara Seçimleri Enerji Piyasalarını Etkileyebilir"
 description: "ABD'de 2026 ara seçimlerinde Demokratların Kongre'nin kontrolünü ele geçirmesi, iç politikada tıkanıklığa yol açarken dış politikada başkanlık yetkilerinin kullanımını öne çıkarabilir. Küresel petrol ve gaz piyasaları bu siyasi değişimden etkilenebilir."
 date: 2026-11-10T19:00:00.000Z
 category: "piyasalar"

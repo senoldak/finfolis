@@ -1,5 +1,5 @@
 ---
-title: "Ford Otosan (FROTO) son 3 yılın en düşük seviyesinde"
+title: "Ford Otosan (FROTO) Son 3 Yılın En Düşük Seviyesinde"
 description: "Ford Otosan (FROTO), 7 Aralık 2026 kapanışında 65,00 TL ile son 3 yılın en düşük seviyesinde."
 date: 2026-12-06T21:00:00.000Z
 category: "borsa"

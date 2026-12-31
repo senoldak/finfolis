@@ -1,5 +1,5 @@
 ---
-title: "Türkiye'de üretilen araçlar Avrupa Birliği teşvik kapsamı dışında kalabilir"
+title: "Türkiye'de Üretilen Araçlar Avrupa Birliği Teşvik Kapsamı Dışında Kalabilir"
 description: "Avrupa Parlamentosu komiteleri tarafından desteklenen yeni düzenleme, Türkiye'de monte edilen araçları bazı kamu ihaleleri ve satın alma teşviklerinden mahrum bırakabilir. Türkiye'nin otomotiv ihracatının yüzde 73,6'sı 2026 yılının ilk 11 ayında Avrupa Birliği ülkelerine yapıldı."
 date: 2026-12-16T06:13:09.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "AB üyesi ülkelerin temsilcileri, Endüstriyel Hızlandırıcı Yasası'na ilişkin müzakere pozisyonlarını belirlemek üzere bir araya gelecek."
-tablo: {"baslik":"Otomotiv ihracatında Avrupa Birliği'nin payı","sutunlar":["Gösterge","Değer"],"satirlar":[["Toplam ihracat tutarı","28,4 milyar dolar"],["Toplam ihracat içindeki pay","Yüzde 73,6"]]}
+tablo: {"baslik":"Otomotiv İhracatında Avrupa Birliği'nin Payı","sutunlar":["Gösterge","Değer"],"satirlar":[["Toplam ihracat tutarı","28,4 milyar dolar"],["Toplam ihracat içindeki pay","Yüzde 73,6"]]}
 why_matters: "Avrupa Birliği'nin üzerinde çalıştığı yeni düzenleme, Türkiye'nin en büyük ihracat kalemlerinden biri olan otomotiv sektörünün teşviklerden yararlanma koşullarını değiştirebilir."
 key_points:
   - "Türkiye'de monte edilen araçlar bazı AB teşviklerinden dışlanabilir."

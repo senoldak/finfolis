@@ -1,5 +1,5 @@
 ---
-title: "Brent petrolün varil fiyatı 83,81 dolara yükseldi"
+title: "Brent Petrolün Varil Fiyatı 83,81 Dolara Yükseldi"
 description: "Petrol fiyatları, ABD ham petrol stoklarındaki beklenmedik düşüş ve Orta Doğu'daki arz kesintilerinin etkisiyle hafif yükseldi. Ancak zayıf talep ve arz fazlası endişeleri nedeniyle fiyatlar dört ayın en düşük seviyelerine yakın seyrediyor."
 date: 2026-12-16T09:56:58.000Z
 category: "ekonomi"

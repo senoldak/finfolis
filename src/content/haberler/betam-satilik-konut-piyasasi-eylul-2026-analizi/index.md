@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "Satılık konut fiyatları ve talep dinamikleri analizi"
 coverSitede: false
 uretim: yazi-isleri
-title: "Satılık konut fiyatları ve talep dinamikleri analizi"
+title: "Satılık Konut Fiyatları ve Talep Dinamikleri Analizi"
 description: "Türkiye genelinde satılık konut reel fiyatları yıllık yüzde -7,8 gerilerken ortalama metrekare cari fiyatı 46.681 TL oldu. Talep endeksi yıllık yüzde -10,2 düşüş kaydetti."
 category: ekonomi
 why_matters: "Konut fiyatlarındaki nominal artışların enflasyonun gerisinde kalması gayrimenkulün reel getirisini aşındırırken talep endeksindeki çift haneli daralma piyasada alıcıların bekle-gör tutumunu güçlendiriyor."
@@ -23,7 +23,7 @@ Cari fiyat artışları ile genel enflasyon arasındaki makasın açılması, ko
 ![Tablo: Büyükşehirlerde satılık konut fiyat artışları: Cari Artış: İstanbul: %24,6, Ankara: %26,5, Türkiye: %19,6, İzmir: %17,7; Reel Değişim: İstanbul: %−4,0, Ankara: %−2,5, Türkiye: %−7,8, İzmir: %−9,3.](./graf-1.svg)
 *Yıllık cari artış ve reel değişim oranları, Eylül 2026. Kaynak: BETAM.*
 
-## Enflasyon karşısında eriyen reel konut fiyatları
+## Enflasyon Karşısında Eriyen Reel Konut Fiyatları
 
 Eylül 2026 döneminde satılık konut reel fiyat endeksi aylık bazda sınırlı bir artış gösterse de, yıllık bazda negatif bölgedeki seyrini korudu. Türkiye genelinde satılık konut reel fiyat endeksi 141,9 puan seviyesinde gerçekleşti. Eylül 2017 baz dönemine göre takip edilen bu endeks, gayrimenkul piyasasında yaşanan uzun dönemli fiyat dalgalanmalarının enflasyon süzgecinden geçirildiğinde nereye oturduğunu gösteren en temel göstergelerden biridir.
 
@@ -33,7 +33,7 @@ Reel fiyat endekslerinin ulaştığı düzeyler de metropoller arasındaki tarih
 
 Piyasa katılımcıları açısından bu reel gerileme süreci, makroekonomik finansman koşullarıyla yakından ilişkilidir. Konut kredisi faiz oranlarının yüksekliği ve piyasadaki likidite sıkılığı, alıcıların nakit birikimlerini alternatif enstrümanlarda değerlendirmesine yol açarken konut talebini baskılamaktadır. Makro dengeler içinde [politika faizi ile enflasyon farkı](/haber/politika-faizi-ile-enflasyon-farki-eylul-2026/) seviyesinin sunduğu yüksek faiz getirisi, tasarruf sahiplerinin gayrimenkul alım kararlarını ertelemesinde belirleyici bir rol oynamaktadır. Bu erteleme davranışı, konut satıcılarının fiyat artırma hızını sınırlandırmakta ve reel fiyatların düşüş trendini beslemektedir.
 
-## Büyükşehirlerde cari fiyat artışları ve bölgesel ayrışma
+## Büyükşehirlerde Cari Fiyat Artışları ve Bölgesel Ayrışma
 
 Ülke genelindeki konut etiketlerinde gözlenen nominal hareketler, enflasyonun gerisinde kalsa dahi çift haneli artış hızını koruyor. Türkiye genelinde yıllık cari fiyat artışı yüzde 19,6 seviyesinde ölçüldü. Bu oran, konut arzının maliyet artışları ile karşı karşıya olduğunu ancak talep yetersizliği sebebiyle bu maliyetlerin fiyatlara tam olarak yansıtılamadığını ortaya koymaktadır.
 
@@ -48,7 +48,7 @@ Sanayi havzaları ve büyük kentler genelinde ölçülen en yüksek cari artı�
 
 Diğer yandan yıllık bazda en düşük cari artışların kaydedildiği iller Hatay'da yüzde 15,4, Erzurum'da yüzde 15,2, Balıkesir'de yüzde 15,0, Tekirdağ'da yüzde 14,7 ve Aydın'da yüzde 11,9 olarak gerçekleşti. Ege ve Marmara havzasında yer alan Aydın, Tekirdağ ve Balıkesir'deki bu yavaşlama, önceki yıllarda yazlık konut ve sahil şeridine yönelen talep dalgasıyla şişen fiyatlamanın normalleşme sürecine işaret ediyor. Deprem sonrası toparlanma sürecindeki Hatay'da ise piyasanın yeniden yapılanma dinamikleri fiyat artış hızını sınırlamaktadır.
 
-## Metrekare fiyatları ve konut ediniminde birikim sınırı
+## Metrekare Fiyatları ve Konut Ediniminde Birikim Sınırı
 
 Konut piyasasında birim maliyetleri temsil eden ortalama metrekare fiyatları, hanehalklarının konut edinim gücünü ölçmek için temel bir parametredir. Türkiye genelinde ortalama satılık konut ilan metrekare cari fiyatı 46.681 TL seviyesine yükselmiştir. Bu birim fiyat düzeyi, ülke genelinde yüz metrekarelik standart bir apartman dairesi satın almak isteyen bir bireyin yaklaşık dört milyon yedi yüz bin lira tutarında bir bütçeyi gözden çıkarması gerektiğini gösteriyor.
 
@@ -63,7 +63,7 @@ Fiyatların ulaştığı bu mutlak seviyeler, hane gelirleri ile konut fiyatlar�
 
 Yatırım amaçlı konut alımlarında da metrekare başına istenen bedeller ile kira getirileri arasındaki amortisman süreleri yeniden hesaplanıyor. Kira çarpanlarının uzaması ve mevduat faizlerinin sunduğu risksiz getiri alternatifi, gayrimenkulün geleneksel getiri cazibesini sorgulatıyor. Bu eğilim, konut piyasasında spekülatif talep dalgasının kesilmesinde ve işlemlerin reel alıcılara indirgenmesinde önemli bir dönüm noktası oluşturuyor.
 
-## Satılık konut talebinde sert daralma ve piyasa dengesi
+## Satılık Konut Talebinde Sert Daralma ve Piyasa Dengesi
 
 Tüketici iştahının nabzını tutan talep göstergeleri, konut alım niyetlerinde kayda değer bir geri çekilmeye işaret ediyor. Satılık konut talep endeksi bir önceki aya kıyasla yüzde -6,4 geriledi. Aylık bazdaki bu düşüş, yaz aylarının sona ermesi ve finansman koşullarındaki sıkılığın devam etmesiyle konut piyasasındaki mevsimsel ivmenin zayıfladığını göstermektedir.
 
@@ -73,7 +73,7 @@ Alıcıların piyasadan çekilmesi, satılık konut piyasasında arz ve talep de
 
 Talep daralmasının sürdüğü bir konjonktürde, konut üreticileri ve bireysel satıcılar için satış stratejileri köklü biçimde değişmektedir. Peşin alımlarda yapılan indirim oranları genişlemekte, takas ve vadeli ödeme gibi alternatif yöntemler pazarda yeniden öne çıkmaktadır. Talebin yetersiz kalması, ilan sitelerindeki aktif stokun erime hızını düşürerek piyasa dengesini yeni bir fiyat eşiğine doğru zorlamaktadır.
 
-## İlan yaşlarının uzaması ve satış sürelerindeki gecikme
+## İlan Yaşlarının Uzaması ve Satış Sürelerindeki Gecikme
 
 Gayrimenkul piyasasında alım-satım süreçlerinin ne ölçüde akıcı işlediğini gösteren en kritik göstergelerden biri kapatılan ilan yaşlarıdır. Kapatılan ilan yaşı, ilgili ayda kullanıcılar tarafından yayından kaldırılan satılık konut ilanlarının ortalama kaç gün boyunca yayında kaldığını ölçmektedir. Türkiye genelinde satılık konut kapatılan ilan yaşı bir önceki aya kıyasla 3,5 gün uzayarak 57,6 gün seviyesine yükselmiştir.
 
@@ -88,7 +88,7 @@ Bölgesel ölçekteki kapatılan ilan yaşları, yerel piyasaların likidite sev
 
 Kapanma sürelerinin uzaması süreci, evini satmak isteyen mülk sahipleri üzerinde fiyat revizyonu baskısını artırıyor. Piyasada uzun süre ilanda kalan konutların zaman içinde değer kaybetme algısı yaratması, satıcıları başlangıçta belirledikleri yüksek fiyatları aşağı yönlü güncellemeye yöneltiyor. Bu dinamik, reel fiyatlardaki gerilemenin mekanik zeminini oluşturan temel piyasa tepkilerinden biri olarak işlev görmektedir.
 
-## Ölçüm sınırları ve ilan verisinin dinamikleri
+## Ölçüm Sınırları ve İlan Verisinin Dinamikleri
 
 Bu araştırmada paylaşılan bulgular, sahibinden.com platformunda yayımlanan çevrim içi satılık konut ilanlarından derlenen verileri temel almaktadır. İlan verileri, mülk sahiplerinin ve gayrimenkul danışmanlarının talep ettiği teklif fiyatlarını yansıtır. Gerçekleşen nihai tapu devirlerinde taraflar arasında yapılan pazarlık payları ve nakit ödeme iskontoları ilan fiyatlarına tam olarak yansımayabilir.
 
@@ -96,7 +96,7 @@ Ayrıca ilan verileri piyasaya yeni çıkan veya aktif olarak satışta bulunan 
 
 Çevrim içi platform verilerinin sağladığı en önemli katkı, piyasadaki eğilimlerin gecikmesiz olarak izlenebilmesine olanak tanımasıdır. Talep endeksi ve ilan süreleri gibi davranışsal göstergeler, makroekonomik kararların ve faiz politikalarının gayrimenkul sahasına nasıl yansıdığını eşzamanlı olarak haritalandırmaktadır. Verinin sunduğu bu detaylı kırılımlar, sektörün geleceğine yönelik sağlıklı çıkarımlar yapılabilmesi için vazgeçilmez bir analitik zemin sunmaktadır.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Bu analizde yer alan veriler, Bahçeşehir Üniversitesi Ekonomik ve Toplumsal Araştırmalar Merkezi tarafından hazırlanan sahibindex Satılık Konut Piyasası Görünümü Ekim 2026 raporundan derlenmiştir. Ortalama metrekare fiyatları hesaplanırken ilanlar uç değerlerden arındırılmış ve tabakalanmış ortanca fiyat yöntemi uygulanmıştır.
 

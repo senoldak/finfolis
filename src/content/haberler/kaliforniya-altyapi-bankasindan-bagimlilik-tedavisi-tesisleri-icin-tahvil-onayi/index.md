@@ -1,5 +1,5 @@
 ---
-title: "Kaliforniya altyapı bankasından bağımlılık tedavisi tesisleri için tahvil onayı"
+title: "Kaliforniya Altyapı Bankasından Bağımlılık Tedavisi Tesisleri İçin Tahvil Onayı"
 description: "Kaliforniya Altyapı ve Ekonomik Kalkınma Bankası kurulu, kar amacı gütmeyen bir kuruluşun tedavi merkezlerini satın alması amacıyla yaklaşık 616 milyon dolara kadar tahvil ihracını onayladı."
 date: 2026-12-03T00:03:51.000Z
 category: "piyasalar"

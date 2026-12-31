@@ -1,5 +1,5 @@
 ---
-title: "Chainflip protokolünde 12 milyon dolarlık siber saldırı"
+title: "Chainflip Protokolünde 12 Milyon Dolarlık Siber Saldırı"
 description: "Zincirler arası takas protokolü Chainflip, kasalarından 12 milyon dolar değerinde varlığın çalındığını doğruladı. Şirket, varlıkların iadesi için saldırgana yüzde 10 ödül teklif etti."
 date: 2026-11-22T05:28:43.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "23 Kasım 2026"
   olay: "Varlık iadesi için belirlenen son süre"
-tablo: {"baslik":"Çalınan varlıkların dağılımı","sutunlar":["Varlık","Miktar"],"satirlar":[["Bitcoin (BTC)","122,86"],["Ether (ETH)","520,22"],["USDC","3.250.000"],["USDT","758.141"]]}
+tablo: {"baslik":"Çalınan Varlıkların Dağılımı","sutunlar":["Varlık","Miktar"],"satirlar":[["Bitcoin (BTC)","122,86"],["Ether (ETH)","520,22"],["USDC","3.250.000"],["USDT","758.141"]]}
 why_matters: "Protokol güvenliği ve merkeziyetsiz finans platformlarındaki varlıkların korunması, piyasa istikrarı açısından önem taşımaktadır."
 key_points:
   - "Saldırıda toplam 12 milyon dolar değerinde varlık çalındı."

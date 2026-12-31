@@ -72,7 +72,7 @@ const tablo = son
     ]
   : [];
 
-const baslik = 'Kredi eğilim anketi';
+const baslik = 'Kredi Eğilim Anketi';
 const description = son
   ? `TCMB Banka Kredileri Eğilim Anketi, ${ceyrekAdi(son)}: işletme kredisi standartlarında net ${net(son.isStandart)} (${standartYonu(son.isStandart)}), işletme kredi talebinde net ${net(son.isTalep)} (${talepYonu(son.isTalep)}). Konut, taşıt ve diğer bireysel krediler.`
   : 'TCMB Banka Kredileri Eğilim Anketi: işletme ve bireysel kredilerde kredi standartları ve kredi talebi.';
@@ -108,7 +108,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Kredi eğilim anketi: ${son ? ceyrekAdi(son) : 'üç aylık veri'}`} description={description} noindex={!son}>
+<Base title={`Kredi Eğilim Anketi: ${son ? ceyrekAdi(son) : 'üç aylık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -147,7 +147,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Kredi standartları ve talep"
+            baslik="Kredi Standartları ve Talep"
             ipucu="Net yüzde · Standartlarda sıfırın üstü gevşeme, altı sıkılaşma; talepte üstü artış, altı azalış · Grup düğmesiyle geçilir"
             kaynak="Kaynak: TCMB, Banka Kredileri Eğilim Anketi (TCMB EVDS)."
             siklik="ceyrek"
@@ -162,7 +162,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Geçen üç ay, {ceyrekAdi(son)}</h2>
+              <h2 class="bolum-baslik">Geçen Üç Ay, {ceyrekAdi(son)}</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -190,7 +190,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 TCMB her çeyrek bankalara kredi standartlarını, yani bir krediyi onaylarken uyguladıkları ölçütleri, son üç ayda
                 gevşetip gevşetmediklerini ve kredi talebinin nasıl değiştiğini sorar.

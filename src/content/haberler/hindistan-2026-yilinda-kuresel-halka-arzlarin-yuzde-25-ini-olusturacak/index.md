@@ -1,5 +1,5 @@
 ---
-title: "Hindistan 2026 yılında küresel halka arzların yüzde 25'ini oluşturacak"
+title: "Hindistan 2026 Yılında Küresel Halka Arzların Yüzde 25'ini Oluşturacak"
 description: "Hindistan, 2026 yılında dünya genelindeki halka arzların yaklaşık dörtte birini gerçekleştirerek küresel sermaye piyasalarındaki ağırlığını artırıyor. Ülkedeki halka arz hareketliliği, küresel piyasalardan farklı olarak belirli bir sektörle sınırlı kalmayıp geniş bir yelpazeye yayılıyor."
 date: 2026-12-24T17:52:05.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "330 milyon dolar"
   - etiket: "Yapay zeka şirketlerinin payı"
     deger: "yüzde 50'den fazla"
-tablo: {"baslik":"Küresel halka arz gelirlerinde yoğunlaşma","sutunlar":["Dönem","Dört büyük pazarın payı"],"satirlar":[["2021","yüzde 65"],["2026","yüzde 90"]]}
+tablo: {"baslik":"Küresel Halka Arz Gelirlerinde Yoğunlaşma","sutunlar":["Dönem","Dört büyük pazarın payı"],"satirlar":[["2021","yüzde 65"],["2026","yüzde 90"]]}
 why_matters: "Hindistan'ın halka arz piyasasındaki geniş tabanlı büyüme, küresel sermaye piyasalarında teknoloji odaklı yoğunlaşmaya karşı farklı bir dinamik sunarak yatırımcılar için çeşitlilik oluşturuyor."
 cover: kapak.png
 coverAlt: "Hindistan'ın küresel payı %25"

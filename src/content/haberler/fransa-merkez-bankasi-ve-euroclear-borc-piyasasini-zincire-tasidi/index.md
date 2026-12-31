@@ -1,5 +1,5 @@
 ---
-title: "Fransa merkez bankası ve Euroclear borç piyasasını zincire taşıdı"
+title: "Fransa Merkez Bankası ve Euroclear Borç Piyasasını Zincire Taşıdı"
 description: "Pythagore adı verilen proje yaklaşık 300 milyar euro değerindeki piyasayı hedefliyor."
 date: 2026-12-15T11:10:35.000Z
 category: "kripto"

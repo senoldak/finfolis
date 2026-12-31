@@ -1,5 +1,5 @@
 ---
-title: "ABD ve CFTC, Kalshi'nin spor tahmin piyasaları için Kaliforniya'ya dava açtı"
+title: "ABD ve CFTC, Kalshi'nin Spor Tahmin Piyasaları İçin Kaliforniya'ya Dava Açtı"
 description: "ABD yönetimi ve Emtia Vadeli İşlemler Komisyonu (CFTC), Kaliforniya eyaletinin spor sözleşmelerini durdurma girişimine karşı hukuki süreç başlattı. 22 Aralık 2026 tarihinde duyurulan dava, federal düzenlemelerin eyalet yasalarından üstünlüğünü savunuyor."
 date: 2026-12-23T23:40:19.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "22 Aralık 2026"
   olay: "CFTC, Kaliforniya eyaletine karşı açılan davanın duyurusunu gerçekleştirdi."
-tablo: {"baslik":"Hukuki süreçteki gelişmeler","sutunlar":["Tarih","Taraf","Talep"],"satirlar":[["2 Aralık 2026","Kaliforniya","Sözleşmelerin durdurulması"],["21 Aralık 2026","ABD ve CFTC","Eyalet müdahalesinin engellenmesi"]]}
+tablo: {"baslik":"Hukuki Süreçteki Gelişmeler","sutunlar":["Tarih","Taraf","Talep"],"satirlar":[["2 Aralık 2026","Kaliforniya","Sözleşmelerin durdurulması"],["21 Aralık 2026","ABD ve CFTC","Eyalet müdahalesinin engellenmesi"]]}
 why_matters: "Federal ve eyalet düzeyindeki bu zıt hukuki süreçler, düzenlemeye tabi borsalardaki türev ürünlerin gelecekteki erişilebilirliğini ve federal yetki alanının sınırlarını belirleyebilir."
 key_points:
   - "CFTC, spor sözleşmelerinin \"swap\" (türev ürün) olduğunu ve düzenleme yetkisinin kendisinde olduğunu savunuyor."

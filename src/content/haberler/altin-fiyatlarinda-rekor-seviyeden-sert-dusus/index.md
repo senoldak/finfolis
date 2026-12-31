@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatlarında rekor seviyeden sert düşüş"
+title: "Altın Fiyatlarında Rekor Seviyeden Sert Düşüş"
 description: "Altın fiyatları Multi Commodity Exchange üzerinde rekor seviyesinden geriledi. Piyasalar 2026 yılındaki Diwali dönemi hareketliliğini izliyor."
 date: 2026-10-25T07:48:58.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "29 Ocak 2026"
   olay: "Altın fiyatlarının rekor seviyeye ulaştığı tarih."
-tablo: {"baslik":"Altın fiyatı verileri","sutunlar":["Dönem","Fiyat"],"satirlar":[["29 Ocak 2026 Rekor Seviye","180.779 rupi"],["Cuma Kapanışı","142.024 rupi"]]}
+tablo: {"baslik":"Altın Fiyatı Verileri","sutunlar":["Dönem","Fiyat"],"satirlar":[["29 Ocak 2026 Rekor Seviye","180.779 rupi"],["Cuma Kapanışı","142.024 rupi"]]}
 why_matters: "Altın fiyatlarındaki bu sert gerileme, küresel enflasyon endişeleri, jeopolitik gelişmeler ve yatırımcıların pozisyon değişikliklerinin kıymetli madenler üzerindeki etkisini gösteriyor."
 key_points:
   - "Altın fiyatları rekor seviyeden 38.600 rupiden fazla düştü."

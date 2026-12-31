@@ -1,5 +1,5 @@
 ---
-title: "Çin'de devlete ait rafinerilerin ham petrol işleme hacmi ocakta artacak"
+title: "Çin'de Devlete Ait Rafinerilerin Ham Petrol İşleme Hacmi Ocakta Artacak"
 description: "Çin'deki devlete ait rafinerilerin Ocak 2027 döneminde ham petrol işleme hacimlerini artırması bekleniyor. 49 devlete ait rafinerinin Aralık 2026 döneminde günlük ortalama 8,27 milyon varil ham petrol işlediği tahmin ediliyor."
 date: 2026-12-30T11:00:31.000Z
 category: "piyasalar"

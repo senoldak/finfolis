@@ -1,5 +1,5 @@
 ---
-title: "İngiltere ekonomisi bütçe öncesi belirsiz bir görünümle karşı karşıya"
+title: "İngiltere Ekonomisi Bütçe Öncesi Belirsiz Bir Görünümle Karşı Karşıya"
 description: "İngiltere Maliye Bakanı John Healey'nin çarşamba günü açıklayacağı ilk bütçe öncesinde ekonomi, Orta Doğu'daki çatışmaların ve artan yaşam maliyetlerinin gölgesinde şekilleniyor. Ulusal İstatistik Ofisi verilerine göre eylül ayında enflasyon yüzde 3,5 seviyesine ulaştı."
 date: 2026-10-27T18:00:05.000Z
 category: "ekonomi"

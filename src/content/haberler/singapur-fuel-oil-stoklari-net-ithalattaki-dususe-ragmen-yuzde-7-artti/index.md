@@ -1,5 +1,5 @@
 ---
-title: "Singapur'da fuel oil stokları net ithalattaki düşüşe rağmen yüzde 7 arttı"
+title: "Singapur'da Fuel Oil Stokları Net İthalattaki Düşüşe Rağmen Yüzde 7 Arttı"
 description: "Singapur'da residual fuel oil stokları, Aralık ayında Kasım ayına göre ortalama yüzde 7 artış gösterdi. Stoklar, net ithalattaki yüzde 33'lük düşüşe rağmen 21 milyon varil seviyesinin üzerine çıktı."
 date: 2026-12-13T22:00:32.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "21,68 milyon varil"
   - etiket: "Orta distilat artışı"
     deger: "yüzde 4"
-grafik: {"baslik":"Singapur fuel oil ticaretindeki değişim","simge":"sepet","birimEtiket":"milyon varil","birim":0.1,"satirlar":[{"etiket":"İthalat Düşüşü","metin":"1,54","deger":1.54},{"etiket":"İhracat Düşüşü","metin":"0,286","deger":0.286},{"etiket":"Net İthalat Düşüşü","metin":"1,26","deger":1.26}]}
+grafik: {"baslik":"Singapur Fuel Oil Ticaretindeki Değişim","simge":"sepet","birimEtiket":"milyon varil","birim":0.1,"satirlar":[{"etiket":"İthalat Düşüşü","metin":"1,54","deger":1.54},{"etiket":"İhracat Düşüşü","metin":"0,286","deger":0.286},{"etiket":"Net İthalat Düşüşü","metin":"1,26","deger":1.26}]}
 why_matters: "Singapur, küresel denizcilik yakıtı piyasasının merkezlerinden biri olduğu için buradaki stok ve tedarik değişimleri, uluslararası deniz taşımacılığı maliyetleri ve yakıt erişilebilirliği üzerinde doğrudan etkili olmaktadır."
 key_points:
   - "Residual fuel oil stokları yüzde 7 arttı"

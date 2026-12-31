@@ -1,5 +1,5 @@
 ---
-title: "Altın ve gümüş fiyatlarında sert düşüş"
+title: "Altın ve Gümüş Fiyatlarında Sert Düşüş"
 description: "Altın ve gümüş fiyatları, 2026 yılı genelinde yaşanan kayıpların ardından haftanın son günlerinde toparlanma eğilimi gösterdi. Gümüş, endüstriyel talep ve piyasa oynaklığı nedeniyle altından daha fazla değer kaybetti."
 date: 2026-11-29T09:16:14.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "4 Aralık 2026"
   olay: "ABD istihdam raporunun açıklanması"
-tablo: {"baslik":"Değerli metallerde yıl içi değişim","sutunlar":["Metal","Ocak zirvesi (Rupi)","27 Kasım fiyatı (Rupi)","Değişim"],"satirlar":[["Gümüş","420.048","151.503","yüzde 64"],["Altın","180.779","124.309","yüzde 31"]]}
+tablo: {"baslik":"Değerli Metallerde Yıl İçi Değişim","sutunlar":["Metal","Ocak zirvesi (Rupi)","27 Kasım fiyatı (Rupi)","Değişim"],"satirlar":[["Gümüş","420.048","151.503","yüzde 64"],["Altın","180.779","124.309","yüzde 31"]]}
 why_matters: "Değerli metallerdeki bu hareketlilik, küresel faiz beklentileri ve endüstriyel talep endişelerinin piyasalar üzerindeki etkisini yansıtıyor. Yatırımcılar, Fed'in para politikası kararlarını ve ekonomik verileri yakından izleyerek risk yönetimi yapmaya çalışıyor."
 cover: kapak.png
 coverAlt: "Gümüşteki düşüş %64"

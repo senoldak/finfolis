@@ -1,5 +1,5 @@
 ---
-title: "AEM ve yöneticileri ABD'de ticari sır şikâyetiyle karşı karşıya"
+title: "AEM ve Yöneticileri ABD'de Ticari Sır Şikâyetiyle Karşı Karşıya"
 description: "Yarı iletken test çözümleri sağlayıcısı AEM ve bağlı ortaklıkları, ABD'de ticari sırların kötüye kullanımı iddiasıyla şikâyet edildi. Şirket iddiaların temelsiz olduğunu belirterek kendini savunacağını duyurdu."
 date: 2026-11-30T01:35:00.000Z
 category: "ekonomi"

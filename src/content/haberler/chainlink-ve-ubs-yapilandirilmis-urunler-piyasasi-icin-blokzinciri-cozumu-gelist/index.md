@@ -1,5 +1,5 @@
 ---
-title: "Chainlink ve UBS yapılandırılmış ürünler piyasası için blokzinciri çözümü geliştirdi"
+title: "Chainlink ve UBS Yapılandırılmış Ürünler Piyasası İçin Blokzinciri Çözümü Geliştirdi"
 description: "UBS ve Chainlink, 2 trilyon dolarlık büyüklüğe sahip yapılandırılmış ürünler piyasasında ihraç ve hizmet süreçlerini otomatikleştirmek için iş birliği yaptı. Proje, bankanın mevcut altyapısını blokzinciri teknolojisiyle birleştirerek operasyonel süreçleri dijitalleştirmeyi hedefliyor."
 date: 2026-11-19T13:30:12.000Z
 category: "kripto"

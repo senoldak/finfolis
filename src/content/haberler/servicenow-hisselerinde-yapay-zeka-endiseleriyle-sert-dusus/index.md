@@ -1,5 +1,5 @@
 ---
-title: "ServiceNow hisselerinde yapay zeka endişeleriyle sert düşüş"
+title: "ServiceNow Hisselerinde Yapay Zeka Endişeleriyle Sert Düşüş"
 description: "Kurumsal yazılım şirketi ServiceNow'ın üçüncü çeyrek finansal sonuçlarının ardından hisseleri yüzde 24 değer kaybetti. Şirketin sonuçları, yapay zeka yatırımlarının iş modelleri üzerindeki etkisine dair piyasadaki endişeleri yeniden gündeme getirdi."
 date: 2026-10-29T14:58:03.000Z
 category: "piyasalar"

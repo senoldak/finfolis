@@ -1,5 +1,5 @@
 ---
-title: "Haftalık piyasa karnesi · 21–25 Aralık 2026"
+title: "Haftalık Piyasa Karnesi · 21–25 Aralık 2026"
 description: "Geçen hafta en çok Bitcoin yükseldi (+%7,6), en çok Altın geriledi (−%0,8)."
 date: 2026-12-25T21:42:00.658Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve ekonomi gelişmeleri · 13 Aralık, öğle"
+title: "Küresel Piyasalar ve Ekonomi Gelişmeleri · 13 Aralık, Öğle"
 description: "Piyasalarda şirket satın almaları, bakır fiyatları ve yeni düzenlemeler öne çıkıyor. Küresel gelişmeler yatırımcıların odak noktasında yer alıyor."
 date: 2026-12-13T11:06:19.000Z
 category: "ekonomi"

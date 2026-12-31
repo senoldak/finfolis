@@ -1,5 +1,5 @@
 ---
-title: "AstraZeneca, Rhythm Pharmaceuticals'ı 11,2 milyar dolara satın alıyor"
+title: "AstraZeneca, Rhythm Pharmaceuticals'ı 11,2 Milyar Dolara Satın Alıyor"
 description: "AstraZeneca, nadir obezite hastalıkları tedavileri geliştiren Rhythm Pharmaceuticals'ı 11,2 milyar dolar bedelle satın almak için anlaşmaya vardı. Şirket, bu adımla nadir hastalıklar portföyünü genişletmeyi hedefliyor."
 date: 2026-12-15T09:25:44.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1,1 milyar dolar"
   - etiket: "Anlaşma tarihi"
     deger: "15 Aralık 2026"
-tablo: {"baslik":"AstraZeneca'nın satın alma ödeme yapısı","sutunlar":["Ödeme Türü","Tutar (Milyar Dolar)"],"satirlar":[["Peşin ödeme","10,1"],["Ek ödeme (hedef bazlı)","1,1"],["Toplam","11,2"]]}
+tablo: {"baslik":"AstraZeneca'nın Satın Alma Ödeme Yapısı","sutunlar":["Ödeme Türü","Tutar (Milyar Dolar)"],"satirlar":[["Peşin ödeme","10,1"],["Ek ödeme (hedef bazlı)","1,1"],["Toplam","11,2"]]}
 why_matters: "AstraZeneca, nadir hastalıklar alanındaki uzmanlığını ve portföyünü genişleterek, özelleşmiş tedavi pazarlarındaki konumunu güçlendirmeyi hedefliyor."
 key_points:
   - "Satın alma bedeli 11,2 milyar dolar olarak belirlendi."

@@ -1,5 +1,5 @@
 ---
-title: "Nasdaq düzeltme bölgesine geriledi"
+title: "Nasdaq Düzeltme Bölgesine Geriledi"
 description: "Nasdaq bileşik endeksi Perşembe günü yüzde 5'ten fazla düşerek düzeltme bölgesine girdi. Tarihsel veriler, düzeltme dip seviyesinden sonraki üç ayda ortalama yüzde 9,41 artış yaşandığını gösteriyor."
 date: 2026-11-06T13:47:43.000Z
 category: "piyasalar"

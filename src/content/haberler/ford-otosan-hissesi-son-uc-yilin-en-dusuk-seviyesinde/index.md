@@ -1,5 +1,5 @@
 ---
-title: "Ford otosan hissesi son üç yılın en düşük seviyesinde"
+title: "Ford Otosan Hissesi Son Üç Yılın En Düşük Seviyesinde"
 description: "Ford Otosan hisseleri 19 Ekim 2026 tarihinde 66,80 TL seviyesinden kapanarak son üç yılın en düşük düzeyini gördü. Yıllık bazda yüzde 30,8 oranında gerileme kaydedildi."
 date: 2026-10-18T21:00:00.000Z
 category: "borsa"

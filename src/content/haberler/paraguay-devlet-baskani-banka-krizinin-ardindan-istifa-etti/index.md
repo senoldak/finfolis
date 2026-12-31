@@ -1,5 +1,5 @@
 ---
-title: "Paraguay devlet başkanı banka krizinin ardından istifa etti"
+title: "Paraguay Devlet Başkanı Banka Krizinin Ardından İstifa Etti"
 description: "Paraguay'da bankacılık sisteminin çökmesi ve milyonlarca kişinin tasarruflarının dondurulmasının ardından Devlet Başkanı Santiago Peña istifa etti. Merkez bankasının kararıyla 3 milyon müşterinin mevduatları donduruldu."
 date: 2026-11-06T06:16:22.000Z
 category: "ekonomi"

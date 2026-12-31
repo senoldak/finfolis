@@ -1,5 +1,5 @@
 ---
-title: "Tesla ve SpaceX şirketlerinin birleşme görüşmeleri sürüyor"
+title: "Tesla ve SpaceX Şirketlerinin Birleşme Görüşmeleri Sürüyor"
 description: "Elon Musk'ın yönetimindeki iki büyük şirket olan Tesla ve SpaceX'in birleşmesi gündeme geldi. 3,4 trilyon dolar değerindeki bu olası birleşme 2026 yılı sonuna kadar duyurulabilir."
 date: 2026-12-01T11:09:48.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "10 Ekim 2026"
   olay: "SpaceX'in üçüncü çeyrek finansal sonuçlarını açıklaması"
-tablo: {"baslik":"Üçüncü çeyrek finansal karşılaştırması","sutunlar":["Şirket","Gelir","Net Kâr"],"satirlar":[["SpaceX","14,6 milyar dolar","4,4 milyar dolar"],["Tesla","28,05 milyar dolar","787 milyon dolar"]]}
-grafik: {"baslik":"Şirketlerin finansal ve piyasa verileri","simge":"banka","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"SpaceX Üçüncü Çeyrek Geliri","metin":"14,6","deger":14.6},{"etiket":"Tesla Üçüncü Çeyrek Geliri","metin":"28,05","deger":28.05},{"etiket":"SpaceX 2027 FAVÖK Tahmini","metin":"110","deger":110},{"etiket":"Tesla 2027 FAVÖK Tahmini","metin":"18","deger":18}]}
+tablo: {"baslik":"Üçüncü Çeyrek Finansal Karşılaştırması","sutunlar":["Şirket","Gelir","Net Kâr"],"satirlar":[["SpaceX","14,6 milyar dolar","4,4 milyar dolar"],["Tesla","28,05 milyar dolar","787 milyon dolar"]]}
+grafik: {"baslik":"Şirketlerin Finansal ve Piyasa Verileri","simge":"banka","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"SpaceX Üçüncü Çeyrek Geliri","metin":"14,6","deger":14.6},{"etiket":"Tesla Üçüncü Çeyrek Geliri","metin":"28,05","deger":28.05},{"etiket":"SpaceX 2027 FAVÖK Tahmini","metin":"110","deger":110},{"etiket":"Tesla 2027 FAVÖK Tahmini","metin":"18","deger":18}]}
 why_matters: "Tesla ve SpaceX gibi iki dev şirketin olası birleşmesi, operasyonel verimlilik ve yapay zekâ yatırımları açısından sektörde dengeleri değiştirebilecek büyük bir kurumsal adım olarak değerlendiriliyor."
 key_points:
   - "Tesla ve SpaceX'in 3,4 trilyon dolar değerindeki birleşmesi 2026 yılı sonuna kadar duyurulabilir."

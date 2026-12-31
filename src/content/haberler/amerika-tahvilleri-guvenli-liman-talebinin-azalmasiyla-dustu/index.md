@@ -1,5 +1,5 @@
 ---
-title: "Amerika tahvilleri güvenli liman talebinin azalmasıyla düştü"
+title: "Amerika Tahvilleri Güvenli Liman Talebinin Azalmasıyla Düştü"
 description: "Risk iştahının toparlanması ve yükselen petrol fiyatlarının enflasyon kaygılarını yeniden tetiklemesiyle tahviller değer kaybetti. Düşüşler iki ila beş vadeli kıymetlerde getirileri 10 baz puan artırdı."
 date: 2026-12-17T21:30:24.000Z
 category: "piyasalar"

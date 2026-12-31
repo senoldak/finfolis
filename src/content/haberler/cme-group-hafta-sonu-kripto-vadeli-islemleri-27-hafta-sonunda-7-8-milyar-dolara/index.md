@@ -1,5 +1,5 @@
 ---
-title: "CME Group hafta sonu kripto vadeli işlemleri 27 hafta sonunda 7,8 milyar dolara ulaştı"
+title: "CME Group Hafta Sonu Kripto Vadeli İşlemleri 27 Hafta Sonunda 7,8 Milyar Dolara Ulaştı"
 description: "CME Group'un hafta sonu kripto vadeli işlemleri, 27 hafta sonunda 7,8 milyar dolarlık hacme ulaştı. Açıklanan bu toplam, 3 Aralık 2026 tarihi itibarıyla raporlandı."
 date: 2026-12-03T16:54:57.000Z
 category: "kripto"

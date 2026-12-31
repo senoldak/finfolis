@@ -1,5 +1,5 @@
 ---
-title: "Dealz'in sahibi Birleşik Krallık'ta mahkeme korumasına başvurdu"
+title: "Dealz'in Sahibi Birleşik Krallık'ta Mahkeme Korumasına Başvurdu"
 description: "İrlanda'da 70'ten fazla mağazası bulunan indirim marketi zinciri Dealz'in sahibi, Birleşik Krallık'ta kayyum atanması için bildirimde bulundu. Bu gelişme, İrlanda'daki yaklaşık 3.000 çalışanın işini riske atabilir."
 date: 2026-10-29T18:28:07.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "29 Ekim 2026"
   olay: "Şirketin kayyum atanması niyetini bildirmesi ve İrlanda'da henüz bir işten çıkarma bildirimi yapılmaması."
-grafik: {"baslik":"Risk altındaki çalışan sayısı","simge":"banka","birimEtiket":"kişi","birim":1000,"satirlar":[{"etiket":"İrlanda","metin":"3.000","deger":3000},{"etiket":"Birleşik Krallık","metin":"12.000","deger":12000}]}
+grafik: {"baslik":"Risk Altındaki Çalışan Sayısı","simge":"banka","birimEtiket":"kişi","birim":1000,"satirlar":[{"etiket":"İrlanda","metin":"3.000","deger":3000},{"etiket":"Birleşik Krallık","metin":"12.000","deger":12000}]}
 why_matters: "Perakende sektöründeki bu süreç, İrlanda ve Birleşik Krallık'taki binlerce çalışanın istihdamını ve perakende zincirinin gelecekteki yapısını etkileyebilir."
 key_points:
   - "İrlanda'da yaklaşık 3.000 çalışan risk altında."

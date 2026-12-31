@@ -1,5 +1,5 @@
 ---
-title: "BP maliyetlerini 6 milyar dolar azaltmayı hedefliyor"
+title: "BP Maliyetlerini 6 Milyar Dolar Azaltmayı Hedefliyor"
 description: "Enerji şirketi BP, 2030 yılına kadar maliyet tabanını yüzde 30 düşürerek 16 milyar dolara indirmeyi planlıyor. Şirket, bu tasarruf hamlesiyle hissedarlarına daha fazla nakit geri dönüşü sağlamayı amaçlıyor."
 date: 2026-12-15T12:51:14.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2030"
   olay: "Maliyet tabanının 16 milyar dolara indirilmesi ve hisse başına kazanç büyüme hedefi için belirlenen vade."
-tablo: {"baslik":"BP finansal hedefler ve değerler","sutunlar":["Kalem","Değer (Dolar)","Değer (Sterlin)"],"satirlar":[["Toplam Tasarruf Hedefi","6 milyar","4,7 milyar"],["Verimlilik Tasarrufu","3,5 milyar","2,7 milyar"],["2030 Maliyet Hedefi","16 milyar","12,5 milyar"],["Kuzey Denizi Satış Bedeli","3,6 milyar","2,7 milyar"]]}
+tablo: {"baslik":"BP Finansal Hedefler ve Değerler","sutunlar":["Kalem","Değer (Dolar)","Değer (Sterlin)"],"satirlar":[["Toplam Tasarruf Hedefi","6 milyar","4,7 milyar"],["Verimlilik Tasarrufu","3,5 milyar","2,7 milyar"],["2030 Maliyet Hedefi","16 milyar","12,5 milyar"],["Kuzey Denizi Satış Bedeli","3,6 milyar","2,7 milyar"]]}
 why_matters: "Büyük bir enerji üreticisinin maliyetlerini yüzde 30 oranında düşürme ve varlık satışı yoluyla strateji değiştirmesi, sektördeki kârlılık odaklı dönüşümü ve hissedar geri ödemelerine verilen önceliği yansıtmaktadır."
 key_points:
   - "Maliyet tabanının 2030'a kadar 22 milyar dolardan 16 milyar dolara indirilmesi hedefleniyor."

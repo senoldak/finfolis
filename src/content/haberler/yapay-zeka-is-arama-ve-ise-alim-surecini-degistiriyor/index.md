@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ iş arama ve işe alım sürecini değiştiriyor"
+title: "Yapay Zekâ İş Arama ve İşe Alım Sürecini Değiştiriyor"
 description: "İşsizlik oranı Ekim 2021'den bu yana en yüksek seviyesine tırmanırken yapay zekânın işe alım süreçlerinde yoğun kullanımı adaylar ile işverenleri çıkmaza sokuyor."
 date: 2026-12-04T14:00:56.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Altın ve gümüş fiyatlarında haftalık düşüş"
+title: "Altın ve Gümüş Fiyatlarında Haftalık Düşüş"
 description: "Altın ve gümüş fiyatları, ABD'de açıklanan enflasyon verileri ve güçlenen doların etkisiyle haftayı yüzde 4'ün üzerinde düşüşle kapattı. Değerli metallerdeki bu geri çekilme, Hindistan'da yaklaşan düğün sezonu öncesinde alıcılar için fiyatları daha erişilebilir kıldı."
 date: 2026-11-15T12:15:04.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Önümüzdeki hafta"
   olay: "Fed toplantı tutanaklarının açıklanması"
-tablo: {"baslik":"Değerli metallerin haftalık performansı","sutunlar":["Metal","Haftalık Değişim (Yüzde)"],"satirlar":[["Altın","yüzde 4,6"],["Gümüş","yüzde 5"]]}
-grafik: {"baslik":"Haftalık fiyat değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Altın","metin":"4,6","deger":4.6},{"etiket":"Gümüş","metin":"5","deger":5}]}
+tablo: {"baslik":"Değerli Metallerin Haftalık Performansı","sutunlar":["Metal","Haftalık Değişim (Yüzde)"],"satirlar":[["Altın","yüzde 4,6"],["Gümüş","yüzde 5"]]}
+grafik: {"baslik":"Haftalık Fiyat Değişimi","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Altın","metin":"4,6","deger":4.6},{"etiket":"Gümüş","metin":"5","deger":5}]}
 why_matters: "ABD Merkez Bankası'nın faiz politikasına ilişkin beklentiler, faiz getirisi olmayan altın ve gümüş gibi değerli metallerin fiyatları üzerinde doğrudan baskı oluşturuyor."
 key_points:
   - "Altın fiyatları haftalık bazda yaklaşık yüzde 4,6 geriledi."

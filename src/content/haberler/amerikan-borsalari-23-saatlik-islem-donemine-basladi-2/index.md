@@ -1,5 +1,5 @@
 ---
-title: "Amerikan borsaları 23 saatlik işlem dönemine başladı"
+title: "Amerikan Borsaları 23 Saatlik İşlem Dönemine Başladı"
 description: "Küresel piyasalarda uygulamayla hisse senetleri haftada 5 gün boyunca günde 23 saat işlem görmeye başladı. Genişletilen takvim Doğu Zaman Dilimi ile başlayıp 11 Aralık'a kadar sürecek şekilde ayarlandı."
 date: 2026-12-07T07:03:24.000Z
 category: "piyasalar"

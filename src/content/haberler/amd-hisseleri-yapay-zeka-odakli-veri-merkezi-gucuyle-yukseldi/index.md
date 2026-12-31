@@ -1,5 +1,5 @@
 ---
-title: "Amd hisseleri yapay zeka odaklı veri merkezi gücüyle yükseldi"
+title: "Amd Hisseleri Yapay Zeka Odaklı Veri Merkezi Gücüyle Yükseldi"
 description: "AMD hisseleri, yapay zeka altyapısına yönelik güçlü talebin büyüme görünümünü desteklemesiyle premarket işlemlerinde yüzde 7,3 arttı. Şirket, 2027 yılına kadar daha hızlı bir büyüme öngördü."
 date: 2026-11-04T09:53:37.000Z
 category: "ekonomi"

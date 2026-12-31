@@ -1,5 +1,5 @@
 ---
-title: "Broadcom ilk çeyrek için gelir tahmini açıkladı"
+title: "Broadcom İlk Çeyrek İçin Gelir Tahmini Açıkladı"
 description: "Şirket, yapay zekâ çiplerine yönelik talep beklentisiyle ilk çeyrek gelirini 38,7 milyar dolar olarak öngördü. Bu tahmin, piyasa beklentilerini aştı."
 date: 2026-12-09T21:20:31.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Anthropic'in Broadcom'un en büyük işlem gücü müşterisi olması bekleniyor."
-tablo: {"baslik":"Dördüncü çeyrek finansal sonuçları","sutunlar":["Kalem","Gerçekleşen","Beklenti"],"satirlar":[["Gelir (milyar dolar)","35,44","34,88"],["Hisse başına kazanç (dolar)","3,91","3,81"]]}
+tablo: {"baslik":"Dördüncü Çeyrek Finansal Sonuçları","sutunlar":["Kalem","Gerçekleşen","Beklenti"],"satirlar":[["Gelir (milyar dolar)","35,44","34,88"],["Hisse başına kazanç (dolar)","3,91","3,81"]]}
 why_matters: "Broadcom'un finansal sonuçları, yapay zekâ çiplerine olan talebin sürdürülebilirliği ve büyük bulut bilişim şirketlerinin teknoloji yatırımları hakkında veri sunuyor."
 key_points:
   - "İlk çeyrek gelir tahmini 38,7 milyar dolar olarak açıklandı."

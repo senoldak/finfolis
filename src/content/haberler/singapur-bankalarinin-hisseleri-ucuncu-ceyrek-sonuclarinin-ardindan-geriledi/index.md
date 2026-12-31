@@ -1,5 +1,5 @@
 ---
-title: "Singapur bankalarının hisseleri üçüncü çeyrek sonuçlarının ardından geriledi"
+title: "Singapur Bankalarının Hisseleri Üçüncü Çeyrek Sonuçlarının Ardından Geriledi"
 description: "Singapur'un büyük bankaları DBS, OCBC ve UOB hisseleri üçüncü çeyrek bilançolarının ardından düşüş yaşadı. Endeks hafta sonunda 5.179,17 puana geriledi."
 date: 2026-11-08T04:00:00.000Z
 category: "ekonomi"

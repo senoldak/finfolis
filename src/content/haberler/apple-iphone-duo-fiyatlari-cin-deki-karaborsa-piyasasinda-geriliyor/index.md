@@ -1,5 +1,5 @@
 ---
-title: "Apple iPhone Duo fiyatları Çin'deki karaborsa piyasasında geriliyor"
+title: "Apple iPhone Duo Fiyatları Çin'deki Karaborsa Piyasasında Geriliyor"
 description: "Çin'deki karaborsacılar, dayanıklılık ve yazılım sorunlarına yönelik eleştirilerin ardından Apple'ın yeni katlanabilir telefonu iPhone Duo fiyatlarında indirime gitti. 2.800 yuan tutarındaki düşüşle birlikte fiyatlar 24.300 yuana geriledi."
 date: 2026-10-27T03:48:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Karayipler'deki güvenlik riskleri LNG nakliye maliyetlerini artırabilir"
+title: "Karayipler'deki Güvenlik Riskleri LNG Nakliye Maliyetlerini Artırabilir"
 description: "ABD'nin Küba'ya yönelik askeri müdahalesi sonrası bölgedeki güvenlik endişeleri, sıvılaştırılmış doğal gaz nakliyesinde maliyet artışı riski doğuruyor. 2026 yılının ilk 11 ayında ABD'nin LNG ihracatı yıllık bazda yüzde 19 artarak 116 milyon tona ulaştı."
 date: 2026-12-30T22:00:49.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 25"
   - etiket: "Körfez Kıyısı ihracat payı"
     deger: "yüzde 95"
-tablo: {"baslik":"ABD'nin küresel LNG ihracatındaki payı","sutunlar":["Dönem","İhracat Payı"],"satirlar":[["2025","yüzde 25"],["2026 (ilk 11 ay)","yüzde 31"]]}
+tablo: {"baslik":"ABD'nin Küresel LNG İhracatındaki Payı","sutunlar":["Dönem","İhracat Payı"],"satirlar":[["2025","yüzde 25"],["2026 (ilk 11 ay)","yüzde 31"]]}
 cover: kapak.png
 coverAlt: "LNG ihracat artışı %19"
 coverSitede: false

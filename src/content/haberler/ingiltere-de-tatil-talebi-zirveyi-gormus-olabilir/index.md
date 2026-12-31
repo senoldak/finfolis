@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de tatil talebi zirveyi görmüş olabilir"
+title: "İngiltere'de Tatil Talebi Zirveyi Görmüş Olabilir"
 description: "Seyahat endüstrisi, artan yaşam maliyetleri nedeniyle İngiltere'de tatil talebinin zirveye ulaşmış olabileceğini bildirdi. Abta raporuna göre bu yıl tatile çıkanların oranı yüzde 88 oldu."
 date: 2026-10-13T09:30:20.000Z
 category: "ekonomi"

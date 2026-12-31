@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Orta Doğu'daki gerilimle dengelendi"
+title: "Petrol Fiyatları Orta Doğu'daki Gerilimle Dengelendi"
 description: "Orta Doğu'da devam eden çatışmaların arzı kesintiye uğratabileceği endişesiyle petrol fiyatları iki günlük düşüşün ardından dengelendi. Brent petrol 92 dolar civarında işlem görüyor."
 date: 2026-12-06T23:30:17.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Bu hafta"
   olay: "İsrail'de yeni hükümet için oylama yapılabilir."
-tablo: {"baslik":"Petrol piyasası verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Brent petrol","92 dolar"],["Batı Teksas (WTI)","83 dolar"],["Kasım ayı düşüşü","yüzde 20"],["İki günlük düşüş","yüzde 4"]]}
+tablo: {"baslik":"Petrol Piyasası Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Brent petrol","92 dolar"],["Batı Teksas (WTI)","83 dolar"],["Kasım ayı düşüşü","yüzde 20"],["İki günlük düşüş","yüzde 4"]]}
 why_matters: "Orta Doğu'daki çatışmaların petrol arzını kesintiye uğratma riski, küresel enerji piyasalarında fiyat dalgalanmalarına neden oluyor."
 key_points:
   - "Brent petrol 92 dolar, Batı Teksas türü petrol 83 dolar seviyesinde."
@@ -30,18 +30,18 @@ coverAlt: "Brent petrol 92 dolar"
 coverSitede: false
 ---
 
-### Piyasalarda son durum
+### Piyasalarda Son Durum
 
 Orta Doğu'daki çatışmaların tırmanması, petrol arzının kesintiye uğrayabileceği endişelerini artırıyor. Önceki iki seansta yaklaşık yüzde 4 değer kaybeden petrol fiyatları, 7 Aralık 2026'da dengelendi. Güncel piyasa verilerine göre Brent petrol 92 dolar, Batı Teksas türü (WTI) petrol ise 83 dolar seviyelerinde işlem görüyor.
 
-### Bölgesel gerilimler ve siyasi gelişmeler
+### Bölgesel Gerilimler ve Siyasi Gelişmeler
 
 Bölgedeki çatışmaların etkisiyle Birleşik Arap Emirlikleri'ndeki Khor Fakkan ve Fujairah gibi önemli petrol nakliye merkezleri yakınlarında tankerlere mermi isabet etti. Husi isyancıların Suudi Arabistan'a yönelik eylemleri de bölgedeki gerilimi canlı tutuyor. İsrail tarafında ise siyasi bir değişim yaşanabilir. Gadi Eisenkot, 6 Aralık 2026'da Cumhurbaşkanı Isaac Herzog'a yeni bir hükümet kurmak için yeterli koalisyon ortağı sağladığını bildirdi. Bu hafta yapılabilecek bir oylama, Başbakan Benjamin Netanyahu'nun uzun süreli yönetimini sona erdirebilir. Bu gelişme, İsrail'in İran ile olan çatışmaya yaklaşımını değiştirebilir.
 
-### ABD askeri olayı ve arz dinamikleri
+### ABD Askeri Olayı ve Arz Dinamikleri
 
 ABD Merkez Komutanlığı'na göre, 4 Aralık'ta İran yakınlarında düşen Amerikan F-16 savaş uçağının, başka bir Amerikan uçağı tarafından yanlışlıkla hedef alındığı açıklandı. Uçağın başlangıçta İran güçleri tarafından düşürüldüğünden şüphelenilmişti.
 
-### Piyasa beklentileri ve ihracat
+### Piyasa Beklentileri ve İhracat
 
 Bölgedeki çatışmalara rağmen, Basra Körfezi'nden yapılan ham petrol ihracatı son aylarda toparlanma gösterdi. Bazı piyasa gözlemcileri, gelecek yıl arz fazlası oluşacağını tahmin ediyor. Suudi Arabistan, ihracattaki toparlanmanın ardından pazar payını korumak amacıyla Ocak ayında Asyalı alıcılar için ham petrol fiyatlarını üçüncü ay üst üste düşürme kararı aldı. Brent petrolün Şubat vadeli kontratları, Kasım ayında yaklaşık yüzde 20 değer kaybederek Haziran ayından bu yana ilk aylık düşüşünü yaşamıştı. Ayrıca, CIA Direktörü John Ratcliffe'in açıklamasına göre, ABD'nin deniz ablukası nedeniyle İran'ın 47 yıldır ilk kez yıl sonuna kadar petrolden gelir elde edemeyeceği öngörülüyor.

@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği paslanmaz çelik ithalatına kesin vergi getirdi"
+title: "Avrupa Birliği Paslanmaz Çelik İthalatına Kesin Vergi Getirdi"
 description: "Avrupa Komisyonu; Endonezya, Çin ve Tayvan menşeli sıcak haddelenmiş paslanmaz çelik ürünlerine yönelik yüzde 19,0'a varan kesin antidamping vergisi uygulama kararı aldı."
 date: 2026-12-17T01:43:59.254Z
 category: "ekonomi"
@@ -15,7 +15,7 @@ rakamlar:
     deger: "yüzde 17,3"
   - etiket: "Karar tarihi"
     deger: "16 Aralık 2026"
-grafik: {"baslik":"Ülkelere göre uygulanan kesin antidamping vergi oranları","simge":"banka","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Çin Halk Cumhuriyeti","metin":"19,0","deger":19},{"etiket":"Endonezya","metin":"17,3","deger":17.3}]}
+grafik: {"baslik":"Ülkelere Göre Uygulanan Kesin Antidamping Vergi Oranları","simge":"banka","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Çin Halk Cumhuriyeti","metin":"19,0","deger":19},{"etiket":"Endonezya","metin":"17,3","deger":17.3}]}
 why_matters: "Avrupa Birliği'nin en büyük çelik tedarikçilerine yönelik bu kesin vergi kararı, bölgedeki paslanmaz çelik fiyatlarını ve tedarik zinciri maliyetlerini doğrudan etkileme potansiyeline sahiptir."
 key_points:
   - "Çin menşeli ürünlere yüzde 19,0 oranında kesin vergi uygulanacak"

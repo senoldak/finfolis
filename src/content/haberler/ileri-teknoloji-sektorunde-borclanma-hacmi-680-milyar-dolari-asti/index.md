@@ -1,5 +1,5 @@
 ---
-title: "İleri teknoloji sektöründe borçlanma hacmi 680 milyar doları aştı"
+title: "İleri Teknoloji Sektöründe Borçlanma Hacmi 680 Milyar Doları Aştı"
 description: "İleri teknoloji ve yapay zekâ altyapı yatırımları için yapılan borçlanmalar, 2026 yılı Ekim ayı itibarıyla 680 milyar dolar seviyesini geçti. Bu rakam, 2023 yılındaki seviyenin beş katına denk geliyor."
 date: 2026-11-13T21:07:07.000Z
 category: "borsa"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.h8k8NUws1jPGhhz6.fHTARPui/aJrTRC0itzd91vy/RAhZwadOpC0ZPXYMO8HptmL5wTMkNQ+/O9hjWiR0HbmYgICNDQXqY+0e4PJT/n69ZvAn2t4Oiud4BDpB7NbJuxZPod7sPGaJTt65i8tjNmi43OuONxi3mD8S/UVuwIVXXdp0JIR82sJ"
-tablo: {"baslik":"Büyük teknoloji şirketlerinin borçlanma miktarları","sutunlar":["Şirket","Borçlanma Miktarı (Milyar Dolar)"],"satirlar":[["Amazon","54+"],["Alphabet","31,5"],["Meta","30"]]}
+tablo: {"baslik":"Büyük Teknoloji Şirketlerinin Borçlanma Miktarları","sutunlar":["Şirket","Borçlanma Miktarı (Milyar Dolar)"],"satirlar":[["Amazon","54+"],["Alphabet","31,5"],["Meta","30"]]}
 why_matters: "Şirketlerin borçlanma maliyetlerinin artması ve borçlanma hacminin büyümesi, teknoloji sektöründeki altyapı yatırımlarının sürdürülebilirliği ve kredi piyasalarındaki rekabet açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Küresel · İleri teknoloji sektöründe borçlanma hacmi 680 milyar doları aştı"

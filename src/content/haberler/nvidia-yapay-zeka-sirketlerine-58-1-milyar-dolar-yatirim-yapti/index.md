@@ -1,5 +1,5 @@
 ---
-title: "Nvidia yapay zekâ şirketlerine 58,1 milyar dolar yatırım yaptı"
+title: "Nvidia Yapay Zekâ Şirketlerine 58,1 Milyar Dolar Yatırım Yaptı"
 description: "Nvidia, dokuz ayda diğer şirketlerin hisselerine 58,1 milyar dolar yatırım gerçekleştirdi. Bu tutar, şirketin geçen yıl harcadığı rakamın yaklaşık 12 katına denk geliyor."
 date: 2026-11-18T20:04:34.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "18 Kasım 2026"
   olay: "Piyasa değeri verileri ve çeyrek sonuçlarının yayımlanması"
-tablo: {"baslik":"Nvidia finansal verileri (milyar dolar)","sutunlar":["Kalem","2025 Dönemi","2026 Dönemi"],"satirlar":[["Diğer şirketlere yatırım","4,95","58,1"],["Hisse geri alımı","36,3","61,2"],["Üç aylık gelir","57","115,8"]]}
+tablo: {"baslik":"Nvidia Finansal Verileri (Milyar Dolar)","sutunlar":["Kalem","2025 Dönemi","2026 Dönemi"],"satirlar":[["Diğer şirketlere yatırım","4,95","58,1"],["Hisse geri alımı","36,3","61,2"],["Üç aylık gelir","57","115,8"]]}
 why_matters: "Nvidia'nın diğer şirketlere yaptığı yüksek tutarlı yatırımlar, yapay zekâ harcamalarının geleceği ve olası piyasa yavaşlamalarının şirkete etkileri açısından izleniyor."
 key_points:
   - "Nvidia, 9 ayda diğer şirketlerin hisselerine 58,1 milyar dolar harcadı."

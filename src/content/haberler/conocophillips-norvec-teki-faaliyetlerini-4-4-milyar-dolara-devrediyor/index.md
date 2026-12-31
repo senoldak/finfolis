@@ -1,5 +1,5 @@
 ---
-title: "ConocoPhillips Norveç'teki faaliyetlerini 4,4 milyar dolara devrediyor"
+title: "ConocoPhillips Norveç'teki Faaliyetlerini 4,4 Milyar Dolara Devrediyor"
 description: "ABD merkezli enerji şirketi ConocoPhillips, Norveç'teki iş birimini ve Birleşik Krallık'taki bir terminal hissesini Vår Energi'ye satmak için anlaşmaya vardı. 4,425 milyar dolar değerindeki işlem, Norveç kıta sahanlığındaki konsolidasyon sürecinin bir parçası olarak gerçekleşiyor."
 date: 2026-11-23T11:00:00.000Z
 category: "piyasalar"

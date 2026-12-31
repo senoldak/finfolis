@@ -1,5 +1,5 @@
 ---
-title: "Japonya'nın rekor bütçesi ve küresel piyasalarda tatil · 25 Aralık, açılış"
+title: "Japonya'nın Rekor Bütçesi ve Küresel Piyasalarda Tatil · 25 Aralık, Açılış"
 description: "Japonya hükümeti 2027 mali yılı için rekor düzeyde bütçe teklifini onayladı. ABD borsaları ise Noel tatili nedeniyle işleme ara verdi."
 date: 2026-12-25T06:27:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "28 Aralık 2026"
   olay: "ABD borsalarında normal işlemlerin başlaması"
-tablo: {"baslik":"Japonya'nın savunma harcamaları karşılaştırması","sutunlar":["Dönem","Tutar (Trilyon Yen)"],"satirlar":[["Geçen yıl","9"],["2027 bütçesi","13,4"]]}
+tablo: {"baslik":"Japonya'nın Savunma Harcamaları Karşılaştırması","sutunlar":["Dönem","Tutar (Trilyon Yen)"],"satirlar":[["Geçen yıl","9"],["2027 bütçesi","13,4"]]}
 why_matters: "Japonya'nın savunma bütçesindeki artış ve küresel piyasalardaki tatil kaynaklı işlem duraklamaları, yıl sonu ekonomik gündemini oluşturuyor."
 key_points:
   - "Japonya 151,7 trilyon yenlik bütçeyi onayladı."

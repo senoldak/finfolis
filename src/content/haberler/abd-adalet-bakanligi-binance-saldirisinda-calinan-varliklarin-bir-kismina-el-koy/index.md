@@ -1,5 +1,5 @@
 ---
-title: "ABD Adalet Bakanlığı Binance saldırısında çalınan varlıkların bir kısmına el koyma yetkisi aldı"
+title: "ABD Adalet Bakanlığı Binance Saldırısında Çalınan Varlıkların Bir Kısmına el Koyma Yetkisi Aldı"
 description: "ABD Adalet Bakanlığı, Ekim ayında gerçekleşen Binance siber saldırısıyla bağlantılı 1,2 milyar doların üzerinde dijital varlığa el koymak için mahkeme onayı aldı. FBI, saldırının arkasında Kuzey Koreli askeri bilgisayar korsanlarının olduğunu belirtiyor."
 date: 2026-11-18T08:10:00.000Z
 category: "kripto"

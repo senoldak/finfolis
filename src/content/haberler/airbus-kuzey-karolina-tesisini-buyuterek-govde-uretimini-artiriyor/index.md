@@ -1,5 +1,5 @@
 ---
-title: "Airbus, Kuzey Karolina'daki tesisini büyüterek gövde üretimini artırıyor"
+title: "Airbus, Kuzey Karolina'daki Tesisini Büyüterek Gövde Üretimini Artırıyor"
 description: "Airbus, A350 geniş gövdeli uçakların gövde parçalarını ürettiği Kuzey Karolina tesisini genişletme kararı aldı. 15 Aralık 2026 tarihinde duyurulan bu yatırımla birlikte tesise 300 kişilik yeni istihdam sağlanacak."
 date: 2026-12-15T16:13:49.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "15 Aralık 2026"
   olay: "Genişleme projesinin temel atma süreci duyuruldu"
-tablo: {"baslik":"Tesis genişleme verileri","sutunlar":["Kategori","Değer"],"satirlar":[["Yeni İstihdam","300"],["Mevcut Çalışan","1.000"],["Genişleme Alanı","365.000 fit kare"]]}
+tablo: {"baslik":"Tesis Genişleme Verileri","sutunlar":["Kategori","Değer"],"satirlar":[["Yeni İstihdam","300"],["Mevcut Çalışan","1.000"],["Genişleme Alanı","365.000 fit kare"]]}
 why_matters: "Havacılık sektöründeki tedarik zinciri ve iş gücü kısıtlamalarına karşı üretimi artırma çabası, küresel uçak talebini karşılama açısından önem taşıyor."
 key_points:
   - "300 yeni tam zamanlı iş imkânı"
@@ -30,15 +30,15 @@ coverAlt: "Yeni istihdam 300"
 coverSitede: false
 ---
 
-### Üretim kapasitesinde artış
+### Üretim Kapasitesinde Artış
 
 Airbus, 15 Aralık 2026 tarihinde yaptığı açıklamada, Kuzey Karolina'nın Kinston şehrindeki üretim tesisini genişletmek için çalışmalara başladığını duyurdu. Bu yatırım, şirketin geniş gövdeli A350 modelinin gövde bölümlerine yönelik üretimi artırma stratejisinin bir parçası. Proje kapsamında 365.000 fit karelik yeni bir alan inşa edilecek. Bu büyüme, tesisin mevcut fiziksel alanının yüzde 50'sinden fazlasını oluşturuyor.
 
-### Lojistik ve operasyonel süreç
+### Lojistik ve Operasyonel Süreç
 
 Kinston'daki tesiste üretilen gövde parçaları, uçakların nihai montaj süreçleri için Fransa'nın Toulouse şehrine gönderiliyor. Airbus, bu tesisin üretim kapasitesini artırarak, küresel çapta devam eden uçak talebini karşılamayı hedefliyor. Airbus Kuzey Amerika Üst Yöneticisi Robin Hayes, uçaklara yönelik talebin güçlü olduğunu söyledi.
 
-### İş gücü ve sektörel zorluklar
+### İş Gücü ve Sektörel Zorluklar
 
 Havacılık sektörü, pandemi döneminden bu yana tedarik zincirindeki aksaklıklar ve nitelikli iş gücü eksikliği gibi zorluklarla mücadele ediyor. Emeklilikler ve pandemi dönemindeki iş gücü azaltımları, Airbus dahil olmak üzere birçok havacılık şirketinin üretim hızını artırmasını zorlaştırıyor. Airbus, bu sorunu yerel iş birlikleriyle aşmayı amaçlıyor. Şirket, Kinston'daki Lenoir Community College ve bölgedeki liselerle ortaklık kurarak öğrencileri havacılık kariyerine yönlendirmeyi ve ihtiyaç duyulan iş gücünü yetiştirmeyi amaçlıyor.
 

@@ -1,5 +1,5 @@
 ---
-title: "İspanya IBEX 35 son 6 ayın en sert günlük yükselişini yaşadı"
+title: "İspanya IBEX 35 Son 6 Ayın En Sert Günlük Yükselişini Yaşadı"
 description: "İspanya IBEX 35, 4 Kasım 2026 günü bir önceki kapanışa göre yüzde 3 yükselerek 19.370,90 puan seviyesinden kapandı."
 date: 2026-11-03T21:00:00.000Z
 category: "borsa"

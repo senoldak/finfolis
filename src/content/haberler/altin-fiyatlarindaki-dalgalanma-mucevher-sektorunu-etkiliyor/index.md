@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatlarındaki dalgalanma mücevher sektörünü etkiliyor"
+title: "Altın Fiyatlarındaki Dalgalanma Mücevher Sektörünü Etkiliyor"
 description: "Kasım ayında altın fiyatlarında yaşanan sert hareketlilik, mücevher perakendecilerinin satış hacimlerini ve kâr marjlarını gündeme getirdi. Piyasa uzmanları, sektördeki bazı şirketlerin bu belirsiz ortamda daha avantajlı konumda olabileceğini değerlendiriyor."
 date: 2026-11-29T09:00:26.000Z
 category: "piyasalar"

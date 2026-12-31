@@ -1,5 +1,5 @@
 ---
-title: "Singapur'da petrol dışı ihracat artışı kasım ayında yavaşladı"
+title: "Singapur'da Petrol Dışı İhracat Artışı Kasım Ayında Yavaşladı"
 description: "Singapur'un petrol dışı yerli ihracatı kasım ayında yıllık bazda yüzde 28,3 arttı. Bu oran, ekonomistlerin beklentilerinin ve ekim ayındaki rekor seviyenin altında kaldı."
 date: 2026-12-17T03:34:14.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 51,1"
   - etiket: "2026 büyüme tahmini"
     deger: "yüzde 6"
-tablo: {"baslik":"İhracat değişim oranları","sutunlar":["Ülke/Ürün","Değişim (yüzde)"],"satirlar":[["Güney Kore","193,9"],["Tayvan","93,9"],["İlaç","-80,5"],["ABD","-34,3"]]}
-grafik: {"baslik":"Kasım ayı ihracat değişim oranları","simge":"sepet","birimEtiket":"yüzde","birim":10,"satirlar":[{"etiket":"Güney Kore","metin":"193,9","deger":193.9},{"etiket":"Tayvan","metin":"93,9","deger":93.9},{"etiket":"İhracat artışı","metin":"28,3","deger":28.3},{"etiket":"ABD","metin":"34,3","deger":34.3}]}
+tablo: {"baslik":"İhracat Değişim Oranları","sutunlar":["Ülke/Ürün","Değişim (yüzde)"],"satirlar":[["Güney Kore","193,9"],["Tayvan","93,9"],["İlaç","-80,5"],["ABD","-34,3"]]}
+grafik: {"baslik":"Kasım Ayı İhracat Değişim Oranları","simge":"sepet","birimEtiket":"yüzde","birim":10,"satirlar":[{"etiket":"Güney Kore","metin":"193,9","deger":193.9},{"etiket":"Tayvan","metin":"93,9","deger":93.9},{"etiket":"İhracat artışı","metin":"28,3","deger":28.3},{"etiket":"ABD","metin":"34,3","deger":34.3}]}
 why_matters: "Singapur'un ihracat verileri, küresel teknoloji talebinin ve yapay zekâ yatırımlarının seyrine dair bir gösterge olarak izleniyor."
 key_points:
   - "İhracat artışı kasım ayında yüzde 28,3 seviyesinde gerçekleşti."

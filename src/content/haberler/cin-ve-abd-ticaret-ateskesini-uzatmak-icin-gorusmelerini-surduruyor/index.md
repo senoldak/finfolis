@@ -1,5 +1,5 @@
 ---
-title: "Çin ve ABD ticaret ateşkesini uzatmak için görüşmelerini sürdürüyor"
+title: "Çin ve ABD Ticaret Ateşkesini Uzatmak İçin Görüşmelerini Sürdürüyor"
 description: "Çin Ticaret Bakanlığı, ABD ile mevcut ticaret ateşkesinin süresini uzatmak için iletişim halinde olduklarını doğruladı. Mevcut anlaşma 10 Ocak 2027 tarihinde sona eriyor."
 date: 2026-12-18T12:43:11.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.9KBMTZa8hrrpEz59.1wacL51vqtQhZmPuX+uz6QVvD5FzKudh2nvhZQ5diOwfYJnWCkLZ6RJxTJZEGTg0A9MM+cAODN3SSlGx1+ugvc55EK0wxsJZAkQdp7VTqMbF6O5lIZyfeynUmr/HWKQZ1jcP6Pg1r7+NEKMWRsEvqm/VpfwPZ04R9kmstVFl6BBIkGnZiHDJvhn7RLr7IJ0NALyiM4cUbT097cYcxQQ9KVY47xTkywcxnA=="
-tablo: {"baslik":"2025 yılındaki zirve gümrük vergisi oranları","sutunlar":["Yön","Oran"],"satirlar":[["Çin'den ABD'ye","yüzde 145"],["ABD'den Çin'e","yüzde 125"]]}
+tablo: {"baslik":"2025 Yılındaki Zirve Gümrük Vergisi Oranları","sutunlar":["Yön","Oran"],"satirlar":[["Çin'den ABD'ye","yüzde 145"],["ABD'den Çin'e","yüzde 125"]]}
 why_matters: "İki ülke arasındaki ticaret ateşkesinin devamı, küresel ticaretin en büyük iki ekonomisi arasındaki gümrük vergisi oranlarının yeniden yükselmesini engellemesi açısından kritik görülüyor. Bu durum, ticaretin seyrini ve maliyetleri doğrudan etkiliyor olması nedeniyle piyasalar tarafından yakından izleniyor."
 cover: kapak.png
 coverAlt: "ABD · Çin ve ABD ticaret ateşkesini uzatmak için görüşmelerini sürdürüyor"

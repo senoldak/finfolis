@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı milletvekilleri Çinli otomobil üreticilerini ABD pazarından men etmek için oy vermeye hazırlanıyor"
+title: "Amerikalı Milletvekilleri Çinli Otomobil Üreticilerini ABD Pazarından Men Etmek İçin Oy Vermeye Hazırlanıyor"
 description: "İki partili bir tasarı, Çinli araçların ve otomotiv teknolojisinin Amerikan pazarına girmesini engellemeyi amaçlıyor. Oylamanın gelecek hafta Temsilciler Meclisi'nde yapılması planlanıyor."
 date: 2026-12-03T02:09:52.000Z
 category: "piyasalar"

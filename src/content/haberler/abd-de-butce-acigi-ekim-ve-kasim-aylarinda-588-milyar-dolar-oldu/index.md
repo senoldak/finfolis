@@ -1,5 +1,5 @@
 ---
-title: "ABD'de bütçe açığı ekim ve kasım aylarında 588 milyar dolar oldu"
+title: "ABD'de Bütçe Açığı Ekim ve Kasım Aylarında 588 Milyar Dolar Oldu"
 description: "Kongre Bütçe Ofisi verilerine göre, 2027 mali yılının üçüncü ayında hükümet gelirleri düşerken harcamalar artış gösterdi. Ülkenin net faiz ödemeleri ise aynı dönemde 216 milyar dolara ulaştı."
 date: 2026-12-09T11:54:12.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "41 trilyon dolar"
   - etiket: "Tarife Gelirleri"
     deger: "39 milyar dolar"
-tablo: {"baslik":"Ekim-Kasım dönemi Bütçe verileri (milyar dolar)","sutunlar":["Dönem","Gelir","Harcama"],"satirlar":[["2026","740","1.200"],["2027","726","1.300"]]}
+tablo: {"baslik":"Ekim-Kasım Dönemi Bütçe Verileri (Milyar Dolar)","sutunlar":["Dönem","Gelir","Harcama"],"satirlar":[["2026","740","1.200"],["2027","726","1.300"]]}
 why_matters: "ABD'nin ulusal borç faiz ödemelerinin artması ve bütçe açığının büyümesi, ülkenin mali durumu üzerinde baskı oluşturuyor."
 key_points:
   - "Ekim ve kasım aylarında bütçe açığı 588 milyar dolar oldu"

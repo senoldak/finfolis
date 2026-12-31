@@ -1,5 +1,5 @@
 ---
-title: "Başbakan Burnham 10 yıllık ekonomi ve yönetim planını açıkladı"
+title: "Başbakan Burnham 10 Yıllık Ekonomi ve Yönetim Planını Açıkladı"
 description: "Başbakan Andy Burnham, İngiltere için hazırladığı 10 yıllık vizyon belgesini kamuoyuyla paylaştı. Planda yapay zekâ yatırımları ve Avrupa Birliği ile ilişkilerin yeniden değerlendirilmesi öne çıkıyor."
 date: 2026-12-17T12:05:21.000Z
 category: "piyasalar"

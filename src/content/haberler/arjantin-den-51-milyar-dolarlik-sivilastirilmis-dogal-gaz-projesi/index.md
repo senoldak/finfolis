@@ -1,5 +1,5 @@
 ---
-title: "Arjantin'den 51 milyar dolarlık sıvılaştırılmış doğal gaz projesi"
+title: "Arjantin'den 51 Milyar Dolarlık Sıvılaştırılmış Doğal Gaz Projesi"
 description: "Arjantin'in enerji şirketi YPF, İtalyan Eni ve Birleşik Arap Emirlikleri'nden XRG ile 51 milyar dolarlık bir sıvılaştırılmış doğal gaz (LNG) projesi için harekete geçti. 2031 yılına kadar yıllık 12 milyon ton ihracat kapasitesine ulaşması hedeflenen proje, Vaca Muerta bölgesindeki rezervleri kullanacak."
 date: 2026-12-02T01:00:00.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2031"
   olay: "Projenin tamamlanması ve ilk ihracat treninin faaliyete geçmesi."
-tablo: {"baslik":"Arjantin LNG projesi kapasite hedefleri","sutunlar":["Kapasite Türü","Miktar (Milyon Ton)"],"satirlar":[["Başlangıç kapasitesi","12"],["Maksimum kapasite seçeneği","18"]]}
-grafik: {"baslik":"LNG kapasite hedefleri","simge":"sepet","birimEtiket":"milyon ton","birim":1,"satirlar":[{"etiket":"Başlangıç Kapasitesi","metin":"12","deger":12},{"etiket":"Opsiyonel Kapasite","metin":"18","deger":18}]}
+tablo: {"baslik":"Arjantin LNG Projesi Kapasite Hedefleri","sutunlar":["Kapasite Türü","Miktar (Milyon Ton)"],"satirlar":[["Başlangıç kapasitesi","12"],["Maksimum kapasite seçeneği","18"]]}
+grafik: {"baslik":"LNG Kapasite Hedefleri","simge":"sepet","birimEtiket":"milyon ton","birim":1,"satirlar":[{"etiket":"Başlangıç Kapasitesi","metin":"12","deger":12},{"etiket":"Opsiyonel Kapasite","metin":"18","deger":18}]}
 why_matters: "Bu proje, küresel enerji tedarik zincirinde Orta Doğu'ya olan bağımlılığı azaltma arayışındaki ülkeler için yeni bir kaynak oluşturma potansiyeli taşıyor. Ayrıca, Arjantin'in Vaca Muerta rezervlerini küresel pazara entegre ederek ülke ekonomisi için önemli bir gelir kalemi yaratması hedefleniyor."
 key_points:
   - "Projenin toplam maliyeti 51 milyar dolar olarak açıklandı."

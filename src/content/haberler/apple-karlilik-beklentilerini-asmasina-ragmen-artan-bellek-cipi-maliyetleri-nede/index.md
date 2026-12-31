@@ -1,5 +1,5 @@
 ---
-title: "Apple kârlılık beklentilerini aşmasına rağmen artan bellek çipi maliyetleri nedeniyle marj düşüşü öngördü"
+title: "Apple Kârlılık Beklentilerini Aşmasına Rağmen Artan Bellek Çipi Maliyetleri Nedeniyle Marj Düşüşü Öngördü"
 description: "Apple, mali yılının dördüncü çeyreğinde beklentilerin üzerinde gelir ve kâr açıkladı ancak artan çip maliyetleri ve yavaşlayan servis büyümesi hisse fiyatlarını ve kârlılık marjlarını baskıladı."
 date: 2026-11-03T07:16:56.000Z
 category: "ekonomi"

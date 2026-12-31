@@ -1,5 +1,5 @@
 ---
-title: "Amazon hisseleri dördüncü çeyrek satış beklentileri ve yüksek nakit yakımı nedeniyle düştü"
+title: "Amazon Hisseleri Dördüncü Çeyrek Satış Beklentileri ve Yüksek Nakit Yakımı Nedeniyle Düştü"
 description: "Amazon, üçüncü çeyrekte büyük bir nakit yakımı açıkladı ve dördüncü çeyrek gelir tahminlerinin beklentilerin altında kalmasıyla hisselerinde düşüş yaşadı."
 date: 2026-10-29T20:08:53.000Z
 category: "ekonomi"

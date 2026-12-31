@@ -1,5 +1,5 @@
 ---
-title: "Shanghai Futures Exchange gümrüksüz depo teslimatlarını durdurdu"
+title: "Shanghai Futures Exchange Gümrüksüz Depo Teslimatlarını Durdurdu"
 description: "Shanghai Futures Exchange, bakır ve alüminyum vadeli işlemlerinde gümrüksüz depolar üzerinden yapılan teslimat uzlaşmasını askıya aldı. Kararın, bu işleme olan ilginin azalmasından kaynaklandığı belirtildi."
 date: 2026-10-29T20:38:51.000Z
 category: "piyasalar"

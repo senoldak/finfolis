@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri ve Çin’in yapay zeka blokları üçüncü ülkeleri etkiliyor"
+title: "Amerika Birleşik Devletleri ve Çin’in Yapay Zeka Blokları Üçüncü Ülkeleri Etkiliyor"
 description: "Amerika Birleşik Devletleri ile Çin'in küresel yapay zeka alanında rakip bloklar oluşturması, aradaki ülkelerin her iki taraftan da yararlanma çabalarını artırıyor. Kazakistan'ın Çin'deki doğrudan yatırımları 2025 yılında rekor seviyede 2,8 milyar dolara ulaştı."
 date: 2026-10-25T15:33:53.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "10 milyar dolar"
   - etiket: "Düşük ve orta gelirli ülke sayısı"
     deger: "77"
-grafik: {"baslik":"Yapay zeka yatırımları ve göstergeler","simge":"lira","birimEtiket":"milyar dolar","birim":0.5,"satirlar":[{"etiket":"Kazakistan Çin yatırımları","metin":"2,8","deger":2.8},{"etiket":"Kazakistan Nvidia anlaşması","metin":"10","deger":10}]}
+grafik: {"baslik":"Yapay Zeka Yatırımları ve Göstergeler","simge":"lira","birimEtiket":"milyar dolar","birim":0.5,"satirlar":[{"etiket":"Kazakistan Çin yatırımları","metin":"2,8","deger":2.8},{"etiket":"Kazakistan Nvidia anlaşması","metin":"10","deger":10}]}
 why_matters: "Amerika Birleşik Devletleri ve Çin arasındaki yapay zeka rekabeti, aradaki ülkelerin teknoloji standartlarını ve ekonomik ortaklıklarını doğrudan şekillendiriyor."
 key_points:
   - "Kazakistan'daki Çin doğrudan yatırımları 2025 yılında 2,8 milyar dolara ulaştı."

@@ -1,5 +1,5 @@
 ---
-title: "Wall Street borsalarında 23 saatlik işlem dönemi başlıyor"
+title: "Wall Street Borsalarında 23 Saatlik İşlem Dönemi Başlıyor"
 description: "ABD'deki beş borsa, uluslararası yatırımcı talebini karşılamak amacıyla haftanın beş günü, günde 23 saat işlem yapmaya başlayacak. Yeni uygulama bu pazar günü devreye giriyor."
 date: 2026-12-04T13:26:00.000Z
 category: "ekonomi"

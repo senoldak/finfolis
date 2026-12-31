@@ -1,5 +1,5 @@
 ---
-title: "Hint tahvilleri ABD tahvil satışı ve borç endişeleriyle geriledi"
+title: "Hint Tahvilleri ABD Tahvil Satışı ve Borç Endişeleriyle Geriledi"
 description: "Gösterge tahvil faizi 4 Aralık 2026 tarihinden bu yana en yüksek seviyesine çıktı. Rupi dolar karşısında değer kaybetti."
 date: 2026-12-29T13:45:47.000Z
 category: "piyasalar"

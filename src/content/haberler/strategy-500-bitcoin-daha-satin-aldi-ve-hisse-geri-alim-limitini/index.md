@@ -1,5 +1,5 @@
 ---
-title: "Strategy 500 Bitcoin daha satın aldı ve hisse geri alım limitini yükseltti"
+title: "Strategy 500 Bitcoin Daha Satın Aldı ve Hisse Geri Alım Limitini Yükseltti"
 description: "Şirket, 7-13 Aralık 2026 tarihleri arasında 23,8 milyon dolar değerinde Bitcoin alımı gerçekleştirdi. Yönetim kurulu, imtiyazlı hisse geri alım programının üst sınırını 5 milyar dolara çıkardı."
 date: 2026-12-14T13:31:21.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Piyasa tahminlerine göre bazı vadeli işlemlerin kapanış tarihi."
-tablo: {"baslik":"Finansal işlemler özeti","sutunlar":["İşlem Türü","Tutar (Milyon Dolar)"],"satirlar":[["Bitcoin Alımı","23,8"],["Hisse Geri Alımı","307,2"],["Hisse Satışı","364,9"]]}
+tablo: {"baslik":"Finansal İşlemler Özeti","sutunlar":["İşlem Türü","Tutar (Milyon Dolar)"],"satirlar":[["Bitcoin Alımı","23,8"],["Hisse Geri Alımı","307,2"],["Hisse Satışı","364,9"]]}
 why_matters: "Şirketin Bitcoin biriktirme stratejisi ve hisse geri alım programları, kurumsal düzeyde dijital varlık yönetimi ve sermaye tahsis politikalarının nasıl uygulandığına dair önemli bir örnek teşkil ediyor."
 key_points:
   - "Şirketin toplam Bitcoin varlığı 853.500 adede ulaştı."

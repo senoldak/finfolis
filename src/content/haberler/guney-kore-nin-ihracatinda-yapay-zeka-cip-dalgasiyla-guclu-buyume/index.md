@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore'nin ihracatında yapay zeka çip dalgasıyla güçlü büyüme"
+title: "Güney Kore'nin İhracatında Yapay Zeka Çip Dalgasıyla Güçlü Büyüme"
 description: "Güney Kore'nin ihracatı, yapay zeka odaklı çip patlamasının etkisiyle ekim ayında güçlü bir artış kaydetti. Çalışma günü etkilerinden arındırılmış ihracat yüzde 76,1 oranında yükselerek 115,3 milyar dolara ulaştı."
 date: 2026-11-01T01:40:00.000Z
 category: "ekonomi"

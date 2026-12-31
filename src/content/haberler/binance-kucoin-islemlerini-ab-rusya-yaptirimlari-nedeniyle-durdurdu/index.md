@@ -1,5 +1,5 @@
 ---
-title: "Binance KuCoin işlemlerini AB Rusya yaptırımları nedeniyle durdurdu"
+title: "Binance KuCoin İşlemlerini AB Rusya Yaptırımları Nedeniyle Durdurdu"
 description: "Kripto para borsası, Avrupa Birliği'nin son yaptırım paketinin ardından KuCoin Global ve diğer hedef alınan platformlarla işlemleri durduracağını açıkladı. Karar 18 Aralık 2026 tarihinde duyuruldu."
 date: 2026-12-18T22:05:48.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Veri bilimcinin modeli Demokratların 5 koltuğu kazanacağını öngörüyor"
+title: "Veri Bilimcinin Modeli Demokratların 5 Koltuğu Kazanacağını Öngörüyor"
 description: "Kuzey Batı Üniversitesinden veri bilimci Thomas Miller'ın modeli, Cumhuriyetçi Senato şansının hafifçe arttığını ancak Demokratların 5 koltuğu alacağını öngördüğünü gösteriyor. Miller'ın modeli, 35 yarışın her birinde zafer veya yenilgi olasılıklarını yansıtmak üzere bahis sitelerindeki fiyatları kalibre ediyor."
 date: 2026-10-27T18:16:03.000Z
 category: "ekonomi"

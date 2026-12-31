@@ -1,5 +1,5 @@
 ---
-title: "Eylül ayında tüketici fiyatları ve gelirler açıklandı"
+title: "Eylül Ayında Tüketici Fiyatları ve Gelirler Açıklandı"
 description: "Eylül ayında tüketici fiyatları yıllık bazda yüzde 3,6 artarken enflasyona göre düzeltilmiş gelirler yüzde 0,3 azaldı."
 date: 2026-10-29T16:13:16.000Z
 category: "ekonomi"

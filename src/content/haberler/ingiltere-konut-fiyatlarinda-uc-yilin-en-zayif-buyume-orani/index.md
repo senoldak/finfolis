@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de konut fiyatlarında üç yılın en zayıf büyüme oranı"
+title: "İngiltere'de Konut Fiyatlarında Üç Yılın En Zayıf Büyüme Oranı"
 description: "İngiltere'de konut fiyatları Aralık ayında yüzde 0,1 geriledi. Nationwide verilerine göre bu yıllık değişim, Ocak 2024'ten bu yana kaydedilen en zayıf veri oldu."
 date: 2026-12-30T09:15:14.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Şubat 2027"
   olay: "Bank of England'ın faiz oranlarını tekrar artırması bekleniyor."
-tablo: {"baslik":"Konut tipi yıllık fiyat değişimi","sutunlar":["Konut Tipi","Değişim (Yüzde)"],"satirlar":[["Teraslı Ev","+0,7"],["Daire","-1,2"]]}
+tablo: {"baslik":"Konut Tipi Yıllık Fiyat Değişimi","sutunlar":["Konut Tipi","Değişim (Yüzde)"],"satirlar":[["Teraslı Ev","+0,7"],["Daire","-1,2"]]}
 why_matters: "Konut piyasasındaki bu yavaşlama, enerji maliyetleri ve faiz oranlarındaki artışın hanehalkı üzerindeki etkisini ve piyasa koşullarını yansıtıyor."
 key_points:
   - "Konut fiyatları Aralık ayında yüzde 0,1 düştü."

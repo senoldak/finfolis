@@ -1,5 +1,5 @@
 ---
-title: "SFL corporation 2026 üçüncü çeyrek sonuçlarını açıkladı"
+title: "SFL Corporation 2026 Üçüncü Çeyrek Sonuçlarını Açıkladı"
 description: "SFL Corporation Ltd., 30 Eylül 2026 ile sona eren çeyreğe ait ön finansal sonuçlarını duyurdu. Şirket, hisse başına 0,22 dolar temettü ödemesi kararlaştırdı."
 date: 2026-11-04T18:00:57.000Z
 category: "piyasalar"

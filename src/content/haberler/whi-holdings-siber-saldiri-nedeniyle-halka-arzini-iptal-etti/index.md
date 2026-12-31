@@ -1,5 +1,5 @@
 ---
-title: "WHI Holdings siber saldırı nedeniyle halka arzını iptal etti"
+title: "WHI Holdings Siber Saldırı Nedeniyle Halka Arzını İptal Etti"
 description: "Bain Capital destekli insan kaynakları yazılım şirketi WHI, bir iştirakinde yaşanan veri sızıntısı sonrası halka arz planını iptal etti. Şirketin piyasa değerinin 2,38 milyar dolara ulaşması öngörülüyordu."
 date: 2026-12-07T04:45:00.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "15 Aralık 2026"
   olay: "Şirketin Tokyo borsasında işlem görmeye başlaması planlanıyordu"
-tablo: {"baslik":"Siber saldırı sonrası iptal edilen işlemler","sutunlar":["Şirket","İşlem Türü","Değer"],"satirlar":[["WHI Holdings","Halka Arz","2,38 milyar dolar"],["Rakuten","Tahvil İhracı","200 milyar yen"]]}
+tablo: {"baslik":"Siber Saldırı Sonrası İptal Edilen İşlemler","sutunlar":["Şirket","İşlem Türü","Değer"],"satirlar":[["WHI Holdings","Halka Arz","2,38 milyar dolar"],["Rakuten","Tahvil İhracı","200 milyar yen"]]}
 why_matters: "Siber saldırıların kurumsal finansman süreçlerini etkilemesi, şirketlerin veri güvenliği ve risk yönetimi sistemlerini halka arz gibi süreçlerde daha öncelikli hale getirmesine yol açıyor."
 key_points:
   - "WHI Holdings, 7 Aralık 2026'da halka arzını iptal etti."

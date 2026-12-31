@@ -1,5 +1,5 @@
 ---
-title: "Maliye bakanı Isa indiriminden vazgeçmeye hazırlanıyor"
+title: "Maliye Bakanı Isa İndiriminden Vazgeçmeye Hazırlanıyor"
 description: "Maliye Bakanı John Healey yıllık Isa oranını düşürme kararından vazgeçmeyi planlıyor. Mevcut yıllık Isa limiti 20.000 sterlin seviyesinde bulunuyor."
 date: 2026-10-28T08:16:21.000Z
 category: "ekonomi"

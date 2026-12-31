@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arz planlarını hatalı veriler nedeniyle geri çekti"
+title: "Anthropic Halka Arz Planlarını Hatalı Veriler Nedeniyle Geri Çekti"
 description: "Yapay zeka şirketi Anthropic, bankalara gönderdiği halka arz belgelerindeki rakamların hatalı olduğunu belirterek süreci durdurdu. Şirket, 69,3 milyar dolarlık bir halka arz hedefi açıklamıştı."
 date: 2026-11-10T07:56:12.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "900 milyar dolar"
   - etiket: "Nasdaq değer kaybı"
     deger: "2,5 trilyon dolar"
-tablo: {"baslik":"Anthropic değerleme tahminleri","sutunlar":["Kaynak","Değerleme (Dolar)"],"satirlar":[["Şirket beklentisi","1,5 trilyon"],["Morningstar tahmini","1,7 trilyon"]]}
+tablo: {"baslik":"Anthropic Değerleme Tahminleri","sutunlar":["Kaynak","Değerleme (Dolar)"],"satirlar":[["Şirket beklentisi","1,5 trilyon"],["Morningstar tahmini","1,7 trilyon"]]}
 why_matters: "Şirketin halka arz sürecindeki bu veri hatası, teknoloji sektöründeki yüksek değerleme tartışmaları ve yapay zeka yatırımlarının maliyetine ilişkin piyasa endişelerini derinleştiriyor."
 cover: kapak.png
 coverAlt: "Avrupa · Anthropic halka arz planlarını hatalı veriler nedeniyle geri çekti"

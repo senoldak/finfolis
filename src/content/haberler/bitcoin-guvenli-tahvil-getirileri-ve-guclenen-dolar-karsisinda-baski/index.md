@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin güvenli tahvil getirileri ve güçlenen dolar karşısında baskı altında"
+title: "Bitcoin Güvenli Tahvil Getirileri ve Güçlenen Dolar Karşısında Baskı Altında"
 description: "Kripto para birimi geleneksel piyasalarla entegrasyonu derinleşirken ABD tahvil getirilerinin yüzde 5 seviyesine yaklaşmasıyla zorlanıyor. Bu yıl değerinin neredeyse yüzde 50'sini kaybetti."
 date: 2026-12-19T09:32:09.000Z
 category: "piyasalar"

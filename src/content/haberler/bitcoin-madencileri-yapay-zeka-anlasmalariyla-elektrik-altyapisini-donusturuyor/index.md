@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin madencileri yapay zeka anlaşmalarıyla elektrik altyapısını dönüştürüyor"
+title: "Bitcoin Madencileri Yapay Zeka Anlaşmalarıyla Elektrik Altyapısını Dönüştürüyor"
 description: "Yapay zeka talebi Bitcoin madencilerini elektrik altyapılarını değerlendirmeye yöneltirken, yüz milyar dolardan fazla anlaşmanın arkasındaki sözleşmeler maliyetleri ve gelir paylaşımını ortaya koyuyor. Duyurulan yüz milyar dolardan fazla yapay zeka sözleşmesine rağmen Eylül ayında gelir üreten kapasite sınırlı kaldı."
 date: 2026-11-01T11:20:22.000Z
 category: "kripto"

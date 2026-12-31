@@ -1,5 +1,5 @@
 ---
-title: "Tüpraş (TUPRS) son bir yılın zirvesinden yüzde 15'in üzerinde geriledi"
+title: "Tüpraş (TUPRS) Son Bir Yılın Zirvesinden Yüzde 15'in Üzerinde Geriledi"
 description: "Tüpraş (TUPRS), son 12 ayın en yüksek kapanışı olan 417,25 TL seviyesinin yüzde 15,6 altında; son kapanış 352,25 TL."
 date: 2026-10-21T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Borsa İstanbul'da haftanın hisseleri · 19–23 Ekim 2026"
+title: "Borsa İstanbul'da Haftanın Hisseleri · 19–23 Ekim 2026"
 description: "Geçen hafta BIST'in büyük şirketlerinden 16 kalemden 1 tanesi yükseldi; en çok Sabancı Holding (SAHOL) (+%2,0) kazandırdı, en çok Ereğli (EREGL) (−%12,9) kaybettirdi."
 date: 2026-10-24T21:41:04.822Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "CME Group üçüncü çeyrekte rekor kripto türev işlem hacmine ulaştı"
+title: "CME Group Üçüncü Çeyrekte Rekor Kripto Türev İşlem Hacmine Ulaştı"
 description: "CME Group, 2026 yılının üçüncü çeyreğinde 469,5 milyar dolar ile rekor kripto türev işlem hacmine ulaştı. Bitcoin ve Ether bu dönemde öne çıkan varlıklar oldu."
 date: 2026-10-23T13:37:27.000Z
 category: "kripto"

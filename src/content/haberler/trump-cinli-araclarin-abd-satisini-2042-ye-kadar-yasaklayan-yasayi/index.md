@@ -1,5 +1,5 @@
 ---
-title: "Trump, Çinli araçların ABD'de satışını 2042'ye kadar yasaklayan yasayı imzaladı"
+title: "Trump, Çinli Araçların ABD'de Satışını 2042'ye Kadar Yasaklayan Yasayı İmzaladı"
 description: "Başkan Donald Trump, ulusal güvenlik gerekçesiyle Çinli otomobillerin ABD'de ithalatını, üretimini ve satışını 2042 yılına kadar yasaklayan düzenlemeyi onayladı. Yasa ayrıca Çin menşeli ağır vasıtaların ve otobüslerin yasak kapsamını 2032'ye kadar genişletiyor."
 date: 2026-12-31T06:51:37.000Z
 category: "ekonomi"

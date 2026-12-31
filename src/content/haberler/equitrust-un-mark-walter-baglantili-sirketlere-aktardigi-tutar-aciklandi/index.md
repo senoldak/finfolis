@@ -1,5 +1,5 @@
 ---
-title: "EquiTrust'un Mark Walter bağlantılı şirketlere aktardığı tutar açıklandı"
+title: "EquiTrust'un Mark Walter Bağlantılı Şirketlere Aktardığı Tutar Açıklandı"
 description: "Magic Johnson'ın eski sigorta şirketi EquiTrust, Dodgers sahibi Mark Walter'ın bağlantılı olduğu işletmelere 12,3 milyar dolar aktardı. Walter ve şirketleri federal soruşturma kapsamında bulunuyor."
 date: 2026-11-29T09:48:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Asya teknoloji piyasalarında hisse düşüşleri yaşandı"
+title: "Asya Teknoloji Piyasalarında Hisse Düşüşleri Yaşandı"
 description: "Asya çip üreticilerinin hisseleri, artan faiz oranları ve yapay zeka yatırımlarının finansmanına yönelik endişelerle geriledi. SK Hynix hisseleri yüzde 10'dan fazla değer kaybetti."
 date: 2026-10-15T05:19:09.000Z
 category: "piyasalar"

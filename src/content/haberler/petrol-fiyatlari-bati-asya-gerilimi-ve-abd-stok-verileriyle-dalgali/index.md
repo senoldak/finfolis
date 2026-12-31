@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Batı Asya gerilimi ve ABD stok verileriyle dalgalı seyredecek"
+title: "Petrol Fiyatları Batı Asya Gerilimi ve ABD Stok Verileriyle Dalgalı Seyredecek"
 description: "Batı Asya'daki gerilim ve ABD'deki stok verileri, ham petrol fiyatlarında önümüzdeki hafta dalgalanmanın süreceğine işaret ediyor. Brent petrolün varil fiyatı geçtiğimiz hafta yüzde 6,2 artışla 90,02 dolar seviyesine yükseldi."
 date: 2026-12-20T12:23:56.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "25 Aralık 2026"
   olay: "Küresel emtia piyasaları Noel tatili nedeniyle kapalı olacak"
-tablo: {"baslik":"Petrol vadeli işlemleri haftalık değişim","sutunlar":["Petrol Türü","Fiyat","Haftalık Değişim"],"satirlar":[["Brent Petrol","90,02 dolar","yüzde 6,2"],["Batı Teksas (WTI)","80,69 dolar","yüzde 5,4"]]}
+tablo: {"baslik":"Petrol Vadeli İşlemleri Haftalık Değişim","sutunlar":["Petrol Türü","Fiyat","Haftalık Değişim"],"satirlar":[["Brent Petrol","90,02 dolar","yüzde 6,2"],["Batı Teksas (WTI)","80,69 dolar","yüzde 5,4"]]}
 why_matters: "Petrol fiyatlarındaki dalgalanma, enerji maliyetleri üzerinden küresel enflasyon ve şirket kâr marjları üzerinde doğrudan etkili olduğu için yakından izleniyor."
 key_points:
   - "Brent petrol fiyatı 90,02 dolar seviyesine ulaştı."

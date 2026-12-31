@@ -1,5 +1,5 @@
 ---
-title: "Sanjay Malhotra'nın görevdeki 2 yılı rupideki dalgalanmalarla geçti"
+title: "Sanjay Malhotra'nın Görevdeki 2 Yılı Rupideki Dalgalanmalarla Geçti"
 description: "Hindistan Merkez Bankası Başkanı Sanjay Malhotra'nın 2 yıllık görev süresinde rupi, dolar karşısında yaklaşık yüzde 9,21 değer kaybetti. Bu dönemde banka, kurdaki oynaklığı azaltmak için çeşitli para politikası araçlarını devreye aldı."
 date: 2026-12-13T11:09:26.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "92,65"
   - etiket: "Göreve başlama tarihi"
     deger: "11 Aralık 2024"
-tablo: {"baslik":"Rupi-Dolar kurunda önemli seviyeler","sutunlar":["Tarih","Kur (Rupi/Dolar)"],"satirlar":[["11 Aralık 2024","84,84"],["Mayıs 2026","96,83"],["11 Aralık 2026","92,65"]]}
+tablo: {"baslik":"Rupi-Dolar Kurunda Önemli Seviyeler","sutunlar":["Tarih","Kur (Rupi/Dolar)"],"satirlar":[["11 Aralık 2024","84,84"],["Mayıs 2026","96,83"],["11 Aralık 2026","92,65"]]}
 why_matters: "Hindistan Merkez Bankası'nın döviz piyasasına yönelik müdahaleleri, gelişmekte olan piyasalarda merkez bankalarının küresel sermaye hareketleri ve emtia fiyatları karşısında uyguladığı dengeleme politikalarını göstermesi açısından önem taşıyor."
 key_points:
   - "Rupi, 11 Aralık 2024'ten bu yana yaklaşık yüzde 9,21 değer kaybetti"

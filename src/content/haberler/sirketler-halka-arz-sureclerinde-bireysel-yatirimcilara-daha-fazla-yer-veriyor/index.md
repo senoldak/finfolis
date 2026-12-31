@@ -1,5 +1,5 @@
 ---
-title: "Şirketler halka arz süreçlerinde bireysel yatırımcılara daha fazla yer veriyor"
+title: "Şirketler Halka Arz Süreçlerinde Bireysel Yatırımcılara Daha Fazla Yer Veriyor"
 description: "Şirketler halka arzlarında bireysel yatırımcılara daha büyük pay ayırırken, bu yatırımcıların hisseleri ellerinde daha uzun süre tuttuğu belirtiliyor. SpaceX ve Jersey Mike's gibi şirketler bireysel yatırımcı payını artırarak bu trende öncülük ediyor."
 date: 2026-11-29T15:00:00.000Z
 category: "ekonomi"

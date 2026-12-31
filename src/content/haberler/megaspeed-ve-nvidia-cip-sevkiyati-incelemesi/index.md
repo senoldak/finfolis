@@ -1,5 +1,5 @@
 ---
-title: "Megaspeed ve Nvidia çip sevkiyatı incelemesi"
+title: "Megaspeed ve Nvidia Çip Sevkiyatı İncelemesi"
 description: "Singapur merkezli teknoloji şirketi Megaspeed, kısıtlı Nvidia çiplerinin Çin'e sevkiyatında rol oynadığı şüphesiyle ABD'nin ulusal güvenlik incelemesine konu oldu. Şirketin 2024 yılındaki varlıkları 3 milyar dolar seviyesine ulaştı."
 date: 2026-11-12T03:02:03.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "7,5 milyar dolar"
   - etiket: "Zarar (2024)"
     deger: "20 milyon dolar"
-tablo: {"baslik":"Megaspeed finansal verileri","sutunlar":["Yıl","Varlık (Dolar)","Gelir (Dolar)"],"satirlar":[["2023","33 milyon","0"],["2024","3 milyar","294 milyon"]]}
+tablo: {"baslik":"Megaspeed Finansal Verileri","sutunlar":["Yıl","Varlık (Dolar)","Gelir (Dolar)"],"satirlar":[["2023","33 milyon","0"],["2024","3 milyar","294 milyon"]]}
 why_matters: "Bu gelişme, ABD'nin Çin'e yönelik teknoloji ihracat kısıtlamalarının etkinliği ve küresel tedarik zincirlerindeki güvenlik açıklarının denetimi açısından önem taşıyor."
 key_points:
   - "7,5 milyar dolarlık çip sevkiyatı iddiası"

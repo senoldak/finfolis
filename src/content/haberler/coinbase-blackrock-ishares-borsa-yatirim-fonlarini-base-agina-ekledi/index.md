@@ -1,5 +1,5 @@
 ---
-title: "Coinbase, BlackRock iShares borsa yatırım fonlarını Base ağına ekledi"
+title: "Coinbase, BlackRock iShares Borsa Yatırım Fonlarını Base Ağına Ekledi"
 description: "Coinbase, 11 farklı iShares fonuna dayalı tokenı Base ağı üzerinden işleme açtı. Bu adımla birlikte ABD dışındaki uygun yatırımcılar, altın ve devlet tahvili gibi varlıklara 7 gün 24 saat erişim sağlayabilecek."
 date: 2026-12-16T13:01:02.000Z
 category: "kripto"

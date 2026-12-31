@@ -1,5 +1,5 @@
 ---
-title: "First Abu Dhabi Bank büyüme stratejisi için sermaye artıracak"
+title: "First Abu Dhabi Bank Büyüme Stratejisi İçin Sermaye Artıracak"
 description: "Birleşik Arap Emirlikleri'nin en büyük bankası FAB, büyüme stratejisini desteklemek amacıyla rüçhan hakkı yoluyla 4,08 milyar dolar toplamayı planlıyor. Banka tarafından sunulacak 1.109.467.456 yeni hissenin her biri 3,68 dolardan satışa çıkarılacak."
 date: 2026-11-11T14:33:36.000Z
 category: "ekonomi"

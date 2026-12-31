@@ -1,5 +1,5 @@
 ---
-title: "Enstitüye göre ABD baskısı İran'dan ödün koparmakta zorlanabilir"
+title: "Enstitüye Göre ABD Baskısı İran'dan Ödün Koparmakta Zorlanabilir"
 description: "Uluslararası Finans Enstitüsü, ham petrol ihracatının durmasıyla İran ekonomisinin 2026 ila 2027 mali yılında yüzde 9 küçüleceğini öngörüyor. Blokajın getirdiği maliyetlere rağmen stratejik tavizler elde edilmesinin belirsiz olduğu belirtiliyor."
 date: 2026-12-01T17:46:14.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 10"
   - etiket: "Riyal dolar kuru"
     deger: "3 milyon"
-grafik: {"baslik":"İran ekonomisinde beklenen küçülme oranları","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Toplam Ekonomi","metin":"9","deger":9},{"etiket":"Hidrokarbon Faaliyetleri","metin":"40","deger":40},{"etiket":"Hidrokarbon Dışı Faaliyetler","metin":"6,5","deger":6.5},{"etiket":"Gerçek Gayri Safi Yurt İçi Hasıla","metin":"10","deger":10}]}
+grafik: {"baslik":"İran Ekonomisinde Beklenen Küçülme Oranları","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Toplam Ekonomi","metin":"9","deger":9},{"etiket":"Hidrokarbon Faaliyetleri","metin":"40","deger":40},{"etiket":"Hidrokarbon Dışı Faaliyetler","metin":"6,5","deger":6.5},{"etiket":"Gerçek Gayri Safi Yurt İçi Hasıla","metin":"10","deger":10}]}
 why_matters: "ABD'nin İran ekonomisine uyguladığı yoğun yaptırımlar ve deniz blokajı küresel enerji piyasalarını, bölge ticaretini ve jeopolitik istikrarı doğrudan etkiliyor."
 key_points:
   - "İran ekonomisinin 2026 ila 2027 mali yılında yüzde 9 küçülmesi bekleniyor."

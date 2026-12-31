@@ -1,5 +1,5 @@
 ---
-title: "IMO emisyon hedeflerini esnetirken LNG gemileri maliyet avantajı sağladı"
+title: "IMO Emisyon Hedeflerini Esnetirken LNG Gemileri Maliyet Avantajı Sağladı"
 description: "Uluslararası Denizcilik Örgütü, net sıfır çerçevesinde daha esnek hedeflere yöneldi ve fosil yakıtlar için doğrulanmış emisyon değerlerinin kullanımına izin verdi. Bu düzenleme, LNG ile çalışan gemilerin uzun vadeli sahiplik maliyetlerini düşürüyor."
 date: 2026-12-11T17:00:00.000Z
 category: "piyasalar"

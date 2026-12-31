@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de konut inşaat sektörü kar uyarılarıyla zor günler geçiriyor"
+title: "İngiltere'de Konut İnşaat Sektörü Kar Uyarılarıyla Zor Günler Geçiriyor"
 description: "Londra odaklı konut üreticisi Berkeley Group kâr beklentisini düşürdü ve sektördeki daralma endişelerini artırdı. Şirket, tam yıl kârının yüzde 40'tan fazla düşüşle 265 milyon sterlin civarında olmasını bekliyor."
 date: 2026-12-02T12:39:57.000Z
 category: "ekonomi"

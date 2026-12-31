@@ -1,5 +1,5 @@
 ---
-title: "Nvidia'nın kurucu ortağı Curtis Priem'in hisse satışı"
+title: "Nvidia'nın Kurucu Ortağı Curtis Priem'in Hisse Satışı"
 description: "Nvidia'nın kurucu ortaklarından Curtis Priem, 2006 yılında şirketteki tüm hisselerini sattı. Priem'in o dönemde elinde bulundurduğu yüzde 12,8'lik hisse payı, 450 milyar doların üzerinde bir değere ulaşıyor."
 date: 2026-12-05T14:26:27.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "30 milyon dolar"
   - etiket: "Kaçırılan değer"
     deger: "450 milyar dolar"
-tablo: {"baslik":"Erken dönem hisse satışı yapan isimler","sutunlar":["İsim","Şirket","Potansiyel Değer"],"satirlar":[["Curtis Priem","Nvidia","450 milyar dolar"],["Ronald Wayne","Apple","400 milyar dolar"],["Peter Thiel","Facebook","13 milyar dolar"]]}
+tablo: {"baslik":"Erken Dönem Hisse Satışı Yapan İsimler","sutunlar":["İsim","Şirket","Potansiyel Değer"],"satirlar":[["Curtis Priem","Nvidia","450 milyar dolar"],["Ronald Wayne","Apple","400 milyar dolar"],["Peter Thiel","Facebook","13 milyar dolar"]]}
 why_matters: "Nvidia'nın piyasa değerindeki artış, erken dönem kurucu ortakların hisse satışlarının uzun vadeli finansal sonuçlarını somut bir şekilde göstermektedir."
 key_points:
   - "Curtis Priem, 2006 yılında Nvidia'daki yüzde 12,8'lik hissesinin tamamını sattı."

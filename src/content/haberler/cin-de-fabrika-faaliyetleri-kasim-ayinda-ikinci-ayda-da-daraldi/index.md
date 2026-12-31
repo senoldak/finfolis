@@ -1,5 +1,5 @@
 ---
-title: "Çin'de fabrika faaliyetleri kasım ayında ikinci ayda da daraldı"
+title: "Çin'de Fabrika Faaliyetleri Kasım Ayında İkinci Ayda da Daraldı"
 description: "Çin'in resmi imalat satın alma yöneticileri endeksi kasım ayında 49,4 seviyesinde gerçekleşti. İmalat sektörü faaliyetleri zayıf iç talep ve yavaşlayan ekonomik ivme nedeniyle üst üste ikinci ay daralma gösterdi."
 date: 2026-11-30T02:47:28.000Z
 category: "piyasalar"

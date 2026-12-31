@@ -1,5 +1,5 @@
 ---
-title: "İskoçya hükümeti elektrikli araç hedef planına karşı çıkıyor"
+title: "İskoçya Hükümeti Elektrikli Araç Hedef Planına Karşı Çıkıyor"
 description: "İngiltere hükümetinin 2030 yılı hedef oranını yüzde 53'e düşürme girişimine İskoçya'dan ret geldi. Değişikliğin yürürlüğe girmesi için tüm parlamentoların onayı gerekiyor."
 date: 2026-12-15T18:40:27.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Tayland Merkez Bankası faiz oranını sabit tuttu"
+title: "Tayland Merkez Bankası Faiz Oranını Sabit Tuttu"
 description: "Tayland Merkez Bankası, politika faizini yüzde 1,00 seviyesinde koruma kararı aldı. Karar, üst üste beşinci toplantıda da değişikliğe gidilmemesiyle sonuçlandı."
 date: 2026-12-23T07:08:50.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore piyasa önlemleriyle yatırımcı güvenini artırmayı hedefliyor"
+title: "Güney Kore Piyasa Önlemleriyle Yatırımcı Güvenini Artırmayı Hedefliyor"
 description: "Güney Kore'de gösterge endeks Kospi 23 Kasım 2026'da yüzde 5 gerilerken, hükümet yatırımcı güvenini tazelemek için yeni piyasa istikrar önlemleri hazırladı."
 date: 2026-11-23T03:35:03.000Z
 category: "piyasalar"

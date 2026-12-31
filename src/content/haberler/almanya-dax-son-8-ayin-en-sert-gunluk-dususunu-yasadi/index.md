@@ -1,5 +1,5 @@
 ---
-title: "Almanya DAX son 8 ayın en sert günlük düşüşünü yaşadı"
+title: "Almanya DAX Son 8 Ayın En Sert Günlük Düşüşünü Yaşadı"
 description: "Almanya DAX, 20 Kasım 2026 günü bir önceki kapanışa göre yüzde 2,6 gerileyerek 24.802,78 puan seviyesinden kapandı."
 date: 2026-11-19T21:00:00.000Z
 category: "borsa"

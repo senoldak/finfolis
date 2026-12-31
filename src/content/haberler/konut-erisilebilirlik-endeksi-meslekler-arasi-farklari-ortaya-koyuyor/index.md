@@ -1,5 +1,5 @@
 ---
-title: "Konut erişilebilirlik endeksi meslekler arası farkları ortaya koyuyor"
+title: "Konut Erişilebilirlik Endeksi Meslekler Arası Farkları Ortaya Koyuyor"
 description: "Skipton Group tarafından hazırlanan endeks, meslek gruplarının konut sahibi olma şanslarının yaşadıkları bölgeye göre büyük farklılıklar gösterdiğini ortaya koydu. İlk kez ev alacakların yalnızca yüzde 12,5'i kendi finansal imkânlarıyla konut sahibi olabiliyor."
 date: 2026-12-11T06:07:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2028"
   olay: "Yaklaşık 80.000 daha fazla kişinin ilk kez ev alabilecek duruma gelmesi bekleniyor."
-grafik: {"baslik":"Duvar ustalarının ev alabileceği bölge sayısı","simge":"lira","birimEtiket":"yerel yönetim bölgesi","birim":20,"satirlar":[{"etiket":"Toplam bölge sayısı","metin":"363","deger":363},{"etiket":"Erişilebilir bölge sayısı","metin":"19","deger":19}]}
+grafik: {"baslik":"Duvar Ustalarının Ev Alabileceği Bölge Sayısı","simge":"lira","birimEtiket":"yerel yönetim bölgesi","birim":20,"satirlar":[{"etiket":"Toplam bölge sayısı","metin":"363","deger":363},{"etiket":"Erişilebilir bölge sayısı","metin":"19","deger":19}]}
 why_matters: "Konut piyasasındaki erişilebilirlik, sadece bireysel ev sahipliğini değil, inşaat faaliyetlerini, istihdamı ve genel ekonomik büyümeyi de doğrudan etkiliyor."
 key_points:
   - "İlk kez ev alacakların yüzde 12,5'i kendi imkânlarıyla konut alabiliyor."

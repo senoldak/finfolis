@@ -1,5 +1,5 @@
 ---
-title: "Bill Ackman Fedin aralık ayında faiz artırarak hata yapacağı uyarısında bulundu"
+title: "Bill Ackman Fedin Aralık Ayında Faiz Artırarak Hata Yapacağı Uyarısında Bulundu"
 description: "Milyarder yatırımcı Bill Ackman, ABD Merkez Bankasının enflasyonu yüzde 2 seviyesine çekmek için faiz artırması durumunda resim riskinin doğacağını belirtti. Piyasalar aralık toplantısında 25 baz puanlık faiz artışı bekliyor."
 date: 2026-11-23T02:47:39.000Z
 category: "ekonomi"

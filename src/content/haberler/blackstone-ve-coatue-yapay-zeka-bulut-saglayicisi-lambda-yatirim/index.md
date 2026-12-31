@@ -1,5 +1,5 @@
 ---
-title: "Blackstone ve Coatue yapay zekâ bulut sağlayıcısı Lambda'ya yatırım yapmadı"
+title: "Blackstone ve Coatue Yapay Zekâ Bulut Sağlayıcısı Lambda'ya Yatırım Yapmadı"
 description: "Nvidia destekli Lambda'nın 4 milyar dolarlık finansman turunda yer alması beklenen iki büyük yatırımcı, sektördeki belirsizlikler nedeniyle geri çekildi."
 date: 2026-12-08T20:31:01.000Z
 category: "borsa"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "8 Aralık 2026"
   olay: "Lambda'nın alternatif finansman arayışı ve sektördeki halka arz süreçlerinin takibi"
-tablo: {"baslik":"Kripto ve hisse senedi piyasası özeti","sutunlar":["Varlık","Fiyat","Günlük Değişim"],"satirlar":[["Bitcoin","47.652 dolar","yüzde -0,2"],["Ethereum","1.438 dolar","yüzde -1,4"],["Nvidia","130 dolar","yüzde -0,5"],["Microsoft","477 dolar","yüzde +4"]]}
+tablo: {"baslik":"Kripto ve Hisse Senedi Piyasası Özeti","sutunlar":["Varlık","Fiyat","Günlük Değişim"],"satirlar":[["Bitcoin","47.652 dolar","yüzde -0,2"],["Ethereum","1.438 dolar","yüzde -1,4"],["Nvidia","130 dolar","yüzde -0,5"],["Microsoft","477 dolar","yüzde +4"]]}
 why_matters: "Büyük yatırımcıların geri çekilmesi, yapay zekâ altyapı sektöründeki büyümenin sürdürülebilirliğine dair endişeleri artırıyor ve yeni nesil bulut şirketlerinin finansmana erişimini zorlaştırabilir."
 key_points:
   - "Blackstone ve Coatue, Lambda'nın 4 milyar dolarlık yatırım turundan çekildi"

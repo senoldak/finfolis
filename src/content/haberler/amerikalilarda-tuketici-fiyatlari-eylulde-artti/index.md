@@ -1,5 +1,5 @@
 ---
-title: "Amerikalılarda tüketici fiyatları eylülde arttı"
+title: "Amerikalılarda Tüketici Fiyatları Eylülde Arttı"
 description: "Çalışma İstatistikleri Bürosu'nun açıklamasına göre eylülde tüketici fiyatları yüzde 0,6 arttı ve yıllık enflasyon oranı yüzde 3,7 oldu."
 date: 2026-10-14T12:34:44.000Z
 category: "piyasalar"

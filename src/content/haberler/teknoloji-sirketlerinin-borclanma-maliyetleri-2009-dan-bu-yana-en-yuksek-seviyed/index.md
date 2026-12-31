@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji şirketlerinin borçlanma maliyetleri 2009'dan bu yana en yüksek seviyede"
+title: "Teknoloji Şirketlerinin Borçlanma Maliyetleri 2009'dan Bu Yana En Yüksek Seviyede"
 description: "Yatırım yapılabilir seviyedeki teknoloji şirketlerinin tahvil getirileri, yapay zekâ yatırımları için artan borçlanma ihtiyacıyla yüzde 6'nın üzerine çıktı. Bu oran, 2009 yılından bu yana görülen en yüksek seviyeye işaret ediyor."
 date: 2026-11-22T18:06:07.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 8,43-8,45"
   - etiket: "CDX Endeksi Farkı"
     deger: "65,5 baz puan"
-tablo: {"baslik":"Oracle uzun vadeli tahvil getirileri (Ekim 2026)","sutunlar":["Tahvil Türü","Getiri Oranı"],"satirlar":[["Alt Sınır","yüzde 8,43"],["Üst Sınır","yüzde 8,45"]]}
+tablo: {"baslik":"Oracle Uzun Vadeli Tahvil Getirileri (Ekim 2026)","sutunlar":["Tahvil Türü","Getiri Oranı"],"satirlar":[["Alt Sınır","yüzde 8,43"],["Üst Sınır","yüzde 8,45"]]}
 why_matters: "Bu durum, yapay zekâ altyapısı için yapılan yoğun harcamaların şirketlerin borçlanma maliyetlerini nasıl etkilediğini ve piyasanın bu yatırımların sürdürülebilirliğine dair risk algısını gösteriyor."
 key_points:
   - "2026 yılında teknoloji şirketleri 313 milyar doların üzerinde borçlandı"

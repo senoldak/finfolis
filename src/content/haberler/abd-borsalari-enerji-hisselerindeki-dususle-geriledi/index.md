@@ -1,5 +1,5 @@
 ---
-title: "ABD borsaları enerji hisselerindeki düşüşle geriledi"
+title: "ABD Borsaları Enerji Hisselerindeki Düşüşle Geriledi"
 description: "ABD borsaları 15 Aralık günü enerji sektöründeki kayıplar ve yüksek enflasyon endişeleriyle değer kaybetti. S&P 500 endeksi günü yüzde 1,3 düşüşle 6.893,59 puandan tamamladı."
 date: 2026-12-15T21:21:56.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Fed toplantısında faiz kararı görüşülecek."
-tablo: {"baslik":"ABD endekslerinde günlük değişim","sutunlar":["Endeks","Puan Değişimi","Yüzde Değişim"],"satirlar":[["S&P 500","-90,99","-%1,3"],["Nasdaq","-200,43","-%0,86"],["Dow Jones","-780,52","-%1,61"]]}
+tablo: {"baslik":"ABD Endekslerinde Günlük Değişim","sutunlar":["Endeks","Puan Değişimi","Yüzde Değişim"],"satirlar":[["S&P 500","-90,99","-%1,3"],["Nasdaq","-200,43","-%0,86"],["Dow Jones","-780,52","-%1,61"]]}
 why_matters: "Enflasyon verilerinin yüksek seyretmesi ve Fed'in faiz artırım beklentilerinin güçlenmesi, piyasalardaki finansal koşulların sıkılaşacağına dair endişeleri artırarak hisse senedi piyasalarını baskı altına almaktadır."
 key_points:
   - "S&P 500 endeksi 15 Aralık'ta yüzde 1,3 değer kaybetti."

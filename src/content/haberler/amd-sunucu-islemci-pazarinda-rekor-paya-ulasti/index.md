@@ -1,5 +1,5 @@
 ---
-title: "AMD sunucu işlemci pazarında rekor paya ulaştı"
+title: "AMD Sunucu İşlemci Pazarında Rekor Paya Ulaştı"
 description: "AMD, 2026 yılının üçüncü çeyreğinde sunucu işlemci pazarında yüzde 35,5 ile rekor seviyeye ulaştı. Şirketin veri merkezi geliri ise geçen yılın aynı dönemine göre yaklaşık iki katına çıktı."
 date: 2026-11-19T20:40:00.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 97"
   - etiket: "Toplam gelir"
     deger: "13,4 milyar dolar"
-grafik: {"baslik":"Sunucu işlemci pazar payı gelişimi","simge":"banka","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"2025 3. Çeyrek","metin":"27,8","deger":27.8},{"etiket":"2026 2. Çeyrek","metin":"34,5","deger":34.5},{"etiket":"2026 3. Çeyrek","metin":"35,5","deger":35.5}]}
+grafik: {"baslik":"Sunucu İşlemci Pazar Payı Gelişimi","simge":"banka","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"2025 3. Çeyrek","metin":"27,8","deger":27.8},{"etiket":"2026 2. Çeyrek","metin":"34,5","deger":34.5},{"etiket":"2026 3. Çeyrek","metin":"35,5","deger":35.5}]}
 why_matters: "Sunucu işlemci pazarındaki bu değişim, yapay zekâ altyapısına olan talebin teknoloji şirketlerinin finansal performansını ve pazar dengelerini nasıl etkilediğini göstermesi açısından önem taşıyor."
 key_points:
   - "AMD, 2026'nın üçüncü çeyreğinde yüzde 35,5 ile rekor pazar payına ulaştı."

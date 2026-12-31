@@ -1,5 +1,5 @@
 ---
-title: "Dolar bazında BIST 100 son 4 yılın en düşük seviyesinde"
+title: "Dolar Bazında BIST 100 Son 4 Yılın En Düşük Seviyesinde"
 description: "Dolar bazında BIST 100, 25 Kasım 2026 kapanışında $210,31 ile son 4 yılın en düşük seviyesinde."
 date: 2026-11-24T21:00:00.000Z
 category: "borsa"

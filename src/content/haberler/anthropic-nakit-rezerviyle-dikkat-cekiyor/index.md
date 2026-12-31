@@ -1,5 +1,5 @@
 ---
-title: "Anthropic nakit rezerviyle dikkat çekiyor"
+title: "Anthropic Nakit Rezerviyle Dikkat Çekiyor"
 description: "Yapay zeka şirketi Anthropic, halka arz öncesinde açıkladığı S-1 dosyasına göre 131,7 milyar dolar nakit ve kısa vadeli yatırıma sahip olduğunu duyurdu. Bu rakam, şirketin neredeyse her Amerikan şirketinden daha fazla nakde sahip olduğunu gösteriyor."
 date: 2026-10-27T21:22:03.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Ekim 2026"
   olay: "Halka arz detaylarının açıklanması bekleniyor"
-grafik: {"baslik":"Anthropic nakit ve yatırımları","simge":"lira","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"Nakit ve nakit benzerleri","metin":"112,4","deger":112.4},{"etiket":"Kısa vadeli yatırımlar","metin":"19,3","deger":19.3},{"etiket":"Toplam nakit varlığı","metin":"131,7","deger":131.7}]}
+grafik: {"baslik":"Anthropic Nakit ve Yatırımları","simge":"lira","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"Nakit ve nakit benzerleri","metin":"112,4","deger":112.4},{"etiket":"Kısa vadeli yatırımlar","metin":"19,3","deger":19.3},{"etiket":"Toplam nakit varlığı","metin":"131,7","deger":131.7}]}
 why_matters: "Anthropic'in rekor düzeydeki nakit rezervi ve devasa gelecekteki taahhütleri, şirketin finansal büyüklüğünü ve sermaye ihtiyaçlarını ortaya koyuyor."
 key_points:
   - "Anthropic 30 Haziran itibarıyla 131,7 milyar dolar nakit ve kısa vadeli yatırıma sahip."

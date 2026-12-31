@@ -1,5 +1,5 @@
 ---
-title: "JPMorgan Kinexys blokzinciri platformunu Japon bankalarına açıyor"
+title: "JPMorgan Kinexys Blokzinciri Platformunu Japon Bankalarına Açıyor"
 description: "JPMorgan Chase, Japon bankalarına 7 gün 24 saat sınır ötesi transfer imkânı sağlamak için Kinexys platformunun erişimini genişletiyor. Platform, ekim ayı itibarıyla 4 trilyon dolardan fazla işlem gerçekleştirdi."
 date: 2026-12-21T20:38:35.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Bireysel yatırımcıların halka arzlara katılımı artıyor"
+title: "Bireysel Yatırımcıların Halka Arzlara Katılımı Artıyor"
 description: "SpaceX, 75 milyar dolarlık halka arzında hisselerin yüzde 20'sinden fazlasını bireysel yatırımcılara ayırdı. SpaceX'in bu uygulaması, şirketlerin bireysel yatırımcıların piyasalardaki varlığına yönelik yaklaşımını yansıtıyor."
 date: 2026-12-05T11:00:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "12 yıl"
   - etiket: "Özel piyasa katılımı (20 milyon dolar üstü)"
     deger: "Yüzde 91"
-tablo: {"baslik":"Varlık büyüklüğüne göre özel piyasa katılımı","sutunlar":["Varlık Aralığı","Katılım Oranı"],"satirlar":[["1 milyon - 5 milyon dolar","Yüzde 39"],["20 milyon dolar üzeri","Yüzde 91"]]}
+tablo: {"baslik":"Varlık Büyüklüğüne Göre Özel Piyasa Katılımı","sutunlar":["Varlık Aralığı","Katılım Oranı"],"satirlar":[["1 milyon - 5 milyon dolar","Yüzde 39"],["20 milyon dolar üzeri","Yüzde 91"]]}
 why_matters: "Şirket büyümesinin büyük kısmı halka arz öncesi gerçekleştiği için, özel piyasalara erişim kısıtlamaları bireysel yatırımcıların bu büyümeden pay almasını zorlaştırıyor."
 key_points:
   - "SpaceX, 75 milyar dolarlık halka arzında yüzde 20'den fazla perakende payı ayırdı."

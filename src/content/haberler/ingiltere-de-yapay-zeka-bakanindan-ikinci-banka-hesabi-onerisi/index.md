@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de yapay zekâ bakanından ikinci banka hesabı önerisi"
+title: "İngiltere'de Yapay Zekâ Bakanından İkinci Banka Hesabı Önerisi"
 description: "Yapay zekâ kaynaklı siber saldırı korkularının artması üzerine kabine bakanı Kanishka Narayan, vatandaşlara ikinci bir banka hesabı açmayı önerdi. Açıklama, 2 Aralık 2026 tarihinde yapıldı."
 date: 2026-12-02T11:15:31.000Z
 category: "piyasalar"

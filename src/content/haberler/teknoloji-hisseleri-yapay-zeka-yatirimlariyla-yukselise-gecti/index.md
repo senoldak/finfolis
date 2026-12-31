@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji hisseleri yapay zekâ yatırımlarıyla yükselişe geçti"
+title: "Teknoloji Hisseleri Yapay Zekâ Yatırımlarıyla Yükselişe Geçti"
 description: "Teknoloji şirketleri, yapay zekâ alanındaki yeni yatırım haberlerinin etkisiyle 17 Aralık'ta değer kazandı. Nasdaq ve S&P 500 endeksleri yüzde 1'in üzerinde artış kaydetti."
 date: 2026-12-17T06:32:02.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 1"
   - etiket: "Taipei borsa artışı"
     deger: "yüzde 4"
-grafik: {"baslik":"Asya borsalarında teknoloji hisselerindeki artış","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Taipei","metin":"4","deger":4},{"etiket":"Seul","metin":"2","deger":2},{"etiket":"Tokyo","metin":"2","deger":2}]}
+grafik: {"baslik":"Asya Borsalarında Teknoloji Hisselerindeki Artış","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Taipei","metin":"4","deger":4},{"etiket":"Seul","metin":"2","deger":2},{"etiket":"Tokyo","metin":"2","deger":2}]}
 why_matters: "Yapay zekâ yatırımlarının şirket kârlılığı üzerindeki etkisi, teknoloji hisselerinin yönünü belirleyen kritik bir faktör olmaya devam ediyor."
 key_points:
   - "Samsung, ABD'deki çip yatırımlarını 130 milyar doların üzerine çıkardı."

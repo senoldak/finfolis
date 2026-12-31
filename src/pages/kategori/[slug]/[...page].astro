@@ -80,7 +80,7 @@ const jsonLd = {
 };
 ---
 
-<Base title={`${cat.name} haberleri${sayfaEki}`} description={description} noindex={page.total === 0}>
+<Base title={`${cat.name} Haberleri${sayfaEki}`} description={description} noindex={page.total === 0}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container">
     <Breadcrumb

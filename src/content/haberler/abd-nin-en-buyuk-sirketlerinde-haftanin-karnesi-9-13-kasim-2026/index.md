@@ -1,5 +1,5 @@
 ---
-title: "ABD'nin en büyük şirketlerinde haftanın karnesi · 9–13 Kasım 2026"
+title: "ABD'nin En Büyük Şirketlerinde Haftanın Karnesi · 9–13 Kasım 2026"
 description: "Geçen hafta ABD'nin en büyük şirketlerinden 16 kalemden 13 tanesi yükseldi; en çok AMD (+%18,9) kazandırdı, en çok Nvidia (−%12,7) kaybettirdi."
 date: 2026-11-15T05:41:12.095Z
 category: "borsa"

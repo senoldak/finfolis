@@ -1,5 +1,5 @@
 ---
-title: "Amerikan piyasalarını Federal Reserve faiz kararı ve kasım ayı enflasyon verileri yönlendirecek"
+title: "Amerikan Piyasalarını Federal Reserve Faiz Kararı ve Kasım Ayı Enflasyon Verileri Yönlendirecek"
 description: "Federal Reserve para politikası kararı ve kasım ayı enflasyon verileri, önümüzdeki hafta Wall Street'in odak noktasında olacak. Piyasalar, gösterge faiz oranında 25 baz puanlık bir artış bekliyor."
 date: 2026-12-06T18:58:03.000Z
 category: "piyasalar"

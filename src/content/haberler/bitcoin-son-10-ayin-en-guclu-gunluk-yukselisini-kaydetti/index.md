@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin son 10 ayın en güçlü günlük yükselişini kaydetti"
+title: "Bitcoin Son 10 Ayın En Güçlü Günlük Yükselişini Kaydetti"
 description: "Bitcoin tek bir seansta yaklaşık yüzde 8 değer kazanarak son 10 ayın en iyi günlük performansını sergiledi. Bu yükselişle birlikte kripto para birimi, son dönemdeki düşük seviyelerinin yüzde 17 üzerine çıktı."
 date: 2026-12-07T09:22:09.000Z
 category: "kripto"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "7 Aralık 2026"
   olay: "Bitcoin'in 48.398 dolar seviyesinden işlem gördüğü piyasa verilerinin takibi."
-tablo: {"baslik":"Kripto para piyasası güncel durum","sutunlar":["Varlık","Fiyat","24 Saatlik Değişim"],"satirlar":[["Bitcoin","48.398 dolar","yüzde 10"],["Ethereum","1.512 dolar","yüzde 8,3"],["XRP","0,810 dolar","yüzde 9,1"],["Solana","63 dolar","yüzde 6,4"],["BNB","466 dolar","yüzde 6,4"]]}
+tablo: {"baslik":"Kripto Para Piyasası Güncel Durum","sutunlar":["Varlık","Fiyat","24 Saatlik Değişim"],"satirlar":[["Bitcoin","48.398 dolar","yüzde 10"],["Ethereum","1.512 dolar","yüzde 8,3"],["XRP","0,810 dolar","yüzde 9,1"],["Solana","63 dolar","yüzde 6,4"],["BNB","466 dolar","yüzde 6,4"]]}
 why_matters: "Bitcoin'in son 10 ayın en büyük günlük yükselişini yapması, yapay zekâ endişeleriyle gerileyen piyasada büyük ölçekli kısa pozisyonların tasfiyesiyle gelen toparlanmayı göstermesi açısından önemlidir."
 key_points:
   - "Bitcoin tek bir günde yaklaşık yüzde 8 yükselerek son 10 ayın en iyi performansını gösterdi."

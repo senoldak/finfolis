@@ -1,5 +1,5 @@
 ---
-title: "Özel okul KDV düzenlemesi Yüksek Mahkeme'ye taşındı"
+title: "Özel Okul KDV Düzenlemesi Yüksek Mahkeme'ye Taşındı"
 description: "İşçi Partisi'nin özel okul ücretlerine getirdiği katma değer vergisi uygulaması Yüksek Mahkeme'ye taşındı. İnceleme kapsamında özel okul öğrenci sayısının 30.000 düştüğü belirtildi."
 date: 2026-12-01T06:00:00.000Z
 category: "piyasalar"

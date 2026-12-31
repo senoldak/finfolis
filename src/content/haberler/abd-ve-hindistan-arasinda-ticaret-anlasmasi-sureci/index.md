@@ -1,5 +1,5 @@
 ---
-title: "ABD ve Hindistan arasında ticaret anlaşması süreci"
+title: "ABD ve Hindistan Arasında Ticaret Anlaşması Süreci"
 description: "ABD Başkanı Donald Trump, Hindistan ile ticaret anlaşmasının ilk aşamasının büyük ölçüde tamamlandığını duyurdu. Anlaşma kapsamında Hindistan'ın beş yıl içinde 500 milyar dolarlık ABD ürünü alması planlanıyor."
 date: 2026-12-18T11:00:35.000Z
 category: "piyasalar"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "Belirtilmedi"
   olay: "Nihai metnin imzalanması ve iç hukuk süreçlerinin tamamlanması."
-tablo: {"baslik":"ABD ve Hindistan Ticaret hacmi (2025)","sutunlar":["Kategori","Tutar (Milyar Dolar)"],"satirlar":[["Mal Ticareti","149"],["Toplam Ticaret (Mal ve Hizmet)","250"]]}
-grafik: {"baslik":"2025 yılı Ticaret hacmi","simge":"sepet","birimEtiket":"Milyar Dolar","birim":20,"satirlar":[{"etiket":"Mal Ticareti","metin":"149","deger":149},{"etiket":"Toplam Ticaret","metin":"250","deger":250}]}
+tablo: {"baslik":"ABD ve Hindistan Ticaret Hacmi (2025)","sutunlar":["Kategori","Tutar (Milyar Dolar)"],"satirlar":[["Mal Ticareti","149"],["Toplam Ticaret (Mal ve Hizmet)","250"]]}
+grafik: {"baslik":"2025 Yılı Ticaret Hacmi","simge":"sepet","birimEtiket":"Milyar Dolar","birim":20,"satirlar":[{"etiket":"Mal Ticareti","metin":"149","deger":149},{"etiket":"Toplam Ticaret","metin":"250","deger":250}]}
 why_matters: "ABD ve Hindistan arasındaki ticaret anlaşması, iki ülke arasındaki gümrük vergilerini düzenlemeyi ve enerji ile teknoloji gibi alanlarda tedarik kaynaklarını çeşitlendirmeyi amaçlıyor."
 key_points:
   - "Hindistan, beş yıl içinde 500 milyar dolarlık ABD ürünü almayı planlıyor."

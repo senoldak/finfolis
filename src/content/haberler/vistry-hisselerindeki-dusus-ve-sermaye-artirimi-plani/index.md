@@ -1,5 +1,5 @@
 ---
-title: "Vistry hisselerindeki düşüş ve sermaye artırımı planı"
+title: "Vistry Hisselerindeki Düşüş ve Sermaye Artırımı Planı"
 description: "Konut üreticisi Vistry'nin hisse fiyatı bir günde yüzde 75 düşerken şirket 500 milyon sterlin sermaye artırımı yapmayı planlıyor. Şirket yönetimi daha önce sermaye artırımına gerek olmadığını duyurmuştu."
 date: 2026-11-30T18:24:27.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "İran nükleer tesislerini güçlendiriyor"
+title: "İran Nükleer Tesislerini Güçlendiriyor"
 description: "İran, olası ABD saldırılarına karşı nükleer tesisler dahil hassas noktalarını güçlendiriyor. ABD Başkanı Donald Trump, seçimlerden önce İran'a saldırı düzenlenmeyeceğini belirtti."
 date: 2026-10-13T15:57:46.000Z
 category: "piyasalar"

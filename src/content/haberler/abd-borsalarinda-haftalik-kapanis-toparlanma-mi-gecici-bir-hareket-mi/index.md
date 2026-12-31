@@ -1,5 +1,5 @@
 ---
-title: "ABD borsalarında haftalık kapanış: Toparlanma mı, geçici bir hareket mi?"
+title: "ABD Borsalarında Haftalık Kapanış: Toparlanma mı, Geçici Bir Hareket mi?"
 description: "ABD borsaları, sert düşüşlerin ardından haftayı karışık bir seyirle kapattı. Piyasada teknoloji hisselerinde hareketlilik gözlenirken, Anthropic'in halka arz değerlemesi gündeme geldi."
 date: 2026-11-06T21:08:42.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "11 Haziran 2026"
   olay: "Piyasalar, tarım dışı istihdam verileri sonrası faiz artırım döngüsüne dair gelişmeleri izliyor."
-tablo: {"baslik":"ABD borsalarında haftalık endeks değişimleri","sutunlar":["Endeks","Haftalık Değişim (yüzde)"],"satirlar":[["S&P 500","-2,7"],["Nasdaq Comp","-3,4"],["DJIA","-0,9"]]}
+tablo: {"baslik":"ABD Borsalarında Haftalık Endeks Değişimleri","sutunlar":["Endeks","Haftalık Değişim (yüzde)"],"satirlar":[["S&P 500","-2,7"],["Nasdaq Comp","-3,4"],["DJIA","-0,9"]]}
 why_matters: "Piyasalardaki bu hareketlilik, yatırımcıların faiz artırım döngüsü ve teknoloji sektöründeki stratejik değişimlere verdiği tepkiyi yansıtması açısından önem taşıyor."
 key_points:
   - "S&P 500 endeksi haftalık bazda yüzde 2,7 düşüşle Nisan 2025'ten bu yana en kötü haftalık performansını sergiledi."

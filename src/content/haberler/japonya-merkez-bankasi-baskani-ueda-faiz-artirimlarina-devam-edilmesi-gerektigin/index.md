@@ -1,5 +1,5 @@
 ---
-title: "Japonya Merkez Bankası Başkanı Ueda faiz artırımlarına devam edilmesi gerektiğini söyledi"
+title: "Japonya Merkez Bankası Başkanı Ueda Faiz Artırımlarına Devam Edilmesi Gerektiğini Söyledi"
 description: "Japonya Merkez Bankası (BOJ) Başkanı Kazuo Ueda, finansal koşulların hâlâ destekleyici olduğunu belirterek faiz oranlarını artırmaya devam etmenin uygun olacağını söyledi. Banka, 30 Ekim 2026 tarihindeki toplantısında faiz oranını yüzde 1,25 seviyesinde sabit tutmuştu."
 date: 2026-11-18T03:11:23.000Z
 category: "ekonomi"

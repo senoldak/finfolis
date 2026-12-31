@@ -1,5 +1,5 @@
 ---
-title: "Sanayi üretimi Ekim ayında yıllık yüzde 2,6 arttı"
+title: "Sanayi Üretimi Ekim Ayında Yıllık Yüzde 2,6 Arttı"
 description: "Türkiye İstatistik Kurumu verilerine göre sanayi üretim endeksi Ekim ayında yıllık bazda yükseliş kaydetti. Üretimdeki artış hızı bir önceki aya göre hafif bir yavaşlama gösterdi."
 date: 2026-12-10T08:26:49.000Z
 category: "ekonomi"

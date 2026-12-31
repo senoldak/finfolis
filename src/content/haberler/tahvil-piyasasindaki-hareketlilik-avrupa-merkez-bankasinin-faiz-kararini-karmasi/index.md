@@ -1,5 +1,5 @@
 ---
-title: "Tahvil piyasasındaki hareketlilik Avrupa Merkez Bankasının faiz kararını karmaşıklaştırıyor"
+title: "Tahvil Piyasasındaki Hareketlilik Avrupa Merkez Bankasının Faiz Kararını Karmaşıklaştırıyor"
 description: "Tahvil piyasalarındaki çalkantı borçlanma maliyetlerini artırarak Avrupa Merkez Bankasının aralık ayındaki olası faiz artırım kararını belirsizliğe sürükledi. Uzmanlar tahvil getirilerindeki artışın ekonomiyi yavaşlattığını belirtiyor."
 date: 2026-10-20T05:00:01.000Z
 category: "ekonomi"

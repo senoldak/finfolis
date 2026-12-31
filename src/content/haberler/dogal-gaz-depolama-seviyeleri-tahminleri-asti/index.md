@@ -1,5 +1,5 @@
 ---
-title: "Doğal gaz depolama seviyeleri tahminleri aştı"
+title: "Doğal Gaz Depolama Seviyeleri Tahminleri Aştı"
 description: "Enerji Bilgi İdaresi verilerine göre doğal gaz stoklarında 80 milyar fit küp artış kaydedildi. Bu miktar 75 milyar fit küp olan beklentinin üzerine çıktı."
 date: 2026-10-30T11:00:23.000Z
 category: "piyasalar"

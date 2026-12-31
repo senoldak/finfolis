@@ -1,5 +1,5 @@
 ---
-title: "Palantir hissesi son bir yılın zirvesinden yüzde 15'in üzerinde geriledi"
+title: "Palantir Hissesi Son Bir Yılın Zirvesinden Yüzde 15'in Üzerinde Geriledi"
 description: "Palantir hissesi, son 12 ayın en yüksek kapanışı olan $209,05 seviyesinin yüzde 16,1 altında; son kapanış $175,40."
 date: 2026-11-02T21:00:00.000Z
 category: "borsa"

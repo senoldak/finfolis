@@ -1,5 +1,5 @@
 ---
-title: "Christopher Wood, Hindistan hisselerindeki ağırlığını artırdı"
+title: "Christopher Wood, Hindistan Hisselerindeki Ağırlığını Artırdı"
 description: "Jefferies stratejisti Christopher Wood, Hindistan piyasasına yönelik iyimserliğini koruyarak hisse ağırlığını yükseltti. Wood, Bitcoin'deki sert düşüşün ardından altını tercih etmeye devam ettiğini belirtti."
 date: 2026-12-12T08:14:26.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 1"
   - etiket: "Bitcoin dip seviyesi"
     deger: "41.000 dolar"
-tablo: {"baslik":"Kritik varlık fiyatları","sutunlar":["Varlık","Fiyat (Dolar)"],"satirlar":[["Bitcoin (Rekor)","126.251"],["Bitcoin (Düşük)","41.000"],["Altın (Taban tahmini)","3.500"],["Altın (Kasım dibi)","3.427"]]}
+tablo: {"baslik":"Kritik Varlık Fiyatları","sutunlar":["Varlık","Fiyat (Dolar)"],"satirlar":[["Bitcoin (Rekor)","126.251"],["Bitcoin (Düşük)","41.000"],["Altın (Taban tahmini)","3.500"],["Altın (Kasım dibi)","3.427"]]}
 why_matters: "Küresel piyasalarda büyük fonların stratejileri, sermaye akışlarının yönü ve teknoloji sektöründeki gelir beklentileri hakkında önemli ipuçları sunuyor."
 key_points:
   - "Hindistan hisse senedi ağırlığı artırıldı"

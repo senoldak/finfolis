@@ -1,5 +1,5 @@
 ---
-title: "Alphabet yapay zeka harcamaları ve riskleri"
+title: "Alphabet Yapay Zeka Harcamaları ve Riskleri"
 description: "Google'ın ana şirketi Alphabet'in yapay zeka yatırımlarına bağlı mali riskleri 98,5 milyar dolara ulaştı. Şirketin düzenleyici kuruma yaptığı son bildirimde bu taahhütlerin detayları paylaşıldı."
 date: 2026-10-29T17:37:58.000Z
 category: "piyasalar"

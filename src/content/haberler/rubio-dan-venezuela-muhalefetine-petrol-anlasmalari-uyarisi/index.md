@@ -1,5 +1,5 @@
 ---
-title: "Rubio'dan Venezuela muhalefetine petrol anlaşmaları uyarısı"
+title: "Rubio'dan Venezuela Muhalefetine Petrol Anlaşmaları Uyarısı"
 description: "Amerika Birleşik Devletleri Dışişleri Bakanı Marco Rubio, 9 Aralık 2026 tarihinde yaptığı açıklamada muhalefeti uyardı ve Trump yönetimi döneminde yapılan petrol anlaşmalarının iptal edilmemesini istedi."
 date: 2026-12-09T20:26:38.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Stripe'ın iştiraki Bridge National Trust Bank faaliyet izni aldı"
+title: "Stripe'ın İştiraki Bridge National Trust Bank Faaliyet İzni Aldı"
 description: "Stripe bünyesindeki Bridge National Trust Bank, ABD Para Birimi Denetleme Ofisi'nden (OCC) nihai faaliyet onayını aldı. Banka, 18 Ocak 2027 tarihinde yürürlüğe girecek GENIUS Yasası öncesinde federal denetim altına giriyor."
 date: 2026-12-22T20:24:03.000Z
 category: "kripto"

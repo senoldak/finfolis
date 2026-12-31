@@ -1,5 +1,5 @@
 ---
-title: "SAP hissesi son bir yılın zirvesinden yüzde 15'in üzerinde geriledi"
+title: "SAP Hissesi Son Bir Yılın Zirvesinden Yüzde 15'in Üzerinde Geriledi"
 description: "SAP hissesi, son 12 ayın en yüksek kapanışı olan €215,75 seviyesinin yüzde 15,1 altında; son kapanış €183,12."
 date: 2026-12-10T21:00:00.000Z
 category: "borsa"

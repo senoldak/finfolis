@@ -1,5 +1,5 @@
 ---
-title: "Batı Avustralya hükümeti yük treni ağını özel sektörden geri alıyor"
+title: "Batı Avustralya Hükümeti Yük Treni Ağını Özel Sektörden Geri Alıyor"
 description: "Batı Avustralya yönetimi, 5.500 kilometrelik yük treni ağını özel şirketten devralmak için 3,1 milyar dolarlık anlaşma imzaladı. Devir işleminin, gerekli onayların ardından 2027 yılının ilk çeyreğinde tamamlanması planlanıyor."
 date: 2026-12-23T05:00:09.000Z
 category: "ekonomi"

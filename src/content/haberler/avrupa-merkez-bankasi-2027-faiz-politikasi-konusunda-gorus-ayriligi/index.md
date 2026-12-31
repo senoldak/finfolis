@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankası'nın 2027 faiz politikası konusunda görüş ayrılığı"
+title: "Avrupa Merkez Bankası'nın 2027 Faiz Politikası Konusunda Görüş Ayrılığı"
 description: "Avrupa Merkez Bankası, 17 Aralık 2026 tarihinde mevduat faizini yüzde 2,75 seviyesine yükseltti. Ekonomistler, bankanın 2027 yılında yeni bir faiz artışına gidip gitmeyeceği konusunda farklı görüşlere sahip."
 date: 2026-12-18T09:16:40.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "8 Şubat 2027"
   olay: "Pablo Hernández de Cos, Avrupa Merkez Bankası başkanlığı görevini Christine Lagarde'dan devralacak."
-tablo: {"baslik":"Euro Bölgesi enflasyon verileri ve tahminleri","sutunlar":["Gösterge","Oran"],"satirlar":[["Kasım 2026 Enflasyonu","yüzde 3,7"],["2027 Enflasyon Tahmini","yüzde 3,1"],["2027 Çekirdek Enflasyon Tahmini","yüzde 2,8"]]}
+tablo: {"baslik":"Euro Bölgesi Enflasyon Verileri ve Tahminleri","sutunlar":["Gösterge","Oran"],"satirlar":[["Kasım 2026 Enflasyonu","yüzde 3,7"],["2027 Enflasyon Tahmini","yüzde 3,1"],["2027 Çekirdek Enflasyon Tahmini","yüzde 2,8"]]}
 why_matters: "Avrupa Merkez Bankası'nın faiz kararları, Euro Bölgesi'ndeki borçlanma maliyetlerini ve ekonomik büyümeyi etkilediği için piyasalar tarafından takip ediliyor."
 key_points:
   - "ECB mevduat faizini yüzde 2,75'e yükseltti."

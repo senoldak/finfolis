@@ -1,5 +1,5 @@
 ---
-title: "Intel, Çin yapay zekâ çipi pazarında Nvidia'nın yerini almayı hedefliyor"
+title: "Intel, Çin Yapay Zekâ Çipi Pazarında Nvidia'nın Yerini Almayı Hedefliyor"
 description: "Intel, Çinli teknoloji devlerinden 2 milyonun üzerinde çip için satın alma taahhüdü aldı. Söz konusu taahhütlerin değerinin 16 milyar dolar ile 22 milyar dolar arasında olduğu belirtiliyor."
 date: 2026-12-22T06:46:22.000Z
 category: "ekonomi"

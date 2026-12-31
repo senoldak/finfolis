@@ -1,5 +1,5 @@
 ---
-title: "Lloyds kurumsal müşteriler için halka açık blok zinciri cüzdanı başlattı"
+title: "Lloyds Kurumsal Müşteriler İçin Halka Açık Blok Zinciri Cüzdanı Başlattı"
 description: "İngiltere merkezli banka, işletmelerin tokenlaştırılmış para piyasası fonlarını alıp satmasını sağlayan cüzdanını duyurdu."
 date: 2026-12-07T09:24:20.000Z
 category: "kripto"

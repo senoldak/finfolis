@@ -1,5 +1,5 @@
 ---
-title: "Hint piyasaları beş günlük yükselişin ardından geriledi"
+title: "Hint Piyasaları Beş Günlük Yükselişin Ardından Geriledi"
 description: "Hindistan borsalarında Nifty 50 endeksi 25.500 puanın altına gerilerken, Sensex endeksi yaklaşık yüzde 1,5 değer kaybetti. Düşüşte metal, bankacılık ve finans hisseleri etkili oldu."
 date: 2026-11-23T09:01:03.000Z
 category: "piyasalar"

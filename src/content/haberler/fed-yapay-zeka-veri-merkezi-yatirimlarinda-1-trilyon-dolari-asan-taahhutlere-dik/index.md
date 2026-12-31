@@ -1,5 +1,5 @@
 ---
-title: "Fed, yapay zekâ veri merkezi yatırımlarında 1 trilyon doları aşan taahhütlere dikkat çekti"
+title: "Fed, Yapay Zekâ Veri Merkezi Yatırımlarında 1 Trilyon Doları Aşan Taahhütlere Dikkat Çekti"
 description: "ABD Merkez Bankası, yedi büyük teknoloji şirketinin henüz başlamamış veri merkezi kiralama sözleşmelerinin 1 trilyon doları aştığını raporladı. Toplam taahhütler, bilanço dışı yükümlülüklerle birlikte 3 trilyon doların üzerine çıkıyor."
 date: 2026-11-29T08:33:59.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "680 milyar dolar"
   - etiket: "Yapay zekayı risk görenlerin oranı"
     deger: "yüzde 87"
-tablo: {"baslik":"Teknoloji şirketlerinin borçlanma verileri","sutunlar":["Kategori","Tutar"],"satirlar":[["Başlamamış kiralama sözleşmeleri","1 trilyon dolar"],["Diğer bilanço dışı yükümlülükler","2 trilyon dolar"],["Gelişmiş bilgi işlem borçlanması","680 milyar dolar"]]}
+tablo: {"baslik":"Teknoloji Şirketlerinin Borçlanma Verileri","sutunlar":["Kategori","Tutar"],"satirlar":[["Başlamamış kiralama sözleşmeleri","1 trilyon dolar"],["Diğer bilanço dışı yükümlülükler","2 trilyon dolar"],["Gelişmiş bilgi işlem borçlanması","680 milyar dolar"]]}
 why_matters: "Yapay zekâ yatırımlarının devasa boyutu, teknoloji şirketlerinin bilançolarını ve bu şirketlere kredi sağlayan bankaların risk profillerini etkileyerek piyasa genelinde bir bağımlılık yaratıyor."
 key_points:
   - "Yedi büyük teknoloji şirketinin başlamamış veri merkezi kiralama taahhütleri 1 trilyon doları aşıyor."

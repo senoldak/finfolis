@@ -1,5 +1,5 @@
 ---
-title: "Apollo CEO'su Marc Rowan'dan yapay zekâ ekosistemi uyarısı"
+title: "Apollo CEO'su Marc Rowan'dan Yapay Zekâ Ekosistemi Uyarısı"
 description: "Apollo Global Management Üst Yöneticisi Marc Rowan, yapay zekâ altyapısının tek bir şirkete bağımlı hale geldiğini belirterek ekosistemin risk altında olduğunu ifade etti. Rowan, bu durumun sektörün finansman yapısını etkilediğine dikkat çekti."
 date: 2026-12-09T19:00:46.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "10 Aralık 2026"
   olay: "Jensen Huang'ın Temsilciler Meclisi İstihbarat Komitesi'nde ifade vermesi planlanıyor."
-tablo: {"baslik":"Nvidia hisse senedi performansı","sutunlar":["Gösterge","Değer"],"satirlar":[["8 Aralık kapanış fiyatı","129,86 dolar"],["52 haftalık zirve","243,37 dolar"],["Zirveye göre değişim","yüzde 47"]]}
-grafik: {"baslik":"Nvidia hisse fiyatı değişimi","simge":"lira","birimEtiket":"Dolar","birim":20,"satirlar":[{"etiket":"52 Haftalık Zirve","metin":"243,37","deger":243.37},{"etiket":"8 Aralık Fiyatı","metin":"129,86","deger":129.86}]}
+tablo: {"baslik":"Nvidia Hisse Senedi Performansı","sutunlar":["Gösterge","Değer"],"satirlar":[["8 Aralık kapanış fiyatı","129,86 dolar"],["52 haftalık zirve","243,37 dolar"],["Zirveye göre değişim","yüzde 47"]]}
+grafik: {"baslik":"Nvidia Hisse Fiyatı Değişimi","simge":"lira","birimEtiket":"Dolar","birim":20,"satirlar":[{"etiket":"52 Haftalık Zirve","metin":"243,37","deger":243.37},{"etiket":"8 Aralık Fiyatı","metin":"129,86","deger":129.86}]}
 why_matters: "Yapay zekâ sektörünün büyümesi için gereken sermayenin büyük ölçüde tek bir çip üreticisi üzerinden sağlanması, finansal piyasalarda sistemik bir risk algısı oluşturuyor."
 key_points:
   - "Nvidia hisseleri 8 Aralık itibarıyla 129,86 dolara geriledi."

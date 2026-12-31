@@ -1,5 +1,5 @@
 ---
-title: "Amerikan borsaları yapay zekâ coşkusunun sönmesiyle yüzde 2 değer kaybetti"
+title: "Amerikan Borsaları Yapay Zekâ Coşkusunun Sönmesiyle Yüzde 2 Değer Kaybetti"
 description: "Amerika Birleşik Devletleri borsaları, Anthropic halka arzının yapay zekâya olan ilgiyi canlandıramaması ve yatırımcıların faiz oranlarını yeniden değerlendirmesiyle geriledi. Tüm büyük endeksler en az yüzde 2 düştü."
 date: 2026-11-19T23:50:33.000Z
 category: "piyasalar"

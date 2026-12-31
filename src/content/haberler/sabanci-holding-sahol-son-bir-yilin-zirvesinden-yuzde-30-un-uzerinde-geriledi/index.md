@@ -1,5 +1,5 @@
 ---
-title: "Sabancı Holding (SAHOL) son bir yılın zirvesinden yüzde 30'un üzerinde geriledi"
+title: "Sabancı Holding (SAHOL) Son Bir Yılın Zirvesinden Yüzde 30'un Üzerinde Geriledi"
 description: "Sabancı Holding (SAHOL), son 12 ayın en yüksek kapanışı olan 112,60 TL seviyesinin yüzde 30,3 altında; son kapanış 78,50 TL."
 date: 2026-11-19T21:00:00.000Z
 category: "borsa"

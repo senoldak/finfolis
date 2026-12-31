@@ -1,5 +1,5 @@
 ---
-title: "Boeing hisseleri 737 üretimindeki yavaşlama nedeniyle düştü"
+title: "Boeing Hisseleri 737 Üretimindeki Yavaşlama Nedeniyle Düştü"
 description: "Boeing, 737 üretim ve teslimat hedeflerini bu yıl tutturamayacağını duyurmasının ardından hisselerinde sert düşüş yaşadı. Şirket, serbest nakit akışı büyüme görünümünü de bir yıl ertelediğini açıkladı."
 date: 2026-10-27T12:17:31.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de banka vergisi artışı endişesi hisseleri düşürdü"
+title: "İngiltere'de Banka Vergisi Artışı Endişesi Hisseleri Düşürdü"
 description: "İngiltere'de banka kârları üzerinden alınan verginin artırılabileceği yönündeki haberler, cuma günü Londra piyasasındaki banka hisselerinde satışlara yol açtı. Banka kârlarına uygulanan ek verginin yüzde 3'ten yüzde 8'e çıkarılması bekleniyor."
 date: 2026-10-16T11:19:29.000Z
 category: "piyasalar"

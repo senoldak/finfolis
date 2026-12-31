@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ tehdidi şirket birleşmelerini artırıyor"
+title: "Yapay Zekâ Tehdidi Şirket Birleşmelerini Artırıyor"
 description: "Goldman Sachs'ın Başkan Yardımcısı Robert Kaplan, yapay zekânın yarattığı risklere karşı şirketlerin savunma amaçlı birleşmelere yöneldiğini söyledi. 2026 yılının ilk dokuz ayında küresel çapta gerçekleşen birleşme ve satın alma işlemlerinin toplam değeri 4,4 trilyon dolara ulaştı."
 date: 2026-12-02T12:41:13.000Z
 category: "piyasalar"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "2 Aralık 2026"
   olay: "Goldman Sachs Başkan Yardımcısı Robert Kaplan'ın piyasa değerlendirmeleri"
-tablo: {"baslik":"Birleşme ve satın alma verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["İşlem Hacmi (9 ay)","4,4 trilyon dolar"],["İşlem Sayısı","32.419"],["Hacim Artışı (yıllık)","yüzde 27"]]}
+tablo: {"baslik":"Birleşme ve Satın Alma Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["İşlem Hacmi (9 ay)","4,4 trilyon dolar"],["İşlem Sayısı","32.419"],["Hacim Artışı (yıllık)","yüzde 27"]]}
 why_matters: "Yapay zekânın yarattığı siber güvenlik riskleri, şirketlerin daha büyük ve dayanıklı yapılar oluşturmak için birleşme ve satın alma faaliyetlerini artırmasına etki ediyor."
 key_points:
   - "2026'nın ilk dokuz ayında birleşme ve satın alma değeri 4,4 trilyon dolar oldu."

@@ -1,5 +1,5 @@
 ---
-title: "IMF Körfez ekonomisinin daralacağını açıkladı"
+title: "IMF Körfez Ekonomisinin Daralacağını Açıkladı"
 description: "Körfez ekonomilerinin bu yıl yüzde 4,8 oranında küçülmesi bekleniyor. Uluslararası Para Fonu, büyüme tahminini aşağı yönlü revize etti."
 date: 2026-10-22T09:38:08.000Z
 category: "ekonomi"

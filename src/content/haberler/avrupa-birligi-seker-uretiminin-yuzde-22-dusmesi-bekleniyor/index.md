@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği şeker üretiminin yüzde 22 düşmesi bekleniyor"
+title: "Avrupa Birliği Şeker Üretiminin Yüzde 22 Düşmesi Bekleniyor"
 description: "Avrupa Komisyonu tahminlerine göre, 2026-27 pazarlama yılında şeker üretimi kuraklık ve azalan ekim alanları nedeniyle 12,9 milyon tona gerileyecek."
 date: 2026-12-28T11:00:37.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1 milyar avro"
   - etiket: "Kapatılan fabrika sayısı"
     deger: "23"
-tablo: {"baslik":"Fransa'da bölgelere göre verim kaybı","sutunlar":["Bölge","Verim düşüş oranı"],"satirlar":[["Yonne","yüzde 79"],["Aube","yüzde 51"],["Île-de-France","yüzde 42"],["Marne","yüzde 38"]]}
+tablo: {"baslik":"Fransa'da Bölgelere Göre Verim Kaybı","sutunlar":["Bölge","Verim düşüş oranı"],"satirlar":[["Yonne","yüzde 79"],["Aube","yüzde 51"],["Île-de-France","yüzde 42"],["Marne","yüzde 38"]]}
 why_matters: "Avrupa'da şeker üretiminin tarihi düşük seviyelere gerilemesi, gıda sanayisinde maliyetleri artırabilir ve bölgenin ithalata olan bağımlılığını derinleştirebilir."
 cover: kapak.png
 coverAlt: "Küresel · Avrupa Birliği şeker üretiminin yüzde 22 düşmesi bekleniyor"

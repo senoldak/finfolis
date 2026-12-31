@@ -1,5 +1,5 @@
 ---
-title: "Nvidia veri merkezi müşterilerinden Çin payını azaltmalarını istedi"
+title: "Nvidia Veri Merkezi Müşterilerinden Çin Payını Azaltmalarını İstedi"
 description: "Çip üreticisi Nvidia, bulut bilişim sağlayıcılarına müşterilerinin en az yüzde 51'inin Çin dışından olması kuralını getirdi. Bu adım, yapay zeka çiplerinin Çinli kuruluşlara ulaşmasını engellemek amacıyla atıldı."
 date: 2026-11-03T05:07:43.000Z
 category: "piyasalar"

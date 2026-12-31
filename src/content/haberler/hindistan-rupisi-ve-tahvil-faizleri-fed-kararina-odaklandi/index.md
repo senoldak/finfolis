@@ -1,5 +1,5 @@
 ---
-title: "Hindistan rupisi ve tahvil faizleri Fed kararına odaklandı"
+title: "Hindistan Rupisi ve Tahvil Faizleri Fed Kararına Odaklandı"
 description: "Hindistan rupisi ve devlet tahvili faizlerinin, ABD Merkez Bankasının (Fed) faiz kararı ve ardından gerçekleşecek portföy akışlarına tepki vermesi bekleniyor."
 date: 2026-12-07T06:15:28.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "ABD 5 yıllık hazine tahvili faiz beklentilerine ilişkin vade sonu"
-tablo: {"baslik":"Kripto para piyasası güncel durum","sutunlar":["Varlık","Fiyat","24s Değişim"],"satirlar":[["Bitcoin","47.877 dolar","yüzde 8,8"],["Ethereum","1.491 dolar","yüzde 7,3"],["Solana","62 dolar","yüzde 5,4"],["XRP","0,786 dolar","yüzde 5,8"],["BNB","465 dolar","yüzde 6"]]}
+tablo: {"baslik":"Kripto Para Piyasası Güncel Durum","sutunlar":["Varlık","Fiyat","24s Değişim"],"satirlar":[["Bitcoin","47.877 dolar","yüzde 8,8"],["Ethereum","1.491 dolar","yüzde 7,3"],["Solana","62 dolar","yüzde 5,4"],["XRP","0,786 dolar","yüzde 5,8"],["BNB","465 dolar","yüzde 6"]]}
 why_matters: "Fed'in faiz kararları ve küresel sermaye akışları, Hindistan gibi gelişmekte olan piyasalarda borçlanma maliyetlerini ve yerel para biriminin değerini doğrudan etkilemektedir."
 key_points:
   - "Hindistan 10 yıllık tahvil faizi yüzde 7,3105 seviyesine yükseldi."

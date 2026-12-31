@@ -1,5 +1,5 @@
 ---
-title: "Amazon yapay zekâ girişimi Instinct ile anlaşma imzaladı"
+title: "Amazon Yapay Zekâ Girişimi Instinct ile Anlaşma İmzaladı"
 description: "E-ticaret devi, daha önce dış kaynaklı yapay zekâ botlarına uyguladığı engeli bu ortaklıkla kaldırdı ve anlaşma 21 Aralık 2026 tarihinde duyuruldu."
 date: 2026-12-21T15:05:13.000Z
 category: "piyasalar"

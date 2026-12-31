@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arz için başvuru yaptı"
+title: "Anthropic Halka Arz İçin Başvuru Yaptı"
 description: "Yapay zeka geliştiricisi Anthropic, ilk halka arzında 64 milyar dolara kadar para toplamayı hedefliyor. Şirket, bu adımla 1,4 trilyon dolara kadar değerlemeye ulaşabilir."
 date: 2026-11-11T05:25:53.000Z
 category: "ekonomi"

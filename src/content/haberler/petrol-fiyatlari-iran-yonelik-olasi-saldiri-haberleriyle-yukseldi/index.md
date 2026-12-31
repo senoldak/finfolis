@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları İran'a yönelik olası saldırı haberleriyle yükseldi"
+title: "Petrol Fiyatları İran'a Yönelik Olası Saldırı Haberleriyle Yükseldi"
 description: "ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri adımları değerlendirdiği haberleri petrol fiyatlarında artışa yol açtı. Brent petrolün varil fiyatı yüzde 5,3 yükselerek 88,80 dolar seviyesine çıktı."
 date: 2026-12-31T09:29:12.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 44"
   - etiket: "WTI yıllık artış tahmini"
     deger: "yüzde 39"
-tablo: {"baslik":"Petrol fiyatlarında günlük değişim","sutunlar":["Petrol Türü","Değişim (yüzde)","Fiyat (dolar)"],"satirlar":[["Brent","4,3","87,88"],["WTI","4,4","79,75"]]}
+tablo: {"baslik":"Petrol Fiyatlarında Günlük Değişim","sutunlar":["Petrol Türü","Değişim (yüzde)","Fiyat (dolar)"],"satirlar":[["Brent","4,3","87,88"],["WTI","4,4","79,75"]]}
 why_matters: "Hürmüz Boğazı'ndaki tedarik aksaklıkları ve bölgedeki jeopolitik gerilimler, enerji piyasalarında fiyat dalgalanmalarını tetikleyen temel unsurlar olarak öne çıkıyor."
 key_points:
   - "Brent petrolün varil fiyatı 88,80 dolara yükseldi."

@@ -1,5 +1,5 @@
 ---
-title: "Hint bilişim sektörü hisseleri haftalık kazançta son 18 yılın en yüksek seviyesine ulaştı"
+title: "Hint Bilişim Sektörü Hisseleri Haftalık Kazançta Son 18 Yılın En Yüksek Seviyesine Ulaştı"
 description: "Hint bilişim sektörü, HCLTech gibi şirketlerin beklenenden iyi gelen çeyrek sonuçlarıyla haftalık bazda yüzde 11,7 artış kaydetti. Bu yükseliş, sektörün 18 yıldaki en büyük haftalık rallisi olarak kaydedildi."
 date: 2026-10-17T04:16:40.000Z
 category: "piyasalar"

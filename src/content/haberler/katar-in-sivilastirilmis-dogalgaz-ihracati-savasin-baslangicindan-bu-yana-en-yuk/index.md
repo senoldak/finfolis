@@ -1,5 +1,5 @@
 ---
-title: "Katar'ın sıvılaştırılmış doğalgaz ihracatı savaşın başlangıcından bu yana en yüksek seviyesinde"
+title: "Katar'ın Sıvılaştırılmış Doğalgaz İhracatı Savaşın Başlangıcından Bu Yana En Yüksek Seviyesinde"
 description: "Katar'ın sıvılaştırılmış doğalgaz ihracatı, Hürmüz Boğazı'ndaki aksamalara rağmen savaşın başından bu yana en yüksek seviyeye ulaştı. Kasım ayında 3,3 milyon ton ihracat yapılması öngörülüyor."
 date: 2026-11-27T13:40:43.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "20 milyar dolar"
   - etiket: "Kayıp ihracat oranı"
     deger: "yüzde 17"
-grafik: {"baslik":"Katar'ın aylık LNG yüklemeleri","simge":"sepet","birimEtiket":"yükleme","birim":2.5,"satirlar":[{"etiket":"Eylül","metin":"21","deger":21},{"etiket":"Geçen Ay","metin":"35","deger":35},{"etiket":"Bu Ay","metin":"41","deger":41}]}
+grafik: {"baslik":"Katar'ın Aylık LNG Yüklemeleri","simge":"sepet","birimEtiket":"yükleme","birim":2.5,"satirlar":[{"etiket":"Eylül","metin":"21","deger":21},{"etiket":"Geçen Ay","metin":"35","deger":35},{"etiket":"Bu Ay","metin":"41","deger":41}]}
 why_matters: "Katar'ın LNG ihracatındaki hareketlilik ve altyapı hasarları, küresel enerji arzı ile fiyatları doğrudan etkilediği için önem taşır."
 key_points:
   - "Kasım ayında 41 LNG yüklemesi kaydedildi"

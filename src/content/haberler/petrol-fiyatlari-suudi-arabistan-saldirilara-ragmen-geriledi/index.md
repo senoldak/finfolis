@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Suudi Arabistan'daki saldırılara rağmen geriledi"
+title: "Petrol Fiyatları Suudi Arabistan'daki Saldırılara Rağmen Geriledi"
 description: "ABD'de ham petrol stoklarının artmasıyla petrol fiyatları düşüş gösterdi. Brent petrol varil başına 88,62 dolara geriledi."
 date: 2026-12-30T02:08:06.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Aralık 2026"
   olay: "ABD Enerji Bilgi İdaresi'nin haftalık stok raporunun açıklanması"
-tablo: {"baslik":"Petrol türlerine göre fiyat değişimleri","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent","88,62","0,84"],["WTI","78,46","0,60"]]}
+tablo: {"baslik":"Petrol Türlerine Göre Fiyat Değişimleri","sutunlar":["Petrol Türü","Fiyat (Dolar)","Değişim (Yüzde)"],"satirlar":[["Brent","88,62","0,84"],["WTI","78,46","0,60"]]}
 why_matters: "Petrol fiyatlarındaki değişimler, küresel enerji maliyetlerini ve jeopolitik risk algısını doğrudan etkilediği için piyasalar tarafından yakından izlenmektedir."
 key_points:
   - "ABD ham petrol stokları geçen hafta 8,5 milyon varil arttı."

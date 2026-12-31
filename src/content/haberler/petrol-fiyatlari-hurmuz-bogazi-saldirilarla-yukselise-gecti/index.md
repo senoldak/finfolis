@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Hürmüz Boğazı'ndaki saldırılarla yükselişe geçti"
+title: "Petrol Fiyatları Hürmüz Boğazı'ndaki Saldırılarla Yükselişe Geçti"
 description: "Brent petrolün varil fiyatı 90,56 dolar seviyesine çıktı. Hürmüz Boğazı'ndaki tanker saldırıları küresel arz endişelerini tetikledi."
 date: 2026-12-29T03:30:31.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "Yüzde 48"
   - etiket: "Stratejik Rezerv"
     deger: "255,7 milyon varil"
-grafik: {"baslik":"Petrol türlerine göre varil fiyatları","simge":"sepet","birimEtiket":"Dolar","birim":5,"satirlar":[{"etiket":"Brent Petrol","metin":"90,56","deger":90.56},{"etiket":"WTI Petrol","metin":"80,33","deger":80.33}]}
+grafik: {"baslik":"Petrol Türlerine Göre Varil Fiyatları","simge":"sepet","birimEtiket":"Dolar","birim":5,"satirlar":[{"etiket":"Brent Petrol","metin":"90,56","deger":90.56},{"etiket":"WTI Petrol","metin":"80,33","deger":80.33}]}
 why_matters: "Hürmüz Boğazı'ndaki güvenlik endişeleri, küresel petrol arzının önemli bir kısmının bu bölgeden geçmesi nedeniyle enerji fiyatları üzerinde doğrudan etkili oluyor."
 key_points:
   - "Brent petrolün varil fiyatı 90,56 dolara yükseldi"

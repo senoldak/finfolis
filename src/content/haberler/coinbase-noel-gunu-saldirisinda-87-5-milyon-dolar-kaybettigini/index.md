@@ -1,5 +1,5 @@
 ---
-title: "Coinbase, Noel Günü saldırısında 87,5 milyon dolar kaybettiğini doğruladı"
+title: "Coinbase, Noel Günü Saldırısında 87,5 Milyon Dolar Kaybettiğini Doğruladı"
 description: "Kripto para borsası Coinbase, Noel Günü gerçekleşen bir siber saldırı sonucunda yaklaşık 87,5 milyon dolar zarar ettiğini açıkladı. Şirket, bu kaybın üçüncü çeyrek sonundaki nakit varlıklarının yaklaşık yüzde 1'ine denk geldiğini belirtti."
 date: 2026-12-30T03:58:16.000Z
 category: "kripto"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "21Shares, 9 adet ABD kripto borsa yatırım fonunu (ETF) kapatacak."
-tablo: {"baslik":"Saldırıya ilişkin finansal veriler","sutunlar":["İşlem Türü","Tutar (Milyon Dolar)"],"satirlar":[["Gerçekleşen Kayıp","87,5"],["Engellenen İşlemler","16,2"],["Geri Kazanılan Tutar","11"]]}
-grafik: {"baslik":"Saldırıya ilişkin finansal veriler","simge":"banka","birimEtiket":"milyon dolar","birim":5,"satirlar":[{"etiket":"BitOK tahmini","metin":"87,6","deger":87.6},{"etiket":"Coinbase kaybı","metin":"87,5","deger":87.5},{"etiket":"Engellenen işlem","metin":"16,2","deger":16.2},{"etiket":"Geri kazanılan","metin":"11","deger":11}]}
+tablo: {"baslik":"Saldırıya İlişkin Finansal Veriler","sutunlar":["İşlem Türü","Tutar (Milyon Dolar)"],"satirlar":[["Gerçekleşen Kayıp","87,5"],["Engellenen İşlemler","16,2"],["Geri Kazanılan Tutar","11"]]}
+grafik: {"baslik":"Saldırıya İlişkin Finansal Veriler","simge":"banka","birimEtiket":"milyon dolar","birim":5,"satirlar":[{"etiket":"BitOK tahmini","metin":"87,6","deger":87.6},{"etiket":"Coinbase kaybı","metin":"87,5","deger":87.5},{"etiket":"Engellenen işlem","metin":"16,2","deger":16.2},{"etiket":"Geri kazanılan","metin":"11","deger":11}]}
 why_matters: "Coinbase'in açıklaması, büyük kripto para borsalarının ağ güvenliği ve doğrulama süreçlerindeki teknik açıkların, kurumsal varlıklar üzerinde oluşturabileceği finansal riskleri ortaya koyuyor."
 key_points:
   - "Coinbase, Noel Günü gerçekleşen saldırıda yaklaşık 87,5 milyon dolar kaybettiğini doğruladı."

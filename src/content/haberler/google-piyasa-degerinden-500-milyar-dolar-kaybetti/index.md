@@ -1,5 +1,5 @@
 ---
-title: "Google piyasa değerinden 500 milyar dolar kaybetti"
+title: "Google Piyasa Değerinden 500 Milyar Dolar Kaybetti"
 description: "Google'ın çatı şirketi Alphabet, yapay zeka yatırımlarının arama motoru gelirlerini etkilemesiyle borsada büyük bir düşüş yaşadı. Şirketin piyasa değeri perşembe günü 500 milyar dolar azaldı."
 date: 2026-10-29T21:37:58.000Z
 category: "ekonomi"

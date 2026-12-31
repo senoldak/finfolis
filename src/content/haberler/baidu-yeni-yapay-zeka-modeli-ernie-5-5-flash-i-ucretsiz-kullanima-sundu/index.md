@@ -1,5 +1,5 @@
 ---
-title: "Baidu, yeni yapay zekâ modeli ERNIE 5.5 Flash'ı ücretsiz kullanıma sundu"
+title: "Baidu, Yeni Yapay Zekâ Modeli ERNIE 5.5 Flash'ı Ücretsiz Kullanıma Sundu"
 description: "Çin merkezli teknoloji şirketi Baidu, yüksek hızlı akıl yürütme yeteneğine sahip yeni yapay zekâ modeli ERNIE 5.5 Flash'ı geliştiricilerin erişimine açtı. Apache 2.0 lisansıyla sunulan model, ticari ürün geliştirmede kullanılabiliyor."
 date: 2026-11-25T22:38:09.000Z
 category: "borsa"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.MIs0W0Domjf41pQA.PgoWL5wlKGCXSdLuC7Zm6zceDBS/PbQ7KCPr6fml2SJScChqt/0cwRK9WNccnGHGKpkqjAoSG5/59P0giN8Xz3EcTNN8lPf7pSWbHMatvkLdAQJ4rPYPCj8Jqiuy06+Vw3D3ENEpGAdZJapDfBV+ucgaoPwC5DFuTHgwdko="
-tablo: {"baslik":"Yapay zeka modellerinin Terminal-Bench 4.0 performansları","sutunlar":["Model","Başarı Oranı"],"satirlar":[["ERNIE 5.5 Flash","yüzde 46,5"],["DeepSeek V4.1 Flash","yüzde 42,3"],["GLM-5.3-Flash","yüzde 35,8"],["GPT-6.1 Sol","yüzde 56,1"]]}
+tablo: {"baslik":"Yapay Zeka Modellerinin Terminal-Bench 4.0 Performansları","sutunlar":["Model","Başarı Oranı"],"satirlar":[["ERNIE 5.5 Flash","yüzde 46,5"],["DeepSeek V4.1 Flash","yüzde 42,3"],["GLM-5.3-Flash","yüzde 35,8"],["GPT-6.1 Sol","yüzde 56,1"]]}
 why_matters: "Şirketlerin kendi altyapılarında çalıştırabilecekleri güçlü yapay zekâ modellerinin ücretsiz ve ticari kullanıma uygun şekilde sunulması, geliştiricilerin maliyetlerini düşürürken bulut bilişim hizmetlerine olan talebi etkileyebiliyor."
 cover: kapak.png
 coverAlt: "Küresel · Baidu, yeni yapay zekâ modeli ERNIE 5.5 Flash'ı ücretsiz kullanıma sundu"

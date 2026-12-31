@@ -1,5 +1,5 @@
 ---
-title: "Hornsea 3 açık deniz rüzgâr çiftliği elektrik üretimine başladı"
+title: "Hornsea 3 Açık Deniz Rüzgâr Çiftliği Elektrik Üretimine Başladı"
 description: "İngiltere'nin Norfolk kıyılarında kurulan dünyanın en büyük rüzgâr çiftliğinde ilk elektrik üretimi 25 Aralık 2026 tarihinde gerçekleştirildi."
 date: 2026-12-25T22:00:00.000Z
 category: "piyasalar"

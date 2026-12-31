@@ -1,5 +1,5 @@
 ---
-title: "SK Hynix yapay zekâ ve yarı iletken sektörüne yatırım yapacak"
+title: "SK Hynix Yapay Zekâ ve Yarı İletken Sektörüne Yatırım Yapacak"
 description: "Güney Koreli çip üreticisi SK Hynix, yapay zekâ ve yarı iletken alanında değerlendirilmek üzere 10 milyar dolar tutarında bir fon yatırımı gerçekleştireceğini duyurdu. Yatırımın 2027 yılında hayata geçirileceği bildirildi."
 date: 2026-12-23T22:48:00.000Z
 category: "ekonomi"

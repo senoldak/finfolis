@@ -1,5 +1,5 @@
 ---
-title: "Moody's Fransa'nın notunu korudu"
+title: "Moody's Fransa'nın Notunu Korudu"
 description: "Moody's, piyasalardaki not indirimi beklentisine karşın Fransa'nın egemen borç notunu Aa3 ve görünümünü negatif olarak korudu. Uzmanlar bu kararın bir güven oyu değil, kısa süreli bir rahatlama olduğunu belirtiyor."
 date: 2026-10-24T07:21:15.000Z
 category: "ekonomi"

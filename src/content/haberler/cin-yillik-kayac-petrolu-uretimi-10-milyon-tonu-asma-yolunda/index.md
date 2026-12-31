@@ -1,5 +1,5 @@
 ---
-title: "Çin'in yıllık kayaç petrolü üretimi 10 milyon tonu aşma yolunda"
+title: "Çin'in Yıllık Kayaç Petrolü Üretimi 10 Milyon Tonu Aşma Yolunda"
 description: "PetroChina'nın tahminlerine göre Çin'in yıllık kayaç petrolü üretimi 10 milyon ton sınırını geçmeye hazırlanıyor. Üretim hacmi, teknolojik gelişmelerin etkisiyle 2018'den bu yana 10 kattan fazla arttı."
 date: 2026-12-14T23:00:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2030"
   olay: "Çin'in kayaç gazı üretiminde yıllık 80-100 milyar metreküp hedefine ulaşması bekleniyor."
-tablo: {"baslik":"Çin petrol ve gaz üretim verileri","sutunlar":["Gösterge","Miktar","Birim"],"satirlar":[["2024 Kayaç Petrolü Üretimi","8,5","milyon ton"],["2025 Kayaç Petrolü Hedefi","10","milyon ton"],["Günlük Toplam Üretim","5,5","milyon varil"],["Günlük Toplam Tüketim","16,37","milyon varil"],["Kayaç Gazı Üretimi (Geçen Yıl)","27","milyar m3"]]}
+tablo: {"baslik":"Çin Petrol ve Gaz Üretim Verileri","sutunlar":["Gösterge","Miktar","Birim"],"satirlar":[["2024 Kayaç Petrolü Üretimi","8,5","milyon ton"],["2025 Kayaç Petrolü Hedefi","10","milyon ton"],["Günlük Toplam Üretim","5,5","milyon varil"],["Günlük Toplam Tüketim","16,37","milyon varil"],["Kayaç Gazı Üretimi (Geçen Yıl)","27","milyar m3"]]}
 why_matters: "Dünyanın en büyük petrol ithalatçısı olan Çin'in yerli kayaç kaynaklarını devreye alması, ülkenin dış enerji bağımlılığını azaltma çabaları açısından kritik önem taşıyor."
 key_points:
   - "Kayaç petrolü üretimi 2018'den bu yana 10 kattan fazla arttı"

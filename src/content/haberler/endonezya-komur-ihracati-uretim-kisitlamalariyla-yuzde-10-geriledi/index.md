@@ -1,5 +1,5 @@
 ---
-title: "Endonezya'nın kömür ihracatı üretim kısıtlamalarıyla yüzde 10 geriledi"
+title: "Endonezya'nın Kömür İhracatı Üretim Kısıtlamalarıyla Yüzde 10 Geriledi"
 description: "Endonezya'nın kömür sevkiyatları, madencilik faaliyetlerindeki yavaşlama ve artan iç talep nedeniyle 2026 yılında yüzde 10 düştü. Dünyanın en büyük kömür ihracatçısı olan ülke, fiyatları desteklemek amacıyla yıllık üretim hedefini 2025 seviyelerinin yüzde 14 indirdi."
 date: 2026-12-10T22:00:57.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 14"
   - etiket: "Supramax talep düşüşü"
     deger: "yüzde 4"
-tablo: {"baslik":"Endonezya kömür üretim hedefleri ve gerçekleşmeler","sutunlar":["Dönem","Miktar (milyon ton)"],"satirlar":[["2026 Hedef","700"],["Ocak-Ekim 2026 Gerçekleşen","650"],["2027 Hedef","650-700"]]}
+tablo: {"baslik":"Endonezya Kömür Üretim Hedefleri ve Gerçekleşmeler","sutunlar":["Dönem","Miktar (milyon ton)"],"satirlar":[["2026 Hedef","700"],["Ocak-Ekim 2026 Gerçekleşen","650"],["2027 Hedef","650-700"]]}
 why_matters: "Endonezya'nın küresel kömür arzındaki baskın konumu nedeniyle, ülkedeki üretim ve ihracat politikaları enerji fiyatları ile deniz taşımacılığı üzerinde doğrudan etkili olmaktadır."
 key_points:
   - "Endonezya'nın kömür ihracatı 2026 yılında yüzde 10 oranında düştü."

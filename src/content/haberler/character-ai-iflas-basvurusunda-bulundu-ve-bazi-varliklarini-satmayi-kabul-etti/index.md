@@ -1,5 +1,5 @@
 ---
-title: "Character.ai iflas başvurusunda bulundu ve bazı varlıklarını satmayı kabul etti"
+title: "Character.ai İflas Başvurusunda Bulundu ve Bazı Varlıklarını Satmayı Kabul Etti"
 description: "Character.ai, ABD'de iflas başvurusunda bulunarak bazı varlıklarını 20 milyon dolara satmak üzere anlaşma sağladı. Şirket, satış sürecinde operasyonlarını sürdürmeyi amaçlıyor."
 date: 2026-10-13T04:26:58.000Z
 category: "ekonomi"

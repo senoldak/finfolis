@@ -1,5 +1,5 @@
 ---
-title: "Türkiye cari işlemler dengesi ekim ayında 1,04 milyar dolar fazla verdi"
+title: "Türkiye Cari İşlemler Dengesi Ekim Ayında 1,04 Milyar Dolar Fazla Verdi"
 description: "Türkiye Cumhuriyet Merkez Bankası verilerine göre, cari işlemler dengesi ekim ayında 1,04 milyar dolar fazla kaydetti. Bu rakam, bir önceki yılın aynı ayında 449 milyon dolar seviyesindeydi."
 date: 2026-12-11T09:23:48.000Z
 category: "ekonomi"

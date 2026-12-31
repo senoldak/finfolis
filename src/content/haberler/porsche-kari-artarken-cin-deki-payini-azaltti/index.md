@@ -1,5 +1,5 @@
 ---
-title: "Porsche kârı artarken Çin'deki payını azalttı"
+title: "Porsche Kârı Artarken Çin'deki Payını Azalttı"
 description: "Alman otomobil üreticisi Porsche, yılın ilk dokuz ayında faaliyet kârının 1,74 milyar euroya yükseldiğini açıkladı. Şirket, zorlaşan pazar koşulları nedeniyle Çin'deki varlığını önemli ölçüde azalttığını duyurdu."
 date: 2026-10-27T10:08:51.000Z
 category: "piyasalar"

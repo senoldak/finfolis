@@ -1,5 +1,5 @@
 ---
-title: "SK Hynix çip birimi Solidigm'in Amerika Birleşik Devletleri halka arzını askıya aldı"
+title: "SK Hynix Çip Birimi Solidigm'in Amerika Birleşik Devletleri Halka Arzını Askıya Aldı"
 description: "SK Hynix, piyasa oynaklığı ve düzenleyici endişeler nedeniyle Solidigm'in Amerika Birleşik Devletleri halka arz planını durdurdu. İlk halka arz planlarının 15 milyar dolar gelir getirebileceği belirtiliyordu."
 date: 2026-10-23T04:45:00.000Z
 category: "ekonomi"

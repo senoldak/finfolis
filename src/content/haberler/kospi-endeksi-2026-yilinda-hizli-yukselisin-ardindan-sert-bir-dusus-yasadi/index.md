@@ -1,5 +1,5 @@
 ---
-title: "Kospi endeksi 2026 yılında hızlı yükselişin ardından sert bir düşüş yaşadı"
+title: "Kospi Endeksi 2026 Yılında Hızlı Yükselişin Ardından Sert Bir Düşüş Yaşadı"
 description: "Güney Kore'nin Kospi endeksi, yapay zekâ temasının zayıflamasıyla haziran ayındaki yüzde 116'lık zirvesinden gerileyerek yıllık kazancını yüzde 17'ye indirdi. Yabancı yatırımcıların piyasadan çektiği 154 milyar dolarlık rekor sermaye çıkışı düşüşü derinleştirdi."
 date: 2026-11-29T00:26:26.000Z
 category: "piyasalar"

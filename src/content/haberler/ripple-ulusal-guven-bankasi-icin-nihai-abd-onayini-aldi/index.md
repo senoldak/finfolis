@@ -1,5 +1,5 @@
 ---
-title: "Ripple ulusal güven bankası için nihai ABD onayını aldı"
+title: "Ripple Ulusal Güven Bankası İçin Nihai ABD Onayını Aldı"
 description: "Ripple, ulusal güven bankası için Para Denetleme Ofisinden nihai onayı aldı. Onay, şirketin RLUSD sabit coini destekleyen rezervleri yönetmesinin önünü açıyor."
 date: 2026-10-27T00:06:41.000Z
 category: "kripto"

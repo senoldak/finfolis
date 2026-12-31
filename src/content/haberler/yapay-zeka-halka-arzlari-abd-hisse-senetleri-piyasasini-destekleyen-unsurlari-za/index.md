@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ halka arzları ABD hisse senetleri piyasasını destekleyen unsurları zayıflatıyor"
+title: "Yapay Zekâ Halka Arzları ABD Hisse Senetleri Piyasasını Destekleyen Unsurları Zayıflatıyor"
 description: "Yapay zekâ alanındaki dev halka arzlar ve hisse ihraçları, ABD hisse senedi piyasalarını destekleyen unsurları zayıflatıyor. Federal Reserve verilerine göre net sermaye ihraçları bu yılın ikinci çeyreğinde 612,8 milyar dolara ulaştı."
 date: 2026-11-30T06:02:37.000Z
 category: "ekonomi"

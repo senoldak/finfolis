@@ -1,5 +1,5 @@
 ---
-title: "Siber Pazartesi satışlarının 15 milyar doları aşması bekleniyor"
+title: "Siber Pazartesi Satışlarının 15 Milyar Doları Aşması Bekleniyor"
 description: "Adobe Analytics verilerine göre Siber Pazartesi çevrimiçi harcamalarının bu yıl yüzde 7 ile yüzde 10 arasında büyümesi bekleniyor. Beş günlük Şükran Günü alışveriş döneminde tüketicilerin toplamda 47,5 milyar doların üzerinde harcama yapması öngörülüyor."
 date: 2026-11-30T13:17:11.000Z
 category: "piyasalar"

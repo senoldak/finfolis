@@ -1,5 +1,5 @@
 ---
-title: "Lululemon üçüncü çeyrek finansal sonuçlarını açıklamaya hazırlanıyor"
+title: "Lululemon Üçüncü Çeyrek Finansal Sonuçlarını Açıklamaya Hazırlanıyor"
 description: "Kanadalı spor giyim markası Lululemon, azalan talep ve hisselerindeki sert düşüşün gölgesinde üçüncü çeyrek bilançosunu duyuracak. Şirket hisseleri, yılbaşından bu yana yüzde 53,4 değer kaybetti."
 date: 2026-12-08T07:21:00.000Z
 category: "ekonomi"

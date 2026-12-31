@@ -1,5 +1,5 @@
 ---
-title: "Morgan Stanley 2028 yılına kadar ABD veri merkezleri için 70 gigavatlık enerji açığı öngörüyor"
+title: "Morgan Stanley 2028 Yılına Kadar ABD Veri Merkezleri İçin 70 Gigavatlık Enerji Açığı Öngörüyor"
 description: "Morgan Stanley tarafından yapılan hesaplamalara göre ABD'deki veri merkezi geliştiricileri 2028 yılına kadar 70 gigavatlık bir enerji açığıyla karşı karşıya bulunuyor. Artan enerji talebi, arzın hızla önüne geçerek sektörde yeni bir darboğaz yaratıyor."
 date: 2026-11-01T20:04:10.000Z
 category: "kripto"

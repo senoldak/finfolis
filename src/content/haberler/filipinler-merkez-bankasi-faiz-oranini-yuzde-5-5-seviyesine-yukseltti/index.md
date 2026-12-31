@@ -1,5 +1,5 @@
 ---
-title: "Filipinler merkez bankası faiz oranını yüzde 5,5 seviyesine yükseltti"
+title: "Filipinler Merkez Bankası Faiz Oranını Yüzde 5,5 Seviyesine Yükseltti"
 description: "Filipinler merkez bankası, artan enflasyonla mücadele etmek ve peso'yu desteklemek amacıyla faiz oranını 0,5 puan artırarak yüzde 5,5 seviyesine çıkardı. Eylülde enflasyon yüzde 7,2 olarak gerçekleşti."
 date: 2026-10-22T09:46:26.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "22 Ekim 2026"
   olay: "Bangko Sentral ng Pilipinas faiz kararını açıkladı ve basın toplantısı düzenledi."
-grafik: {"baslik":"Filipinler enflasyon tahminleri ve hedefi","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Eylül enflasyonu","metin":"7,2","deger":7.2},{"etiket":"2026 tahmini","metin":"6,1","deger":6.1},{"etiket":"2027 tahmini","metin":"6","deger":6},{"etiket":"Banka hedefi","metin":"3","deger":3}]}
+grafik: {"baslik":"Filipinler Enflasyon Tahminleri ve Hedefi","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Eylül enflasyonu","metin":"7,2","deger":7.2},{"etiket":"2026 tahmini","metin":"6,1","deger":6.1},{"etiket":"2027 tahmini","metin":"6","deger":6},{"etiket":"Banka hedefi","metin":"3","deger":3}]}
 why_matters: "Filipinler merkez bankasının faiz artışı, artan enflasyon baskıları ve zayıflayan para birimi karşısında ekonomide atılan önemli bir para politikası adımını oluşturuyor."
 key_points:
   - "Faiz oranı 0,5 puan artırılarak yüzde 5,5 seviyesine çıkarıldı."

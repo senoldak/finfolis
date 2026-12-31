@@ -1,5 +1,5 @@
 ---
-title: "Limanlar mavi ekonominin dönüştürücü merkezleri olabilir"
+title: "Limanlar Mavi Ekonominin Dönüştürücü Merkezleri Olabilir"
 description: "Okyanus ekonomisinin değeri 2,6 trilyon ile 5,1 trilyon dolar arasında değişiyor ve küresel ticaretin yüzde 80'den fazlası deniz yoluyla taşınıyor. Küresel liman altyapı pazarının 2023 yılında 164,5 milyar dolardan 2032 yılına kadar yüzde 70'e yakın büyümesi öngörülüyor."
 date: 2026-10-20T05:27:53.000Z
 category: "piyasalar"

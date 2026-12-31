@@ -1,5 +1,5 @@
 ---
-title: "İran kış aylarında elektrik ve gaz kesintileriyle karşı karşıya"
+title: "İran Kış Aylarında Elektrik ve Gaz Kesintileriyle Karşı Karşıya"
 description: "İran'da kış aylarında günlük doğal gaz açığı 430 milyon metreküpe ulaşabilir. Savaş ve yaptırımlar enerji krizini derinleştirirken ülke genelinde kesintiler yaşanıyor."
 date: 2026-12-05T20:00:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Aralık 2026"
   olay: "Gaz kuyularının ve boru hattının üretime katkı sağlaması bekleniyor"
-grafik: {"baslik":"İran elektrik üretim kaynakları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Doğal gaz","metin":"86","deger":86},{"etiket":"Petrol santralleri","metin":"7","deger":7},{"etiket":"Hidroelektrik","metin":"5","deger":5},{"etiket":"Nükleer enerji","metin":"2","deger":2}]}
+grafik: {"baslik":"İran Elektrik Üretim Kaynakları","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Doğal gaz","metin":"86","deger":86},{"etiket":"Petrol santralleri","metin":"7","deger":7},{"etiket":"Hidroelektrik","metin":"5","deger":5},{"etiket":"Nükleer enerji","metin":"2","deger":2}]}
 why_matters: "Savaş ve yaptırımların derinleştirdiği enerji krizi, İran genelinde kış aylarında günlük kesintilere ve sıkı rasyonel önlemlere yol açıyor."
 key_points:
   - "Günlük doğal gaz açığı 430 milyon metreküpe ulaşabilir"

@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği'nden Amazon ve Microsoft'un bulut hizmetlerine yeni rekabet kuralları"
+title: "Avrupa Birliği'nden Amazon ve Microsoft'un Bulut Hizmetlerine Yeni Rekabet Kuralları"
 description: "Avrupa Birliği, pazar konumları nedeniyle Amazon ve Microsoft'un bulut bilişim hizmetlerini Dijital Pazarlar Yasası kapsamına aldı. Şirketlerin yeni kurallara uyum sağlaması için altı aylık süresi bulunuyor."
 date: 2026-12-08T08:56:06.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 14"
   - etiket: "Uyum süresi"
     deger: "6 ay"
-grafik: {"baslik":"Küresel bulut pazarı pazar payları","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Amazon Web Services","metin":"28","deger":28},{"etiket":"Microsoft Azure","metin":"21","deger":21},{"etiket":"Google Cloud","metin":"14","deger":14}]}
+grafik: {"baslik":"Küresel Bulut Pazarı Pazar Payları","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Amazon Web Services","metin":"28","deger":28},{"etiket":"Microsoft Azure","metin":"21","deger":21},{"etiket":"Google Cloud","metin":"14","deger":14}]}
 why_matters: "Bu düzenleme, Avrupa'daki bulut bilişim pazarında rekabet koşullarını yeniden düzenleyerek büyük teknoloji firmalarının platformlarındaki uygulamalarını Dijital Pazarlar Yasası ile sınırlandırmayı hedefliyor."
 key_points:
   - "AWS ve Microsoft Azure, Dijital Pazarlar Yasası kapsamına alındı."

@@ -1,5 +1,5 @@
 ---
-title: "Microsoft CEO'su Satya Nadella'dan yapay zekâ destekli siber saldırı uyarısı"
+title: "Microsoft CEO'su Satya Nadella'dan Yapay Zekâ Destekli Siber Saldırı Uyarısı"
 description: "Microsoft CEO'su Satya Nadella, yapay zekâ destekli siber saldırıların savunma maliyetlerini artırarak dünya ekonomisi üzerinde kalıcı bir yük oluşturabileceğini söyledi. Nadella, yapay zekânın saldırganlara hız kazandırdığını belirtti."
 date: 2026-12-21T22:39:49.000Z
 category: "ekonomi"

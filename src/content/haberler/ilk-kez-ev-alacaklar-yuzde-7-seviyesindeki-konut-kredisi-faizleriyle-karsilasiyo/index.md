@@ -1,5 +1,5 @@
 ---
-title: "İlk kez ev alacaklar yüzde 7 seviyesindeki konut kredisi faizleriyle karşılaşıyor"
+title: "İlk Kez Ev Alacaklar Yüzde 7 Seviyesindeki Konut Kredisi Faizleriyle Karşılaşıyor"
 description: "İlk kez ev sahibi olacaklar, yüzde 7'yi aşan konut kredisi faizleri ve yüksek ev fiyatları nedeniyle zorlanıyor. Bu durumdaki alıcıların dörtte biri peşinat için ailesinden destek alıyor."
 date: 2026-11-06T07:58:00.000Z
 category: "ekonomi"

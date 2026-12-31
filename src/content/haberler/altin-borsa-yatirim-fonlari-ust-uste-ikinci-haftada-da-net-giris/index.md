@@ -1,5 +1,5 @@
 ---
-title: "Altın borsa yatırım fonları üst üste ikinci haftada da net giriş kaydetti"
+title: "Altın Borsa Yatırım Fonları Üst Üste İkinci Haftada da Net Giriş Kaydetti"
 description: "Fiziksel destekli altın borsa yatırım fonları, geçen hafta 711 milyon dolarlık net girişle yatırımcı ilgisini korudu. Bu gelişme, fonların üst üste ikinci kez haftayı artıda kapatmasını sağladı."
 date: 2026-12-21T16:51:01.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3.625 dolar"
   - etiket: "Yılbaşından bu yana değişim"
     deger: "Yüzde 16"
-tablo: {"baslik":"Yılbaşından bu yana altın ETF girişleri (milyar dolar)","sutunlar":["Ülke","Miktar"],"satirlar":[["İngiltere","10,8"],["Çin","9,02"],["Hindistan","6"],["İsviçre","4,14"]]}
+tablo: {"baslik":"Yılbaşından Bu Yana Altın ETF Girişleri (Milyar Dolar)","sutunlar":["Ülke","Miktar"],"satirlar":[["İngiltere","10,8"],["Çin","9,02"],["Hindistan","6"],["İsviçre","4,14"]]}
 why_matters: "Altın ETF'lerine olan ilgi, yatırımcıların küresel ekonomik belirsizlikler ve merkez bankalarının faiz politikaları karşısında güvenli liman arayışını ve piyasa eğilimlerini yansıtması açısından önem taşıyor."
 key_points:
   - "Geçen hafta 711 milyon dolarlık net giriş kaydedildi."

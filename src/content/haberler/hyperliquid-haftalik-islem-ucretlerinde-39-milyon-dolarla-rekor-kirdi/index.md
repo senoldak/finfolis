@@ -1,5 +1,5 @@
 ---
-title: "Hyperliquid haftalık işlem ücretlerinde 39 milyon dolarla rekor kırdı"
+title: "Hyperliquid Haftalık İşlem Ücretlerinde 39 Milyon Dolarla Rekor Kırdı"
 description: "Merkeziyetsiz kripto borsası Hyperliquid, piyasadaki genel satış baskısına rağmen işlem hacminde de zirveye ulaştı. Platform, 9 Aralık 2026 itibarıyla haftalık 39 milyon dolarlık ücret geliri elde etti."
 date: 2026-12-09T10:51:03.000Z
 category: "kripto"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 84"
   - etiket: "HYPE fiyatı"
     deger: "60,38 dolar"
-tablo: {"baslik":"Hyperliquid işlem verileri karşılaştırması","sutunlar":["Gösterge","Güncel Rekor","Önceki Zirve"],"satirlar":[["Haftalık ücret (milyon dolar)","39","32,5"],["İşlem hacmi (milyar dolar)","107,3","106"]]}
-grafik: {"baslik":"Haftalık işlem ücretleri rekoru","simge":"lira","birimEtiket":"milyon dolar","birim":2,"satirlar":[{"etiket":"Ekim 2025 (Önceki Zirve)","metin":"32,5","deger":32.5},{"etiket":"9 Aralık 2026 (Güncel)","metin":"39","deger":39}]}
+tablo: {"baslik":"Hyperliquid İşlem Verileri Karşılaştırması","sutunlar":["Gösterge","Güncel Rekor","Önceki Zirve"],"satirlar":[["Haftalık ücret (milyon dolar)","39","32,5"],["İşlem hacmi (milyar dolar)","107,3","106"]]}
+grafik: {"baslik":"Haftalık İşlem Ücretleri Rekoru","simge":"lira","birimEtiket":"milyon dolar","birim":2,"satirlar":[{"etiket":"Ekim 2025 (Önceki Zirve)","metin":"32,5","deger":32.5},{"etiket":"9 Aralık 2026 (Güncel)","metin":"39","deger":39}]}
 why_matters: "Hyperliquid'in işlem hacmi ve ücret gelirlerindeki rekor, genel piyasa satış baskısına rağmen merkeziyetsiz borsalara olan ilginin devam ettiğini göstermesi açısından takip ediliyor."
 key_points:
   - "Hyperliquid haftalık işlem ücretlerinde 39 milyon dolarla rekor kırdı."

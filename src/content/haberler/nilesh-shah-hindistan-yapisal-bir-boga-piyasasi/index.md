@@ -1,5 +1,5 @@
 ---
-title: "Nilesh Shah: Hindistan yapısal bir boğa piyasası"
+title: "Nilesh Shah: Hindistan Yapısal Bir Boğa Piyasası"
 description: "Kotak Mahindra AMC Genel Müdürü Nilesh Shah, Hindistan'ın uzun vadeli büyüme hikayesinin makul değerlemelerle yatırımcı çektiğini belirtti. Shah, piyasaların iki yıl öncesine kıyasla yaklaşık yüzde 30 daha ucuz olduğunu vurguladı."
 date: 2026-11-07T11:12:28.000Z
 category: "piyasalar"

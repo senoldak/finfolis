@@ -1,5 +1,5 @@
 ---
-title: "Çin'in doğal gaz talebi 2027 yılında artış gösterecek"
+title: "Çin'in Doğal Gaz Talebi 2027 Yılında Artış Gösterecek"
 description: "Analistlere göre Çin'in doğal gaz talebinin 2027'de yüzde 5,3 artarak 447,16 milyar metreküpe ulaşması bekleniyor. Ancak piyasada fiyat duyarlılığının süreceği tahmin ediliyor."
 date: 2026-12-22T11:00:33.000Z
 category: "piyasalar"

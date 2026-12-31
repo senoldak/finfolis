@@ -1,5 +1,5 @@
 ---
-title: "Asya piyasaları ABD'nin gümrük vergisi tehditlerine karşı sakin seyrediyor"
+title: "Asya Piyasaları ABD'nin Gümrük Vergisi Tehditlerine Karşı Sakin Seyrediyor"
 description: "Amerika Birleşik Devletleri Başkanı Donald Trump'ın yeni gümrük vergisi tekliflerinin ardından Asya piyasaları kayıplarını telafi ederek yükseldi. Vietnam ve diğer bazı ülkeler ABD ile ticaret anlaşması müzakerelerine hız verdi."
 date: 2026-11-30T10:20:43.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.xKwTJtc8gtR7Rhvu.g0dhRohtZHcy+TdaJA2Pl2SfW9iFJUXyN3mG+ZV2s/VnNuiNuny7VudfFdiSAcYLclmcAY+NZw6YXD/JRIAsjcjRwZ4XaR6jFbewqEnglunVcK6jcKnHxO7hBHZMV/dfC7FVI6T4l3E6b7q8I9e1RMb2PA=="
-tablo: {"baslik":"Asya ülkeleri için önerilen gümrük vergisi oranları","sutunlar":["Ülke","Önerilen Vergi","İndirimli Vergi"],"satirlar":[["Çin","yüzde 40","yüzde 20"],["Hindistan","yüzde 25","yüzde 17"],["Japonya","yüzde 20","yüzde 15"],["Vietnam","yüzde 35","yüzde 20"]]}
+tablo: {"baslik":"Asya Ülkeleri İçin Önerilen Gümrük Vergisi Oranları","sutunlar":["Ülke","Önerilen Vergi","İndirimli Vergi"],"satirlar":[["Çin","yüzde 40","yüzde 20"],["Hindistan","yüzde 25","yüzde 17"],["Japonya","yüzde 20","yüzde 15"],["Vietnam","yüzde 35","yüzde 20"]]}
 why_matters: "ABD'nin önerdiği yeni gümrük vergileri, Asya'nın büyük ekonomileri ile Washington arasında yüksek riskli pazarlıklara zemin hazırlarken, yatırımcıların odağında yapay zekâ sektörü yer alıyor."
 cover: kapak.png
 coverAlt: "ABD · Asya piyasaları ABD'nin gümrük vergisi tehditlerine karşı sakin seyrediyor"

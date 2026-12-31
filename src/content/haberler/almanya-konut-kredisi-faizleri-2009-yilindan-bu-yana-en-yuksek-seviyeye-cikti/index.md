@@ -1,5 +1,5 @@
 ---
-title: "Almanya konut kredisi faizleri 2009 yılından bu yana en yüksek seviyeye çıktı"
+title: "Almanya Konut Kredisi Faizleri 2009 Yılından Bu Yana En Yüksek Seviyeye Çıktı"
 description: "Almanya'da on yıllık konut kredilerinin ortalama faiz oranı yüzde 4,5 sınırına yaklaştı. İlgili konut kredisi faizleri, 2009 finans krizinden bu yana görülen en yüksek seviyeye ulaştı."
 date: 2026-10-20T09:04:04.000Z
 category: "ekonomi"

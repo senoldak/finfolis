@@ -1,5 +1,5 @@
 ---
-title: "SEBI açığa satışı kolaylaştırmak için özel hisse ödünç işlemlerine izin verecek"
+title: "SEBI Açığa Satışı Kolaylaştırmak İçin Özel Hisse Ödünç İşlemlerine İzin Verecek"
 description: "Hindistan piyasa düzenleyicisi SEBI, yatırımcıların hisse ödünç alma işlemlerini borsa platformları dışında müzakere etmesine olanak tanımayı planlıyor. Kasım ayı itibarıyla yerel yatırımcılar 91 trilyon rupi değerinde hisse senedi tutuyor."
 date: 2026-12-16T08:54:48.000Z
 category: "piyasalar"
@@ -27,11 +27,11 @@ coverAlt: "Asya · SEBI açığa satışı kolaylaştırmak için özel hisse ö
 coverSitede: false
 ---
 
-### Mevcut sistemde değişiklik
+### Mevcut Sistemde Değişiklik
 Hindistan piyasa düzenleyicisi SEBI, açığa satış işlemlerini kolaylaştırmak amacıyla yeni bir düzenleme üzerinde çalışıyor. Konu hakkında bilgi sahibi kaynaklara göre SEBI, yatırımcıların hisse ödünç alma ve verme anlaşmalarını borsa platformlarına taşımadan önce ikili görüşmelerle müzakere etmelerine imkân tanıyacak. Mevcut menkul kıymet ödünç alma ve verme mekanizmasında (SLBM) tüm işlemlerin borsa platformları üzerinden yapılması ve sözleşmelerin yalnızca bir ay veya üç günlük sürelerle sınırlandırılması zorunluluğu bulunuyor. Önerilen yeni çerçeve ile taraflar şartları kendi aralarında belirleyebilecek, ancak işlemler yine borsa sistemleri üzerinden gerçekleştirilecek.
 
-### Şeffaflık ve strateji dengesi
+### Şeffaflık ve Strateji Dengesi
 Önerilen bu değişiklik, piyasa katılımcılarının uzun süredir dile getirdiği engelleri kaldırmayı hedefliyor. Özellikle yabancı yatırımcılar, yerel yatırım fonları ve sigorta şirketleri, hisse senedi envanterlerini ve ödünç verme niyetlerini borsa ekranlarında göstermenin, bu bilgiyi kendi çıkarları için kullanabilecek diğer piyasa oyuncularına karşı bir risk oluşturduğundan endişe ediyordu. Kasım ayı verilerine göre, Hindistan'daki yatırım fonları ve sigorta şirketleri, Ulusal Menkul Kıymetler Borsası'nda işlem gören şirketlerin piyasa değerinin yüzde 20'sine denk gelen yaklaşık 91 trilyon rupi (1,0 trilyon dolar) değerinde hisse senedi tutuyor.
 
-### Piyasa yapısında dönüşüm hedefi
+### Piyasa Yapısında Dönüşüm Hedefi
 SEBI bünyesindeki bir panel, genel çerçeve üzerinde uzlaşmaya vardı ve panelin önümüzdeki ay tavsiyelerini sunması bekleniyor. Kuralların 2027 yılının ortasına kadar uygulamaya konulması öngörülüyor. Ayrıca panel, teminat gereksinimlerini azaltmanın yollarını ve bir günlük ödünç verme gibi daha kısa vadeli sözleşme yapılarını da değerlendiriyor. Bu değişikliklerin, yatırımcıların çoğunlukla türev araçlar üzerinden işlem yaptığı Hindistan'da nakit hisse senedi piyasasını canlandırması bekleniyor. Verilere göre, Kasım ayında Hindistan'da her bir nakit hisse senedi işlemi için dört adetten fazla türev sözleşmesi kaydedildi. ABD, Japonya ve Hong Kong gibi piyasalarda ise nakit hisse senedi işlemleri, türev sözleşmelerinden daha yüksek hacme sahip.

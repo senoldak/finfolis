@@ -1,5 +1,5 @@
 ---
-title: "AstraZeneca maliyetleri yılda 1,1 milyar sterlin azaltmak için yeniden yapılandırma planı başlattı"
+title: "AstraZeneca Maliyetleri Yılda 1,1 Milyar Sterlin Azaltmak İçin Yeniden Yapılandırma Planı Başlattı"
 description: "İlaç firması AstraZeneca, yeni ilaç yatırımlarını artırmak amacıyla yılda 1,5 milyar Amerikan doları tutarında maliyet kesintisi yapmayı planlıyor. Üç yıl sürecek bu programın şirkete yeniden yapılandırma masrafı olarak iki milyar dolara mal olması bekleniyor."
 date: 2026-10-30T14:38:54.000Z
 category: "ekonomi"

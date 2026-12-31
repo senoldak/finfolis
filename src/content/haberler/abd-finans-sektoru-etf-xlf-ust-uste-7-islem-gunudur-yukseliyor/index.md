@@ -1,5 +1,5 @@
 ---
-title: "ABD finans sektörü ETF'i (XLF) üst üste 7 işlem günüdür yükseliyor"
+title: "ABD Finans Sektörü ETF'i (XLF) Üst Üste 7 İşlem Günüdür Yükseliyor"
 description: "ABD finans sektörü ETF'i (XLF), üst üste 7 işlem günü yükselerek $56,10 seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 6,2 artış."
 date: 2026-12-23T21:00:00.000Z
 category: "borsa"

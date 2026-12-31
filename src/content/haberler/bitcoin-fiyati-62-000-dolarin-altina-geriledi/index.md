@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatı 62.000 doların altına geriledi"
+title: "Bitcoin Fiyatı 62.000 Doların Altına Geriledi"
 description: "Bitcoin fiyatı perşembe öğleden sonra 62.000 doların altına düşerek bir ayda yaklaşık yüzde 25 gerileme kaydetti. Düşüş, teknoloji hisselerindeki satış dalgasıyla beraber geldi."
 date: 2026-11-19T21:02:20.000Z
 category: "kripto"

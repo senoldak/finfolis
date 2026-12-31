@@ -1,5 +1,5 @@
 ---
-title: "Lido, kuantum sonrası staking geçişi için ocak ayında oylama yapacak"
+title: "Lido, Kuantum Sonrası Staking Geçişi İçin Ocak Ayında Oylama Yapacak"
 description: "Lido protokolü, doğrulayıcılarını kuantum bilgisayar tehditlerine karşı korumak amacıyla bir güncelleme önerisini oylamaya sunmaya hazırlanıyor. Oylamanın 11 Ocak 2027 tarihinde başlaması planlanıyor."
 date: 2026-12-29T09:42:18.000Z
 category: "kripto"

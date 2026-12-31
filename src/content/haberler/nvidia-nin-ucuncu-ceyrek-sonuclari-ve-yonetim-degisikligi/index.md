@@ -1,5 +1,5 @@
 ---
-title: "Nvidia'nın üçüncü çeyrek sonuçları ve yönetim değişikliği"
+title: "Nvidia'nın Üçüncü Çeyrek Sonuçları ve Yönetim Değişikliği"
 description: "Nvidia, üçüncü çeyrekte beklentileri aşan bir gelir açıkladı. Şirket, Jensen Huang'ın ayrılışının ardından geçici CEO Colette Kress yönetiminde yeni bir döneme girdi."
 date: 2026-11-18T11:59:25.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "2,68 dolar"
   - etiket: "Büyüme Tahmini"
     deger: "yüzde 75"
-grafik: {"baslik":"Üç aylık gelir karşılaştırması","simge":"sepet","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"Geçen yıl","metin":"57","deger":57},{"etiket":"Bu yıl","metin":"115,8","deger":115.8}]}
+grafik: {"baslik":"Üç Aylık Gelir Karşılaştırması","simge":"sepet","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"Geçen yıl","metin":"57","deger":57},{"etiket":"Bu yıl","metin":"115,8","deger":115.8}]}
 why_matters: "Şirketin üst yönetimindeki değişim ve yeni CEO'nun yatırım stratejilerine yönelik yaklaşımı, yapay zekâ sektörünün önemli bir oyuncusunun gelecekteki finansal hamleleri açısından takip ediliyor."
 key_points:
   - "Üçüncü çeyrek geliri 115,8 milyar dolara ulaştı."

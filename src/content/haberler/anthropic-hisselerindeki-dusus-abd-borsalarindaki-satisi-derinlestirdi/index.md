@@ -1,5 +1,5 @@
 ---
-title: "Anthropic hisselerindeki düşüş ABD borsalarındaki satışı derinleştirdi"
+title: "Anthropic Hisselerindeki Düşüş ABD Borsalarındaki Satışı Derinleştirdi"
 description: "Yapay zekâ şirketi Anthropic'in borsadaki ikinci gününde hisselerinin yüzde 12,8'den fazla değer kaybetmesiyle ABD teknoloji hisselerindeki satış dalgası derinleşti. Nasdaq endeksi cuma gününü yüzde 3,45 düşüşle tamamladı."
 date: 2026-11-20T17:24:43.000Z
 category: "ekonomi"

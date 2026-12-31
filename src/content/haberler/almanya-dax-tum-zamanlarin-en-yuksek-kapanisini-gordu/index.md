@@ -1,5 +1,5 @@
 ---
-title: "Almanya DAX tüm zamanların en yüksek kapanışını gördü"
+title: "Almanya DAX Tüm Zamanların En Yüksek Kapanışını Gördü"
 description: "Almanya DAX, 11 Kasım 2026 kapanışında 26.662,77 puan ile tüm zamanların en yüksek günlük kapanışına ulaştı; önceki rekor 26.569,99 puan idi."
 date: 2026-11-10T21:00:00.000Z
 category: "borsa"

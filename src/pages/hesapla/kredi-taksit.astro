@@ -16,12 +16,12 @@ const description =
 const jsonLd = sayfaSemasi({ yol, ad: 'Kredi taksit hesaplama', aciklama: description });
 ---
 
-<Base title="Kredi taksit hesaplama" description={description}>
+<Base title="Kredi Taksit Hesaplama" description={description}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container hesap-sayfa">
     <Breadcrumb yol={yol} />
     <header class="sayfa-bas sayfa-bas-duz">
-      <h1>Kredi taksit hesaplama</h1>
+      <h1>Kredi Taksit Hesaplama</h1>
       <p>Aylık taksit, toplam geri ödeme ve ödeme planı</p>
     </header>
 
@@ -71,7 +71,7 @@ const jsonLd = sayfaSemasi({ yol, ad: 'Kredi taksit hesaplama', aciklama: descri
             </div>
           </dl>
           <details class="hesap-plan" data-plan-kutu hidden>
-            <summary>Ödeme planı</summary>
+            <summary>Ödeme Planı</summary>
             <div class="tablo-kaydir">
               <table class="cizelge veri-tablo veri-tablo-genis">
                 <thead>
@@ -92,7 +92,7 @@ const jsonLd = sayfaSemasi({ yol, ad: 'Kredi taksit hesaplama', aciklama: descri
       </form>
 
       <section class="prose hesap-aciklama">
-        <h2>Nasıl hesaplanır?</h2>
+        <h2>Nasıl Hesaplanır?</h2>
         <p>
           Eşit taksitli kredilerde her ay aynı tutar ödenir. Vergiler faize eklenerek aylık maliyet oranı bulunur, taksit bu
           oranla hesaplanır:

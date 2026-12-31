@@ -1,5 +1,5 @@
 ---
-title: "Çin destekli Simandou demir cevheri projesinde önemli aşama"
+title: "Çin Destekli Simandou Demir Cevheri Projesinde Önemli Aşama"
 description: "Guinea'daki Simandou demir cevheri ve altyapı projesinin kuzey bölümü tamamlanarak faaliyete geçti. Projenin toplam maliyeti yaklaşık 20 milyar dolar olarak açıklandı."
 date: 2026-11-13T11:00:29.000Z
 category: "piyasalar"

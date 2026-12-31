@@ -1,5 +1,5 @@
 ---
-title: "Haftalık piyasa karnesi · 23–27 Kasım 2026"
+title: "Haftalık Piyasa Karnesi · 23–27 Kasım 2026"
 description: "Geçen hafta en çok Nasdaq yükseldi (+%6,7), en çok BIST 100 ($) geriledi (−%3,7)."
 date: 2026-11-27T21:41:03.863Z
 category: "piyasalar"

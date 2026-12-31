@@ -1,5 +1,5 @@
 ---
-title: "Gelişmekte olan piyasalarda dolar endişesi azalıyor"
+title: "Gelişmekte Olan Piyasalarda Dolar Endişesi Azalıyor"
 description: "Doların yükselişi ve Fed'in faiz artırımı beklentileri geçmişte yatırımcıları gelişmekte olan ülkelerden uzaklaştırırken, bu kez yatırımcılar pozisyonlarını koruyor. 6 Aralık 2026 itibarıyla, 20 trilyon doları yöneten varlık yöneticilerinin büyük çoğunluğu gelişmekte olan ülke para birimlerini tercih ediyor."
 date: 2026-12-06T14:45:43.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "Haziran 2027"
   olay: "Fed'in faiz politikasına dair piyasa beklentileri kapsamında iki faiz artırımı daha öngörülüyor."
-tablo: {"baslik":"2026 yılı getiri karşılaştırması","sutunlar":["Varlık Türü","Getiri (Yüzde)"],"satirlar":[["Gelişmekte olan piyasa yerel borç endeksi","3,3"],["ABD Hazine tahvilleri","-1,1"]]}
-grafik: {"baslik":"Dolar karşısında gelişmekte olan piyasa para birimlerinin tepkisi","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"2022'de doların yüzde 1 artışına tepki","metin":"1,2","deger":1.2},{"etiket":"Günümüzde doların yüzde 1 artışına tepki","metin":"0,7","deger":0.7}]}
+tablo: {"baslik":"2026 Yılı Getiri Karşılaştırması","sutunlar":["Varlık Türü","Getiri (Yüzde)"],"satirlar":[["Gelişmekte olan piyasa yerel borç endeksi","3,3"],["ABD Hazine tahvilleri","-1,1"]]}
+grafik: {"baslik":"Dolar Karşısında Gelişmekte Olan Piyasa Para Birimlerinin Tepkisi","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"2022'de doların yüzde 1 artışına tepki","metin":"1,2","deger":1.2},{"etiket":"Günümüzde doların yüzde 1 artışına tepki","metin":"0,7","deger":0.7}]}
 why_matters: "Gelişmekte olan piyasaların doların yükselişine karşı daha dirençli hale gelmesi, küresel sermaye akışlarının ve yatırımcı tercihlerinin değiştiğini gösteriyor."
 key_points:
   - "Gelişmekte olan ülkelerin hükümet borçlarının yüzde 90'ı yerel para birimlerinde."

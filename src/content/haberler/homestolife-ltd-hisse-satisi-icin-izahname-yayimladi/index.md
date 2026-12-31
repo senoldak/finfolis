@@ -1,5 +1,5 @@
 ---
-title: "HomesToLife Ltd hisse satışı için izahname yayımladı"
+title: "HomesToLife Ltd Hisse Satışı İçin İzahname Yayımladı"
 description: "HomesToLife Ltd, 7.500.000 adet hissenin satışı için 424B4 dosyalama sürecini tamamladı. Şirket, hisse başına 0,90 dolar fiyat üzerinden 6.750.000 dolar brüt gelir elde etmeyi öngörüyor."
 date: 2026-11-13T22:25:15.000Z
 category: "borsa"
@@ -21,7 +21,7 @@ rakamlar:
 sirada:
   tarih: "16 Kasım 2026"
   olay: "Hisse satış sürecinin tamamlanması bekleniyor"
-tablo: {"baslik":"Hisse fiyatı verileri","sutunlar":["Gösterge","Fiyat (Dolar)"],"satirlar":[["Satış fiyatı","0,90"],["Son raporlanan fiyat","1,09"],["Tarihsel en düşük","1,05"],["Tarihsel en yüksek","12,55"]]}
+tablo: {"baslik":"Hisse Fiyatı Verileri","sutunlar":["Gösterge","Fiyat (Dolar)"],"satirlar":[["Satış fiyatı","0,90"],["Son raporlanan fiyat","1,09"],["Tarihsel en düşük","1,05"],["Tarihsel en yüksek","12,55"]]}
 why_matters: "Şirketin ABD dışında sermaye artırımına gitmesi ve Singapur Borsası'nda ikincil listeleme planlaması, izahnamede yer alan stratejik adımlar arasında yer alıyor."
 key_points:
   - "7.500.000 adet hisse satışı gerçekleştirilecek."

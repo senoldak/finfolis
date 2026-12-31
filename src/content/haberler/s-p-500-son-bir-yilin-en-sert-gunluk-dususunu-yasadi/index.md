@@ -1,5 +1,5 @@
 ---
-title: "S&P 500 son bir yılın en sert günlük düşüşünü yaşadı"
+title: "S&P 500 Son Bir Yılın En Sert Günlük Düşüşünü Yaşadı"
 description: "S&P 500, 5 Kasım 2026 günü bir önceki kapanışa göre yüzde 4,4 gerileyerek 7.353,73 puan seviyesinden kapandı."
 date: 2026-11-04T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "ABD borsaları ara seçimlerin ardından yükselişe geçti"
+title: "ABD Borsaları Ara Seçimlerin Ardından Yükselişe Geçti"
 description: "ABD'de ara seçimlerin tamamlanmasıyla piyasalardaki belirsizliğin azalması, borsa endekslerinde yükselişi beraberinde getirdi. Dow Jones endeksi 1.200 puanlık artışla son iki ayın en yüksek seviyesine ulaştı."
 date: 2026-11-04T16:22:04.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 1,5"
   - etiket: "CoreWeave düşüşü"
     deger: "yüzde 9"
-tablo: {"baslik":"Seçim sonrası borsa endekslerindeki değişim","sutunlar":["Endeks","Değişim Oranı"],"satirlar":[["Dow Jones","Yüzde 2,3"],["Nasdaq","Yüzde 2,5"],["S&P 500","Yüzde 1,5"],["FTSE 100","Yüzde 2"]]}
+tablo: {"baslik":"Seçim Sonrası Borsa Endekslerindeki Değişim","sutunlar":["Endeks","Değişim Oranı"],"satirlar":[["Dow Jones","Yüzde 2,3"],["Nasdaq","Yüzde 2,5"],["S&P 500","Yüzde 1,5"],["FTSE 100","Yüzde 2"]]}
 why_matters: "Seçim sonuçlarının netleşmesiyle piyasalardaki belirsizliğin azalması, yatırımcı güvenini artırarak küresel borsalarda genel bir yükseliş eğilimi yarattı."
 key_points:
   - "Dow Jones endeksi 1.200 puan artışla son iki ayın en yüksek seviyesine ulaştı."

@@ -1,5 +1,5 @@
 ---
-title: "TJX gümrük vergisi iadelerini çalışan primlerinde kullanıyor"
+title: "TJX Gümrük Vergisi İadelerini Çalışan Primlerinde Kullanıyor"
 description: "TJ Maxx ve Marshalls'ın çatı şirketi TJX, aldığı 463 milyon dolarlık gümrük vergisi iadesinin yaklaşık üçte birini çalışan primlerine ayırdı. Şirket, bu ödemelerin yönetici olmayan çalışanlar için yapıldığını açıkladı."
 date: 2026-11-21T08:00:00.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "100 milyar dolar"
   - etiket: "Ekonomik Yük"
     deger: "yüzde 90"
-tablo: {"baslik":"Şirketlerin gümrük vergisi iadesi kullanım tercihleri","sutunlar":["Şirket","Kullanım Amacı"],"satirlar":[["TJX","Çalışan primleri"],["Acushnet","Çalışan primleri"],["Stanley Black & Decker","Çalışan primleri"],["FedEx","Tüketicilere iade"],["Walmart","Fiyat indirimi"],["Target","Fiyat indirimi"]]}
-grafik: {"baslik":"TJX gümrük vergisi iadesinin kullanımı","simge":"lira","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"Çalışan Primleri","metin":"167","deger":167},{"etiket":"Gelecek Büyüme","metin":"296","deger":296}]}
+tablo: {"baslik":"Şirketlerin Gümrük Vergisi İadesi Kullanım Tercihleri","sutunlar":["Şirket","Kullanım Amacı"],"satirlar":[["TJX","Çalışan primleri"],["Acushnet","Çalışan primleri"],["Stanley Black & Decker","Çalışan primleri"],["FedEx","Tüketicilere iade"],["Walmart","Fiyat indirimi"],["Target","Fiyat indirimi"]]}
+grafik: {"baslik":"TJX Gümrük Vergisi İadesinin Kullanımı","simge":"lira","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"Çalışan Primleri","metin":"167","deger":167},{"etiket":"Gelecek Büyüme","metin":"296","deger":296}]}
 why_matters: "Gümrük vergisi iadelerinin şirketler tarafından çalışanlara prim olarak dağıtılması veya tüketicilere fiyat indirimi olarak yansıtılması, ekonomik yükün paylaşımı konusunda farklı yaklaşımları ortaya koyuyor."
 key_points:
   - "TJX, 463 milyon dolarlık iadenin 167 milyon dolarını çalışan primlerine ayırdı."

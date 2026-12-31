@@ -1,5 +1,5 @@
 ---
-title: "Bütçe kapsamında bankalara vergi artışı ve hane halkına enerji desteği açıklandı"
+title: "Bütçe Kapsamında Bankalara Vergi Artışı ve Hane Halkına Enerji Desteği Açıklandı"
 description: "Şansölye John Healey tarafından açıklanan yeni bütçede, bankalara yönelik ek vergiyle finanse edilecek 100 sterlinlik enerji desteği duyuruldu. Asgari ücretler ve devlet emekli maaşları nisan ayında yüzde 3,9 oranında artırılacak."
 date: 2026-10-28T15:32:58.000Z
 category: "piyasalar"

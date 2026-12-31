@@ -1,5 +1,5 @@
 ---
-title: "Wall Street bankaları Anthropic ve SpaceX halka arzlarıyla gelir elde ediyor"
+title: "Wall Street Bankaları Anthropic ve SpaceX Halka Arzlarıyla Gelir Elde Ediyor"
 description: "Wall Street bankaları, Anthropic ve SpaceX'in halka arzlarından elde edilen 1 milyar doları aşkın aracılık ücretiyle rekor bir yıla hazırlanıyor. Küresel halka arzlar 2026 yılında 357 milyar doların üzerine çıktı."
 date: 2026-11-20T18:58:20.000Z
 category: "piyasalar"

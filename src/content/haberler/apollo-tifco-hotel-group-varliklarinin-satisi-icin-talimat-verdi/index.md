@@ -1,5 +1,5 @@
 ---
-title: "Apollo Tifco Hotel Group varlıklarının satışı için talimat verdi"
+title: "Apollo Tifco Hotel Group Varlıklarının Satışı İçin Talimat Verdi"
 description: "ABD merkezli yatırım firması, İrlanda'daki otel varlıklarını elden çıkarma seçeneklerini değerlendirmesi için yönetime talimat gönderdi. Yeni finansal raporlar bu adımı gün yüzüne çıkardı."
 date: 2026-12-23T06:00:01.000Z
 category: "ekonomi"

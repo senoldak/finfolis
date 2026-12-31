@@ -1,5 +1,5 @@
 ---
-title: "İran petrolü taşıyan en az 53 tanker İran kıyılarında bekliyor"
+title: "İran Petrolü Taşıyan En Az 53 Tanker İran Kıyılarında Bekliyor"
 description: "ABD'nin uyguladığı deniz ablukası nedeniyle İran petrolü taşıyan en az 53 tanker İran kıyılarında bekliyor. 30 Aralık 2026 itibarıyla bölgedeki deniz trafiği üzerindeki kısıtlamalar devam ediyor."
 date: 2026-12-29T22:00:55.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "SHABDIS adlı konteyner gemisinin Süveyş Kanalı'na varması bekleniyor"
-tablo: {"baslik":"Aylık denizcilik olayları","sutunlar":["Ay","Olay Sayısı"],"satirlar":[["Ekim","35"],["Kasım","28"],["Aralık","31"]]}
+tablo: {"baslik":"Aylık Denizcilik Olayları","sutunlar":["Ay","Olay Sayısı"],"satirlar":[["Ekim","35"],["Kasım","28"],["Aralık","31"]]}
 why_matters: "Bölgedeki deniz güvenliği ve uygulanan abluka, küresel enerji tedarik zincirleri ve denizcilik faaliyetleri üzerinde doğrudan etkili olmaktadır."
 key_points:
   - "İran petrolü taşıyan en az 53 tanker İran kıyılarında faaliyet gösteriyor."

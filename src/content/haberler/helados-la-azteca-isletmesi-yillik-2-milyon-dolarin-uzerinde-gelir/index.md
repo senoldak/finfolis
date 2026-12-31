@@ -1,5 +1,5 @@
 ---
-title: "Helados La Azteca işletmesi yıllık 2 milyon doların üzerinde gelir elde ediyor"
+title: "Helados La Azteca İşletmesi Yıllık 2 Milyon Doların Üzerinde Gelir Elde Ediyor"
 description: "Teksas merkezli dondurma üreticisi Helados La Azteca, aile işletmesi olarak başladığı faaliyetlerinde yıllık 2 milyon doları aşan bir ciroya ulaştı. Şirket, 30 Kasım 2026 itibarıyla yaklaşık 2,4 milyon dolar net gelir bildirdi."
 date: 2026-12-22T16:54:39.000Z
 category: "piyasalar"

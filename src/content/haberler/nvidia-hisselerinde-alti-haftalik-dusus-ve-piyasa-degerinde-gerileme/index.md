@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hisselerinde altı haftalık düşüş ve piyasa değerinde gerileme"
+title: "Nvidia Hisselerinde Altı Haftalık Düşüş ve Piyasa Değerinde Gerileme"
 description: "Nvidia hisseleri üst üste altıncı haftasında da değer kaybederek 2012'den bu yana en uzun süreli düşüş serisini yaşadı. Şirketin piyasa değeri yaklaşık 1,6 trilyon dolar azaldı."
 date: 2026-11-13T06:21:16.000Z
 category: "borsa"

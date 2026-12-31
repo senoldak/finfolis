@@ -1,5 +1,5 @@
 ---
-title: "Jane Street şirketi Anthropic hisse satışından kazanç sağlamaya hazırlanıyor"
+title: "Jane Street Şirketi Anthropic Hisse Satışından Kazanç Sağlamaya Hazırlanıyor"
 description: "Jane Street ve diğer bazı yatırımcılar, FTX'in iflas sürecinde elden çıkardığı Anthropic hisselerinden kazanç elde etmeye hazırlanıyor. Şirketin bu hisselerden sağlayabileceği değer 35 milyar doların üzerine çıkabilir."
 date: 2026-11-16T18:10:50.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Vodafone maliyet kesintileri kapsamında 3.000 kişiyi işten çıkardı"
+title: "Vodafone Maliyet Kesintileri Kapsamında 3.000 Kişiyi İşten Çıkardı"
 description: "Telekomünikasyon devi Vodafone, maliyetleri azaltma ve büyüme hedefleri doğrultusunda yılın ilk yarısında İngiltere ve Avrupa operasyonlarında 3.000 çalışanın işine son verdi."
 date: 2026-11-10T08:23:58.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Altın ve Bitcoin düştü"
+title: "Altın ve Bitcoin Düştü"
 description: "Altın bu yıl yaklaşık yüzde 17 değer kaybederken, Bitcoin varlığının yüzde 43'ten fazlasını kaybetti. Küresel piyasalar 2026 yılını bu düşüşlerle kapatıyor."
 date: 2026-12-28T19:17:10.000Z
 category: "kripto"

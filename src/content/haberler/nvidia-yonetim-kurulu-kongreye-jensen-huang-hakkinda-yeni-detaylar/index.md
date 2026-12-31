@@ -1,5 +1,5 @@
 ---
-title: "Nvidia yönetim kurulu Kongreye Jensen Huang hakkında yeni detaylar sundu"
+title: "Nvidia Yönetim Kurulu Kongreye Jensen Huang Hakkında Yeni Detaylar Sundu"
 description: "Şirketin mektubu, yönetim kurulunun CEO Jensen Huang'ın yeniden göreve getirilmesi kararında Trump yönetimiyle yaptığı görüşmeleri detaylandırdı. Açıklama 18 Aralık 2026 tarihinde yayımlandı."
 date: 2026-12-19T01:42:28.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Meta üçüncü çeyrekte gelirini ve net kârını artırdı"
+title: "Meta Üçüncü Çeyrekte Gelirini ve Net Kârını Artırdı"
 description: "Meta Platforms, 30 Eylül 2026 ile sona eren üçüncü çeyrekte gelirini yüzde 26 artışla 64,60 milyar dolara çıkardı. Net kârı ise 9,86 milyar dolara yükseldi."
 date: 2026-10-22T04:09:56.000Z
 category: "piyasalar"

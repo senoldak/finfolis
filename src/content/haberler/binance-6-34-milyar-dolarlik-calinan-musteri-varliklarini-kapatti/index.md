@@ -1,5 +1,5 @@
 ---
-title: "Binance 6,34 milyar dolarlık çalınan müşteri varlıklarını kapattı"
+title: "Binance 6,34 Milyar Dolarlık Çalınan Müşteri Varlıklarını Kapattı"
 description: "Kripto para borsası Binance, 29 Ekim'deki saldırıda çalınan 6,34 milyar dolar değerindeki tüm müşteri varlıklarını şirket fonlarıyla kapattığını açıkladı. ABD Adalet Bakanlığı ise saldırıyla ilgili 1,2 milyar doları aşan kripto varlığa el koyma yetkisi kazandı."
 date: 2026-11-13T00:15:00.000Z
 category: "ekonomi"

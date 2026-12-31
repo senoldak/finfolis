@@ -1,5 +1,5 @@
 ---
-title: "Çin 2027 için daha güçlü mali destek öngördüğünü açıkladı"
+title: "Çin 2027 İçin Daha Güçlü Mali Destek Öngördüğünü Açıkladı"
 description: "Pekin yönetimi, 2027'de daha etkin bir mali politika izleyeceğini ve yuanın kademeli değer kazanmasının ekonomiye fayda sağlayacağını bildirdi."
 date: 2026-12-20T21:39:24.000Z
 category: "doviz"

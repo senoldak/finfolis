@@ -1,5 +1,5 @@
 ---
-title: "Binance France yıl sonunda tüm müşteri hesaplarını kapatıyor"
+title: "Binance France Yıl Sonunda Tüm Müşteri Hesaplarını Kapatıyor"
 description: "Kripto para borsası Binance'in Fransa kolu, Avrupa Birliği düzenlemelerine uyum sağlayamaması nedeniyle 31 Aralık 2026 tarihinde faaliyetlerini sonlandıracak. Platformda varlığı kalan kullanıcılardan 29 Kasım 2026 itibarıyla aylık bakım ücreti alınmaya başlanacak."
 date: 2026-11-07T01:05:42.000Z
 category: "kripto"

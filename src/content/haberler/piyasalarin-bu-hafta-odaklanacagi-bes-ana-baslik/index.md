@@ -1,5 +1,5 @@
 ---
-title: "Piyasaların bu hafta odaklanacağı beş ana başlık"
+title: "Piyasaların Bu Hafta Odaklanacağı Beş Ana Başlık"
 description: "Yapay zekâ piyasasındaki gelişmeler, liderlerin görüşmeleri ve petrol fiyatlarındaki hareketlilik önümüzdeki günlerde küresel piyasaların odağında yer alıyor. Anthropic halka arzı ve Nvidia bilançosu teknoloji sektörünün yönünü belirleyecek."
 date: 2026-11-14T04:02:17.000Z
 category: "piyasalar"

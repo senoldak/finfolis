@@ -1,5 +1,5 @@
 ---
-title: "UniCredit Commerzbank alımı için son Polonya onayını aldı"
+title: "UniCredit Commerzbank Alımı İçin Son Polonya Onayını Aldı"
 description: "UniCredit, Commerzbank'ı satın alma teklifi için Polonya'dan son düzenleyici onayı aldı. Polonya Finansal Denetleme Otoritesi 26 Kasım 2026 tarihinde işlemi onayladı."
 date: 2026-11-26T07:37:24.000Z
 category: "ekonomi"

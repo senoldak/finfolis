@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin borsa yatırım fonlarında rekor aylık çıkış"
+title: "Bitcoin Borsa Yatırım Fonlarında Rekor Aylık Çıkış"
 description: "ABD'de işlem gören spot Bitcoin borsa yatırım fonlarından kasım ayında 6,2 milyar dolarlık net çıkış gerçekleşti. Bu rakam, fonların kaydettiği en yüksek aylık çıkış oldu."
 date: 2026-12-01T08:49:40.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Yatırımcıların daha seçici hale gelmesi bekleniyor."
-tablo: {"baslik":"Bitcoin ETF'lerinde aylık çıkış rekorları","sutunlar":["Dönem","Çıkış Miktarı (Milyar Dolar)"],"satirlar":[["Haziran 2026","4,51"],["Kasım 2026","6,2"]]}
+tablo: {"baslik":"Bitcoin ETF'lerinde Aylık Çıkış Rekorları","sutunlar":["Dönem","Çıkış Miktarı (Milyar Dolar)"],"satirlar":[["Haziran 2026","4,51"],["Kasım 2026","6,2"]]}
 why_matters: "Bitcoin ETF'lerindeki bu çıkışlar, yatırımcıların dijital varlıklara olan talebinin yıl sonuna doğru baskı altında kalabileceğine işaret ediyor."
 key_points:
   - "Kasım ayında Bitcoin ETF'lerinden 6,2 milyar dolar net çıkış gerçekleşti."

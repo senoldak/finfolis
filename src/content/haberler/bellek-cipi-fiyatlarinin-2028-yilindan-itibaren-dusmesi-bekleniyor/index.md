@@ -1,5 +1,5 @@
 ---
-title: "Bellek çipi fiyatlarının 2028 yılından itibaren düşmesi bekleniyor"
+title: "Bellek Çipi Fiyatlarının 2028 Yılından İtibaren Düşmesi Bekleniyor"
 description: "Piyasa araştırma şirketi Omdia, arzın talebi aşmasıyla birlikte standart bellek çipi fiyatlarının 2028 yılından itibaren gerileyeceğini öngördü. Standart DRAM çip fiyatlarının 2028'de yüzde 12 düşeceği tahmin ediliyor."
 date: 2026-12-15T08:56:59.000Z
 category: "ekonomi"

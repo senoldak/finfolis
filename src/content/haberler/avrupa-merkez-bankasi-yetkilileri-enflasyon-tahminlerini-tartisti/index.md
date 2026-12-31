@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankası yetkilileri enflasyon tahminlerini tartıştı"
+title: "Avrupa Merkez Bankası Yetkilileri Enflasyon Tahminlerini Tartıştı"
 description: "Avrupa Merkez Bankası (ECB) yetkilileri, bankanın açıkladığı yeni enflasyon projeksiyonları üzerinde görüş ayrılığı yaşadı. Banka, enflasyonun bu yıl ve gelecek yıl ortalama yüzde 3,1 seviyesinde gerçekleşmesini bekliyor."
 date: 2026-12-18T14:10:13.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027 başı"
   olay: "Yeni bir faiz artışı ihtimali"
-tablo: {"baslik":"Enflasyon tahminlerindeki değişim","sutunlar":["Dönem","Eylül Tahmini","Aralık Tahmini"],"satirlar":[["2026","yüzde 3","yüzde 3,1"],["2027","yüzde 2,5","yüzde 3,1"],["2028","yüzde 2,1","yüzde 2,3"]]}
+tablo: {"baslik":"Enflasyon Tahminlerindeki Değişim","sutunlar":["Dönem","Eylül Tahmini","Aralık Tahmini"],"satirlar":[["2026","yüzde 3","yüzde 3,1"],["2027","yüzde 2,5","yüzde 3,1"],["2028","yüzde 2,1","yüzde 2,3"]]}
 why_matters: "ECB'nin enflasyon tahminleri, bölgedeki faiz politikalarının yönünü belirlediği için piyasalar tarafından yakından takip ediliyor."
 key_points:
   - "ECB, enflasyonun bu yıl ve gelecek yıl ortalama yüzde 3,1 olacağını öngörüyor."

@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin, zararda tutulan arz miktarında Ağustos 2015'ten bu yana en yüksek seviyeye ulaştı"
+title: "Bitcoin, Zararda Tutulan Arz Miktarında Ağustos 2015'ten Bu Yana En Yüksek Seviyeye Ulaştı"
 description: "Dolaşımdaki Bitcoin arzının yüzde 61,16'sının gerçekleşmemiş zararda olduğu bildirildi. 5 Aralık 2026 itibarıyla yaklaşık 12,2 milyon BTC alan kişilerin ödediği fiyatın altında değerleniyor."
 date: 2026-12-09T19:21:20.000Z
 category: "kripto"

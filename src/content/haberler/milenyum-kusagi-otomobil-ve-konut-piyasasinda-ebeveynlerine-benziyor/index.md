@@ -1,5 +1,5 @@
 ---
-title: "Milenyum kuşağı otomobil ve konut piyasasında ebeveynlerine benziyor"
+title: "Milenyum Kuşağı Otomobil ve Konut Piyasasında Ebeveynlerine Benziyor"
 description: "Hagerty verilerine göre 1980 sonrasında doğanlar koleksiyon araç alıcılarının yüzde 29'unu oluşturuyor. First American analizine göre milenyum kuşağı ev sahibi hanelerini artırıyor."
 date: 2026-12-26T15:00:00.000Z
 category: "ekonomi"

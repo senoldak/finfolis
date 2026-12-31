@@ -1,5 +1,5 @@
 ---
-title: "Alternatif kripto paralar yaklaşık 200 milyar dolar kaybetti"
+title: "Alternatif Kripto Paralar Yaklaşık 200 Milyar Dolar Kaybetti"
 description: "Bitcoin ve sabit coinler hariç tutulduğunda alternatif kripto para piyasası yaklaşık 200 milyar dolar değer kaybetti. Binance'te listelenen alternatif kripto paraların yüzde 70'i 200 günlük hareketli ortalamanın altına geriledi."
 date: 2026-11-08T05:05:37.000Z
 category: "kripto"

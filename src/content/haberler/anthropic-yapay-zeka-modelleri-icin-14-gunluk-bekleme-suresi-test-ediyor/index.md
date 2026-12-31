@@ -1,5 +1,5 @@
 ---
-title: "Anthropic yapay zekâ modelleri için 14 günlük bekleme süresi test ediyor"
+title: "Anthropic Yapay Zekâ Modelleri İçin 14 Günlük Bekleme Süresi Test Ediyor"
 description: "Şirket, yapay zekânın insan kontrolü olmadan hızla gelişmesini önlemek amacıyla yeni bir uygulama başlattı. Duyuru 1 Aralık 2026 tarihinde yapıldı."
 date: 2026-12-01T00:37:27.000Z
 category: "borsa"

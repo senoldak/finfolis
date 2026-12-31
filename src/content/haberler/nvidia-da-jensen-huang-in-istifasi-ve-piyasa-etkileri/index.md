@@ -1,5 +1,5 @@
 ---
-title: "Nvidia'da Jensen Huang'ın istifası ve piyasa etkileri"
+title: "Nvidia'da Jensen Huang'ın İstifası ve Piyasa Etkileri"
 description: "Nvidia üst yöneticisi Jensen Huang'ın görevinden ayrılmasının ardından şirketin piyasa değeri yaklaşık 2 trilyon dolar azaldı. Şirket hisseleri zirve seviyelerinden yüzde 30'un üzerinde değer kaybetti."
 date: 2026-11-16T04:27:46.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "18x"
   - etiket: "Nvidia'nın S&P 500 ağırlığı"
     deger: "yüzde 6"
-tablo: {"baslik":"Nvidia piyasa verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Haftalık hisse düşüşü","Yüzde 14"],["Zirveden düşüş","Yüzde 30"],["Piyasa değeri kaybı","2 trilyon dolar"],["S&P 500 ağırlığı","Yüzde 6"]]}
-grafik: {"baslik":"Piyasa ve Sektör verileri","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Nvidia hisse düşüşü","metin":"30","deger":30},{"etiket":"Yarı iletken sektörü düşüşü","metin":"30","deger":30},{"etiket":"Nvidia'nın S&P 500 ağırlığı","metin":"6","deger":6}]}
+tablo: {"baslik":"Nvidia Piyasa Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Haftalık hisse düşüşü","Yüzde 14"],["Zirveden düşüş","Yüzde 30"],["Piyasa değeri kaybı","2 trilyon dolar"],["S&P 500 ağırlığı","Yüzde 6"]]}
+grafik: {"baslik":"Piyasa ve Sektör Verileri","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Nvidia hisse düşüşü","metin":"30","deger":30},{"etiket":"Yarı iletken sektörü düşüşü","metin":"30","deger":30},{"etiket":"Nvidia'nın S&P 500 ağırlığı","metin":"6","deger":6}]}
 why_matters: "Nvidia, yapay zekâ sektöründeki ağırlığı nedeniyle şirkette yaşanan yönetim değişikliği ve hisse değerindeki değişim, teknoloji sektöründeki genel beklentilerin ve piyasa dinamiklerinin yeniden değerlendirilmesine neden oluyor."
 key_points:
   - "Nvidia piyasa değerinden yaklaşık 2 trilyon dolar kaybetti."

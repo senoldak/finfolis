@@ -6,7 +6,7 @@ cover: ./cover.png
 coverAlt: "Sanayi üretimi Eylül 2026'da arttı, bazı sektörlerde azaldı"
 coverSitede: false
 uretim: yazi-isleri
-title: "Sanayi üretimi Eylül 2026'da arttı, bazı sektörlerde azaldı"
+title: "Sanayi Üretimi Eylül 2026'da Arttı, Bazı Sektörlerde Azaldı"
 description: "Toplam üretim yıllık %2,6 artarken elektronik ve optik ürünlerde üretim %40,7, diğer ulaşım araçlarında %34,6 arttı; giyim, ağaç ürünleri ve fabrikasyon metal ürünlerinde ise azaldı."
 category: ekonomi
 why_matters: "Toplam sanayi üretimindeki %2,6'lık artış tek başına okunduğunda her sektörün büyüdüğü sanılabilir. Sektör kırılımı, aynı ay bazı işkollarında üretimin bir yıl öncesinin altında kaldığını gösteriyor."
@@ -21,7 +21,7 @@ Eylül 2026'da takvim etkisinden arındırılmış toplam sanayi üretimi bir y�
 
 Rakamlar Türkiye İstatistik Kurumu'nun (TÜİK) Sanayi Üretim Endeksi'nden geliyor. Seriler Türkiye Cumhuriyet Merkez Bankası'nın (TCMB) veri sistemi EVDS'den alındı.
 
-## Eylül 2026'da toplamda ne değişti?
+## Eylül 2026'da Toplamda Ne Değişti?
 
 Toplam sanayi endeksi Eylül 2026'da 112,8 oldu; Eylül 2025'te 109,9'du. İki düzey arasındaki değişim %2,61; yıllık artış oranı budur.
 
@@ -29,7 +29,7 @@ Toplam sanayi endeksi Eylül 2026'da 112,8 oldu; Eylül 2025'te 109,9'du. İki d
 
 Ağustos 2026'da ise toplam üretim bir yıl öncesine göre azalmıştı. İki ayın yıllık değişimleri arasındaki fark 4,47 puan. Kaynak bu değişimin nedenini açıklamıyor.
 
-## Hangi imalat sektörlerinde üretim arttı, hangilerinde azaldı?
+## Hangi İmalat Sektörlerinde Üretim Arttı, Hangilerinde Azaldı?
 
 ![Çubuk grafik: Elektronik ve diğer ulaşım araçlarında üretim en çok arttı, giyimde en çok azaldı: Yıllık değişim: Gıda ürünleri: %3,988, İçecekler: %1,482, Tütün ürünleri: %0,426, Tekstil ürünleri: %0,031, Giyim eşyası: %−11,577, Deri ürünleri: %5,281, Ağaç ve mantar ürünleri: %−9,252, Kâğıt ürünleri: %7,034, Basım ve kayıtlı medya: %−1,281, Kok ve rafine petrol: %2,895, Kimyasallar: %3,357, Eczacılık ürünleri: %4,545, Kauçuk ve plastik: %0,777, Metalik olmayan mineraller: %−0,444, Ana metal sanayii: %−0,715, Fabrikasyon metal: %−8,362, Elektronik ve optik: %40,683, Elektrikli teçhizat: %4,802, Makine ve ekipman: %−3,737, Motorlu kara taşıtları: %9,840, Diğer ulaşım araçları: %34,636, Mobilya: %1,787, Diğer imalatlar: %4,099, Kurulum ve onarım: %−2,211, İmalat geneli: %2,590.](./graf-1.svg)
 *İmalat alt sektörleri, takvim etkisinden arındırılmış, bir yıl önceki aynı aya göre yüzde değişim. Kaynak: TÜİK (TCMB EVDS).*
@@ -70,7 +70,7 @@ Birkaç sektörde değişim sıfıra yakın. Tekstil ürünleri %0,03, tütün �
 
 *Eylül 2026, takvim etkisinden arındırılmış seri; yıllık değişim yüzde, endeks 2021 yılı tabanlı. Kaynak: TÜİK, TCMB EVDS.*
 
-## Endeks düzeyi yıllık değişimden farklı ne söylüyor?
+## Endeks Düzeyi Yıllık Değişimden Farklı Ne Söylüyor?
 
 Yıllık değişim bir sektörün geçen yılın aynı ayına göre nereye gittiğini gösterir. Endeks düzeyi ise o sektörün üretimini taban yıla göre yerleştirir. Bu endekste taban 2021 yılı: o yılın üretimi yüz kabul edilir.
 
@@ -83,7 +83,7 @@ En yüksek düzeyler, yıllık artışın da en büyük olduğu iki sektörde: e
 ![Boncuk grafik: Tekstil üretimi seçili sektörler içinde taban yıl düzeyinin en altında: Endeks düzeyi: Elektronik ve optik: 238,1, Motorlu kara taşıtları: 141,3, Fabrikasyon metal: 119,7, Ana metal sanayii: 98,7, Giyim eşyası: 86,8, Tekstil ürünleri: 77,3.](./graf-2.svg)
 *Takvim etkisinden arındırılmış sanayi üretim endeksi, eylül ayı düzeyi. Kaynak: TÜİK (TCMB EVDS).*
 
-## Eylül 2025'ten bu yana toplam üretim nasıl seyretti?
+## Eylül 2025'ten Bu Yana Toplam Üretim Nasıl Seyretti?
 
 Seride yıllık değişim aydan aya artı ile eksi arasında gidip geldi. Eylül 2025'te %3,0, Ekim 2025'te %2,1, Kasım 2025'te %2,2 artış vardı. Aralık 2025 ve Ocak 2026'da üretim bir yıl öncesinin altına indi.
 
@@ -110,7 +110,7 @@ Seride yıllık değişim aydan aya artı ile eksi arasında gidip geldi. Eylül
 
 *Toplam sanayi, takvim etkisinden arındırılmış seri, bir yıl önceki aynı aya göre yüzde değişim. Kaynak: TÜİK, TCMB EVDS.*
 
-## Ham, takvim ve mevsim etkisinden arındırılmış seriler ne ölçer?
+## Ham, Takvim ve Mevsim Etkisinden Arındırılmış Seriler Ne Ölçer?
 
 Yazıda aynı endeksin üç serisi kullanıldı: arındırılmamış (ham) seri, takvim etkisinden arındırılmış seri, mevsim ve takvim etkisinden arındırılmış seri.
 
@@ -120,7 +120,7 @@ Bu ayrım Eylül 2026'da yıllık oranı pek değiştirmedi. Ham seride yıllık
 
 Ardışık iki ayı karşılaştırırken yazı mevsim ve takvim etkisinden arındırılmış seriyi kullanıyor. Bu seride endeks Ağustos 2026'da 108,3, Eylül 2026'da 110,8 oldu; aylık artış %2,26. Aynı seri ağustosta bir önceki aya göre azalmıştı. Yıllık karşılaştırmalar ise takvim etkisinden arındırılmış seriyle yapıldı.
 
-## Bu ne demek?
+## Bu Ne Demek?
 
 Sanayi üretiminin toplamındaki yıllık artış, her sektörün daha çok ürettiği anlamına gelmiyor. Eylül 2026'da bazı sektörlerde üretim belirgin biçimde arttı; giyim, ağaç ürünleri ve fabrikasyon metal gibi bazılarında ise bir yıl öncesinin altında kaldı.
 

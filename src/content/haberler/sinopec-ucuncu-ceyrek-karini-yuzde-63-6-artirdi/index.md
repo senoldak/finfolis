@@ -1,5 +1,5 @@
 ---
-title: "Sinopec üçüncü çeyrek kârını yüzde 63,6 artırdı"
+title: "Sinopec Üçüncü Çeyrek Kârını Yüzde 63,6 Artırdı"
 description: "Çinli enerji şirketi Sinopec, petrol fiyatlarındaki yükselişin etkisiyle üçüncü çeyrekte kârını yıllık bazda yüzde 63,6 oranında artırdı. Şirket, bu dönemde 2 milyar dolar kâr elde ettiğini açıkladı."
 date: 2026-10-29T16:30:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "81,92 dolar"
   - etiket: "Rafineri işleme hacmi düşüşü"
     deger: "yüzde 10,2"
-tablo: {"baslik":"Çinli enerji şirketlerinin üçüncü çeyrek kâr artışları","sutunlar":["Şirket","Kâr Artış Oranı"],"satirlar":[["Sinopec","yüzde 63,6"],["PetroChina","yüzde 21,6"]]}
+tablo: {"baslik":"Çinli Enerji Şirketlerinin Üçüncü Çeyrek Kâr Artışları","sutunlar":["Şirket","Kâr Artış Oranı"],"satirlar":[["Sinopec","yüzde 63,6"],["PetroChina","yüzde 21,6"]]}
 why_matters: "Enerji sektöründeki büyük oyuncuların kâr artışları, küresel petrol fiyatlarındaki dalgalanmaların şirket bilançoları üzerindeki doğrudan etkisini gösterirken, Çin gibi büyük pazarlardaki talep zayıflığı sektörün geleceği açısından kritik bir gösterge oluşturuyor."
 cover: kapak.png
 coverAlt: "Üçüncü çeyrek kâr artışı %63,6"

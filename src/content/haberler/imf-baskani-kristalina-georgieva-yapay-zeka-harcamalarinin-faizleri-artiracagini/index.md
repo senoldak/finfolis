@@ -1,5 +1,5 @@
 ---
-title: "IMF Başkanı Kristalina Georgieva yapay zekâ harcamalarının faizleri artıracağını söyledi"
+title: "IMF Başkanı Kristalina Georgieva Yapay Zekâ Harcamalarının Faizleri Artıracağını Söyledi"
 description: "Uluslararası Para Fonu (IMF) Başkanı Kristalina Georgieva, artan yapay zekâ harcamaları ve enerji fiyatlarının küresel enflasyonu yükselterek merkez bankalarını faiz artırımına zorlayacağını bildirdi. İngiltere Merkez Bankası bu ay politika faizini yüzde 3,75'ten yüzde 4'e çıkardı."
 date: 2026-11-19T16:13:41.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Coinbase ABD hisseleri için sürekli vadeli işlem ürünlerini başlattı"
+title: "Coinbase ABD Hisseleri İçin Sürekli Vadeli İşlem Ürünlerini Başlattı"
 description: "Kripto para borsası Coinbase, ABD borsalarında işlem gören hisse senetleri ve borsa yatırım fonları için sürekli vadeli işlem ürünlerini kullanıma sundu. Şirket, Apple ve Microsoft gibi devlerin de dahil olduğu 57 farklı varlık için haftanın beş günü, gün boyu işlem imkânı sağlayacak."
 date: 2026-12-15T16:02:49.000Z
 category: "ekonomi"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "57"
   - etiket: "Günlük işlem süresi"
     deger: "24 saat"
-tablo: {"baslik":"Sürekli Vadeli İşlem kapsamındaki varlık örnekleri","sutunlar":["Varlık Türü","Örnekler"],"satirlar":[["Hisse Senedi","Apple, Microsoft, Nvidia"],["Borsa Yatırım Fonu","SPDR S&P 500, Invesco QQQ"]]}
+tablo: {"baslik":"Sürekli Vadeli İşlem Kapsamındaki Varlık Örnekleri","sutunlar":["Varlık Türü","Örnekler"],"satirlar":[["Hisse Senedi","Apple, Microsoft, Nvidia"],["Borsa Yatırım Fonu","SPDR S&P 500, Invesco QQQ"]]}
 why_matters: "Bu gelişme, kripto borsalarının geleneksel finans piyasalarına girişini ve düzenleyici kurumlarla sektör arasındaki hukuki sürtüşmeleri göstermesi açısından önem taşıyor."
 key_points:
   - "57 farklı varlık için sürekli vadeli işlem listelendi"

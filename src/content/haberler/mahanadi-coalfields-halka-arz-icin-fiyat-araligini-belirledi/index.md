@@ -1,5 +1,5 @@
 ---
-title: "Mahanadi Coalfields halka arz için fiyat aralığını belirledi"
+title: "Mahanadi Coalfields Halka Arz İçin Fiyat Aralığını Belirledi"
 description: "Coal India'nın birimi Mahanadi Coalfields, ilk halka arzı kapsamında hisse başına 129 ila 136 rupi fiyat aralığı belirledi. Şirket, halka arz ile 9,55 milyar dolara kadar değerleme hedefliyor."
 date: 2026-11-16T09:07:04.000Z
 category: "piyasalar"

@@ -40,7 +40,7 @@ const gruplar = [
 const tablo = satirlar.slice(-24).reverse();
 const yuzde = (n: number | null, o = 1) => (n == null ? '—' : yuzdeYaz(n, o));
 
-const baslik = 'Enflasyon hızı';
+const baslik = 'Enflasyon Hızı';
 const description = son
   ? `${ayAdi(son)} itibarıyla yıllık enflasyon ${yuzde(son.yillik, 2)}. Mevsim etkisinden arındırılmış son üç ayın fiyat artışı yıllığa çevrildiğinde ${yuzde(son.ucAylikHiz)}, yalnız son ayınki ${yuzde(son.aylikHiz)}. TÜİK verisinden finfolis hesaplaması.`
   : 'Aylık ve üç aylık enflasyonun yıllıklandırılmış hızı: TÜİK verisinden finfolis hesaplaması.';
@@ -57,7 +57,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Enflasyon hızı: ${son ? ayAdi(son) : 'TÜİK verisi'}`} description={description} noindex={!son}>
+<Base title={`Enflasyon Hızı: ${son ? ayAdi(son) : 'TÜİK verisi'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -91,7 +91,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Enflasyonun hızı"
+            baslik="Enflasyonun Hızı"
             ipucu="Yüzde, aylık · Aylık hız çok oynak olduğu için kapalı açılır; adına dokunarak açabilirsiniz"
             kaynak="Kaynak: TÜİK tüketici fiyat endeksi ve mevsim etkisinden arındırılmış TÜFE (TCMB). Hesaplama: finfolis."
             siklik="ay"
@@ -106,7 +106,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 24 ay</h2>
+              <h2 class="bolum-baslik">Son 24 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -136,7 +136,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar nasıl hesaplanıyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Nasıl Hesaplanıyor?</h2>
               <p>
                 Yıllık enflasyon son 12 ayın fiyat artışıdır ve yönünü geç değiştirir. Hızı görmek için son ayın ya da son
                 üç ayın artışı yıllığa çevrilir: aylık artış yılda 12 kez, üç aylık artış yılda 4 kez bileşik olarak

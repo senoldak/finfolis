@@ -1,5 +1,5 @@
 ---
-title: "Hindistan'da özel sektör aktivitesi ekim ayında dört ayın en yüksek seviyesine ulaştı"
+title: "Hindistan'da Özel Sektör Aktivitesi Ekim Ayında Dört Ayın En Yüksek Seviyesine Ulaştı"
 description: "Hindistan'ın özel sektör aktivitesi, yeni siparişlerdeki artışla ekim ayında son dört ayın en yüksek seviyesine çıktı. HSBC Flash Hindistan Bileşik Satınalma Yöneticileri Endeksi (PMI) 56,7 olarak açıklandı."
 date: 2026-10-23T18:55:01.000Z
 category: "piyasalar"

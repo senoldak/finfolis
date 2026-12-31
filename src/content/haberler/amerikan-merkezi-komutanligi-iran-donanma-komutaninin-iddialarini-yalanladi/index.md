@@ -1,5 +1,5 @@
 ---
-title: "Amerikan merkezi komutanlığı iran donanma komutanının iddialarını yalanladı"
+title: "Amerikan Merkezi Komutanlığı İran Donanma Komutanının İddialarını Yalanladı"
 description: "Amerika Birleşik Devletleri Merkez Komutanlığı, İran donanma komutanının uçak gemisi saldırısı, tankerlerin geri alındığı ve Hürmüz Boğazı'nda geçiş ücreti alındığı yönündeki iddialarını reddetti. Yaşanan bölgesel gelişmeler ve tanker saldırılarıyla birlikte Brent petrol fiyatları bu hafta yüzde 3 civarında artış kaydetti."
 date: 2026-11-28T14:06:43.000Z
 category: "piyasalar"

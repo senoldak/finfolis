@@ -1,5 +1,5 @@
 ---
-title: "ABD'li düzenleyiciler kripto kuralları üzerinde çalışıyor"
+title: "ABD'li Düzenleyiciler Kripto Kuralları Üzerinde Çalışıyor"
 description: "Senato'da CLARITY Yasası'nın ilerleyişinin durmasının ardından ABD'li düzenleyici kurumlar, mevcut yetkileriyle kripto varlıklara yönelik kurallar üzerinde çalışmaya devam ediyor. Kurumlar, token arzları ve saklama hizmetleri gibi alanlarda düzenleme hazırlıklarını sürdürüyor."
 date: 2026-12-11T18:40:20.000Z
 category: "kripto"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "18 Ocak 2027"
   olay: "FDIC'nin GENIUS Yasası'nı uygulayan kuralının yürürlüğe girmesi"
-tablo: {"baslik":"Düzenleyici kurumların kripto düzenleme adımları","sutunlar":["Kurum","Düzenleme Alanı","Tarih"],"satirlar":[["FDIC","GENIUS Yasası","10 Aralık 2026"],["OCC","GENIUS Yasası","21 Ekim 2026"],["SEC","Saklama kuralları","1 Ekim 2026"]]}
+tablo: {"baslik":"Düzenleyici Kurumların Kripto Düzenleme Adımları","sutunlar":["Kurum","Düzenleme Alanı","Tarih"],"satirlar":[["FDIC","GENIUS Yasası","10 Aralık 2026"],["OCC","GENIUS Yasası","21 Ekim 2026"],["SEC","Saklama kuralları","1 Ekim 2026"]]}
 why_matters: "Düzenleyici kurumların mevcut yetkileriyle attığı adımlar, yasal boşlukların doldurulması ve piyasa yapısının belirlenmesi açısından önem taşıyor."
 key_points:
   - "CLARITY Yasası, 15 Eylül'de Senato'da 49'a karşı 50 oyla reddedildi."

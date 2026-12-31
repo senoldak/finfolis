@@ -1,5 +1,5 @@
 ---
-title: "SEC, tek hisseli kaldıraçlı borsa yatırım fonlarında sınırı 2 kat olarak belirledi"
+title: "SEC, Tek Hisseli Kaldıraçlı Borsa Yatırım Fonlarında Sınırı 2 Kat Olarak Belirledi"
 description: "ABD Menkul Kıymetler ve Borsa Komisyonu (SEC), tek hisse senedine dayalı kaldıraçlı borsa yatırım fonlarında (ETF) üst sınırı 2 kat olarak açıkladı. Kurum, 3 ve 5 kat kaldıraçlı fonlara onay verilmeyeceğini duyurdu."
 date: 2026-11-19T23:13:59.000Z
 category: "borsa"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 200"
   - etiket: "Açıklama tarihi"
     deger: "19 Kasım 2026"
-tablo: {"baslik":"Kaldıraçlı fonlarda SEC düzenlemesi","sutunlar":["Ürün Türü","Maksimum Kaldıraç"],"satirlar":[["Tek hisse senedine dayalı ETF","2 kat"],["Emtia ve kripto bağlantılı ürünler","3 kat"]]}
+tablo: {"baslik":"Kaldıraçlı Fonlarda SEC Düzenlemesi","sutunlar":["Ürün Türü","Maksimum Kaldıraç"],"satirlar":[["Tek hisse senedine dayalı ETF","2 kat"],["Emtia ve kripto bağlantılı ürünler","3 kat"]]}
 why_matters: "Bu düzenleme, yatırımcıların tek hisse senedine dayalı fonlarda maruz kalabileceği risk seviyesini sınırlandırarak ABD piyasalarındaki kaldıraçlı ürünlerin yapısını belirliyor."
 key_points:
   - "SEC, tek hisseli ETF'lerde 2 kat kaldıraç sınırını kesinleştirdi."

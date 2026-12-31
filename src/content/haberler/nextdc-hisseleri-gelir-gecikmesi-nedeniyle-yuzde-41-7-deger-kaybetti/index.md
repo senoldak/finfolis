@@ -1,5 +1,5 @@
 ---
-title: "NextDC hisseleri gelir gecikmesi nedeniyle yüzde 41,7 değer kaybetti"
+title: "NextDC Hisseleri Gelir Gecikmesi Nedeniyle Yüzde 41,7 Değer Kaybetti"
 description: "Avustralyalı veri merkezi işletmecisi NextDC hisseleri, gelir tahminlerinin düşürülmesi ve gelecekteki planların askıya alınması sonrasında Çarşamba günü yüzde 41,7 oranında geriledi. Şirket, Melbourne'deki bir projesinde elektrik şebekesi çalışmalarındaki gecikmeler nedeniyle yaklaşık 140 milyon Avustralya doları tutarındaki gelirinin erteleneceğini açıkladı."
 date: 2026-10-21T01:25:56.000Z
 category: "ekonomi"

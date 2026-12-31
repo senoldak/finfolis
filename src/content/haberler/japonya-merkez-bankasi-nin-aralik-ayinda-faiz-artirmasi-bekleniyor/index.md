@@ -1,5 +1,5 @@
 ---
-title: "Japonya Merkez Bankası'nın aralık ayında faiz artırması bekleniyor"
+title: "Japonya Merkez Bankası'nın Aralık Ayında Faiz Artırması Bekleniyor"
 description: "Ekonomistlerin katıldığı ankete göre Japonya Merkez Bankası aralık ayında politika faizini artırarak 2027 sonuna kadar yüzde 2 seviyesine ulaştıracak. Bu adımların aralık ayında atılması öngörülüyor."
 date: 2026-12-10T00:05:41.000Z
 category: "ekonomi"

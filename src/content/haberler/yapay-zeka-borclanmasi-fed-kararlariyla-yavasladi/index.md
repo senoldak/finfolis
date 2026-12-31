@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ borçlanması Fed kararlarıyla yavaşladı"
+title: "Yapay Zekâ Borçlanması Fed Kararlarıyla Yavaşladı"
 description: "Yapay zekâ yatırımlarındaki borçlanma dalgası, artan borçlanma maliyetleri nedeniyle yavaşladı. Bu durum kredi krizi endişelerini artırıyor."
 date: 2026-12-12T16:49:00.000Z
 category: "ekonomi"

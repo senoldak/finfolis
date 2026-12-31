@@ -1,5 +1,5 @@
 ---
-title: "Butter Network akıllı sözleşme açığıyla 3,2 milyon dolar kaybetti"
+title: "Butter Network Akıllı Sözleşme Açığıyla 3,2 Milyon Dolar Kaybetti"
 description: "Butter Network, akıllı sözleşmelerindeki bir açık nedeniyle kullanıcılarına daha önce verdikleri izinleri iptal etmeleri çağrısında bulundu. Blokzincir güvenlik firması Blockaid, saldırı sonucunda yaklaşık 3,2 milyon dolar değerinde varlığın çalındığını tahmin ediyor."
 date: 2026-12-24T17:31:54.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "İrlandalı girişimler Lizbon'daki teknoloji konferansına katılıyor"
+title: "İrlandalı Girişimler Lizbon'daki Teknoloji Konferansına Katılıyor"
 description: "Yüzden fazla İrlandalı girişim Lizbon'da düzenlenecek teknoloji konferansına katılmaya hazırlanırken, etkinlikte şimdiye kadarki en büyük Çin heyeti de yer alacak. Web Summit verilerine göre bu yıl etkinlikte sergi açacak İrlandalı girişim sayısında yüzde 36 artış görüldü."
 date: 2026-11-07T05:00:00.000Z
 category: "ekonomi"

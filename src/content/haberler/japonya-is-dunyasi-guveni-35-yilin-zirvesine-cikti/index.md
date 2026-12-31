@@ -1,5 +1,5 @@
 ---
-title: "Japonya'da iş dünyası güveni 35 yılın zirvesine çıktı"
+title: "Japonya'da İş Dünyası Güveni 35 Yılın Zirvesine Çıktı"
 description: "Japonya'da büyük imalatçıların iş dünyası güven endeksi aralık ayında artı 27 seviyesine yükseldi ve Japonya Merkez Bankasının faiz artırımlarını sürdüreceği beklentilerini güçlendirdi."
 date: 2026-12-14T00:39:07.000Z
 category: "ekonomi"

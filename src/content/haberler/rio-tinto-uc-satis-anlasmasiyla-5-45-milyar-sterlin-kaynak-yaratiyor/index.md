@@ -1,5 +1,5 @@
 ---
-title: "Rio Tinto üç satış anlaşmasıyla 5,45 milyar sterlin kaynak yaratıyor"
+title: "Rio Tinto Üç Satış Anlaşmasıyla 5,45 Milyar Sterlin Kaynak Yaratıyor"
 description: "Madencilik devi, operasyonlarını sadeleştirme stratejisi kapsamında yaptığı satışlardan elde edeceği geliri bakır üretimine yatıracak. Şirket, 2026 yılı içerisinde sermaye yaratmak amacıyla yaklaşık 9,3 milyar sterlinlik bir dizi işlem yaptı."
 date: 2026-12-14T09:07:29.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Şirket, 780 milyon sterlinlik ek verimlilik kazancı hedefliyor."
-tablo: {"baslik":"Satış anlaşmalarının değerleri","sutunlar":["Varlık","Değer (Milyar Sterlin)"],"satirlar":[["Enerji altyapısı","2,7"],["Kanada elektrik varlıkları","1,95"],["Bor madeni iş kolu","1,3"]]}
-grafik: {"baslik":"Varlık satışlarından beklenen gelir","simge":"lira","birimEtiket":"milyar sterlin","birim":0.2,"satirlar":[{"etiket":"Enerji Altyapısı","metin":"2,7","deger":2.7},{"etiket":"Kanada Elektrik Varlıkları","metin":"1,95","deger":1.95},{"etiket":"Bor Madeni İş Kolu","metin":"1,3","deger":1.3}]}
+tablo: {"baslik":"Satış Anlaşmalarının Değerleri","sutunlar":["Varlık","Değer (Milyar Sterlin)"],"satirlar":[["Enerji altyapısı","2,7"],["Kanada elektrik varlıkları","1,95"],["Bor madeni iş kolu","1,3"]]}
+grafik: {"baslik":"Varlık Satışlarından Beklenen Gelir","simge":"lira","birimEtiket":"milyar sterlin","birim":0.2,"satirlar":[{"etiket":"Enerji Altyapısı","metin":"2,7","deger":2.7},{"etiket":"Kanada Elektrik Varlıkları","metin":"1,95","deger":1.95},{"etiket":"Bor Madeni İş Kolu","metin":"1,3","deger":1.3}]}
 why_matters: "Şirketin varlık satışlarıyla elde ettiği nakdi bakır üretimi gibi alanlara yönlendirmesi, madencilik sektöründeki sermaye disiplini ve büyüme odaklı stratejilerin bir yansımasıdır."
 key_points:
   - "Rio Tinto üç yeni satış anlaşmasıyla 5,45 milyar sterlin kaynak yaratmayı hedefliyor."

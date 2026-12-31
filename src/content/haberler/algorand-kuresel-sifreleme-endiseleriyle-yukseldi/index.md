@@ -1,5 +1,5 @@
 ---
-title: "Algorand küresel şifreleme endişeleriyle yükseldi"
+title: "Algorand Küresel Şifreleme Endişeleriyle Yükseldi"
 description: "Kripto para piyasasındaki genel düşüşe rağmen Algorand'ın ALGO tokeni son 24 saatte yüzde 19 değer kazandı. Bu hareket, teknoloji devleri ve ABD kurumlarının kuantum dirençli şifrelemeye geçiş çağrısının ardından geldi."
 date: 2026-12-03T11:11:40.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Wall Street Fed faiz kararına hazırlanıyor"
+title: "Wall Street Fed Faiz Kararına Hazırlanıyor"
 description: "Wall Street, ABD Merkez Bankasının faiz kararının yanı sıra Alphabet, Microsoft ve Amazon'un üçüncü çeyrek bilançolarını bekliyor. Brent petrol fiyatlarındaki artış ve enflasyon endişeleri piyasaları etkiliyor."
 date: 2026-10-25T18:00:39.000Z
 category: "piyasalar"

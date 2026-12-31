@@ -1,5 +1,5 @@
 ---
-title: "Gelişen dünya liderlerinin yüzde 84'ü ABD tarifelerini eleştirdi"
+title: "Gelişen Dünya Liderlerinin Yüzde 84'ü ABD Tarifelerini Eleştirdi"
 description: "Açıklanan rapora göre liderlerin büyük kısmı ABD politikalarının ülkeyi daha kötü bir ortak yaptığını belirtti. Anket sonuçları aralık ayında kamuoyuyla paylaşıldı."
 date: 2026-12-15T16:16:14.000Z
 category: "ekonomi"

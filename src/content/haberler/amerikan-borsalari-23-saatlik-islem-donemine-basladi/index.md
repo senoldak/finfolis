@@ -1,5 +1,5 @@
 ---
-title: "Amerikan borsaları 23 saatlik işlem dönemine başladı"
+title: "Amerikan Borsaları 23 Saatlik İşlem Dönemine Başladı"
 description: "New York borsaları, yatırımcıların haberlere daha hızlı tepki verebilmesi amacıyla 7 Aralık 2026 tarihinde günde 23 saat işlem modeline geçti. Uzmanlar bu adımın küresel piyasalarda rekabeti artırabileceğini belirtiyor."
 date: 2026-12-07T05:23:22.000Z
 category: "piyasalar"

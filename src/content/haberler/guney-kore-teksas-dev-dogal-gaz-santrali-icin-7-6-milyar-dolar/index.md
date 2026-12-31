@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore, Teksas'taki dev doğal gaz santrali için 7,6 milyar dolar onayladı"
+title: "Güney Kore, Teksas'taki Dev Doğal Gaz Santrali İçin 7,6 Milyar Dolar Onayladı"
 description: "Güney Kore Maliye ve Ekonomi Bakanlığı, Teksas'ta inşa edilen 22,3 milyar dolarlık doğal gaz santrali projesi için 7,6 milyar dolarlık yeni bir fon dilimine onay verdi. Söz konusu kaynak, 22 Aralık tarihine kadar yatırım aracına aktarılacak."
 date: 2026-12-18T10:00:00.000Z
 category: "piyasalar"
@@ -31,10 +31,10 @@ coverSitede: false
 
 Güney Kore Maliye ve Ekonomi Bakanlığı, 18 Aralık 2026 tarihinde yaptığı açıklamada, Teksas'ın Encinal bölgesinde geliştirilen büyük ölçekli doğal gaz santrali projesi için 7,6 milyar dolarlık yeni bir finansman dilimine onay verdiğini duyurdu. "Project Star" olarak adlandırılan ve toplam maliyeti 22,3 milyar dolar olarak öngörülen tesis, 6,47 gigavatlık üretim kapasitesiyle bölgenin enerji altyapısında önemli bir yer tutmayı hedefliyor.
 
-### Enerji ve veri merkezi iş birliği
+### Enerji ve Veri Merkezi İş Birliği
 Projenin geliştiricilerinden biri olan NextEra Energy'nin yılın başlarında paylaştığı bilgilere göre, bu tesis bir enerji santrali ve enerji altyapı kampüsü olarak tasarlandı. Santralin üreteceği enerjinin bir kısmı, yan tarafta inşa edilen ve Related Digital tarafından geliştirilen 5 gigavatlık veri merkezi kampüsünün enerji ihtiyacını karşılamak için kullanılacak. Üretilen fazla enerji ise genel elektrik şebekesine aktarılarak, enerji güvenilirliğinin artırılmasına ve maliyetlerin dengelenmesine katkı sağlayacak.
 
-### Stratejik Yatırım ortaklığı
+### Stratejik Yatırım Ortaklığı
 Bu yatırım, ABD ve Güney Kore arasında geçen yıl varılan ticaret anlaşması çerçevesinde hayata geçirilen stratejik iş birliklerinden biridir. Kasım 2025'te imzalanan mutabakat zaptı uyarınca, iki ülke stratejik yatırımları desteklemek amacıyla yaz aylarında Kore-ABD Stratejik Yatırım Kurumu'nu (KUIC) kurmuştu. Söz konusu ticaret anlaşması, Güney Kore'nin 100 milyar dolar değerinde ABD sıvılaştırılmış doğal gazı (LNG) ve diğer enerji ürünlerini satın alma taahhüdünü de içeriyor.
 
 ### Süreç ve Denetim

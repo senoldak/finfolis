@@ -1,5 +1,5 @@
 ---
-title: "Dünya Altın Konseyi 2027 yılında altın fiyatlarında düşüş öngörüyor"
+title: "Dünya Altın Konseyi 2027 Yılında Altın Fiyatlarında Düşüş Öngörüyor"
 description: "Yüksek faiz oranları ve güçlenen ABD doları nedeniyle altın fiyatlarının 2027'de yüzde 10 ila 15 oranında gerileyebileceği bildirildi. Dünya Altın Konseyi raporuna göre ekonomik koşulların kötüleşmesi halinde yüzde 20'ye varan bir toparlanma da mümkün olabilir."
 date: 2026-12-10T16:00:22.000Z
 category: "ekonomi"

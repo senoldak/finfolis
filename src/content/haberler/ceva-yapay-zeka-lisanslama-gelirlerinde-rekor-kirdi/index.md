@@ -1,5 +1,5 @@
 ---
-title: "Ceva yapay zekâ lisanslama gelirlerinde rekor kırdı"
+title: "Ceva Yapay Zekâ Lisanslama Gelirlerinde Rekor Kırdı"
 description: "Silikon fikri mülkiyet lisanslayıcısı Ceva, yapay zekâ anlaşmalarının toplam lisanslama gelirleri içindeki payının yüzde 35'i aştığını duyurdu. Şirket, dördüncü çeyrek için tarihinin en yüksek gelir seviyesine ulaşmayı hedefliyor."
 date: 2026-11-29T22:16:05.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "12,7 milyon dolar"
   - etiket: "Sevkiyat Miktarı"
     deger: "623 milyon cihaz"
-grafik: {"baslik":"Üçüncü çeyrek gelir kalemleri (milyon dolar)","simge":"lira","birimEtiket":"milyon dolar","birim":1,"satirlar":[{"etiket":"Lisanslama","metin":"16,3","deger":16.3},{"etiket":"Telif Hakları","metin":"12,7","deger":12.7}]}
+grafik: {"baslik":"Üçüncü Çeyrek Gelir Kalemleri (Milyon Dolar)","simge":"lira","birimEtiket":"milyon dolar","birim":1,"satirlar":[{"etiket":"Lisanslama","metin":"16,3","deger":16.3},{"etiket":"Telif Hakları","metin":"12,7","deger":12.7}]}
 why_matters: "Ceva'nın yapay zekâ lisanslama gelirlerindeki artış, çip tasarımı sektöründe yapay zekâ altyapısına olan talebin somut bir göstergesi olarak değerlendiriliyor."
 key_points:
   - "Yapay zekâ anlaşmaları toplam lisanslama gelirlerinin yüzde 35'inden fazlasını oluşturdu"

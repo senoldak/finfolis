@@ -1,5 +1,5 @@
 ---
-title: "Avustralya ASX 200 üst üste 7 işlem günüdür düşüyor"
+title: "Avustralya ASX 200 Üst Üste 7 İşlem Günüdür Düşüyor"
 description: "Avustralya ASX 200, üst üste 7 işlem günü gerileyerek 8.592,60 puan seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 6,1 düşüş."
 date: 2026-11-19T21:00:00.000Z
 category: "borsa"

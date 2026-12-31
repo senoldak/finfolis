@@ -1,5 +1,5 @@
 ---
-title: "Microsoft, OpenAI erişiminin kesilmesi ihtimaline karşı hazırlık yapıyor"
+title: "Microsoft, OpenAI Erişiminin Kesilmesi İhtimaline Karşı Hazırlık Yapıyor"
 description: "Microsoft, OpenAI ile olan iş birliğinin sona ermesi ihtimaline karşı şirket içi yapay zekâ modellerine ve yeni girişim ortaklıklarına odaklanıyor. Şirket, 2019 yılından bu yana OpenAI'a 13 milyar doların üzerinde yatırım yaptı."
 date: 2026-11-20T13:01:31.000Z
 category: "borsa"

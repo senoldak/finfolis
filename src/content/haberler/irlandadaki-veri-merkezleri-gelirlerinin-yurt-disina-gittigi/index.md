@@ -1,5 +1,5 @@
 ---
-title: "İrlandadaki veri merkezleri gelirlerinin yurt dışına gittiği bildirildi"
+title: "İrlandadaki Veri Merkezleri Gelirlerinin Yurt Dışına Gittiği Bildirildi"
 description: "Merkez Bankasının son bültenine göre veri merkezlerinin geçen yıl yarattığı 7 milyar avroluk ekonomik katkının büyük kısmı yabancı sahiplere ve tedarikçilere gitti. Sektör istihdamda yüzde 0,1 pay alırken elektrik tüketiminde yüksek oranlara ulaştı."
 date: 2026-12-18T05:00:00.000Z
 category: "ekonomi"

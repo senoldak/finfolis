@@ -1,5 +1,5 @@
 ---
-title: "Nike, Kevin Durant ile olan sözleşmesini sonlandırdı"
+title: "Nike, Kevin Durant ile Olan Sözleşmesini Sonlandırdı"
 description: "Nike, 19 yıllık iş birliğinin ardından basketbolcu Kevin Durant ile olan sözleşmesini feshettiğini duyurdu. Şirket hisseleri yılbaşından bu yana yaklaşık yüzde 50 değer kaybetti."
 date: 2026-12-22T18:17:52.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "Mayıs 2027"
   olay: "İşe alım dondurma ve seyahat kısıtlamalarının sona ermesi planlanıyor."
-tablo: {"baslik":"Nike çeyreklik performans değişimleri","sutunlar":["Kategori","Değişim"],"satirlar":[["Toplam Gelir","yüzde 11"],["Spor Giyim","yüzde 16"],["Jordan Markası","yüzde 13"]]}
+tablo: {"baslik":"Nike Çeyreklik Performans Değişimleri","sutunlar":["Kategori","Değişim"],"satirlar":[["Toplam Gelir","yüzde 11"],["Spor Giyim","yüzde 16"],["Jordan Markası","yüzde 13"]]}
 why_matters: "Nike'ın yeniden yapılanma sürecinde olduğu bir dönemde, önemli bir sporcuyla yollarını ayırması ve bu kararın hukuki tartışmalara yol açması, şirketin piyasa stratejisi açısından dikkat çekiyor."
 key_points:
   - "Nike, 19 yıllık iş birliğini sonlandırdı."

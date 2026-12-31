@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 43 bin doların altına geriledi"
+title: "Bitcoin 43 Bin Doların Altına Geriledi"
 description: "Bitcoin, yatırımcıların spot borsa yatırım fonlarından dört işlem gününde yaklaşık 780 milyon dolar çekmesiyle Şubat 2024'ten bu yana en düşük seviyesine indi. Kripto para birimi yılbaşından bu yana değerinin yarısından fazlasını kaybetti."
 date: 2026-12-16T16:24:15.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 51"
   - etiket: "Ether düşüşü"
     deger: "yüzde 4,5"
-tablo: {"baslik":"Bitcoin ETF fonlarında günlük çıkışlar","sutunlar":["Fon Adı","Çıkış Miktarı (Dolar)"],"satirlar":[["BlackRock iShares","140,7 milyon"],["Fidelity Wise Origin","111,4 milyon"]]}
+tablo: {"baslik":"Bitcoin ETF Fonlarında Günlük Çıkışlar","sutunlar":["Fon Adı","Çıkış Miktarı (Dolar)"],"satirlar":[["BlackRock iShares","140,7 milyon"],["Fidelity Wise Origin","111,4 milyon"]]}
 why_matters: "Yatırımcıların kripto varlıklardan çıkış yapması ve küresel çapta faiz artış beklentileri, piyasalardaki likidite ve risk iştahı üzerinde etkili oluyor."
 cover: kapak.png
 coverAlt: "Bitcoin son altı ay günlük kapanış grafiği: altı ayda −%32,6, son kapanış $44.234,39"

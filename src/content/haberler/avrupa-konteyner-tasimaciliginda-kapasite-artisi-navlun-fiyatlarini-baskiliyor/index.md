@@ -1,5 +1,5 @@
 ---
-title: "Avrupa konteyner taşımacılığında kapasite artışı navlun fiyatlarını baskılıyor"
+title: "Avrupa Konteyner Taşımacılığında Kapasite Artışı Navlun Fiyatlarını Baskılıyor"
 description: "Sogese'nin Aralık 2026 raporuna göre, artan gemi kapasitesi ve Süveyş Kanalı'ndaki seferlerin dönmesi 2027 yılında navlun fiyatlarında gevşemeye yol açacak. Akdeniz rotalarındaki artışa karşın Kuzey Avrupa'da düşüşler görülüyor."
 date: 2026-12-09T22:00:53.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 6,8"
   - etiket: "Talep büyümesi beklentisi"
     deger: "yüzde 2,5"
-tablo: {"baslik":"Rotalar göre Konteyner navlun değişimleri","sutunlar":["Rota","Önceki Fiyat","Son Fiyat"],"satirlar":[["Şanghay-Cenova","4.152 dolar","4.802 dolar"],["Şanghay-Rotterdam","3.632 dolar","3.485 dolar"]]}
+tablo: {"baslik":"Rotalar Göre Konteyner Navlun Değişimleri","sutunlar":["Rota","Önceki Fiyat","Son Fiyat"],"satirlar":[["Şanghay-Cenova","4.152 dolar","4.802 dolar"],["Şanghay-Rotterdam","3.632 dolar","3.485 dolar"]]}
 why_matters: "Artan gemi kapasitesi ve Süveyş Kanalı'ndaki seferlerin normalleşmesi, Avrupalı ithalatçıların ve ihracatçıların nakliye maliyetlerini ve lojistik sözleşmelerini yeniden şekillendiriyor."
 cover: kapak.png
 coverAlt: "Şanghay-Cenova artış %15,7"

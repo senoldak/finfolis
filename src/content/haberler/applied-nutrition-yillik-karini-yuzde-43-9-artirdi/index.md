@@ -1,5 +1,5 @@
 ---
-title: "Applied Nutrition yıllık kârını yüzde 43,9 artırdı"
+title: "Applied Nutrition Yıllık Kârını Yüzde 43,9 Artırdı"
 description: "Sağlık ve beslenme markası Applied Nutrition, 31 Temmuz'da sona eren mali yılda kârını 41 milyon sterline çıkardı. Şirket, kilo verme ilacı kullananlara yönelik ürünleriyle satışlarını artırdı."
 date: 2026-11-16T08:23:12.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Temmuz 2027"
   olay: "2026-27 mali yılının sona ermesi"
-tablo: {"baslik":"Mali performans karşılaştırması","sutunlar":["Gösterge","2025-26","2026-27 (Tahmin)"],"satirlar":[["Temel kazanç (milyon sterlin)","43,3","49"],["Satışlar (milyon sterlin)","161,6","205"]]}
+tablo: {"baslik":"Mali Performans Karşılaştırması","sutunlar":["Gösterge","2025-26","2026-27 (Tahmin)"],"satirlar":[["Temel kazanç (milyon sterlin)","43,3","49"],["Satışlar (milyon sterlin)","161,6","205"]]}
 why_matters: "Şirketin kilo verme ilacı kullanıcılarına yönelik ürün stratejisi, sağlık ve beslenme sektöründeki tüketici eğilimlerinin pazar dinamiklerini nasıl etkilediğini gösteriyor."
 key_points:
   - "Vergi öncesi kâr 41 milyon sterline ulaştı."

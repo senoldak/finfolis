@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'nin enerji depolama hamlesi Çin'e bağımlılığı artırabilir"
+title: "İngiltere'nin Enerji Depolama Hamlesi Çin'e Bağımlılığı Artırabilir"
 description: "Enerji düzenleyicisi Ofgem'in onayladığı yeni projeler, Çin teknolojisine olan bağımlılık nedeniyle uzun vadeli riskler barındırıyor. Britanya'daki yerli üreticiler ise ucuz ithalatın yatırımları olumsuz etkilemesinden endişe ediyor."
 date: 2026-12-13T20:00:00.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Fintech girişimi Ramp 60 milyar dolar değerlemeye ulaştı"
+title: "Fintech Girişimi Ramp 60 Milyar Dolar Değerlemeye Ulaştı"
 description: "Fintech girişimi Ramp, Dragoneer Investment Group öncülüğünde düzenlenen yatırım turunda 1,85 milyar dolar topladı. Bu turla şirketin değerlemesi 60 milyar dolara yükseldi."
 date: 2026-10-15T11:14:43.000Z
 category: "ekonomi"

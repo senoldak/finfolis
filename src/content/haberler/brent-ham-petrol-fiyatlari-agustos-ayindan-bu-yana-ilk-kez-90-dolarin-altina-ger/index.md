@@ -1,5 +1,5 @@
 ---
-title: "Brent ham petrol fiyatları ağustos ayından bu yana ilk kez 90 doların altına geriledi"
+title: "Brent Ham Petrol Fiyatları Ağustos Ayından Bu Yana İlk Kez 90 Doların Altına Geriledi"
 description: "İran ile çatışmaların yakında bitebileceğine yönelik açıklamalarla Brent ham petrolü ağustos ayından bu yana ilk kez 90 doların altına düştü. Küresel gösterge Brent, 10 Kasım 2026 tarihinde yüzde 2,65 düşüşle 90,14 dolardan işlem gördü."
 date: 2026-11-10T11:15:46.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Nakamoto'nun Kraken'e olan borcu piyasa değerini aştı"
+title: "Nakamoto'nun Kraken'e Olan Borcu Piyasa Değerini Aştı"
 description: "Nakamoto, Kraken'e olan 165 milyon dolarlık borcunun vadesini yeniden düzenledi. Şirketin toplam borcu, borsadaki piyasa değerinin üzerinde seyrediyor."
 date: 2026-11-13T06:08:07.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Haziran 2027"
   olay: "105 milyon dolarlık borç diliminin vadesi doluyor"
-tablo: {"baslik":"Nakamoto borç ödeme takvimi","sutunlar":["Ödeme Dilimi","Vade Tarihi"],"satirlar":[["105 milyon dolar","30 Haziran 2027"],["60 milyon dolar","4 Aralık 2027"]]}
+tablo: {"baslik":"Nakamoto Borç Ödeme Takvimi","sutunlar":["Ödeme Dilimi","Vade Tarihi"],"satirlar":[["105 milyon dolar","30 Haziran 2027"],["60 milyon dolar","4 Aralık 2027"]]}
 why_matters: "Şirketin borcunun piyasa değerinden yüksek olması ve ödemelerin 2027 yılında yoğunlaşması, finansal sürdürülebilirlik açısından kritik bir dönemeci işaret ediyor."
 cover: kapak.png
 coverAlt: "Küresel · Nakamoto'nun Kraken'e olan borcu piyasa değerini aştı"

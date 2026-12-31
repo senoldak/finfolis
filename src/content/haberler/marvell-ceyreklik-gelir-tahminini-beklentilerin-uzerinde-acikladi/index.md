@@ -1,5 +1,5 @@
 ---
-title: "Marvell çeyreklik gelir tahminini beklentilerin üzerinde açıkladı"
+title: "Marvell Çeyreklik Gelir Tahminini Beklentilerin Üzerinde Açıkladı"
 description: "Marvell Technology, yapay zekâ veri merkezlerine yönelik çip talebiyle dördüncü çeyrek gelir beklentisini piyasa tahminlerinin üzerine çıkardı. Şirket, 2 Aralık 2026 tarihinde yaptığı açıklamada yılın son çeyreği için 3,9 milyar dolar gelir öngördüğünü duyurdu."
 date: 2026-12-01T21:12:02.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3,16 milyar dolar"
   - etiket: "Satın alma bedeli"
     deger: "115 milyar dolar"
-grafik: {"baslik":"Dördüncü çeyrek gelir beklentisi (milyar dolar)","simge":"sepet","birimEtiket":"milyar dolar","birim":0.2,"satirlar":[{"etiket":"Analist tahmini","metin":"3,75","deger":3.75},{"etiket":"Şirket tahmini","metin":"3,9","deger":3.9}]}
+grafik: {"baslik":"Dördüncü Çeyrek Gelir Beklentisi (Milyar Dolar)","simge":"sepet","birimEtiket":"milyar dolar","birim":0.2,"satirlar":[{"etiket":"Analist tahmini","metin":"3,75","deger":3.75},{"etiket":"Şirket tahmini","metin":"3,9","deger":3.9}]}
 why_matters: "Şirketin yapay zekâ odaklı özel çip talebine dayalı büyüme öngörüsü, veri merkezi pazarı ve teknoloji sektöründeki stratejik dönüşümün bir göstergesi olarak takip ediliyor."
 key_points:
   - "Dördüncü çeyrek gelir beklentisi 3,9 milyar dolar olarak açıklandı"

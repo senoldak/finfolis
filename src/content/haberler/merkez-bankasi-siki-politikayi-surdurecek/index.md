@@ -1,5 +1,5 @@
 ---
-title: "Merkez Bankası sıkı politikayı sürdürecek"
+title: "Merkez Bankası Sıkı Politikayı Sürdürecek"
 description: "Türkiye Cumhuriyet Merkez Bankası Başkanı Fatih Karahan, fiyat istikrarı sağlanana kadar sıkı para politikasının sürdürüleceğini belirtti. Karahan, Londra'da düzenlenen bir MÜSİAD iş etkinliğinde konuştu."
 date: 2026-11-30T08:20:37.000Z
 category: "ekonomi"

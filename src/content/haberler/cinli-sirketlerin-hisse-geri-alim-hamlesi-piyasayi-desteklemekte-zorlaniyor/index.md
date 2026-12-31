@@ -1,5 +1,5 @@
 ---
-title: "Çinli şirketlerin hisse geri alım hamlesi piyasayı desteklemekte zorlanıyor"
+title: "Çinli Şirketlerin Hisse Geri Alım Hamlesi Piyasayı Desteklemekte Zorlanıyor"
 description: "Çinli şirketler, Pekin tarafından hisse geri alımları için sağlanan kredilerin yalnızca küçük bir kısmını kullanıyor. CSI 300 endeksi kasım ayında yüzde 0,1 düştü."
 date: 2026-11-17T00:28:58.000Z
 category: "piyasalar"

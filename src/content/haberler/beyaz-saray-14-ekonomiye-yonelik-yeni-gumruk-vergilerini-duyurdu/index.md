@@ -1,5 +1,5 @@
 ---
-title: "Beyaz Saray 14 ekonomiye yönelik yeni gümrük vergilerini duyurdu"
+title: "Beyaz Saray 14 Ekonomiye Yönelik Yeni Gümrük Vergilerini Duyurdu"
 description: "Beyaz Saray, aralarında Çin ve Avrupa Birliği'nin de bulunduğu 14 ekonomiden yapılan ithalata yeni gümrük vergileri getireceğini açıkladı. Karar, ABD'de enflasyonun yüzde 3,8 ile Merkez Bankası'nın hedefinin yaklaşık iki katı seviyesinde açıklandığı gün geldi."
 date: 2026-11-25T17:06:13.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "5 Ocak 2027"
   olay: "Kamuoyu görüşlerinin alınması için son tarih."
-tablo: {"baslik":"Bazı ülkeler için planlanan gümrük vergisi oranları","sutunlar":["Ülke/Bölge","Vergi Oranı"],"satirlar":[["Çin","%20"],["Avrupa Birliği","%15"],["Vietnam","%35"],["Hindistan","%25"]]}
+tablo: {"baslik":"Bazı Ülkeler İçin Planlanan Gümrük Vergisi Oranları","sutunlar":["Ülke/Bölge","Vergi Oranı"],"satirlar":[["Çin","%20"],["Avrupa Birliği","%15"],["Vietnam","%35"],["Hindistan","%25"]]}
 why_matters: "Yeni gümrük vergileri, yüzde 3,8 seviyesindeki enflasyonla mücadele eden ABD Merkez Bankası'nın işini zorlaştırırken, artan maliyetlerin tüketicilere yansıma riskini artırıyor."
 key_points:
   - "ABD'de enflasyon yüzde 3,8 olarak açıklandı"

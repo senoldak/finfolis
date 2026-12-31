@@ -1,5 +1,5 @@
 ---
-title: "Nvidia sunucu ortakları Güneydoğu Asya'ya sevkiyatları durdurdu"
+title: "Nvidia Sunucu Ortakları Güneydoğu Asya'ya Sevkiyatları Durdurdu"
 description: "ABD Ticaret Bakanlığı'nın gelişmiş çip ihracatına yönelik yeni lisans kuralı sonrası, en az iki sunucu üreticisi Güneydoğu Asya'ya sevkiyatlarını askıya aldı. Karar, bölgeye gönderilecek yüksek maliyetli donanımların lisans sürecindeki belirsizlik nedeniyle alındı."
 date: 2026-11-23T03:52:06.000Z
 category: "borsa"

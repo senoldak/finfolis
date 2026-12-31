@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin ETF'lerinden geçen hafta 1,79 milyar dolar çıkış yaşandı"
+title: "Bitcoin ETF'lerinden Geçen Hafta 1,79 Milyar Dolar Çıkış Yaşandı"
 description: "Amerika Birleşik Devletleri'ndeki spot Bitcoin borsa yatırım fonları geçen hafta 1,79 milyar dolar net çıkış kaydetti. Bu rakam, fonların işlem görmeye başladığı tarihten bu yana görülen en büyük üçüncü haftalık çıkış olarak kayıtlara geçti."
 date: 2026-11-23T08:08:52.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3,8 milyar dolar"
   - etiket: "Cuma Günü IBIT Çıkışı"
     deger: "544,7 milyon dolar"
-tablo: {"baslik":"Haftalık Bitcoin ETF çıkışları","sutunlar":["Dönem","Çıkış Tutarı"],"satirlar":[["Geçen hafta","1,79 milyar dolar"],["28 Şubat 2025 ile biten hafta","2,61 milyar dolar"]]}
+tablo: {"baslik":"Haftalık Bitcoin ETF Çıkışları","sutunlar":["Dönem","Çıkış Tutarı"],"satirlar":[["Geçen hafta","1,79 milyar dolar"],["28 Şubat 2025 ile biten hafta","2,61 milyar dolar"]]}
 why_matters: "Spot Bitcoin ETF'lerindeki yüksek tutarlı çıkışlar, yatırımcıların fonlardaki pozisyonlarında yaşanan değişimleri ve piyasadaki fiyat hareketlerini gösteriyor."
 key_points:
   - "Spot Bitcoin ETF'lerinden geçen hafta 1,79 milyar dolar net çıkış oldu."

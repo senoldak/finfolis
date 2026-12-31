@@ -6,7 +6,7 @@ cover: ./cover.png
 coverAlt: "Brüt ve net rezerv nedir: aradaki fark döviz yükümlülükleri"
 coverSitede: false
 uretim: yazi-isleri
-title: "Brüt ve net rezerv nedir: aradaki fark döviz yükümlülükleri"
+title: "Brüt ve Net Rezerv Nedir: Aradaki Fark Döviz Yükümlülükleri"
 description: "Brüt rezerv Merkez Bankası'nın altın ve döviz varlıklarını toplar, net rezerv ise bu varlıklardan yükümlülükleri düşer. 6 Kasım 2026'da brüt rezerv 161 milyar dolar, swap hariç net rezerv 28 milyar dolardı."
 category: doviz
 why_matters: "Rezerv haberlerinde aynı hafta için birbirinden çok farklı tutarlar geçebiliyor. Hangi ölçünün neyi saydığını bilen okur, bu rakamları birbirine karıştırmadan okuyabilir."
@@ -19,7 +19,7 @@ key_points:
 
 Türkiye Cumhuriyet Merkez Bankası'nın (TCMB) brüt rezervi 6 Kasım 2026'da 161 milyar dolar, swap hariç net rezervi 28 milyar dolardı. Aradaki 133 milyar dolarlık fark iki ölçünün farklı şeyleri saymasından geliyor: Brüt rezerv elde duran altın ve dövizi toplar, net rezerv bu varlıklardan döviz yükümlülüklerini düşer. Swap hariç ölçü, swap işlemlerinin, yani ileride geri verilecek dövizin etkisini de dışarıda bırakır.
 
-## Brüt rezervin yarısından fazlası altın
+## Brüt Rezervin Yarısından Fazlası Altın
 
 TCMB, uluslararası rezervleri para otoritesinin kontrolünde olan, “kullanıma hazır” ve uluslararası ödemelerde kabul edilen varlıklar olarak tanımlıyor. Brüt rezerv bu varlıkların toplamıdır ve karşılığında bir borç bulunup bulunmadığına bakmaz.
 
@@ -30,7 +30,7 @@ Toplam, 18 Aralık 2026'da 143,3 milyar dolardı ve 86,2 milyar dolarla en büy�
 
 Altının payı 29 Aralık 2023'te %34,2 iken 18 Aralık 2026'da %60,2'ye ulaştı. TCMB'nin veri açıklamasına göre altın, piyasa fiyatı üzerinden değerleniyor.
 
-## Bilançodaki döviz yükümlülüklerinin çoğu bankaların mevduatı
+## Bilançodaki Döviz Yükümlülüklerinin Çoğu Bankaların Mevduatı
 
 Döviz yükümlülüklerinin hangi kalemlerden oluştuğu TCMB'nin analitik bilançosunda görülüyor. Bilançonun bir yanında altını ve döviz alacaklarını içeren dış varlıklar, öbür yanında TCMB'nin döviz finansman kaynaklarını gösteren toplam döviz yükümlülükleri var.
 
@@ -41,7 +41,7 @@ Dış varlıklar 18 Aralık 2026'da 7,46 trilyon TL, döviz yükümlülükleri 6
 
 Yükümlülüklerin %81,5'i, yani 4,89 trilyon TL'si bankaların TCMB'deki döviz mevduatıydı. Dış yükümlülüklerin payı %11,5, kamu ve diğer döviz mevduatının payı %7,0 oldu. Bankaların TCMB'de tuttuğu döviz brüt rezervde varlık olarak yer alırken bilançoda bankalara karşı bir yükümlülük olarak da duruyor.
 
-## Swapla gelen döviz brüt rezervi artırır, yükümlülüğü bilanço dışında kalır
+## Swapla Gelen Döviz Brüt Rezervi Artırır, Yükümlülüğü Bilanço Dışında Kalır
 
 Swap işleminde taraflar paraları önce değiştirir, sonra geri verir. Merkez Bankası'nın 2019 yılında yayımladığı açıklamaya göre döviz karşılığı TL swaplarında TCMB, yurt içi bankalara TL verip onlardan döviz alıyor, işlem kapanırken de aldığı döviz tutarını bankalara geri aktarıyor.
 
@@ -51,7 +51,7 @@ Swapla gelen döviz varlıklar arasında sayılır ama onu geri verme yükümlü
 
 Merkez Bankası'nın döviz swaplarından kaynaklanan net döviz yükümlülüğü 18 Aralık 2026'da 34,1 milyar dolardı. Bu tutar yurt içi bankalarla yapılan işlemlerle sınırlı değil; yurt dışı merkez bankalarıyla yapılanları da kapsıyor. Altın swaplarında ise yön tersti ve TCMB'nin 3,7 milyar dolar net alacağı vardı.
 
-## Dolar olarak benzer azalış, net rezervde daha büyük bir oran
+## Dolar Olarak Benzer Azalış, Net Rezervde Daha Büyük Bir Oran
 
 Brüt ve swap hariç net rezervin birlikte açıklandığı tarihlerde iki ölçü arasındaki fark dar bir aralıkta kaldı: 12 Aralık 2025'te 124,8 milyar dolar, 6 Kasım 2026'da 133 milyar dolar.
 
@@ -72,7 +72,7 @@ Brüt ve swap hariç net rezervin birlikte açıklandığı tarihlerde iki ölç
 
 TCMB Başkanı, 12 Kasım 2026'daki konuşmasında brüt rezervin 27 Şubat 2026'dan sonraki seyrini anlatırken azalışın bir bölümünü altına bağladı: “Rezervlerdeki bu azalışın 28 milyar dolarlık kısmı altın fiyatlarındaki gerilemeden kaynaklandı.” Bu açıklama brüt rezerve ait.
 
-## Haftalık duyurudaki 134,7 milyar dolar yalnız TCMB'nin borcu değil
+## Haftalık Duyurudaki 134,7 Milyar Dolar Yalnız TCMB'nin Borcu Değil
 
 Haftalık rezerv duyurusunda bir yükümlülük toplamı daha var: 18 Aralık 2026'da 134,7 milyar dolar olan kısa vadeli döviz yükümlülükleri. Bu rakam Merkez Bankası ile merkezi yönetimi birlikte kapsadığı için brüt rezervden çıkarıldığında TCMB'nin net rezervi bulunmuş olmaz.
 
@@ -80,7 +80,7 @@ Toplamın 68,7 milyar doları önceden belirlenmiş, 66,0 milyar doları şarta 
 
 Merkez Bankası'nın 2019 yılındaki açıklamasına göre net rezerv için “genel kabul görmüş uluslararası bir tanım bulunmamaktadır”. Bunun gerekçesi, hangi yükümlülüklerin düşüleceğine dair bir standardın olmaması. Aynı metin, rezerv yeterliliği göstergelerinin de net değil brüt rezerv üzerinden tanımlandığını söylüyor.
 
-## Bu ne demek?
+## Bu Ne Demek?
 
 Brüt rezerv, Merkez Bankası'nın elinde ne kadar altın ve döviz bulunduğunu söyler ama bunun ne kadarının karşılığında bir yükümlülük olduğunu söylemez. Net rezerv bu ikinci soruya bakar, swap hariç net rezerv ise geri verilecek swap dövizini de ayırır.
 

@@ -1,5 +1,5 @@
 ---
-title: "Aylık piyasa karnesi · Ekim 2026"
+title: "Aylık Piyasa Karnesi · Ekim 2026"
 description: "Ekim'de en çok Brent petrol yükseldi (+%13,6), en çok Gümüş geriledi (−%18,3)."
 date: 2026-10-31T21:41:15.578Z
 category: "piyasalar"

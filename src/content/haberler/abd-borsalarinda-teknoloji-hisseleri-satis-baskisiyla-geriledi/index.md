@@ -1,5 +1,5 @@
 ---
-title: "ABD borsalarında teknoloji hisseleri satış baskısıyla geriledi"
+title: "ABD Borsalarında Teknoloji Hisseleri Satış Baskısıyla Geriledi"
 description: "ABD borsalarında teknoloji şirketlerinin hisseleri, 30 Aralık 2026'da genel bir satış baskısıyla karşılaştı. Fed'in aralık ayı toplantı tutanaklarının yayımlanması sonrası piyasalarda temkinli bir seyir izlendi."
 date: 2026-12-31T02:46:19.000Z
 category: "piyasalar"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.yFZwfMWkvJs5OV6O.4xlzhzFhp/Dwzpzt4GNC+sMj6zbS3Ar0qUKmiLBrsoyW+0Y/U9VcrDrNMDie29oxhm7ZZU3S8tLqqHAq6MC/5EnojogYbEstN1/N2LkRHwkyiHfLxZZcyztGQNqxpMREwdC/k4cwHtkSUlMhi6Kn/x42dG3qS6UftMWwyDlrbKtMogy3HnUACCy2Xp6pD5clyI7XgeJgpIOWn7w/WY9jwDHRoO1FhqhXB9rWICvPntL5UZ1/C9cknKmBCjKd2uADJaPzPv909/mXh+Ak3ixCUi7NfOVBQOUto6KUCktCMN6UHO4="
-tablo: {"baslik":"Muhteşem Yedili hisselerinin 30 Aralık 2026 performansı","sutunlar":["Şirket","Değişim (%)","Kapanış ($)"],"satirlar":[["Nvidia","-2,46","136,67"],["Meta","-2,34","705,19"],["Alphabet","-1,23","282,05"],["Apple","-1,00","339,98"],["Amazon","-0,78","271,84"],["Microsoft","0,07","462,17"],["Tesla","0,86","387,54"]]}
+tablo: {"baslik":"Muhteşem Yedili Hisselerinin 30 Aralık 2026 Performansı","sutunlar":["Şirket","Değişim (%)","Kapanış ($)"],"satirlar":[["Nvidia","-2,46","136,67"],["Meta","-2,34","705,19"],["Alphabet","-1,23","282,05"],["Apple","-1,00","339,98"],["Amazon","-0,78","271,84"],["Microsoft","0,07","462,17"],["Tesla","0,86","387,54"]]}
 why_matters: "Fed'in para politikasına ilişkin tutanaklar ve teknoloji sektöründeki hisse hareketleri, piyasa genelinde temkinli bir seyir izlenmesine yol açtı."
 key_points:
   - "S&P 500 endeksi yüzde 0,8 düşüşle 7.331,44 puana geriledi."

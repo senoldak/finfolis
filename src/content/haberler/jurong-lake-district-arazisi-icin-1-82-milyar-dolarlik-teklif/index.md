@@ -1,5 +1,5 @@
 ---
-title: "Jurong Lake District arazisi için 1,82 milyar dolarlık teklif"
+title: "Jurong Lake District Arazisi İçin 1,82 Milyar Dolarlık Teklif"
 description: "Singapur'daki Jurong Lake District bölgesinde yer alan karma kullanımlı arazi ihalesine en yüksek teklif, 1,82 milyar dolar ile üçlü bir konsorsiyumdan geldi. Proje, konut ve ofis alanlarını içeren geniş kapsamlı bir dönüşümün parçası olarak planlanıyor."
 date: 2026-11-17T10:34:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2028"
   olay: "Jurong Region Line üzerindeki JE5 ve JE6 istasyonlarının açılması planlanıyor."
-tablo: {"baslik":"İhale teklifleri karşılaştırması","sutunlar":["Konsorsiyum","Teklif Tutarı (Dolar)"],"satirlar":[["CapitaLand, Far East, Sing Holdings","1,82 milyar"],["Sim Lian Land, Sim Lian Development","1,31 milyar"]]}
+tablo: {"baslik":"İhale Teklifleri Karşılaştırması","sutunlar":["Konsorsiyum","Teklif Tutarı (Dolar)"],"satirlar":[["CapitaLand, Far East, Sing Holdings","1,82 milyar"],["Sim Lian Land, Sim Lian Development","1,31 milyar"]]}
 why_matters: "Jurong Lake District, Singapur'un şehir merkezi dışındaki en büyük iş merkezi olma hedefiyle merkezi bir öneme sahip. Bu ihale, bölgedeki ofis ve konut talebinin yanı sıra, hibrit çalışma düzeninin gayrimenkul piyasası üzerindeki etkilerini göstermesi açısından takip ediliyor."
 key_points:
   - "İhaleye verilen en yüksek teklif 1,82 milyar dolar oldu."

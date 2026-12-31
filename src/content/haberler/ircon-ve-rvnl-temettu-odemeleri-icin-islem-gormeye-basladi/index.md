@@ -1,5 +1,5 @@
 ---
-title: "IRCON ve RVNL temettü ödemeleri için işlem görmeye başladı"
+title: "IRCON ve RVNL Temettü Ödemeleri İçin İşlem Görmeye Başladı"
 description: "İki demiryolu şirketi 2026-27 mali yılı ara temettüleri için 31 Aralık 2026 tarihinde işlem görüyor. Şirketler hisse başına sırasıyla 2 rupi ve 1 rupi temettü ödeyecek."
 date: 2026-12-31T05:44:38.000Z
 category: "piyasalar"

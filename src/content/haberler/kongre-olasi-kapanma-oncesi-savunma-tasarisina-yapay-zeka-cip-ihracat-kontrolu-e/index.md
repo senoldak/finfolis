@@ -1,5 +1,5 @@
 ---
-title: "Kongre, olası kapanma öncesi savunma tasarısına yapay zekâ çip ihracat kontrolü ekledi"
+title: "Kongre, Olası Kapanma Öncesi Savunma Tasarısına Yapay Zekâ Çip İhracat Kontrolü Ekledi"
 description: "ABD Kongresi, olası bir hükümet kapanmasına günler kala hazırlanan yıllık savunma tasarısına yeni yapay zekâ çip ihracat kontrolleri ekledi. Tasarılar, 9 Aralık 2026 tarihinde kamuoyuna duyuruldu."
 date: 2026-12-09T21:01:06.000Z
 category: "piyasalar"

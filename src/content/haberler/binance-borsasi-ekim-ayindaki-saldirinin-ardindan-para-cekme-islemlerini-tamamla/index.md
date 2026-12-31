@@ -1,5 +1,5 @@
 ---
-title: "Binance borsası ekim ayındaki saldırının ardından para çekme işlemlerini tamamladı"
+title: "Binance Borsası Ekim Ayındaki Saldırının Ardından Para Çekme İşlemlerini Tamamladı"
 description: "Binance, tarihin en büyük kripto para hırsızlığından dört hafta sonra tüm para çekme kısıtlamalarını kaldırdığını açıkladı. Saldırıda borsadan 6,3 milyar dolar değerinde fon çekilmişti."
 date: 2026-11-26T21:33:47.000Z
 category: "kripto"

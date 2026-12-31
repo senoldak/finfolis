@@ -1,5 +1,5 @@
 ---
-title: "AIB tüm yıl için müşteri kredileri ve mevduat beklentilerini yükseltti"
+title: "AIB Tüm Yıl İçin Müşteri Kredileri ve Mevduat Beklentilerini Yükseltti"
 description: "AIB, ekonominin dayanıklılığı ve iş hacmindeki ivmeyle müşteri kredileri ile mevduatlarına yönelik yıl sonu beklentilerini yukarı yönlü revize etti. Banka, 2026 yılının üçüncü çeyreğine ilişkin ticaret güncellemesini paylaştı."
 date: 2026-11-04T07:55:00.000Z
 category: "ekonomi"

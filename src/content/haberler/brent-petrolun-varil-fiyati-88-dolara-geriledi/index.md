@@ -1,5 +1,5 @@
 ---
-title: "Brent petrolün varil fiyatı 88 dolara geriledi"
+title: "Brent Petrolün Varil Fiyatı 88 Dolara Geriledi"
 description: "ABD'de ham petrol stoklarının artacağı beklentisiyle Brent petrol yüzde 1,4, Batı Teksas türü ham petrol ise yüzde 1,2 düştü."
 date: 2026-12-30T11:00:33.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "8,5 milyon varil"
   - etiket: "Brent yıllık artış"
     deger: "yüzde 50"
-tablo: {"baslik":"Petrol fiyatlarında günlük ve yıllık değişimler","sutunlar":["Petrol Türü","Günlük Değişim","Fiyat (Varil)","2026 Getirisi"],"satirlar":[["Brent","-%1,4","88,15 dolar","~%50"],["WTI","-%1,2","78,01 dolar","~%40"]]}
+tablo: {"baslik":"Petrol Fiyatlarında Günlük ve Yıllık Değişimler","sutunlar":["Petrol Türü","Günlük Değişim","Fiyat (Varil)","2026 Getirisi"],"satirlar":[["Brent","-%1,4","88,15 dolar","~%50"],["WTI","-%1,2","78,01 dolar","~%40"]]}
 why_matters: "ABD'deki stok artışı küresel arz fazlasına işaret ederek enerji maliyetleri üzerinde aşağı yönlü baskı oluşturuyor."
 key_points:
   - "Brent petrolün varil fiyatı yüzde 1,4 düşüşle 88,15 dolara geriledi."

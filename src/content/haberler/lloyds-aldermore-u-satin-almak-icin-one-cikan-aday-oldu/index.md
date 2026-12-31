@@ -1,5 +1,5 @@
 ---
-title: "Lloyds, Aldermore'u satın almak için öne çıkan aday oldu"
+title: "Lloyds, Aldermore'u Satın Almak İçin Öne Çıkan Aday Oldu"
 description: "Güney Afrikalı Firstrand tarafından satışa çıkarılan alternatif kredi kuruluşu Aldermore için Lloyds en güçlü aday olarak öne çıktı. RBC analistleri, grubun değerinin 1,1 milyar sterlin ile 1,6 milyar sterlin arasında olmasını bekliyor."
 date: 2026-11-27T18:45:12.000Z
 category: "piyasalar"

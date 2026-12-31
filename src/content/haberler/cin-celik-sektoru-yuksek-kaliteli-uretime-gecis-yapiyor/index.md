@@ -1,5 +1,5 @@
 ---
-title: "Çin çelik sektörü yüksek kaliteli üretime geçiş yapıyor"
+title: "Çin Çelik Sektörü Yüksek Kaliteli Üretime Geçiş Yapıyor"
 description: "Çin'de çelik sektörü, piyasa koşulları nedeniyle hacim odaklı büyümeden verimlilik ve yüksek katma değerli üretime yöneliyor. Sektördeki ham çelik üretimi yılın ilk dokuz ayında yüzde 2,9 oranında düşüş gösterdi."
 date: 2026-11-10T11:00:35.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "71,8 milyar yuan"
   - etiket: "Kâr düşüşü"
     deger: "yüzde 27,4"
-tablo: {"baslik":"Çelik sektöründeki değişim verileri","sutunlar":["Gösterge","Değişim veya Oran"],"satirlar":[["Ham çelik üretimi","Yüzde 2,9 düşüş"],["Ham çelik tüketimi","Yüzde 3,8 düşüş"],["Sektör kârı","Yüzde 27,4 düşüş"],["İmalatın tüketimdeki payı","Yüzde 52"]]}
+tablo: {"baslik":"Çelik Sektöründeki Değişim Verileri","sutunlar":["Gösterge","Değişim veya Oran"],"satirlar":[["Ham çelik üretimi","Yüzde 2,9 düşüş"],["Ham çelik tüketimi","Yüzde 3,8 düşüş"],["Sektör kârı","Yüzde 27,4 düşüş"],["İmalatın tüketimdeki payı","Yüzde 52"]]}
 why_matters: "Çin'in çelik sektöründeki bu dönüşüm, küresel arz-talep dengesini ve endüstriyel üretim stratejilerini doğrudan etkileyen önemli bir yapısal değişimdir."
 key_points:
   - "Ham çelik üretimi 2026'nın ilk dokuz ayında 725 milyon tona geriledi."

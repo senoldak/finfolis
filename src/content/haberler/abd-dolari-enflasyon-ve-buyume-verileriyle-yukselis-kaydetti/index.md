@@ -1,5 +1,5 @@
 ---
-title: "ABD doları enflasyon ve büyüme verileriyle yükseliş kaydetti"
+title: "ABD Doları Enflasyon ve Büyüme Verileriyle Yükseliş Kaydetti"
 description: "ABD doları, kasım ayı enflasyon verilerinin yüksek seyretmesi ve üçüncü çeyrek büyüme rakamlarının ardından değer kazandı. Veriler, piyasalarda Fed'in gelecek yıl faiz artışlarına devam edeceği beklentisini güçlendirdi."
 date: 2026-12-23T15:17:53.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "Yüzde 85"
   - etiket: "Üçüncü çeyrek büyüme"
     deger: "Yüzde 4,3"
-tablo: {"baslik":"Döviz piyasalarında günlük değişim","sutunlar":["Para Birimi","Değer","Değişim (yüzde)"],"satirlar":[["Euro","1,0668","-0,28"],["Sterlin","1,2736","-0,41"],["Japon Yeni","161,87","-0,13"]]}
+tablo: {"baslik":"Döviz Piyasalarında Günlük Değişim","sutunlar":["Para Birimi","Değer","Değişim (yüzde)"],"satirlar":[["Euro","1,0668","-0,28"],["Sterlin","1,2736","-0,41"],["Japon Yeni","161,87","-0,13"]]}
 why_matters: "ABD dolarındaki bu hareketlilik, Federal Rezerv'in faiz politikasına dair beklentilerin şekillenmesi ve küresel piyasalardaki yatırımcı eğilimlerinin değişmesi açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Dolar endeksi 106,42"

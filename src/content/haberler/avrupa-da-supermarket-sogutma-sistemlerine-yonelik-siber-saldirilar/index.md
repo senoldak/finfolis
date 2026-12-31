@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'da süpermarket soğutma sistemlerine yönelik siber saldırılar"
+title: "Avrupa'da Süpermarket Soğutma Sistemlerine Yönelik Siber Saldırılar"
 description: "Avrupa genelinde süpermarketlerin soğutma sistemlerini hedef alan siber saldırılar, günlük işleyişte kullanılan ekipmanların güvenlik açıklarını gözler önüne serdi. Siber güvenlik firması Sygnia, Ekim ayında bir önceki yıla göre yüzde 285 daha fazla siber olayla karşılaştıklarını bildirdi."
 date: 2026-11-21T06:00:02.000Z
 category: "piyasalar"

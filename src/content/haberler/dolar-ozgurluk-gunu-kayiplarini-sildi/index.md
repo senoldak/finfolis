@@ -1,5 +1,5 @@
 ---
-title: "Dolar özgürlük günü kayıplarını sildi"
+title: "Dolar Özgürlük Günü Kayıplarını Sildi"
 description: "Dolar, ABD Başkanı Donald Trump'ın açıkladığı gümrük vergilerinin ardından yaşadığı düşüşü tamamen telafi etti. Dayanıklı ekonomi, yükselen faiz oranları ve yapay zekâ sektörü para biriminin cazibesini artırdı."
 date: 2026-11-17T02:30:21.000Z
 category: "piyasalar"

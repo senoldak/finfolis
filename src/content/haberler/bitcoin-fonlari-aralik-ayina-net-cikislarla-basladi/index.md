@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fonları aralık ayına net çıkışlarla başladı"
+title: "Bitcoin Fonları Aralık Ayına Net Çıkışlarla Başladı"
 description: "Amerika Birleşik Devletleri'ndeki spot Bitcoin borsa yatırım fonları, aralık ayının ilk gününde 314,4 milyon dolar net çıkış yaşadı. Fonlar, kasım ayında 6,2 milyar dolarlık rekor yatırımcı çıkışıyla en kötü aylık performansını kaydetmişti."
 date: 2026-12-02T11:00:02.000Z
 category: "kripto"

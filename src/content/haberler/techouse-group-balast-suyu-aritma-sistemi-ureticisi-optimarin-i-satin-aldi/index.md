@@ -1,5 +1,5 @@
 ---
-title: "Techouse Group, balast suyu arıtma sistemi üreticisi Optimarin'i satın aldı"
+title: "Techouse Group, Balast Suyu Arıtma Sistemi Üreticisi Optimarin'i Satın Aldı"
 description: "Techouse Group, küresel denizcilik sektöründe balast suyu arıtma sistemleri alanında faaliyet gösteren Optimarin'i satın almak için anlaşmaya vardı. Bu satın alma, grubun su arıtma teknolojileri alanında küresel bir platform oluşturma stratejisine dayanıyor."
 date: 2026-11-30T22:00:37.000Z
 category: "piyasalar"

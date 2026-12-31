@@ -1,5 +1,5 @@
 ---
-title: "S&P 500 şirketlerinden yüksek kâr büyümesi bekleniyor"
+title: "S&P 500 Şirketlerinden Yüksek Kâr Büyümesi Bekleniyor"
 description: "Analistler S&P 500 için yaklaşık yüzde 30 yıllık kâr büyümesi bekliyor. Üçüncü çeyrek bilanço sezonu bankalarla başlıyor."
 date: 2026-10-12T20:35:51.000Z
 category: "piyasalar"

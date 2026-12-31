@@ -1,5 +1,5 @@
 ---
-title: "Volkswagen Hindistan'daki 1,2 milyar dolarlık vergi davasını kaybetti"
+title: "Volkswagen Hindistan'daki 1,2 Milyar Dolarlık Vergi Davasını Kaybetti"
 description: "Bombay Yüksek Mahkemesi, Volkswagen'in geçmişe dönük vergi borcuna itirazını reddetti. Şirket, Hindistan makamlarının talep ettiği 1,2 milyar dolarlık vergi yükümlülüğüyle karşı karşıya."
 date: 2026-12-14T13:30:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 5-15"
   - etiket: "Bitmiş ürün vergisi"
     deger: "yüzde 30-35"
-tablo: {"baslik":"Hindistan'da uygulanan gümrük vergisi oranları","sutunlar":["Vergi Kategorisi","Vergi Oranı"],"satirlar":[["Parça İthalatı","yüzde 5 - 15"],["Bitmiş Ürün","yüzde 30 - 35"]]}
+tablo: {"baslik":"Hindistan'da Uygulanan Gümrük Vergisi Oranları","sutunlar":["Vergi Kategorisi","Vergi Oranı"],"satirlar":[["Parça İthalatı","yüzde 5 - 15"],["Bitmiş Ürün","yüzde 30 - 35"]]}
 why_matters: "Hindistan'daki bu mahkeme kararı, Volkswagen'in operasyonel maliyetlerini ve yasal uyum süreçlerini etkileyen önemli bir mali yükümlülüğü temsil ediyor."
 cover: kapak.png
 coverAlt: "Küresel · Volkswagen Hindistan'daki 1,2 milyar dolarlık vergi davasını kaybetti"

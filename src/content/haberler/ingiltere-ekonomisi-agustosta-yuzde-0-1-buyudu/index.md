@@ -1,5 +1,5 @@
 ---
-title: "İngiltere ekonomisi ağustosta yüzde 0,1 büyüdü"
+title: "İngiltere Ekonomisi Ağustosta Yüzde 0,1 Büyüdü"
 description: "İngiltere ekonomisi ağustosta beklentileri aşarak yüzde 0,1 büyüme kaydetti. Resmi veriler, bu artışta üretimin etkili olduğunu gösterdi."
 date: 2026-10-15T06:37:10.000Z
 category: "piyasalar"

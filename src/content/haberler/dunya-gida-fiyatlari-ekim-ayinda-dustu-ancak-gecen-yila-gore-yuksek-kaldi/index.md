@@ -1,5 +1,5 @@
 ---
-title: "Dünya gıda fiyatları ekim ayında düştü ancak geçen yıla göre yüksek kaldı"
+title: "Dünya Gıda Fiyatları Ekim Ayında Düştü Ancak Geçen Yıla Göre Yüksek Kaldı"
 description: "Dünya gıda fiyatları ekim ayında düşüş kaydetti ancak bir önceki yıla kıyasla yaklaşık yüzde 6 daha yüksek seviyede kaldı. Birleşmiş Milletler Gıda ve Tarım Örgütü verilerine göre endeks 133,9 puan oldu."
 date: 2026-11-06T10:51:09.000Z
 category: "ekonomi"

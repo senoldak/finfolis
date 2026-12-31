@@ -1,5 +1,5 @@
 ---
-title: "Microsoft yapay zeka çiplerinde kendi üretimine odaklanıyor"
+title: "Microsoft Yapay Zeka Çiplerinde Kendi Üretimine Odaklanıyor"
 description: "Microsoft, Nvidia çiplerine bağımlılığını azaltmak amacıyla kendi geliştirdiği Maia yapay zeka çiplerini daha geniş ölçekte kullanacağını açıkladı. Şirket, Maia modellerini gelecekte yapay zeka işlemlerinin ana donanımı yapmayı hedefliyor."
 date: 2026-10-12T14:04:16.000Z
 category: "piyasalar"

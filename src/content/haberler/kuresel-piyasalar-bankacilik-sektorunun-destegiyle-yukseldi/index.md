@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar bankacılık sektörünün desteğiyle yükseldi"
+title: "Küresel Piyasalar Bankacılık Sektörünün Desteğiyle Yükseldi"
 description: "İrlanda, Britanya ve Avrupa'da bankacılık sektörünün performansı küresel hisseleri destekledi. ABD piyasalarında ise günün ilk işlemlerinde hareketlilik gözlendi."
 date: 2026-12-09T17:27:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "ABD Merkez Bankası'nın faiz kararı bekleniyor."
-tablo: {"baslik":"Banka hisselerindeki değişimler","sutunlar":["Banka","Değişim (yüzde)"],"satirlar":[["AIB","0,23"],["Bank of Ireland","0,73"],["PTSB","0,02"],["HSBC","0,64"],["Barclays","1,57"],["Lloyds","1,04"]]}
+tablo: {"baslik":"Banka Hisselerindeki Değişimler","sutunlar":["Banka","Değişim (yüzde)"],"satirlar":[["AIB","0,23"],["Bank of Ireland","0,73"],["PTSB","0,02"],["HSBC","0,64"],["Barclays","1,57"],["Lloyds","1,04"]]}
 why_matters: "Küresel piyasalardaki hareketlilik, yatırımcıların merkez bankalarının faiz kararlarına yönelik beklentilerini ve bankacılık sektöründeki genel eğilimleri yansıtmaktadır."
 key_points:
   - "Iseq All-Share endeksi yüzde 0,86 artışla 14.638,57 puana yükseldi."

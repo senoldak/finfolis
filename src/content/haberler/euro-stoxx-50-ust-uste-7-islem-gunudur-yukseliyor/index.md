@@ -1,5 +1,5 @@
 ---
-title: "Euro Stoxx 50 üst üste 7 işlem günüdür yükseliyor"
+title: "Euro Stoxx 50 Üst Üste 7 İşlem Günüdür Yükseliyor"
 description: "Euro Stoxx 50, üst üste 7 işlem günü yükselerek 6.296,88 puan seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 5,9 artış."
 date: 2026-12-28T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Adnoc OMV şirketindeki yüzde 24,9 hissesini XRG birimine devretti"
+title: "Adnoc OMV Şirketindeki Yüzde 24,9 Hissesini XRG Birimine Devretti"
 description: "Birleşik Arap Emirlikleri merkezli enerji devi Adnoc, Avusturyalı OMV şirketindeki yüzde 24,9'luk payının uluslararası yatırım kolu XRG'ye devrini 28 Aralık 2026 itibarıyla tamamladı."
 date: 2026-12-29T15:16:26.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "71,35 avro"
   - etiket: "Arjantin LNG projesi bedeli"
     deger: "51 milyar dolar"
-tablo: {"baslik":"OMV hissedarlık yapısı ve ortaklık detayları","sutunlar":["Kurum","Hisse Oranı","Durum"],"satirlar":[["ÖBAG","yüzde 31,5","Sözleşme Ortağı"],["XRG (Adnoc)","yüzde 24,9","Yeni Hissedar"],["Toplam Sendika","yüzde 56,4","Kontrol Gücü"]]}
+tablo: {"baslik":"OMV Hissedarlık Yapısı ve Ortaklık Detayları","sutunlar":["Kurum","Hisse Oranı","Durum"],"satirlar":[["ÖBAG","yüzde 31,5","Sözleşme Ortağı"],["XRG (Adnoc)","yüzde 24,9","Yeni Hissedar"],["Toplam Sendika","yüzde 56,4","Kontrol Gücü"]]}
 why_matters: "Bu devir, Orta Doğu'nun en büyük enerji şirketlerinden birinin Avrupa'daki stratejik varlıklarını tek bir küresel yatırım kolu altında toplayarak operasyonel verimliliği artırma çabasını gösteriyor."
 key_points:
   - "Adnoc, OMV'deki yüzde 24,9 hissesini yatırım kolu XRG'ye aktardı"

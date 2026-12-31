@@ -1,5 +1,5 @@
 ---
-title: "Meta yeni yapay zeka modeli Muse Wonder'ı tanıttı"
+title: "Meta Yeni Yapay Zeka Modeli Muse Wonder'ı Tanıttı"
 description: "Meta, dijital asistanlar için geliştirdiği en gelişmiş yapay zeka modeli Muse Wonder'ı kullanıcıların beğenisine sundu. Modele erişim için aylık 20 veya 100 dolarlık abonelik planları sunuluyor."
 date: 2026-10-12T18:36:42.000Z
 category: "piyasalar"

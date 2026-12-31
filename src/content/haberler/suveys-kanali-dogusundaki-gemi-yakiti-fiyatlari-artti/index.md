@@ -1,5 +1,5 @@
 ---
-title: "Süveyş Kanalı'nın doğusundaki gemi yakıtı fiyatları arttı"
+title: "Süveyş Kanalı'nın Doğusundaki Gemi Yakıtı Fiyatları Arttı"
 description: "Süveyş Kanalı'nın doğusundaki ana limanlarda gemi yakıtı fiyatları, ocak ayındaki seviyelerinin oldukça üzerine çıktı. Fiyatlardaki bu artış, 19 Aralık 2026 tarihli verilere yansıdı."
 date: 2026-12-18T22:00:43.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "780 dolar"
   - etiket: "Brent Petrol Fiyatı"
     deger: "83,66 dolar"
-grafik: {"baslik":"Aralık ayı ortalaması","simge":"sepet","birimEtiket":"dolar","birim":50,"satirlar":[{"etiket":"Singapur","metin":"791","deger":791},{"etiket":"Fujairah","metin":"787","deger":787},{"etiket":"Zhoushan","metin":"780","deger":780}]}
+grafik: {"baslik":"Aralık Ayı Ortalaması","simge":"sepet","birimEtiket":"dolar","birim":50,"satirlar":[{"etiket":"Singapur","metin":"791","deger":791},{"etiket":"Fujairah","metin":"787","deger":787},{"etiket":"Zhoushan","metin":"780","deger":780}]}
 why_matters: "Süveyş Kanalı'nın doğusundaki gemi yakıtı fiyatlarındaki değişimler, küresel deniz ticaret maliyetlerini doğrudan etkileyerek enerji piyasalarındaki arz ve talep dengesini şekillendiriyor."
 key_points:
   - "Singapur'da aralık ayı ortalama düşük kükürtlü deniz yakıtı 791 dolar oldu"

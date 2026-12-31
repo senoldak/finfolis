@@ -1,5 +1,5 @@
 ---
-title: "Novo yıl sonu beklentilerini yükseltti"
+title: "Novo Yıl Sonu Beklentilerini Yükseltti"
 description: "Novo, Wegovy hap satışlarının tahminleri aşmasıyla yıl sonu beklentilerini yukarı yönlü güncelledi. Şirketin üçüncü çeyrek satışları 79,2 milyar Danimarka kronu olarak gerçekleşti."
 date: 2026-11-04T07:14:57.000Z
 category: "piyasalar"

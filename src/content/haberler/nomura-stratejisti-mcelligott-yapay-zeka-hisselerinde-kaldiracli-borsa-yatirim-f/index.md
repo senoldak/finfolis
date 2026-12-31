@@ -1,5 +1,5 @@
 ---
-title: "Nomura stratejisti McElligott, yapay zekâ hisselerinde kaldıraçlı borsa yatırım fonu hareketlerini değerlendirdi"
+title: "Nomura Stratejisti McElligott, Yapay Zekâ Hisselerinde Kaldıraçlı Borsa Yatırım Fonu Hareketlerini Değerlendirdi"
 description: "Nomura stratejisti Charlie McElligott, yapay zekâ hisseleriyle bağlantılı kaldıraçlı borsa yatırım fonlarında 41 milyar dolarlık alım hacmi oluştuğunu belirtti. McElligott, alımların piyasa inancından ziyade otomatik süreçlerle işlediğini ifade etti."
 date: 2026-11-23T17:19:45.000Z
 category: "borsa"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "23 Kasım 2026"
   olay: "McElligott'ın piyasa değerlendirmesinin yayımlanması."
-tablo: {"baslik":"Hisse senedi yükselişine bağlı olası alım hacmi","sutunlar":["Hisse senedi yükselişi","Olası alım hacmi"],"satirlar":[["Yüzde 2-4","7,9 - 21,1 milyar dolar"]]}
-grafik: {"baslik":"Hisse yükselişinde olası ek alım miktarları","simge":"sepet","birimEtiket":"milyar dolar","birim":2,"satirlar":[{"etiket":"Alt Sınır","metin":"7,9","deger":7.9},{"etiket":"Üst Sınır","metin":"21,1","deger":21.1}]}
+tablo: {"baslik":"Hisse Senedi Yükselişine Bağlı Olası Alım Hacmi","sutunlar":["Hisse senedi yükselişi","Olası alım hacmi"],"satirlar":[["Yüzde 2-4","7,9 - 21,1 milyar dolar"]]}
+grafik: {"baslik":"Hisse Yükselişinde Olası Ek Alım Miktarları","simge":"sepet","birimEtiket":"milyar dolar","birim":2,"satirlar":[{"etiket":"Alt Sınır","metin":"7,9","deger":7.9},{"etiket":"Üst Sınır","metin":"21,1","deger":21.1}]}
 why_matters: "Yapay zekâ sektöründeki bu mekanik alım hacmi, piyasadaki fiyat hareketlerinin temel beklentilerden ziyade otomatik sistemler tarafından yönlendirildiğini göstermesi açısından önem taşıyor."
 key_points:
   - "Yapay zekâ hisselerine bağlı kaldıraçlı ETF alımları 41 milyar dolara ulaştı."

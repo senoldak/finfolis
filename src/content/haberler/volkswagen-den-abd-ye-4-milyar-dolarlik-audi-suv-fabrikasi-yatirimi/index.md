@@ -1,5 +1,5 @@
 ---
-title: "Volkswagen'den ABD'ye 4 milyar dolarlık Audi SUV fabrikası yatırımı"
+title: "Volkswagen'den ABD'ye 4 Milyar Dolarlık Audi SUV Fabrikası Yatırımı"
 description: "Volkswagen, ABD'de 4 milyar dolar maliyetle yeni bir Audi SUV fabrikası kuracağını açıkladı. Yatırım, şirketin Almanya'daki işten çıkarmalarına rağmen gerçekleştiriliyor."
 date: 2026-10-25T13:43:19.000Z
 category: "ekonomi"

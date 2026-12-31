@@ -1,5 +1,5 @@
 ---
-title: "Çin'in dış ticaret fazlası ilk 11 ayda rekor kırdı"
+title: "Çin'in Dış Ticaret Fazlası İlk 11 Ayda Rekor Kırdı"
 description: "Güçlü ihracatın desteğiyle Çin'in dış ticaret fazlası 1,16 trilyon dolara ulaştı. 2026 yılının ilk 11 ayını kapsayan dönemde ekonomik büyüme sürdü."
 date: 2026-12-08T03:55:23.000Z
 category: "ekonomi"

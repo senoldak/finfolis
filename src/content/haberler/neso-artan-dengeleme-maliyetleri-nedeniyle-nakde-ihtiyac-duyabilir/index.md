@@ -1,5 +1,5 @@
 ---
-title: "Neso artan dengeleme maliyetleri nedeniyle nakde ihtiyaç duyabilir"
+title: "Neso Artan Dengeleme Maliyetleri Nedeniyle Nakde İhtiyaç Duyabilir"
 description: "İngiltere'nin şebeke işletmecisi Neso, artan maliyetler ve şebeke sorunları nedeniyle ek finansman arayışında olduğunu duyurdu. Yıllık raporda yer alan bilgilere göre bu adım nisan ayından önce atılabilir."
 date: 2026-12-22T19:32:42.000Z
 category: "ekonomi"

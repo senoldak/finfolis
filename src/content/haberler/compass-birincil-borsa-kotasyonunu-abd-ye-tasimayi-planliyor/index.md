@@ -1,5 +1,5 @@
 ---
-title: "Compass birincil borsa kotasyonunu ABD'ye taşımayı planlıyor"
+title: "Compass Birincil Borsa Kotasyonunu ABD'ye Taşımayı Planlıyor"
 description: "İngiltere merkezli yemek hizmetleri devi Compass, birincil borsa kotasyonunu Londra'dan New York'a taşımayı planlıyor. Piyasa değeri 43,6 milyar sterlin olan şirket, kararını yıllık sonuçlarını açıklayacağı salı günü duyurabilir."
 date: 2026-11-23T10:51:40.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "24 Kasım 2026"
   olay: "Compass yıllık finansal sonuçlarını açıklayacak ve borsa taşıma niyetini duyurabilecek."
-tablo: {"baslik":"Londra borsasından çıkış yapan şirketler ve anlaşma tutarları","sutunlar":["Şirket","Alıcı Kurum","Tutar (Milyar £)"],"satirlar":[["Segro","Prologis","14"],["Intertek","EQT Konsorsiyumu","10"],["Schroders","ABD'li Yatırımcı","9,9"],["Beazley","Zurich","8"],["easyJet","Apollo","5,7"]]}
+tablo: {"baslik":"Londra Borsasından Çıkış Yapan Şirketler ve Anlaşma Tutarları","sutunlar":["Şirket","Alıcı Kurum","Tutar (Milyar £)"],"satirlar":[["Segro","Prologis","14"],["Intertek","EQT Konsorsiyumu","10"],["Schroders","ABD'li Yatırımcı","9,9"],["Beazley","Zurich","8"],["easyJet","Apollo","5,7"]]}
 why_matters: "FTSE 100 endeksinin devlerinden Compass'ın ayrılma ihtimali, Londra borsasının küresel şirketleri tutmakta zorlandığını ve sermayenin ABD'ye kaydığını gösteriyor."
 key_points:
   - "Compass, birincil borsa kotasyonunu Londra'dan New York'a taşımayı planlıyor."

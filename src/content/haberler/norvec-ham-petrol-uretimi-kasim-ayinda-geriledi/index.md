@@ -1,5 +1,5 @@
 ---
-title: "Norveç'in ham petrol üretimi kasım ayında geriledi"
+title: "Norveç'in Ham Petrol Üretimi Kasım Ayında Geriledi"
 description: "Norveç'in ham petrol üretimi kasım ayında yıllık bazda yüzde 8,7 azaldı. Doğal gaz satışları ise aynı dönemde yüzde 3,1 düşüş gösterdi."
 date: 2026-12-22T16:00:00.000Z
 category: "piyasalar"

@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "Türkiye büyüme tahminlerinin yelpazesi 0,15 puana daraldı"
 coverSitede: false
 uretim: yazi-isleri
-title: "Türkiye büyüme tahminlerinin yelpazesi 0,15 puana daraldı"
+title: "Türkiye Büyüme Tahminlerinin Yelpazesi 0,15 Puana Daraldı"
 description: "IMF'nin Ekim 2026 Dünya Ekonomik Görünüm raporu 2026 yılı için %2,65, OECD'nin Eylül 2026 ara dönem raporu %2,7, Dünya Bankası'nın Haziran 2026 Küresel Ekonomik Beklentiler raporu %2,8 büyüme öngörüyor; aynı kurumların ilk raporlarındaki tahminler %3,19 ile %3,7 arasındaydı."
 category: ekonomi
 why_matters: "Büyüme tahminleri iş, gelir ve vergi beklentilerinin hesaplandığı temel varsayımlardan biri; tahminlerin turdan tura nasıl değiştiğini görmek, tek bir rakamın ne kadar oynak olabileceğini gösteriyor."
@@ -26,7 +26,7 @@ Türkiye'nin 2026 ve 2027 büyüme görünümü için üç uluslararası kurumun
 
 Özetle 2026 yılı tahminleri ilk turlardan bu yana aşağı kaydı ve birbirine yaklaştı. Son turda üç kurumun 2026 öngörüleri arasındaki fark yalnızca 0,15 puan.
 
-## Geride kalan yılın sınaması
+## Geride Kalan Yılın Sınaması
 
 2025 yılı artık geride kaldığı için o yılın tahminleri gerçekleşenle karşılaştırılabiliyor. IMF'nin Nisan 2025 tahmini %2,7'ydi. Yılın sonuna yaklaşırken yayımlanan tahminler gerçekleşene çok daha yakındı: OECD Aralık 2025'te %3,65, Dünya Bankası Ocak 2026'da %3,5 tahmin etti.
 
@@ -39,7 +39,7 @@ Karşılaştırma, kurumlar arasında bir sıralama değil. Tahminler farklı ta
 
 Yine de bu sınama bir şeyi açıkça gösteriyor: yılın ilk aylarında yapılan bir tahmin ile gerçekleşen arasında bir puanı aşan fark olabiliyor. Bu, aşağıda ele aldığımız 2026 yılı ve 2027 yılı tahminlerine bakarken akılda tutulacak bir ölçü.
 
-## Turdan tura 2026 yılı
+## Turdan Tura 2026 Yılı
 
 2026 yılı için ilk tahminlerin tarihi kurumdan kuruma değişiyor. Elimizdeki en eski tahmin IMF'nin Nisan 2025 raporundaki %3,2. OECD Aralık 2025'te %3,4, Dünya Bankası Ocak 2026'da %3,7 tahmin etti. Bu üç rakam %3,19 ile %3,7 arasında, 0,51 puanlık bir yelpaze oluşturuyordu.
 
@@ -55,7 +55,7 @@ Aynı dönemde açıklanan büyüme verileri de var. TÜİK verisine göre 2026'
 ![Boncuk grafik: Yılın ilk iki çeyreğinde büyüme, bir önceki yılın büyümesinin altında kaldı: Büyüme: 2025 yılı: %3,74, 2026 yılı ilk çeyrek: %2,60, 2026 yılı ikinci çeyrek: %2,32.](./graf-3.svg)
 *Türkiye, reel GSYH büyümesi, yüzde; yıl toplamı ve çeyrekler, bir önceki yılın aynı dönemine göre. Kaynak: TÜİK.*
 
-## Dünya için tahminlerle yan yana
+## Dünya İçin Tahminlerle Yan Yana
 
 Türkiye için tahminlerin düşmesi, kurumların bütün dünya için tahminlerini düşürmesinin bir parçası mı? Aynı turlarda aynı kurumların dünya ve gelişmekte olan ekonomiler için verdiği rakamlara bakınca cevap kısmen olumsuz.
 
@@ -65,7 +65,7 @@ Dünya Bankası'nda da benzer bir tablo var. Dünya büyümesi için 2026 yılı
 
 Yani iki kurumda da Türkiye için yapılan aşağı yönlü düzeltme, hem dünya hem gelişmekte olan ekonomiler için yapılan düzeltmeden büyük. Düzeltmenin gerekçesini bu yazı değil, kurumların kendi raporları anlatıyor. OECD'nin Haziran 2026 Ekonomik Görünüm raporundaki Türkiye notu, iç talebin durumunu şu cümleyle özetliyor: "Higher energy and commodity prices are depressing domestic demand amid tight financial conditions." Yani OECD'ye göre yüksek enerji ve emtia fiyatları, sıkı finansal koşullar altında iç talebi baskılıyor. Öteki iki kurumun gerekçelerini bu yazıda aktarmadık.
 
-## 2027 yılında daralan yelpaze
+## 2027 Yılında Daralan Yelpaze
 
 2027 yılı için tablo biraz farklı. Kurumların tahminleri 2026 yılı tahminleri kadar aşağı kaymadı, ama birbirine yine yaklaştı.
 
@@ -78,7 +78,7 @@ Kurumların 2027 yılı tahminlerini değiştirme yönü de aynı değil. Dünya
 
 2027 yılı yelpazesinin daralması bu yüzden iki yönden geldi: üstteki tahminler aşağı, alttaki tahmin yukarı kaydı. 2026 yılında ise yakınlaşma tek yönlüydü; üç kurumun tahmini de aşağı indi. Bu ayrım, yakınlaşmanın her zaman aynı anlama gelmediğini gösteriyor. Bir yıl için kurumlar ortak bir aşağı yönlü düzeltmede buluşurken, bir sonraki yıl için farklı başlangıç noktalarından ortaya doğru hareket etmiş olabiliyor. Kurumların kendi raporları bu hareketlerin gerekçelerini ayrı ayrı anlatıyor; burada yalnız rakamların yönünü kaydediyoruz.
 
-## Son turun gösterdiği
+## Son Turun Gösterdiği
 
 Son turdaki rakamları tek yerde topladığımızda yelpaze dar: 2026 yılı için %2,65 ile %2,8 arası, 2027 yılı için %3,58 ile %3,7 arası.
 
@@ -91,7 +91,7 @@ Geçmiş yıllar bu farkı bağlama oturtuyor. TÜİK verisiyle hesapladığım�
 ![Sütun grafik: Yıllık büyüme 2021 yılından sonra yavaşladı, 2025 yılında biraz yükseldi: Büyüme: 2020 yılında %1,80, 2021 yılında %11,81, 2022 yılında %5,44, 2023 yılında %5,05, 2024 yılında %3,48, 2025 yılında %3,74.](./graf-5.svg)
 *Türkiye, zincirlenmiş hacimle GSYH’nin yıllık değişimi, yüzde. Kaynak: TÜİK.*
 
-## Yakınlaşmanın göstermedikleri
+## Yakınlaşmanın Göstermedikleri
 
 Tahminlerin birbirine yaklaşması, doğru çıkacakları anlamına gelmiyor. İki rakamı yan yana koymak bunu somutlaştırıyor. Son turda 2026 yılı tahminleri arasındaki fark 0,15 puan. Oysa geride kalan yılın sınamasında, IMF'nin Nisan 2025 tahmini ile gerçekleşen arasındaki fark 1,03 puandı. Kurumlar arasındaki ayrışma, bir tahminin gerçekleşenden ne kadar uzak düşebileceğinin ölçüsü değil. Belirsizliğin büyüklüğünü kurumların kendi risk değerlendirmeleri ve geçmiş tahmin hataları daha iyi anlatıyor; bu yazı bunlardan yalnız birini, 2025 yılı örneğini ele aldı.
 
@@ -109,7 +109,7 @@ Beşincisi gerçekleşmenin kendisi. TÜİK'in büyüme verileri sonradan günce
 
 Son olarak kaynakların kapsamı. Hükümetin Orta Vadeli Programı'ndaki büyüme tahmini bu karşılaştırmaya alınmadı; burada yalnız üç uluslararası kurumun tahmini var.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 IMF tahminlerini IMF'nin veri portalındaki Dünya Ekonomik Görünüm veri setinin Nisan 2025 ve Ekim 2026 sürümlerinden, OECD tahminlerini OECD Ekonomik Görünüm veri tabanının Aralık 2025 ve Haziran 2026 sürümlerinden ve Eylül 2026 ara dönem raporunun birinci tablosundan, Dünya Bankası tahminlerini Küresel Ekonomik Beklentiler raporunun Ocak 2026 ve Haziran 2026 sayılarının birinci tablosundan ve veri servisinden aldık. Her tahmini kurumun yayım tarihiyle kaydettik. Gerçekleşen büyümeyi TÜİK'in harcama yöntemiyle zincirlenmiş hacim GSYH serisinin dört çeyrek toplamlarından yıllık yüzde değişim olarak, çeyreklik büyümeyi aynı serinin bir önceki yılın aynı çeyreğine göre değişimi olarak EVDS'den hesapladık. Turlar arası farkları ve yelpaze genişliğini kurumların veri tabanlarındaki ondalıklarla yüzde puanı farkı olarak hesapladık; bu yüzden bazı farklar, yuvarlanmış tahminlerin farkından birkaç yüzde birlik puan ayrılabilir.
 

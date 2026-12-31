@@ -1,5 +1,5 @@
 ---
-title: "İran savaşı petrol servis şirketlerinin lojistik maliyetlerini üçe katladı"
+title: "İran Savaşı Petrol Servis Şirketlerinin Lojistik Maliyetlerini Üçe Katladı"
 description: "Orta Doğu'daki çatışmalar petrol sahası servis şirketlerinin lojistik masraflarını üç katına çıkarırken, yakıt giderleri iki katına yükseldi. Sektör yöneticileri artan maliyetlerin enerji projelerini ve enflasyonu etkileyeceğini belirtiyor."
 date: 2026-11-03T18:30:00.000Z
 category: "piyasalar"

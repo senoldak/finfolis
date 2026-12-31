@@ -1,5 +1,5 @@
 ---
-title: "Dolar yirmi bir ayın zirvesine yakın seyretti"
+title: "Dolar Yirmi Bir Ayın Zirvesine Yakın Seyretti"
 description: "Küresel piyasalar merkez bankalarının faiz kararlarına odaklanırken dolar güçlü seyrini sürdürdü. Para birimi altı para birimi karşısında 105,49 seviyesinde yer aldı."
 date: 2026-12-14T02:11:17.000Z
 category: "piyasalar"

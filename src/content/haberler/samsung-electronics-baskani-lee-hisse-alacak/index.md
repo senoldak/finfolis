@@ -1,5 +1,5 @@
 ---
-title: "Samsung Electronics başkanı Lee hisse alacak"
+title: "Samsung Electronics Başkanı Lee Hisse Alacak"
 description: "Haberlere göre Samsung Electronics Başkanı Jay Y. Lee, annesinden yaklaşık 2,6 trilyon won değerinde hisse alacak. Devirle ilgili detaylar Güney Kore medyasında yer aldı."
 date: 2026-10-13T08:49:39.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Rusya ticaret kısıtlamalarının hisse satış baskısını sınırlayacağını bildirdi"
+title: "Rusya Ticaret Kısıtlamalarının Hisse Satış Baskısını Sınırlayacağını Bildirdi"
 description: "Rusya Merkez Bankası Başkanı Elvira Nabiullina, yabancı yatırımcıların hisse ticaretine getirilen kısıtlamaların piyasayı koruyacağını açıkladı."
 date: 2026-12-18T18:43:20.000Z
 category: "piyasalar"

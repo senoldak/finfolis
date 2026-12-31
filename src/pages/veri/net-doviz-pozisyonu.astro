@@ -11,8 +11,8 @@ import { jsonLdMetni } from '../../lib/json-ld.mjs';
 import { sayfaSemasi } from '../../lib/seo';
 
 const rezerv = RESMI.rezerv;
-const baslik = 'TCMB net döviz pozisyonu';
-const altBaslik = 'Swaplar ve Hazine dövizi hariç net rezerv';
+const baslik = 'TCMB Net Döviz Pozisyonu';
+const altBaslik = 'Swaplar ve Hazine Dövizi Hariç Net Rezerv';
 
 const milyar = (n: number) => `${n > 0 ? '+' : ''}${sayiYaz(n, 1)} milyar $`;
 
@@ -63,7 +63,7 @@ const sonGunDegisim = seriVerisi.at(-1)?.degisim_altin_arindirilmis_milyar_usd ?
 const sonAylar = [...aylikVerisi].reverse();
 ---
 
-<Base title={`${baslik}: TCMB güncel ve geçmiş veriler`} description={description} noindex={!rezerv}>
+<Base title={`${baslik}: TCMB Güncel ve Geçmiş Veriler`} description={description} noindex={!rezerv}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />

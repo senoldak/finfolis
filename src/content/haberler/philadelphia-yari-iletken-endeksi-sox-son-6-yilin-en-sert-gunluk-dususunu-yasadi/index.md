@@ -1,5 +1,5 @@
 ---
-title: "Philadelphia yarı iletken endeksi (SOX) son 6 yılın en sert günlük düşüşünü yaşadı"
+title: "Philadelphia Yarı İletken Endeksi (SOX) Son 6 Yılın En Sert Günlük Düşüşünü Yaşadı"
 description: "Philadelphia yarı iletken endeksi (SOX), 5 Kasım 2026 günü bir önceki kapanışa göre yüzde 12,2 gerileyerek 9.011,14 puan seviyesinden kapandı."
 date: 2026-11-04T21:00:00.000Z
 category: "borsa"

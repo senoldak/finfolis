@@ -1,5 +1,5 @@
 ---
-title: "Penn Wharton sosyal güvenlik fonu rezervlerinin tükeniş tarihini öne çekti"
+title: "Penn Wharton Sosyal Güvenlik Fonu Rezervlerinin Tükeniş Tarihini Öne Çekti"
 description: "Penn Wharton Bütçe Modeli, fonların Ağustos 2033'te tükeneceğini duyurdu. Bu süre önceki tahminden 18 ay daha erken."
 date: 2026-12-16T15:59:42.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Wall Street teknoloji hisseleri yapay zekâ ve siber güvenlik endişeleriyle baskı altında"
+title: "Wall Street Teknoloji Hisseleri Yapay Zekâ ve Siber Güvenlik Endişeleriyle Baskı Altında"
 description: "Yatırımcılar yapay zekânın karlılığı konusunda şüphe duyarken, Nasdaq 100 endeksi yüzde 2,6 geriledi. Bitcoin salı gününden bu yana yüzde 20 düştü."
 date: 2026-12-05T06:00:13.000Z
 category: "piyasalar"

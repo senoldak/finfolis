@@ -1,5 +1,5 @@
 ---
-title: "IEA, 2027 petrol arzı beklentisini düşürdü"
+title: "IEA, 2027 Petrol Arzı Beklentisini Düşürdü"
 description: "Uluslararası Enerji Ajansı, Orta Doğu ve Rusya'daki enerji altyapısına yönelik saldırıların artması nedeniyle 2027 yılına ilişkin arz beklentisini düşürdü. Kurum, küresel petrol arzı tahminini 1,3 milyon varil düşürerek 106,9 milyon varile çekti."
 date: 2026-12-14T11:00:25.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "2,3 milyon varil"
   - etiket: "Gelecek yıl talep tahmini"
     deger: "104,4 milyon varil"
-tablo: {"baslik":"Petrol Piyasası verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Kasım Arzı","103,1 milyon varil"],["2027 Arz Tahmini","106,9 milyon varil"],["2027 Talep Tahmini","104,4 milyon varil"]]}
+tablo: {"baslik":"Petrol Piyasası Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Kasım Arzı","103,1 milyon varil"],["2027 Arz Tahmini","106,9 milyon varil"],["2027 Talep Tahmini","104,4 milyon varil"]]}
 why_matters: "Orta Doğu ve Rusya'daki jeopolitik gelişmeler, küresel petrol arzı ve talep dengeleri üzerinde etkili olmaktadır."
 key_points:
   - "2027 yılı küresel petrol arzı tahmini 106,9 milyon varile çekildi."

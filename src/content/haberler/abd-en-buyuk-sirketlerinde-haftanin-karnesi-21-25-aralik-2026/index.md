@@ -1,5 +1,5 @@
 ---
-title: "ABD'nin en büyük şirketlerinde haftanın karnesi · 21–25 Aralık 2026"
+title: "ABD'nin En Büyük Şirketlerinde Haftanın Karnesi · 21–25 Aralık 2026"
 description: "Geçen hafta ABD'nin en büyük şirketlerinden 16 kalemden 15 tanesi yükseldi; en çok Netflix (+%6,6) kazandırdı, en çok AMD (−%6,2) kaybettirdi."
 date: 2026-12-26T21:41:04.440Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Temsilciler Meclisi çip ihracatını sınırlayan yasa tasarısını onayladı"
+title: "Temsilciler Meclisi Çip İhracatını Sınırlayan Yasa Tasarısını Onayladı"
 description: "Tasarı, yapay zekâ çip ihracatına yeni kısıtlamalar getirirken Çin'in teknoloji alanındaki ilerleyişini durdurup durduramayacağı konusunda uzmanlar farklı görüşler savunuyor. Düzenleme, 24 Aralık 2026 tarihinde gündeme geldi."
 date: 2026-12-24T08:04:00.000Z
 category: "ekonomi"

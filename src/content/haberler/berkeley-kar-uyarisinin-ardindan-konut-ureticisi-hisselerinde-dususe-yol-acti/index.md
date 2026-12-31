@@ -1,5 +1,5 @@
 ---
-title: "Berkeley kâr uyarısının ardından konut üreticisi hisselerinde düşüşe yol açtı"
+title: "Berkeley Kâr Uyarısının Ardından Konut Üreticisi Hisselerinde Düşüşe Yol Açtı"
 description: "Konut piyasasındaki zorlu koşullar nedeniyle kârının yüzde 40'tan fazla düşmesini bekleyen Berkeley, sektör genelinde hisse senedi düşüşlerini tetikledi. Şirket, 30 Nisan ile biten mali yılda kârının 265 milyon sterlin civarına gerilemesini öngörüyor."
 date: 2026-12-02T09:23:04.000Z
 category: "ekonomi"

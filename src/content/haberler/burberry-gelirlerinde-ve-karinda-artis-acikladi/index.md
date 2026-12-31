@@ -1,5 +1,5 @@
 ---
-title: "Burberry gelirlerinde ve kârında artış açıkladı"
+title: "Burberry Gelirlerinde ve Kârında Artış Açıkladı"
 description: "Lüks giyim markası Burberry, ilk yarıda gelirlerinin yüzde 6 arttığını bildirdi. Şirket, iki yıl önce başlatılan dönüşüm stratejisinin sonuç verdiğini belirtti."
 date: 2026-11-12T09:37:25.000Z
 category: "ekonomi"

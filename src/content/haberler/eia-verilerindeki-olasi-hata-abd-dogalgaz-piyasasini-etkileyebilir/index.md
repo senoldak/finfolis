@@ -1,5 +1,5 @@
 ---
-title: "EIA verilerindeki olası hata ABD doğalgaz piyasasını etkileyebilir"
+title: "EIA Verilerindeki Olası Hata ABD Doğalgaz Piyasasını Etkileyebilir"
 description: "Aralık ayına ilişkin talep tahminine dahil edilen Louisiana tüketim verilerinde yaklaşık 1 milyar fit küp raporlama hatası araştırılıyor. Hata, piyasanın olduğundan daha dar görünmesine yol açabilir."
 date: 2026-12-15T23:00:00.000Z
 category: "piyasalar"

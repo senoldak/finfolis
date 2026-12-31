@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları İran belirsizliği ve ABD seçimlerinin ardından geriledi"
+title: "Petrol Fiyatları İran Belirsizliği ve ABD Seçimlerinin Ardından Geriledi"
 description: "Petrol fiyatları, ABD'deki ara seçimlerde Demokratların Kongre kontrolünü kazanması ve ABD-İsrail ile İran arasındaki savaşa dair belirsizliklerin ortasında çarşamba günü geriledi. Brent ham petrolün varil fiyatı 101,85 dolara indi."
 date: 2026-11-04T02:10:18.000Z
 category: "ekonomi"

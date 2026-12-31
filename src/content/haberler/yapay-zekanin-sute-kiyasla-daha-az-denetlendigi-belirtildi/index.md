@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekanın süte kıyasla daha az denetlendiği belirtildi"
+title: "Yapay Zekanın Süte Kıyasla Daha Az Denetlendiği Belirtildi"
 description: "Microsoft Başkanı Brad Smith, yapay zekanın sütten ve çamaşır makinelerinden daha az denetlendiğini söyledi. Smith, teknolojinin bir araç ve silah olabileceğini belirterek acilen düzenlenmesi çağrısında bulundu."
 date: 2026-10-12T07:52:46.000Z
 category: "ekonomi"

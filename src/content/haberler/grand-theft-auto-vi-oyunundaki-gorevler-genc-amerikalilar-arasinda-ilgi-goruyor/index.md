@@ -1,5 +1,5 @@
 ---
-title: "Grand Theft Auto VI oyunundaki görevler genç Amerikalılar arasında ilgi görüyor"
+title: "Grand Theft Auto VI Oyunundaki Görevler Genç Amerikalılar Arasında İlgi Görüyor"
 description: "Grand Theft Auto VI oyununda yer alan ve bazı kesimlerce eleştirilen günlük ev işi görevleri, oyunu oynayan gençler tarafından olumlu karşılanıyor. Oyun, piyasaya çıktığı ilk günde 3,79 milyar dolar gelir elde etti."
 date: 2026-11-26T11:30:00.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 46"
   - etiket: "65 yaş ve üstü olumsuz görüş"
     deger: "yüzde 18"
-grafik: {"baslik":"Görevlerin oyun deneyimine etkisi (18-29 yaş)","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Daha iyi hale getiriyor","metin":"46","deger":46},{"etiket":"Daha kötü hale getiriyor","metin":"12","deger":12}]}
+grafik: {"baslik":"Görevlerin Oyun Deneyimine Etkisi (18-29 Yaş)","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Daha iyi hale getiriyor","metin":"46","deger":46},{"etiket":"Daha kötü hale getiriyor","metin":"12","deger":12}]}
 why_matters: "Grand Theft Auto VI'nın ilk gün gelirleri ve içerik tercihleri, eğlence sektörünün ekonomik büyüklüğü ile genç tüketicilerin dijital mecralardaki eğilimlerini göstermesi bakımından önem taşıyor."
 key_points:
   - "Grand Theft Auto VI ilk gününde tahmini 3,79 milyar dolar gelir elde etti."

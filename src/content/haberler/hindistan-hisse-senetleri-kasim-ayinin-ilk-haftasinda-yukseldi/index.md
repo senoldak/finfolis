@@ -1,5 +1,5 @@
 ---
-title: "Hindistan hisse senetleri kasım ayının ilk haftasında yükseldi"
+title: "Hindistan Hisse Senetleri Kasım Ayının İlk Haftasında Yükseldi"
 description: "Hindistan piyasaları, ABD ara seçim sonuçları ve yabancı yatırımcı girişlerinin etkisiyle son altı yılın en iyi haftalık yükselişini kaydetti. Nifty 50 endeksi yüzde 8,58 oranında değer kazandı."
 date: 2026-11-07T06:37:46.000Z
 category: "piyasalar"

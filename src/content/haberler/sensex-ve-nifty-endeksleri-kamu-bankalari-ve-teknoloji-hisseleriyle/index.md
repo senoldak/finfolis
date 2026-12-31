@@ -1,5 +1,5 @@
 ---
-title: "Sensex ve Nifty endeksleri kamu bankaları ve teknoloji hisseleriyle düştü"
+title: "Sensex ve Nifty Endeksleri Kamu Bankaları ve Teknoloji Hisseleriyle Düştü"
 description: "Hindistan borsasında Sensex 834,07 puan değer kaybederken Nifty 50 endeksi 234,85 puan geriledi. 16 Aralık 2026 tarihinde gerçekleşen düşüşte finans ve bilgi teknolojileri hisselerindeki satışlar etkili oldu."
 date: 2026-12-16T07:27:18.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Infosys günlük ofis katılım zorunluluğunu altı saate çıkaracak."
-tablo: {"baslik":"Öne çıkan hisse hareketleri","sutunlar":["Hisse","Durum"],"satirlar":[["Nestle India","Yükselen"],["HCL Tech","Düşen"],["L&T","Yükselen"],["Infosys","Düşen"]]}
-grafik: {"baslik":"Sektörel endekslerdeki değişim","simge":"banka","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Nifty PSU Bank","metin":"4","deger":4},{"etiket":"IT Endeksi","metin":"3","deger":3}]}
+tablo: {"baslik":"Öne Çıkan Hisse Hareketleri","sutunlar":["Hisse","Durum"],"satirlar":[["Nestle India","Yükselen"],["HCL Tech","Düşen"],["L&T","Yükselen"],["Infosys","Düşen"]]}
+grafik: {"baslik":"Sektörel Endekslerdeki Değişim","simge":"banka","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Nifty PSU Bank","metin":"4","deger":4},{"etiket":"IT Endeksi","metin":"3","deger":3}]}
 why_matters: "Bu gelişme, Hindistan piyasalarında finans ve teknoloji sektörlerine yönelik satış baskısının genel piyasa duyarlılığını nasıl etkilediğini göstermesi açısından önem taşıyor."
 key_points:
   - "Sensex endeksi 834,07 puan düşüşle 83.625,84 seviyesine geriledi."
@@ -32,7 +32,7 @@ coverAlt: "Hindistan Nifty 50 son altı ay günlük kapanış grafiği: altı ay
 
 Hindistan borsasında işlem gören temel endeksler, 16 Aralık 2026 tarihinde gün ortası işlemlerinde kayıplarını genişletti. Sensex endeksi 834,07 puanlık bir düşüşle 83.625,84 seviyesine gerilerken, Nifty 50 endeksi 234,85 puanlık kayıpla 25.665,75 seviyesine indi. Piyasalardaki bu hareketlilik, küresel piyasalardaki zayıf eğilimlerin etkisiyle gerçekleşti. Satış baskısı piyasanın geneline yayıldı; özellikle finans ve bilgi teknolojileri hisseleri düşüşe öncülük etti.
 
-### Sektörel ayrışma ve Piyasa genişliği
+### Sektörel Ayrışma ve Piyasa Genişliği
 Sektörel bazda piyasada ayrışma gözlendi. Metal ve hızlı tüketim ürünleri (FMCG) hisseleri direnç göstererek piyasanın genelinden pozitif ayrışırken, finans sektörü önemli bir baskı altında kaldı. Nifty PSU Bank endeksi yüzde 4'ün üzerinde değer kaybederken, bilgi teknolojileri endeksi yüzde 3 düştü. Orta ve küçük ölçekli şirketleri kapsayan endeksler, piyasadaki zayıflıkla yaklaşık yüzde 1 değer kaybetti.
 
 Piyasa genişliği, gün boyu negatif bir seyir izledi. Ulusal Menkul Kıymetler Borsası'nda (NSE) işlem gören 3.562 hisseden 2.287'si değer kaybederken, 1.159 hisse değer kazandı, 116 hisse ise sabit kaldı. Gün içerisinde 69 hisse 52 haftanın en yüksek seviyesine ulaşırken, 128 hisse 52 haftanın en düşük seviyesine geriledi.

@@ -1,5 +1,5 @@
 ---
-title: "Hindistan borsası merkez bankası kararı öncesinde yükselişle açılmaya hazırlanıyor"
+title: "Hindistan Borsası Merkez Bankası Kararı Öncesinde Yükselişle Açılmaya Hazırlanıyor"
 description: "Hindistan borsasında yatırımcılar, merkez bankasının enflasyonu kontrol altına almak için yapması beklenen faiz artırımı öncesinde güne yükselişle başlamaya hazırlanıyor. Kararın 4 Aralık 2026 tarihinde saat 10.00'da açıklanması bekleniyor."
 date: 2026-12-04T02:50:35.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "4 Aralık 2026"
   olay: "Hindistan Merkez Bankası'nın para politikası kararı açıklanacak."
-tablo: {"baslik":"Piyasa verileri ve göstergeler","sutunlar":["Gösterge","Değer"],"satirlar":[["GIFT Nifty vadeli işlemleri","25.749 puan"],["Nifty 50 (Perşembe kapanış)","25.648,50 puan"],["Temmuz-Eylül büyüme oranı","%7,9"],["Brent petrol (varil)","93 dolar"]]}
+tablo: {"baslik":"Piyasa Verileri ve Göstergeler","sutunlar":["Gösterge","Değer"],"satirlar":[["GIFT Nifty vadeli işlemleri","25.749 puan"],["Nifty 50 (Perşembe kapanış)","25.648,50 puan"],["Temmuz-Eylül büyüme oranı","%7,9"],["Brent petrol (varil)","93 dolar"]]}
 why_matters: "Enflasyonun hedef bandın üzerine çıkması ve merkez bankasının atacağı faiz adımı, piyasa beklentileri ve ekonomik büyüme süreçleri açısından takip ediliyor."
 key_points:
   - "Nifty 50 endeksi perşembe gününü 25.648,50 puandan kapattı."

@@ -1,5 +1,5 @@
 ---
-title: "Finansal sistemde siber tehdit uyarısı"
+title: "Finansal Sistemde Siber Tehdit Uyarısı"
 description: "İngiltere Merkez Bankası ve Uluslararası Para Fonu yöneticileri, siber saldırıların finansal sisteme duyulan güveni zedeleyebileceği konusunda uyarıda bulundu. Yetkililer, artan dolandırıcılık vakaları nedeniyle insanların resmi sistemden uzaklaşabileceğini belirtti."
 date: 2026-10-14T09:07:59.000Z
 category: "ekonomi"

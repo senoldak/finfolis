@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 46 bin doların altına geriledi"
+title: "Bitcoin 46 Bin Doların Altına Geriledi"
 description: "ABD Merkez Bankası'nın faiz artışları ve doların güçlenmesiyle Bitcoin, 11 Aralık 2026 itibarıyla 46 bin doların altına indi. Kripto para birimi gün içinde yüzde 4,4 değer kaybederek 45.685 dolara geriledi."
 date: 2026-12-11T15:03:37.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Bitcoin fiyat tahmin piyasasının kapanışı"
-tablo: {"baslik":"Bitcoin teknik göstergeleri","sutunlar":["Gösterge","Değer (USD)"],"satirlar":[["50 Günlük EMA","62.451"],["200 Günlük EMA","71.427"]]}
+tablo: {"baslik":"Bitcoin Teknik Göstergeleri","sutunlar":["Gösterge","Değer (USD)"],"satirlar":[["50 Günlük EMA","62.451"],["200 Günlük EMA","71.427"]]}
 why_matters: "Bitcoin'in doların güçlenmesi ve Fed'in faiz politikasıyla eş zamanlı düşüşü, küresel finansal koşulların kripto varlıklar üzerindeki etkisini yansıtıyor."
 key_points:
   - "Bitcoin fiyatı 45.685 dolara geriledi"

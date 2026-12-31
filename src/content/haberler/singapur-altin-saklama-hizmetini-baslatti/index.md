@@ -1,5 +1,5 @@
 ---
-title: "Singapur altın saklama hizmetini başlattı"
+title: "Singapur Altın Saklama Hizmetini Başlattı"
 description: "Singapur Para Otoritesi (MAS), yabancı merkez bankaları ve egemen kuruluşlar için 500 ton kapasiteli bir altın saklama hizmeti başlattı. Bu adım, küresel yatırımcıların altınlarını Singapur'a taşıdığı bir dönemde geldi."
 date: 2026-11-14T18:00:00.000Z
 category: "piyasalar"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.Mww/NZIlwYog1mzd.IGhFuAFwWhFZ3tovMdT9a+r3qn+xxY/egypg6z5w3csRZwa1vkDJpZuZzM006iOSxWqNPczWKSahLX3FgGdKzizFYXoeC7QJGEn+xV+ryz/f2gen+4Cug9VVx6fhfqW2TzUbg1YdNuxZ+TahpYBcSbX/RCukv+NvTXNJJXQfmavSo+oPFAVDvw=="
-tablo: {"baslik":"Singapur'daki altın saklama kapasiteleri","sutunlar":["Tesis","Kapasite (Ton)"],"satirlar":[["The Reserve","500"],["Le Freeport","1.700"]]}
+tablo: {"baslik":"Singapur'daki Altın Saklama Kapasiteleri","sutunlar":["Tesis","Kapasite (Ton)"],"satirlar":[["The Reserve","500"],["Le Freeport","1.700"]]}
 why_matters: "Singapur'un bu adımı, küresel altın saklama ağının geleneksel Batı merkezlerinden Asya'ya doğru genişlediğini gösteriyor."
 cover: kapak.png
 coverAlt: "Küresel · Singapur altın saklama hizmetini başlattı"

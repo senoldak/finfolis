@@ -1,5 +1,5 @@
 ---
-title: "Ulusal İstihbarat Direktörü Clayton teknoloji kesintileri konusunda uyardı"
+title: "Ulusal İstihbarat Direktörü Clayton Teknoloji Kesintileri Konusunda Uyardı"
 description: "Ulusal İstihbarat Direktörü Jay Clayton, sistemlerin modernizasyonu ve siber güvenlik yatırımları nedeniyle geçici teknoloji kesintilerinin yaşanabileceğini belirtti. Yetkililer, son dönemdeki kesintilerin koordineli bir siber saldırı ile bağlantılı görünmediğini ifade etti."
 date: 2026-11-22T18:13:41.000Z
 category: "piyasalar"

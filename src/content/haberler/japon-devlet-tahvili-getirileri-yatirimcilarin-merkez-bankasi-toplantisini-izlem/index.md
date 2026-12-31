@@ -1,5 +1,5 @@
 ---
-title: "Japon devlet tahvili getirileri yatırımcıların merkez bankası toplantısını izlemesiyle yükseldi"
+title: "Japon Devlet Tahvili Getirileri Yatırımcıların Merkez Bankası Toplantısını İzlemesiyle Yükseldi"
 description: "Japon devlet tahvili getirileri yapay zeka odaklı hisse senedi toparlanmasının güvenli liman talebini azaltmasıyla çarşamba günü yükseldi. Yatırımcılar hafta sonundaki Japonya Merkez Bankasının para politikası toplantısına odaklandı."
 date: 2026-10-28T06:25:18.000Z
 category: "piyasalar"

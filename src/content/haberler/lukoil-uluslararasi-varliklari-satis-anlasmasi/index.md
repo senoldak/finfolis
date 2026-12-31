@@ -1,5 +1,5 @@
 ---
-title: "Lukoil uluslararası varlıkları satış anlaşması"
+title: "Lukoil Uluslararası Varlıkları Satış Anlaşması"
 description: "ABD öncülüğündeki konsorsiyumun Rus petrol devi Lukoil'in uluslararası varlıklarını satın alma girişimi, onaylanması halinde Amerikan hükümetine 3,5 milyar doların üzerinde gelir sağlayabilir. Kasım 2026 sonunda duyurulan anlaşma, Birleşik Arap Emirlikleri'ndeki saklama hesabı ve olası çıkar çatışmaları nedeniyle soru işaretleri yaratıyor."
 date: 2026-12-05T22:00:00.000Z
 category: "piyasalar"

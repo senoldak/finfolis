@@ -1,5 +1,5 @@
 ---
-title: "ABD'li güvenlik kurumlarından yapay zekâ ve şifreleme sistemleri hakkında açıklama"
+title: "ABD'li Güvenlik Kurumlarından Yapay Zekâ ve Şifreleme Sistemleri Hakkında Açıklama"
 description: "ABD Ulusal Güvenlik Ajansı (NSA) ve diğer güvenlik birimleri, yapay zekâ alanındaki yeni bulguların mevcut şifreleme sistemlerini etkileyebileceğini belirtti. Kurumlar, sistemlerin kuantum dirençli teknolojiye yükseltilmesi çağrısında bulundu."
 date: 2026-12-03T03:00:53.000Z
 category: "piyasalar"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "2030'lu yıllar"
   olay: "Mevcut şifreleme sistemlerini kırabilecek kapasitedeki kuantum bilgisayarların geliştirilme beklentisi."
-tablo: {"baslik":"Bitcoin arzı ve güvenlik riski","sutunlar":["Gösterge","Değer"],"satirlar":[["Risk altındaki Bitcoin miktarı","6 milyon"],["Risk altındaki Bitcoin oranı","yüzde 30,2"]]}
+tablo: {"baslik":"Bitcoin Arzı ve Güvenlik Riski","sutunlar":["Gösterge","Değer"],"satirlar":[["Risk altındaki Bitcoin miktarı","6 milyon"],["Risk altındaki Bitcoin oranı","yüzde 30,2"]]}
 why_matters: "Yapay zekâ destekli yeni matematiksel keşifler, dijital altyapıyı ve kripto varlıkları koruyan mevcut şifreleme standartlarının gelecekteki güvenliğine dair tartışmaları gündeme taşıdı."
 key_points:
   - "NSA, CISA ve ONCD, yapay zekâ bulgularının şifreleme sistemlerini etkileyebileceği konusunda uyardı."

@@ -1,5 +1,5 @@
 ---
-title: "CoreWeave borç yükü ve iflas endişeleriyle karşı karşıya"
+title: "CoreWeave Borç Yükü ve İflas Endişeleriyle Karşı Karşıya"
 description: "Yapay zeka altyapı şirketi CoreWeave, üç aylık 640 milyon dolarlık faiz ödemesiyle finansal zorluk yaşıyor. Piyasa verileri, şirketin iflas ihtimaline dair beklentilerin yükseldiğini gösteriyor."
 date: 2026-11-09T07:04:35.000Z
 category: "borsa"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 29,5"
   - etiket: "Gelir birikimi"
     deger: "104 milyar dolar"
-tablo: {"baslik":"CoreWeave iflas olasılığı beklentileri","sutunlar":["Dönem","Olasılık"],"satirlar":[["Ocak 2028","yüzde 11,5"],["Ocak 2029","yüzde 20,5"],["Ocak 2030","yüzde 29,5"]]}
-grafik: {"baslik":"Yıllara göre iflas açıklama olasılığı","simge":"banka","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Ocak 2028","metin":"11,5","deger":11.5},{"etiket":"Ocak 2029","metin":"20,5","deger":20.5},{"etiket":"Ocak 2030","metin":"29,5","deger":29.5}]}
+tablo: {"baslik":"CoreWeave İflas Olasılığı Beklentileri","sutunlar":["Dönem","Olasılık"],"satirlar":[["Ocak 2028","yüzde 11,5"],["Ocak 2029","yüzde 20,5"],["Ocak 2030","yüzde 29,5"]]}
+grafik: {"baslik":"Yıllara Göre İflas Açıklama Olasılığı","simge":"banka","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Ocak 2028","metin":"11,5","deger":11.5},{"etiket":"Ocak 2029","metin":"20,5","deger":20.5},{"etiket":"Ocak 2030","metin":"29,5","deger":29.5}]}
 why_matters: "CoreWeave'in borç yükü ve iflas riskine dair piyasa fiyatlamaları, yapay zeka altyapı şirketlerinin borçla finanse edilen büyüme modellerinin sürdürülebilirliğine dair genel endişeleri yansıtıyor."
 key_points:
   - "Şirketin üç aylık faiz ödemesi 640 milyon dolar seviyesinde."
@@ -28,14 +28,14 @@ coverAlt: "Küresel · CoreWeave borç yükü ve iflas endişeleriyle karşı ka
 coverSitede: false
 ---
 
-### Finansal göstergeler ve borç yapısı
+### Finansal Göstergeler ve Borç Yapısı
 
 Yapay zeka ve bulut altyapısı alanında faaliyet gösteren CoreWeave, finansal bir sınavdan geçiyor. Şirket, üç aylık dönemde 640 milyon dolara ulaşan bir faiz ödemesi yükümlülüğüyle karşı karşıya. Bu durum, şirketin borçlanarak büyüme stratejisinin, kârlılık hedeflerinin önüne geçmesiyle oluşan finansal baskıyı gözler önüne seriyor. Şirketin 2026 yılının ikinci çeyreğine ilişkin finansal verileri, güçlü talep ile operasyonel sonuçlar arasındaki farkı ortaya koyuyor. CoreWeave, söz konusu dönemde 104 milyar dolarlık bir gelir birikimine ulaşmış olsa da, borçla finanse edilen genişleme stratejisi nedeniyle 626 milyon dolar GAAP net zarar açıkladı. Yapay zeka hizmetlerine yönelik talebin yüksek seyretmesine rağmen, şirketin kârlı bir büyüme yoluna girmesi, mevcut borç yükü nedeniyle zorlaşıyor.
 
-### Enflasyon ve piyasa beklentileri
+### Enflasyon ve Piyasa Beklentileri
 
 Finansal piyasalarda, devam eden enflasyonun yüksek faiz oranlarını kalıcı kılabileceği endişesi hakim. Bu makroekonomik ortam, CoreWeave gibi borç yükü yüksek şirketlerin finansal yönetimini daha karmaşık hale getiriyor. Piyasa katılımcıları, şirketin bu borç yükümlülüklerini yönetme kapasitesini ve yapay zeka alanındaki sözleşmeli talebi kârlı bir nakit akışına dönüştürüp dönüştüremeyeceğini yakından izliyor.
 
-### İflas ihtimalleri ve izleme süreci
+### İflas İhtimalleri ve İzleme Süreci
 
 Tahmin piyasalarındaki veriler, CoreWeave'in finansal baskısının iflas riskine dair beklentileri artırdığını gösteriyor. Piyasa fiyatlamalarına göre, şirketin 2028 yılı Ocak ayına kadar iflas açıklama olasılığı yüzde 11,5 olarak belirlenmiş durumda. Bu oran, 2030 yılı Ocak ayı için yüzde 29,5 seviyesine kadar yükseliyor. Yatırımcılar ve piyasa gözlemcileri, şirketin önümüzdeki dönemde açıklayacağı finansal raporlara ve borç yapılandırma veya yeniden finansman gibi stratejik hamlelere odaklanmış durumda. Şirketin yönetim kadrosu ve Magnetar Capital ile Blackstone gibi kilit paydaşların, bu finansal zorlukları aşmak için atacakları adımlar, CoreWeave'in gelecekteki rotasını belirleyecek temel unsurlar arasında yer alıyor.

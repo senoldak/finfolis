@@ -1,5 +1,5 @@
 ---
-title: "Borsada sıradışı bir yıl yaşanıyor"
+title: "Borsada Sıradışı Bir Yıl Yaşanıyor"
 description: "Borsada değer hisseleri büyüme hisselerini geride bırakırken, S&P 500 endeksi yıl boyunca büyük bir dalgalanma yaşamadı. Değer hisselerinin kazandığı bu dönemde uluslararası piyasalarda da hareketlilik görülüyor."
 date: 2026-11-17T19:42:56.000Z
 category: "piyasalar"

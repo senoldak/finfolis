@@ -1,5 +1,5 @@
 ---
-title: "Turkcell (TCELL) son 2 yılın en düşük seviyesinde"
+title: "Turkcell (TCELL) Son 2 Yılın En Düşük Seviyesinde"
 description: "Turkcell (TCELL), 3 Aralık 2026 kapanışında 86,50 TL ile son 2 yılın en düşük seviyesinde."
 date: 2026-12-02T21:00:00.000Z
 category: "borsa"

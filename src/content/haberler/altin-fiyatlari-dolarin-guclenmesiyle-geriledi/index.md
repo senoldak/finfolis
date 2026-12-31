@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları doların güçlenmesiyle geriledi"
+title: "Altın Fiyatları Doların Güçlenmesiyle Geriledi"
 description: "Altın fiyatları, ABD dolarının değer kazanması ve yatırımcıların Fed'in bu haftaki politika toplantısına odaklanmasıyla haftaya düşüşle başladı. Spot altın, ons başına 3.771,37 dolara geriledi."
 date: 2026-12-07T05:03:50.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Federal Açık Piyasa Komitesi (FOMC) faiz kararı açıklanacak"
-tablo: {"baslik":"Değerli metallerde güncel fiyatlar","sutunlar":["Metal","Fiyat (Dolar)"],"satirlar":[["Altın","3.771,37"],["Gümüş","46,01"],["Platin","1.395,65"],["Paladyum","982,36"]]}
+tablo: {"baslik":"Değerli Metallerde Güncel Fiyatlar","sutunlar":["Metal","Fiyat (Dolar)"],"satirlar":[["Altın","3.771,37"],["Gümüş","46,01"],["Platin","1.395,65"],["Paladyum","982,36"]]}
 why_matters: "Fed'in faiz kararları, faiz getirmeyen varlıklar olan değerli metallerin tutulma maliyetini etkilediği için piyasalar tarafından takip ediliyor."
 key_points:
   - "Spot altın yüzde 0,5 düşüşle 3.771,37 dolara geriledi."

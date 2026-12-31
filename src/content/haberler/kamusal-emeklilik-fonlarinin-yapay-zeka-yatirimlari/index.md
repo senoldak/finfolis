@@ -1,5 +1,5 @@
 ---
-title: "Kamusal emeklilik fonlarının yapay zekâ yatırımları"
+title: "Kamusal Emeklilik Fonlarının Yapay Zekâ Yatırımları"
 description: "Kamu emeklilik fonlarının yapay zekâ bağlantılı şirketlerde 578,1 milyar dolar ile 706,6 milyar dolar arasında yatırımı bulunuyor. Bu tutar, 30 Haziran itibarıyla 6,42 trilyon dolar olan toplam varlıkların yüzde 9 ila yüzde 11'ine denk geliyor."
 date: 2026-12-05T12:45:00.000Z
 category: "ekonomi"

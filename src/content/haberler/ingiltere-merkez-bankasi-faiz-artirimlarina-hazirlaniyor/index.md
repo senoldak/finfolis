@@ -1,5 +1,5 @@
 ---
-title: "İngiltere merkez bankası faiz artırımlarına hazırlanıyor"
+title: "İngiltere Merkez Bankası Faiz Artırımlarına Hazırlanıyor"
 description: "İngiltere'de işletmeler iki yılı aşkın süredir ilk kez istihdamı artırırken, analistler Bank of England'ın faiz oranlarını yükselteceğini öngörüyor. Ekim ayında satın alma yöneticileri endeksi 52,8 seviyesine ulaştı."
 date: 2026-11-04T11:08:45.000Z
 category: "piyasalar"

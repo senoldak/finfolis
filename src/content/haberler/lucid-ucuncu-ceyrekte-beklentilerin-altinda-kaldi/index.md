@@ -1,5 +1,5 @@
 ---
-title: "Lucid üçüncü çeyrekte beklentilerin altında kaldı"
+title: "Lucid Üçüncü Çeyrekte Beklentilerin Altında Kaldı"
 description: "Elektrikli araç üreticisi Lucid, üçüncü çeyrekte gelir ve kazanç beklentilerini karşılayamadı. Şirket, Suudi Arabistan Kamu Yatırım Fonu'ndan 1,75 milyar dolar kredi artışı duyurdu."
 date: 2026-11-09T21:27:54.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Şirketin midterm plan ve hedeflerini gelecek yılın başında iletmesi bekleniyor."
-tablo: {"baslik":"Lucid üçüncü çeyrek finansal sonuçları","sutunlar":["Gösterge","Gerçekleşen","Beklenen"],"satirlar":[["Hisse başına zarar","2,74 dolar","2,28 dolar"],["Gelir","350 milyon dolar","407 milyon dolar"]]}
+tablo: {"baslik":"Lucid Üçüncü Çeyrek Finansal Sonuçları","sutunlar":["Gösterge","Gerçekleşen","Beklenen"],"satirlar":[["Hisse başına zarar","2,74 dolar","2,28 dolar"],["Gelir","350 milyon dolar","407 milyon dolar"]]}
 why_matters: "Elektrikli araç üreticisinin finansal sonuçları ve Suudi Arabistan Kamu Yatırım Fonu'ndan sağlanan ek finansman, şirketin dönüşüm programı ve operasyonel geleceği açısından önem taşıyor."
 key_points:
   - "Hisse başına zarar 2,74 dolar oldu"

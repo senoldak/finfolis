@@ -1,5 +1,5 @@
 ---
-title: "Amerikan doları enflasyon ve büyüme beklentileriyle 21 ayın zirvesine tırmandı"
+title: "Amerikan Doları Enflasyon ve Büyüme Beklentileriyle 21 Ayın Zirvesine Tırmandı"
 description: "Amerikan doları, piyasalarda merkez bankasından faiz artırımı beklentilerinin güçlenmesiyle son 21 ayın en yüksek seviyesine ulaştı. Küresel para birimleri bu güçlenme karşısında baskı altında kalırken, yatırımcılar açıklanacak istihdam verilerini bekliyor."
 date: 2026-12-03T03:32:47.000Z
 category: "piyasalar"

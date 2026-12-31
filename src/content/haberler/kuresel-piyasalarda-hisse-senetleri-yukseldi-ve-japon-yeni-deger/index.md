@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda hisse senetleri yükseldi ve Japon yeni değer kazandı"
+title: "Küresel Piyasalarda Hisse Senetleri Yükseldi ve Japon Yeni Değer Kazandı"
 description: "Küresel hisse senetleri yüzde 1'in üzerinde artış kaydederken Japonya Merkez Bankasının faiz kararının ardından yen güçlendi. ABD piyasalarında Nasdaq endeksi son üç günde yüzde 7,7 yükseldi."
 date: 2026-12-19T04:13:14.000Z
 category: "piyasalar"

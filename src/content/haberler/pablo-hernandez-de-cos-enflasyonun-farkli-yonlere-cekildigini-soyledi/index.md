@@ -1,5 +1,5 @@
 ---
-title: "Pablo Hernandez de Cos enflasyonun farklı yönlere çekildiğini söyledi"
+title: "Pablo Hernandez de Cos Enflasyonun Farklı Yönlere Çekildiğini Söyledi"
 description: "Avrupa Merkez Bankası başkan adayı de Cos, ticaretin daha az verimli hale gelmesi ve yapay zekânın enflasyonu etkilediğini belirtti. Euro bölgesinde kasım ayında enflasyon yüzde 3,7 seviyesindeydi."
 date: 2026-12-07T14:55:36.000Z
 category: "ekonomi"

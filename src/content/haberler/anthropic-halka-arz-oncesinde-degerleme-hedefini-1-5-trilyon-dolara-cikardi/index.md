@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arz öncesinde değerleme hedefini 1,5 trilyon dolara çıkardı"
+title: "Anthropic Halka Arz Öncesinde Değerleme Hedefini 1,5 Trilyon Dolara Çıkardı"
 description: "Claude sohbet robotunun arkasındaki yapay zeka şirketi Anthropic'in bankacıları, borsaya kotasyon öncesinde 1,5 trilyon dolarlık halka arz hedefliyor. Piyasalardaki dalgalanmalara rağmen şirketin hisselerine yönelik güçlü bir yatırımcı talebi göze çarpıyor."
 date: 2026-11-12T07:00:56.000Z
 category: "piyasalar"

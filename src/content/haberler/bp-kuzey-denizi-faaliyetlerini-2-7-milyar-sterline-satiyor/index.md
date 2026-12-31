@@ -1,5 +1,5 @@
 ---
-title: "BP, Kuzey Denizi'ndeki faaliyetlerini 2,7 milyar sterline satıyor"
+title: "BP, Kuzey Denizi'ndeki Faaliyetlerini 2,7 Milyar Sterline Satıyor"
 description: "Enerji devi BP, 60 yılı aşkın süredir bulunduğu Kuzey Denizi'ndeki operasyonlarını İngiliz şirketi Serica Energy'ye devretme kararı aldı. Şirket, bu satıştan 2,7 milyar sterline kadar gelir elde etmeyi hedefliyor."
 date: 2026-12-14T08:26:48.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027 sonu"
   olay: "BP ve Serica Energy arasındaki satış işleminin tamamlanması bekleniyor."
-tablo: {"baslik":"Kuzey Denizi'ndeki Satış anlaşmaları","sutunlar":["Satıcı","Alıcı","Bedel (Sterlin)"],"satirlar":[["BP","Serica Energy","2,7 milyar"],["EnQuest","Neo Next+","729 milyon"]]}
+tablo: {"baslik":"Kuzey Denizi'ndeki Satış Anlaşmaları","sutunlar":["Satıcı","Alıcı","Bedel (Sterlin)"],"satirlar":[["BP","Serica Energy","2,7 milyar"],["EnQuest","Neo Next+","729 milyon"]]}
 why_matters: "Bu gelişme, Birleşik Krallık'taki enerji sektöründe artan vergi yükü ve yatırım ortamındaki belirsizlikler nedeniyle büyük üreticilerin bölgeden çekilme eğilimini yansıtıyor. Şirketlerin sermaye tahsis stratejilerini küresel portföylerine göre yeniden düzenlediklerini gösteriyor."
 key_points:
   - "BP, 60 yılı aşkın süredir bulunduğu Kuzey Denizi'nden çıkıyor."

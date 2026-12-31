@@ -1,5 +1,5 @@
 ---
-title: "Beş yıllık konut kredisi faizleri iki yıllıkların altına geriledi"
+title: "Beş Yıllık Konut Kredisi Faizleri İki Yıllıkların Altına Geriledi"
 description: "Piyasalarda beş yıllık sabit konut kredisi faizleri, Haziran 2026'dan bu yana ilk kez iki yıllıkların altına düştü. Beş yıllık faizler yüzde 5,94 seviyesine geriledi."
 date: 2026-12-15T13:14:38.000Z
 category: "ekonomi"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "yüzde 5,95"
   - etiket: "Pazartesi 2 yıllık"
     deger: "yüzde 5,96"
-grafik: {"baslik":"Konut kredisi faiz oranları (salı sabahı)","simge":"banka","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"2 Yıllık Sabit","metin":"5,95","deger":5.95},{"etiket":"5 Yıllık Sabit","metin":"5,94","deger":5.94}]}
+grafik: {"baslik":"Konut Kredisi Faiz Oranları (Salı Sabahı)","simge":"banka","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"2 Yıllık Sabit","metin":"5,95","deger":5.95},{"etiket":"5 Yıllık Sabit","metin":"5,94","deger":5.94}]}
 why_matters: "Faiz oranlarındaki bu değişim, piyasaların gelecek yıllara dair faiz beklentilerini ve konut piyasasındaki borçlanma maliyetlerinin seyrini göstermesi açısından önem taşıyor."
 key_points:
   - "Beş yıllık sabit konut kredisi faizi yüzde 5,94'e geriledi."
@@ -23,15 +23,15 @@ coverAlt: "2 yıllık faiz %5,95"
 coverSitede: false
 ---
 
-### Faiz oranlarında tersine dönüş
+### Faiz Oranlarında Tersine Dönüş
 
 Piyasalarda konut kredisi faiz oranlarında bir değişim yaşandı. Moneyfacts verilerine göre, ortalama beş yıllık sabit konut kredisi faizleri, iki yıllık sabit faizlerin altına geriledi. Bu durum, Haziran 2026'dan bu yana ilk kez gerçekleşti. Beş yıllık sabit konut kredisi faiz oranı yüzde 5,94 seviyesinde kaydedildi. Yüzde 5,96 olan bu oran, düşüşle iki yıllık faizlerin altına indi.
 
-### Takas faizlerinin etkisi
+### Takas Faizlerinin Etkisi
 
 İki yıllık sabit konut kredisi faizlerinde de benzer bir hareketlilik gözlendi. Yüzde 5,96 olan iki yıllık ortalama faiz oranı yüzde 5,95 seviyesine indi. Moneyfacts uzmanı Rachel Springall, bu gelişmenin son haftalarda yaşanan takas faizi hareketlerinin bir sonucu olduğunu belirtti. Springall'a göre, kısa vadeli takas faizlerinin beş yıllık döneme kıyasla daha yüksek seyretmesi, sabit konut kredisi faizlerinin de bu eğilimi yansıtmasına neden oluyor.
 
-### Piyasa beklentileri ve konut piyasası
+### Piyasa Beklentileri ve Konut Piyasası
 
 Connells Group Araştırma Direktörü Aneisha Beveridge, beş yıllık faizlerin iki yıllıkların altına düşmesinin, finansal piyasaların gelecek yıllara dair faiz beklentileri hakkında önemli ipuçları verdiğini ifade etti. Beveridge'e göre, zayıflayan ekonomik görünüm ve iç enflasyon baskılarının hafiflediğine dair işaretler, faiz oranlarının uzun süre mevcut yüksek seviyelerde kalmayabileceği beklentisini güçlendiriyor. Bu durum, piyasaların faizlerin gelecekteki seyrine dair daha iyimser bir tablo çizdiğini gösteriyor.
 

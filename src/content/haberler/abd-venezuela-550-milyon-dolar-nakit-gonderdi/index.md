@@ -1,5 +1,5 @@
 ---
-title: "ABD, Venezuela'ya 550 milyon dolar nakit gönderdi"
+title: "ABD, Venezuela'ya 550 Milyon Dolar Nakit Gönderdi"
 description: "ABD yönetimi, Venezuela'nın petrol gelirlerini kontrol altına almasının ardından Temmuz-Eylül 2026 döneminde ülkeye 550 milyon dolar nakit transfer etti. Söz konusu tutar, uçaklarla taşınan banknotlardan oluşuyor."
 date: 2026-12-11T12:00:06.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "2,4 milyon dolar"
   - etiket: "Numisma hizmet bedeli"
     deger: "2,7 milyon dolar"
-tablo: {"baslik":"Nakit sevkiyatlarının dağılımı","sutunlar":["Aracı Kurum","Sevkiyat Tutarı","Ödenen Ücret"],"satirlar":[["Moneycorp","200 milyon dolar","2,4 milyon dolar"],["Numisma","350 milyon dolar","2,7 milyon dolar"]]}
-grafik: {"baslik":"Banka sevkiyatları ve ücretler","simge":"banka","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"Moneycorp sevkiyat","metin":"200","deger":200},{"etiket":"Moneycorp ücret","metin":"2,4","deger":2.4},{"etiket":"Numisma sevkiyat","metin":"350","deger":350},{"etiket":"Numisma ücret","metin":"2,7","deger":2.7}]}
+tablo: {"baslik":"Nakit Sevkiyatlarının Dağılımı","sutunlar":["Aracı Kurum","Sevkiyat Tutarı","Ödenen Ücret"],"satirlar":[["Moneycorp","200 milyon dolar","2,4 milyon dolar"],["Numisma","350 milyon dolar","2,7 milyon dolar"]]}
+grafik: {"baslik":"Banka Sevkiyatları ve Ücretler","simge":"banka","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"Moneycorp sevkiyat","metin":"200","deger":200},{"etiket":"Moneycorp ücret","metin":"2,4","deger":2.4},{"etiket":"Numisma sevkiyat","metin":"350","deger":350},{"etiket":"Numisma ücret","metin":"2,7","deger":2.7}]}
 why_matters: "ABD'nin bir ülkenin petrol gelirlerini yönetip nakit olarak geri göndermesi, uluslararası finansal denetim ve yaptırım politikaları açısından nadir bir uygulama olarak öne çıkıyor."
 key_points:
   - "Temmuz-Eylül 2026 döneminde toplam 550 milyon dolar nakit gönderildi."

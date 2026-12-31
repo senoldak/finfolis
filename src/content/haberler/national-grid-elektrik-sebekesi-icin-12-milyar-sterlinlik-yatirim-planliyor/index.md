@@ -1,5 +1,5 @@
 ---
-title: "National Grid elektrik şebekesi için 12 milyar sterlinlik yatırım planlıyor"
+title: "National Grid Elektrik Şebekesi İçin 12 Milyar Sterlinlik Yatırım Planlıyor"
 description: "National Grid, elektrik dağıtım şebekesini güçlendirmek ve genişletmek amacıyla 12 milyar sterlinlik yeni bir yatırım planı açıkladı. Bu tutar, bir önceki fiyat kontrol dönemine göre yüzde 50 artışı temsil ediyor."
 date: 2026-11-30T08:07:37.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Nisan 2028"
   olay: "Yeni endüstri fiyat kontrollerinin başlaması"
-grafik: {"baslik":"Yatırım planındaki değişim","simge":"lira","birimEtiket":"milyar sterlin","birim":1,"satirlar":[{"etiket":"Önceki dönem","metin":"8","deger":8},{"etiket":"Yeni plan","metin":"12","deger":12}]}
+grafik: {"baslik":"Yatırım Planındaki Değişim","simge":"lira","birimEtiket":"milyar sterlin","birim":1,"satirlar":[{"etiket":"Önceki dönem","metin":"8","deger":8},{"etiket":"Yeni plan","metin":"12","deger":12}]}
 why_matters: "National Grid'in milyonlarca kişiye ve yeni teknolojiye hizmet edecek şebeke yatırımı, enerji altyapısının geleceği ve maliyetleri açısından düzenleyici kurumun denetiminden geçecek."
 key_points:
   - "12 milyar sterlinlik yatırım planı açıklandı"

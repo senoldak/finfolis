@@ -1,5 +1,5 @@
 ---
-title: "Applied Digital 1,49 milyar dolarlık kıdemli teminatlı tahvil ihracı planlıyor"
+title: "Applied Digital 1,49 Milyar Dolarlık Kıdemli Teminatlı Tahvil İhracı Planlıyor"
 description: "Yapay zekâ veri merkezi geliştiricisi, Delta Forge 1 kampüsünün finansmanı için borçlanmaya gidiyor. Teklif aşamasındaki işlemin nihai büyüklüğü ve fiyatlandırması henüz belirlenmedi."
 date: 2026-12-07T17:31:51.000Z
 category: "borsa"

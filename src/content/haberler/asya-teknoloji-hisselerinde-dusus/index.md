@@ -1,5 +1,5 @@
 ---
-title: "Asya teknoloji hisselerinde düşüş"
+title: "Asya Teknoloji Hisselerinde Düşüş"
 description: "Asya'daki teknoloji hisseleri, Amerika Birleşik Devletleri'ndeki çip hissesi satışlarının bölgesel piyasalara yayılmasıyla geriledi. SK Hynix hisseleri yüzde 8'den fazla değer kaybetti."
 date: 2026-10-13T02:49:17.000Z
 category: "piyasalar"

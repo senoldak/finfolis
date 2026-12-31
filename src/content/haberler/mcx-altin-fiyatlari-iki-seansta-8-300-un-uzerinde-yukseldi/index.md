@@ -1,5 +1,5 @@
 ---
-title: "MCX altın fiyatları iki seansta ₹8.300'ün üzerinde yükseldi"
+title: "MCX Altın Fiyatları İki Seansta ₹8.300'ün Üzerinde Yükseldi"
 description: "MCX altın fiyatları iki seanslık sürede ₹8.300'ün üzerinde toparlanma gösterdi ve iki haftalık düşüş serisini sonlandırmaya hazırlandı. Altın fiyatları 26 Kasım Çarşamba günkü dip seviyeden ₹8.345 yükseldi."
 date: 2026-11-27T15:15:09.000Z
 category: "piyasalar"

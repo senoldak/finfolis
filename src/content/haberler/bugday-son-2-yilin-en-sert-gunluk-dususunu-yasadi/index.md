@@ -1,5 +1,5 @@
 ---
-title: "Buğday son 2 yılın en sert günlük düşüşünü yaşadı"
+title: "Buğday Son 2 Yılın En Sert Günlük Düşüşünü Yaşadı"
 description: "Buğday, 18 Kasım 2026 günü bir önceki kapanışa göre yüzde 4,2 gerileyerek 570,00 sent seviyesinden kapandı."
 date: 2026-11-17T21:00:00.000Z
 category: "piyasalar"

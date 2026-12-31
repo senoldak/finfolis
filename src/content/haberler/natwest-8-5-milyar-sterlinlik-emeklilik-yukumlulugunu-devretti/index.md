@@ -1,5 +1,5 @@
 ---
-title: "NatWest 8,5 milyar sterlinlik emeklilik yükümlülüğünü devretti"
+title: "NatWest 8,5 Milyar Sterlinlik Emeklilik Yükümlülüğünü Devretti"
 description: "İngiltere merkezli banka, çalışanlarının gelecekteki emeklilik ödemelerine ilişkin sorumluluklarını uzman sigorta şirketi Rothesay'e aktardı. Bu işlem, Birleşik Krallık tarihinde tek seferde yapılan en büyük emeklilik devri oldu."
 date: 2026-12-09T12:10:26.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "2,2 milyar sterlin"
   - etiket: "Hedeflenen varlık"
     deger: "200 milyar sterlin"
-grafik: {"baslik":"Rothesay ve NatWest işlem büyüklükleri","simge":"banka","birimEtiket":"milyar sterlin","birim":5,"satirlar":[{"etiket":"Rothesay yönetilen varlık","metin":"74","deger":74},{"etiket":"NatWest emeklilik devri","metin":"8,5","deger":8.5},{"etiket":"Evelyn Partners alımı","metin":"2,7","deger":2.7}]}
+grafik: {"baslik":"Rothesay ve NatWest İşlem Büyüklükleri","simge":"banka","birimEtiket":"milyar sterlin","birim":5,"satirlar":[{"etiket":"Rothesay yönetilen varlık","metin":"74","deger":74},{"etiket":"NatWest emeklilik devri","metin":"8,5","deger":8.5},{"etiket":"Evelyn Partners alımı","metin":"2,7","deger":2.7}]}
 why_matters: "Bu işlem, bankaların emeklilik yükümlülüklerini devrederek sermayelerini varlık yönetimi gibi daha yüksek getiri hedefleyen alanlara kaydırma stratejisini yansıtıyor. Aynı zamanda İngiltere'deki emeklilik sigortası piyasasının büyüklüğünü gösteren önemli bir gösterge niteliği taşıyor."
 key_points:
   - "NatWest, 8,5 milyar sterlinlik emeklilik yükümlülüğünü Rothesay'e devretti."
@@ -27,15 +27,15 @@ coverAlt: "Avrupa · NatWest 8,5 milyar sterlinlik emeklilik yükümlülüğün�
 coverSitede: false
 ---
 
-### Rekor seviyede emeklilik devri
+### Rekor Seviyede Emeklilik Devri
 
 NatWest, emeklilik fonunda biriken sorumluluklarını Rothesay şirketine devretmek üzere bir anlaşma imzaladı. 8,5 milyar sterlin değerindeki bu işlem, bankanın eski çalışanlarının emeklilik ödemelerine ilişkin yasal yükümlülükleri ve finansal riskleri Rothesay'e aktarmasını sağlıyor. Anlaşma kapsamında bankanın emeklilik fonu, nakit ve yatırımlardan oluşan bir tutarı Rothesay'e devretti. Bu transfer, Birleşik Krallık tarihinde tek seferde yapılan en büyük emeklilik devri olarak kayıtlara geçti.
 
-### Sektörel etkiler ve piyasa verileri
+### Sektörel Etkiler ve Piyasa Verileri
 
 Danışmanlık şirketi XPS'in verilerine göre bu işlem, İngiltere'de yıl genelindeki emeklilik sigortası anlaşmalarının toplam değerini yüzde 40 artırarak 31 milyar sterline taşıdı. Devri üstlenen Rothesay, 74 milyar sterlinin üzerinde yönetilen varlığa sahip bir kuruluş ve aylık ortalama 355 milyon sterlin emeklilik ödemesi yapıyor. Şirket, yakın zamanda 369 milyon sterlin karşılığında Clifford Chance'in genel merkez binasını da satın almıştı.
 
-### Bankanın stratejik dönüşümü
+### Bankanın Stratejik Dönüşümü
 
 Söz konusu devir, bankanın son dönemde izlediği stratejik değişikliğin bir parçası. Banka yönetimi, kâr marjlarının daraldığı bir ortamda varlık yönetimi alanındaki faaliyetlerini güçlendirmeyi hedefliyor. Bankanın üst yöneticisi Paul Thwaite, geçtiğimiz ay açıkladığı yeni stratejiyle varlık yönetimi birimini en yüksek getiri sağlayan bölüm haline getirmeyi amaçladıklarını belirtti. Bu strateji, 2030 yılına kadar 200 milyar sterlinlik yönetilen varlık büyüklüğüne ulaşma hedefini içeriyor.
 

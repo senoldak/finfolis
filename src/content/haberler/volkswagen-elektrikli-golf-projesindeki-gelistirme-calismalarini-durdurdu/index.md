@@ -1,5 +1,5 @@
 ---
-title: "Volkswagen elektrikli Golf projesindeki geliştirme çalışmalarını durdurdu"
+title: "Volkswagen Elektrikli Golf Projesindeki Geliştirme Çalışmalarını Durdurdu"
 description: "Avrupa'nın en büyük otomobil üreticisi Volkswagen, maliyet tasarrufu önlemleri kapsamında elektrikli Golf modelinin geliştirme çalışmalarını askıya aldı. Şirket, Almanya'da dört fabrikasını kapatmayı ve 100.000 kişiyi işten çıkarmayı planlıyor."
 date: 2026-10-30T11:45:00.000Z
 category: "ekonomi"

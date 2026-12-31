@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda faiz beklentileri ve enerji piyasasındaki gelişmeler takip ediliyor · 8 Aralık, öğle"
+title: "Küresel Piyasalarda Faiz Beklentileri ve Enerji Piyasasındaki Gelişmeler Takip Ediliyor · 8 Aralık, Öğle"
 description: "Dünya genelinde merkez bankalarının adımları ve enerji piyasasındaki değişimler ekonomi gündemini şekillendiriyor. ABD Merkez Bankasının olası faiz artırımı piyasalarca izleniyor."
 date: 2026-12-08T13:31:13.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Otomotiv sektöründen 'Made in EU' düzenlemesi için yatırım uyarısı"
+title: "Otomotiv Sektöründen 'Made in EU' Düzenlemesi İçin Yatırım Uyarısı"
 description: "Otomotiv Sanayii Derneği (OSD), Avrupa Birliği'nin \"Made in EU\" taslağında Türkiye'nin yer almamasının yatırım kararlarını etkileyebileceği uyarısında bulundu. Sektör temsilcileri, düzenlemenin Gümrük Birliği hükümlerine aykırı olduğunu belirtti."
 date: 2026-12-21T06:25:00.000Z
 category: "ekonomi"

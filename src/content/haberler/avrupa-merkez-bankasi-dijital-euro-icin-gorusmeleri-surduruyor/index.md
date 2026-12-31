@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankası dijital euro için görüşmeleri sürdürüyor"
+title: "Avrupa Merkez Bankası Dijital Euro İçin Görüşmeleri Sürdürüyor"
 description: "Avrupa Merkez Bankası Başkanı Christine Lagarde, dijital euronun özel stablecoin'lere bir alternatif oluşturabileceğini belirtti. Yetkililer, yıl sonuna kadar yasal çerçeve üzerinde siyasi bir anlaşmaya varmayı hedefliyor."
 date: 2026-12-09T18:50:41.000Z
 category: "kripto"

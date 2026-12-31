@@ -1,5 +1,5 @@
 ---
-title: "Spotify çalışan sayısını azaltma kararı aldı"
+title: "Spotify Çalışan Sayısını Azaltma Kararı Aldı"
 description: "İsveç merkezli müzik akışı şirketi, yapay zekânın sektöre etkileri ve korsanlık endişeleri nedeniyle iş gücünü yüzde 5 küçültecek. Yeniden yapılandırma sürecinde yaklaşık 400 çalışan etkilenecek."
 date: 2026-12-09T09:12:58.000Z
 category: "ekonomi"

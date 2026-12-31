@@ -1,5 +1,5 @@
 ---
-title: "Almanya'da kasım ayında enflasyon yavaşladı"
+title: "Almanya'da Kasım Ayında Enflasyon Yavaşladı"
 description: "Almanya'da kasım ayında manşet enflasyon yavaşlama eğilimini sürdürürken, çekirdek fiyatlardaki katı seyir devam ediyor. Tüketici fiyatları kasım ayında yıllık bazda yüzde 2,6 artış kaydetti."
 date: 2026-12-10T07:02:10.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Yemenli Husiler Suudi Arabistan'daki petrol rafinerisini hedef aldı"
+title: "Yemenli Husiler Suudi Arabistan'daki Petrol Rafinerisini Hedef Aldı"
 description: "Yemen'deki Husiler, Suudi Arabistan'ın Rabigh petrol rafinerisini hedef aldıklarını açıkladı. Brent petrol vadeli işlemleri ise varil başına 92,35 dolardan işlem gördü."
 date: 2026-11-23T03:52:17.000Z
 category: "piyasalar"

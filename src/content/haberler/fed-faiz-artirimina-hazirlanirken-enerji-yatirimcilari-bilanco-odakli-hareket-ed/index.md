@@ -1,5 +1,5 @@
 ---
-title: "Fed faiz artırımına hazırlanırken enerji yatırımcıları bilanço odaklı hareket ediyor"
+title: "Fed Faiz Artırımına Hazırlanırken Enerji Yatırımcıları Bilanço Odaklı Hareket Ediyor"
 description: "Fed'in faiz artırması beklenirken, enerji yatırımcıları petrol fiyatlarındaki dalgalanmalar yerine şirketlerin bilançolarına odaklanıyor. ExxonMobil, Texas Pacific Land ve Valero güçlü mali yapılara sahip."
 date: 2026-11-23T22:00:00.000Z
 category: "piyasalar"

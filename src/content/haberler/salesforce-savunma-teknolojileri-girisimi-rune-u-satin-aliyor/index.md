@@ -1,5 +1,5 @@
 ---
-title: "Salesforce savunma teknolojileri girişimi Rune'u satın alıyor"
+title: "Salesforce Savunma Teknolojileri Girişimi Rune'u Satın Alıyor"
 description: "Yazılım devi Salesforce, askeri lojistik alanında yapay zeka çözümleri geliştiren Rune Technologies şirketini 375 milyon dolara bünyesine katmak üzere anlaştı. Bu satın alma ile Salesforce, ulusal güvenlik ve savunma birimi Missionforce'u büyütmeyi hedefliyor."
 date: 2026-10-30T23:24:40.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Ocak 2027"
   olay: "Satın alma işleminin tamamlanması beklenen mali yıl sonu."
-tablo: {"baslik":"Rune Technologies şirket özeti","sutunlar":["Kriter","Değer"],"satirlar":[["Kuruluş Yılı","2024"],["Satın Alma Bedeli","375 milyon dolar"],["Toplanan Yatırım","30 milyon dolar"],["Ana Ürün","TyrOS"]]}
+tablo: {"baslik":"Rune Technologies Şirket Özeti","sutunlar":["Kriter","Değer"],"satirlar":[["Kuruluş Yılı","2024"],["Satın Alma Bedeli","375 milyon dolar"],["Toplanan Yatırım","30 milyon dolar"],["Ana Ürün","TyrOS"]]}
 why_matters: "Dünyanın en büyük yazılım şirketlerinden birinin savunma sanayisine yaptığı bu yatırım, sivil teknoloji devlerinin askeri lojistik ve yapay zeka alanındaki rollerinin arttığını gösteriyor."
 key_points:
   - "Salesforce, Rune Technologies'i 375 milyon dolara satın alıyor."

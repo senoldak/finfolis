@@ -1,5 +1,5 @@
 ---
-title: "Irak, petrol ihracatını artırmak için ABD ile anlaştı"
+title: "Irak, Petrol İhracatını Artırmak İçin ABD ile Anlaştı"
 description: "Irak hükümeti, petrol sevkiyatını Umman kıyısındaki bir koridor üzerinden gerçekleştirmek üzere ABD ile mutabakata vardı. Ülkenin savaş kaynaklı ihracat kesintileri nedeniyle yaklaşık 60 milyar dolar kaybettiği belirtiliyor."
 date: 2026-11-09T09:10:00.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "10 Kasım 2026"
   olay: "Irak'ın ABD ile vardığı yeni ihracat koridoru anlaşmasının detaylarının uygulanması bekleniyor."
-tablo: {"baslik":"Irak Petrol ihracat verileri","sutunlar":["Dönem/Durum","Günlük Miktar (Milyon Varil)"],"satirlar":[["Savaş Öncesi Beklenti","3,3 - 3,5"],["Ekim 2026 Ortalaması","3,4"],["Eylül 2026 Ortalaması","2,65"],["Savaşın İlk Ayları (Güney)","1,3"]]}
-grafik: {"baslik":"Irak günlük petrol ihracatı (milyon varil)","simge":"sepet","birimEtiket":"milyon varil","birim":0.2,"satirlar":[{"etiket":"Eylül","metin":"2,65","deger":2.65},{"etiket":"Ekim","metin":"3,4","deger":3.4}]}
+tablo: {"baslik":"Irak Petrol İhracat Verileri","sutunlar":["Dönem/Durum","Günlük Miktar (Milyon Varil)"],"satirlar":[["Savaş Öncesi Beklenti","3,3 - 3,5"],["Ekim 2026 Ortalaması","3,4"],["Eylül 2026 Ortalaması","2,65"],["Savaşın İlk Ayları (Güney)","1,3"]]}
+grafik: {"baslik":"Irak Günlük Petrol İhracatı (Milyon Varil)","simge":"sepet","birimEtiket":"milyon varil","birim":0.2,"satirlar":[{"etiket":"Eylül","metin":"2,65","deger":2.65},{"etiket":"Ekim","metin":"3,4","deger":3.4}]}
 why_matters: "Hürmüz Boğazı'na bağımlı olan Irak'ın alternatif rotalar geliştirmesi, küresel petrol arz güvenliği ve ülkenin savaş kaynaklı ekonomik kayıplarını telafi etmesi açısından önem taşıyor."
 key_points:
   - "Savaş kaynaklı ihracat kaybı yaklaşık 60 milyar dolar olarak açıklandı."

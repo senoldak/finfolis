@@ -1,5 +1,5 @@
 ---
-title: "SpaceX, yapay zekâ süper bilgisayar kampüsleri için 74 milyar doların üzerinde yatırım planlıyor"
+title: "SpaceX, Yapay Zekâ Süper Bilgisayar Kampüsleri İçin 74 Milyar Doların Üzerinde Yatırım Planlıyor"
 description: "SpaceX, yapay zekâ çalışmaları kapsamında Teksas ve Arizona'da iki yeni süper bilgisayar kampüsü kurmayı planlıyor. Şirketin bu projeler için ayırdığı toplam yatırım tutarı 74 milyar doları aşıyor."
 date: 2026-11-14T14:30:52.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Vergi indirimleri ve tesisler için kamuya açık toplantı ve oylama"
-grafik: {"baslik":"Kampüslerin planlanan yatırım tutarları","simge":"lira","birimEtiket":"milyar dolar","birim":2.5,"satirlar":[{"etiket":"Teksas (Starbase)","metin":"24","deger":24},{"etiket":"Arizona (Cochise)","metin":"50","deger":50}]}
+grafik: {"baslik":"Kampüslerin Planlanan Yatırım Tutarları","simge":"lira","birimEtiket":"milyar dolar","birim":2.5,"satirlar":[{"etiket":"Teksas (Starbase)","metin":"24","deger":24},{"etiket":"Arizona (Cochise)","metin":"50","deger":50}]}
 why_matters: "SpaceX'in gelirlerinin önemli bir kısmını yapay zekâ faaliyetlerinden elde etmesi, şirketin bu alandaki altyapı yatırımlarına verdiği önemi ortaya koyuyor."
 key_points:
   - "Toplam yatırım tutarı 74 milyar doların üzerinde."

@@ -1,5 +1,5 @@
 ---
-title: "HD Hyundai HMM ile gemi inşa sözleşmesi imzaladı"
+title: "HD Hyundai HMM ile Gemi İnşa Sözleşmesi İmzaladı"
 description: "HD Hyundai, HMM şirketi için 1,42 milyar dolar değerinde sekiz adet konteyner gemisi inşa edecek. Anlaşma 20 Ekim 2026 tarihinde imzalandı."
 date: 2026-10-20T21:00:35.000Z
 category: "piyasalar"

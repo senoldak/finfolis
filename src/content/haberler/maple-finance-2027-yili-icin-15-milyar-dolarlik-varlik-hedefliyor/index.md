@@ -1,5 +1,5 @@
 ---
-title: "Maple Finance 2027 yılı için 15 milyar dolarlık varlık hedefliyor"
+title: "Maple Finance 2027 Yılı İçin 15 Milyar Dolarlık Varlık Hedefliyor"
 description: "Maple Finance, 2027 yılının sonuna kadar yönetilen varlık büyüklüğünü 15 milyar dolara çıkarmayı hedefliyor. Şirket, bu büyüme stratejisi kapsamında geleneksel finans kuruluşlarıyla iş birliğini artırmayı planlıyor."
 date: 2026-11-17T22:06:15.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027'nin ilk çeyreği"
   olay: "Yeni ürünler ve iş birlikleriyle ilgili duyuruların yapılması planlanıyor."
-tablo: {"baslik":"Maple Finance temel finansal göstergeler","sutunlar":["Gösterge","Değer"],"satirlar":[["Yönetilen Varlık (3. Çeyrek)","4,7 milyar dolar"],["Ödenmemiş Krediler","1,7 milyar dolar"],["Yıllıklandırılmış Gelir","17,6 milyon dolar"]]}
+tablo: {"baslik":"Maple Finance Temel Finansal Göstergeler","sutunlar":["Gösterge","Değer"],"satirlar":[["Yönetilen Varlık (3. Çeyrek)","4,7 milyar dolar"],["Ödenmemiş Krediler","1,7 milyar dolar"],["Yıllıklandırılmış Gelir","17,6 milyon dolar"]]}
 why_matters: "Bu gelişme, merkeziyetsiz finans platformlarının geleneksel finansal araçlar ve kurumlarla entegre olarak büyüme stratejilerini ve sektördeki kurumsal adaptasyon sürecini yansıtması açısından önem taşıyor."
 key_points:
   - "Maple Finance, 2027 sonuna kadar 10-15 milyar dolar yönetilen varlık hedefliyor."
@@ -30,14 +30,14 @@ coverAlt: "Küresel · Maple Finance 2027 yılı için 15 milyar dolarlık varl�
 coverSitede: false
 ---
 
-### Stratejik büyüme hedefi
+### Stratejik Büyüme Hedefi
 
 Maple Finance Üst Yöneticisi (CEO) Sidney Powell, şirketin yönetilen varlık büyüklüğünü 2027 yılının sonuna kadar 10 milyar dolar ile 15 milyar dolar arasına çıkarmayı hedeflediklerini açıkladı. 17 Kasım 2026 tarihinde paylaşılan bilgilere göre, şirket bu dönemde kredi hacmini de 4,5 milyar dolar ile 5 milyar dolar seviyesine taşımayı amaçlıyor. Maple Finance, üçüncü çeyrek sonunda 4,7 milyar dolarlık yönetilen varlık büyüklüğü bildirmişti. Bu rakam, bir önceki yıla göre yüzde 18'lik bir artışa işaret ediyor.
 
-### Geleneksel finansla entegrasyon
+### Geleneksel Finansla Entegrasyon
 
 Şirketin büyüme stratejisi, kripto para birimlerine dayalı kredilerin ötesine geçerek geleneksel finans kuruluşlarını sisteme dahil etmeye odaklanıyor. Powell, özellikle tokenlaştırılmış varlıkların ve sabit coinlerin şirketin büyümesinde önemli bir rol oynayacağını belirtiyor. Maple Finance, tokenlaştırılmış hisse senetleri gibi geleneksel finansal araçların teminat olarak kullanıldığı kredi modellerini genişletmeyi planlıyor. Bu modelle, borçluların yatırımlarını satmadan teminat olarak kullanabilmeleri hedefleniyor. Şirket ayrıca, Bitcoin destekli kredileri finanse etmek üzere bankalarla kredi olanakları üzerine görüşmeler yürütüyor.
 
-### Yönetim değişikliği ve finansal performans
+### Yönetim Değişikliği ve Finansal Performans
 
 Büyüme hedefleri, şirket yönetimindeki değişimlerle aynı döneme denk geldi. Geçtiğimiz hafta, kurucu ortak ve yönetim kurulu başkanı Joe Flanagan ile operasyon direktörü Ryan O'Shea, şirketin gelecekteki yönü konusundaki görüş ayrılıkları nedeniyle görevlerinden ayrılacaklarını duyurdu. Powell, bu ayrılıkların şirketin kredi defterindeki sorunlarla ilgili olmadığını, sadece stratejik bir yol ayrımı olduğunu ifade etti. Şirketin verilerine göre, 2019 yılından bu yana toplam kredi hacmi 20 milyar doları aşmış durumda. Üçüncü çeyrekte 4,4 milyon dolar gelir elde eden şirketin yıllıklandırılmış geliri ise 17,6 milyon dolar seviyesinde bulunuyor. Maple Finance, 2027 yılının ilk çeyreğinde yeni ürünler ve iş birlikleriyle ilgili duyurular yapmayı planlıyor.

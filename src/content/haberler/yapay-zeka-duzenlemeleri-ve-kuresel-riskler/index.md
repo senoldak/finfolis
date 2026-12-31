@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka düzenlemeleri ve küresel riskler"
+title: "Yapay Zeka Düzenlemeleri ve Küresel Riskler"
 description: "Yapay zeka teknolojisinin denetimsiz gelişimi, insanlık için ciddi riskler barındırıyor. Richard Hermer, bu durumun acil uluslararası koordinasyon gerektirdiğine dikkat çekti."
 date: 2026-10-12T17:33:41.000Z
 category: "ekonomi"

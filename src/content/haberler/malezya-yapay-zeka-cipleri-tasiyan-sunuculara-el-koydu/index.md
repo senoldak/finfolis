@@ -1,5 +1,5 @@
 ---
-title: "Malezya yapay zeka çipleri taşıyan sunuculara el koydu"
+title: "Malezya Yapay Zeka Çipleri Taşıyan Sunuculara el Koydu"
 description: "Malezya gümrük yetkilileri, ihracat kontrollerini ihlal ettiğinden şüphelenilen 12,2 milyon dolar değerinde yapay zeka çipli sunucu sevkiyatını ele geçirdi. Sevkiyatın 15 Ekim 2026 tarihinde ana havalimanındaki serbest bölgede durdurulduğu açıklandı."
 date: 2026-10-28T15:51:24.000Z
 category: "ekonomi"

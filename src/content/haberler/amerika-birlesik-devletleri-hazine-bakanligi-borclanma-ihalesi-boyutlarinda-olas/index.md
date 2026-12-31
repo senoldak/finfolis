@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri Hazine Bakanlığı borçlanma ihalesi boyutlarında olası değişiklikler için dilini değiştirdi"
+title: "Amerika Birleşik Devletleri Hazine Bakanlığı Borçlanma İhalesi Boyutlarında Olası Değişiklikler İçin Dilini Değiştirdi"
 description: "ABD Hazine Bakanlığı gelecek ihale boyutlarına ilişkin ifadelerini güncelleyerek kısa ve orta vadeli borç satışlarının artabileceği sinyalini verdi. Analistler bu adımın ardından uzun vadeli ihalelerde olası indirimler bekliyor."
 date: 2026-11-04T15:21:43.000Z
 category: "piyasalar"

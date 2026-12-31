@@ -1,5 +1,5 @@
 ---
-title: "Avustralya enflasyonu eylül ayında yüzde 4,3 seviyesine yükseldi"
+title: "Avustralya Enflasyonu Eylül Ayında Yüzde 4,3 Seviyesine Yükseldi"
 description: "Avustralya'da tüketici fiyat endeksi eylül ayında yıllık yüzde 4,3 seviyesine ulaştı. Verinin ardından piyasalarda faiz artışı beklentileri güçlendi."
 date: 2026-10-28T00:38:39.000Z
 category: "ekonomi"

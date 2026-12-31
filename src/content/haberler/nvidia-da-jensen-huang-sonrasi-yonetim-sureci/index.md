@@ -1,5 +1,5 @@
 ---
-title: "Nvidia'da Jensen Huang sonrası yönetim süreci"
+title: "Nvidia'da Jensen Huang Sonrası Yönetim Süreci"
 description: "Nvidia'nın kurucusu ve üst yöneticisi Jensen Huang'ın istifasının ardından şirket, yönetim kurulu yapısını ve halefiyet planlarını gözden geçiriyor. Finans direktörü Colette Kress, geçici olarak üst yönetici görevini üstlendi."
 date: 2026-11-17T18:23:43.000Z
 category: "piyasalar"

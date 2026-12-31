@@ -1,5 +1,5 @@
 ---
-title: "Ukrayna enerji ateşkesine hazır olduğunu açıkladı"
+title: "Ukrayna Enerji Ateşkesine Hazır Olduğunu Açıkladı"
 description: "Ukrayna Devlet Başkanı Volodimir Zelenskiy, ABD arabuluculuğundaki enerji ateşkesine hazır olduklarını belirtti. Zelenskiy, Rusya'nın da aynı adımı atması gerektiği konusunda uyardı."
 date: 2026-10-12T08:37:21.000Z
 category: "piyasalar"

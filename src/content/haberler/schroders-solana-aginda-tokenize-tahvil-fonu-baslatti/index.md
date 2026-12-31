@@ -1,5 +1,5 @@
 ---
-title: "Schroders solana ağında tokenize tahvil fonu başlattı"
+title: "Schroders Solana Ağında Tokenize Tahvil Fonu Başlattı"
 description: "Küresel varlık yöneticisi Schroders, Centrifuge aracılığıyla Solana üzerinde tokenize edilmiş bir gelişen piyasalar tahvil fonu kurdu. Bu hamle, kurumsal tokenleşme alanında bir ilk olma özelliği taşıyor."
 date: 2026-11-04T19:13:31.000Z
 category: "kripto"

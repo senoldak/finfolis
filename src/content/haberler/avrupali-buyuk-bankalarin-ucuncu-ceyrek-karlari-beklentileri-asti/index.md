@@ -1,5 +1,5 @@
 ---
-title: "Avrupalı büyük bankaların üçüncü çeyrek kârları beklentileri aştı"
+title: "Avrupalı Büyük Bankaların Üçüncü Çeyrek Kârları Beklentileri Aştı"
 description: "Deutsche Bank, BNP Paribas ve Santander gibi Avrupalı büyük bankalar üçüncü çeyrekte tahminleri aşan kârlar açıkladı. Açıklanan sonuçlar, uzun süredir devam eden kâr artışının yavaşladığı yönündeki endişeleri hafifletti."
 date: 2026-10-28T09:19:00.000Z
 category: "ekonomi"

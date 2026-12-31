@@ -1,5 +1,5 @@
 ---
-title: "Hürmüz Boğazı'nda konteyner gemisi battı"
+title: "Hürmüz Boğazı'nda Konteyner Gemisi Battı"
 description: "İran'ın ticari gemilere yönelik saldırılarını artırdığı süreçte, Singapur bayraklı GFS Pride Hürmüz Boğazı'nda battı. Olayda 21 mürettebat güvenli şekilde tahliye edildi."
 date: 2026-10-14T15:47:29.000Z
 category: "piyasalar"

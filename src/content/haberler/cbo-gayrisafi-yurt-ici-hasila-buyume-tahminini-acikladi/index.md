@@ -1,5 +1,5 @@
 ---
-title: "CBO gayrisafi yurt içi hasıla büyüme tahminini açıkladı"
+title: "CBO Gayrisafi Yurt İçi Hasıla Büyüme Tahminini Açıkladı"
 description: "CBO raporuna göre ülke ekonomisi 2026 yılında yüzde 2,6 büyüyecek. Faiz oranlarının ise beklentilerden yüksek seyredeceği öngörülüyor."
 date: 2026-12-18T23:43:13.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Colossal Biosciences iki yeni dire kurt yavrusu dünyaya getirdi"
+title: "Colossal Biosciences İki Yeni Dire Kurt Yavrusu Dünyaya Getirdi"
 description: "Buzul Çağı'na ait türün popülasyonu beş bireye ulaştı ve yeni yavrularla genetik çeşitlilik artırıldı."
 date: 2026-12-01T13:04:39.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Woolworths'ta siber saldırı nedeniyle çevrim içi hizmetler durduruldu"
+title: "Woolworths'ta Siber Saldırı Nedeniyle Çevrim İçi Hizmetler Durduruldu"
 description: "Woolworths Grubu, sistemlerinde tespit edilen yetkisiz faaliyetler nedeniyle dijital platformlarını erişime kapattı. Şirket, son bir hafta içinde ikinci kez siber güvenlik olayıyla karşılaştı."
 date: 2026-12-08T17:11:23.000Z
 category: "ekonomi"

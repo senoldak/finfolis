@@ -1,5 +1,5 @@
 ---
-title: "Paras Healthcare çapa yatırımcılardan 6,525 milyar rupi topladı"
+title: "Paras Healthcare Çapa Yatırımcılardan 6,525 Milyar Rupi Topladı"
 description: "Paras Healthcare, halka arz öncesinde çapa yatırımcılardan 6,525 milyar rupi topladı. Şirketin halka arzı 21 Ekim 2026 tarihinde açılacak."
 date: 2026-10-20T05:04:23.000Z
 category: "piyasalar"

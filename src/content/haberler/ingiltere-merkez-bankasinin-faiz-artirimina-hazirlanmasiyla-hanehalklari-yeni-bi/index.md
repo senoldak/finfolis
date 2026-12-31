@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankasının faiz artırımına hazırlanmasıyla hanehalkları yeni bir baskıyla karşı karşıya"
+title: "İngiltere Merkez Bankasının Faiz Artırımına Hazırlanmasıyla Hanehalkları Yeni Bir Baskıyla Karşı Karşıya"
 description: "İngiltere Merkez Bankasının faiz oranlarını artırması beklenirken, bu durum hanehalkları üzerinde yeni bir mali baskı yaratıyor. Bankanın temel faiz oranını yüzde 3,75'ten yüzde 4'e çıkarması öngörülüyor."
 date: 2026-11-04T10:45:22.000Z
 category: "piyasalar"

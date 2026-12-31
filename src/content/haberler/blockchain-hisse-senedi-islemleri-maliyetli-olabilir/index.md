@@ -1,5 +1,5 @@
 ---
-title: "Blockchain hisse senedi işlemleri maliyetli olabilir"
+title: "Blockchain Hisse Senedi İşlemleri Maliyetli Olabilir"
 description: "Amerika'daki yeni blokzincir borsa denemeleri, piyasa ekonomisinin sürdürülebileceği noktalar arasındaki boşluğu gözler önüne seriyor. SEC'in beş yıllık deneme süreci, bu piyasaların geleneksel borsalarla rekabet edip edemeyeceğini belirlemeyi amaçlıyor."
 date: 2026-12-12T17:30:15.000Z
 category: "kripto"

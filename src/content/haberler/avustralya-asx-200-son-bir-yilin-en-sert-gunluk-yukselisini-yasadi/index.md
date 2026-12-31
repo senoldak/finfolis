@@ -1,5 +1,5 @@
 ---
-title: "Avustralya ASX 200 son bir yılın en sert günlük yükselişini yaşadı"
+title: "Avustralya ASX 200 Son Bir Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "Avustralya ASX 200, 5 Kasım 2026 günü bir önceki kapanışa göre yüzde 2,6 yükselerek 9.065,10 puan seviyesinden kapandı."
 date: 2026-11-04T21:00:00.000Z
 category: "borsa"

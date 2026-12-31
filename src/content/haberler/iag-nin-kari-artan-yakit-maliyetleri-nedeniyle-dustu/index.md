@@ -1,5 +1,5 @@
 ---
-title: "IAG'nin kârı artan yakıt maliyetleri nedeniyle düştü"
+title: "IAG'nin Kârı Artan Yakıt Maliyetleri Nedeniyle Düştü"
 description: "British Airways ve Iberia'nın çatı şirketi IAG'nin üçüncü çeyrek net kârı, yakıt giderlerindeki yükseliş ve uçuş aksaklıkları nedeniyle yüzde 12'den fazla geriledi. Şirketin vergi sonrası kârı 1,23 milyar avro olarak gerçekleşti."
 date: 2026-11-06T11:30:13.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "Yüzde 4,5"
   - etiket: "Yakıt maliyeti artışı"
     deger: "Yüzde 30+"
-tablo: {"baslik":"IAG üçüncü çeyrek kâr karşılaştırması","sutunlar":["Dönem","Net Kâr (Milyar Avro)"],"satirlar":[["2025 Üçüncü Çeyrek","1,40"],["2026 Üçüncü Çeyrek","1,23"]]}
-grafik: {"baslik":"Üçüncü çeyrek net kâr karşılaştırması","simge":"lira","birimEtiket":"milyar avro","birim":0.1,"satirlar":[{"etiket":"2025","metin":"1,40","deger":1.4},{"etiket":"2026","metin":"1,23","deger":1.23}]}
+tablo: {"baslik":"IAG Üçüncü Çeyrek Kâr Karşılaştırması","sutunlar":["Dönem","Net Kâr (Milyar Avro)"],"satirlar":[["2025 Üçüncü Çeyrek","1,40"],["2026 Üçüncü Çeyrek","1,23"]]}
+grafik: {"baslik":"Üçüncü Çeyrek Net Kâr Karşılaştırması","simge":"lira","birimEtiket":"milyar avro","birim":0.1,"satirlar":[{"etiket":"2025","metin":"1,40","deger":1.4},{"etiket":"2026","metin":"1,23","deger":1.23}]}
 why_matters: "Havacılık sektöründeki yakıt maliyeti artışları ve operasyonel aksaklıkların, büyük havayolu gruplarının kârlılığı üzerindeki etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Net kâr 1,23 milyar avroya geriledi."

@@ -1,5 +1,5 @@
 ---
-title: "Uluslararası Enerji Ajansı denizcilikte biyodizel talebinin iki katına çıkacağını öngörüyor"
+title: "Uluslararası Enerji Ajansı Denizcilikte Biyodizel Talebinin İki Katına Çıkacağını Öngörüyor"
 description: "Uluslararası Enerji Ajansı, küresel denizcilik biyodizel talebinin 2031 yılına kadar yılda yaklaşık 2 milyar litreye ulaşacağını tahmin ediyor. Uluslararası Denizcilik Örgütü kurallarının kabul edilmesi durumunda ise bu talebin 12 milyar litrenin üzerine çıkabileceği belirtiliyor."
 date: 2026-11-10T22:00:53.000Z
 category: "piyasalar"

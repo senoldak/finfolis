@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka çip hisseleri düşüş sonrası toparlanıyor"
+title: "Yapay Zeka Çip Hisseleri Düşüş Sonrası Toparlanıyor"
 description: "Yapay zeka odaklı çip üreticilerinin hisseleri, küresel çapta yaşanan sert satışların ardından cuma günü kısmi bir toparlanma gösterdi. Yatırımcılar, bu hareketin geçici bir düzeltme mi yoksa daha büyük bir balonun başlangıcı mı olduğunu değerlendiriyor."
 date: 2026-11-07T16:01:02.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Aralık 2026"
   olay: "Bazı şirketlerin finansal sonuçlarının açıklanması ve piyasa testleri."
-tablo: {"baslik":"Bazı piyasa göstergelerinin cuma günü değişimi","sutunlar":["Gösterge","Değişim (Yüzde)"],"satirlar":[["Nvidia","+2,78"],["AMD","+11,04"],["US Tech 100","+1,85"],["Güney Kore KOSPI","-6"]]}
+tablo: {"baslik":"Bazı Piyasa Göstergelerinin Cuma Günü Değişimi","sutunlar":["Gösterge","Değişim (Yüzde)"],"satirlar":[["Nvidia","+2,78"],["AMD","+11,04"],["US Tech 100","+1,85"],["Güney Kore KOSPI","-6"]]}
 why_matters: "Yapay zeka sektöründeki hisse hareketleri, veri merkezlerine yapılan büyük yatırımların ve bu yatırımları finanse eden borçların sürdürülebilirliği konusunda piyasalarda soru işaretleri yaratıyor."
 key_points:
   - "Nvidia hisseleri cuma günü yüzde 2,78 artışla 186,64 dolara yükseldi."

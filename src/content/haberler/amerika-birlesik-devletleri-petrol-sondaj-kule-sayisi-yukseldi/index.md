@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri petrol sondaj kule sayısı yükseldi"
+title: "Amerika Birleşik Devletleri Petrol Sondaj Kule Sayısı Yükseldi"
 description: "Baker Hughes verilerine göre Amerika Birleşik Devletleri genelindeki toplam aktif sondaj kule sayısı 612 adede ulaştı. Veriler, 18 Aralık 2026 tarihinde yayımlandı."
 date: 2026-12-18T19:00:00.000Z
 category: "piyasalar"

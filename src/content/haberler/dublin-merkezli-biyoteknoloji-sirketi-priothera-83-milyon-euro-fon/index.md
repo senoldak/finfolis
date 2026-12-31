@@ -1,5 +1,5 @@
 ---
-title: "Dublin merkezli biyoteknoloji şirketi Priothera 83 milyon euro fon topladı"
+title: "Dublin Merkezli Biyoteknoloji Şirketi Priothera 83 Milyon Euro Fon Topladı"
 description: "Şirket, lösemi tedavisine yönelik geliştirdiği yeni ilaç çalışmaları için 83 milyon euro değerinde yatırım aldı. 11 Aralık 2026 tarihinde duyurulan bu finansman, şirketin ikinci tur sermaye artırımı kapsamında gerçekleşti."
 date: 2026-12-11T08:00:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "10.000"
   - etiket: "Kuruluş Yılı"
     deger: "2020"
-tablo: {"baslik":"Priothera yatırım turları","sutunlar":["Yatırım Turu","Tutar"],"satirlar":[["İlk Yatırım","30 milyon euro"],["B Serisi","83 milyon euro"]]}
+tablo: {"baslik":"Priothera Yatırım Turları","sutunlar":["Yatırım Turu","Tutar"],"satirlar":[["İlk Yatırım","30 milyon euro"],["B Serisi","83 milyon euro"]]}
 why_matters: "Bu gelişme, akut miyeloid lösemi gibi ciddi kanser türlerinde nakil sonrası tedavi seçeneklerinin artırılması ve yeni bir bakım standardı oluşturulması açısından önem taşıyor."
 key_points:
   - "83 milyon euro tutarında B serisi yatırım sağlandı."
@@ -29,10 +29,10 @@ coverSitede: false
 
 Dublin merkezli biyoteknoloji şirketi Priothera, lösemi tedavisinde kullanılmak üzere geliştirdiği ilaç çalışmaları için 83 milyon euro tutarında yeni bir fon sağladı. Şirket, 11 Aralık 2026 tarihinde yaptığı açıklamada, yoğun talep gören B serisi yatırım turunu tamamladığını duyurdu. Bu finansman, şirketin özellikle kan, kemik iliği ve lenf düğümü kanseri türlerinin kök hücre nakli yöntemiyle tedavisine odaklanan çalışmalarını hızlandırmayı hedefliyor.
 
-### İlaç geliştirme süreci
+### İlaç Geliştirme Süreci
 Şirketin üst yöneticisi Florent Gros, bu kaynağın kanser hastaları için tedavi seçeneği geliştirme çalışmalarına ivme kazandırdığını söyledi. Priothera, 2020 yılında kurulmasının ardından 30 milyon euro ilk yatırım aldı ve Japon ilaç firmasından Mocravimod adlı ilacın haklarını satın aldı. Mevcut finansman, ilacın tescili için gerekli klinik çalışmaların tamamlanmasını ve akut miyeloid lösemi hastaları için yeni bir bakım standardı oluşturulmasını hedefliyor.
 
-### Küresel pazar ve beklentiler
+### Küresel Pazar ve Beklentiler
 Şirket yönetimi, ilacın onay alması durumunda Avrupa ve Amerika Birleşik Devletleri genelinde yaklaşık 10.000 kişinin bu tedaviden fayda sağlayabileceğini tahmin ediyor. Klinik deneyler devam ederken, şirket Güney Amerika ve Asya'daki hastaları da kapsayan küresel bir yaklaşım izliyor. Priothera'nın yönetim kurulu üyesi ve eski Novartis klinik başkanı Hans Menssen, Mocravimod'un akut miyeloid lösemi tedavisinde kullanıldığını belirtti. Menssen, ilacın nakil sonrası dönemde nüksleri azaltma, sağkalım oranlarını iyileştirme ve hastaların iyileşme şansını artırma potansiyeli taşıdığını söyledi.
 
 ### Yatırımcı Yapısı

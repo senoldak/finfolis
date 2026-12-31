@@ -1,5 +1,5 @@
 ---
-title: "Samsung yarı iletken kârını katladı ancak pay senetleri geriledi"
+title: "Samsung Yarı İletken Kârını Katladı Ancak Pay Senetleri Geriledi"
 description: "Yapay zeka talebiyle çip kârını 15 kat artıran Samsung Electronics'in hisseleri, şirketin yeni hissedar getirisi planı sunmaması ve rakibi SK Hynix'e kıyasla daha temkinli bir görünüm vermesi nedeniyle düştü."
 date: 2026-10-29T07:11:39.000Z
 category: "ekonomi"

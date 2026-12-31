@@ -1,5 +1,5 @@
 ---
-title: "Verizon fiber internet operatörü Fidium'u 6,5 milyar dolara satın alıyor"
+title: "Verizon Fiber İnternet Operatörü Fidium'u 6,5 Milyar Dolara Satın Alıyor"
 description: "Verizon, genişbant erişimini ve kablosuz ağ kapasitesini artırmak amacıyla Fidium'u 6,5 milyar dolara satın alma kararı aldı. Şirket ayrıca Array Digital Infrastructure'dan 1,5 milyar dolar bedelle kablosuz spektrum alacağını duyurdu."
 date: 2026-12-07T14:02:42.000Z
 category: "ekonomi"

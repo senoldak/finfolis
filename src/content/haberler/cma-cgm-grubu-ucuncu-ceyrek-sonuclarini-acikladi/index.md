@@ -1,5 +1,5 @@
 ---
-title: "CMA CGM Grubu üçüncü çeyrek sonuçlarını açıkladı"
+title: "CMA CGM Grubu Üçüncü Çeyrek Sonuçlarını Açıkladı"
 description: "CMA CGM Grubu'nun 2026 yılının üçüncü çeyreğindeki geliri 18,4 milyar dolar oldu. Şirketin taşınan hacmi geçen yılın aynı dönemine göre yüzde 5,5 arttı."
 date: 2026-11-13T22:00:49.000Z
 category: "piyasalar"

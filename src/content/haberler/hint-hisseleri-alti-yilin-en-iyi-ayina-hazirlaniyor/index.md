@@ -1,5 +1,5 @@
 ---
-title: "Hint hisseleri altı yılın en iyi ayına hazırlanıyor"
+title: "Hint Hisseleri Altı Yılın En İyi Ayına Hazırlanıyor"
 description: "Hint hisseleri haftaya yükselişle başlamaya hazırlanırken, kasım ayında son altı yılın en güçlü aylık kazancını kaydetme yolunda ilerliyor. Nifty 50 endeksi 27 Kasım 2026 tarihinde 25.607,2 puandan kapanmıştı."
 date: 2026-11-30T02:27:06.000Z
 category: "piyasalar"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.FgcyIxPhO+KWNTgu.zasoXbt+UOdtfS3ozL2IWfaTcAILssHRZFomQnW4aQOxRmY9Hl4yMnLVjQ/2LPwdGqiLLIRn2SSzrwLRJg2CbEoUsOHhTG5MLwZPsRmeKLmxL94RjoVwzG2f4uojSlWMmQHHC2VnESx4q+RssMwdaxR77b7/m89mTK9PrT+Q8UXG/R5y1DWX7/nloXKTdgASoZA3kustgzfSF+Lt2vn+mnae8NKmLV3RMNTeWpTjMIFu"
-tablo: {"baslik":"Kasım ayı endeks kazançları","sutunlar":["Endeks","Kazanç"],"satirlar":[["Nifty 50","yüzde 11,1"],["BSE Sensex","yüzde 11,9"]]}
+tablo: {"baslik":"Kasım Ayı Endeks Kazançları","sutunlar":["Endeks","Kazanç"],"satirlar":[["Nifty 50","yüzde 11,1"],["BSE Sensex","yüzde 11,9"]]}
 cover: kapak.png
 coverAlt: "Asya · Hint hisseleri altı yılın en iyi ayına hazırlanıyor"
 coverSitede: false

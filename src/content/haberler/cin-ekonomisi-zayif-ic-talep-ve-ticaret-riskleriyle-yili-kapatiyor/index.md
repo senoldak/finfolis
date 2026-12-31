@@ -1,5 +1,5 @@
 ---
-title: "Çin ekonomisi zayıf iç talep ve ticaret riskleriyle yılı kapatıyor"
+title: "Çin Ekonomisi Zayıf İç Talep ve Ticaret Riskleriyle Yılı Kapatıyor"
 description: "Çin'de perakende satışlar Kasım ayında yıllık bazda yüzde 0,5 artış gösterdi. Sanayi üretimi ise yüzde 4,6 seviyesine geriledi."
 date: 2026-12-16T01:16:44.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "Yüzde -8,9"
   - etiket: "Büyüme hedefi"
     deger: "Yüzde 4,5-5"
-tablo: {"baslik":"Yatırım değişim oranları (Ocak-Kasım)","sutunlar":["Sektör","Değişim Oranı"],"satirlar":[["Özel firmalar","Yüzde -12,1"],["Devlet şirketleri","Yüzde -4,9"]]}
+tablo: {"baslik":"Yatırım Değişim Oranları (Ocak-Kasım)","sutunlar":["Sektör","Değişim Oranı"],"satirlar":[["Özel firmalar","Yüzde -12,1"],["Devlet şirketleri","Yüzde -4,9"]]}
 why_matters: "Çin'in iç talepteki zayıflığı, ülkenin dış talebe olan bağımlılığını artırarak küresel ticaret gerilimleri karşısında ekonomik büyüme üzerinde risk oluşturuyor."
 key_points:
   - "Perakende satışlar Kasım ayında yıllık bazda yüzde 0,5 arttı."

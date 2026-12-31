@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'den Meta'ya WhatsApp'ta rakip yapay zekâ kararı"
+title: "İngiltere'den Meta'ya WhatsApp'ta Rakip Yapay Zekâ Kararı"
 description: "İngiltere Rekabet ve Piyasalar Kurumu, Meta'nın WhatsApp platformunda rakip yapay zekâ araçlarına izin vermesini zorunlu kılan geçici bir tedbir kararı aldı. Kurum, şirketin kendi yapay zekâ aracı Muse'u öne çıkarırken rakiplerini engellediği iddiasıyla soruşturma yürütüyor."
 date: 2026-12-15T08:00:32.000Z
 category: "ekonomi"

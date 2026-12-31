@@ -1,5 +1,5 @@
 ---
-title: "Yaptırım uygulanan kuruluşlara 2026'da 26 milyar dolar kripto girişi oldu"
+title: "Yaptırım Uygulanan Kuruluşlara 2026'da 26 Milyar Dolar Kripto Girişi Oldu"
 description: "Yaptırım listesindeki kuruluşlara 15 Aralık 2026'ya kadar yaklaşık 26 milyar dolar değerinde kripto para girişi gerçekleşti. Bu rakam, A7A5 adlı stablecoin dışındaki kripto varlık transferlerini kapsıyor."
 date: 2026-12-24T13:40:16.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "İngiltere'de Bitcoin sahipleri için ticaret ve çekim işlemlerinde gecikmeler yaşanabilir"
-tablo: {"baslik":"Yaptırım uygulanan kuruluşlara kripto girişi (2026)","sutunlar":["Kategori","Tutar (Milyar Dolar)"],"satirlar":[["Toplam giriş","60"],["A7A5 hariç toplam","42,7"],["A7A5","17,2"]]}
+tablo: {"baslik":"Yaptırım Uygulanan Kuruluşlara Kripto Girişi (2026)","sutunlar":["Kategori","Tutar (Milyar Dolar)"],"satirlar":[["Toplam giriş","60"],["A7A5 hariç toplam","42,7"],["A7A5","17,2"]]}
 why_matters: "Yaptırım listesindeki kuruluşlara yönelik fon akışının devam etmesi, uluslararası yaptırımların kripto varlıklar üzerindeki etkinliği ve denetim mekanizmalarının işleyişi açısından önem taşıyor."
 key_points:
   - "Toplam kripto girişi 59,9 milyar dolar"

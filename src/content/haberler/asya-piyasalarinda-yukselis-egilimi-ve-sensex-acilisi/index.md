@@ -1,5 +1,5 @@
 ---
-title: "Asya piyasalarında yükseliş eğilimi ve Sensex açılışı"
+title: "Asya Piyasalarında Yükseliş Eğilimi ve Sensex Açılışı"
 description: "Asya hisse senetleri, yapay zekâ yatırımlarına yönelik endişelerin hafiflemesiyle erken işlemlerde yükseliş gösterdi. Sensex açılış öncesi seansta 1.200 puan artış kaydetti."
 date: 2026-11-11T01:46:12.000Z
 category: "piyasalar"

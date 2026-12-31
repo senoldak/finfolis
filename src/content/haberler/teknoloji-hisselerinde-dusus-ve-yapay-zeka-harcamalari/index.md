@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji hisselerinde düşüş ve yapay zeka harcamaları"
+title: "Teknoloji Hisselerinde Düşüş ve Yapay Zeka Harcamaları"
 description: "Küresel piyasalarda teknoloji hisseleri, yapay zeka harcamalarına yönelik artan soru işaretleriyle geriledi. Yarı iletken hisselerinde altı günlük düşüşle 1,6 trilyon dolar silindi."
 date: 2026-10-15T13:15:00.000Z
 category: "ekonomi"

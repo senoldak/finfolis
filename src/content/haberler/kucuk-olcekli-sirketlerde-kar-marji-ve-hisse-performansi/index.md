@@ -1,5 +1,5 @@
 ---
-title: "Küçük ölçekli şirketlerde kâr marjı ve hisse performansı"
+title: "Küçük Ölçekli Şirketlerde Kâr Marjı ve Hisse Performansı"
 description: "2027 mali yılının ilk iki çeyreğinde yüzde 10'un üzerinde kâr marjı koruyan 11 küçük ölçekli şirket, hisse değerlerinde yüzde 150 ile yüzde 350 arasında artış kaydetti. Bu şirketler, maliyet yönetimi ve gelir üretme kapasiteleriyle öne çıkan küçük ölçekli hisseler arasından belirlendi."
 date: 2026-11-05T10:34:09.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 219"
   - etiket: "Menon Artış"
     deger: "yüzde 211"
-tablo: {"baslik":"Öne çıkan şirketlerin hisse artış oranları","sutunlar":["Şirket Adı","Hisse Artışı (Yüzde)"],"satirlar":[["Sterlite Technologies","352"],["HFCL","236"],["Raghav Productivity","219"],["Menon Bearings","211"],["Bliss GVS Pharma","190"]]}
+tablo: {"baslik":"Öne Çıkan Şirketlerin Hisse Artış Oranları","sutunlar":["Şirket Adı","Hisse Artışı (Yüzde)"],"satirlar":[["Sterlite Technologies","352"],["HFCL","236"],["Raghav Productivity","219"],["Menon Bearings","211"],["Bliss GVS Pharma","190"]]}
 why_matters: "Şirketlerin kâr marjlarını koruyarak hisse değerlerini artırması, operasyonel verimlilik ve maliyet yönetimi konusundaki başarılarının piyasa tarafından fiyatlandığını gösterir."
 key_points:
   - "11 şirket, 2027 mali yılında yüzde 150'nin üzerinde değer kazandı."

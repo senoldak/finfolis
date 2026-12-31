@@ -1,5 +1,5 @@
 ---
-title: "Amerikan ekonomisi kasım ayında 6.000 istihdam kaybetti"
+title: "Amerikan Ekonomisi Kasım Ayında 6.000 İstihdam Kaybetti"
 description: "ABD ekonomisi kasım ayında 6.000 iş kaybı yaşarken, işsizlik oranı yüzde 4 olarak açıklandı. Yatırımcılar yüksek enflasyon nedeniyle Federal Reserve'ün faiz artırmasını bekliyor."
 date: 2026-12-04T17:18:57.000Z
 category: "kripto"

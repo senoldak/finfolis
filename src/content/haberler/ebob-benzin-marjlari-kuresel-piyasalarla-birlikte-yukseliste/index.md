@@ -1,5 +1,5 @@
 ---
-title: "EBOB benzin marjları küresel piyasalarla birlikte yükselişte"
+title: "EBOB Benzin Marjları Küresel Piyasalarla Birlikte Yükselişte"
 description: "Amsterdam-Rotterdam-Antwerp bölgesindeki benzin arzı, bölgedeki talebin üzerinde seyretmeye devam ediyor. Avrupa'nın ana ihracat rotalarındaki düşüş, piyasa dinamiklerini etkiliyor."
 date: 2026-12-15T11:00:21.000Z
 category: "piyasalar"

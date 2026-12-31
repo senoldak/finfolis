@@ -1,5 +1,5 @@
 ---
-title: "Nvidia'dan Meta'ya yapay zeka yatırımı"
+title: "Nvidia'dan Meta'ya Yapay Zeka Yatırımı"
 description: "Nvidia, yapay zeka altyapı yatırımlarını desteklemek için Meta'ya 3 milyar dolar yatırım yapacağını açıkladı. Meta, yapay zeka altyapı yatırımları için toplam 95 milyar dolar toplamayı planlıyor."
 date: 2026-10-27T09:07:41.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka token harcamaları fiyat düşüşüne rağmen arttı"
+title: "Yapay Zeka Token Harcamaları Fiyat Düşüşüne Rağmen Arttı"
 description: "Yapay zeka modellerinde işlem birimi olan token fiyatları Mayıs 2026'dan bu yana yüzde 67 geriledi. Buna karşın, toplam token harcamaları yüzde 122 ile yüzde 160 arasında artış gösterdi."
 date: 2026-11-01T03:34:49.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 106"
   - etiket: "B200 kiralama artışı"
     deger: "yüzde 66"
-tablo: {"baslik":"GPU kiralama maliyetlerindeki değişim (Temmuz 2026'dan bu yana)","sutunlar":["Model","Artış Oranı"],"satirlar":[["B300","yüzde 106"],["B200","yüzde 66"]]}
+tablo: {"baslik":"GPU Kiralama Maliyetlerindeki Değişim (Temmuz 2026'dan Bu Yana)","sutunlar":["Model","Artış Oranı"],"satirlar":[["B300","yüzde 106"],["B200","yüzde 66"]]}
 why_matters: "Yapay zeka modellerinin işlem maliyetlerinin düşmesi, kullanım hacmini artırarak teknoloji ekosisteminde yeni bir ekonomik denge oluşturuyor."
 key_points:
   - "Token fiyatları Mayıs 2026'dan bu yana yüzde 67 düştü."

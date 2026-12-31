@@ -1,5 +1,5 @@
 ---
-title: "Kuzey Kore 2026 yılında 6,5 milyar avro değerinde kripto para çaldı"
+title: "Kuzey Kore 2026 Yılında 6,5 Milyar Avro Değerinde Kripto Para Çaldı"
 description: "Güney Kore istihbarat teşkilatı, Kuzey Kore'nin uluslararası yaptırımları aşmak amacıyla yaptığı siber saldırılarla bu yıl rekor seviyeye ulaştığını bildirdi. Söz konusu tutar 9,3 trilyon wona denk geliyor."
 date: 2026-12-30T08:27:22.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Gelecek yıl"
   olay: "Yapay zeka kullanımıyla siber saldırı risklerinin artması bekleniyor"
-tablo: {"baslik":"Yıllara göre kripto hırsızlığındaki pay","sutunlar":["Dönem","Pay (yüzde)"],"satirlar":[["2021","15"],["2026","86"]]}
+tablo: {"baslik":"Yıllara Göre Kripto Hırsızlığındaki Pay","sutunlar":["Dönem","Pay (yüzde)"],"satirlar":[["2021","15"],["2026","86"]]}
 why_matters: "Bu gelişmeler, uluslararası yaptırımların siber saldırılarla nasıl aşılmaya çalışıldığını ve kripto varlık piyasalarının güvenlik risklerini ortaya koyması açısından önem taşıyor."
 key_points:
   - "2026 yılında 6,5 milyar avro değerinde kripto para çalındı"

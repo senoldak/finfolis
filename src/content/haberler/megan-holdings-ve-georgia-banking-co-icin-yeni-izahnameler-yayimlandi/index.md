@@ -1,5 +1,5 @@
 ---
-title: "Megan Holdings ve Georgia Banking Co. için yeni izahnameler yayımlandı"
+title: "Megan Holdings ve Georgia Banking Co. İçin Yeni İzahnameler Yayımlandı"
 description: "Megan Holdings halka arz için izahname sunarken, Georgia Banking Co. hisse satışı için kayıt işlemlerini tamamladı. Her iki şirket de 29 Ekim 2026 tarihinde bildirimde bulundu."
 date: 2026-10-29T12:57:47.000Z
 category: "borsa"
@@ -23,7 +23,7 @@ rakamlar:
 sirada:
   tarih: "29 Ekim 2026"
   olay: "Her iki şirket de bildirimlerini yayımladı."
-tablo: {"baslik":"Şirketlerin işlem detayları","sutunlar":["Şirket","İşlem Türü","Hisse Adedi"],"satirlar":[["Megan Holdings","Halka Arz","15.000.000"],["Georgia Banking Co.","Hisse Satışı","7.074.016"]]}
+tablo: {"baslik":"Şirketlerin İşlem Detayları","sutunlar":["Şirket","İşlem Türü","Hisse Adedi"],"satirlar":[["Megan Holdings","Halka Arz","15.000.000"],["Georgia Banking Co.","Hisse Satışı","7.074.016"]]}
 why_matters: "Bu başvurular, şirketlerin sermaye piyasalarındaki listelenme ve hisse satış stratejilerini yansıtıyor. Yatırımcılar için şirketlerin mülkiyet yapısı ve hisse satış koşulları hakkında bilgiler içeriyor."
 key_points:
   - "Megan Holdings 15.000.000 hisse arzı ile 7.500.000 dolar gelir hedefliyor."

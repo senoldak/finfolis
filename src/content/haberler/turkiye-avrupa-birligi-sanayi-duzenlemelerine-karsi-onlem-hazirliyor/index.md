@@ -1,5 +1,5 @@
 ---
-title: "Türkiye, Avrupa Birliği'nin sanayi düzenlemelerine karşı önlem hazırlıyor"
+title: "Türkiye, Avrupa Birliği'nin Sanayi Düzenlemelerine Karşı Önlem Hazırlıyor"
 description: "Ticaret Bakanı Ömer Bolat, Avrupa Birliği'nin yerli üretimi teşvik eden yeni sanayi yasası karşısında Türk üreticileri korumak için çalışma başlattı. Türkiye'nin AB'ye otomotiv ihracatı 2026'nın ilk 11 ayında 28,4 milyar dolar seviyesinde gerçekleşti."
 date: 2026-12-30T05:55:57.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Litvanya, AB Konseyi dönem başkanlığını devralarak müzakereleri devralacak."
-tablo: {"baslik":"Türkiye'nin AB'ye otomotiv ihracatı (2026 ilk 11 ay)","sutunlar":["Gösterge","Değer"],"satirlar":[["Toplam İhracat","28,4 milyar dolar"],["Yıllık Artış","yüzde 4"],["Toplam Sektör Payı","yüzde 73,6"]]}
+tablo: {"baslik":"Türkiye'nin AB'ye Otomotiv İhracatı (2026 İlk 11 Ay)","sutunlar":["Gösterge","Değer"],"satirlar":[["Toplam İhracat","28,4 milyar dolar"],["Yıllık Artış","yüzde 4"],["Toplam Sektör Payı","yüzde 73,6"]]}
 why_matters: "AB'nin yeni sanayi düzenlemeleri, Türkiye'nin en büyük ihracat kalemlerinden biri olan otomotiv sektöründeki pazar payını ve yatırım kararlarını doğrudan etkileyebilir."
 key_points:
   - "Türkiye'nin AB'ye otomotiv ihracatı 2026'nın ilk 11 ayında 28,4 milyar dolar oldu."

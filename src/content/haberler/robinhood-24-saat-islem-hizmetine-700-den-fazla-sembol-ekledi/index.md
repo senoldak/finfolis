@@ -1,5 +1,5 @@
 ---
-title: "Robinhood 24 saat işlem hizmetine 700'den fazla sembol ekledi"
+title: "Robinhood 24 Saat İşlem Hizmetine 700'den Fazla Sembol Ekledi"
 description: "Robinhood, 24 saat işlem yapılabilen piyasasına 700'den fazla yeni sembol ekleyerek hizmet kapsamını genişletti. 9 Aralık 2026 tarihinde duyurulan gelişmeyle yatırımcılar, hafta içi neredeyse kesintisiz işlem yapma imkânına sahip oldu."
 date: 2026-12-09T19:37:58.000Z
 category: "borsa"

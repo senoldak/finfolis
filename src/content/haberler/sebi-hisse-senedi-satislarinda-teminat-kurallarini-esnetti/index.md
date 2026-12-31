@@ -1,5 +1,5 @@
 ---
-title: "Sebi hisse senedi satışlarında teminat kurallarını esnetti"
+title: "Sebi Hisse Senedi Satışlarında Teminat Kurallarını Esnetti"
 description: "Hindistan piyasa düzenleyicisi Sebi, erken ödeme mekanizmasıyla yapılan hisse satışlarında teminat kurallarını gevşetti. Yeni düzenleme, aracı kurumların sermaye yükünü azaltmayı ve aynı gün içinde yapılan nakit piyasa işlemlerini kolaylaştırmayı amaçlıyor."
 date: 2026-10-26T07:37:29.000Z
 category: "piyasalar"

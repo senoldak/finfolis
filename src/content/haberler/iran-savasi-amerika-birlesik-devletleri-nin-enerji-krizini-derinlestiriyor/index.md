@@ -1,5 +1,5 @@
 ---
-title: "İran savaşı Amerika Birleşik Devletleri'nin enerji krizini derinleştiriyor"
+title: "İran Savaşı Amerika Birleşik Devletleri'nin Enerji Krizini Derinleştiriyor"
 description: "İran'daki savaş, Amerika Birleşik Devletleri'nde enerji maliyetlerini artırarak kış mevsimi öncesinde aileler için krizi derinleştiriyor. Isıtma yağı faturalarının yüzde 50 oranında artabileceği belirtiliyor."
 date: 2026-10-30T14:00:20.000Z
 category: "ekonomi"

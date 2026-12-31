@@ -1,5 +1,5 @@
 ---
-title: "Çin'de iç piyasa araç satışları gerilerken ihracat ivmesini koruyor"
+title: "Çin'de İç Piyasa Araç Satışları Gerilerken İhracat İvmesini Koruyor"
 description: "Çin'de binek araç satışları eylül ayında gerilerken yıllık otomobil ihracatı artış kaydetti. İç piyasadaki düşüş art arda on ikinci aya ulaştı."
 date: 2026-10-12T07:15:00.000Z
 category: "ekonomi"

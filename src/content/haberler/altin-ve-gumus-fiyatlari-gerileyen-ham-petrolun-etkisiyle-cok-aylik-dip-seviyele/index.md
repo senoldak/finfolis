@@ -1,5 +1,5 @@
 ---
-title: "Altın ve gümüş fiyatları gerileyen ham petrolün etkisiyle çok aylık dip seviyelerden yükseldi"
+title: "Altın ve Gümüş Fiyatları Gerileyen Ham Petrolün Etkisiyle Çok Aylık Dip Seviyelerden Yükseldi"
 description: "Altın ve gümüş fiyatları, ham petrol fiyatlarındaki düşüş ve ABD dolarının zayıflamasıyla pazartesi günü toparlandı. Ham petrol fiyatlarındaki keskin düşüş enflasyon baskılarını hafifletti."
 date: 2026-11-02T16:38:06.000Z
 category: "piyasalar"

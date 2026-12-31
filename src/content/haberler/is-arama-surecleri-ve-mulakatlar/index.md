@@ -1,5 +1,5 @@
 ---
-title: "İş arama süreçleri ve mülakatlar"
+title: "İş Arama Süreçleri ve Mülakatlar"
 description: "Uzmanlar, mevcut işinden ayrılma niyetinde olmayan çalışanların mülakatlara katılmasının bazı riskler taşıdığını belirtiyor. Konuyla ilgili değerlendirmeler 7 Aralık 2026 tarihinde yayımlandı."
 date: 2026-12-06T21:00:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 44.000 doların altına geriledi"
+title: "Bitcoin 44.000 Doların Altına Geriledi"
 description: "Kripto para piyasalarındaki satış dalgası, 15 Aralık 2026'da Bitcoin fiyatı 44.000 dolar seviyesinin altına indi. Bu düşüş, küresel piyasalardaki faiz artışı endişeleri ve zayıflayan risk iştahıyla eş zamanlı gerçekleşti."
 date: 2026-12-15T09:29:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Ocak 2027"
   olay: "ABD ve Çin arasındaki ticaret ateşkesinin sona ermesi"
-grafik: {"baslik":"Kripto para birimlerinde günlük değer kaybı","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Bitcoin","metin":"5,8","deger":5.8},{"etiket":"Ether","metin":"4,9","deger":4.9}]}
+grafik: {"baslik":"Kripto Para Birimlerinde Günlük Değer Kaybı","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Bitcoin","metin":"5,8","deger":5.8},{"etiket":"Ether","metin":"4,9","deger":4.9}]}
 why_matters: "Kripto piyasasındaki bu hareket, küresel makroekonomik belirsizliklerin ve yatırımcıların riskten kaçınma eğiliminin dijital varlıklar üzerindeki doğrudan etkisini yansıtıyor."
 key_points:
   - "Bitcoin 15 Aralık 2026'da 44.000 doların altına geriledi."
@@ -30,15 +30,15 @@ coverAlt: "Bitcoin günlük düşüş %5,8"
 coverSitede: false
 ---
 
-### Piyasalarda satış dalgası
+### Piyasalarda Satış Dalgası
 
 Bitcoin, 15 Aralık 2026 tarihinde 44.000 dolar seviyesinin altına indi. Gün içinde yüzde 5,8'e varan bir değer kaybı yaşayan kripto para birimi, Londra piyasalarında yaklaşık 43.800 dolar seviyesinden işlem gördü. Piyasadaki satış dalgası Bitcoin ile sınırlı kalmadı; Ether yüzde 4,9 değer kaybederek 1.360 dolar civarına geriledi. Bu süreçte kripto para piyasalarında yaklaşık 719 milyon dolarlık kaldıraçlı pozisyon tasfiye edildi. CoinGlass verilerine göre, bu tasfiyelerin 647 milyon dolardan fazlası yükseliş yönlü bahislerden oluştu.
 
-### Makroekonomik baskı ve risk algısı
+### Makroekonomik Baskı ve Risk Algısı
 
 Piyasa analistleri, bu düşüşü kripto varlıklara özgü bir hareketten ziyade, küresel piyasalardaki genel risk iştahının azalmasına bağlıyor. AQC Tech türev işlemleri uzmanı Sean McNulty, kripto paraların riskli varlıkları takip ederek değer kaybettiğini ve bu hareketin arkasında kripto piyasasına özel bir gelişme bulunmadığını belirtti. FalconX piyasalar eş başkanı Joshua Lim ise makroekonomik görünümün kripto varlıkları aşağı çektiğini ifade etti. ABD Merkez Bankası'nın (Fed) son faiz artışı ve güçlenen ABD doları, yatırımcıların riskli varlıklardan uzaklaşmasına neden oldu.
 
-### Güven kaybı ve fon çıkışları
+### Güven Kaybı ve Fon Çıkışları
 
 Bitcoin, 2 Aralık tarihinden bu yana yüzde 20'den fazla değer kaybetti. Bu düşüşte, dijital varlıkların güvenliğine dair endişeler etkili oldu. Özellikle 29 Ekim tarihinde gerçekleşen ve 6,3 milyar dolarlık kayba yol açan Binance saldırısı, piyasadaki güven ortamını zedeledi. Ayrıca, ABD'deki spot Bitcoin borsa yatırım fonlarından (ETF) yaşanan çıkışlar da fiyat üzerindeki baskıyı artırdı. Fonlar, son 30 işlem gününün 24'ünde net çıkış kaydetti. Yatırımcılar, son üç işlem gününde bu fonlardan 527 milyon dolar çekti.
 

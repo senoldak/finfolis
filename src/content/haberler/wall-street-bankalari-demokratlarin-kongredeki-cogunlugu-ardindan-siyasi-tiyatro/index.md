@@ -1,5 +1,5 @@
 ---
-title: "Wall Street bankaları Demokratların kongredeki çoğunluğu ardından siyasi tiyatroya hazırlanıyor"
+title: "Wall Street Bankaları Demokratların Kongredeki Çoğunluğu Ardından Siyasi Tiyatroya Hazırlanıyor"
 description: "Demokratların Kongre'de çoğunluğu ele geçirmesi Wall Street'te endişeyle karşılanırken uzmanlar büyük bir yasa değişikliği beklemiyor."
 date: 2026-11-07T12:00:00.000Z
 category: "ekonomi"

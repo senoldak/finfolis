@@ -1,5 +1,5 @@
 ---
-title: "Avro bölgesi tahvil getirileri ABD tahvillerini izleyerek geriledi"
+title: "Avro Bölgesi Tahvil Getirileri ABD Tahvillerini İzleyerek Geriledi"
 description: "Avro bölgesi devlet tahvilleri 10 Aralık 2026'da düşüş gösterdi. ABD Merkez Bankasının faiz kararının ardından yatırımcılar Avrupa Merkez Bankasının hamlelerini yeniden değerlendiriyor."
 date: 2026-12-10T10:03:31.000Z
 category: "piyasalar"

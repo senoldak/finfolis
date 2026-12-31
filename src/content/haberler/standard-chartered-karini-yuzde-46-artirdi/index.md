@@ -1,5 +1,5 @@
 ---
-title: "Standard Chartered kârını yüzde 46 artırdı"
+title: "Standard Chartered Kârını Yüzde 46 Artırdı"
 description: "Standard Chartered, üçüncü çeyrekte net kârını 1,5 milyar dolara çıkardı. Banka yönetimi, küresel ekonomideki parçalanmanın banka faaliyetleri için yeni iş alanları yarattığını belirtiyor."
 date: 2026-11-12T18:14:35.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "28 Ekim 2026"
   olay: "Üçüncü çeyrek finansal sonuçları açıklandı."
-tablo: {"baslik":"Üçüncü çeyrek finansal performans","sutunlar":["Kalem","Değer (Milyar Dolar)"],"satirlar":[["Net Kâr","1,5"],["Faaliyet Geliri","5,8"],["Varlık Çözümleri Geliri","1,1"],["Küresel Piyasalar Geliri","1"]]}
-grafik: {"baslik":"Üçüncü çeyrek gelir artış oranları","simge":"banka","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Wealth Solutions","metin":"26","deger":26},{"etiket":"Global Markets","metin":"20","deger":20},{"etiket":"Faaliyet geliri","metin":"13","deger":13}]}
+tablo: {"baslik":"Üçüncü Çeyrek Finansal Performans","sutunlar":["Kalem","Değer (Milyar Dolar)"],"satirlar":[["Net Kâr","1,5"],["Faaliyet Geliri","5,8"],["Varlık Çözümleri Geliri","1,1"],["Küresel Piyasalar Geliri","1"]]}
+grafik: {"baslik":"Üçüncü Çeyrek Gelir Artış Oranları","simge":"banka","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Wealth Solutions","metin":"26","deger":26},{"etiket":"Global Markets","metin":"20","deger":20},{"etiket":"Faaliyet geliri","metin":"13","deger":13}]}
 why_matters: "Küresel ticaretin yeniden şekillendiği bir dönemde, bankanın sınır ötesi işlemlerdeki rolü ve jeopolitik parçalanmayı bir iş fırsatı olarak değerlendirme stratejisi, finans sektörünün değişen dinamiklerini yansıtıyor."
 key_points:
   - "Net kâr yüzde 46 artışla 1,5 milyar dolara yükseldi."

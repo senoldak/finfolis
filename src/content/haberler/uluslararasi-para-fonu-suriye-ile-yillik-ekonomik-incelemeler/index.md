@@ -1,5 +1,5 @@
 ---
-title: "Uluslararası Para Fonu Suriye ile yıllık ekonomik incelemeler için veri bekliyor"
+title: "Uluslararası Para Fonu Suriye ile Yıllık Ekonomik İncelemeler İçin Veri Bekliyor"
 description: "Uluslararası Para Fonu, Suriye ile 2009'dan bu yana yapılmayan yıllık ekonomik incelemelerin yeniden başlaması için gerekli verilerin sağlanmasını bekliyor. Fon yetkilileri, sürecin ilerlemesi için ekonomik verilerin zamanında ve kaliteli bir şekilde sağlanmasını istiyor."
 date: 2026-12-10T16:15:14.000Z
 category: "ekonomi"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "Mart 2027"
   olay: "Suriye Maliye Bakanı'nın beklentisine göre 4. madde istişaresi"
-grafik: {"baslik":"Suriye'nin borç durumu","simge":"lira","birimEtiket":"milyar dolar","birim":1,"satirlar":[{"etiket":"İç ve dış kamu borcu (İran/Rusya hariç)","metin":"4,9","deger":4.9},{"etiket":"Tahmini dış borç (İran/Rusya dahil)","metin":"20-23","deger":20}]}
+grafik: {"baslik":"Suriye'nin Borç Durumu","simge":"lira","birimEtiket":"milyar dolar","birim":1,"satirlar":[{"etiket":"İç ve dış kamu borcu (İran/Rusya hariç)","metin":"4,9","deger":4.9},{"etiket":"Tahmini dış borç (İran/Rusya dahil)","metin":"20-23","deger":20}]}
 why_matters: "Suriye'nin küresel finans sistemine yeniden entegrasyonu ve ekonomik toparlanma süreci, ülkenin devasa yeniden yapılanma maliyetleri ve borç yükü nedeniyle yakından izleniyor."
 key_points:
   - "IMF, Suriye ile 2009 yılından bu yana 4. madde istişaresi yapmadı."

@@ -1,5 +1,5 @@
 ---
-title: "Buğday fiyatları son 10 ayın en düşük seviyesine geriledi"
+title: "Buğday Fiyatları Son 10 Ayın En Düşük Seviyesine Geriledi"
 description: "Küresel arzın bolluğu ve güçlü dolar etkisiyle buğday fiyatları düşüş eğilimini sürdürüyor. Buğdayın kile fiyatı 28 Aralık 2026 itibarıyla 5,40 dolar seviyesine inerek 17 Şubat 2026'dan bu yana en düşük düzeyi gördü."
 date: 2026-12-28T11:00:35.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027'nin ilk çeyreği"
   olay: "Rusya'nın gümrüksüz ihracat kotasının sona ermesi"
-tablo: {"baslik":"Ülkelere göre buğday üretim tahminleri","sutunlar":["Ülke","Dönem","Miktar (milyon ton)"],"satirlar":[["Kanada","2026","37,3"],["Rusya","2026","88"],["Rusya","2027","80-87"]]}
+tablo: {"baslik":"Ülkelere Göre Buğday Üretim Tahminleri","sutunlar":["Ülke","Dönem","Miktar (milyon ton)"],"satirlar":[["Kanada","2026","37,3"],["Rusya","2026","88"],["Rusya","2027","80-87"]]}
 why_matters: "Küresel buğday fiyatlarındaki bu düşüş, hem üretici ülkelerin ihracat gelirlerini hem de ithalatçı ülkelerin gıda maliyetlerini doğrudan etkileyen önemli bir piyasa göstergesidir."
 key_points:
   - "Buğdayın kile fiyatı 5,40 dolar seviyesine geriledi."
@@ -32,10 +32,10 @@ coverSitede: false
 
 Buğday fiyatları, küresel piyasalardaki arz fazlası ve ABD dolarının değer kazanmasıyla birlikte 28 Aralık 2026'da 5,40 dolar seviyesine geriledi. Bu seviye, 17 Şubat 2026'dan bu yana görülen en düşük fiyat oldu. Fiyatlardaki bu hareketlilik, küresel çapta arzın bolluğu ve ABD dolarının güçlü seyri nedeniyle ABD menşeli buğday ihracatının zorlanmasıyla ilişkilendiriliyor.
 
-### Üretim tahminleri baskıyı artırıyor
+### Üretim Tahminleri Baskıyı Artırıyor
 Rakip ihracatçı ülkelerdeki yüksek üretim beklentileri, fiyatlar üzerindeki baskıyı artırdı. Kanada, 2026 yılı buğday üretim tahminini 1,2 milyon ton artırarak 37,3 milyon tona çıkardı. Benzer şekilde Arjantin'de de üretim beklentileri yukarı yönlü revize edildi. Buenos Aires Tahıl Borsası, mevcut hasat dönemi için üretim tahminini 25 milyon tona yükseltti. Bu artış beklentileri, küresel arzın genişleyeceği yönündeki görüşleri destekleyerek fiyatlar üzerindeki aşağı yönlü baskıyı güçlendirdi.
 
-### Rusya'da kota uzatması ve rekolte beklentisi
+### Rusya'da Kota Uzatması ve Rekolte Beklentisi
 Rusya tarafında ise farklı bir stratejik süreç işliyor. Moskova yönetimi, Karadeniz'deki drone ve füze saldırılarının yarattığı aksaklıklar nedeniyle yerli üreticileri korumak amacıyla buğday, mısır ve arpa için uyguladığı gümrüksüz ihracat kotasını 2027 yılının ilk çeyreğine kadar uzatma kararı aldı. Öte yandan, IKAR verilerine göre Rusya'nın 2027 yılı buğday rekoltesinin, 2026 yılındaki 88 milyon tonluk tahminden 80 milyon ila 87 milyon metrik tona gerilemesi öngörülüyor.
 
 ### Doların Etkisi

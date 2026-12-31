@@ -1,5 +1,5 @@
 ---
-title: "Konut kredisi talebi faizlerin yükselmesiyle geriledi"
+title: "Konut Kredisi Talebi Faizlerin Yükselmesiyle Geriledi"
 description: "Konut kredisi faizlerinin 3 haftanın en yüksek seviyesine çıkmasıyla kredi talebi düştü. 30 yıllık sabit oranlı kredilerde ortalama sözleşme faiz oranı yüzde 7,35 seviyesine çıktı."
 date: 2026-11-18T12:34:10.000Z
 category: "piyasalar"

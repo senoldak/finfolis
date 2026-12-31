@@ -1,5 +1,5 @@
 ---
-title: "Demokratların Kongre üstünlüğü küresel piyasalarda dalgalanmaya yol açtı"
+title: "Demokratların Kongre Üstünlüğü Küresel Piyasalarda Dalgalanmaya Yol Açtı"
 description: "ABD Kongresi'nde Demokratların çoğunluğu ele geçirmesi, küresel piyasalarda teknoloji hisseleri başta olmak üzere düşüşe neden oldu. Beş yıllık tahvil getirileri yüzde 4,68 seviyesine geriledi."
 date: 2026-11-04T06:34:15.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin yatırımcıları ayı piyasasında 284 milyar dolar gerçekleşen zarar yaşadı"
+title: "Bitcoin Yatırımcıları Ayı Piyasasında 284 Milyar Dolar Gerçekleşen Zarar Yaşadı"
 description: "Kümülatif zararlar önceki döngünün toplamının neredeyse dört katına ulaştı. Yapay zekâ ve kuantum hesaplama korkuları piyasada yeni bir satış dalgası başlattı."
 date: 2026-12-05T19:37:44.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "5 Aralık 2026"
   olay: "Bitcoin'in en erken madencilik ödülleri hareket etmeye başlıyor"
-tablo: {"baslik":"Ayı piyasası gerçekleşen zarar karşılaştırması","sutunlar":["Dönem","Gerçekleşen Zarar"],"satirlar":[["Mevcut ayı piyasası","284 milyar dolar"],["Önceki döngü","73 milyar dolar"]]}
+tablo: {"baslik":"Ayı Piyasası Gerçekleşen Zarar Karşılaştırması","sutunlar":["Dönem","Gerçekleşen Zarar"],"satirlar":[["Mevcut ayı piyasası","284 milyar dolar"],["Önceki döngü","73 milyar dolar"]]}
 why_matters: "Mevcut ayı piyasasında yaşanan büyük ölçekli zararlar ve kuantum güvenliği endişeleri, yatırımcıların pozisyonlarını kapatmasına yol açarak piyasa dinamiklerini derinden etkiliyor."
 cover: kapak.png
 coverAlt: "Küresel · Bitcoin yatırımcıları ayı piyasasında 284 milyar dolar gerçekleşen zarar yaşadı"

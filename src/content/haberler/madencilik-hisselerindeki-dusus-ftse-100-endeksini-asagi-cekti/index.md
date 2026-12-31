@@ -1,5 +1,5 @@
 ---
-title: "Madencilik hisselerindeki düşüş FTSE 100 endeksini aşağı çekti"
+title: "Madencilik Hisselerindeki Düşüş FTSE 100 Endeksini Aşağı Çekti"
 description: "Londra borsasında FTSE 100 endeksi madencilik hisselerindeki zayıflıkla günü 33,21 puan düşüşle tamamladı. Sterlin ise İngiltere Merkez Bankası'nın faiz kararı öncesinde 1,29 doların altına geriledi."
 date: 2026-12-14T17:39:03.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "İngiltere Merkez Bankası faiz kararı açıklanacak."
-tablo: {"baslik":"Londra borsası endeks kapanışları","sutunlar":["Endeks","Değişim (puan)","Kapanış"],"satirlar":[["FTSE 100","-33,21","10.757,71"],["FTSE 250","-35,29","24.215,32"],["AIM all-share","-5,10","716,50"]]}
-grafik: {"baslik":"Madencilik hisselerindeki günlük değer kaybı","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Fresnillo","metin":"4,7","deger":4.7},{"etiket":"Endeavour Mining","metin":"4,3","deger":4.3},{"etiket":"Anglo American","metin":"4,0","deger":4},{"etiket":"Glencore","metin":"3,6","deger":3.6}]}
+tablo: {"baslik":"Londra Borsası Endeks Kapanışları","sutunlar":["Endeks","Değişim (puan)","Kapanış"],"satirlar":[["FTSE 100","-33,21","10.757,71"],["FTSE 250","-35,29","24.215,32"],["AIM all-share","-5,10","716,50"]]}
+grafik: {"baslik":"Madencilik Hisselerindeki Günlük Değer Kaybı","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Fresnillo","metin":"4,7","deger":4.7},{"etiket":"Endeavour Mining","metin":"4,3","deger":4.3},{"etiket":"Anglo American","metin":"4,0","deger":4},{"etiket":"Glencore","metin":"3,6","deger":3.6}]}
 why_matters: "İngiltere Merkez Bankası'nın faiz kararı öncesindeki piyasa hareketleri ve hanehalkı güvenindeki düşüş, ülkenin ekonomik görünümüne dair yatırımcı beklentilerini yansıtıyor."
 key_points:
   - "FTSE 100 endeksi 33,21 puan düşüşle 10.757,71 seviyesine geriledi."

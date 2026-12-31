@@ -1,5 +1,5 @@
 ---
-title: "Delaware'daki mahkemeden Qualcomm ve Arm kararı"
+title: "Delaware'daki Mahkemeden Qualcomm ve Arm Kararı"
 description: "Delaware'da görülen davada jüri, Arm'ın lisans sözleşmesini ihlal ettiğine hükmederek 2 dolar tazminata karar verdi. Kararın ardından her iki şirket de açıklama yaptı."
 date: 2026-10-13T17:42:41.000Z
 category: "ekonomi"

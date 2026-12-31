@@ -1,5 +1,5 @@
 ---
-title: "Kenmare Resources nakit ihtiyacı nedeniyle Abu Dabi merkezli teklife yöneliyor"
+title: "Kenmare Resources Nakit İhtiyacı Nedeniyle Abu Dabi Merkezli Teklife Yöneliyor"
 description: "Nakit sıkıntısı yaşayan Kenmare Resources, bankalarını tatmin etmek için sermaye artırımına gitmeye hazırlanıyor. Şirket, daha önce reddedilen bir teklifin yüzde 28 altında bir fiyata bakmaya başladı."
 date: 2026-11-24T06:00:00.000Z
 category: "ekonomi"

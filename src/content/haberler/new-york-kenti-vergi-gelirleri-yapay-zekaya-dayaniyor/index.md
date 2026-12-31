@@ -1,5 +1,5 @@
 ---
-title: "New York kenti vergi gelirleri yapay zekâya dayanıyor"
+title: "New York Kenti Vergi Gelirleri Yapay Zekâya Dayanıyor"
 description: "Kent yönetimi yapay zekâya mesafeli yaklaşsa da Anthropic halka arzı tek günde 60 milyon dolar getirdi. Belediye Meclisi Maliye Bölümü 7,5 milyar dolarlık ek vergi geliri öngörüyor."
 date: 2026-12-14T07:00:00.000Z
 category: "ekonomi"

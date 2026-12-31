@@ -1,5 +1,5 @@
 ---
-title: "Kanada'da perakende satışlar ekim ayında yüzde 1,0 azaldı"
+title: "Kanada'da Perakende Satışlar Ekim Ayında Yüzde 1,0 Azaldı"
 description: "Kanada'da perakende satışlar ekim ayında yüzde 1,0 düştü. Beklenti ise satışların yüzde 1,5 gerilemesi yönündeydi."
 date: 2026-12-18T13:30:11.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde -0,2"
   - etiket: "Yıllık perakende satış artışı"
     deger: "4,27 milyar dolar"
-tablo: {"baslik":"Ekim ayı perakende satış değişimleri","sutunlar":["Kategori","Değişim (yüzde)"],"satirlar":[["Motorlu taşıt ve parça","-2,5"],["Spor malzemeleri","-1,3"],["Giyim ve aksesuar","-1,1"],["Mobilya, elektronik ve beyaz eşya","-0,8"],["Genel mağazacılık","-0,8"],["Gıda ve içecek","-0,6"],["Yapı malzemeleri","-0,5"],["Benzin istasyonları","+1,1"]]}
+tablo: {"baslik":"Ekim Ayı Perakende Satış Değişimleri","sutunlar":["Kategori","Değişim (yüzde)"],"satirlar":[["Motorlu taşıt ve parça","-2,5"],["Spor malzemeleri","-1,3"],["Giyim ve aksesuar","-1,1"],["Mobilya, elektronik ve beyaz eşya","-0,8"],["Genel mağazacılık","-0,8"],["Gıda ve içecek","-0,6"],["Yapı malzemeleri","-0,5"],["Benzin istasyonları","+1,1"]]}
 why_matters: "Perakende satış verileri, tüketici harcamalarındaki eğilimi göstererek ülke ekonomisinin genel sağlığı ve enflasyon baskısı hakkında önemli ipuçları sunar."
 key_points:
   - "Kanada'da perakende satışlar ekim ayında yüzde 1,0 azaldı"

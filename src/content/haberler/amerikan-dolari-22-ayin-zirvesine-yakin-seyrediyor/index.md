@@ -1,5 +1,5 @@
 ---
-title: "Amerikan doları 22 ayın zirvesine yakın seyrediyor"
+title: "Amerikan Doları 22 Ayın Zirvesine Yakın Seyrediyor"
 description: "Amerikan doları, yapay zekâ hisselerindeki dalgalanmaların etkisiyle 22 ayın en yüksek seviyelerine yakın bir seyir izliyor. Yeni Zelanda doları ise genel seçim sonuçlarının ardından değer kazandı."
 date: 2026-11-27T01:03:13.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Federal Rezerv'in faiz kararı bekleniyor"
-tablo: {"baslik":"Para birimlerinin günlük değişimleri","sutunlar":["Para Birimi","Değişim Oranı"],"satirlar":[["Yeni Zelanda Doları","yüzde 0,3"],["Avustralya Doları","yüzde 0,4"]]}
-grafik: {"baslik":"Dolar endeksi değişim oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Kasım Ayı","metin":"1,7","deger":1.7},{"etiket":"2026 Yılı","metin":"5,7","deger":5.7}]}
+tablo: {"baslik":"Para Birimlerinin Günlük Değişimleri","sutunlar":["Para Birimi","Değişim Oranı"],"satirlar":[["Yeni Zelanda Doları","yüzde 0,3"],["Avustralya Doları","yüzde 0,4"]]}
+grafik: {"baslik":"Dolar Endeksi Değişim Oranları","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Kasım Ayı","metin":"1,7","deger":1.7},{"etiket":"2026 Yılı","metin":"5,7","deger":5.7}]}
 why_matters: "Amerikan dolarının seyri, Fed'in faiz politikası beklentileri ve küresel piyasalardaki risk iştahı üzerinde belirleyici bir etkiye sahiptir."
 key_points:
   - "Dolar endeksi 103,74 seviyesinde seyrediyor."

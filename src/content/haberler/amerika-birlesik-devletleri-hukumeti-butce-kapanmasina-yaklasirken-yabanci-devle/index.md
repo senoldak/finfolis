@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri hükûmeti bütçe kapanmasına yaklaşırken yabancı devletler Hazine varlıklarını azalttı"
+title: "Amerika Birleşik Devletleri Hükûmeti Bütçe Kapanmasına Yaklaşırken Yabancı Devletler Hazine Varlıklarını Azalttı"
 description: "Amerika Birleşik Devletleri federal hükûmetinin bütçe fonlarının sona ermesine günler kala, yabancı resmî kurumlar ellerindeki Hazine varlıklarını son bir yılda 200 milyar dolar azalttı. Son veriler, en büyük 3 alıcının borç senetlerini azalttığını gösterdi."
 date: 2026-12-08T14:26:39.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "11 Aralık 2026"
   olay: "Federal hükûmet fonlarının sona ermesi"
-tablo: {"baslik":"En büyük üç alıcının Hazine varlıkları","sutunlar":["Ülke","Ağustos","Eylül"],"satirlar":[["Japonya","1,068 trilyon dolar","1,063 trilyon dolar"],["Birleşik Krallık","994 milyar dolar","986 milyar dolar"],["Çin","591 milyar dolar","564 milyar dolar"]]}
+tablo: {"baslik":"En Büyük Üç Alıcının Hazine Varlıkları","sutunlar":["Ülke","Ağustos","Eylül"],"satirlar":[["Japonya","1,068 trilyon dolar","1,063 trilyon dolar"],["Birleşik Krallık","994 milyar dolar","986 milyar dolar"],["Çin","591 milyar dolar","564 milyar dolar"]]}
 why_matters: "Federal hükûmetin kapanma riski ve yabancı devletlerin borç varlıklarını azaltması, ülkenin borçlanma maliyetlerini ve güven ortamını etkileyen gelişmeler arasında yer alıyor."
 key_points:
   - "Federal hükûmetin finansmanı 11 Aralık tarihinde sona eriyor."

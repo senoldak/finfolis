@@ -1,5 +1,5 @@
 ---
-title: "Dolar euro karşısında sekizinci haftalık kazancına ilerliyor"
+title: "Dolar Euro Karşısında Sekizinci Haftalık Kazancına İlerliyor"
 description: "ABD doları, faiz beklentileri ve risk iştahındaki zayıflamayla euro karşısında sekizinci haftalık artışına hazırlanıyor. Euro ise Mart 2025'ten bu yana en düşük seviyesinde bulunuyor."
 date: 2026-12-11T13:12:53.000Z
 category: "ekonomi"

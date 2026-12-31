@@ -1,5 +1,5 @@
 ---
-title: "Bakır fiyatları ABD'nin çip kısıtlamaları belirsizliğiyle geriledi"
+title: "Bakır Fiyatları ABD'nin Çip Kısıtlamaları Belirsizliğiyle Geriledi"
 description: "ABD'nin çip ihracat kısıtlamalarına yönelik belirsizlikler finansal piyasalarda risk iştahını baskılarken bakır fiyatları 23 Aralık'ta yüzde 0,4 değer kaybetti. Metal, Londra Metal Borsası'nda ton başına 11.899,50 dolardan kapandı."
 date: 2026-12-23T20:13:17.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 2,2"
   - etiket: "Nikel değişim"
     deger: "yüzde 0,8"
-tablo: {"baslik":"Metallerdeki günlük değişim","sutunlar":["Metal","Değişim (yüzde)"],"satirlar":[["Bakır","-0,4"],["Alüminyum","-2,2"],["Nikel","-0,8"]]}
+tablo: {"baslik":"Metallerdeki Günlük Değişim","sutunlar":["Metal","Değişim (yüzde)"],"satirlar":[["Bakır","-0,4"],["Alüminyum","-2,2"],["Nikel","-0,8"]]}
 why_matters: "Fed'in faiz politikası ve küresel arz kısıtlamaları, endüstriyel metallerin fiyatlarını ve dolayısıyla sanayi üretim maliyetlerini doğrudan etkileme potansiyeline sahip."
 key_points:
   - "Bakır fiyatları çarşamba günü yüzde 0,4 geriledi."

@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasa gelişmeleri ve Türkiye'de yabancı yatırımcı hareketleri · 26 Kasım, öğle"
+title: "Küresel Piyasa Gelişmeleri ve Türkiye'de Yabancı Yatırımcı Hareketleri · 26 Kasım, Öğle"
 description: "ABD'de gümrük vergilerinin enflasyon üzerindeki olası etkileri ve İngiltere'deki araç kredisi tazminat programında tespit edilen hesaplama hataları öne çıkıyor. Türkiye'de ise yabancı yatırımcıların menkul kıymet portföy verileri açıklandı."
 date: 2026-11-26T13:17:13.000Z
 category: "ekonomi"

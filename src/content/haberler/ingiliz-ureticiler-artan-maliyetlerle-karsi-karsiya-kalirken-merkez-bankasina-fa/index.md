@@ -1,5 +1,5 @@
 ---
-title: "İngiliz üreticiler artan maliyetlerle karşı karşıya kalırken merkez bankasına faiz artırımı baskısı sürüyor"
+title: "İngiliz Üreticiler Artan Maliyetlerle Karşı Karşıya Kalırken Merkez Bankasına Faiz Artırımı Baskısı Sürüyor"
 description: "İngiltere'de üreticilerin girdi maliyetleri ekim ayında artışını sürdürürken, enflasyonun kış aylarında yüzde 5 seviyesine ulaşabileceği uyarıları yapılıyor. Bu durum İngiltere Merkez Bankası üzerinde faiz oranlarını artırma baskısını artırıyor."
 date: 2026-11-02T14:26:16.000Z
 category: "piyasalar"

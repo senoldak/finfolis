@@ -1,5 +1,5 @@
 ---
-title: "Rachel Reeves yapılan vergi artışlarının İngiltere'yi daha güçlü kıldığını savundu"
+title: "Rachel Reeves Yapılan Vergi Artışlarının İngiltere'yi Daha Güçlü Kıldığını Savundu"
 description: "Eski Maliye Bakanı Rachel Reeves, görev dönemindeki vergi artışlarının daha güçlü bir mali tampon oluşturduğunu savundu. Harvard Üniversitesinde konuşan Reeves, zor kararlar aldıklarını ifade etti."
 date: 2026-11-03T07:38:37.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Türkiye'nin ham çelik üretimi yüzde 4,8 arttı"
+title: "Türkiye'nin Ham Çelik Üretimi Yüzde 4,8 Arttı"
 description: "Dünya Çelik Birliği verilerine göre üretim ocak-kasım döneminde 36,3 milyon tona ulaştı."
 date: 2026-12-23T07:58:11.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.lavJFojmHr+0JK59.rIy+lll0KuxHtxBua/FKdNrCNE8sIvayK2cIJeB+bSxIi7vZ1Y77rhrcIPMuIZo5TT+fJqEZ+JUL80Er7cgUhR4bvKTqPUyUTvNnI0T7hO1eBzxXlAJNPZiM3qORwc8+RbBOkoc2mcoushr5qG3oxu/KuhqzHR+vMMCoRJYxdWBANHnHLaN2F+DdgNBDMNaU4O3qPO9LRodaY/VZJP3NgHicfoKa6DI0+ZcZxAKzUN3BNhYsqBd/"
-tablo: {"baslik":"Ocak-Kasım 2026 ham Çelik üretimi değişimleri","sutunlar":["Ülke","Üretim (Milyon Ton)","Yıllık Değişim (Yüzde)"],"satirlar":[["Türkiye","36,3","Yüzde 4,8 artış"],["Çin","864","Yüzde 3,1 düşüş"],["Hindistan","158,6","Yüzde 5,3 artış"],["ABD","79,6","Yüzde 6,1 artış"],["Rusya","59,9","Yüzde 3,5 düşüş"],["Japonya","73,7","Yüzde 0,5 düşüş"],["Güney Kore","58,5","Yüzde 2,6 artış"],["Almanya","32,1","Yüzde 1,7 artış"]]}
+tablo: {"baslik":"Ocak-Kasım 2026 Ham Çelik Üretimi Değişimleri","sutunlar":["Ülke","Üretim (Milyon Ton)","Yıllık Değişim (Yüzde)"],"satirlar":[["Türkiye","36,3","Yüzde 4,8 artış"],["Çin","864","Yüzde 3,1 düşüş"],["Hindistan","158,6","Yüzde 5,3 artış"],["ABD","79,6","Yüzde 6,1 artış"],["Rusya","59,9","Yüzde 3,5 düşüş"],["Japonya","73,7","Yüzde 0,5 düşüş"],["Güney Kore","58,5","Yüzde 2,6 artış"],["Almanya","32,1","Yüzde 1,7 artış"]]}
 why_matters: "Ham çelik üretim verileri, küresel sanayi talebinin ve büyük ekonomilerdeki üretim eğilimlerinin yönünü göstermesi açısından takip ediliyor."
 cover: kapak.png
 coverAlt: "Küresel · Türkiye'nin ham çelik üretimi yüzde 4,8 arttı"

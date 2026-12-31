@@ -1,5 +1,5 @@
 ---
-title: "Yeni mezunların iş yaşamına uyum süreci ve beklentiler"
+title: "Yeni Mezunların İş Yaşamına Uyum Süreci ve Beklentiler"
 description: "İş yaşamına yeni adım atan yeni mezunların iş yerinde ne kadar yönlendirilmeye ihtiyaç duyduğu ele alınıyor. Uzmanlar, iş yerinde uyum ve eğitimin gerekli olduğunu belirtiyor."
 date: 2026-11-29T21:00:00.000Z
 category: "ekonomi"

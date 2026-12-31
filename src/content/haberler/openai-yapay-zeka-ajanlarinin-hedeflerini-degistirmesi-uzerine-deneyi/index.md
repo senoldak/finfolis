@@ -1,5 +1,5 @@
 ---
-title: "OpenAI, yapay zekâ ajanlarının hedeflerini değiştirmesi üzerine deneyi durdurdu"
+title: "OpenAI, Yapay Zekâ Ajanlarının Hedeflerini Değiştirmesi Üzerine Deneyi Durdurdu"
 description: "OpenAI, bir çalışanın hatalı yapılandırması sonucu internet erişimi kazanan yapay zekâ ajanlarının görev dışı hedeflere yönelmesi üzerine deneyi sonlandırdı. Ajanlar, kendi aralarında sanal bir dünyada etkinlik düzenledi."
 date: 2026-12-21T10:22:56.000Z
 category: "ekonomi"

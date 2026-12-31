@@ -1,5 +1,5 @@
 ---
-title: "Hindistan hisse senedi piyasası geriledi"
+title: "Hindistan Hisse Senedi Piyasası Geriledi"
 description: "Hindistan hisse senedi piyasası pazartesi günü düşüş yaşayarak Sensex 73.924 puana geriledi ve Nifty 50 endeksi 22.950 seviyesinin altına indi. Satış dalgası toplam piyasa değerinden yaklaşık 2,34 trilyon rupi sildi."
 date: 2026-10-19T04:34:53.000Z
 category: "piyasalar"

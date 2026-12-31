@@ -1,5 +1,5 @@
 ---
-title: "BAE Merkez Bankası 2027 büyüme tahminini yüzde 9,4 seviyesine indirdi"
+title: "BAE Merkez Bankası 2027 Büyüme Tahminini Yüzde 9,4 Seviyesine İndirdi"
 description: "BAE Merkez Bankası, 2027 yılı için büyüme beklentisini yüzde 9,4 seviyesine çekti. Petrol dışı sektörler için ise büyüme tahmini yüzde 6,2'ye yükseltildi."
 date: 2026-12-28T16:14:49.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.kiVoub28nvmdzZBS.A21yzltwaj+FL4azo4PAnxKdc0mitjtVI1CfibWyUqskHgvmJBPgwDu8FTUt7yuCozKFzSdz52WO99dYl2q6sFgpkV2Z+6Q8oieuGWhyPPNP3sWlnRNqIMcMvODCfBllgWlHldj5A8lLnacO/ZgiIDoXOZYG97C3sLxePJtfw193mC6EPm14QY31RyYm5CS4TpB2XyHTzevC8PUqjHTrHpaHKjS2x5k0S3m4gPsQ/tON/E5AxApia284UcdfLi2m"
-tablo: {"baslik":"2027 büyüme tahminleri karşılaştırması","sutunlar":["Gösterge","Ekim Tahmini","Aralık Tahmini"],"satirlar":[["Genel Büyüme","yüzde 10,4","yüzde 9,4"],["Petrol Dışı Büyüme","yüzde 4,9","yüzde 6,2"],["Hidrokarbon Büyüme","yüzde 26,8","yüzde 19,0"]]}
+tablo: {"baslik":"2027 Büyüme Tahminleri Karşılaştırması","sutunlar":["Gösterge","Ekim Tahmini","Aralık Tahmini"],"satirlar":[["Genel Büyüme","yüzde 10,4","yüzde 9,4"],["Petrol Dışı Büyüme","yüzde 4,9","yüzde 6,2"],["Hidrokarbon Büyüme","yüzde 26,8","yüzde 19,0"]]}
 why_matters: "Bu revizyonlar, ülkenin ekonomik büyüme stratejisinin petrol dışı sektörlere kaydığını ve küresel piyasalardaki değişimlerin büyüme hedeflerini doğrudan etkilediğini göstermektedir."
 cover: kapak.png
 coverAlt: "Küresel · BAE Merkez Bankası 2027 büyüme tahminini yüzde 9,4 seviyesine indirdi"

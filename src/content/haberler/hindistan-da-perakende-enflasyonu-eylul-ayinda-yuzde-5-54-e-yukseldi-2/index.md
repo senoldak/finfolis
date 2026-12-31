@@ -1,5 +1,5 @@
 ---
-title: "Hindistan'da perakende enflasyonu eylül ayında yüzde 5,54'e yükseldi"
+title: "Hindistan'da Perakende Enflasyonu Eylül Ayında Yüzde 5,54'e Yükseldi"
 description: "Hindistan'da tüketici fiyat enflasyonu eylül ayında yüzde 5,54'e çıktı. Bu oran ağustos ayında yüzde 4,82 seviyesindeydi."
 date: 2026-10-12T10:49:24.000Z
 category: "piyasalar"

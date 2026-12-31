@@ -1,5 +1,5 @@
 ---
-title: "Riskli tahvil getirileri yüzde 18 seviyesini aştı"
+title: "Riskli Tahvil Getirileri Yüzde 18 Seviyesini Aştı"
 description: "Piyasanın CCC ve altı dereceli borçlanma araçlarında stres artarken, bu kesimin getirisi yüzde 18'i aştı. Uzmanlar, bu durumun piyasanın genelinden ziyade belirli sektörlerde yoğunlaştığını belirtiyor."
 date: 2026-12-04T18:25:37.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "24 Kasım 2026"
   olay: "Opsiyon ayarlı farkların 1.400 baz puanı aşması"
-grafik: {"baslik":"Tahvil piyasasında getiri karşılaştırması","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Genel yüksek getirili tahvil","metin":"8","deger":8},{"etiket":"CCC dereceli tahvil","metin":"18","deger":18},{"etiket":"BB dereceli tahvil","metin":"7","deger":7}]}
+grafik: {"baslik":"Tahvil Piyasasında Getiri Karşılaştırması","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Genel yüksek getirili tahvil","metin":"8","deger":8},{"etiket":"CCC dereceli tahvil","metin":"18","deger":18},{"etiket":"BB dereceli tahvil","metin":"7","deger":7}]}
 why_matters: "Bu durum, düşük kaliteli borçluların ekonomik döngünün sonuna yaklaştığına dair piyasa beklentilerini yansıtırken, yatırımcıların riskli varlıklara bakışındaki ayrışmayı ortaya koyuyor."
 key_points:
   - "CCC ve altı dereceli tahvillerin getirisi yüzde 18 seviyesini aştı."

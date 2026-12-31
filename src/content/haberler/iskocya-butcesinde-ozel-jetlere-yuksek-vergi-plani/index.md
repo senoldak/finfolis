@@ -1,5 +1,5 @@
 ---
-title: "İskoçya bütçesinde özel jetlere yüksek vergi planı"
+title: "İskoçya Bütçesinde Özel Jetlere Yüksek Vergi Planı"
 description: "İskoçya hükümeti, 2027-28 bütçesi kapsamında özel jet uçuşlarına Birleşik Krallık oranının yüzde 400 üzerinde vergi getirmeyi planlıyor. 3 Aralık 2026'da açıklanan bütçe, toplu taşıma ve kamu hizmetlerine yönelik yeni harcamaları da içeriyor."
 date: 2026-12-03T19:07:34.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Nisan 2027"
   olay: "Otobüs biletlerinde 2 sterlinlik üst sınır uygulamasının Aberdeen ve Aberdeenshire bölgelerine genişletilmesi."
-tablo: {"baslik":"2027-28 bütçesindeki temel harcama kalemleri","sutunlar":["Hizmet Alanı","Ayrılan Bütçe"],"satirlar":[["Sağlık ve bakım","22,5 milyar sterlin"],["Yerel yönetim","15,9 milyar sterlin"],["Emniyet","65,7 milyon sterlin"],["İtfaiye","21,6 milyon sterlin"]]}
+tablo: {"baslik":"2027-28 Bütçesindeki Temel Harcama Kalemleri","sutunlar":["Hizmet Alanı","Ayrılan Bütçe"],"satirlar":[["Sağlık ve bakım","22,5 milyar sterlin"],["Yerel yönetim","15,9 milyar sterlin"],["Emniyet","65,7 milyon sterlin"],["İtfaiye","21,6 milyon sterlin"]]}
 why_matters: "Bu bütçe, İskoçya'nın vergi politikalarını ve kamu harcamalarını şekillendirerek hem özel jet gibi lüks tüketim alanlarında vergi artışlarını hem de sağlık ve ulaşım gibi temel kamu hizmetlerine yönelik finansal planlamaları belirlemektedir."
 key_points:
   - "Özel jet uçuşlarına Birleşik Krallık oranının yüzde 400 üzerinde vergi getirilecek."

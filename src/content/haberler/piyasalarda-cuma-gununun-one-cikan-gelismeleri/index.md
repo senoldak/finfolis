@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda cuma gününün öne çıkan gelişmeleri"
+title: "Piyasalarda Cuma Gününün Öne Çıkan Gelişmeleri"
 description: "Cuma günü borsa yatay ve düşük bir açılışa işaret ederken, hisse senedi piyasalarında öne çıkan şirket bilançoları ve makro gelişmeler takip ediliyor. Jeff Marks'ın kaleme aldığı bültende, yapay zeka altyapı hisselerinin istikrar arayışı ile enerji ve finans sektöründeki son durum ele alındı."
 date: 2026-10-23T13:06:34.000Z
 category: "piyasalar"

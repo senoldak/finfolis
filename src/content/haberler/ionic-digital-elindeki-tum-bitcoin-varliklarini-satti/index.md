@@ -1,5 +1,5 @@
 ---
-title: "Ionic Digital elindeki tüm Bitcoin varlıklarını sattı"
+title: "Ionic Digital Elindeki Tüm Bitcoin Varlıklarını Sattı"
 description: "Şirket, yapay zekâ veri merkezi yatırımlarını hızlandırmak amacıyla elinde kalan 2.991 adet Bitcoin'i 175 milyon dolar karşılığında elden çıkardı. Satış işlemi, üçüncü çeyrekten itibaren gerçekleştirilen bir süreçle tamamlandı."
 date: 2026-12-08T07:43:49.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Veri merkezi geliştirme projelerinin hızlandırılması"
-grafik: {"baslik":"Madencilik şirketlerinin Bitcoin satış dönemleri","simge":"banka","birimEtiket":"Dönem","birim":200,"satirlar":[{"etiket":"Bitdeer","metin":"Şubat 2026","deger":2026},{"etiket":"Keel","metin":"3. Çeyrek 2026","deger":3},{"etiket":"Ionic Digital","metin":"3. Çeyrek 2026","deger":3}]}
+grafik: {"baslik":"Madencilik Şirketlerinin Bitcoin Satış Dönemleri","simge":"banka","birimEtiket":"Dönem","birim":200,"satirlar":[{"etiket":"Bitdeer","metin":"Şubat 2026","deger":2026},{"etiket":"Keel","metin":"3. Çeyrek 2026","deger":3},{"etiket":"Ionic Digital","metin":"3. Çeyrek 2026","deger":3}]}
 why_matters: "Madencilik şirketlerinin Bitcoin varlıklarını satarak yapay zekâ veri merkezi altyapısına yönelmesi, sektördeki operasyonel strateji değişimini ve sermaye tahsisindeki dönüşümü gösteriyor."
 key_points:
   - "Ionic Digital, 2.991 adet Bitcoin'i 175 milyon dolar karşılığında sattı."
@@ -30,13 +30,13 @@ coverAlt: "Küresel · Ionic Digital elindeki tüm Bitcoin varlıklarını satt�
 coverSitede: false
 ---
 
-### Stratejik dönüşüm ve operasyonel plan
+### Stratejik Dönüşüm ve Operasyonel Plan
 
 Ionic Digital, elinde kalan son Bitcoin varlıklarını elden çıkardığını duyurdu. Şirket, toplam 2.991 adet Bitcoin'i 175 milyon dolar net gelir karşılığında sattı. Bu satış, şirketin kripto madenciliğinden yapay zekâ odaklı veri merkezi altyapısına geçiş stratejisinin bir parçası olarak gerçekleştirildi. Şirket, elde edilen bu kaynağı 2027 yılı boyunca veri merkezi geliştirme projelerini hızlandırmak amacıyla kullanmayı planlıyor.
 
 Şirket tarafından yapılan açıklamaya göre, satış süreci üçüncü çeyrekte başlatıldı ve Bitcoin başına ortalama 58.446 dolar fiyat üzerinden tamamlandı. Ionic Digital, Midland'daki tesislerinde veri merkezine dönüşüm süreci tamamlanana kadar madencilik faaliyetlerini sürdürmeye devam edeceğini belirtti. Ancak dönüşüm işlemleri bittiğinde, şirket artık Bitcoin madenciliği yapmayı veya Bitcoin varlığı tutmayı hedeflemiyor. Bu stratejik değişim, şirketin operasyonel odağını tamamen veri merkezi altyapısına kaydırma niyetini yansıtıyor. Şirket, mevcut finansal durumuna ilişkin olarak 561 milyon dolarlık nakit, nakit benzerleri ve kısa vadeli yatırımlara sahip olduğunu bildirdi.
 
-### Sektörel eğilimler ve hisse performansı
+### Sektörel Eğilimler ve Hisse Performansı
 
 Ionic Digital'in bu hamlesi, sektördeki diğer halka açık madencilik şirketlerinin izlediği stratejilerle benzerlik gösteriyor. 2026 yılı içerisinde birçok şirket, yapay zekâ veri merkezi projelerine kaynak ayırmak amacıyla Bitcoin varlıklarını elden çıkarma yoluna gitti. Sektörel veriler, Bitdeer'in şubat ayında, Keel şirketinin ise üçüncü çeyrekte benzer şekilde Bitcoin varlıklarını sattığını gösteriyor.
 

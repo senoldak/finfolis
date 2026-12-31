@@ -1,5 +1,5 @@
 ---
-title: "Avrupa'nın en büyük uydu fabrikası açıldı"
+title: "Avrupa'nın En Büyük Uydu Fabrikası Açıldı"
 description: "Avrupa'nın en büyük uydu fabrikası Belçika'da açıldı. Aerospacelab, IRIS² projesi kapsamında 2,4 milyar avroluk sözleşme imzaladı."
 date: 2026-11-26T07:45:05.000Z
 category: "piyasalar"

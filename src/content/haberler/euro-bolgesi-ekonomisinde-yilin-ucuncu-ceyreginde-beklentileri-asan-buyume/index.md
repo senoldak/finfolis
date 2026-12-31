@@ -1,5 +1,5 @@
 ---
-title: "Euro bölgesi ekonomisinde yılın üçüncü çeyreğinde beklentileri aşan büyüme"
+title: "Euro Bölgesi Ekonomisinde Yılın Üçüncü Çeyreğinde Beklentileri Aşan Büyüme"
 description: "Euro bölgesi ekonomisi yılın üçüncü çeyreğinde yıllık bazda yüzde 1,3 büyüyerek beklentilerin üzerine çıktı. Bölge ekonomisi, pahalı enerji ve yüksek enflasyon gibi zorluklara karşı direnç gösterdi."
 date: 2026-10-30T10:08:43.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Ekim 2026"
   olay: "Eurostat tarafından euro bölgesinin üçüncü çeyrek büyüme verileri açıklandı."
-tablo: {"baslik":"Euro bölgesi ülkelerinin çeyreklik büyüme oranları","sutunlar":["Ülke","Büyüme Oranı"],"satirlar":[["Almanya","yüzde 0,2"],["İspanya","yüzde 0,6"],["Hollanda","yüzde 0,6"],["İtalya","yüzde 0"],["Fransa","yüzde -0,1"],["İrlanda","yüzde 5,5"]]}
+tablo: {"baslik":"Euro Bölgesi Ülkelerinin Çeyreklik Büyüme Oranları","sutunlar":["Ülke","Büyüme Oranı"],"satirlar":[["Almanya","yüzde 0,2"],["İspanya","yüzde 0,6"],["Hollanda","yüzde 0,6"],["İtalya","yüzde 0"],["Fransa","yüzde -0,1"],["İrlanda","yüzde 5,5"]]}
 why_matters: "Euro bölgesindeki büyüme ve enflasyon verileri, Avrupa Merkez Bankası'nın gelecekteki faiz kararları ve bölgenin genel ekonomik sağlığı açısından yakından izleniyor."
 key_points:
   - "Euro bölgesi ekonomisi üçüncü çeyrekte yıllık bazda yüzde 1,3 büyüdü."

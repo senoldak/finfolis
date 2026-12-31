@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Krallık'ta ilk kez ev alanların çoğunluğu ev kredisi için kiradan daha fazla ödüyor"
+title: "Birleşik Krallık'ta İlk Kez Ev Alanların Çoğunluğu Ev Kredisi İçin Kiradan Daha Fazla Ödüyor"
 description: "Emlak şirketi Hamptons verilerine göre, ilk kez ev alanların yüzde 56'sı aylık ev kredisi ödemelerinin önceki kiralarından yüksek olduğunu belirtti. Bu kesim ortalama 39 sterlin daha fazla ödeme yaptı."
 date: 2026-10-19T09:10:41.000Z
 category: "ekonomi"

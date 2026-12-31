@@ -1,5 +1,5 @@
 ---
-title: "Yunanistan kripto varlık kazançlarına yüzde 10 vergi getirdi"
+title: "Yunanistan Kripto Varlık Kazançlarına Yüzde 10 Vergi Getirdi"
 description: "Yunanistan parlamentosu, kripto varlıklardan elde edilen kazançlar için yüzde 10 vergi oranını onayladı. Yıllık 500 avroya kadar olan kazançlar vergiden muaf tutulacak."
 date: 2026-11-05T19:30:45.000Z
 category: "kripto"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Kripto varlık kazanç vergisi ve kaynak sorgulama denetimleri yürürlüğe girecek"
-tablo: {"baslik":"Avrupa ülkelerinde kripto vergi oranları karşılaştırması","sutunlar":["Ülke","Vergi Oranı"],"satirlar":[["Fransa","yüzde 30"],["Yunanistan","yüzde 10"],["Güney Kıbrıs","yüzde 8"]]}
-grafik: {"baslik":"Kripto vergi oranı taslağı","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Ekim taslağı","metin":"15","deger":15},{"etiket":"Onaylanan oran","metin":"10","deger":10}]}
+tablo: {"baslik":"Avrupa Ülkelerinde Kripto Vergi Oranları Karşılaştırması","sutunlar":["Ülke","Vergi Oranı"],"satirlar":[["Fransa","yüzde 30"],["Yunanistan","yüzde 10"],["Güney Kıbrıs","yüzde 8"]]}
+grafik: {"baslik":"Kripto Vergi Oranı Taslağı","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Ekim taslağı","metin":"15","deger":15},{"etiket":"Onaylanan oran","metin":"10","deger":10}]}
 why_matters: "Bu düzenleme, Yunanistan'ın kripto varlıklar için oluşturduğu ilk kapsamlı yasal vergi çerçevesini temsil ediyor."
 key_points:
   - "Kripto kazançlarına yüzde 10 vergi getirildi"

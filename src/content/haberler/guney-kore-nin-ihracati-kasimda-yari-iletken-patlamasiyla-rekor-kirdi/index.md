@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore'nin ihracatı kasımda yarı iletken patlamasıyla rekor kırdı"
+title: "Güney Kore'nin İhracatı Kasımda Yarı İletken Patlamasıyla Rekor Kırdı"
 description: "Asya'nın dördüncü büyük ekonomisinde ihracat 1 Aralık 2026 tarihinde açıklanan verilere göre yıllık bazda yüzde 100,2 arttı. Ülke bu dönemde US$121,64 milyar ihracat büyüklüğüne ulaştı."
 date: 2026-12-01T02:25:00.000Z
 category: "ekonomi"

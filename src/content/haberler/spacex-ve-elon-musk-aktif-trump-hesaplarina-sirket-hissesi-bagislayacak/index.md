@@ -1,5 +1,5 @@
 ---
-title: "SpaceX ve Elon Musk aktif Trump hesaplarına şirket hissesi bağışlayacak"
+title: "SpaceX ve Elon Musk Aktif Trump Hesaplarına Şirket Hissesi Bağışlayacak"
 description: "SpaceX, her aktif Trump hesabına bir sınıf A şirket hissesi bağışlayacağını ve üst yönetici Elon Musk'ın bu hediyeyi eşitleyeceğini açıkladı. Beyaz Saray, ekim ayında yaklaşık 70 milyon Trump hesabının oluşturulduğunu duyurmuştu."
 date: 2026-11-26T04:17:43.000Z
 category: "piyasalar"

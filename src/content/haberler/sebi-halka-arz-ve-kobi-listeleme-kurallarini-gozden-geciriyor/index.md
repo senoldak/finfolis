@@ -1,5 +1,5 @@
 ---
-title: "SEBI halka arz ve KOBİ listeleme kurallarını gözden geçiriyor"
+title: "SEBI Halka Arz ve KOBİ Listeleme Kurallarını Gözden Geçiriyor"
 description: "Sermaye piyasası düzenleyicisi SEBI, halka arz, ikincil halka arz ve KOBİ listeleme kurallarını gözden geçiriyor. Açıklama Başkan Tuhin Kanta Pandey tarafından yapıldı."
 date: 2026-10-29T11:34:42.000Z
 category: "piyasalar"

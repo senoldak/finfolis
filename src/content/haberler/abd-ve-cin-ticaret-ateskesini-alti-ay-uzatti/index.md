@@ -1,5 +1,5 @@
 ---
-title: "ABD ve Çin ticaret ateşkesini altı ay uzattı"
+title: "ABD ve Çin Ticaret Ateşkesini Altı Ay Uzattı"
 description: "ABD ve Çin, 10 Ocak'ta sona ermesi planlanan ticaret ateşkesini 10 Temmuz'a kadar uzatma kararı aldı. Karar, Başkan Donald Trump'ın yapay zekâ çiplerine yönelik ihracat kontrollerini sıkılaştıran yasa tasarısını değerlendirdiği bir dönemde geldi."
 date: 2026-12-23T21:28:25.000Z
 category: "piyasalar"

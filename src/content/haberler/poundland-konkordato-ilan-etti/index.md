@@ -1,5 +1,5 @@
 ---
-title: "Poundland konkordato ilan etti"
+title: "Poundland Konkordato İlan Etti"
 description: "İngiltere'nin büyük perakende zinciri Poundland, mahkemeye konkordato başvurusunda bulundu. Şirketin potansiyel çöküşü, Noel öncesi 12.000 çalışanı endişelendiriyor."
 date: 2026-10-30T16:20:41.000Z
 category: "ekonomi"

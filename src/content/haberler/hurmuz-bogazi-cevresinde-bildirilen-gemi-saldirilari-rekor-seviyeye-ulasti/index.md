@@ -1,5 +1,5 @@
 ---
-title: "Hürmüz Boğazı çevresinde bildirilen gemi saldırıları rekor seviyeye ulaştı"
+title: "Hürmüz Boğazı Çevresinde Bildirilen Gemi Saldırıları Rekor Seviyeye Ulaştı"
 description: "Hürmüz Boğazı ve çevresinde saldırıya uğradığını bildiren gemi sayısı rekor seviyeye ulaştı. Orta Doğu petrol ihracatı artan saldırılarla birlikte yavaşladı."
 date: 2026-10-16T10:29:55.000Z
 category: "ekonomi"

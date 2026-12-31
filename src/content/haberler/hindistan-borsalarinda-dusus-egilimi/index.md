@@ -1,5 +1,5 @@
 ---
-title: "Hindistan borsalarında düşüş eğilimi"
+title: "Hindistan Borsalarında Düşüş Eğilimi"
 description: "Hindistan borsasında işlem gören Nifty 50 ve Sensex endeksleri 23 Kasım 2026 Pazartesi günü geriledi. Genel düşüşe rağmen teknoloji ve sağlık sektörü hisseleri yükseliş gösterdi."
 date: 2026-11-23T08:10:54.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Aralık sonu"
   olay: "EPFO'nun UPI üzerinden emeklilik fonu çekimlerine olanak sağlaması bekleniyor."
-tablo: {"baslik":"Bazı hisselerin günlük değişim oranları","sutunlar":["Hisse","Değişim (yüzde)"],"satirlar":[["TCS","3,43"],["Tech Mahindra","2,81"],["Shriram Finance","1,94"],["Max Health","1,48"],["HCL Tech","1,03"],["Infosys","0,64"]]}
+tablo: {"baslik":"Bazı Hisselerin Günlük Değişim Oranları","sutunlar":["Hisse","Değişim (yüzde)"],"satirlar":[["TCS","3,43"],["Tech Mahindra","2,81"],["Shriram Finance","1,94"],["Max Health","1,48"],["HCL Tech","1,03"],["Infosys","0,64"]]}
 why_matters: "Piyasalardaki bu hareketlilik, yatırımcıların teknoloji ve sağlık gibi belirli sektörlere olan güvenini ve genel piyasa oynaklığının arttığı dönemlerdeki hisse tercihlerini yansıtması açısından önem taşıyor."
 key_points:
   - "Nifty 50 endeksi 25.500 seviyesinin altına geriledi."

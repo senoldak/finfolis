@@ -1,5 +1,5 @@
 ---
-title: "NextDC hisse hamlesi sonrasında diğer alıcılarla görüşüyor"
+title: "NextDC Hisse Hamlesi Sonrasında Diğer Alıcılarla Görüşüyor"
 description: "Avustralyalı veri merkezi işletmecisi NextDC, rakiplerinin hisse hamlesinin ardından potansiyel alıcılarla görüşmelere başladığını açıkladı. Şirketin hisseleri 10 Aralık 2026 tarihinde hızla yükseldi."
 date: 2026-12-10T02:41:50.000Z
 category: "ekonomi"

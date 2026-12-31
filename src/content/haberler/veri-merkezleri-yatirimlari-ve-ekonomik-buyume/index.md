@@ -1,5 +1,5 @@
 ---
-title: "Veri merkezleri yatırımları ve ekonomik büyüme"
+title: "Veri Merkezleri Yatırımları ve Ekonomik Büyüme"
 description: "Veri merkezi yatırımlarının yavaşlaması durumunda ABD ekonomisinin etkilenebileceği belirtiliyor. Uzmanlara göre yapay zeka harcamaları gayri safi yurt içi hasılanın önemli bir kısmını oluşturuyor."
 date: 2026-11-06T21:09:04.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Hyundai Motor, Boston Dynamics'in tamamını satın aldı"
+title: "Hyundai Motor, Boston Dynamics'in Tamamını Satın Aldı"
 description: "Hyundai Motor Group, ABD merkezli robotik şirketi Boston Dynamics'in kalan hisselerini de alarak şirketin tek sahibi oldu. Bu adım, grubun insansı robot Atlas'ı ticarileştirme hedefini hızlandırıyor."
 date: 2026-11-17T08:09:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "626,6 milyar won"
   - etiket: "Hedef üretim"
     deger: "30.000 adet"
-tablo: {"baslik":"Boston Dynamics 2026 yılı ilk dokuz ay finansal verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Gelir","136 milyar won"],["Net zarar","626,6 milyar won"],["Gelir artışı","%29"]]}
+tablo: {"baslik":"Boston Dynamics 2026 Yılı İlk Dokuz Ay Finansal Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Gelir","136 milyar won"],["Net zarar","626,6 milyar won"],["Gelir artışı","%29"]]}
 why_matters: "Bu tam sahiplik, Hyundai'nin dış paydaş baskısı olmadan robotik teknolojilerine daha hızlı odaklanmasını ve insansı robot Atlas'ın seri üretimine geçiş sürecini hızlandırmasını sağlıyor."
 cover: kapak.png
 coverAlt: "Hisse oranı %100"

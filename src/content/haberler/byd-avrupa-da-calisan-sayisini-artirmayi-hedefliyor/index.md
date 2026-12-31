@@ -1,5 +1,5 @@
 ---
-title: "Byd Avrupa'da çalışan sayısını artırmayı hedefliyor"
+title: "Byd Avrupa'da Çalışan Sayısını Artırmayı Hedefliyor"
 description: "Otomotiv üreticisi BYD, Avrupa'daki çalışan sayısını 2030 yılına kadar 40.000 kişinin üzerine çıkaracağını açıkladı. Şirket yöneticisi Stella Li, bu adımla bölgedeki istihdamı büyütmeyi planladıklarını belirtti."
 date: 2026-10-12T12:51:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Dolar, Fed faiz artırımı beklentileriyle 19 ayın zirvesine yükseldi"
+title: "Dolar, Fed Faiz Artırımı Beklentileriyle 19 Ayın Zirvesine Yükseldi"
 description: "ABD Merkez Bankası Fed'in faiz artıracağına yönelik beklentilerin güçlenmesiyle dolar, son 19 ayın en yüksek seviyesine ulaştı. Japon yeni ise merkez bankası yetkilisinin açıklamaları sonrası 160 seviyesine yaklaştı."
 date: 2026-11-12T00:05:12.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "12 Kasım 2026"
   olay: "New York Fed Başkanı John Williams'ın bir panele katılması bekleniyor"
-grafik: {"baslik":"Japonya yıllık toptan eşya enflasyonu","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Eylül","metin":"6,8","deger":6.8},{"etiket":"Ekim","metin":"7,1","deger":7.1}]}
+grafik: {"baslik":"Japonya Yıllık Toptan Eşya Enflasyonu","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Eylül","metin":"6,8","deger":6.8},{"etiket":"Ekim","metin":"7,1","deger":7.1}]}
 why_matters: "Fed'in faiz politikasına yönelik beklentiler, küresel para birimlerinin değerini ve merkez bankalarının atacağı adımları doğrudan etkileyerek piyasalarda hareketliliğe neden oluyor."
 key_points:
   - "Dolar endeksi 103,02 ile Nisan 2025'ten bu yana en yüksek seviyeye ulaştı."

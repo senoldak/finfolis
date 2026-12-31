@@ -1,5 +1,5 @@
 ---
-title: "Türkiye'den üniversite hastaneleri için Dünya Bankası ile kredi anlaşması"
+title: "Türkiye'den Üniversite Hastaneleri İçin Dünya Bankası ile Kredi Anlaşması"
 description: "Türkiye, üniversite hastanelerinin afet hazırlık ve müdahale kapasitesini artırmak amacıyla Dünya Bankası ile 656,4 milyon dolarlık kredi anlaşması imzaladı. Finansman, hastanelerin deprem ve çevresel risklere karşı güçlendirilmesi için kullanılacak."
 date: 2026-12-10T09:52:15.000Z
 category: "ekonomi"

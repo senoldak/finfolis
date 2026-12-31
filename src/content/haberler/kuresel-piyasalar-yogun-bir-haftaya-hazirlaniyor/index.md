@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar yoğun bir haftaya hazırlanıyor"
+title: "Küresel Piyasalar Yoğun Bir Haftaya Hazırlanıyor"
 description: "Küresel piyasalar yapay zeka odaklı teknoloji satışları, ABD enflasyon verileri ve jeopolitik risklerin takip edileceği yoğun bir haftaya giriyor. Nasdaq endeksi perşembe günü yüzde 5,5 oranında geriledi."
 date: 2026-11-09T06:14:18.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Fosil yakıt kaynaklı karbon emisyonları 2025 yılında rekor seviyeye ulaştı"
+title: "Fosil Yakıt Kaynaklı Karbon Emisyonları 2025 Yılında Rekor Seviyeye Ulaştı"
 description: "Fosil yakıt şirketlerinden kaynaklanan karbon salımı 2025 yılında 35 gigaton ile tüm zamanların en yüksek seviyesine çıktı. InfluenceMap tarafından yayımlanan verilere göre, doğal gaz ve kömür kullanımından kaynaklanan emisyonlar arttı."
 date: 2026-12-09T10:00:38.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "InfluenceMap verilerinin yayımlanması"
-tablo: {"baslik":"Fosil yakıt kaynaklı emisyon değişimi (2015-2025)","sutunlar":["Yakıt Türü","2015 (Gt)","2025 (Gt)"],"satirlar":[["Kömür","13","14"],["Doğal Gaz","7,7","8,5"]]}
+tablo: {"baslik":"Fosil Yakıt Kaynaklı Emisyon Değişimi (2015-2025)","sutunlar":["Yakıt Türü","2015 (Gt)","2025 (Gt)"],"satirlar":[["Kömür","13","14"],["Doğal Gaz","7,7","8,5"]]}
 why_matters: "Fosil yakıt kullanımındaki artış ve küresel ısınma hedeflerinin aşılması, iklim değişikliğiyle mücadele süreçleri açısından önemli bir gösterge oluşturuyor."
 key_points:
   - "2025 yılında küresel karbon emisyonları 35 gigaton ile rekor seviyeye ulaştı."

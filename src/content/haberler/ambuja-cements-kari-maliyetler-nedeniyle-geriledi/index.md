@@ -1,5 +1,5 @@
 ---
-title: "Ambuja Cements kârı maliyetler nedeniyle geriledi"
+title: "Ambuja Cements Kârı Maliyetler Nedeniyle Geriledi"
 description: "Ambuja Cements şirketinin eylül çeyreğindeki konsolide net kârı yüzde 90 azalarak 2,36 milyar seviyesine geriledi. Gelirler ise 91,97 milyar olarak aynı kaldı."
 date: 2026-10-29T14:54:27.000Z
 category: "piyasalar"

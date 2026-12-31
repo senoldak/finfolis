@@ -1,5 +1,5 @@
 ---
-title: "Güney Kore Yüksek Mahkemesi boşanma tazminatını onayladı"
+title: "Güney Kore Yüksek Mahkemesi Boşanma Tazminatını Onayladı"
 description: "Güney Kore'nin en büyük şirketlerinden SK Group'un başkanı Chey Tae-won, eski eşine 706 milyon dolar tazminat ödeyecek. Dokuz yıldır süren yasal süreç mahkemenin temyiz istemini reddetmesiyle sonuçlandı."
 date: 2026-12-24T03:20:17.000Z
 category: "ekonomi"

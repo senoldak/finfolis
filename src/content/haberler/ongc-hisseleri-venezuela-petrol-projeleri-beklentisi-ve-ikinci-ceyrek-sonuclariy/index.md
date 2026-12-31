@@ -1,5 +1,5 @@
 ---
-title: "ONGC hisseleri Venezuela petrol projeleri beklentisi ve ikinci çeyrek sonuçlarıyla gündemde"
+title: "ONGC Hisseleri Venezuela Petrol Projeleri Beklentisi ve İkinci Çeyrek Sonuçlarıyla Gündemde"
 description: "Petrol ve Doğalgaz Kurumu hisseleri, Venezuela'daki iki petrol projesinde işletme hakkı elde edebileceğini açıklamasının ardından yatırımcıların odağına yerleşti. Eylül çeyreğinde şirketin kârı geçen yılın aynı dönemine göre yüzde 57,3 oranında arttı."
 date: 2026-11-07T12:13:09.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Brent petrol fiyatları düşüşe rağmen 80 dolar seviyesinde destek bulabilir"
+title: "Brent Petrol Fiyatları Düşüşe Rağmen 80 Dolar Seviyesinde Destek Bulabilir"
 description: "Brent petrol fiyatları, Ekim ayındaki zirvesinden yaklaşık yüzde 25 geriledi. BCA Research stratejistleri, küresel bir resesyon yaşanmadığı sürece fiyatların 80 dolar seviyesinde bir taban oluşturabileceğini öngörüyor."
 date: 2026-12-16T11:00:25.000Z
 category: "piyasalar"

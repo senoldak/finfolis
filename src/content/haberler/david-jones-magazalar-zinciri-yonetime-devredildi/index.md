@@ -1,5 +1,5 @@
 ---
-title: "David Jones mağazalar zinciri yönetime devredildi"
+title: "David Jones Mağazalar Zinciri Yönetime Devredildi"
 description: "Avustralya’nın yaklaşık 200 yıllık geçmişe sahip mağazalar zinciri David Jones, mali zorluklar nedeniyle gönüllü yönetime devredildi. Şirketin 38 mağazası faaliyetlerine devam ederken, yeni alıcı arayışları sürüyor."
 date: 2026-11-05T01:15:00.000Z
 category: "ekonomi"

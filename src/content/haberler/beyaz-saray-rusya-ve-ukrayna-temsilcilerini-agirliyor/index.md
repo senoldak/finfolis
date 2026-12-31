@@ -1,5 +1,5 @@
 ---
-title: "Beyaz Saray Rusya ve Ukrayna temsilcilerini ağırlıyor"
+title: "Beyaz Saray Rusya ve Ukrayna Temsilcilerini Ağırlıyor"
 description: "Amerika Birleşik Devletleri First Lady'si Melania Trump, Rusya ve Ukrayna temsilcilerini 5 Kasım 2026 tarihinde Beyaz Saray'da konuk edecek. Oleşki'deki altı günlük ateşkesin ardından taraflar barış görüşmeleri için bir araya geliyor."
 date: 2026-11-04T15:00:00.000Z
 category: "piyasalar"

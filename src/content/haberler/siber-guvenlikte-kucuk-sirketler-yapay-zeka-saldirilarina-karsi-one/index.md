@@ -1,5 +1,5 @@
 ---
-title: "Siber güvenlikte küçük şirketler yapay zekâ saldırılarına karşı öne çıkabilir"
+title: "Siber Güvenlikte Küçük Şirketler Yapay Zekâ Saldırılarına Karşı Öne Çıkabilir"
 description: "Threat Point'e göre, gelişmekte olan siber güvenlik firmaları yapay zekâ destekli saldırılara karşı yeni çözümler geliştiriyor. Sektördeki büyük fonlardan CIBR ise Çarşamba günkü piyasa kapanışı itibarıyla bu yıl yüzde 52 değer kazandı."
 date: 2026-12-17T12:00:01.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 16"
   - etiket: "CIBR Fon Yoğunlaşması"
     deger: "yüzde 39"
-tablo: {"baslik":"CIBR fonu performans verileri","sutunlar":["Dönem","Getiri Oranı"],"satirlar":[["Son bir ay","yüzde 16"],["Bu yıl","yüzde 52"]]}
+tablo: {"baslik":"CIBR Fonu Performans Verileri","sutunlar":["Dönem","Getiri Oranı"],"satirlar":[["Son bir ay","yüzde 16"],["Bu yıl","yüzde 52"]]}
 why_matters: "Yapay zekâ destekli siber saldırıların artması, şirketlerin güvenlik stratejilerini değiştirmesine ve sektörde yeni uzmanlaşmış firmaların önem kazanmasına katkı sağlıyor."
 key_points:
   - "Siber güvenlikte küçük şirketler kritik yazılım açıklarına odaklanıyor"

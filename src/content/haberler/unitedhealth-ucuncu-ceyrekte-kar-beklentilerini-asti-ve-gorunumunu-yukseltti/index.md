@@ -1,5 +1,5 @@
 ---
-title: "UnitedHealth üçüncü çeyrekte kâr beklentilerini aştı ve görünümünü yükseltti"
+title: "UnitedHealth Üçüncü Çeyrekte Kâr Beklentilerini Aştı ve Görünümünü Yükseltti"
 description: "UnitedHealth Group, yüksek tıbbi maliyetleri yönetirken üçüncü çeyrekte tahminleri aşan kazanç açıkladı ve yıllık kâr beklentisini yükseltti. Şirket, hisse başına en az 20,50 dolar düzeltilmiş kazanç bekliyor."
 date: 2026-10-13T10:03:00.000Z
 category: "piyasalar"

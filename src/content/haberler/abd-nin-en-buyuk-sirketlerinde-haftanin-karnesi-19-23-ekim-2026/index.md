@@ -1,5 +1,5 @@
 ---
-title: "ABD'nin en büyük şirketlerinde haftanın karnesi · 19–23 Ekim 2026"
+title: "ABD'nin En Büyük Şirketlerinde Haftanın Karnesi · 19–23 Ekim 2026"
 description: "Geçen hafta ABD'nin en büyük şirketlerinden 16 kalemden 7 tanesi yükseldi; en çok Tesla (+%4,9) kazandırdı, en çok Meta (−%9,4) kaybettirdi."
 date: 2026-10-24T21:41:04.822Z
 category: "borsa"

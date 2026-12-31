@@ -1,5 +1,5 @@
 ---
-title: "Agilent patoloji yazılımı üreticisi Proscia'yı satın alıyor"
+title: "Agilent Patoloji Yazılımı Üreticisi Proscia'yı Satın Alıyor"
 description: "Agilent, patoloji yazılımı üreticisi Proscia'yı 240 milyon dolara satın alacağını açıkladı. Şirket bu hamleyle yapay zeka destekli tanı alanındaki varlığını genişletmeyi hedefliyor."
 date: 2026-10-13T12:02:11.000Z
 category: "ekonomi"

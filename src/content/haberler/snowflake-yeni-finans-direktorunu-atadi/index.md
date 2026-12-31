@@ -1,5 +1,5 @@
 ---
-title: "Snowflake yeni finans direktörünü atadı"
+title: "Snowflake Yeni Finans Direktörünü Atadı"
 description: "Şirket, ürün gelirlerindeki güçlü artışın ardından yıllık büyüme tahminini yükseltti ve Microsoft Azure taahhüdünü genişletti."
 date: 2026-12-03T13:22:14.000Z
 category: "ekonomi"

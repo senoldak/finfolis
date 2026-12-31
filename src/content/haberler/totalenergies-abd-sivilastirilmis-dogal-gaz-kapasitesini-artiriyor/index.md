@@ -1,5 +1,5 @@
 ---
-title: "TotalEnergies ABD'deki sıvılaştırılmış doğal gaz kapasitesini artırıyor"
+title: "TotalEnergies ABD'deki Sıvılaştırılmış Doğal Gaz Kapasitesini Artırıyor"
 description: "Şirket, Teksas'taki Rio Grande projesini genişletmek için NextDecade ile stratejik bir anlaşma imzaladı. Proje için 2027'nin ikinci yarısında nihai yatırım kararı hedefleniyor."
 date: 2026-12-18T12:30:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027'nin ikinci yarısı"
   olay: "Rio Grande LNG 6. hat için nihai yatırım kararı"
-tablo: {"baslik":"Rio Grande LNG projesi anlaşma detayları","sutunlar":["Kapsam","Oran veya Süre"],"satirlar":[["Hisse payı","%25"],["Kapasite alımı","%25"],["Anlaşma süresi","20 yıl"]]}
+tablo: {"baslik":"Rio Grande LNG Projesi Anlaşma Detayları","sutunlar":["Kapsam","Oran veya Süre"],"satirlar":[["Hisse payı","%25"],["Kapasite alımı","%25"],["Anlaşma süresi","20 yıl"]]}
 why_matters: "ABD'nin LNG ihracat kapasitesinin genişletilmesi, küresel enerji piyasalarında arz çeşitliliği ve TotalEnergies'in bu pazardaki stratejik konumunun güçlenmesi açısından önem taşıyor."
 key_points:
   - "2027'nin ikinci yarısında nihai yatırım kararı hedefleniyor"

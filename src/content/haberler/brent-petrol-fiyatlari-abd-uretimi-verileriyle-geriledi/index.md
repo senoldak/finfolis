@@ -1,5 +1,5 @@
 ---
-title: "Brent petrol fiyatları ABD üretimi verileriyle geriledi"
+title: "Brent Petrol Fiyatları ABD Üretimi Verileriyle Geriledi"
 description: "ABD rafinerilerindeki üretim verileri ve stok değişimlerinin ardından ham petrol vadeli işlemleri düşüş gösterdi. 4 Aralık 2026 itibarıyla Brent petrol 92,11 dolar seviyesinde işlem gördü."
 date: 2026-12-04T04:41:32.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Veritas Finance halka arzı başlayacak."
-tablo: {"baslik":"Ham petrol ve vade değerleri","sutunlar":["Vade ve Tür","Fiyat","Değişim Oranı"],"satirlar":[["Şubat Brent","92,11 dolar","yüzde -0,89"],["Ocak WTI","83,61 dolar","yüzde -0,89"]]}
+tablo: {"baslik":"Ham Petrol ve Vade Değerleri","sutunlar":["Vade ve Tür","Fiyat","Değişim Oranı"],"satirlar":[["Şubat Brent","92,11 dolar","yüzde -0,89"],["Ocak WTI","83,61 dolar","yüzde -0,89"]]}
 why_matters: "Petrol fiyatlarındaki değişimler, küresel enerji arzı ve rafineri faaliyetleri hakkında piyasalara veri sağlamaktadır."
 key_points:
   - "Brent petrol 92,11 dolar seviyesine geriledi."

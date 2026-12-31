@@ -1,5 +1,5 @@
 ---
-title: "Hindistan borsalarında kar satışlarıyla sert düşüş yaşandı"
+title: "Hindistan Borsalarında Kar Satışlarıyla Sert Düşüş Yaşandı"
 description: "Hindistan hisse senedi piyasaları, kasım ayındaki güçlü yükselişin ardından 1 Aralık 2026'da kar satışlarıyla geriledi. BSE Sensex endeksi 788 puan düşerek 84.232,81 seviyesine indi."
 date: 2026-12-01T06:39:37.000Z
 category: "piyasalar"

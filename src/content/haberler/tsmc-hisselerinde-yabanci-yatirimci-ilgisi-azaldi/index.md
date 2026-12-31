@@ -1,5 +1,5 @@
 ---
-title: "TSMC hisselerinde yabancı yatırımcı ilgisi azaldı"
+title: "TSMC Hisselerinde Yabancı Yatırımcı İlgisi Azaldı"
 description: "Tayvanlı çip üreticisi TSMC'de yabancı yatırımcıların payı 2005 yılından bu yana en düşük seviyeye geriledi. Şirketin hisselerindeki yabancı sahiplik oranı yüzde 68 seviyesine indi."
 date: 2026-12-04T01:13:00.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "10 Aralık 2026"
   olay: "Kasım ayı satış raporu açıklanacak"
-tablo: {"baslik":"TSMC değerleme göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Mevcut kazanç çarpanı","15,8"],["Üç yıllık ortalama","18,5"]]}
-grafik: {"baslik":"ADR primindeki değişim","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Yıl Başı","metin":"20","deger":20},{"etiket":"Aralık","metin":"9","deger":9}]}
+tablo: {"baslik":"TSMC Değerleme Göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Mevcut kazanç çarpanı","15,8"],["Üç yıllık ortalama","18,5"]]}
+grafik: {"baslik":"ADR Primindeki Değişim","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Yıl Başı","metin":"20","deger":20},{"etiket":"Aralık","metin":"9","deger":9}]}
 why_matters: "TSMC, yapay zekâ tedarik zincirindeki merkezi konumu nedeniyle küresel teknoloji piyasaları için kritik bir gösterge niteliği taşıyor."
 key_points:
   - "Yabancı sahiplik oranı yüzde 68 ile 2005'ten bu yana en düşük seviyede."
@@ -30,16 +30,16 @@ cover: kapak.png
 coverAlt: "TSMC hissesi (ADR) son altı ay günlük kapanış grafiği: altı ayda −%15,5, son kapanış $376,05"
 ---
 
-### Yatırımcıların endişeleri ve piyasa dinamikleri
+### Yatırımcıların Endişeleri ve Piyasa Dinamikleri
 
 TSMC hisselerine yönelik küresel yatırımcı ilgisi, ABD'nin çip kısıtlamaları, Çin ile yaşanan gerilimler ve Nvidia ile ilgili endişeler nedeniyle son yirmi yılın en düşük seviyesine düştü. Şirketin hisselerinde yabancı sahiplik oranı yaklaşık yüzde 68'e gerileyerek 2005'ten bu yana görülen en düşük noktaya ulaştı. Yurt dışı talebin bir diğer göstergesi olan Amerikan depo sertifikaları (ADR) üzerindeki prim de yılın başındaki yüzde 20 seviyesinden Aralık ayında yüzde 9'a geriledi.
 
 Yatırımcılar, Nvidia'dan gelebilecek olası sipariş kayıplarının diğer çip tasarımcılarından sağlanacak işlerle telafi edilip edilemeyeceğini görmek istiyor. Hedgeye Risk Management'tan Felix Wang, Tayvan'daki yapay zekâ ekosisteminin yeni ihracat kontrol koşullarına uyum sağlaması gerektiğini belirtti. Equity Armor Investments'tan Joe Tigay, Çin ile yaşanan gerilimlerin ve ihracat kısıtlamalarının yatırımcılar için risk oluşturduğunu söyledi. Ayrıca, TSMC'nin MSCI Gelişmekte Olan Piyasalar Endeksi'ndeki ağırlığının yüzde 15'i aşması, birçok aktif fonun tek hisse senedi maruziyetini yüzde 10 ile sınırlaması nedeniyle portföy kısıtlamalarına da yol açıyor. Rayliant Global Advisors'tan Phillip Wool, bu kısıtlamalar nedeniyle fonlarının TSMC'de düşük ağırlıklı olduğunu ifade etti.
 
-### Yerel destek ve değerleme
+### Yerel Destek ve Değerleme
 
 Şirketin Taipei borsasında işlem gören hisseleri, yerel yatırımcıların yoğun ilgisi, Taipei'nin istikrar fonunun desteği ve açığa satış kısıtlamalarıyla 2026 yılında yaklaşık yüzde 50 değer kazandı. Buna karşın, şirketin değerlemesi düşüş gösterdi. TSMC hisseleri şu anda 15,8 kat tahmini kazanç çarpanıyla işlem görüyor; bu oran şirketin üç yıllık ortalaması olan 18,5 katın altında kalıyor. Gabelli Funds'tan Ryuta Makino, azalan yabancı iştahının şirketin temel verilerinden ziyade piyasa anlatısı ve pozisyonlanma kaynaklı olduğunu ifade etti. Roundhill Investments'tan Dave Mazza ise düşük ADR priminin yabancı talebinin zaten büyük ölçüde elendiğine işaret ettiğini ve 2027 yılına yönelik kazanç tahminlerinin artmaya devam etmesiyle durumun yabancı yatırımcıların geri dönüşünü destekleyebileceğini belirtti.
 
-### Takip edilecek gelişmeler
+### Takip Edilecek Gelişmeler
 
 Yatırımcılar, 4 Aralık'taki Arizona fabrika genişletme çalışmalarını, 10 Aralık'ta açıklanacak Kasım ayı satış raporunu ve Ocak ayındaki çeyreklik kazanç verilerini izliyor.

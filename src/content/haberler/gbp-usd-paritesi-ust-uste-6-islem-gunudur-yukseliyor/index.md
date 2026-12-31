@@ -1,5 +1,5 @@
 ---
-title: "GBP/USD paritesi üst üste 6 işlem günüdür yükseliyor"
+title: "GBP/USD Paritesi Üst Üste 6 İşlem Günüdür Yükseliyor"
 description: "GBP/USD paritesi, üst üste 6 işlem günü yükselerek 1,3477 seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 1,3 artış."
 date: 2026-11-04T21:00:00.000Z
 category: "doviz"

@@ -1,5 +1,5 @@
 ---
-title: "Avustralya doları Singapur doları karşısında 2026'nın en düşük seviyesine indi"
+title: "Avustralya Doları Singapur Doları Karşısında 2026'nın En Düşük Seviyesine İndi"
 description: "Avustralya doları, 8 Aralık 2026 tarihinde Singapur doları karşısında 85 cent seviyesine geriledi. Para birimi, son altı ayda yüzde 6,5 değer kaybetti."
 date: 2026-12-08T08:10:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 8"
   - etiket: "İthalat maliyet artışı"
     deger: "yüzde 20"
-grafik: {"baslik":"Avustralya dolarının değer kaybı","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Son altı ay","metin":"6,5","deger":6.5},{"etiket":"Mayıs ayından bu yana","metin":"8","deger":8}]}
+grafik: {"baslik":"Avustralya Dolarının Değer Kaybı","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Son altı ay","metin":"6,5","deger":6.5},{"etiket":"Mayıs ayından bu yana","metin":"8","deger":8}]}
 why_matters: "Avustralya dolarındaki değer kaybı, bölgedeki ticaret maliyetlerini ve öğrencilerin yaşam masraflarını doğrudan etkileyerek yerel ekonomiler üzerinde baskı oluşturuyor."
 key_points:
   - "Avustralya doları 8 Aralık 2026'da 85 Singapur centine geriledi."

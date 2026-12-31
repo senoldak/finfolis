@@ -37,7 +37,7 @@ const haftaEtiketi = (bas: string, bit: string) => {
 };
 const kurumSinifi = (k: string) => (k === 'TCMB' ? 'tk-kurum tk-tcmb' : 'tk-kurum tk-tuik');
 
-const baslik = 'Veri yayın takvimi';
+const baslik = 'Veri Yayın Takvimi';
 const description = `TÜİK haber bültenleri ve TCMB yayınlarının önümüzdeki ${HAFTA} haftadaki tarihleri; enflasyon, işsizlik, sanayi üretimi, dış ticaret, büyüme, PPK toplantıları ve raporlar. Son 7 günde açıklananlar da listelenir.`;
 const yol = [
   { ad: 'Anasayfa', href: '/' },
@@ -52,7 +52,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`${baslik}: TÜİK ve TCMB, önümüzdeki ${HAFTA} hafta`} description={description} noindex={toplam === 0}>
+<Base title={`${baslik}: TÜİK ve TCMB, Önümüzdeki ${HAFTA} Hafta`} description={description} noindex={toplam === 0}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa tk">
     <Breadcrumb yol={yol} />
@@ -109,7 +109,7 @@ const jsonLd = sayfaSemasi({
                 ))}
                 {haftalikSayi > 0 && (
                   <details class="tk-haftalik">
-                    <summary>Haftalık TCMB istatistikleri ({haftalikSayi})</summary>
+                    <summary>Haftalık TCMB İstatistikleri ({haftalikSayi})</summary>
                     {haftalik.map((g) => (
                       <div class={`tk-gun${g.tarih === bugun ? ' tk-bugun' : ''}`}>
                         <div class="tk-tarih">
@@ -137,7 +137,7 @@ const jsonLd = sayfaSemasi({
           })}
 
           <section class="bolum tk-hafta">
-            <h2 class="bolum-baslik">Son 7 günde açıklananlar</h2>
+            <h2 class="bolum-baslik">Son 7 Günde Açıklananlar</h2>
             {sonYedi.length === 0 ? (
               <p class="bos">Son 7 günde takvimde yayın görünmüyor.</p>
             ) : (

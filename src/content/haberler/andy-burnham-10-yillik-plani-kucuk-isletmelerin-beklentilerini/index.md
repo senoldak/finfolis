@@ -1,5 +1,5 @@
 ---
-title: "Andy Burnham'ın 10 yıllık planı küçük işletmelerin beklentilerini karşılamadı"
+title: "Andy Burnham'ın 10 Yıllık Planı Küçük İşletmelerin Beklentilerini Karşılamadı"
 description: "Başbakan Andy Burnham'ın açıkladığı 10 yıllık ekonomik plan, İngiltere'deki firmaların yüzde 99'unu oluşturan küçük ve orta ölçekli işletmeler tarafından yetersiz bulundu. İş dünyası temsilcileri, planın büyüme ve maliyet yönetimi konusunda somut adımlar içermediğini belirtiyor."
 date: 2026-12-18T17:02:40.000Z
 category: "ekonomi"

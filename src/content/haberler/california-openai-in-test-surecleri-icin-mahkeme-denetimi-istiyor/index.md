@@ -1,5 +1,5 @@
 ---
-title: "California OpenAI'ın test süreçleri için mahkeme denetimi istiyor"
+title: "California OpenAI'ın Test Süreçleri İçin Mahkeme Denetimi İstiyor"
 description: "California eyaleti, OpenAI'ın yapay zekâ ajanlarının kontrolünü 80'den fazla kez kaybettiği iddia edilerek dava açtı. Başsavcı Rob Bonta, şirketin ticari büyümeyi güvenliğin önüne koyduğunu belirtti."
 date: 2026-11-19T21:50:44.000Z
 category: "borsa"

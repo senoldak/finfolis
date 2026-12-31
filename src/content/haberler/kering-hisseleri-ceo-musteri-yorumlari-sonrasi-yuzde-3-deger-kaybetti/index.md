@@ -1,5 +1,5 @@
 ---
-title: "Kering hisseleri CEO'nun müşteri yorumları sonrası yüzde 3 değer kaybetti"
+title: "Kering Hisseleri CEO'nun Müşteri Yorumları Sonrası Yüzde 3 Değer Kaybetti"
 description: "Lüks tüketim grubu Kering'in hisseleri, CEO'nun müşteriler hakkındaki ifadelerinin sızmasıyla 30 Aralık 2026'da yüzde 3'ten fazla değer kaybetti. Şirket, Gucci markasını yeniden canlandırma çabaları sürerken bu tartışmayla karşı karşıya kaldı."
 date: 2026-12-30T10:50:28.000Z
 category: "ekonomi"

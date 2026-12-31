@@ -1,5 +1,5 @@
 ---
-title: "Allegro MicroSystems'in ikinci çeyrek satışları 276,9 milyon dolara ulaştı"
+title: "Allegro MicroSystems'in İkinci Çeyrek Satışları 276,9 Milyon Dolara Ulaştı"
 description: "Allegro MicroSystems, 2027 mali yılının ikinci çeyreğinde satışlarını yıllık bazda yüzde 29 artırarak 276,9 milyon dolara çıkardı. Şirket, bu dönemde yapay zekâ veri merkezleri ve otomotiv sektöründen gelen talebin etkili olduğunu bildirdi."
 date: 2026-11-14T18:51:07.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027 mali yılı üçüncü çeyrek"
   olay: "Şirket, 278 milyon dolar ile 288 milyon dolar arasında net satış öngörüyor."
-tablo: {"baslik":"Gelir kalemlerinde yıllık değişim","sutunlar":["Segment","Gelir (Milyon $)","Artış (%)"],"satirlar":[["Veri Merkezi","46","150"],["Endüstriyel ve Diğer","104,4","79"],["Otomotiv","172,5","11"]]}
+tablo: {"baslik":"Gelir Kalemlerinde Yıllık Değişim","sutunlar":["Segment","Gelir (Milyon $)","Artış (%)"],"satirlar":[["Veri Merkezi","46","150"],["Endüstriyel ve Diğer","104,4","79"],["Otomotiv","172,5","11"]]}
 why_matters: "Yapay zekâ altyapılarında artan güç yoğunluğu, güç yönetimi bileşenlerine olan ihtiyacı artırıyor. Otomotiv ve endüstriyel sektörlerdeki talep ise şirketin gelir kaynaklarını çeşitlendiriyor."
 key_points:
   - "Şirketin ikinci çeyrek net satışları yıllık yüzde 29 artışla 276,9 milyon dolara ulaştı."

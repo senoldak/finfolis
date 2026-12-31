@@ -1,5 +1,5 @@
 ---
-title: "Ford, Honda, Stellantis ve Volkswagen'den New Jersey'deki tamir yasasına dava"
+title: "Ford, Honda, Stellantis ve Volkswagen'den New Jersey'deki Tamir Yasasına Dava"
 description: "Ford, Honda, Stellantis ve Volkswagen, New Jersey'de yürürlüğe giren yeni bir araç tamir yasasını durdurmak için dava açtı. Otomotiv üreticileri, yasanın garanti ve geri çağırma işlemleri için yapılan ödemeleri artırdığını savunuyor."
 date: 2026-11-20T20:00:56.000Z
 category: "ekonomi"

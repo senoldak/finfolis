@@ -1,5 +1,5 @@
 ---
-title: "İngiltere FTSE 100 tüm zamanların en yüksek kapanışını gördü"
+title: "İngiltere FTSE 100 Tüm Zamanların En Yüksek Kapanışını Gördü"
 description: "İngiltere FTSE 100, 2 Aralık 2026 kapanışında 10.924,10 puan ile tüm zamanların en yüksek günlük kapanışına ulaştı; önceki rekor 10.910,60 puan idi."
 date: 2026-12-01T21:00:00.000Z
 category: "borsa"

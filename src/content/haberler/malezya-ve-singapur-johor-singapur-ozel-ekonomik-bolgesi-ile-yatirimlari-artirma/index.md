@@ -1,5 +1,5 @@
 ---
-title: "Malezya ve Singapur Johor-Singapur Özel Ekonomik Bölgesi ile yatırımları artırmayı hedefliyor"
+title: "Malezya ve Singapur Johor-Singapur Özel Ekonomik Bölgesi ile Yatırımları Artırmayı Hedefliyor"
 description: "Malezya ve Singapur, sınır ötesi ekonomik iş birliğiyle daha büyük yatırımları çekmeyi amaçlıyor. Johor-Singapur Özel Ekonomik Bölgesi'nde bugüne kadar 88,8 milyar RM tutarında yatırım onaylandı."
 date: 2026-11-27T08:05:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "28.755"
   - etiket: "Malezya büyüme oranı"
     deger: "Yüzde 5,6"
-tablo: {"baslik":"Johor-Singapur Özel Ekonomik Bölgesi verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Onaylanan yatırım","88,8 milyar RM"],["Hayata geçen yatırım","40,3 milyar RM"],["Potansiyel istihdam","28.755"],["Gerçekleşen istihdam","12.796"]]}
+tablo: {"baslik":"Johor-Singapur Özel Ekonomik Bölgesi Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Onaylanan yatırım","88,8 milyar RM"],["Hayata geçen yatırım","40,3 milyar RM"],["Potansiyel istihdam","28.755"],["Gerçekleşen istihdam","12.796"]]}
 why_matters: "Bu iş birliği, küresel tedarik zincirlerinin yeniden şekillendiği bir dönemde, komşu ülkelerin farklı ekonomik avantajlarını birleştirerek bölgesel rekabet gücünü artırma çabası açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Asya · Malezya ve Singapur Johor-Singapur Özel Ekonomik Bölgesi ile yatırımları artırmayı hedefliyor"

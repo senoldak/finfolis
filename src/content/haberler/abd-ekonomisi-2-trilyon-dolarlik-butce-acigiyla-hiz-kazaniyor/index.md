@@ -1,5 +1,5 @@
 ---
-title: "ABD ekonomisi 2 trilyon dolarlık bütçe açığıyla hız kazanıyor"
+title: "ABD Ekonomisi 2 Trilyon Dolarlık Bütçe Açığıyla Hız Kazanıyor"
 description: "ABD ekonomisi, yapay zekâ yatırımlarının yanı sıra federal bütçe açığının etkisiyle büyümesini sürdürüyor. 2026 mali yılında 2 trilyon dolara ulaşan bütçe açığı, ekonomiyi teşvik ediyor."
 date: 2026-12-07T18:25:00.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "5 trilyon dolar"
   - etiket: "İşsizlik oranı"
     deger: "yüzde 4"
-tablo: {"baslik":"Sağlık harcamalarında pay sahipleri","sutunlar":["Sektör","Pay (Yüzde)"],"satirlar":[["Federal Hükümet","31"],["Hanehalkı","28"],["Özel Sektör","18"]]}
-grafik: {"baslik":"2026 yılı harcama göstergeleri","simge":"lira","birimEtiket":"trilyon dolar","birim":0.25,"satirlar":[{"etiket":"Bütçe açığı","metin":"2","deger":2},{"etiket":"Sosyal yardım harcaması","metin":"5","deger":5}]}
+tablo: {"baslik":"Sağlık Harcamalarında Pay Sahipleri","sutunlar":["Sektör","Pay (Yüzde)"],"satirlar":[["Federal Hükümet","31"],["Hanehalkı","28"],["Özel Sektör","18"]]}
+grafik: {"baslik":"2026 Yılı Harcama Göstergeleri","simge":"lira","birimEtiket":"trilyon dolar","birim":0.25,"satirlar":[{"etiket":"Bütçe açığı","metin":"2","deger":2},{"etiket":"Sosyal yardım harcaması","metin":"5","deger":5}]}
 why_matters: "Federal bütçe açığının tarihi seviyelere ulaşması, hem ekonomik büyümeyi teşvik ediyor hem de borçlanma maliyetlerini artırarak piyasalar üzerinde uzun vadeli riskler oluşturuyor."
 key_points:
   - "2026 mali yılında federal bütçe açığı 2 trilyon dolara ulaştı."

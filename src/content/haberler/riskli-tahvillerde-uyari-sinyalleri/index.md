@@ -1,5 +1,5 @@
 ---
-title: "Riskli tahvillerde uyarı sinyalleri"
+title: "Riskli Tahvillerde Uyarı Sinyalleri"
 description: "Riskli tahvil piyasasında yatırımcıların daha yüksek getiri talep etmesiyle uyarı sinyalleri görülüyor. Yüksek getirili tahvillerin getirisi yüzde 8,1 seviyesine yükseldi."
 date: 2026-10-09T20:51:25.000Z
 category: "piyasalar"

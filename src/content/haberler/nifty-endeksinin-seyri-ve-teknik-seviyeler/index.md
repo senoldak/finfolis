@@ -1,5 +1,5 @@
 ---
-title: "Nifty endeksinin seyri ve teknik seviyeler"
+title: "Nifty Endeksinin Seyri ve Teknik Seviyeler"
 description: "Sudeep Shah'a göre Nifty endeksi 23.450 puanın üzerine çıkarsa 23.650 seviyesine ulaşabilir. Piyasalar yaklaşan banka bilançolarını ve yabancı yatırımcı hareketlerini izliyor."
 date: 2026-10-17T07:27:50.000Z
 category: "piyasalar"

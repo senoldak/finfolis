@@ -1,5 +1,5 @@
 ---
-title: "Alman teknoloji şirketi SAP çeyrek gelirinde 10 milyar euro sınırını aştı"
+title: "Alman Teknoloji Şirketi SAP Çeyrek Gelirinde 10 Milyar Euro Sınırını Aştı"
 description: "Avrupa'nın en büyük teknoloji şirketi SAP, ilk kez çeyrek gelirinde 10 milyar euro sınırını aştı ve 2026 yılı beklentilerini revize etti. Şirket, üçüncü çeyrek sonuçlarını paylaştı."
 date: 2026-10-21T20:22:57.000Z
 category: "ekonomi"

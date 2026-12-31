@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatlarında sert düşüş"
+title: "Altın Fiyatlarında Sert Düşüş"
 description: "Altın fiyatları, yapay zekâ hisselerindeki satış dalgası ve ABD Merkez Bankası'nın faiz artıracağına yönelik beklentilerle 14 ayın en düşük seviyesine geriledi. Ons altın haftalık bazda yüzde 9,4 değer kaybetti."
 date: 2026-11-21T05:14:11.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Aralık 2026"
   olay: "ABD Merkez Bankası'nın faiz kararı bekleniyor."
-grafik: {"baslik":"Değerli metallerde günlük düşüş","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Altın","metin":"3,0","deger":3},{"etiket":"Gümüş","metin":"4,1","deger":4.1},{"etiket":"Platin","metin":"3,4","deger":3.4},{"etiket":"Paladyum","metin":"2,1","deger":2.1}]}
+grafik: {"baslik":"Değerli Metallerde Günlük Düşüş","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Altın","metin":"3,0","deger":3},{"etiket":"Gümüş","metin":"4,1","deger":4.1},{"etiket":"Platin","metin":"3,4","deger":3.4},{"etiket":"Paladyum","metin":"2,1","deger":2.1}]}
 why_matters: "Altın fiyatlarındaki bu düşüş, hem yapay zekâ hisselerindeki satışların yarattığı nakit ihtiyacını hem de ABD Merkez Bankası'nın faiz politikasına yönelik piyasa beklentilerinin sıkılaştığını gösteriyor."
 key_points:
   - "Altın fiyatları 21 Kasım 2026'da 3.502,49 dolar ile 14 ayın en düşük seviyesine indi."

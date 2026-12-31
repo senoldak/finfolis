@@ -1,5 +1,5 @@
 ---
-title: "Apollo Micro Systems hisseleri eylül çeyreği sonuçlarıyla yükseldi"
+title: "Apollo Micro Systems Hisseleri Eylül Çeyreği Sonuçlarıyla Yükseldi"
 description: "Apollo Micro Systems hisseleri, eylül çeyreği sonuçlarının ardından salı günü yüzde 8,5 oranında değer kazandı. Şirketin net kârı yıllık bazda yüzde 55,6 artarak 484 milyon rupiye ulaştı."
 date: 2026-10-27T05:31:26.000Z
 category: "piyasalar"

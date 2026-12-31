@@ -1,5 +1,5 @@
 ---
-title: "David Jones gönüllü yönetime geçti"
+title: "David Jones Gönüllü Yönetime Geçti"
 description: "Avustralya'nın en eski perakendecisi David Jones, 188 yılın ardından gönüllü yönetime girdiğini duyurdu. Şirket, artan maliyetler ve yavaşlayan perakende satışlar nedeniyle bu kararı aldığını belirtti."
 date: 2026-11-05T10:05:16.000Z
 category: "ekonomi"

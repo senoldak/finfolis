@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği dijital euro için siyasi anlaşmaya vardığı"
+title: "Avrupa Birliği Dijital Euro İçin Siyasi Anlaşmaya Vardığı"
 description: "Avrupa Birliği ülkeleri ve Avrupa Parlamentosu üyeleri, dijital euronun yasal altyapısını oluşturan siyasi anlaşmaya 10 Aralık 2026 tarihinde ulaştı. 21 ülkelik para birimi bölgesinde kullanılacak olan dijital versiyon, mağazalarda, internette veya kişiden kişiye ücretsiz olarak sunulacak."
 date: 2026-12-10T06:45:56.000Z
 category: "ekonomi"

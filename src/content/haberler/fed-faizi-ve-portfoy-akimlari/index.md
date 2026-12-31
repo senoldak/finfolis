@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "Fed'in faiz artırdığı dokuz yılın altısında portföy girişi oldu"
 coverSitede: false
 uretim: yazi-isleri
-title: "Fed'in faiz artırdığı dokuz yılın altısında portföy girişi oldu"
+title: "Fed'in Faiz Artırdığı Dokuz Yılın Altısında Portföy Girişi Oldu"
 description: "Fed politika faizi hedefinin yıllık değişimi ile Türkiye ödemeler dengesindeki portföy yatırımları 2004–2025 yıllarında yan yana konduğunda tek yönlü bir eşleşme görülmüyor; en büyük girişler hedefin sıfıra yakın tutulduğu yıllarda."
 category: piyasalar
 why_matters: "ABD faizlerinin Türkiye'ye gelen portföy yatırımını belirlediği sık duyulan bir düşünce; iki resmî seriyi aynı yıllar için yan yana koymak, bu düşüncenin verideki karşılığının ne kadar karışık olduğunu gösteriyor."
@@ -24,7 +24,7 @@ Portföy yatırımı burada Türkiye Cumhuriyet Merkez Bankası'nın (TCMB) öde
 
 Bu yazı iki serinin aynı dönemlerde ne gösterdiğini anlatıyor. Bir serinin öbürüne yol açtığını söylemiyor. Fed'in kendi araştırma notlarından birinin bu konuda ne dediğini ise aşağıda ayrıca aktarıyoruz.
 
-## Yirmi iki yılın iki çizgisi
+## Yirmi İki Yılın İki Çizgisi
 
 Politika faizi hedefi 2003 yılı sonunda %1'di. Hedef 2006 yılı sonuna kadar adım adım %5,25'e çıktı, 2008 yılı sonunda ise hedef aralığının üst sınırı %0,25'e indi. Üst sınır Aralık 2015'e kadar orada kaldı.
 
@@ -40,7 +40,7 @@ Aynı yıllarda Türkiye'nin ödemeler dengesindeki net portföy akımı çok da
 
 İki çizgiyi üst üste koyduğumuzda ilk göze çarpan şey, en büyük girişlerin Fed hedefinin en düşük olduğu yıllara denk gelmesi. 2010–2014 yıllarında üst sınır her yıl sonunda %0,25'ti; bu beş yılın toplam girişi 123,53 milyar dolar. Ama aynı düşük düzey 2021 yılında da vardı ve o yıl net akım eksi 6,63 milyar dolar oldu.
 
-## Artış yılları: tek bir yön yok
+## Artış Yılları: Tek Bir Yön Yok
 
 Hedefin yükseldiği dokuz yıla tek tek bakınca tablo daha da karışıyor.
 
@@ -52,7 +52,7 @@ Son artış dönemi en hızlısıydı. 2022 yılında hedef 4,25 puan yükseldi;
 
 Dokuz yıldan çıkan tablo şöyle: Fed'in faiz artırdığı yılların çoğunda Türkiye'ye net giriş oldu, ancak artışın en büyük olduğu yıl en büyük çıkışla aynı yıla denk geldi. Artışın büyüklüğü ile akımın yönü arasında düzenli bir sıra da yok. 2015 yılında küçük bir artışla büyük bir çıkış, 2017 yılında daha büyük bir artışla büyük bir giriş aynı dönemin içinde yer alıyor.
 
-## İndirim yılları ve sıfıra yakın faiz
+## İndirim Yılları ve Sıfıra Yakın Faiz
 
 Hedefin düşürüldüğü altı yılda da tablo tek yönlü değil. 2007–2008 yıllarında hedef toplam 5 puan indi; Türkiye'de net akım 2007 yılında eksi 0,09 milyar dolar, 2008 yılında eksi 4,05 milyar dolar oldu. 2019–2020 yıllarındaki indirimlerle aynı dönemde de akım eksideydi: 2019 yılında eksi 1,33 milyar dolar, 2020 yılında eksi 8,97 milyar dolar.
 
@@ -65,7 +65,7 @@ Değişmeyen hedefle geçen yedi yıl ise toplamda en yüksek grubu oluşturuyor
 
 Grupların yıl sayıları farklı olduğu için toplamları doğrudan karşılaştırmak da yanıltıcı olabilir. Dokuz yıllık bir toplam ile altı yıllık bir toplam aynı ölçüde değil. Bu yüzden yukarıda yalnız toplamlara değil, yılların kaçında akımın artı ya da eksi olduğuna da baktık.
 
-## Akımın içinde ne var
+## Akımın İçinde Ne Var
 
 Portföy yatırımlarının iki ana parçası var: hisse senedi ve yatırım fonu payları ile borç senetleri. Türkiye'de akımın büyük kısmını yıllar boyunca borç senetleri taşıdı.
 
@@ -86,7 +86,7 @@ Borç senetlerinin içi de ayrışıyor. Genel hükümetin yurt içinde ihraç e
 
 Ayrım önemli, çünkü yurt dışında ihraç edilen borç senetleri yurt dışında yerleşik bir yatırımcının yurt içi piyasaya doğrudan girişi değil, Türkiye'deki bir kurumun dış piyasadan borçlanması. Ödemeler dengesi ikisini de aynı başlıkta topluyor.
 
-## Fed'in araştırma notu ne diyor
+## Fed'in Araştırma Notu Ne Diyor
 
 Fed Guvernörler Kurulu'nun yayımladığı FEDS Notes dizisindeki bir araştırma notu (görüşler yazarlarına ait) bu konudaki yaygın düşünceyi şöyle özetliyor: "Rising U.S. interest rates are often thought to be bad news for emerging market economies". Yani ABD faizlerinin yükselmesi genellikle gelişmekte olan ekonomiler için kötü haber olarak görülür.
 
@@ -94,7 +94,7 @@ Notun devamı ise tek yönlü bir ilişki kurmuyor. Notta, başka bazı dönemle
 
 Not Türkiye'ye özel değil ve portföy akımlarını tek başına ölçmüyor. Bizim tablomuz da notun bulgusunu sınamıyor. Yalnız şunu söyleyebiliriz: 2004–2006 yıllarındaki artışlarla aynı dönemde Türkiye'ye net giriş olması, notun iki binli yılların ortası için yaptığı genel gözlemle çelişmiyor.
 
-## Yıllık toplamların sakladıkları
+## Yıllık Toplamların Sakladıkları
 
 Bu karşılaştırmada verinin doğasından kaynaklanan birkaç sınır var.
 
@@ -110,7 +110,7 @@ Son olarak, yıllık net rakam brüt alım ve satımları birbirinden düşüyor
 
 Ödemeler dengesi verileri sonradan güncellenebiliyor. Burada kullanılan rakamlar Ekim 2026'da EVDS'den çekilen son hâlleri. Ayrıca Eylül 2026'daki Fed kararından sonraki ayların ödemeler dengesi verisi henüz yayımlanmadığı için o dönem tabloda yer almıyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Politika faizi hedefini FRED'deki iki seriden aldık: 2007 yılına kadar federal fon hedef oranı (DFEDTAR), sonrasında hedef aralığının üst sınırı (DFEDTARU). Her yıl için yılın son günündeki değeri kullandık ve bir önceki yıl sonuna göre farkı yüzde puanı olarak hesapladık. Farkı artı olan yılları artış, eksi olanları indirim, sıfır olanları değişmeyen yıl olarak grupladık. Portföy akımlarını TCMB ödemeler dengesi ayrıntılı sunumundaki portföy yatırımları başlığındaki net yükümlülük oluşumu kalemiyle, alt kalemlerini aynı tablonun hisse senedi, borç senedi ve sektör satırlarıyla EVDS'den çektik. Yıllık toplam için EVDS'nin on iki aylık toplam formülünün aralık değerini, son on iki ay için ağustos değerini kullandık. Grup toplamlarını yıllık toplamların toplamı, payları alt kalemin toplama oranı olarak hesapladık.
 

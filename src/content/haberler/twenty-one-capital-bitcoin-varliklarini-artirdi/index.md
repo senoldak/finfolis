@@ -1,5 +1,5 @@
 ---
-title: "Twenty One Capital Bitcoin varlıklarını artırdı"
+title: "Twenty One Capital Bitcoin Varlıklarını Artırdı"
 description: "Piyasadaki düşüş eğilimini değerlendiren Twenty One Capital, Bitcoin varlıklarına 10 milyon dolar değerinde ekleme yaptı. Şirketin toplam Bitcoin varlığı yaklaşık 43.841 adede ulaştı."
 date: 2026-11-21T08:00:38.000Z
 category: "kripto"

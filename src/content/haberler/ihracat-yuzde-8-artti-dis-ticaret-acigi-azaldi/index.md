@@ -1,5 +1,5 @@
 ---
-title: "İhracat yüzde 8 arttı dış ticaret açığı azaldı"
+title: "İhracat Yüzde 8 Arttı Dış Ticaret Açığı Azaldı"
 description: "Türkiye'nin mal ihracatı ekim ayında bir önceki yılın aynı ayına göre yüzde 8 artarak 25,87 milyar dolar oldu. Dış ticaret açığı ise yüzde 11,3 azalarak 6,71 milyar dolara geriledi."
 date: 2026-11-30T11:36:04.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.AFOBknSmVnbNrOxU.DPcMr6x+cL11fMd8gIpG9gJvv/qDGzeTcti1joy5QzegNro3g/jZIraE+eUe9QWzR7s7Vd/lcQIF7/wt1tj+xeYdnrSoS/K3lI6CKyG47zcmDbaSIqaX9Cwu+3wpe4bHtDMeaJyGSNO4QnA/ibO505Eu4Kb9Jv56PFadikMjfpLPXYk3a9zuJl6lFCmM0Rx4YflLBhJJvw=="
-tablo: {"baslik":"Ekim ayı dış ticaret verileri","sutunlar":["Gösterge","Tutar","Değişim"],"satirlar":[["İhracat","25,87 milyar dolar","Yüzde 8 artış"],["İthalat","32,58 milyar dolar","Yüzde 3,4 artış"],["Dış Ticaret Açığı","6,71 milyar dolar","Yüzde 11,3 azalış"]]}
+tablo: {"baslik":"Ekim Ayı Dış Ticaret Verileri","sutunlar":["Gösterge","Tutar","Değişim"],"satirlar":[["İhracat","25,87 milyar dolar","Yüzde 8 artış"],["İthalat","32,58 milyar dolar","Yüzde 3,4 artış"],["Dış Ticaret Açığı","6,71 milyar dolar","Yüzde 11,3 azalış"]]}
 why_matters: "Dış ticaret verileri, ülkenin ekonomik büyüme dinamikleri, üretim kapasitesi ve dış pazarlardaki talebin yönü hakkında temel göstergeler sunar."
 cover: kapak.png
 coverAlt: "Küresel · İhracat yüzde 8 arttı dış ticaret açığı azaldı"

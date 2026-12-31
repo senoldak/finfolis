@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda ticaret tarifeleri, hisse senedi hareketleri ve kripto para piyasasındaki gelişmeler öne çıktı · 25 Kasım, öğle"
+title: "Küresel Piyasalarda Ticaret Tarifeleri, Hisse Senedi Hareketleri ve Kripto Para Piyasasındaki Gelişmeler Öne Çıktı · 25 Kasım, Öğle"
 description: "Küresel piyasalarda ABD'nin yeni tarife planları, borsalardaki dalgalanmalar ve kripto para piyasasındaki gerileme dikkat çekti. Yatırımcılar makroekonomik verileri ve merkez bankası kararlarını takip ediyor."
 date: 2026-11-25T13:39:36.000Z
 category: "piyasalar"

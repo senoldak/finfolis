@@ -1,5 +1,5 @@
 ---
-title: "Gm sürücüsüz araç teknolojisi için 2028 yılını hedefliyor"
+title: "Gm Sürücüsüz Araç Teknolojisi İçin 2028 Yılını Hedefliyor"
 description: "General Motors Üst Yöneticisi Mary Barra, şirketin sürücüsüz araç teknolojisinde hedeflenen takvime uyduğunu belirtti. Teknoloji ilk olarak Cadillac Escalade IQ modelinde kullanılacak."
 date: 2026-10-13T00:24:23.000Z
 category: "piyasalar"

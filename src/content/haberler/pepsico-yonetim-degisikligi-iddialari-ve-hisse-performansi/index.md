@@ -1,5 +1,5 @@
 ---
-title: "PepsiCo'da yönetim değişikliği iddiaları ve hisse performansı"
+title: "PepsiCo'da Yönetim Değişikliği İddiaları ve Hisse Performansı"
 description: "PepsiCo, CEO Ramon Laguarta'nın yerine geçebilecek isimleri değerlendiriyor. Şirketin hisseleri üç yıl önceki zirvesinden yüzde 32 düştü."
 date: 2026-12-16T08:00:00.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 8,1"
   - etiket: "Coke pazar payı"
     deger: "yüzde 18,5"
-tablo: {"baslik":"ABD gazlı içecek pazar payı karşılaştırması","sutunlar":["Marka","Pazar Payı (Yüzde)"],"satirlar":[["Pepsi-Cola","8,1"],["Coca-Cola","18,5"]]}
-grafik: {"baslik":"ABD gazlı içecek pazarı hacim payı","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Coca-Cola","metin":"18,5","deger":18.5},{"etiket":"Pepsi-Cola","metin":"8,1","deger":8.1}]}
+tablo: {"baslik":"ABD Gazlı İçecek Pazar Payı Karşılaştırması","sutunlar":["Marka","Pazar Payı (Yüzde)"],"satirlar":[["Pepsi-Cola","8,1"],["Coca-Cola","18,5"]]}
+grafik: {"baslik":"ABD Gazlı İçecek Pazarı Hacim Payı","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Coca-Cola","metin":"18,5","deger":18.5},{"etiket":"Pepsi-Cola","metin":"8,1","deger":8.1}]}
 why_matters: "Şirketin yaşadığı hisse kaybı ve pazar payı düşüşü, yönetim değişikliği iddiaları ve aktivist yatırımcıların stratejik yeniden yapılandırma baskılarıyla birleşerek PepsiCo için kritik bir döneme işaret ediyor."
 key_points:
   - "PepsiCo hisseleri üç yıl önceki zirvesinden yüzde 32 değer kaybetti."

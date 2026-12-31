@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "Kiralık konut fiyatları ve reel kira artışı analizi"
 coverSitede: false
 uretim: yazi-isleri
-title: "Kiralık konut fiyatları ve reel kira artışı analizi"
+title: "Kiralık Konut Fiyatları ve Reel Kira Artışı Analizi"
 description: "Türkiye genelinde reel kiralar yıllık bazda yüzde -5,7 gerilerken İstanbul yıllık yüzde 6,4 reel artışla diğer büyükşehirlerden ayrıştı. Ortalama metrekare cari kira 295,1 TL oldu."
 category: ekonomi
 why_matters: "Kira artış oranlarının enflasyonun altında kalması kiracılar için reel bir nefes alanı yaratırken İstanbul'daki ters yönlü reel artış megakentte barınma maliyetlerinin ülke ortalamasından koptuğunu gösteriyor."
@@ -23,7 +23,7 @@ Buna karşılık, üç büyükşehir arasındaki ayrışma belirgin bir boyuta u
 ![Sütun grafik: İstanbul reel kira artışında diğer büyükşehirlerden ayrıştı: Reel Değişim: İzmir: %−9,5, Ankara: %−7,1, Türkiye: %−5,7, İstanbul: %6,4.](./graf-1.svg)
 *Yıllık reel kira değişimi, Eylül 2026. Kaynak: BETAM.*
 
-## Enflasyon karşısında reel kiraların seyri
+## Enflasyon Karşısında Reel Kiraların Seyri
 
 Eylül 2026 döneminde ortalama metrekare cari kira fiyatlarındaki aylık değişim ile aylık enflasyon oranı karşılaştırıldığında, kiraların genel fiyat artış hızına yetişemediği görülüyor. Türkiye genelindeki reel kira fiyat endeksi 165,6 puan seviyesine gerilemiş durumdadır. Bu endeks Eylül 2017 baz dönemine göre hesaplanmaktadır. Reel endeksin seyri, konut piyasasında geçmiş dönemlerde yaşanan hızlı yükselişlerin ardından enflasyon düzeltmesinin devreye girdiğini belgeliyor.
 
@@ -33,7 +33,7 @@ Nominal olarak kira bedelleri artmaya devam etse de, enflasyon karşısında ree
 
 Piyasadaki bu genel eğilim, konut arzının sınırlı olduğu bölgeler ile alternatif kiralık konut stokunun nispeten rahat olduğu kentler arasındaki makasın açılmasına neden oluyor. Enflasyonun yüksek seyrettiği bir ortamda kiraların reel olarak düşmesi, mülk sahiplerinin kira gelirlerinin satın alma gücünü koruyamadığı anlamına da geliyor. Makroekonomik dengelerde [politika faizi ile enflasyon farkı](/haber/politika-faizi-ile-enflasyon-farki-eylul-2026/) gibi göstergeler tasarruf tercihlerini etkilerken, konut piyasasında kira getirileri de bu faiz ortamından payını almaktadır. Bu durum, gayrimenkul yatırımı yapanların getiri hesaplarını doğrudan etkileyen bir parametredir.
 
-## Büyükşehirlerde kira artışlarının ayrışması
+## Büyükşehirlerde Kira Artışlarının Ayrışması
 
 Türkiye genelinde cari kira artış oranı bir önceki yılın aynı ayına kıyasla yüzde 22,4 olarak gerçekleşti. Ancak bu artış ülke sathına eşit dağılmadı. İstanbul'da yıllık cari kira artışı yüzde 38,0 gibi yüksek bir seviyede gerçekleşirken, Ankara'da yüzde 20,6 ve İzmir'de yüzde 17,3 olarak kaydedildi. Bu üç büyük ilin ortalamaları arasındaki fark, bölgesel ekonomik dinamiklerin ve kentsel dönüşüm süreçlerinin konut fiyatlamasına nasıl yansıdığını açıkça gösteriyor.
 
@@ -48,7 +48,7 @@ Buna karşılık en düşük yıllık kira artışları Eskişehir'de yüzde 13,
 
 Büyükşehirlerdeki bu fiyat hareketleri, Türkiye'de tek bir kira piyasasından bahsetmenin mümkün olmadığını, her kentin kendi iç dengelerine göre şekillendiğini belgeliyor. Sanayi yoğun kentler ile turizm odaklı kentler arasındaki kira farkları, iç talebin yöneldiği adresleri de haritalandırmaktadır.
 
-## Metrekare fiyatları ve hane bütçesine yansıması
+## Metrekare Fiyatları ve Hane Bütçesine Yansıması
 
 Konut piyasasında ilan edilen birim fiyatlar incelendiğinde, Türkiye genelinde ortalama kiralık konut metrekare cari fiyatı 295,1 TL oldu. Bu birim fiyat düzeyi, ülke genelinde yüz metrekare büyüklüğündeki standart bir konut için talep edilen ortalama kiranın yaklaşık otuz bin lira seviyesine ulaştığını gösteriyor.
 
@@ -63,7 +63,7 @@ Metrekare başına talep edilen kira bedelleri, hane bütçesi üzerinde barınm
 
 Fiyatların ulaştığı bu mutlak seviyeler, kiracıların konut tercihlerinde belirgin değişikliklere gitmesine yol açıyor. Merkezi semtlerden çeper ilçelere doğru yaşanan kayma, ulaşım maliyetleri ile kira tasarrufu arasındaki dengenin yeniden hesaplanmasını zorunlu kılıyor. Küçük metrekareli dairelere yöneliş ve ortak konut paylaşımı gibi eğilimler de bu yüksek metrekare fiyatlarının doğal bir sonucu olarak yaygınlaşıyor.
 
-## İlan yaşları ve piyasadaki talep yavaşlaması
+## İlan Yaşları ve Piyasadaki Talep Yavaşlaması
 
 Sektördeki canlılığın bir diğer kritik göstergesi ilanların yayında kalma süresidir. Kapatılan ilan yaşı, ilgili ayda kullanıcılar tarafından kapatılan kiralık ilanların ortalama kaç gün boyunca yayında kaldığını ölçmektedir. Türkiye genelinde kiralık konut kapatılan ilan yaşı bir önceki aya göre 0,8 gün uzayarak 28,0 gün seviyesine çıkmıştır.
 
@@ -78,7 +78,7 @@ Kapanma süresinin uzaması ve aylık talebin gerilemesi, kiralık konut piyasas
 
 Talep endeksindeki dönemsel dalgalanmalar, gayrimenkul sektöründe arz ve talep dengesinin anlık değil gecikmeli çalıştığını hatırlatıyor. Kiralama sezonunun kapanmasıyla birlikte kış aylarına girerken ilan yaşlarının daha da uzaması ve fiyat artış hızının ivme kaybetmesi geçmiş yıllardaki piyasa döngüleriyle uyumlu bir seyir sunmaktadır.
 
-## Ölçüm sınırları ve verinin gösterdikleri
+## Ölçüm Sınırları ve Verinin Gösterdikleri
 
 Bu analizde yer alan göstergeler, sahibinden.com platformunda kullanıcılara sunulan ilan fiyatlarına dayanmaktadır. İlan edilen fiyatlar ev sahiplerinin talep ettiği tutarları yansıtır; gerçekte kiralamanın hangi nihai bedel üzerinden tamamlandığı ilan verisinden doğrudan takip edilemez. Bu nedenle ilan fiyatları fiili piyasa eğilimlerini ve piyasanın yönünü yansıtmakla birlikte, gerçekleşen kira kontratlarıyla arasında pazarlık marjı bulunabilir.
 
@@ -86,7 +86,7 @@ Ayrıca bu veriler yeni kiraya verilen boş konutların fiyatlarını ölçer. T
 
 Çevrim içi platform verilerinin sağladığı en büyük avantaj, piyasanın anlık nabzını ve marjinal fiyat eğilimlerini gecikmesiz olarak yansıtmasıdır. Tüketici fiyatlarındaki genel katılık ve [çekirdek enflasyon göstergeleri](/haber/cekirdek-enflasyon-nedir-b-ve-c-endeksleri/) incelendiğinde, hizmetler sektöründeki fiyatlama davranışlarının kira üzerinde belirleyici olduğu görülmektedir. Yeni bir konut kiralamak isteyen bir bireyin karşılaşacağı gerçek piyasa fiyatı, geçmiş sözleşmelerin ağırlıklı ortalamasını içeren resmi anketlerden ziyade aktif ilanların sunduğu ortanca değerlerle daha yakından örtüşür. Bu ayrımın doğru yapılması, piyasa analizlerinin sıhhati açısından kritik önemdedir.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Veriler, Bahçeşehir Üniversitesi Ekonomik ve Toplumsal Araştırmalar Merkezi tarafından yayımlanan sahibindex Kiralık Konut Piyasası Görünümü Ekim 2026 raporundan alınmıştır. Ortalama metrekare fiyatları, sahibinden.com üzerindeki ilanların temizlenmesi ve tabakalanmış ortanca fiyat yöntemi uygulanmasıyla türetilmiştir.
 

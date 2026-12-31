@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları Bitcoin'deki düşüşle birlikte ons başına 3.770 doların üzerine çıktı"
+title: "Altın Fiyatları Bitcoin'deki Düşüşle Birlikte Ons Başına 3.770 Doların Üzerine Çıktı"
 description: "Kripto para piyasasındaki çözülmenin ardından güvenli limana yönelen yatırımcılar altını yukarı taşıdı. Bitcoin ise yüzde 14'ten fazla değer kaybetti."
 date: 2026-12-04T00:40:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Tether, Ethena Labs yatırımıyla merkeziyetsiz finans alanını genişletmeyi hedefliyor"
+title: "Tether, Ethena Labs Yatırımıyla Merkeziyetsiz Finans Alanını Genişletmeyi Hedefliyor"
 description: "Stablecoin ihraççısı Tether, merkeziyetsiz finans piyasalarındaki payını artırmak amacıyla Ethena Labs'e stratejik yatırım yapacağını açıkladı. Bu adım, iki şirketin stablecoin pazarındaki ticari ilişkilerini daha da derinleştirecek."
 date: 2026-12-08T19:36:24.000Z
 category: "kripto"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "2027 yılının ilk çeyreği"
   olay: "Ethena yeni bir kredi işi başlatacak."
-tablo: {"baslik":"stablecoin piyasa değerleri","sutunlar":["stablecoin","piyasa değeri"],"satirlar":[["usdt","171,8 milyar dolar"],["usde","4,58 milyar dolar"],["usdtb","349 milyon dolar"]]}
+tablo: {"baslik":"Stablecoin Piyasa Değerleri","sutunlar":["stablecoin","piyasa değeri"],"satirlar":[["usdt","171,8 milyar dolar"],["usde","4,58 milyar dolar"],["usdtb","349 milyon dolar"]]}
 why_matters: "Bu yatırım, piyasanın en büyük stablecoin ihraççısı ile önemli bir DeFi protokolü arasındaki ticari bağı güçlendirerek merkeziyetsiz finans ekosistemindeki likidite ve kredi yapılarını doğrudan etkiliyor."
 key_points:
   - "Tether, Ethena Labs'e stratejik yatırım yapacağını açıkladı."

@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda yapay zekâ ve enflasyon kaygısı · 11 Aralık, açılış"
+title: "Küresel Piyasalarda Yapay Zekâ ve Enflasyon Kaygısı · 11 Aralık, Açılış"
 description: "Küresel piyasalarda yapay zekâ endişeleri ve enflasyon beklentileri teknoloji hisselerini ve emtia fiyatlarını etkiledi. Türkiye ekonomisine ilişkin büyüme tahminleri ve enflasyon öngörüleri güncellendi."
 date: 2026-12-11T08:33:13.000Z
 category: "ekonomi"

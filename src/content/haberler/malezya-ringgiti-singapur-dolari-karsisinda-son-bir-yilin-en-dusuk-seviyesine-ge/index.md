@@ -1,5 +1,5 @@
 ---
-title: "Malezya ringgiti Singapur doları karşısında son bir yılın en düşük seviyesine geriledi"
+title: "Malezya Ringgiti Singapur Doları Karşısında Son Bir Yılın En Düşük Seviyesine Geriledi"
 description: "Malezya ringgiti, olası ABD gümrük vergileri ve çip ihracatı kısıtlamaları endişeleriyle 2 Aralık 2026 tarihinde bir yılın en düşük seviyesini gördü. Para birimi, yıl başından bu yana yaklaşık yüzde 2 değer kaybetti."
 date: 2026-12-02T10:00:00.000Z
 category: "ekonomi"

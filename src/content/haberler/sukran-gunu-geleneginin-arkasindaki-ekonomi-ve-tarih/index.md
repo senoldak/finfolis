@@ -1,5 +1,5 @@
 ---
-title: "Şükran Günü geleneğinin arkasındaki ekonomi ve tarih"
+title: "Şükran Günü Geleneğinin Arkasındaki Ekonomi ve Tarih"
 description: "Bildiğimiz Şükran Günü, 19. yüzyılda bir kadın dergisi editörünün beş başkana yaptığı lobi çalışmalarıyla şekillendi. Bayram, zamanla göçmenlerin ulusal kültüre uyum sağlamasında bir araç olarak kullanıldı."
 date: 2026-11-26T10:00:00.000Z
 category: "ekonomi"

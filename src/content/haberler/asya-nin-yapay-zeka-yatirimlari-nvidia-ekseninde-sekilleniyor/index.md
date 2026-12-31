@@ -1,5 +1,5 @@
 ---
-title: "Asya'nın yapay zekâ yatırımları Nvidia ekseninde şekilleniyor"
+title: "Asya'nın Yapay Zekâ Yatırımları Nvidia Ekseninde Şekilleniyor"
 description: "Jensen Huang'ın Nvidia'daki göreve dönüşü küresel piyasalarda hareketliliğe yol açarken, Asya'nın yapay zekâ sektörünün bu şirkete duyduğu bağımlılık tartışılıyor. Bölgedeki veri merkezi yatırımları 2025 yılında 11,6 milyar dolara ulaştı."
 date: 2026-11-26T23:08:12.000Z
 category: "ekonomi"

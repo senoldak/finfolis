@@ -1,5 +1,5 @@
 ---
-title: "Ham petrol vadeli işlem sözleşmeleri Suudi Arabistan'daki rafineri saldırısının ardından yükseldi"
+title: "Ham Petrol Vadeli İşlem Sözleşmeleri Suudi Arabistan'daki Rafineri Saldırısının Ardından Yükseldi"
 description: "Suudi Arabistan'daki bir rafineriye düzenlenen saldırının ardından ham petrol vadeli işlem fiyatları yükseliş gösterdi. Aralık vadeli Brent petrol 115,52 dolar seviyesinde işlem gördü."
 date: 2026-10-28T04:45:02.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Nasdaq Bileşik son bir yılın zirvesinden yüzde 10'un üzerinde geriledi"
+title: "Nasdaq Bileşik Son Bir Yılın Zirvesinden Yüzde 10'un Üzerinde Geriledi"
 description: "Nasdaq Bileşik, son 12 ayın en yüksek kapanışı olan 27.599,79 puan seviyesinin yüzde 10,9 altında; son kapanış 24.579,42 puan."
 date: 2026-11-05T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Alman yazılım şirketi SAP çeyreklik gelirinde 10 milyar euro sınırını aştı"
+title: "Alman Yazılım Şirketi SAP Çeyreklik Gelirinde 10 Milyar Euro Sınırını Aştı"
 description: "Avrupa'nın en büyük teknoloji şirketi SAP, üçüncü çeyrekte 10 milyar euro gelir elde ederek rekor kırdı ve 2026 yılı görünümünü yukarı yönlü revize etti. Şirket yöneticileri bulut gelirlerindeki artışta yapay zekanın ana sürükleyici olduğunu belirtti."
 date: 2026-10-22T00:05:00.000Z
 category: "ekonomi"

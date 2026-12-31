@@ -1,5 +1,5 @@
 ---
-title: "Federal düzenleyiciler United Fidelity Bank'a el koydu"
+title: "Federal Düzenleyiciler United Fidelity Bank'a el Koydu"
 description: "Federal düzenleyiciler, United Fidelity Bank'ı kapatarak el koydu ve First Citizens Bank tüm mevduat ve varlıkları devraldı. Bu gelişme 2026 yılındaki en büyük banka iflası olarak kayda geçti."
 date: 2026-11-29T20:53:16.000Z
 category: "ekonomi"

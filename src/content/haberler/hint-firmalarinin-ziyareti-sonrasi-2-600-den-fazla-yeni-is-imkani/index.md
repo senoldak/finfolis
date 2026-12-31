@@ -1,5 +1,5 @@
 ---
-title: "Hint firmalarının ziyareti sonrası 2.600'den fazla yeni iş imkânı yaratılacak"
+title: "Hint Firmalarının Ziyareti Sonrası 2.600'den Fazla Yeni İş İmkânı Yaratılacak"
 description: "İngiltere Şansölyesi John Healey'nin Delhi ziyareti yaklaşık 500 milyon sterlin ticaret ve yatırım üretti. Ziyaret sonrasında Hint şirketleri Birleşik Krallık'ta 2.600'den fazla istihdam sağlayacak."
 date: 2026-12-10T07:58:30.000Z
 category: "ekonomi"

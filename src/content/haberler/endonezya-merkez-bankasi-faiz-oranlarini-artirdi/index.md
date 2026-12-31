@@ -1,5 +1,5 @@
 ---
-title: "Endonezya Merkez Bankası faiz oranlarını artırdı"
+title: "Endonezya Merkez Bankası Faiz Oranlarını Artırdı"
 description: "Endonezya Merkez Bankası, yerel para birimi rupiyi desteklemek amacıyla politika faizini 25 baz puan artırarak yüzde 6 seviyesine yükseltti. Karar, ülkede yaşanan siyasi belirsizliklerin ardından geldi."
 date: 2026-11-18T08:43:23.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 6,75"
   - etiket: "Gecelik mevduat faizi"
     deger: "yüzde 5,25"
-grafik: {"baslik":"Endonezya Merkez Bankası faiz oranları","simge":"banka","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Politika faizi","metin":"6","deger":6},{"etiket":"Gecelik kredi faizi","metin":"6,75","deger":6.75},{"etiket":"Gecelik mevduat faizi","metin":"5,25","deger":5.25}]}
+grafik: {"baslik":"Endonezya Merkez Bankası Faiz Oranları","simge":"banka","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Politika faizi","metin":"6","deger":6},{"etiket":"Gecelik kredi faizi","metin":"6,75","deger":6.75},{"etiket":"Gecelik mevduat faizi","metin":"5,25","deger":5.25}]}
 why_matters: "Merkez bankasının faiz artışı, yerel para birimindeki değer kaybını durdurmak ve siyasi belirsizliklerin yarattığı piyasa oynaklığını dengelemek amacıyla atılmış bir adım olarak öne çıkıyor."
 key_points:
   - "Politika faizi 25 baz puan artırılarak yüzde 6 seviyesine yükseltildi."

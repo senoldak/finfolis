@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları diplomasi adımlarıyla geriledi"
+title: "Petrol Fiyatları Diplomasi Adımlarıyla Geriledi"
 description: "Orta Doğu'da artan diplomatik çabaların tedarik endişelerini hafifletmesiyle petrol fiyatları salı günü düştü. Uluslararası gösterge Brent ham petrolünün varil fiyatı yüzde 0,87 düşüşle 114,80 dolara geriledi."
 date: 2026-10-27T06:41:09.000Z
 category: "piyasalar"

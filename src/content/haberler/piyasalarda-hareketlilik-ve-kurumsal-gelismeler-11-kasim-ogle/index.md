@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda hareketlilik ve kurumsal gelişmeler · 11 Kasım, öğle"
+title: "Piyasalarda Hareketlilik ve Kurumsal Gelişmeler · 11 Kasım, Öğle"
 description: "Küresel piyasalarda teknoloji hisseleri ve endeksler yükseliş eğilimi gösterirken, merkez bankası yetkilileri enflasyonla mücadele mesajlarını sürdürüyor. Türkiye'de ise BDDK başkanlığında görev değişimi yaşanırken, rekabet kurumları büyük birleşmeleri mercek altına alıyor."
 date: 2026-11-11T11:13:31.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Brezilya'nın en büyük kripto para borsası güvenlik olayı nedeniyle para yatırma ve çekme işlemlerini durdurdu"
+title: "Brezilya'nın En Büyük Kripto Para Borsası Güvenlik Olayı Nedeniyle Para Yatırma ve Çekme İşlemlerini Durdurdu"
 description: "Brezilya merkezli kripto para borsası Mercado Bitcoin, bir güvenlik olayı nedeniyle para yatırma ve çekme işlemlerini askıya aldı. Blockchain güvenlik firması Hypernative olayla bağlantılı şüpheli transferlerin 40 milyon doların üzerinde olduğunu tahmin ediyor."
 date: 2026-11-02T16:09:05.000Z
 category: "kripto"

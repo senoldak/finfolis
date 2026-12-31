@@ -1,5 +1,5 @@
 ---
-title: "Menkul kıymetler ve borsa komisyonu üç kat kaldıraçlı kripto fonlarının listelenmesini onayladı"
+title: "Menkul Kıymetler ve Borsa Komisyonu Üç Kat Kaldıraçlı Kripto Fonlarının Listelenmesini Onayladı"
 description: "Menkul Kıymetler ve Borsa Komisyonu, Volatility Shares şirketinin üç kat kaldıraçlı altı borsa yatırım ürününün listelenmesini onayladı. Fonlar onay almasına rağmen henüz işlem görmeye başlayamazken, ticaret için kayıt beyanlarının yürürlüğe girmesi bekleniyor."
 date: 2026-10-25T09:15:51.000Z
 category: "kripto"

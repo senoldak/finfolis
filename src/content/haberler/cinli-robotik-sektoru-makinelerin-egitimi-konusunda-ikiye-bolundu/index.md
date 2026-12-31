@@ -1,5 +1,5 @@
 ---
-title: "Çinli robotik sektörü makinelerin eğitimi konusunda ikiye bölündü"
+title: "Çinli Robotik Sektörü Makinelerin Eğitimi Konusunda İkiye Bölündü"
 description: "Çinli robotik şirketleri makinelerin insanları taklit ederek mi yoksa kendi başlarına mı öğreneceği konusunda farklı görüşler savunuyor. Çinli şirketler 2026 yılının ilk yarısında dünya genelindeki insansı robot sevkiyatının yüzde 95'ini gerçekleştirdi."
 date: 2026-12-02T16:49:53.000Z
 category: "ekonomi"

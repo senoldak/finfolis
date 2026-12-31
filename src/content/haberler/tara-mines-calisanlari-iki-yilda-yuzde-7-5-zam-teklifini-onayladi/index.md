@@ -1,5 +1,5 @@
 ---
-title: "Tara Mines çalışanları iki yılda yüzde 7,5 zam teklifini onayladı"
+title: "Tara Mines Çalışanları İki Yılda Yüzde 7,5 Zam Teklifini Onayladı"
 description: "Siptu üyelerinin yüzde 98'i, iki yıla yayılacak ve yıl başından itibaren geriye dönük uygulanacak maaş artışı teklifini kabul etti. Anlaşma ayrıca yeni bir kâr paylaşımı düzenlemesini de içeriyor."
 date: 2026-12-14T16:15:27.000Z
 category: "ekonomi"

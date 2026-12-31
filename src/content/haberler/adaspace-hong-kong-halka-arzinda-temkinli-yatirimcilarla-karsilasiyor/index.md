@@ -1,5 +1,5 @@
 ---
-title: "Adaspace Hong Kong halka arzında temkinli yatırımcılarla karşılaşıyor"
+title: "Adaspace Hong Kong Halka Arzında Temkinli Yatırımcılarla Karşılaşıyor"
 description: "Uzay ve yapay zeka teknolojileri alanında faaliyet gösteren Adaspace, halka arzında perakende dilim hedefinin altında kalarak yaklaşık 87 milyon Hong Kong doları marj finansmanı siparişi çekti. Şirket, en az 15 milyar Hong Kong doları piyasa değerlemesiyle en fazla 1 milyar Hong Kong doları toplamayı amaçlıyor."
 date: 2026-11-10T05:00:23.000Z
 category: "ekonomi"

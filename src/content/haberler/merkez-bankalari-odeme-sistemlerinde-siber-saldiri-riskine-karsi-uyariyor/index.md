@@ -1,5 +1,5 @@
 ---
-title: "Merkez bankaları ödeme sistemlerinde siber saldırı riskine karşı uyarıyor"
+title: "Merkez Bankaları Ödeme Sistemlerinde Siber Saldırı Riskine Karşı Uyarıyor"
 description: "Merkez bankalarının büyük çoğunluğu, 24 saatlik bir ödeme sistemi kesintisinin finansal istikrar için kritik bir tehdit oluşturduğunu belirtiyor. 1 Aralık 2026 tarihli rapora göre, kurumların sadece yüzde 8'i büyük bir kesinti anında çevrim dışı ödeme seçeneklerinin yaygın olacağını öngörüyor."
 date: 2026-12-05T11:12:09.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 8"
   - etiket: "Visa yıllık ödeme hacmi"
     deger: "15 trilyon dolar"
-grafik: {"baslik":"Merkez bankalarının büyük kesinti anında çevrim dışı ödeme beklentisi","simge":"banka","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Yaygın erişim","metin":"8","deger":8},{"etiket":"Sınırlı veya özel erişim","metin":"46","deger":46},{"etiket":"Erişim yok","metin":"46","deger":46}]}
+grafik: {"baslik":"Merkez Bankalarının Büyük Kesinti Anında Çevrim Dışı Ödeme Beklentisi","simge":"banka","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Yaygın erişim","metin":"8","deger":8},{"etiket":"Sınırlı veya özel erişim","metin":"46","deger":46},{"etiket":"Erişim yok","metin":"46","deger":46}]}
 why_matters: "Nakit kullanımının azalması ve ödeme sistemlerinin az sayıda sağlayıcıda toplanması, siber saldırı kaynaklı bir kesintinin finansal istikrar üzerindeki etkisini artırarak merkez bankalarını yeni güvenlik ve yedekleme çözümleri aramaya zorluyor."
 key_points:
   - "Merkez bankalarının yüzde 70'inden fazlası 24 saatlik ödeme sistemi kesintisini kritik tehdit olarak görüyor."

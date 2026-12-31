@@ -1,5 +1,5 @@
 ---
-title: "Vaibhav Global hisseleri Hindistan-ABD ticaret anlaşmasıyla yükseldi"
+title: "Vaibhav Global Hisseleri Hindistan-ABD Ticaret Anlaşmasıyla Yükseldi"
 description: "Vaibhav Global hisseleri, Hindistan ile ABD arasında imzalanan ticaret anlaşması ve altın fiyatlarındaki düşüşün etkisiyle 15 Aralık 2026 tarihinde yüzde 12'nin üzerinde değer kazandı. Şirket hisseleri gün içinde 171,97 seviyesini gördü."
 date: 2026-12-15T06:09:25.000Z
 category: "piyasalar"

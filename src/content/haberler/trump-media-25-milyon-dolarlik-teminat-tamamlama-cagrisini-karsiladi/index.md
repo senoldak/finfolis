@@ -1,5 +1,5 @@
 ---
-title: "Trump Media 25 milyon dolarlık teminat tamamlama çağrısını karşıladı"
+title: "Trump Media 25 Milyon Dolarlık Teminat Tamamlama Çağrısını Karşıladı"
 description: "Trump Media & Technology Group, kripto para birimi teminatlı kredisi için gelen 25 milyon dolarlık teminat tamamlama çağrısını 4 Aralık 2026 tarihinde karşıladı. Şirket, hafta başında Blockchain.com ve Coinbase'den toplam 450 milyon dolarlık kredi almıştı."
 date: 2026-12-05T01:50:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 20'nin üzerinde"
   - etiket: "Trump Media yıllık hisse kaybı"
     deger: "yüzde 70"
-tablo: {"baslik":"Kredi sağlayan kuruluşlar","sutunlar":["Kuruluş","Kredi Tutarı (Dolar)"],"satirlar":[["Coinbase","250 milyon"],["Blockchain.com","200 milyon"]]}
+tablo: {"baslik":"Kredi Sağlayan Kuruluşlar","sutunlar":["Kuruluş","Kredi Tutarı (Dolar)"],"satirlar":[["Coinbase","250 milyon"],["Blockchain.com","200 milyon"]]}
 why_matters: "Kripto para teminatlı kredilerde, varlık fiyatlarındaki sert düşüşler teminat değerini azaltarak borçluların ek ödeme yapmasına veya varlıklarının satılması riskiyle karşılaşmasına neden olabilmektedir."
 key_points:
   - "Trump Media, 25 milyon dolarlık teminat tamamlama çağrısını 4 Aralık 2026'da karşıladı."

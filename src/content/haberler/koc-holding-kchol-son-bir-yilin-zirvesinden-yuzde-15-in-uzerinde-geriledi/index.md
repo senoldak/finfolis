@@ -1,5 +1,5 @@
 ---
-title: "Koç Holding (KCHOL) son bir yılın zirvesinden yüzde 15'in üzerinde geriledi"
+title: "Koç Holding (KCHOL) Son Bir Yılın Zirvesinden Yüzde 15'in Üzerinde Geriledi"
 description: "Koç Holding (KCHOL), son 12 ayın en yüksek kapanışı olan 225,50 TL seviyesinin yüzde 17 altında; son kapanış 187,20 TL."
 date: 2026-11-19T21:00:00.000Z
 category: "borsa"

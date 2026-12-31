@@ -1,5 +1,5 @@
 ---
-title: "Buğday fiyatları son bir yılın zirvesinden yüzde 16,1 geriledi"
+title: "Buğday Fiyatları Son Bir Yılın Zirvesinden Yüzde 16,1 Geriledi"
 description: "Buğday fiyatları 20 Ekim 2026 tarihinde 643,25 sent seviyesinden kapandı. Son bir yılın zirvesine göre düşüş yüzde 16,1 oldu."
 date: 2026-10-19T21:00:00.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Pfizer 2026 yılı beklentilerini yükseltti"
+title: "Pfizer 2026 Yılı Beklentilerini Yükseltti"
 description: "Pfizer, güçlü üçüncü çeyrek sonuçlarının ardından 2026 yılı kar ve gelir tahminlerini yukarı yönlü revize etti. Şirket, yıllık satış hedefini 62 milyar dolar ile 64 milyar dolar aralığına çıkardı."
 date: 2026-11-03T14:40:28.000Z
 category: "ekonomi"

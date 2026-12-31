@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de bazı sağlık kurumları Palantir'in hasta verisi teknolojisini reddediyor"
+title: "İngiltere'de Bazı Sağlık Kurumları Palantir'in Hasta Verisi Teknolojisini Reddediyor"
 description: "İngiltere'deki bazı NHS kuruluşu, ABD'li teknoloji şirketi Palantir'in hasta verisi platformunu mevcut sistemlerden daha iyi olmadığı gerekçesiyle kullanmıyor. Tartışmalı platform için 330 milyon sterlinlik bütçe ayrılmış durumda."
 date: 2026-10-17T06:00:24.000Z
 category: "ekonomi"

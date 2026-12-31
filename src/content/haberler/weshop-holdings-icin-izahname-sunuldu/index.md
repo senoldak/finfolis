@@ -1,5 +1,5 @@
 ---
-title: "WeShop Holdings için izahname sunuldu"
+title: "WeShop Holdings İçin İzahname Sunuldu"
 description: "WeShop Holdings Limited, A sınıfı olağan hisselerinin satışı için izahname sundu. Dosyada şirketin hisse detayları ve satış süreçleri yer aldı."
 date: 2026-10-13T21:22:48.000Z
 category: "borsa"

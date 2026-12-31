@@ -1,5 +1,5 @@
 ---
-title: "Nifty şirketlerinin kar büyümesinin aralık çeyreğinde yavaşlaması bekleniyor"
+title: "Nifty Şirketlerinin Kar Büyümesinin Aralık Çeyreğinde Yavaşlaması Bekleniyor"
 description: "Nifty 50 şirketlerinin kâr büyümesinin, yükselen enflasyon ve artan maliyetler nedeniyle aralık çeyreğinde yüzde 15-17 seviyesine gerilemesi bekleniyor. En son ikinci çeyrekte bu oran yüzde 27 olarak gerçekleşmişti."
 date: 2026-11-29T08:00:56.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 18"
   - etiket: "Ekim Enflasyonu"
     deger: "yüzde 6,09"
-tablo: {"baslik":"Nifty 50 şirketlerinin kar büyüme oranları","sutunlar":["Dönem","Büyüme Oranı"],"satirlar":[["Q1FY27","yüzde 18"],["Q2FY27","yüzde 27"],["Q3FY27 (Beklenti)","yüzde 15-17"]]}
+tablo: {"baslik":"Nifty 50 Şirketlerinin Kar Büyüme Oranları","sutunlar":["Dönem","Büyüme Oranı"],"satirlar":[["Q1FY27","yüzde 18"],["Q2FY27","yüzde 27"],["Q3FY27 (Beklenti)","yüzde 15-17"]]}
 why_matters: "Artan enflasyon ve girdi maliyetleri, şirketlerin kar marjlarını baskılayarak borsa üzerindeki genel büyüme ivmesini yavaşlatıyor."
 key_points:
   - "Nifty kar büyümesinin aralık çeyreğinde yüzde 15-17 seviyesine yavaşlaması bekleniyor."

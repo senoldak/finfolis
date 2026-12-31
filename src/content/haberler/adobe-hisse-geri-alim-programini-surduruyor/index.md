@@ -1,5 +1,5 @@
 ---
-title: "Adobe hisse geri alım programını sürdürüyor"
+title: "Adobe Hisse Geri Alım Programını Sürdürüyor"
 description: "Adobe, piyasadaki yapay zekâ endişelerine karşı 25 milyar dolarlık hisse geri alım programını kullanıyor. Şirket, 2030 yılına kadar devam edecek bu programla kendi hisselerini desteklemeyi hedefliyor."
 date: 2026-12-05T15:18:51.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "9 Aralık 2026"
   olay: "Şirketin bir sonraki çeyrek finansal sonuçlarını açıklaması bekleniyor."
-tablo: {"baslik":"2026 mali yılı geri alım verileri","sutunlar":["Kategori","Değer"],"satirlar":[["Dokuz aylık geri alım","6,82 milyar dolar"],["Geri alınan hisse miktarı","26,1 milyon"],["Kalan bütçe (Ağustos 2026)","24,55 milyar dolar"]]}
+tablo: {"baslik":"2026 Mali Yılı Geri Alım Verileri","sutunlar":["Kategori","Değer"],"satirlar":[["Dokuz aylık geri alım","6,82 milyar dolar"],["Geri alınan hisse miktarı","26,1 milyon"],["Kalan bütçe (Ağustos 2026)","24,55 milyar dolar"]]}
 why_matters: "Adobe'nin hisse geri alım programı, şirketin kendi hisselerine yönelik yaklaşımını ortaya koyarken, üretken yapay zekânın iş modeli üzerindeki etkilerine dair piyasa tartışmaları devam ediyor."
 key_points:
   - "25 milyar dolarlık geri alım programı 2030 yılına kadar devam edecek."

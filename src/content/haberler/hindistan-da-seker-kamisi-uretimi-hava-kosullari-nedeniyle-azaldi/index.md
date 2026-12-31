@@ -1,5 +1,5 @@
 ---
-title: "Hindistan'da şeker kamışı üretimi hava koşulları nedeniyle azaldı"
+title: "Hindistan'da Şeker Kamışı Üretimi Hava Koşulları Nedeniyle Azaldı"
 description: "El Niño hava olayının yol açtığı kuraklık, Hindistan'da şeker kamışı rekoltesini düşürerek fiyatları yukarı taşıdı. Küresel piyasalarda şeker fiyatları ekim ayında yüzde 6,6 oranında artış gösterdi."
 date: 2026-11-10T18:57:56.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Şubat 2027"
   olay: "Dünya Meteoroloji Örgütü'ne göre El Niño etkisinin sürmesi bekleniyor."
-tablo: {"baslik":"Şeker fiyatlarındaki değişimler","sutunlar":["Gösterge","Dönem","Değişim"],"satirlar":[["Küresel şeker fiyatları","Ekim","Yüzde 6,6"],["Hindistan şeker fiyatları","Ağustos","Yüzde 30'dan fazla"]]}
+tablo: {"baslik":"Şeker Fiyatlarındaki Değişimler","sutunlar":["Gösterge","Dönem","Değişim"],"satirlar":[["Küresel şeker fiyatları","Ekim","Yüzde 6,6"],["Hindistan şeker fiyatları","Ağustos","Yüzde 30'dan fazla"]]}
 why_matters: "Hindistan'ın dünyanın en büyük şeker tüketicisi olması nedeniyle, ülkedeki üretim düşüşü ve fiyat artışları küresel gıda enflasyonu üzerinde baskı oluşturmaktadır."
 key_points:
   - "Küresel şeker fiyatları ekim ayında yüzde 6,6 artış gösterdi."

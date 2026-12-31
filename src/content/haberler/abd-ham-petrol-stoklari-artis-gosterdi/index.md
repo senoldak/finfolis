@@ -1,5 +1,5 @@
 ---
-title: "ABD ham petrol stokları artış gösterdi"
+title: "ABD Ham Petrol Stokları Artış Gösterdi"
 description: "ABD Enerji Bilgi İdaresi verilerine göre, 4 Aralık ile biten haftada ülkedeki ham petrol stokları 2,4 milyon varil yükseldi. Bu artışla birlikte ticari stoklar toplam 424,6 milyon varile ulaştı."
 date: 2026-12-09T15:44:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "4,4 milyon varil"
   - etiket: "Distilat stok artışı"
     deger: "5,9 milyon varil"
-tablo: {"baslik":"Stok değişimleri karşılaştırması","sutunlar":["Ürün","Değişim (Milyon Varil)"],"satirlar":[["Ham Petrol","2,4"],["Benzin","4,4"],["Orta Distilat","5,9"]]}
+tablo: {"baslik":"Stok Değişimleri Karşılaştırması","sutunlar":["Ürün","Değişim (Milyon Varil)"],"satirlar":[["Ham Petrol","2,4"],["Benzin","4,4"],["Orta Distilat","5,9"]]}
 why_matters: "Stok verileri, ABD'deki arz-talep dengesini ve piyasa beklentilerini yansıttığı için enerji piyasalarında yakından takip edilmektedir."
 key_points:
   - "Ham petrol stokları 2,4 milyon varil artışla 424,6 milyon varile ulaştı."

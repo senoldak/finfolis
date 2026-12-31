@@ -1,5 +1,5 @@
 ---
-title: "Kingdom Holding Riyad Bank'ın yüzde 17 hissesini satın alıyor"
+title: "Kingdom Holding Riyad Bank'ın Yüzde 17 Hissesini Satın Alıyor"
 description: "Prens el-Velid bin Talal'ın kontrolündeki Kingdom Holding, Kamu Yatırım Fonu (PIF) ile 3,8 milyar dolarlık ön anlaşma imzaladı."
 date: 2026-12-13T09:12:32.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "13 Aralık 2026"
   olay: "Anlaşmanın duyurulmasının ardından nihai satış sözleşmesi ve onay süreci takip edilecek."
-tablo: {"baslik":"Son dönemdeki hisse değişimleri","sutunlar":["Şirket","İşlem Türü","Hisse Oranı","Tutar"],"satirlar":[["Riyad Bank","Alım (Ön Anlaşma)","yüzde 17","3,8 milyar dolar"],["Four Seasons","Satış","yüzde 4,27","469,6 milyon dolar"],["Lucid Group","Alım","yüzde 5","129,5 milyon dolar"]]}
+tablo: {"baslik":"Son Dönemdeki Hisse Değişimleri","sutunlar":["Şirket","İşlem Türü","Hisse Oranı","Tutar"],"satirlar":[["Riyad Bank","Alım (Ön Anlaşma)","yüzde 17","3,8 milyar dolar"],["Four Seasons","Satış","yüzde 4,27","469,6 milyon dolar"],["Lucid Group","Alım","yüzde 5","129,5 milyon dolar"]]}
 why_matters: "Bu hamle, Suudi Arabistan'ın en büyük yatırım şirketlerinden birinin sermaye yapısını güçlendirme ve bankacılık sektöründeki ağırlığını artırma stratejisini yansıtıyor."
 key_points:
   - "Riyad Bank'ın yüzde 17 hissesi 3,8 milyar dolara devredilecek."

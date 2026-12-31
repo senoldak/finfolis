@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji şirketlerinin bilançoları yapay zeka yatırımları için test niteliğinde"
+title: "Teknoloji Şirketlerinin Bilançoları Yapay Zeka Yatırımları İçin Test Niteliğinde"
 description: "Yatırımcılar, Amazon, Microsoft ve Alphabet'in bulut işletmelerinde daha hızlı büyüme raporlamasını bekliyor. Piyasadaki çalkantı ve artan maliyetler ise yapay zeka yatırımlarının karşılığını verip vermediğine dair endişeleri artırıyor."
 date: 2026-10-27T10:01:46.000Z
 category: "ekonomi"

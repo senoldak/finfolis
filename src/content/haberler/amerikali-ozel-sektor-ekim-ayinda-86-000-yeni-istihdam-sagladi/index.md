@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı özel sektör ekim ayında 86.000 yeni istihdam sağladı"
+title: "Amerikalı Özel Sektör Ekim Ayında 86.000 Yeni İstihdam Sağladı"
 description: "Amerika Birleşik Devletleri'nde özel sektör istihdamı ekim ayında 86.000 kişi arttı. Veriler, Federal Reserve'ün gelecek ay yapacağı faiz toplantısı öncesinde açıklandı."
 date: 2026-11-04T18:00:47.000Z
 category: "piyasalar"

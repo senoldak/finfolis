@@ -1,5 +1,5 @@
 ---
-title: "Avustralya Merkez Bankası faiz oranlarını son 18 yılın en yüksek seviyesine çıkardı"
+title: "Avustralya Merkez Bankası Faiz Oranlarını Son 18 Yılın En Yüksek Seviyesine Çıkardı"
 description: "Avustralya Merkez Bankası, enflasyonu düşürmek amacıyla faiz oranlarını 0,25 yüzde puanı artırdı. Bu karar, nakit faiz hedefinin yüzde 4,85 seviyesine yükselmesine yol açtı."
 date: 2026-11-03T03:38:10.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Filipinler Merkez Bankası politika faizini yüzde 5,75'e yükseltti"
+title: "Filipinler Merkez Bankası Politika Faizini Yüzde 5,75'e Yükseltti"
 description: "Filipinler Merkez Bankası, enflasyonu kontrol altına alma hedefiyle politika faiz oranını 25 baz puan artırdı. Banka bu kararla üst üste beşinci kez faiz artırdı."
 date: 2026-12-17T06:43:23.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 2,1"
   - etiket: "Toplam Faiz Artışı"
     deger: "150 baz puan"
-tablo: {"baslik":"Filipinler Ekonomik göstergeleri ve tahminler","sutunlar":["Gösterge","Gerçekleşen / Tahmin","Dönem"],"satirlar":[["Enflasyon","yüzde 7,4","Kasım 2026"],["Enflasyon (11 Aylık Ortalama)","yüzde 5,8","2026"],["Ekonomik Büyüme","yüzde 2,1","3. Çeyrek"],["Enflasyon Tahmini","yüzde 5,2","2027"],["Enflasyon Tahmini","yüzde 3,3","2028"]]}
+tablo: {"baslik":"Filipinler Ekonomik Göstergeleri ve Tahminler","sutunlar":["Gösterge","Gerçekleşen / Tahmin","Dönem"],"satirlar":[["Enflasyon","yüzde 7,4","Kasım 2026"],["Enflasyon (11 Aylık Ortalama)","yüzde 5,8","2026"],["Ekonomik Büyüme","yüzde 2,1","3. Çeyrek"],["Enflasyon Tahmini","yüzde 5,2","2027"],["Enflasyon Tahmini","yüzde 3,3","2028"]]}
 why_matters: "Filipinler Merkez Bankası'nın faiz artırımı kararı, küresel arz şoklarının yerel enflasyon üzerindeki baskısını kırmayı ve fiyat istikrarını yeniden sağlamayı amaçlıyor."
 key_points:
   - "Politika faizi 25 baz puan artışla yüzde 5,75 oldu"

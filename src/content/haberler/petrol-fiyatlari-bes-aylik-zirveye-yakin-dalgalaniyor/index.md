@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları beş aylık zirveye yakın dalgalanıyor"
+title: "Petrol Fiyatları Beş Aylık Zirveye Yakın Dalgalanıyor"
 description: "Brent petrol 110 dolar sınırında kalırken piyasalar Hürmüz Boğazı'ndaki gelişmeleri izliyor. Fiyatlar 2026'da yaklaşık yüzde 80 arttı."
 date: 2026-10-20T07:43:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar yılın son haftasında merkez bankası kararlarını bekliyor"
+title: "Küresel Piyasalar Yılın Son Haftasında Merkez Bankası Kararlarını Bekliyor"
 description: "Avrupa Merkez Bankası ve İngiltere Merkez Bankası faiz artırımlarına hazırlanırken, Japonya Merkez Bankası'nın kararı yenin durumunu etkiliyor. Piyasalar ayrıca 2026 yılının son haftasındaki yoğun veri akışını takip ediyor."
 date: 2026-12-14T05:50:04.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Körfez ülkelerinde temiz ürün ihracatı savaş öncesi seviyelerin altında"
+title: "Körfez Ülkelerinde Temiz Ürün İhracatı Savaş Öncesi Seviyelerin Altında"
 description: "Orta Doğu'daki çatışmaların ardından düşüşe geçen temiz ürün ihracatı, 19 Aralık 2026 itibarıyla günlük 4,7 milyon varile yükseldi. Bu rakam, savaş öncesi dönemdeki seviyenin yaklaşık yüzde 75'ine karşılık geliyor."
 date: 2026-12-28T11:00:57.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027'nin ilk yarısı"
   olay: "Kuveyt'teki kilit rafinerilerin onarım süreçlerinin tamamlanması bekleniyor."
-tablo: {"baslik":"Körfez ülkelerinde ihracat değişimi","sutunlar":["Ülke","Şubat (mbd)","19 Aralık (mbd)"],"satirlar":[["Kuveyt","1,0","0,51"],["Katar","0,78","0,71"],["BAE","1,7","1,3"],["Suudi Arabistan","2,0","1,5"]]}
+tablo: {"baslik":"Körfez Ülkelerinde İhracat Değişimi","sutunlar":["Ülke","Şubat (mbd)","19 Aralık (mbd)"],"satirlar":[["Kuveyt","1,0","0,51"],["Katar","0,78","0,71"],["BAE","1,7","1,3"],["Suudi Arabistan","2,0","1,5"]]}
 why_matters: "Körfez ülkeleri, küresel enerji tedarik zincirinde kritik bir rol oynamaktadır; bu bölgedeki rafineri kapasitesi ve lojistik akışındaki değişimler, dünya genelindeki temiz ürün arzını doğrudan etkilemektedir."
 key_points:
   - "Körfez ülkelerinin toplam temiz ürün ihracatı, Mart ayındaki günlük 2,8 milyon varil seviyesinden 19 Aralık 2026 itibarıyla günlük 4,7 milyon varile yükseldi."

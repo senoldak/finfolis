@@ -1,5 +1,5 @@
 ---
-title: "Sandisk hisseleri yapay zekâ iyimserliğinin zayıflamasıyla geriledi"
+title: "Sandisk Hisseleri Yapay Zekâ İyimserliğinin Zayıflamasıyla Geriledi"
 description: "SanDisk hisseleri, yapay zekâ altyapı harcamaları ve bellek çipi talebine yönelik endişelerin artmasıyla 26 Kasım 2026'da yüzde 5,57 değer kaybetti. Şirket güçlü finansal sonuçlar açıklasa da yatırımcılar gelecekteki karlılığı sorguluyor."
 date: 2026-11-26T05:02:15.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "2027'nin ilk çeyreği"
   olay: "NAND flaş bellek sözleşme fiyatlarının açıklanması"
-tablo: {"baslik":"Analist Fiyat hedefi revizyonları","sutunlar":["Şirket","Eski Hedef ($)","Yeni Hedef ($)"],"satirlar":[["Micron","1.700","775"],["SanDisk","200","175"]]}
+tablo: {"baslik":"Analist Fiyat Hedefi Revizyonları","sutunlar":["Şirket","Eski Hedef ($)","Yeni Hedef ($)"],"satirlar":[["Micron","1.700","775"],["SanDisk","200","175"]]}
 why_matters: "Yarı iletken sektöründeki arz-talep dengesi ve yapay zekâ altyapı harcamalarının sürdürülebilirliği, teknoloji şirketlerinin gelecekteki karlılık beklentilerini doğrudan etkiliyor."
 key_points:
   - "SanDisk hisseleri çarşamba günü yüzde 5,57 değer kaybetti."

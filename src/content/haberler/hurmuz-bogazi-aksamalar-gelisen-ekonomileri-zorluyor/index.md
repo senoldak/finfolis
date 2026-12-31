@@ -1,5 +1,5 @@
 ---
-title: "Hürmüz Boğazı'ndaki aksamalar gelişen ekonomileri zorluyor"
+title: "Hürmüz Boğazı'ndaki Aksamalar Gelişen Ekonomileri Zorluyor"
 description: "UNCTAD analizine göre Hürmüz Boğazı'ndaki aksamalar, 2027 yılında gelişen ülkelerde ithalat faturalarını ve borçlanma maliyetlerini artıracak."
 date: 2026-12-21T22:00:55.000Z
 category: "piyasalar"

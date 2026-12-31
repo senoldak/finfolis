@@ -1,5 +1,5 @@
 ---
-title: "MacKenzie Scott gıda bankalarına 1 milyar dolar bağışladı"
+title: "MacKenzie Scott Gıda Bankalarına 1 Milyar Dolar Bağışladı"
 description: "Hayırsever MacKenzie Scott, gıda güvenliğini desteklemek amacıyla Feeding America ağına 1 milyar dolar tutarında bağışta bulundu. Bu destek, federal gıda yardımlarının azaldığı ve market fiyatlarının yükseldiği bir dönemde geldi."
 date: 2026-12-17T08:01:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "187 milyar dolar"
   - etiket: "Kasım gıda fiyat artışı"
     deger: "yüzde 0,6"
-tablo: {"baslik":"Bazı gıda bankalarına sağlanan bağış miktarları","sutunlar":["Kurum","Bağış Miktarı (Milyon Dolar)"],"satirlar":[["Kuzey Carolina Merkez ve Doğu","7,25"],["Greater Boston","6,25"],["Mid-South","5,7"]]}
+tablo: {"baslik":"Bazı Gıda Bankalarına Sağlanan Bağış Miktarları","sutunlar":["Kurum","Bağış Miktarı (Milyon Dolar)"],"satirlar":[["Kuzey Carolina Merkez ve Doğu","7,25"],["Greater Boston","6,25"],["Mid-South","5,7"]]}
 why_matters: "Gıda bankalarına yapılan bu büyük ölçekli bağış, federal yardımların kısıldığı ve gıda enflasyonunun hane halkı üzerindeki baskısının sürdüğü bir dönemde temel ihtiyaçlara erişimi desteklemeyi amaçlıyor."
 key_points:
   - "Feeding America ağına 1 milyar dolar bağış yapıldı"

@@ -1,5 +1,5 @@
 ---
-title: "Dünya emtia ticaretinde şeffaf fiyat oluşumu ihtiyacı öne çıkıyor"
+title: "Dünya Emtia Ticaretinde Şeffaf Fiyat Oluşumu İhtiyacı Öne Çıkıyor"
 description: "Küresel mal ve hizmet ticareti 2025 yılında yaklaşık 35 trilyon dolara ulaştı. Milletlerarası Ticaret Odası verilerine dayanan bu ölçekte, işlem verimliliğindeki küçük iyileşmeler bile büyük ekonomik önem taşıyor."
 date: 2026-11-14T04:36:24.000Z
 category: "piyasalar"

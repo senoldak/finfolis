@@ -1,5 +1,5 @@
 ---
-title: "Toyota, tarihinde ilk kez benzinli araçtan fazla hibrit üretiyor"
+title: "Toyota, Tarihinde İlk Kez Benzinli Araçtan Fazla Hibrit Üretiyor"
 description: "Dünyanın en büyük araç üreticisi Toyota, 2026 yılında toplam 9,7 milyonluk üretiminin 5,05 milyonunu hibrit modellerden oluşturmayı hedefliyor."
 date: 2026-12-23T14:21:27.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 3,5"
   - etiket: "Küresel hibrit pazar payı"
     deger: "yüzde 35"
-tablo: {"baslik":"Toyota üretim projeksiyonları","sutunlar":["Yıl","Toplam Üretim","Hibrit Üretim"],"satirlar":[["2026","9,7 milyon","5,05 milyon"],["2027","10 milyon","5,3 milyon"]]}
+tablo: {"baslik":"Toyota Üretim Projeksiyonları","sutunlar":["Yıl","Toplam Üretim","Hibrit Üretim"],"satirlar":[["2026","9,7 milyon","5,05 milyon"],["2027","10 milyon","5,3 milyon"]]}
 why_matters: "Otomotiv sektöründeki elektrikli araç dönüşümü sırasında Toyota'nın hibrit stratejisine odaklanması, şirketin kârlılığını korumasına ve pazar payını sürdürmesine olanak tanıyor."
 key_points:
   - "Toyota 2026 yılında 5,05 milyon hibrit araç üretmeyi hedefliyor"

@@ -1,5 +1,5 @@
 ---
-title: "Nifty endeksi 2026 yılında yüzde 2,3 değer kaybetti"
+title: "Nifty Endeksi 2026 Yılında Yüzde 2,3 Değer Kaybetti"
 description: "SAMCO Group kurucusu Jimeet Modi, 2027 yılı için dört sinyal paylaştı. Yatırımcılar yıl boyunca savaş ve enflasyon dalgalanmalarıyla karşılaştı."
 date: 2026-12-27T04:30:00.000Z
 category: "piyasalar"

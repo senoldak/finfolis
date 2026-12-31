@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı seçmenler yapay zekâ gelişimine ara verilmesini talep ediyor"
+title: "Amerikalı Seçmenler Yapay Zekâ Gelişimine Ara Verilmesini Talep Ediyor"
 description: "2026 ara seçimlerinde seçmenler veri merkezlerinin yanı sıra yapay zekâ gelişiminin kendisine karşı da duruş sergiledi. Araştırmacılar, kamuoyunun yapay zekâ çalışmalarına ara verilmesini beklediğini ifade ediyor."
 date: 2026-11-19T11:30:00.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "41"
   - etiket: "Sektör aleyhine sonuç"
     deger: "40"
-grafik: {"baslik":"Veri merkezi odaklı oylamalar","simge":"sepet","birimEtiket":"adet","birim":2.5,"satirlar":[{"etiket":"Toplam oylama","metin":"41","deger":41},{"etiket":"Sektör aleyhine sonuçlanan","metin":"40","deger":40}]}
+grafik: {"baslik":"Veri Merkezi Odaklı Oylamalar","simge":"sepet","birimEtiket":"adet","birim":2.5,"satirlar":[{"etiket":"Toplam oylama","metin":"41","deger":41},{"etiket":"Sektör aleyhine sonuçlanan","metin":"40","deger":40}]}
 why_matters: "Yapay zekâ gelişimine yönelik artan toplumsal tepki ve siyasi baskı, teknoloji sektöründeki yatırımların ve düzenleyici politikaların geleceğini doğrudan etkileyebilir."
 key_points:
   - "Veri merkezleriyle ilgili 41 oylamadan 40'ı sektör aleyhine sonuçlandı"

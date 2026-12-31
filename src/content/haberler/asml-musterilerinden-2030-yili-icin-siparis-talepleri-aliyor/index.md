@@ -1,5 +1,5 @@
 ---
-title: "Asml müşterilerinden 2030 yılı için sipariş talepleri alıyor"
+title: "Asml Müşterilerinden 2030 Yılı İçin Sipariş Talepleri Alıyor"
 description: "Yapay zeka talebinin etkisiyle çip üretim ekipmanı üreticisi Asml, müşterilerinin 2029 ve 2030 yılları için sipariş vermeye başladığını açıkladı. Şirket, dördüncü çeyrek satışlarının 14,2 milyar euro ile 15,2 milyar euro arasında olmasını bekliyor."
 date: 2026-10-14T08:41:00.000Z
 category: "piyasalar"

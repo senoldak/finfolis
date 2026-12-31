@@ -1,5 +1,5 @@
 ---
-title: "Çin ekonomisinde enflasyon ivme kaybediyor"
+title: "Çin Ekonomisinde Enflasyon İvme Kaybediyor"
 description: "Çin'de tüketici enflasyonu kasım ayında yüzde 0,6 ile temmuz ayından bu yana en düşük seviyesine geriledi. Üretici fiyatlarındaki artış hızı da enerji ve emtia fiyatlarındaki gevşemeyle birlikte yavaşladı."
 date: 2026-12-09T03:14:59.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde -0,3"
   - etiket: "Çekirdek enflasyon"
     deger: "yüzde 0,8"
-tablo: {"baslik":"Çin'de bazı teknoloji ürünlerinin yıllık fiyat değişimi","sutunlar":["Ürün","Fiyat Değişimi"],"satirlar":[["Veri depolama ekipmanları","yüzde 40,3"],["Bilgisayarlar","yüzde 22,9"],["Cep telefonları","yüzde 18,3"]]}
+tablo: {"baslik":"Çin'de Bazı Teknoloji Ürünlerinin Yıllık Fiyat Değişimi","sutunlar":["Ürün","Fiyat Değişimi"],"satirlar":[["Veri depolama ekipmanları","yüzde 40,3"],["Bilgisayarlar","yüzde 22,9"],["Cep telefonları","yüzde 18,3"]]}
 why_matters: "Çin'deki enflasyonun soğuması, dünyanın ikinci büyük ekonomisinde iç talebin zayıfladığına ve küresel emtia fiyatlarındaki artışın etkisinin azaldığına işaret ediyor. Bu durum, gelecek yıl üretici fiyatlarında yeniden deflasyon yaşanabileceği endişelerini beraberinde getiriyor."
 key_points:
   - "Tüketici enflasyonu kasım ayında yüzde 0,6 ile temmuzdan bu yana en düşük seviyeye indi"

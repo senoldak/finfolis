@@ -1,5 +1,5 @@
 ---
-title: "Küresel hisse senedi fonlarında çıkışlar yaşandı"
+title: "Küresel Hisse Senedi Fonlarında Çıkışlar Yaşandı"
 description: "Yatırımcılar 9 Aralık 2026 ile biten hafta genelinde küresel hisse senedi fonlarından 7,31 milyar dolar çekti. Çıkışlarda yapay zekâ yatırımlarına yönelik endişeler ve Fed'in faiz artışı beklentileri etkili oldu."
 date: 2026-12-11T11:19:01.000Z
 category: "ekonomi"

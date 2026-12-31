@@ -1,5 +1,5 @@
 ---
-title: "Lululemon ayakkabı kategorisinden çıkma kararı aldı"
+title: "Lululemon Ayakkabı Kategorisinden Çıkma Kararı Aldı"
 description: "Şirket, ayakkabı bölümünü kapatacağını ve bu alandaki çalışanların işine son verileceğini duyurdu. Lululemon, 2026 yılının üçüncü çeyreğinde net gelirinin yüzde 9 azaldığını açıkladı."
 date: 2026-12-08T21:36:51.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027 yılının ilk yarısı"
   olay: "Ayakkabı ürünlerinin satışının tamamen durdurulması"
-tablo: {"baslik":"Lululemon 2026 üçüncü çeyrek finansal sonuçları","sutunlar":["Gösterge","Değer"],"satirlar":[["Toplam net gelir","2,34 milyar dolar"],["Net kâr","191,45 milyon dolar"],["Hisse başına kâr","1,74 dolar"]]}
-grafik: {"baslik":"Üçüncü çeyrek net kâr karşılaştırması","simge":"lira","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"2025 Üçüncü Çeyrek","metin":"306,84","deger":306.84},{"etiket":"2026 Üçüncü Çeyrek","metin":"191,45","deger":191.45}]}
+tablo: {"baslik":"Lululemon 2026 Üçüncü Çeyrek Finansal Sonuçları","sutunlar":["Gösterge","Değer"],"satirlar":[["Toplam net gelir","2,34 milyar dolar"],["Net kâr","191,45 milyon dolar"],["Hisse başına kâr","1,74 dolar"]]}
+grafik: {"baslik":"Üçüncü Çeyrek Net Kâr Karşılaştırması","simge":"lira","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"2025 Üçüncü Çeyrek","metin":"306,84","deger":306.84},{"etiket":"2026 Üçüncü Çeyrek","metin":"191,45","deger":191.45}]}
 why_matters: "Lululemon'un ayakkabı kategorisinden çekilmesi ve gelir beklentilerini düşürmesi, şirketin satışlardaki zorluklar ve yoğunlaşan rekabet karşısında stratejik bir küçülmeye gittiğini gösteriyor."
 key_points:
   - "Lululemon, ayakkabı kategorisinden çıkma kararı aldı ve bu alandaki çalışanları işten çıkaracak."
@@ -33,11 +33,11 @@ coverSitede: false
 
 Spor giyim markası Lululemon, ayakkabı kategorisinden çekilme kararı aldığını duyurdu. Şirket, ayakkabı ürünlerinin satışını 2027 yılının ilk yarısında tamamen durdurmayı planlıyor. Bu süreçte, ayakkabı bölümünde çalışan personelin işten çıkarılacağı ve kategoriden çıkışın şirkete dördüncü çeyrekte 30 milyon dolar ile 35 milyon dolar arasında bir maliyet getireceği belirtildi.
 
-### Yeni yönetim ve finansal sonuçlar
+### Yeni Yönetim ve Finansal Sonuçlar
 
 Bu karar, markanın satışlarında yaşanan düşüş ve rekabetin yoğunlaştığı bir dönemde geldi. Şirket, yeni CEO Heidi O'Neill yönetimindeki ilk çeyrek raporunda, özellikle Amerika kıtasındaki satışların zayıfladığını paylaştı. Lululemon, Amerika bölgesindeki net gelirinin yüzde 16 düştüğünü, aynı bölgedeki karşılaştırılabilir satışların ise yüzde 19 azaldığını açıkladı. Eylül ayı başında göreve başlayan O'Neill, şirket olarak daha güçlü ve rekabetçi bir yapı inşa etmek için önceliklerini netleştirdiklerini ifade etti.
 
-### Gelir ve beklentilerdeki değişim
+### Gelir ve Beklentilerdeki Değişim
 
 Şirket, 2026 mali yılının üçüncü çeyreğinde toplam net gelirinin yüzde 9 düşüşle 2,34 milyar dolara gerilediğini bildirdi. Geçen yılın aynı döneminde 306,84 milyon dolar olan net kâr, bu yıl 191,45 milyon dolara indi. Hisse başına kâr ise 1,74 dolar olarak gerçekleşti. Ayrıca şirket, yılın tamamına ilişkin net gelir beklentisini 10,26 milyar dolar ile 10,36 milyar dolar aralığına çekti. Bu tahmin, önceki yılın sonuçlarına göre yüzde 7 ile yüzde 8 arasında bir düşüşe işaret ediyor. Şirket, üçüncü çeyrekte 85,5 milyon dolarlık gümrük vergisi iadesi aldığını da belirtti.
 

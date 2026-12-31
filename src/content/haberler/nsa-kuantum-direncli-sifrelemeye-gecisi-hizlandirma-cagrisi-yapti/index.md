@@ -1,5 +1,5 @@
 ---
-title: "NSA, kuantum dirençli şifrelemeye geçişi hızlandırma çağrısı yaptı"
+title: "NSA, Kuantum Dirençli Şifrelemeye Geçişi Hızlandırma Çağrısı Yaptı"
 description: "Ulusal güvenlik ajansı, yapay zekâ şirketlerinin şifreleme sistemlerini etkileyen özel keşifleri sonrasında bu adımı attı. Açıklama 2 Aralık 2026 tarihinde yapıldı."
 date: 2026-12-02T22:16:02.000Z
 category: "kripto"

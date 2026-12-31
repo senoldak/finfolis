@@ -1,5 +1,5 @@
 ---
-title: "ABD'de sabit coin lisans başvuruları başladı"
+title: "ABD'de Sabit Coin Lisans Başvuruları Başladı"
 description: "ABD Para Birimi Denetleme Ofisi (OCC), 18 Ocak 2027 tarihinde yürürlüğe girecek GENIUS Yasası kapsamında sabit coin ihraççıları için lisans başvurularını kabul etmeye başladı. Mevcut ihraççılar, onay süreçleri devam ederken faaliyetlerini sürdürebilmek için geçici muafiyet talebinde bulunabiliyor."
 date: 2026-12-14T21:51:41.000Z
 category: "kripto"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "18 Ocak 2027"
   olay: "GENIUS Yasası'nın yürürlüğe girmesi"
-tablo: {"baslik":"Önde gelen sabit coinlerin piyasa büyüklüğü","sutunlar":["Varlık","Dolaşımdaki Miktar (Milyar Dolar)"],"satirlar":[["Tether (USDT)","172,3"],["Circle (USDC)","69,7"]]}
-grafik: {"baslik":"Önde gelen sabit coinlerin piyasa büyüklüğü","simge":"sepet","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"USDT","metin":"172,3","deger":172.3},{"etiket":"USDC","metin":"69,7","deger":69.7}]}
+tablo: {"baslik":"Önde Gelen Sabit Coinlerin Piyasa Büyüklüğü","sutunlar":["Varlık","Dolaşımdaki Miktar (Milyar Dolar)"],"satirlar":[["Tether (USDT)","172,3"],["Circle (USDC)","69,7"]]}
+grafik: {"baslik":"Önde Gelen Sabit Coinlerin Piyasa Büyüklüğü","simge":"sepet","birimEtiket":"milyar dolar","birim":10,"satirlar":[{"etiket":"USDT","metin":"172,3","deger":172.3},{"etiket":"USDC","metin":"69,7","deger":69.7}]}
 why_matters: "Sabit coin ihraççıları için getirilen yeni federal kurallar ve lisanslama süreci, dijital varlıkların bankacılık sistemiyle entegrasyonunda rezerv ve risk yönetimi standartlarını düzenlemeyi amaçlıyor."
 key_points:
   - "GENIUS Yasası 18 Ocak 2027 tarihinde yürürlüğe giriyor."

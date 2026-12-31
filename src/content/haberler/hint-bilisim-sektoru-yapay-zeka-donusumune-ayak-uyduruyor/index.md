@@ -1,5 +1,5 @@
 ---
-title: "Hint bilişim sektörü yapay zekâ dönüşümüne ayak uyduruyor"
+title: "Hint Bilişim Sektörü Yapay Zekâ Dönüşümüne Ayak Uyduruyor"
 description: "Yapay zekâ teknolojilerinin sektörü sarsmasının ardından Hint bilişim şirketleri, Anthropic ve OpenAI ile iş birliğine gidiyor. Sektörün toplam büyüklüğü 315 milyar dolar seviyesinde bulunuyor."
 date: 2026-12-27T13:17:45.000Z
 category: "piyasalar"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.cn6o6UmH0vxE2gzZ.svqW3sfnJQz+IXu2yghAYjj5ewi/Ym5SAXu1CKLGcO5CaIU7brr3A1fYyc4HqganeFcwY25OqtWfzgmeezX+grng6wnk3NmjKWYD33NH8Rvi5b1xnpGjicjPPmhhp12T0czOa017zxZZglLt+7wMRu5ls+7D1A3CmnEE8ZK8+gTBcCI4rVmnOunD9E1TQPii1QVgKeRyJ1SodaIF+vVGef3iX5KBffn4y37eRsRyMLQojz4e0cr8K0v3P31NZ3twi+whWefCd8ghKlSsbBK/XU91"
-tablo: {"baslik":"Bilişim şirketlerinin yıllık gelir artışı","sutunlar":["Şirket","Büyüme Oranı"],"satirlar":[["Tata Consultancy Services","yüzde 2,8"],["HCLTech","yüzde 2,6"],["Infosys","yüzde 1,5"],["Wipro","yüzde 0,6"]]}
+tablo: {"baslik":"Bilişim Şirketlerinin Yıllık Gelir Artışı","sutunlar":["Şirket","Büyüme Oranı"],"satirlar":[["Tata Consultancy Services","yüzde 2,8"],["HCLTech","yüzde 2,6"],["Infosys","yüzde 1,5"],["Wipro","yüzde 0,6"]]}
 why_matters: "Yapay zekânın geleneksel iş modellerini otomasyona devretmesi, küresel teknoloji sektörünün temel işleyişini ve iş gücü gereksinimlerini yeniden şekillendiriyor."
 cover: kapak.png
 coverAlt: "Asya · Hint bilişim sektörü yapay zekâ dönüşümüne ayak uyduruyor"

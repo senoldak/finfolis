@@ -1,5 +1,5 @@
 ---
-title: "Thomson reserve lansman hafta sonunda satışların yüzde 90 oranına ulaştığını açıkladı"
+title: "Thomson Reserve Lansman Hafta Sonunda Satışların Yüzde 90 Oranına Ulaştığını Açıkladı"
 description: "Thomson Reserve, lansman hafta sonunda 1.268 dairenin yüzde 90'ına denk gelen 1.143 birimi ortalama 2.900 dolar metrekare fiyatıyla sattı. Projeyi geliştiren UOL Group ve CapitaLand Development, alıcıların çoğunun oturum veya yatırım amacıyla alım yapan Singapurlulardan oluştuğunu bildirdi."
 date: 2026-11-01T12:33:00.000Z
 category: "ekonomi"

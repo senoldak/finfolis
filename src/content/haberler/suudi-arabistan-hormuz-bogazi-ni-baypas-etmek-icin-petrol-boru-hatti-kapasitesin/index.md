@@ -1,5 +1,5 @@
 ---
-title: "Suudi Arabistan Hormuz Boğazı'nı baypas etmek için petrol boru hattı kapasitesini artırmayı hedefliyor"
+title: "Suudi Arabistan Hormuz Boğazı'nı Baypas Etmek İçin Petrol Boru Hattı Kapasitesini Artırmayı Hedefliyor"
 description: "Aramco, Doğu-Batı Ham Petrol Boru Hattı kapasitesini günde 10 milyon varile çıkarmaya çalışıyor. Eski Hazine yetkilisi Gilbert Metcalf bunun fiyatları çok az etkileyebileceğini belirtiyor."
 date: 2026-10-23T15:55:40.000Z
 category: "ekonomi"

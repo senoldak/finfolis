@@ -1,5 +1,5 @@
 ---
-title: "Alstom beklentilerini düşürdü ve borç azaltma planı açıkladı"
+title: "Alstom Beklentilerini Düşürdü ve Borç Azaltma Planı Açıkladı"
 description: "Alstom, Alman projelerindeki gecikmelerin ardından yıl sonu beklentilerini aşağı çekti. Şirket, yaklaşık 1,5 milyar avro nakit açığı öngörüyor."
 date: 2026-11-02T08:40:00.000Z
 category: "ekonomi"

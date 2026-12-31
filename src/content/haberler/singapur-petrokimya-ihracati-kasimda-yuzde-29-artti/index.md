@@ -1,5 +1,5 @@
 ---
-title: "Singapur petrokimya ihracatı kasımda yüzde 29 arttı"
+title: "Singapur Petrokimya İhracatı Kasımda Yüzde 29 Arttı"
 description: "Resmi verilere göre kasım ayında petrokimya ihracatı 1,04 milyar Singapur dolarına ulaştı. Bu gelişme sektörde üst üste ikinci ay artış yaşandığını gösterdi."
 date: 2026-12-18T11:00:33.000Z
 category: "piyasalar"

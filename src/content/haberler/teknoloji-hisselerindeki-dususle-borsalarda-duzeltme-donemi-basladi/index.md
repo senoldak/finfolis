@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji hisselerindeki düşüşle borsalarda düzeltme dönemi başladı"
+title: "Teknoloji Hisselerindeki Düşüşle Borsalarda Düzeltme Dönemi Başladı"
 description: "Teknoloji sektöründeki satış baskısı, S&P 500 ve Dow Jones endekslerini düzeltme bölgesine taşıdı. Nasdaq endeksi ise 20 Kasım 2026 tarihinde yüzde 5,3 değer kaybetti."
 date: 2026-11-20T21:08:18.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.ZYtAnh2cfgku/2J0.VfmKwtT7bTKItVuFM/1NtDbvIOXUt7yYJAl5ShZLurCbSwQJ0XCIxi8iFJrRV5r7Eufvtfsg/OwGurNe9JQZCaRtDDfZ0YqIA07eQghHFUOOlwcz+m/kHInZMpHlpsKE0oniY/cokZMB+ovdQFDryoBY6GAsreozpKQ="
-tablo: {"baslik":"20 Kasım 2026 tarihli borsa kapanış verileri","sutunlar":["Endeks","Değişim Oranı"],"satirlar":[["Nasdaq","yüzde 5,3"],["S&P 500","yüzde 3,7"],["Dow Jones","yüzde 1,9"]]}
+tablo: {"baslik":"20 Kasım 2026 Tarihli Borsa Kapanış Verileri","sutunlar":["Endeks","Değişim Oranı"],"satirlar":[["Nasdaq","yüzde 5,3"],["S&P 500","yüzde 3,7"],["Dow Jones","yüzde 1,9"]]}
 why_matters: "ABD borsalarındaki ana endekslerin düzeltme bölgesine girmesi ve yapay zekâ sektöründeki yüksek değerlemelerin yeniden sorgulanması, küresel piyasalardaki risk iştahını doğrudan etkilemektedir ve yatırımcılar için temel ekonomik göstergeler ile sektör bazlı ayrışmaların takip edilmesini önemli kılmaktadır."
 cover: kapak.png
 coverAlt: "ABD · Teknoloji hisselerindeki düşüşle borsalarda düzeltme dönemi başladı"

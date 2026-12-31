@@ -1,5 +1,5 @@
 ---
-title: "Japonya'nın yen değer kaybına karşı tek taraflı müdahale ihtimali"
+title: "Japonya'nın Yen Değer Kaybına Karşı Tek Taraflı Müdahale İhtimali"
 description: "Japonya Merkez Bankası eski yönetim kurulu üyesi Sayuri Shirai, yenin dolar karşısında 160 seviyesinin belirgin şekilde üzerine çıkması durumunda ülkenin tek başına müdahale edebileceğini belirtti. 8 Aralık 2026 itibarıyla dolar yaklaşık 160,50 yen seviyesinde işlem görüyor."
 date: 2026-12-08T06:38:37.000Z
 category: "ekonomi"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "Aralık 2026"
   olay: "BOJ'un politika faizini yüzde 1,5 seviyesine yükseltmesi bekleniyor."
-tablo: {"baslik":"Dolar/Yen kuru ve piyasa göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Güncel kur","160,50"],["Müdahale eşiği","160,00"]]}
+tablo: {"baslik":"Dolar/Yen Kuru ve Piyasa Göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Güncel kur","160,50"],["Müdahale eşiği","160,00"]]}
 why_matters: "Japonya'nın para birimindeki değer kaybı, ithalat maliyetlerini artırarak hane halkı ve perakendeciler üzerinde ekonomik baskı oluşturuyor."
 key_points:
   - "Yen, dolar karşısında 160,50 seviyesinde seyrediyor."

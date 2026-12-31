@@ -1,5 +1,5 @@
 ---
-title: "USD/CHF (İsviçre frangı) üst üste 8 işlem günüdür yükseliyor"
+title: "USD/CHF (İsviçre Frangı) Üst Üste 8 İşlem Günüdür Yükseliyor"
 description: "USD/CHF (İsviçre frangı), üst üste 8 işlem günü yükselerek 0,8441 seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 3 artış."
 date: 2026-11-19T21:00:00.000Z
 category: "ekonomi"

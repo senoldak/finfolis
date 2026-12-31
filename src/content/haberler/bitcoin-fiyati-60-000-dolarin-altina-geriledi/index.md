@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatı 60.000 doların altına geriledi"
+title: "Bitcoin Fiyatı 60.000 Doların Altına Geriledi"
 description: "Hazine tahvili getirilerinin yüzde 5'in üzerinde kalması ve Fed'in faiz artırımı beklentilerinin güçlenmesiyle lider kripto para birimi 60.000 dolar seviyesinin altına indi. 2 Aralık 2026 Çarşamba sabahı saat 06:45 itibarıyla Bitcoin 59.817,79 dolardan işlem gördü."
 date: 2026-12-02T13:37:02.000Z
 category: "kripto"

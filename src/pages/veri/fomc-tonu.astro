@@ -32,7 +32,7 @@ const gun = (iso: string) => Math.floor(Date.parse(`${iso}T00:00:00Z`) / 86_400_
 const grafikNoktalari = dongu.map((d) => [gun(d.toplanti), d.ileriYon, d.durus]);
 const guncelleme = (tonVerisi as { guncelleme?: string }).guncelleme ?? null;
 
-const baslik = 'FOMC metin tonu';
+const baslik = 'FOMC Metin Tonu';
 const description = son
   ? `Fed FOMC metinlerinin yapay zekâyla okunan tonu. ${gunYaz(son.toplanti)} toplantısının döngüsünde ileri yön ${isaret(son.ileriYon)} (${tonAdi(son.ileriYon)}), mevcut duruş ${isaret(son.durus)}.`
   : 'Fed FOMC basın açıklamaları ve toplantı tutanaklarının yapay zekâyla okunan tonu.';
@@ -44,7 +44,7 @@ const yol = [
 const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama: description, ...(guncelleme ? { sayfaEk: { dateModified: guncelleme } } : {}) });
 ---
 
-<Base title={`${baslik}: Fed metinleri şahin mi güvercin mi?`} description={description} noindex={!son}>
+<Base title={`${baslik}: Fed Metinleri Şahin mi Güvercin mi?`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -78,7 +78,7 @@ const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama: description, ...(guncell
           </p>
 
           <ZamanGrafik
-            baslik="FOMC toplantılarına göre ton"
+            baslik="FOMC Toplantılarına Göre Ton"
             ipucu="Puan; her nokta bir FOMC toplantısının açıklaması ve tutanağı"
             kaynak="Metinler: Fed. Puanlar: finfolis, yapay zekâ okuması."
             siklik="hafta"
@@ -99,7 +99,7 @@ const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama: description, ...(guncell
           />
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Okunan metinler</h2>
+            <h2 class="bolum-baslik">Okunan Metinler</h2>
             <p class="veri-notu">Satır açıldığında okumanın gerekçesi ve metinden birebir (İngilizce) alıntılar görünür.</p>
             <div class="tablo-kaydir">
               <table class="cizelge veri-tablo ton-tablo">
@@ -151,7 +151,7 @@ const jsonLd = sayfaSemasi({ yol, ad: baslik, aciklama: description, ...(guncell
     }
 
     <section class="bolum prose veri-aciklama">
-      <h2 class="bolum-baslik">Bu puanlar nasıl hazırlanıyor?</h2>
+      <h2 class="bolum-baslik">Bu Puanlar Nasıl Hazırlanıyor?</h2>
       <p>
         Fed'in yayımladığı FOMC basın açıklamaları ve toplantı tutanakları, Google'ın Gemini yapay zekâ modeline okutulur.
         Tutanakların yalnız katılımcıların görüşlerini ve komitenin kararını anlatan bölümleri okunur. Metinler İngilizcedir;

@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong borsasındaki düşüş büyük hisse arzlarını olumsuz etkiledi"
+title: "Hong Kong Borsasındaki Düşüş Büyük Hisse Arzlarını Olumsuz Etkiledi"
 description: "Hong Kong'da uzun süredir devam eden düşüş eğilimi, büyük hisse arzlarının çoğunun halka arz fiyatının altına gerilemesine neden oldu. Bu yıl şehirde şirketler listelemeler, plasmanlar ve blok satışlar yoluyla 98,1 milyar dolar topladı."
 date: 2026-11-29T23:32:41.000Z
 category: "piyasalar"

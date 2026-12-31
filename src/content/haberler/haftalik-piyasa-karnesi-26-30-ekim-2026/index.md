@@ -1,5 +1,5 @@
 ---
-title: "Haftalık piyasa karnesi · 26–30 Ekim 2026"
+title: "Haftalık Piyasa Karnesi · 26–30 Ekim 2026"
 description: "Geçen hafta en çok DAX yükseldi (+%2,5), en çok Ethereum geriledi (−%5,6)."
 date: 2026-10-31T03:41:10.854Z
 category: "piyasalar"

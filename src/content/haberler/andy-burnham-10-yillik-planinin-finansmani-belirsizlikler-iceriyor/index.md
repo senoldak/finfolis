@@ -1,5 +1,5 @@
 ---
-title: "Andy Burnham'ın 10 yıllık planının finansmanı belirsizlikler içeriyor"
+title: "Andy Burnham'ın 10 Yıllık Planının Finansmanı Belirsizlikler İçeriyor"
 description: "Başbakan Andy Burnham'ın 206 sayfalık \"Hope for Britain\" programı, konut ve sağlık alanında yeni harcama kalemleri içeriyor. Ancak planın uzun vadeli hedeflerinin nasıl finanse edileceği konusunda detaylar henüz netleşmedi."
 date: 2026-12-17T17:39:14.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 3"
   - etiket: "Öngörülen kesinti"
     deger: "30 milyar sterlin"
-tablo: {"baslik":"Kamu harcamaları ve hedefler","sutunlar":["Kalem","Detay"],"satirlar":[["Konut fonu (10 yıl)","60 milyar sterlin"],["Savunma harcaması hedefi","GSYH'nin yüzde 3'ü"],["Öngörülen bütçe kesintisi","30 milyar sterlin"]]}
+tablo: {"baslik":"Kamu Harcamaları ve Hedefler","sutunlar":["Kalem","Detay"],"satirlar":[["Konut fonu (10 yıl)","60 milyar sterlin"],["Savunma harcaması hedefi","GSYH'nin yüzde 3'ü"],["Öngörülen bütçe kesintisi","30 milyar sterlin"]]}
 why_matters: "Burnham'ın 10 yıllık planı, İngiltere'nin kamu hizmetlerini genişletme hedefi ile mevcut sıkı bütçe kısıtlamaları arasındaki dengeyi nasıl kuracağını göstermesi açısından kritik bir öneme sahip."
 cover: kapak.png
 coverAlt: "Konut fonu artışı %50"

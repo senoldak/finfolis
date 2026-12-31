@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ hisselerinde toparlanma ve tahvil faizlerinde yükseliş"
+title: "Yapay Zekâ Hisselerinde Toparlanma ve Tahvil Faizlerinde Yükseliş"
 description: "Küresel borsalar, yapay zekâ bağlantılı hisselerin toparlanmasıyla 1 Aralık 2026 tarihinde yükseliş gösterdi. Yatırımcılar, ABD Merkez Bankası'nın (Fed) gelecek dönem politikalarına dair ipuçlarını beklerken tahvil faizleri ve petrol fiyatlarında da artış yaşandı."
 date: 2026-12-01T15:43:29.000Z
 category: "ekonomi"
@@ -20,7 +20,7 @@ sirada:
   tarih: "8 Aralık 2026"
   olay: "ABD Merkez Bankası (Fed) toplantısı"
 tablo: {"baslik":"Piyasa Verileri","sutunlar":["Varlık","Değişim Oranı"],"satirlar":[["S&P 500","yüzde 0,47"],["Nasdaq","yüzde 0,67"],["ABD Ham Petrol","yüzde 4,84"],["Brent Petrol","yüzde 4,62"]]}
-grafik: {"baslik":"Piyasalarda günlük değişimler","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"S&P 500","metin":"0,47","deger":0.47},{"etiket":"Nasdaq","metin":"0,67","deger":0.67},{"etiket":"ABD ham petrol","metin":"4,84","deger":4.84},{"etiket":"Brent petrol","metin":"4,62","deger":4.62}]}
+grafik: {"baslik":"Piyasalarda Günlük Değişimler","simge":"sepet","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"S&P 500","metin":"0,47","deger":0.47},{"etiket":"Nasdaq","metin":"0,67","deger":0.67},{"etiket":"ABD ham petrol","metin":"4,84","deger":4.84},{"etiket":"Brent petrol","metin":"4,62","deger":4.62}]}
 why_matters: "Fed'in faiz politikası ve teknoloji sektöründeki yasal incelemeler, küresel piyasalardaki risk iştahını ve varlık fiyatlarını etkiliyor."
 key_points:
   - "S&P 500 endeksi yüzde 0,47, Nasdaq endeksi yüzde 0,67 yükseldi."

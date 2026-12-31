@@ -1,5 +1,5 @@
 ---
-title: "Avrupa sanayisinde 3,7 milyon istihdam risk altında"
+title: "Avrupa Sanayisinde 3,7 Milyon İstihdam Risk Altında"
 description: "Avrupa'daki sanayi şirketlerinin finansal zorluklar yaşaması nedeniyle yaklaşık 3,7 milyon kişilik istihdam risk altında. Yönetim danışmanlığı şirketi McKinsey'in raporuna göre, bölgedeki sanayi firmalarının neredeyse yarısı finansal sıkıntı yaşıyor."
 date: 2026-11-25T12:06:56.000Z
 category: "ekonomi"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 36"
   - etiket: "Sanayinin istihdama katkısı"
     deger: "yüzde 29"
-tablo: {"baslik":"Sanayi şirketlerinde finansal sıkıntı oranı","sutunlar":["Yıl","Oran"],"satirlar":[["2023","yüzde 39"],["2024","yüzde 42"],["2025","yüzde 45"]]}
-grafik: {"baslik":"Finansal stres altındaki sanayi firmalarının oranı","simge":"banka","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"2023","metin":"39","deger":39},{"etiket":"2024","metin":"42","deger":42},{"etiket":"2025","metin":"45","deger":45}]}
+tablo: {"baslik":"Sanayi Şirketlerinde Finansal Sıkıntı Oranı","sutunlar":["Yıl","Oran"],"satirlar":[["2023","yüzde 39"],["2024","yüzde 42"],["2025","yüzde 45"]]}
+grafik: {"baslik":"Finansal Stres Altındaki Sanayi Firmalarının Oranı","simge":"banka","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"2023","metin":"39","deger":39},{"etiket":"2024","metin":"42","deger":42},{"etiket":"2025","metin":"45","deger":45}]}
 why_matters: "Avrupa ekonomisinin temelini oluşturan sanayi sektöründeki finansal kırılganlık, bölgenin istihdam ve ekonomik büyüme kapasitesini doğrudan etkileme potansiyeli taşıyor."
 key_points:
   - "Yaklaşık 3,7 milyon kişilik istihdam doğrudan risk altında."

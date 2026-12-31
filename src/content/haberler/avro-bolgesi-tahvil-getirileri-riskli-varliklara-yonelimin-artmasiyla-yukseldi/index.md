@@ -1,5 +1,5 @@
 ---
-title: "Avro bölgesi tahvil getirileri riskli varlıklara yönelimin artmasıyla yükseldi"
+title: "Avro Bölgesi Tahvil Getirileri Riskli Varlıklara Yönelimin Artmasıyla Yükseldi"
 description: "Avro bölgesi devlet tahvili getirileri, yatırımcıların yeniden riskli varlıklara yönelmesi ve petrol fiyatlarının toparlanmasıyla hafif bir artış kaydetti. Almanya'nın 10 yıllık tahvil getirisi yüzde 3,284 seviyesine çıktı."
 date: 2026-11-27T10:26:25.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 4,727"
   - etiket: "İtalya 10 Yıllık Tahvil"
     deger: "yüzde 4,339"
-grafik: {"baslik":"Avro Bölgesi 10 yıllık tahvil getirileri","simge":"banka","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Almanya","metin":"3,284","deger":3.284},{"etiket":"Fransa","metin":"4,727","deger":4.727},{"etiket":"İtalya","metin":"4,339","deger":4.339}]}
+grafik: {"baslik":"Avro Bölgesi 10 Yıllık Tahvil Getirileri","simge":"banka","birimEtiket":"yüzde","birim":0.25,"satirlar":[{"etiket":"Almanya","metin":"3,284","deger":3.284},{"etiket":"Fransa","metin":"4,727","deger":4.727},{"etiket":"İtalya","metin":"4,339","deger":4.339}]}
 why_matters: "Avro bölgesindeki tahvil getirilerinin değişimi, küresel risk iştahını, Orta Doğu'daki jeopolitik gerilimlerin enerji piyasalarına etkisini ve merkez bankalarının para politikası beklentilerini yansıtarak yatırımcı pozisyonlarını şekillendiriyor."
 cover: kapak.png
 coverAlt: "Almanya 10 Yıllık Tahvil %3,284"

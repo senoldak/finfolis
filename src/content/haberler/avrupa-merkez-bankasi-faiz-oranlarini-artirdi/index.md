@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankası faiz oranlarını artırdı"
+title: "Avrupa Merkez Bankası Faiz Oranlarını Artırdı"
 description: "Avrupa Merkez Bankası, 17 Aralık 2026 tarihli toplantısında mevduat faizini 25 baz puan artırarak yüzde 2,75 seviyesine çıkardı. Bu karar, bankanın 2026 yılındaki üçüncü faiz artışı oldu."
 date: 2026-12-17T15:27:21.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "7 Şubat 2027"
   olay: "Christine Lagarde'ın görevden ayrılması"
-tablo: {"baslik":"Enflasyon ve büyüme tahminleri","sutunlar":["Gösterge","2026/2027","2028","2029"],"satirlar":[["Manşet Enflasyon","3,1%","2,3%","2,0%"],["Çekirdek Enflasyon","2,8%","-","2,3%"],["Ekonomik Büyüme","1,1%","1,4%","1,4%"]]}
+tablo: {"baslik":"Enflasyon ve Büyüme Tahminleri","sutunlar":["Gösterge","2026/2027","2028","2029"],"satirlar":[["Manşet Enflasyon","3,1%","2,3%","2,0%"],["Çekirdek Enflasyon","2,8%","-","2,3%"],["Ekonomik Büyüme","1,1%","1,4%","1,4%"]]}
 why_matters: "Enerji fiyatlarındaki hareketlilik, enflasyon tahminlerini ve hanehalkı ile işletmelerin kredi maliyetlerini etkileyerek Avrupa Merkez Bankası'nın para politikası kararlarında belirleyici rol oynuyor."
 key_points:
   - "Mevduat faizi yüzde 2,75 seviyesine yükseldi."

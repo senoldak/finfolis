@@ -1,5 +1,5 @@
 ---
-title: "Stellantis, Kanada'daki otomobil fabrikasının satışını iptal etti"
+title: "Stellantis, Kanada'daki Otomobil Fabrikasının Satışını İptal Etti"
 description: "Stellantis, Kanada ve Ontario hükümetleri ile varılan üç yıllık anlaşma kapsamında Brampton'daki fabrikasını elinde tutma kararı aldı. Anlaşma çerçevesinde taraflar, tesisin dönüşümü için yıllık 159 milyon Kanada doları tutarında destek sağlayacak."
 date: 2026-12-11T09:09:33.000Z
 category: "ekonomi"

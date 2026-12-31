@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankası referans kuruna göre USD/BRL kuru yükseldi"
+title: "Avrupa Merkez Bankası Referans Kuruna Göre USD/BRL Kuru Yükseldi"
 description: "Avrupa Merkez Bankası referans kuruna göre USD/BRL paritesi günlük yüzde 1,3 oranında yükseliş kaydetti. Kur, 17 Kasım 2026 tarihinde 5,7821 seviyesine ulaştı."
 date: 2026-11-16T21:00:00.000Z
 category: "doviz"

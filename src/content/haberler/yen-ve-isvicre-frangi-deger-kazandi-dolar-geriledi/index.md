@@ -1,5 +1,5 @@
 ---
-title: "Yen ve İsviçre frangı değer kazandı, dolar geriledi"
+title: "Yen ve İsviçre Frangı Değer Kazandı, Dolar Geriledi"
 description: "Yapay zekâ odaklı hisselerdeki sert hareketlerin yaşandığı 25 Kasım'da, güvenli liman olarak görülen İsviçre frangı ve Japon yeni değer kazandı. Dolar endeksi ise yüzde 0,22 düşüşle 103,62 seviyesinde seyrediyor."
 date: 2026-11-25T20:30:27.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "26 Kasım 2026"
   olay: "ABD piyasalarının Şükran Günü tatili nedeniyle kapalı olması bekleniyor."
-tablo: {"baslik":"Döviz piyasalarında günlük değişim","sutunlar":["Para Birimi","Değişim Oranı"],"satirlar":[["Japon yeni","yüzde 0,06"],["İsviçre frangı","yüzde 0,63"],["Euro","yüzde 0,17"],["Avustralya doları","yüzde -0,15"]]}
+tablo: {"baslik":"Döviz Piyasalarında Günlük Değişim","sutunlar":["Para Birimi","Değişim Oranı"],"satirlar":[["Japon yeni","yüzde 0,06"],["İsviçre frangı","yüzde 0,63"],["Euro","yüzde 0,17"],["Avustralya doları","yüzde -0,15"]]}
 why_matters: "Piyasalardaki yapay zekâ odaklı dalgalanmalar, yatırımcıların güvenli limanlara yönelmesine ve ABD Merkez Bankası'nın gelecekteki faiz politikalarına dair beklentilerin yeniden değerlendirilmesine neden oluyor."
 key_points:
   - "Nasdaq endeksi yüzde 0,6 civarında düşüşle işlem gördü."

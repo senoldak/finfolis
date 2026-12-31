@@ -1,5 +1,5 @@
 ---
-title: "Poundland iflas sürecine hazırlanıyor"
+title: "Poundland İflas Sürecine Hazırlanıyor"
 description: "İndirim marketi zinciri Poundland, kayyum atama niyetini mahkemeye bildirdi. Süreç, yaklaşık 12.000 çalışanın geleceğini etkileyebilecek bir belirsizlik yaratıyor."
 date: 2026-10-29T19:29:27.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "10 iş günü"
   - etiket: "Satın alma bedeli"
     deger: "1 sterlin"
-grafik: {"baslik":"Poundland operasyonel verileri","simge":"banka","birimEtiket":"adet","birim":1000,"satirlar":[{"etiket":"Toplam mağaza sayısı","metin":"600","deger":600},{"etiket":"Risk altındaki çalışan sayısı","metin":"12.000","deger":12000}]}
+grafik: {"baslik":"Poundland Operasyonel Verileri","simge":"banka","birimEtiket":"adet","birim":1000,"satirlar":[{"etiket":"Toplam mağaza sayısı","metin":"600","deger":600},{"etiket":"Risk altındaki çalışan sayısı","metin":"12.000","deger":12000}]}
 why_matters: "Poundland'in iflas süreci, İngiltere genelindeki 600 mağazanın geleceğini ve 12.000 çalışanın istihdam durumunu doğrudan etkileyen bir gelişme olarak öne çıkıyor."
 key_points:
   - "Poundland, kayyum atama niyetini mahkemeye bildirdi."

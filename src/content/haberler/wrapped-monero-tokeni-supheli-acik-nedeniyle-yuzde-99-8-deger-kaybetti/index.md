@@ -1,5 +1,5 @@
 ---
-title: "Wrapped Monero tokeni şüpheli açık nedeniyle yüzde 99,8 değer kaybetti"
+title: "Wrapped Monero Tokeni Şüpheli Açık Nedeniyle Yüzde 99,8 Değer Kaybetti"
 description: "Wrapped Monero'nun XMR1 adlı versiyonu, şüpheli bir güvenlik açığı ve 13,5 milyon dolarlık satışın ardından yaklaşık 30 dakikada yüzde 99,8 oranında düştü. Olay, 20 Kasım 2026 tarihinde gerçekleşti."
 date: 2026-11-20T19:37:27.000Z
 category: "kripto"

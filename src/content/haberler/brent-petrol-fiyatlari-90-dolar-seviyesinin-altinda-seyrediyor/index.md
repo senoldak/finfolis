@@ -1,5 +1,5 @@
 ---
-title: "Brent petrol fiyatları 90 dolar seviyesinin altında seyrediyor"
+title: "Brent Petrol Fiyatları 90 Dolar Seviyesinin Altında Seyrediyor"
 description: "Orta Doğu'daki saldırıların ardından arz endişeleriyle toparlanan Brent petrol, 14 Aralık 2026 itibarıyla 85,39 dolar seviyesinde işlem görüyor. Fiyatlar, Ağustos ayından bu yana görülen en düşük seviyelerden yükseliş kaydetti."
 date: 2026-12-14T09:57:32.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 85"
   - etiket: "Haftalık Kayıp"
     deger: "yüzde 7"
-tablo: {"baslik":"Petrol türleri ve güncel fiyatlar","sutunlar":["Petrol Türü","Fiyat (Dolar)"],"satirlar":[["Brent","85,39"],["WTI","77,82"]]}
+tablo: {"baslik":"Petrol Türleri ve Güncel Fiyatlar","sutunlar":["Petrol Türü","Fiyat (Dolar)"],"satirlar":[["Brent","85,39"],["WTI","77,82"]]}
 why_matters: "Petrol fiyatlarındaki değişimler, Hindistan gibi büyük ithalatçı ülkelerin enflasyon ve cari açık dengelerini etkileyerek, ham petrole bağımlı sektörlerin maliyet yapısını ve kazanç beklentilerini şekillendiriyor."
 key_points:
   - "Brent petrol 14 Aralık 2026 itibarıyla 85,39 dolar seviyesinde."

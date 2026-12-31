@@ -1,5 +1,5 @@
 ---
-title: "Salesforce İrlanda biriminin kârı yüzde 53 artışla 1,1 milyar euroya ulaştı"
+title: "Salesforce İrlanda Biriminin Kârı Yüzde 53 Artışla 1,1 Milyar Euroya Ulaştı"
 description: "Yazılım şirketi Salesforce'un İrlanda merkezli birimi, 31 Ocak 2026'da sona eren mali yılda kârını 1,19 milyar dolara çıkardı. Şirketin gelirleri ise aynı dönemde yüzde 15 arttı."
 date: 2026-12-21T12:33:50.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "21 Aralık 2026"
   olay: "SFDC Ireland Ltd finansal hesaplarının yayımlanması."
-tablo: {"baslik":"Faaliyet kârı karşılaştırması","sutunlar":["Dönem","Faaliyet Kârı"],"satirlar":[["Önceki yıl","641,7 milyon dolar"],["Geçen yıl","1,14 milyar dolar"]]}
+tablo: {"baslik":"Faaliyet Kârı Karşılaştırması","sutunlar":["Dönem","Faaliyet Kârı"],"satirlar":[["Önceki yıl","641,7 milyon dolar"],["Geçen yıl","1,14 milyar dolar"]]}
 why_matters: "Salesforce'un İrlanda biriminin finansal sonuçları, şirketin küresel gelirlerinin önemli bir bölümünü oluşturması ve bölgedeki büyüme ile istihdam verilerini göstermesi açısından takip ediliyor."
 key_points:
   - "Vergi öncesi kâr yüzde 53 artışla 1,19 milyar dolara (1,1 milyar euro) ulaştı."

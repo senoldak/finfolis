@@ -1,5 +1,5 @@
 ---
-title: "Amerikalılar bütçelerinin neredeyse yarısını gıda ve konut harcamalarına ayırıyor"
+title: "Amerikalılar Bütçelerinin Neredeyse Yarısını Gıda ve Konut Harcamalarına Ayırıyor"
 description: "Amerikalılar bütçelerinin yaklaşık yarısını gıda ve konut gibi temel ihtiyaçlara harcıyor ve bu oran son 15 yılın en yüksek seviyesine ulaştı. ABD Çalışma İstatistikleri Bürosu verilerine göre bu durum harcama baskısını artırıyor."
 date: 2026-11-02T21:06:55.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Siemens, yapay zekâ destekli veri merkezi talebiyle büyüme beklentisini yükseltti"
+title: "Siemens, Yapay Zekâ Destekli Veri Merkezi Talebiyle Büyüme Beklentisini Yükseltti"
 description: "Alman mühendislik grubu Siemens, veri merkezlerinden gelen güçlü talep ve yeni siparişlerin etkisiyle orta vadeli büyüme tahminini yukarı yönlü revize etti. Şirketin endüstriyel kârı, dördüncü çeyrekte 3,89 milyar avroya ulaşarak rekor kırdı."
 date: 2026-11-12T07:54:14.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "12 Kasım 2026"
   olay: "Siemens finansal sonuçlarını açıkladı"
-tablo: {"baslik":"Siemens finansal sonuçları (Eylül sonu itibarıyla)","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["Endüstriyel kâr","3,89 milyar avro","3,71 milyar avro"],["Gelir","23,68 milyar avro","23,39 milyar avro"]]}
-grafik: {"baslik":"Dördüncü çeyrek endüstriyel kâr","simge":"sepet","birimEtiket":"milyar avro","birim":0.2,"satirlar":[{"etiket":"Gerçekleşen Kâr","metin":"3,89","deger":3.89},{"etiket":"Analist Beklentisi","metin":"3,71","deger":3.71}]}
+tablo: {"baslik":"Siemens Finansal Sonuçları (Eylül Sonu İtibarıyla)","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["Endüstriyel kâr","3,89 milyar avro","3,71 milyar avro"],["Gelir","23,68 milyar avro","23,39 milyar avro"]]}
+grafik: {"baslik":"Dördüncü Çeyrek Endüstriyel Kâr","simge":"sepet","birimEtiket":"milyar avro","birim":0.2,"satirlar":[{"etiket":"Gerçekleşen Kâr","metin":"3,89","deger":3.89},{"etiket":"Analist Beklentisi","metin":"3,71","deger":3.71}]}
 why_matters: "Siemens'in büyüme beklentisini yükseltmesi, yapay zekâ teknolojilerinin fiziksel altyapı ve elektrik ekipmanları sektörleri üzerindeki ekonomik etkisini yansıtıyor."
 key_points:
   - "Endüstriyel kâr 3,89 milyar avroya yükseldi"

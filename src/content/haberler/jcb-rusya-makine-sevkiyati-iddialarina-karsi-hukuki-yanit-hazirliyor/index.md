@@ -1,5 +1,5 @@
 ---
-title: "JCB Rusya'ya makine sevkiyatı iddialarına karşı hukuki yanıt hazırlıyor"
+title: "JCB Rusya'ya Makine Sevkiyatı İddialarına Karşı Hukuki Yanıt Hazırlıyor"
 description: "Channel 4 haberinde 250 milyon sterlin değerinde JCB makinesinin Rusya tarafından kullanıldığı iddia edildi. Şirket suçlamaları reddederken başbakanlık şirketin yanıt vermesi gereken soruları olduğunu bildirdi."
 date: 2026-12-10T09:05:54.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı yetkililerden rafinerilere dizel üretimini artırma çağrısı"
+title: "Amerikalı Yetkililerden Rafinerilere Dizel Üretimini Artırma Çağrısı"
 description: "Amerika Birleşik Devletleri Enerji Bakanlığı, dizel fiyatlarının yükselmesi üzerine rafinerilerden üretimlerini artırmalarını istedi. Ulusal ortalama galon başına 6 doların üzerinde seyrediyor."
 date: 2026-10-21T07:00:00.000Z
 category: "piyasalar"

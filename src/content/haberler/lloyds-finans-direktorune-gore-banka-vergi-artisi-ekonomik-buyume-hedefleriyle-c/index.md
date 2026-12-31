@@ -1,5 +1,5 @@
 ---
-title: "Lloyds finans direktörüne göre banka vergi artışı ekonomik büyüme hedefleriyle çelişiyor"
+title: "Lloyds Finans Direktörüne Göre Banka Vergi Artışı Ekonomik Büyüme Hedefleriyle Çelişiyor"
 description: "Lloyds Banking Group üst yöneticilerinden William Chalmers, banka vergilerindeki artışın ekonomik büyüme hedeflerine yardımcı olmadığını söyledi. Banka, 2026 yılının üçüncü çeyreğinde 2,3 milyar sterlin vergi öncesi kar açıkladı."
 date: 2026-10-29T09:09:39.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Toptan eşya fiyatları eylül ayında yıllık yüzde 6,3 arttı"
+title: "Toptan Eşya Fiyatları Eylül Ayında Yıllık Yüzde 6,3 Arttı"
 description: "Eylül ayında üretici fiyat endeksi yıllık bazda yüzde 6,3 artarak 2022'den bu yana en büyük yıllık yükselişini kaydetti. Açıklanan veriler, ekonomistlerin beklentilerinin üzerinde gerçekleşti."
 date: 2026-10-15T12:41:14.000Z
 category: "piyasalar"

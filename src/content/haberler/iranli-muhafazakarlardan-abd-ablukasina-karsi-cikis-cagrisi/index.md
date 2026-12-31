@@ -1,5 +1,5 @@
 ---
-title: "İranlı muhafazakârlardan ABD ablukasına karşı çıkış çağrısı"
+title: "İranlı Muhafazakârlardan ABD Ablukasına Karşı Çıkış Çağrısı"
 description: "İran'daki muhafazakâr çevreler, ABD'nin deniz ablukasını delmek amacıyla petrol tankerleri sevkiyatını savunuyor. Enerji istihbarat firması Kpler, İran'ın petrol ve kondensat ihracat gelirlerinin aralık ortasında sıfıra düşebileceğini öngörüyor."
 date: 2026-11-26T15:00:00.000Z
 category: "piyasalar"

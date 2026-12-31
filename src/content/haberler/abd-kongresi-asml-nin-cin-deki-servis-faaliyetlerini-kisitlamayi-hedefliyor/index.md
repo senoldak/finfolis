@@ -1,5 +1,5 @@
 ---
-title: "ABD Kongresi, ASML'nin Çin'deki servis faaliyetlerini kısıtlamayı hedefliyor"
+title: "ABD Kongresi, ASML'nin Çin'deki Servis Faaliyetlerini Kısıtlamayı Hedefliyor"
 description: "ABD Kongresi, 2027 mali yılı savunma paketi kapsamında ASML'nin Çin'deki servis faaliyetlerini sınırlamayı öngören bir yasa tasarısı üzerinde çalışıyor. Tasarı, Hollandalı şirketin Çin'deki kurulu makinelerine yönelik bakım ve onarım hizmetlerini kısıtlamayı amaçlıyor."
 date: 2026-11-27T17:12:05.000Z
 category: "borsa"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "10 Ocak 2027"
   olay: "ABD ve Çin arasındaki Busan ateşkesinin sona ermesi"
-tablo: {"baslik":"ASML'nin Çin pazarındaki gelir payı","sutunlar":["Dönem","Gelir Payı"],"satirlar":[["2025","yüzde 33"],["2026 (Tahmin)","yüzde 20"]]}
-grafik: {"baslik":"ASML'nin Çin gelir payı","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"2025","metin":"33","deger":33},{"etiket":"2026 (Tahmin)","metin":"20","deger":20}]}
+tablo: {"baslik":"ASML'nin Çin Pazarındaki Gelir Payı","sutunlar":["Dönem","Gelir Payı"],"satirlar":[["2025","yüzde 33"],["2026 (Tahmin)","yüzde 20"]]}
+grafik: {"baslik":"ASML'nin Çin Gelir Payı","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"2025","metin":"33","deger":33},{"etiket":"2026 (Tahmin)","metin":"20","deger":20}]}
 why_matters: "Çip üretiminde kritik bir teknoloji olan litografi makinelerinin servisinin kısıtlanması, hem küresel tedarik zincirini hem de müttefik ülkeler arasındaki ticari ilişkileri etkileyebilecek bir gelişmedir."
 key_points:
   - "MATCH Act tasarısı, müttefik ülkelerin 150 gün içinde ABD standartlarına uyum sağlamasını şart koşuyor."

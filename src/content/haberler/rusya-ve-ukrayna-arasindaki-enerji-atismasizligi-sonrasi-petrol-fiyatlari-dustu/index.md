@@ -1,5 +1,5 @@
 ---
-title: "Rusya ve Ukrayna arasındaki enerji atışmasızlığı sonrası petrol fiyatları düştü"
+title: "Rusya ve Ukrayna Arasındaki Enerji Atışmasızlığı Sonrası Petrol Fiyatları Düştü"
 description: "Başkan Donald Trump'ın duyurduğu enerji atışmasızlığı kararının ardından petrol fiyatlarında düşüş görüldü. Uluslararası gösterge Brent petrolün varil fiyatı yüzde 0,77 geriledi."
 date: 2026-10-12T05:57:29.000Z
 category: "piyasalar"

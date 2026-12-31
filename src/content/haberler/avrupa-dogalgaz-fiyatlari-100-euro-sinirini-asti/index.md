@@ -1,5 +1,5 @@
 ---
-title: "Avrupa doğalgaz fiyatları 100 euro sınırını aştı"
+title: "Avrupa Doğalgaz Fiyatları 100 Euro Sınırını Aştı"
 description: "Arz endişeleriyle Avrupa doğalgaz fiyatları 2022'den bu yana ilk kez megavatsaat başına 100 euronun üzerine çıktı. TTF yüzde 4,85 oranında yükseliş kaydetti."
 date: 2026-10-29T11:00:29.000Z
 category: "piyasalar"

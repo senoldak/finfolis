@@ -1,5 +1,5 @@
 ---
-title: "Kripto para bağlantılı hisseler yüzde 4'ün üzerinde değer kaybetti"
+title: "Kripto Para Bağlantılı Hisseler Yüzde 4'ün Üzerinde Değer Kaybetti"
 description: "ABD piyasalarında Coinbase, Strategy ve MARA Holdings gibi şirketlerin hisseleri, Bitcoin'in 50.000 doların altına gerilemesi ve siber saldırı endişeleriyle düştü."
 date: 2026-12-30T02:35:52.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "7.393,40"
   - etiket: "Nasdaq düşüş oranı"
     deger: "yüzde 0,6"
-tablo: {"baslik":"Kripto odaklı hisselerde günlük değişim","sutunlar":["Şirket","Değişim Oranı"],"satirlar":[["Trump Media & Technology","yüzde -4,6"],["MARA Holdings","yüzde -4,24"],["Robinhood Markets","yüzde -2"],["Coinbase","yüzde -1,7"],["Strategy","yüzde -1,6"]]}
+tablo: {"baslik":"Kripto Odaklı Hisselerde Günlük Değişim","sutunlar":["Şirket","Değişim Oranı"],"satirlar":[["Trump Media & Technology","yüzde -4,6"],["MARA Holdings","yüzde -4,24"],["Robinhood Markets","yüzde -2"],["Coinbase","yüzde -1,7"],["Strategy","yüzde -1,6"]]}
 why_matters: "Kripto para piyasasındaki fiyat hareketleri ve siber güvenlik riskleri, bu alanda faaliyet gösteren halka açık şirketlerin hisse değerlerini doğrudan etkileyerek genel borsa performansına yansıyor."
 key_points:
   - "Bitcoin fiyatı 50.000 dolar seviyesinin altına geriledi."

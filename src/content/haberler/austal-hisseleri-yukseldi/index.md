@@ -1,5 +1,5 @@
 ---
-title: "Austal hisseleri yükseldi"
+title: "Austal Hisseleri Yükseldi"
 description: "Hanwha'nın ABD birimi için teklif süresini uzatması Austal hisselerini yukarı taşıdı. Şirket hisseleri yüzde 11,5 değer kazandı."
 date: 2026-10-14T03:43:50.000Z
 category: "ekonomi"

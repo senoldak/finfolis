@@ -1,5 +1,5 @@
 ---
-title: "Binance borsasından 6,3 milyar dolar değerinde kripto para çalındı"
+title: "Binance Borsasından 6,3 Milyar Dolar Değerinde Kripto Para Çalındı"
 description: "Dünyanın en büyük kripto para borsası Binance'ten 6,3 milyar dolar değerinde dijital varlık çalındı. Co-CEO Richard Teng zararların borsa kaynakları ve fonla karşılanacağını açıkladı."
 date: 2026-10-30T12:18:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Dizel fiyatları temmuz ayından bu yana ilk kez 5 doların altına indi"
+title: "Dizel Fiyatları Temmuz Ayından Bu Yana İlk Kez 5 Doların Altına İndi"
 description: "Amerika Birleşik Devletleri genelinde ortalama mazot fiyatı 24 Aralık'ta 4,99 dolara geriledi. Bu düşüş, bu yıl enflasyonu hızla artıran enerji maliyetlerinde rahatlama sinyali veriyor."
 date: 2026-12-24T20:46:41.000Z
 category: "ekonomi"

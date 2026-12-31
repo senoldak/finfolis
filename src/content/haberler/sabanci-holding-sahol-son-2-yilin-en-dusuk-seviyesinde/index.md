@@ -1,5 +1,5 @@
 ---
-title: "Sabancı Holding (SAHOL) son 2 yılın en düşük seviyesinde"
+title: "Sabancı Holding (SAHOL) Son 2 Yılın En Düşük Seviyesinde"
 description: "Sabancı Holding (SAHOL), 16 Aralık 2026 kapanışında 72,10 TL ile son 2 yılın en düşük seviyesinde."
 date: 2026-12-15T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Fosil yakıtlara aşırı kâr vergisi önerisi"
+title: "Fosil Yakıtlara Aşırı Kâr Vergisi Önerisi"
 description: "Demokratların enerji maliyetlerini düşürmek ve iklim kriziyle mücadele etmek için fosil yakıtlara aşırı kâr vergisi getirebileceği belirtiliyor. En büyük ABD petrol ve gaz şirketlerinin bu yılın nisan ve eylül ayları arasında 130 milyar doların üzerinde kâr elde ettiği ifade ediliyor."
 date: 2026-11-30T11:00:59.000Z
 category: "ekonomi"

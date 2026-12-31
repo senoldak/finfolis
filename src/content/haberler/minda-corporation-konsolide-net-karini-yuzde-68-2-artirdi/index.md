@@ -1,5 +1,5 @@
 ---
-title: "Minda Corporation konsolide net kârını yüzde 68,2 artırdı"
+title: "Minda Corporation Konsolide Net Kârını Yüzde 68,2 Artırdı"
 description: "Otomotiv yan sanayi şirketi Minda Corporation, ikinci çeyrekte net kârını 1,43 milyar rupiye yükseltti. Güçlü gelir artışı, bu büyümede belirleyici oldu."
 date: 2026-11-03T13:06:33.000Z
 category: "piyasalar"

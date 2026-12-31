@@ -1,5 +1,5 @@
 ---
-title: "Merkez bankaları ödeme sistemlerindeki kesintileri finansal istikrar için risk görüyor"
+title: "Merkez Bankaları Ödeme Sistemlerindeki Kesintileri Finansal İstikrar İçin Risk Görüyor"
 description: "Merkez bankalarının büyük çoğunluğu, ödeme sistemlerinde yaşanacak 24 saatlik bir kesintinin finansal istikrarı tehdit edeceğini belirtiyor. Bankaların büyük bir kısmının bu tür bir duruma karşı çevrim dışı bir yedek planı bulunmuyor."
 date: 2026-12-05T10:33:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Aralık 2026"
   olay: "OMFIF ve Giesecke+Devrient tarafından ödeme sistemleri üzerine anket yayımlandı."
-grafik: {"baslik":"Merkez bankalarının ödeme sistemleri değerlendirmesi","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"24 saatlik kesinti tehdidi","metin":"70","deger":70},{"etiket":"Çevrim dışı imkan eksikliği","metin":"92","deger":92}]}
+grafik: {"baslik":"Merkez Bankalarının Ödeme Sistemleri Değerlendirmesi","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"24 saatlik kesinti tehdidi","metin":"70","deger":70},{"etiket":"Çevrim dışı imkan eksikliği","metin":"92","deger":92}]}
 why_matters: "Dijital ödemelere olan bağımlılığın artması, ödeme altyapılarındaki bir kesintinin maaş ve fatura gibi kritik ekonomik süreçleri durdurarak finansal istikrarı tehdit etmesine neden oluyor."
 key_points:
   - "Merkez bankalarının yüzde 70'inden fazlası 24 saatlik kesintiyi kritik tehdit olarak görüyor."

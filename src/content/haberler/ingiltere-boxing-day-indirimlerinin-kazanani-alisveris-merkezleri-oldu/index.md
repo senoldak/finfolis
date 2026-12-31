@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de Boxing Day indirimlerinin kazananı alışveriş merkezleri oldu"
+title: "İngiltere'de Boxing Day İndirimlerinin Kazananı Alışveriş Merkezleri Oldu"
 description: "MRI Software verilerine göre 26 Aralık 2026 günü saat 12.00 itibarıyla perakende noktalarındaki toplam ziyaretçi sayısı yüzde 0,2 azaldı. Alışveriş merkezleri ise geçen yıla göre yüzde 6 artış kaydetti."
 date: 2026-12-26T14:04:11.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Tüketicilerin yüzde 65'inin alışveriş yapmayı planladığı ocak ayı indirimlerinin başlaması bekleniyor."
-tablo: {"baslik":"Boxing Day harcama ve katılım karşılaştırması","sutunlar":["Kategori","Geçen Yıl","Bu Yıl (Tahmin)"],"satirlar":[["Toplam Harcama","3,6 Milyar £","3 Milyar £"],["Alışveriş Yapma Planı","yüzde 26","yüzde 37"],["Ocak İndirimi Planı","yüzde 39","yüzde 65"]]}
-grafik: {"baslik":"Boxing Day ziyaretçi değişim oranları","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Alışveriş Merkezleri","metin":"6","deger":6},{"etiket":"Pazar Kasabaları","metin":"10,5","deger":10.5}]}
+tablo: {"baslik":"Boxing Day Harcama ve Katılım Karşılaştırması","sutunlar":["Kategori","Geçen Yıl","Bu Yıl (Tahmin)"],"satirlar":[["Toplam Harcama","3,6 Milyar £","3 Milyar £"],["Alışveriş Yapma Planı","yüzde 26","yüzde 37"],["Ocak İndirimi Planı","yüzde 39","yüzde 65"]]}
+grafik: {"baslik":"Boxing Day Ziyaretçi Değişim Oranları","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Alışveriş Merkezleri","metin":"6","deger":6},{"etiket":"Pazar Kasabaları","metin":"10,5","deger":10.5}]}
 why_matters: "Tüketicilerin artan finansal baskılar nedeniyle toplam harcamalarını kısması beklenirken, fiziksel mağazalara ve sosyal alan sunan alışveriş merkezlerine olan ilginin sürmesi perakende sektörü için kritik bir gösterge niteliği taşıyor."
 key_points:
   - "Toplam perakende ziyaretçi sayısı yüzde 0,2 azaldı."

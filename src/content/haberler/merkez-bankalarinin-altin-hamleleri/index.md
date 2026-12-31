@@ -1,5 +1,5 @@
 ---
-title: "Merkez bankalarının altın hamleleri"
+title: "Merkez Bankalarının Altın Hamleleri"
 description: "Rusya ve Kazakistan altın rezervlerini azaltırken, Polonya ve Çin alım yapıyor. Uzmanlar bu adımların küresel altın fiyatlarını büyük ölçüde etkilemeyeceğini belirtiyor."
 date: 2026-10-25T06:58:33.000Z
 category: "ekonomi"

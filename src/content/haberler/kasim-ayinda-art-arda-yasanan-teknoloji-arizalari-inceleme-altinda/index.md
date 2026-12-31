@@ -1,5 +1,5 @@
 ---
-title: "Kasım ayında art arda yaşanan teknoloji arızaları inceleme altında"
+title: "Kasım Ayında Art Arda Yaşanan Teknoloji Arızaları İnceleme Altında"
 description: "Kasım ayında e-postadan uçuşlara kadar pek çok alanda sistem kesintileri yaşandı. Uzmanlar bu durumun tesadüf olmadığını ve yapay zekâ ile eskiyen altyapıların rol oynadığını belirtiyor."
 date: 2026-12-01T08:01:00.000Z
 category: "ekonomi"

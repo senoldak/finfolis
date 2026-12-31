@@ -1,5 +1,5 @@
 ---
-title: "Binance ve OKX kuantum sonrası şifreleme için en az 10 milyon dolar taahhüt etti"
+title: "Binance ve OKX Kuantum Sonrası Şifreleme İçin En Az 10 Milyon Dolar Taahhüt Etti"
 description: "Küresel borsalar kuantum tehditlerine karşı blok zincirini korumak üzere stratejik yatırımlar açıkladı. Şirketler en az 10 milyon dolar tutarında ayrı taahhütlerde bulundu."
 date: 2026-12-05T12:53:01.000Z
 category: "kripto"

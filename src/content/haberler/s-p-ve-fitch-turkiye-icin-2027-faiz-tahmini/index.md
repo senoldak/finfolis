@@ -1,5 +1,5 @@
 ---
-title: "S&P ve Fitch'ten Türkiye için 2027 faiz tahmini"
+title: "S&P ve Fitch'ten Türkiye İçin 2027 Faiz Tahmini"
 description: "Uluslararası kredi derecelendirme kuruluşları S&P ve Fitch, Türkiye'de dezenflasyon sürecinin 2027 yılında devam edeceğini öngörüyor. İki kurum da yıl sonunda politika faizinin yüzde 29 seviyesine gerileyeceği tahmininde bulundu."
 date: 2026-12-21T10:10:40.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "15 Ocak 2027"
   olay: "Fitch'in Türkiye kredi notu değerlendirme tarihi"
-tablo: {"baslik":"Kurumların 2027 yılı Türkiye beklentileri","sutunlar":["Gösterge","S&P","Fitch"],"satirlar":[["Politika Faizi (Yıl Sonu)","yüzde 29","yüzde 29"],["Enflasyon Tahmini","yüzde 20,8","yüzde 26"],["Büyüme Tahmini","yüzde 3,5","yüzde 4,1"]]}
-grafik: {"baslik":"Kuruluşların 2027 enflasyon tahminleri","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"S&P","metin":"20,8","deger":20.8},{"etiket":"Fitch","metin":"26","deger":26}]}
+tablo: {"baslik":"Kurumların 2027 Yılı Türkiye Beklentileri","sutunlar":["Gösterge","S&P","Fitch"],"satirlar":[["Politika Faizi (Yıl Sonu)","yüzde 29","yüzde 29"],["Enflasyon Tahmini","yüzde 20,8","yüzde 26"],["Büyüme Tahmini","yüzde 3,5","yüzde 4,1"]]}
+grafik: {"baslik":"Kuruluşların 2027 Enflasyon Tahminleri","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"S&P","metin":"20,8","deger":20.8},{"etiket":"Fitch","metin":"26","deger":26}]}
 why_matters: "Uluslararası kredi derecelendirme kuruluşlarının Türkiye'ye yönelik faiz, enflasyon ve büyüme tahminleri, ülkenin makroekonomik görünümüne dair küresel yatırımcı algısını şekillendirmesi açısından önem taşıyor."
 key_points:
   - "S&P ve Fitch, 2027 sonunda politika faizinin yüzde 29 olmasını bekliyor."

@@ -1,5 +1,5 @@
 ---
-title: "Tahvil piyasası Çin ekonomisinde serbest düşüş sinyali veriyor"
+title: "Tahvil Piyasası Çin Ekonomisinde Serbest Düşüş Sinyali Veriyor"
 description: "Çin tahvil piyasasındaki gelişmeler merkez bankasının tonunu değiştirmesine yol açtı. Şanghay Bileşik Endeksi bu yıl yüzde 10,4 değer kaybetti."
 date: 2026-12-26T22:13:11.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 4,5"
   - etiket: "Dünya Bankası 2028 büyüme tahmini"
     deger: "yüzde 4,2"
-tablo: {"baslik":"Kurumların Çin büyüme tahminleri","sutunlar":["Kurum","Dönem","Büyüme Oranı"],"satirlar":[["Çin Sosyal Bilimler Akademisi","Temel Senaryo","yüzde 4,5-4,6"],["JPMorgan","2027","yüzde 4,5"],["Dünya Bankası","2027","yüzde 4,3"],["Dünya Bankası","2028","yüzde 4,2"]]}
+tablo: {"baslik":"Kurumların Çin Büyüme Tahminleri","sutunlar":["Kurum","Dönem","Büyüme Oranı"],"satirlar":[["Çin Sosyal Bilimler Akademisi","Temel Senaryo","yüzde 4,5-4,6"],["JPMorgan","2027","yüzde 4,5"],["Dünya Bankası","2027","yüzde 4,3"],["Dünya Bankası","2028","yüzde 4,2"]]}
 why_matters: "Çin tahvil piyasasındaki rekor düşük getiriler ve Wall Street'in radarındaki resesyon riski, küresel ekonominin büyüme dinamikleri üzerinde yakından izleniyor."
 key_points:
   - "10 yıllık devlet tahvili getirisi yüzde 1,49 oranına geriledi"

@@ -1,5 +1,5 @@
 ---
-title: "Ires Reit hissedarları 731 milyon euroluk satın alma teklifini onayladı"
+title: "Ires Reit Hissedarları 731 Milyon Euroluk Satın Alma Teklifini Onayladı"
 description: "İrlanda merkezli gayrimenkul yatırım ortaklığı Ires Reit'in ABD'li varlık yönetim şirketi Barings tarafından devralınması için yapılan oylamada yatırımcıların yüzde 99,98'i olumlu oy kullandı. 18 Aralık 2026 tarihinde gerçekleşen olağanüstü genel kurul toplantısında kabul edilen anlaşmanın bedeli 731 milyon euro olarak belirlendi."
 date: 2026-12-18T16:41:21.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Ocak 2027"
   olay: "Yüksek Mahkeme'de anlaşmanın onaylanması için duruşma yapılması planlanıyor."
-tablo: {"baslik":"Satın alma teklifinin detayları","sutunlar":["Kalem","Tutar"],"satirlar":[["Hisse fiyatı","1,3651 euro"],["Temettü","2,09 cent"],["Toplam teklif","1,386 euro"]]}
+tablo: {"baslik":"Satın Alma Teklifinin Detayları","sutunlar":["Kalem","Tutar"],"satirlar":[["Hisse fiyatı","1,3651 euro"],["Temettü","2,09 cent"],["Toplam teklif","1,386 euro"]]}
 why_matters: "İrlanda'nın en büyük özel konut sahibinin devri, ülkedeki gayrimenkul piyasası ve yatırımcı ilgisi açısından önemli bir gelişme olarak değerlendiriliyor."
 key_points:
   - "Yatırımcıların yüzde 99,98'i satın alma teklifini onayladı."

@@ -1,5 +1,5 @@
 ---
-title: "Konut kredisi talebi faiz kararından önce yatay seyretti"
+title: "Konut Kredisi Talebi Faiz Kararından Önce Yatay Seyretti"
 description: "Mortgage Bankers Association verilerine göre 30 yıllık sabit faizli kredilerin ortalama sözleşme faiz oranı yüzde 7,35 seviyesine çıktı."
 date: 2026-12-09T12:00:02.000Z
 category: "piyasalar"

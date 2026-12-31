@@ -1,5 +1,5 @@
 ---
-title: "UniCredit Commerzbank anlaşması için AB onayı alacak"
+title: "UniCredit Commerzbank Anlaşması İçin AB Onayı Alacak"
 description: "İtalya merkezli UniCredit, Almanya'nın ikinci büyük bankası Commerzbank'ı satın almak üzere koşulsuz Avrupa Birliği rekabet onayı almaya hazırlanıyor. Konuya yakın üç kişi, Avrupa Komisyonu'nun kararını 16 Kasım tarihine kadar açıklamasının beklendiğini belirtti."
 date: 2026-11-10T07:12:46.000Z
 category: "ekonomi"

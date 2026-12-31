@@ -1,5 +1,5 @@
 ---
-title: "İspanya IBEX 35 üst üste 7 işlem günüdür yükseliyor"
+title: "İspanya IBEX 35 Üst Üste 7 İşlem Günüdür Yükseliyor"
 description: "İspanya IBEX 35, üst üste 7 işlem günü yükselerek 19.537,60 puan seviyesinden kapandı; bu dönemdeki toplam değişim yüzde 4,8 artış."
 date: 2026-12-27T21:00:00.000Z
 category: "borsa"

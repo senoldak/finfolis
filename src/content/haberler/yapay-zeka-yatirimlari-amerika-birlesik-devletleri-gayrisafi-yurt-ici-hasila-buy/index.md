@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ yatırımları Amerika Birleşik Devletleri gayrisafi yurt içi hasıla büyümesine katkı sağladı"
+title: "Yapay Zekâ Yatırımları Amerika Birleşik Devletleri Gayrisafi Yurt İçi Hasıla Büyümesine Katkı Sağladı"
 description: "Yapay zekâ yatırımları 2026 yılının ilk üç çeyreğinde Amerika Birleşik Devletleri gayrisafi yurt içi hasıla büyümesine yüzde 1,27 katkıda bulundu. Bu durum, yapay zekâ harcamalarını büyüme hikâyesinin merkezine yerleştiriyor."
 date: 2026-11-22T00:56:30.000Z
 category: "ekonomi"

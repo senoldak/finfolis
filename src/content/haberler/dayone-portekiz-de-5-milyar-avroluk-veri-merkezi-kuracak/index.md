@@ -1,5 +1,5 @@
 ---
-title: "DayOne Portekiz'de 5 milyar avroluk veri merkezi kuracak"
+title: "DayOne Portekiz'de 5 Milyar Avroluk Veri Merkezi Kuracak"
 description: "Singapur merkezli altyapı şirketi DayOne, Portekiz'in Pego bölgesinde 440 megavat kapasiteli bir veri merkezi kampüsü inşa etmek için 5 milyar avroluk yatırım yapacağını duyurdu. Üç aşamalı olarak planlanan projenin 2029 yılında faaliyete geçmesi hedefleniyor."
 date: 2026-12-08T09:00:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Pego'daki veri merkezi kampüsünün inşaatına başlanması."
-tablo: {"baslik":"Proje takvimi ve detaylar","sutunlar":["Aşama","Tarih"],"satirlar":[["İnşaat Başlangıcı","2027"],["Faaliyete Geçiş","2029"]]}
+tablo: {"baslik":"Proje Takvimi ve Detaylar","sutunlar":["Aşama","Tarih"],"satirlar":[["İnşaat Başlangıcı","2027"],["Faaliyete Geçiş","2029"]]}
 why_matters: "Yapay zekâ ve bulut bilişim talebiyle veri merkezlerine olan ihtiyaç artarken, Portekiz yenilenebilir enerji kaynaklarıyla bu alanda önemli bir yatırım merkezi haline geliyor."
 key_points:
   - "DayOne, Portekiz'de 5 milyar avroluk veri merkezi kuracak."

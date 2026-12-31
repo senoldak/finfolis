@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ yatırımlarında büyüme ivmesi 2027 yılında yavaşlayabilir"
+title: "Yapay Zekâ Yatırımlarında Büyüme İvmesi 2027 Yılında Yavaşlayabilir"
 description: "ABD ekonomisini destekleyen yapay zekâ harcamalarının 2027 yılında yavaşlaması bekleniyor. Moody's Analytics verilerine göre, yapay zekâ harcamaları 2026 yılındaki büyümenin üçte birini oluşturuyor."
 date: 2026-12-17T19:08:11.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Yapay zeka harcamalarının büyüme içindeki payının beşte bire düşmesi bekleniyor."
-tablo: {"baslik":"Veri merkezi harcama projeksiyonları","sutunlar":["Yıl","Harcama"],"satirlar":[["2026","800 milyar dolar"],["2027","1,2 trilyon dolar"]]}
+tablo: {"baslik":"Veri Merkezi Harcama Projeksiyonları","sutunlar":["Yıl","Harcama"],"satirlar":[["2026","800 milyar dolar"],["2027","1,2 trilyon dolar"]]}
 why_matters: "Yapay zekâ yatırımları ABD ekonomisinin büyüme motoru konumunda olduğundan, bu alandaki olası bir yavaşlama genel ekonomik performansı etkileyebilir."
 key_points:
   - "2026 yılında beklenen yüzde 2,5'lik GSYH büyümesinin üçte biri yapay zekâ harcamalarından kaynaklanıyor."

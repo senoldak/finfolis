@@ -1,5 +1,5 @@
 ---
-title: "Merkeziyetsiz finans protokollerinde stablecoin mevduatları 24 milyar dolara ulaştı"
+title: "Merkeziyetsiz Finans Protokollerinde Stablecoin Mevduatları 24 Milyar Dolara Ulaştı"
 description: "Merkeziyetsiz finans protokollerindeki stablecoin mevduatları son üç yılda yüzde 560,8 artarak 24 milyar dolara ulaştı. USDC, piyasada yüzde 38,2 pay ile ilk sırada yer alıyor."
 date: 2026-10-25T19:11:20.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Bosch hisseleri bölünme ve bonus pay açıklamasıyla rekor seviyeye ulaştı"
+title: "Bosch Hisseleri Bölünme ve Bonus Pay Açıklamasıyla Rekor Seviyeye Ulaştı"
 description: "Bosch hisseleri, şirketinin bölünme ve bonus pay için hak kullanım tarihini açıklamasının ardından yüzde 9 değer kazanarak tüm zamanların en yüksek seviyesine çıktı. Hisseler pazartesi seansında 53.600 rupi seviyesini gördü."
 date: 2026-11-30T12:00:02.000Z
 category: "piyasalar"

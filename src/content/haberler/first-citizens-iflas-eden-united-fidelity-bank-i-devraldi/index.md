@@ -1,5 +1,5 @@
 ---
-title: "First Citizens, iflas eden United Fidelity Bank'ı devraldı"
+title: "First Citizens, İflas Eden United Fidelity Bank'ı Devraldı"
 description: "Indiana merkezli United Fidelity Bank'ın faaliyetleri 27 Kasım 2026 tarihinde durduruldu. First-Citizens Bank & Trust Company, bankanın varlıklarını ve mevduatlarını devralmak üzere anlaşmaya vardı."
 date: 2026-12-05T10:35:30.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "2,14 milyar dolar"
   - etiket: "Devralınan şube sayısı"
     deger: "22"
-tablo: {"baslik":"United Fidelity Bank varlık ve mevduat durumu (30 Eylül 2026)","sutunlar":["Kalem","Tutar (Milyar Dolar)"],"satirlar":[["Toplam Varlıklar","5,9"],["Toplam Mevduat","5,4"]]}
+tablo: {"baslik":"United Fidelity Bank Varlık ve Mevduat Durumu (30 Eylül 2026)","sutunlar":["Kalem","Tutar (Milyar Dolar)"],"satirlar":[["Toplam Varlıklar","5,9"],["Toplam Mevduat","5,4"]]}
 why_matters: "Bu gelişme, Nisan 2024'ten bu yana ABD'deki en büyük banka iflası olması ve bankacılık sektöründeki kredi risklerinin yönetimine dair bir örnek teşkil etmesi açısından önem taşıyor."
 key_points:
   - "United Fidelity Bank'ın faaliyetleri 27 Kasım 2026 tarihinde durduruldu."
@@ -27,7 +27,7 @@ coverAlt: "Küresel · First Citizens, iflas eden United Fidelity Bank'ı devral
 coverSitede: false
 ---
 
-### Banka iflası ve devir süreci
+### Banka İflası ve Devir Süreci
 
 ABD'de bankacılık düzenleyici kurumu olan Para Birimi Denetleme Ofisi (OCC), Indiana eyaletinde faaliyet gösteren United Fidelity Bank'ın faaliyetlerini 27 Kasım 2026 tarihinde sonlandırdı. Kurum, bu karara gerekçe olarak bankanın güvensiz durumunu ve yükümlülüklerini yerine getirememesini gösterdi. Bankanın kapatılmasının ardından Federal Mevduat Sigorta Kurumu (FDIC) kayyum olarak atandı. Aynı gün içinde düzenlenen rekabetçi ihale sürecini kazanan First-Citizens Bank & Trust Company, bankanın varlıklarını ve mevduatlarını devralmak üzere anlaşmaya vardı.
 
@@ -35,7 +35,7 @@ ABD'de bankacılık düzenleyici kurumu olan Para Birimi Denetleme Ofisi (OCC), 
 
 Anlaşma şartlarına göre First-Citizens, United Fidelity Bank'ın yaklaşık 5,9 milyar dolar değerindeki varlığını ve 4,5 milyar dolar tutarındaki mevduatını devraldı. Bu varlıklar, 3,1 milyar dolarlık kredi portföyünü kapsıyor. İşlem kapsamında bankanın 22 şubesi, First Citizens tabelası altında hizmet vermeye devam edecek. FDIC, bu iflasın Mevduat Sigorta Fonu'na maliyetinin 1,83 milyar dolar olacağını tahmin ediyor. Bankanın 30 Eylül 2026 tarihli raporlarına göre, toplam varlıkları yaklaşık 5,9 milyar dolar, toplam mevduatı ise yaklaşık 5,4 milyar dolardı.
 
-### Sorunlu krediler ve risk yönetimi
+### Sorunlu Krediler ve Risk Yönetimi
 
 Bankanın iflasının temelinde, çok aileli konut kredilerindeki geri ödenmeyen kredilerin hızla artması yatıyor. Düzenleyici kurumlara sunulan verilere göre, bu kategorideki sorunlu krediler Haziran ayında ihmal edilebilir düzeydeyken, 30 Eylül 2026 itibarıyla 2,14 milyar dolara yükseldi. Bu artış, bankanın kredi portföyünün yaklaşık yüzde 70'inin tek bir çeyrekte sorunlu hale gelmesine yol açtı.
 

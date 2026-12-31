@@ -1,5 +1,5 @@
 ---
-title: "Rusya lideri Putin Washington ve Kyiv ile görüşmeleri yeniden başlatmayı kabul etti"
+title: "Rusya Lideri Putin Washington ve Kyiv ile Görüşmeleri Yeniden Başlatmayı Kabul Etti"
 description: "Rusya Devlet Başkanı Vladimir Putin, Ukrayna'daki savaşı bitirmeyi amaçlayan üçlü müzakereleri gelecek ay yeniden başlatmayı ilke olarak kabul etti. Görüşmelerin 10 Kasım'dan sonra yapılabileceği açıklandı."
 date: 2026-10-21T20:30:40.000Z
 category: "ekonomi"

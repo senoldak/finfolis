@@ -1,5 +1,5 @@
 ---
-title: "Enstitü yapay zekânın vergi gelirlerini azaltabileceğini bildirdi"
+title: "Enstitü Yapay Zekânın Vergi Gelirlerini Azaltabileceğini Bildirdi"
 description: "Yapay zekâ kullanımının yaygınlaşması ve karların yurt dışına kayması durumunda İngiltere kamu maliyesi on yıl içinde yıllık 110 milyar sterlin vergi geliri kaybı riskiyle karşı karşıya kalabilir. Araştırma 22 Aralık'ta yayımlandı."
 date: 2026-12-22T07:38:43.000Z
 category: "ekonomi"

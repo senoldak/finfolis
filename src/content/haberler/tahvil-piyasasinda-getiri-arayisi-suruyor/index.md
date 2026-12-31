@@ -1,5 +1,5 @@
 ---
-title: "Tahvil piyasasında getiri arayışı sürüyor"
+title: "Tahvil Piyasasında Getiri Arayışı Sürüyor"
 description: "ABD Merkez Bankası'nın bu hafta faiz artırması beklenirken, piyasa uzmanları tahvil piyasasının sunduğu yüzde 5 ile yüzde 8 arasındaki getirilerin yatırımcılar için cazip bir seçenek haline geldiğini belirtiyor."
 date: 2026-12-08T16:27:27.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 6-8"
   - etiket: "2027 GSYH büyüme beklentisi"
     deger: "yüzde 2"
-tablo: {"baslik":"Tahvil piyasasında getiri oranları","sutunlar":["Varlık Türü","Getiri Oranı"],"satirlar":[["10 Yıllık Hazine Tahvili","yüzde 5"],["Yüksek Kaliteli Şirket Tahvili","yüzde 6-8"]]}
+tablo: {"baslik":"Tahvil Piyasasında Getiri Oranları","sutunlar":["Varlık Türü","Getiri Oranı"],"satirlar":[["10 Yıllık Hazine Tahvili","yüzde 5"],["Yüksek Kaliteli Şirket Tahvili","yüzde 6-8"]]}
 why_matters: "Piyasalardaki risk iştahının azalması ve ekonomik büyüme beklentilerinin yavaşlaması, yatırımcıların hisse senetlerinden sabit getirili varlıklara yönelmesine neden oluyor."
 key_points:
   - "Fed'in bu hafta çeyrek puanlık faiz artışına gitmesi bekleniyor"

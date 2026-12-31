@@ -1,5 +1,5 @@
 ---
-title: "Türk Hava Yolları 11 ayda 88,7 milyon yolcu taşıdı"
+title: "Türk Hava Yolları 11 Ayda 88,7 Milyon Yolcu Taşıdı"
 description: "Türk Hava Yolları, yılın ilk 11 ayında yolcu sayısını geçen yılın aynı dönemine göre yüzde 3,9 artırdı. Kasım ayında ise toplam yolcu sayısında yüzde 3,1 düşüş kaydedildi."
 date: 2026-12-09T07:40:16.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "8 Aralık 2026"
   olay: "Trafik sonuçlarının açıklanması"
-tablo: {"baslik":"Ocak-Kasım dönemi yolcu trafiği","sutunlar":["Kategori","Yolcu Sayısı","Değişim"],"satirlar":[["İç Hat","30,2 milyon","yüzde 2,1 artış"],["Dış Hat","58,5 milyon","yüzde 4,9 artış"]]}
+tablo: {"baslik":"Ocak-Kasım Dönemi Yolcu Trafiği","sutunlar":["Kategori","Yolcu Sayısı","Değişim"],"satirlar":[["İç Hat","30,2 milyon","yüzde 2,1 artış"],["Dış Hat","58,5 milyon","yüzde 4,9 artış"]]}
 why_matters: "Havacılık sektörü verileri, hem turizm hem de genel ekonomik hareketliliğin bir göstergesi olarak takip ediliyor."
 key_points:
   - "11 ayda 88,7 milyon yolcu taşındı."

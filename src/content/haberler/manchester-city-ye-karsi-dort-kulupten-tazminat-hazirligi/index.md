@@ -1,5 +1,5 @@
 ---
-title: "Manchester City'ye karşı dört kulüpten tazminat hazırlığı"
+title: "Manchester City'ye Karşı Dört Kulüpten Tazminat Hazırlığı"
 description: "Manchester United, Liverpool, Tottenham ve Arsenal, finansal kuralları ihlal ettiği gerekçesiyle Manchester City'ye karşı tazminat davası hazırlığına başladı. Kulüpler toplamda yüz milyonlarca sterlinlik tazminat talep ediyor."
 date: 2026-11-26T12:00:34.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "Gelecek ay"
   olay: "Manchester City'nin itirazı üç kişilik yeni bir panel tarafından değerlendirilecek."
-tablo: {"baslik":"Kulüplerin finansal kayıp gerekçeleri","sutunlar":["Kulüp","Gerekçe"],"satirlar":[["Tottenham","Şampiyonlar Ligi katılım kaybı"],["Manchester United","Ödül ve ticari gelir kaybı"],["Liverpool","Ödül ve ticari gelir kaybı"],["Arsenal","Şampiyonlar Ligi katılım kaybı"]]}
+tablo: {"baslik":"Kulüplerin Finansal Kayıp Gerekçeleri","sutunlar":["Kulüp","Gerekçe"],"satirlar":[["Tottenham","Şampiyonlar Ligi katılım kaybı"],["Manchester United","Ödül ve ticari gelir kaybı"],["Liverpool","Ödül ve ticari gelir kaybı"],["Arsenal","Şampiyonlar Ligi katılım kaybı"]]}
 why_matters: "Bu gelişme, Premier Lig'in finansal kurallarının uygulanması ve kulüpler arası tazminat hukuku açısından önemli bir emsal teşkil edebilir."
 key_points:
   - "Manchester City'nin 2009-2018 yılları arasında gelirlerini 900 milyon sterlinden fazla şişirdiği tespit edildi."

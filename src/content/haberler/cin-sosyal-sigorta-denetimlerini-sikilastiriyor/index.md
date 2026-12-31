@@ -1,5 +1,5 @@
 ---
-title: "Çin sosyal sigorta denetimlerini sıkılaştırıyor"
+title: "Çin Sosyal Sigorta Denetimlerini Sıkılaştırıyor"
 description: "Çin, gayrisafi yurt içi hasılanın yüzde 2'sini aşan refah fonu açığını kapatmak için ödenmeyen sosyal sigorta primlerine yönelik denetimleri artırıyor. Bu durum, tüketiciler, çalışanlar ve küçük işletmeler üzerinde baskı yaratma riski taşıyor."
 date: 2026-12-17T02:10:00.000Z
 category: "ekonomi"

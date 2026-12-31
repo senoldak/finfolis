@@ -1,5 +1,5 @@
 ---
-title: "Meta Platforms Ireland vergi öncesi kârını artırdı"
+title: "Meta Platforms Ireland Vergi Öncesi Kârını Artırdı"
 description: "Facebook ve Instagram'ın çatı şirketi Meta'nın İrlanda birimi, 2025 yılında vergi öncesi kârını yüzde 14 artırarak 3,32 milyar avroya çıkardı. Şirketin gelirleri ise aynı dönemde yüzde 15,5 yükseldi."
 date: 2026-11-26T09:48:54.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2026"
   olay: "2 milyar avro tutarında temettü ödemesi yapılacak"
-tablo: {"baslik":"2025 yılı finansal göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Gelir","98,57 milyar avro"],["Vergi öncesi kâr","3,32 milyar avro"],["Vergi sonrası kâr","2,84 milyar avro"],["Ödenen temettü","3,3 milyar avro"]]}
+tablo: {"baslik":"2025 Yılı Finansal Göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Gelir","98,57 milyar avro"],["Vergi öncesi kâr","3,32 milyar avro"],["Vergi sonrası kâr","2,84 milyar avro"],["Ödenen temettü","3,3 milyar avro"]]}
 why_matters: "Meta'nın İrlanda birimi, şirketin küresel operasyonlarının merkezinde yer alıyor ve elde edilen gelirler, firmanın reklam odaklı iş modelinin başarısını yansıtıyor."
 key_points:
   - "Vergi öncesi kâr 3,32 milyar avroya yükseldi"

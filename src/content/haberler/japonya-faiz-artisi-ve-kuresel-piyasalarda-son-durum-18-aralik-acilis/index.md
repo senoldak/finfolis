@@ -1,5 +1,5 @@
 ---
-title: "Japonya'da faiz artışı ve küresel piyasalarda son durum · 18 Aralık, açılış"
+title: "Japonya'da Faiz Artışı ve Küresel Piyasalarda Son Durum · 18 Aralık, Açılış"
 description: "Japonya Merkez Bankası faiz oranlarını 1995'ten bu yana en yüksek seviyeye çıkardı. Nike satışları beklentilerin altında kalırken, Almanya'da tüketici güveni geriledi."
 date: 2026-12-18T07:38:09.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Japonya Merkez Bankası'nın faiz artışlarına devam etme eğilimi"
-tablo: {"baslik":"Şirket ve ülke verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Japonya Faiz Oranı","yüzde 1,5"],["Nike Çin Satış Düşüşü","yüzde 32"],["Almanya Tüketici Güveni","-31,2"]]}
+tablo: {"baslik":"Şirket ve Ülke Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Japonya Faiz Oranı","yüzde 1,5"],["Nike Çin Satış Düşüşü","yüzde 32"],["Almanya Tüketici Güveni","-31,2"]]}
 why_matters: "Merkez bankalarının faiz kararları borçlanma maliyetlerini etkilerken, tüketici güveni ve şirket satışlarındaki değişimler ekonomik büyümenin seyrine dair veriler sunuyor."
 key_points:
   - "Japonya'da faiz oranları yüzde 1,5 seviyesine yükseldi."

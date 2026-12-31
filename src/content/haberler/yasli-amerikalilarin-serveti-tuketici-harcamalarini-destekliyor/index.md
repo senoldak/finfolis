@@ -1,5 +1,5 @@
 ---
-title: "Yaşlı Amerikalıların serveti tüketici harcamalarını destekliyor"
+title: "Yaşlı Amerikalıların Serveti Tüketici Harcamalarını Destekliyor"
 description: "Federal Reserve verilerine göre 75 yaş ve üzerindeki kişilerin hanehalkı net serveti 2022 ile 2025 yılları arasında yüzde 37 arttı. Uzmanlar, tüketici harcamalarındaki direncin gelir farkından ziyade kuşak farkından kaynaklandığını belirtiyor."
 date: 2026-10-12T17:23:35.000Z
 category: "piyasalar"

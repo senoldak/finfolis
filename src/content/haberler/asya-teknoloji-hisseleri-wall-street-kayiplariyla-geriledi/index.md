@@ -1,5 +1,5 @@
 ---
-title: "Asya teknoloji hisseleri Wall Street kayıplarıyla geriledi"
+title: "Asya Teknoloji Hisseleri Wall Street Kayıplarıyla Geriledi"
 description: "Asya borsalarında teknoloji şirketleri, Wall Street'teki düşüşün etkisiyle değer kaybetti. Seul borsası yüzde 4'ten fazla geriledi."
 date: 2026-11-23T04:13:00.000Z
 category: "ekonomi"

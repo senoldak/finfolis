@@ -1,5 +1,5 @@
 ---
-title: "Euro bölgesi enflasyonu kasım ayında yüzde 3,7'ye geriledi"
+title: "Euro Bölgesi Enflasyonu Kasım Ayında Yüzde 3,7'ye Geriledi"
 description: "Eurostat verilerine göre kasım ayında yıllık enflasyon yüzde 3,7'ye düştü. Düşüşte ucuzlayan yakıt fiyatları etkili oldu."
 date: 2026-12-01T11:12:43.000Z
 category: "ekonomi"

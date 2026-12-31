@@ -1,5 +1,5 @@
 ---
-title: "Asya'da dizel yakıt primleri 2027 tedariki için üç katına çıktı"
+title: "Asya'da Dizel Yakıt Primleri 2027 Tedariki İçin Üç Katına Çıktı"
 description: "Kuzey Asya'daki rafineriler, 2027 yılı teslimatlı dizel ve jet yakıtı için talep edilen primleri üç katına kadar yükseltti. Bölgedeki alıcılar, devam eden jeopolitik belirsizlikler nedeniyle arzı güvence altına almaya çalışıyor."
 date: 2026-12-09T08:30:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1,50 dolar"
   - etiket: "Formosa 2026 dizel primi"
     deger: "0,80-0,90 dolar"
-tablo: {"baslik":"Formosa Petrochemical dizel primleri (varil başına)","sutunlar":["Dönem","Prim (Dolar)"],"satirlar":[["2026","0,80 - 0,90"],["2027","1,50"]]}
+tablo: {"baslik":"Formosa Petrochemical Dizel Primleri (Varil Başına)","sutunlar":["Dönem","Prim (Dolar)"],"satirlar":[["2026","0,80 - 0,90"],["2027","1,50"]]}
 why_matters: "Asya'daki rafinerilerin arz güvenliği endişeleri, küresel enerji piyasalarında fiyatlama dinamiklerini ve tedarik stratejilerini doğrudan etkiliyor."
 key_points:
   - "Dizel primleri 2027 için üç katına kadar yükseldi."
@@ -27,18 +27,18 @@ coverAlt: "Dizel prim artışı 3 kat"
 coverSitede: false
 ---
 
-### Arz güvenliği endişesi fiyatları etkiliyor
+### Arz Güvenliği Endişesi Fiyatları Etkiliyor
 
 9 Aralık 2026 tarihli bilgilere göre, Kuzey Asya'daki rafineriler 2027 teslimatlı dizel ve jet yakıtı için bu yıla kıyasla çok daha yüksek primler talep ediyor. Japonya, Tayvan ve Güney Kore'den sağlanan dizel için dönemlik primler, bu yılki seviyelerin üç katına kadar çıktı. Jet yakıtı primleri ise iki katına yaklaştı.
 
-### Tayvan örneği ve piyasa dinamikleri
+### Tayvan Örneği ve Piyasa Dinamikleri
 
 Tayvan merkezli Formosa Petrochemical Corp'un verileri, piyasadaki değişimi somutlaştırıyor. Şirket, bölgesel ve Batılı tüccarlarla yaptığı dizel tedarik anlaşmalarında, yakıtı Singapur gösterge fiyatlarının yaklaşık 1,50 dolar üzerinde bir primle fiyatlandırdı. Bu rakam, bu yıl gösterge fiyatların 0,80 dolar ile 0,90 dolar üzerinde olan prim seviyelerine göre belirgin bir artışa işaret ediyor.
 
-### Çatışmalar ve bakım süreçleri
+### Çatışmalar ve Bakım Süreçleri
 
 Formosa Petrochemical Corp yönetimine göre, sözleşmeli alıcılar talebi karşılamak için düzenli çıkışlara ihtiyaç duyuyor ve piyasadaki belirsizlikler nedeniyle daha yüksek fiyatları kabul ederek arzı sabitlemek istiyor. Şirketin başkanı Ky Lin, Rusya-Ukrayna ve Orta Doğu'daki çatışmaların bu belirsizliğin ana kaynağı olduğunu belirtiyor. Ayrıca, gelecek yıl birçok rafinerinin bakıma girecek olması ve bu durumun dizel üretimini kısıtlayacak olması da fiyatlardaki yükselişte etkili bir faktör olarak öne çıkıyor.
 
-### İthalat rekor seviyede
+### İthalat Rekor Seviyede
 
 Asya'daki rafineriler, Orta Doğu'dan yapılan petrol ve gaz arzındaki savaş kaynaklı kesintilerden en çok etkilenen taraflar oldu. Bölgedeki rafineriler, tedarik kaynaklarını çeşitlendirmeye çalışsa da, Orta Doğu'dan gelen ham petrol ihracatının toparlanmasıyla birlikte tekrar bu bölgeye yöneldi. Kpler verilerine göre, geçen ay Asya'ya yapılan deniz yoluyla ham petrol ithalatı, 2013 yılından bu yana kaydedilen en yüksek seviyeye ulaştı.

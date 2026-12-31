@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları haftalık düşüşe hazırlanıyor"
+title: "Petrol Fiyatları Haftalık Düşüşe Hazırlanıyor"
 description: "Petrol fiyatları, ara seçimlerin ardından İran savaşında gerilimin azalabileceği beklentileriyle haftalık sert bir düşüş yoluna girdi. Brent petrolün varil fiyatı yüzde 1,3 düşüşle 97,06 dolar seviyesinde işlem gördü."
 date: 2026-11-06T11:00:29.000Z
 category: "piyasalar"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "6 Kasım 2026"
   olay: "Piyasalarda petrol fiyatlarının haftalık görünümü değerlendirildi."
-grafik: {"baslik":"Petrol türleri ve fiyat değişimleri","simge":"sepet","birimEtiket":"dolar","birim":5,"satirlar":[{"etiket":"Brent ham petrol","metin":"97,06","deger":97.06},{"etiket":"ABD Batı Teksas türü ham petrol","metin":"89,54","deger":89.54}]}
+grafik: {"baslik":"Petrol Türleri ve Fiyat Değişimleri","simge":"sepet","birimEtiket":"dolar","birim":5,"satirlar":[{"etiket":"Brent ham petrol","metin":"97,06","deger":97.06},{"etiket":"ABD Batı Teksas türü ham petrol","metin":"89,54","deger":89.54}]}
 why_matters: "Petrol fiyatlarındaki bu değişimler, küresel enerji arzı, nakliye koridorları ve jeopolitik gelişmelerin piyasalar üzerindeki etkilerini göstermesi açısından takip ediliyor."
 key_points:
   - "Brent petrolün varil fiyatı yüzde 1,3 düşüşle 97,06 dolar seviyesinde işlem gördü."

@@ -1,5 +1,5 @@
 ---
-title: "Finlandiyalı uydu operatörü Iceye, İtalyan roket üreticisi Avio için teklif verdi"
+title: "Finlandiyalı Uydu Operatörü Iceye, İtalyan Roket Üreticisi Avio İçin Teklif Verdi"
 description: "Finlandiya merkezli uydu operatörü Iceye, İtalyan roket üreticisi Avio'yu satın almak için 2 milyar euro değerinde teklif sundu. Şirket, satın alma gerçekleşirse İtalya'da 1 milyar euro tutarında ek yatırım yapmayı planlıyor."
 date: 2026-11-17T12:56:07.000Z
 category: "ekonomi"

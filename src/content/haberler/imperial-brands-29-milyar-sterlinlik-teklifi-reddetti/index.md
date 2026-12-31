@@ -1,5 +1,5 @@
 ---
-title: "Imperial Brands, 29 milyar sterlinlik teklifi reddetti"
+title: "Imperial Brands, 29 Milyar Sterlinlik Teklifi Reddetti"
 description: "Tütün üreticisi Imperial Brands, ABD ve Japon rakiplerinden gelen teklifleri işini düşük değerlediği gerekçesiyle geri çevirdi. Şirket yönetimi, son teklifin yetersiz olduğunu belirtti."
 date: 2026-12-21T17:56:39.000Z
 category: "ekonomi"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "24 Aralık 2026"
   olay: "Teklif sahiplerinin hamleleri için son gün."
-tablo: {"baslik":"Imperial Brands için değerleme beklentileri","sutunlar":["Kaynak","Değer (Sterlin)"],"satirlar":[["Son teklif (temettü dahil)","39,77"],["Yatırımcı beklentisi (asgari)","52,00"],["Analist tahmini","60,00"]]}
+tablo: {"baslik":"Imperial Brands İçin Değerleme Beklentileri","sutunlar":["Kaynak","Değer (Sterlin)"],"satirlar":[["Son teklif (temettü dahil)","39,77"],["Yatırımcı beklentisi (asgari)","52,00"],["Analist tahmini","60,00"]]}
 why_matters: "Imperial Brands'in teklife karşı direnmesi, İngiltere borsasında işlem gören şirketlerin değerinin altında satılması tartışmalarında diğer şirketler için bir örnek teşkil edebilir."
 key_points:
   - "Imperial Brands, 29 milyar sterlinlik teklifi reddetti."

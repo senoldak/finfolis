@@ -1,5 +1,5 @@
 ---
-title: "Jim Cramer endüstriyel yapay zekâ hissesini değerlendirdi"
+title: "Jim Cramer Endüstriyel Yapay Zekâ Hissesini Değerlendirdi"
 description: "Jim Cramer, GE Vernova hissesi hakkındaki düşüncelerini paylaşırken Nvidia üst yöneticisi Jensen Huang'ın ifadelerini değerlendirdi. Açıklamalar 1 Aralık 2026 tarihinde yayımlandı."
 date: 2026-12-01T16:45:23.000Z
 category: "piyasalar"

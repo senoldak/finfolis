@@ -1,5 +1,5 @@
 ---
-title: "Enflasyon kasım ayında yüzde 4,2 seviyesine geriledi"
+title: "Enflasyon Kasım Ayında Yüzde 4,2 Seviyesine Geriledi"
 description: "Merkezi İstatistik Ofisi verilerine göre tüketici fiyatları ekim ayındaki yüzde 4,3'ten kasım ayında yüzde 4,2'ye düştü. Küresel piyasalarda petrolün varil fiyatının gerilemesiyle akaryakıt fiyatlarında düşüş görüldü."
 date: 2026-12-10T11:42:33.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "10 Aralık 2026"
   olay: "Merkezi İstatistik Ofisi tarafından enflasyon verilerinin güncellenmesi"
-grafik: {"baslik":"Kasim ayi yillik fiyat artis oranlari","simge":"sepet","birimEtiket":"yuzde","birim":0.5,"satirlar":[{"etiket":"Enflasyon","metin":"4,2","deger":4.2},{"etiket":"Gida Fiyatlari","metin":"0,7","deger":0.7},{"etiket":"Elektrik","metin":"6,7","deger":6.7},{"etiket":"Dogalgaz","metin":"7,2","deger":7.2}]}
+grafik: {"baslik":"Kasim Ayi Yillik Fiyat Artis Oranlari","simge":"sepet","birimEtiket":"yuzde","birim":0.5,"satirlar":[{"etiket":"Enflasyon","metin":"4,2","deger":4.2},{"etiket":"Gida Fiyatlari","metin":"0,7","deger":0.7},{"etiket":"Elektrik","metin":"6,7","deger":6.7},{"etiket":"Dogalgaz","metin":"7,2","deger":7.2}]}
 why_matters: "Enflasyon verileri ve akaryakıt fiyatlarındaki değişimler, tüketici fiyatlarının ve hanehalkı maliyetlerinin izlenmesi açısından önem taşımaktadır."
 key_points:
   - "Kasım ayında enflasyon yıllık yüzde 4,2 oldu"

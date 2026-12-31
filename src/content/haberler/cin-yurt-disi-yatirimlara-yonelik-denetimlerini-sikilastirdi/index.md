@@ -1,5 +1,5 @@
 ---
-title: "Çin yurt dışı yatırımlara yönelik denetimlerini sıkılaştırdı"
+title: "Çin Yurt Dışı Yatırımlara Yönelik Denetimlerini Sıkılaştırdı"
 description: "Çin, teknoloji ve yetenek transferini kapsayan yurt dışı yatırımlar için yeni denetim kurallarını yürürlüğe koydu. Ülkenin ekonomik planlama önceliklerini etkileyebilecek tüm yatırımlar artık önceden bildirilmek zorunda."
 date: 2026-12-01T05:07:54.000Z
 category: "piyasalar"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "%7,1"
   - etiket: "2025 Toplam yatırım"
     deger: "174,4 milyar dolar"
-tablo: {"baslik":"2026 yılı ilk sekiz ayında yurt dışı yatırımlar","sutunlar":["Gösterge","Değişim (Yüzde)","Tutar (Milyar Dolar)"],"satirlar":[["Toplam doğrudan yatırım","+3,9","113,4"],["Finansal olmayan doğrudan yatırım","-10,6","86,7"]]}
+tablo: {"baslik":"2026 Yılı İlk Sekiz Ayında Yurt Dışı Yatırımlar","sutunlar":["Gösterge","Değişim (Yüzde)","Tutar (Milyar Dolar)"],"satirlar":[["Toplam doğrudan yatırım","+3,9","113,4"],["Finansal olmayan doğrudan yatırım","-10,6","86,7"]]}
 why_matters: "Yeni düzenlemeler, Çinli şirketlerin küresel genişleme stratejilerini karmaşıklaştırırken, Çin'de faaliyet gösteren çok uluslu şirketler için de jeopolitik riskleri artırıyor."
 key_points:
   - "Yurt dışı yatırımlar için 300 milyon dolarlık bildirim sınırı kaldırıldı."

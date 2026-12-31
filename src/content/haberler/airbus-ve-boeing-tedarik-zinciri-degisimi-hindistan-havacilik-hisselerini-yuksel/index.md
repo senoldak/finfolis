@@ -1,5 +1,5 @@
 ---
-title: "Airbus ve Boeing tedarik zinciri değişimi Hindistan havacılık hisselerini yükseltti"
+title: "Airbus ve Boeing Tedarik Zinciri Değişimi Hindistan Havacılık Hisselerini Yükseltti"
 description: "Airbus ve Boeing'in tedarik zincirini Hindistan'a kaydırmasıyla ülkedeki havacılık tedarikçilerinin hisseleri büyük artış gösterdi. Aralarında Sansera Engineering ve Aequs'un da bulunduğu 10 büyük tedarikçi bu yıl ortalama yüzde 123 değer kazandı."
 date: 2026-11-16T04:29:01.000Z
 category: "piyasalar"

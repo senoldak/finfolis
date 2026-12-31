@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları güçlenen dolar ve faiz beklentileriyle üçüncü ayında da düşüşe yöneldi"
+title: "Altın Fiyatları Güçlenen Dolar ve Faiz Beklentileriyle Üçüncü Ayında da Düşüşe Yöneldi"
 description: "Altın fiyatları, güçlenen ABD doları ve Fed'in faiz artırımlarına devam edeceği beklentileriyle aylık bazda üçüncü düşüşünü yaşamaya hazırlanıyor. Spot altının ons fiyatı yüzde 0,7 gerileyerek 3.629,55 dolar oldu."
 date: 2026-11-30T06:54:09.000Z
 category: "piyasalar"

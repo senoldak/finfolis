@@ -1,5 +1,5 @@
 ---
-title: "World Liberty Financial tokeni değer kaybetti"
+title: "World Liberty Financial Tokeni Değer Kaybetti"
 description: "Trump ailesinin desteklediği girişimde yatırımcıların toplam kaybı 1,84 milyar dolara ulaştı. Dijital varlık, Eylül 2025'teki başlangıç fiyatından bu yana büyük oranda geriledi."
 date: 2026-11-30T22:55:41.000Z
 category: "ekonomi"

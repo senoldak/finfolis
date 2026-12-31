@@ -1,5 +1,5 @@
 ---
-title: "Rusya'nın Baltık limanlarında konteyner trafiği 2021'den bu yana zirvede"
+title: "Rusya'nın Baltık Limanlarında Konteyner Trafiği 2021'den Bu Yana Zirvede"
 description: "Ekim ayında 200.000 TEU seviyesini aşan Baltık limanları, 2021'den bu yana en yoğun dönemini yaşadı. Rusya genelindeki toplam konteyner trafiği ise yılın ilk 10 ayında yüzde 4,5 artış gösterdi."
 date: 2026-12-08T11:00:37.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Kasım 2026"
   olay: "Dünya Lojistik Endeksi 51,1 seviyesine geriledi."
-tablo: {"baslik":"Rusya limanlarında konteyner trafiği verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Baltık limanları Ekim hacmi","200.000 TEU"],["Toplam 10 aylık trafik","4,57 milyon TEU"],["Toplam trafik artış oranı","yüzde 4,5"]]}
+tablo: {"baslik":"Rusya Limanlarında Konteyner Trafiği Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Baltık limanları Ekim hacmi","200.000 TEU"],["Toplam 10 aylık trafik","4,57 milyon TEU"],["Toplam trafik artış oranı","yüzde 4,5"]]}
 why_matters: "Karadeniz'deki güvenlik risklerinin lojistik rotalarını değiştirmesi, Rusya'nın dış ticaretinde Baltık ve Pasifik limanlarının stratejik önemini artırıyor."
 key_points:
   - "Baltık limanlarında konteyner trafiği Ekim 2026'da 200.000 TEU'yu aştı."
@@ -30,15 +30,15 @@ coverAlt: "Küresel · Rusya'nın Baltık limanlarında konteyner trafiği 2021'
 coverSitede: false
 ---
 
-### Baltık limanlarında rekor hacim
+### Baltık Limanlarında Rekor Hacim
 
 Rusya'nın Baltık limanlarında konteyner taşımacılığı, Ekim 2026'da 200.000 TEU (yirmi feet'lik eşdeğer birim) seviyesini aşarak Aralık 2021'den bu yana en yüksek aylık hacmine ulaştı. Gazprombank Ekonomik Tahmin Merkezi'nin verilerine göre, bu hacim yaklaşık beş yıl içindeki en yüksek seviye olarak kayıtlara geçti.
 
-### Rotalar neden değişti?
+### Rotalar Neden Değişti?
 
 Gazprombank'a göre bu hareketliliğin temelinde, Karadeniz'deki denizcilik güvenliği riskleri nedeniyle yüklerin Novorossiysk limanından St. Petersburg'a yönlendirilmesi yatıyor. Yaz aylarında ticari gemilere yönelik artan saldırılar, rotaların değişmesinde belirleyici oldu. Özellikle 1 Ağustos 2026 tarihinde Yanina adlı kargo gemisinin batırılması, bölgedeki lojistik faaliyetleri doğrudan etkiledi. Rusya devlet nükleer kuruluşu Rosatom'un açıklamasına göre, dondurulmuş gıda ve inşaat malzemeleri taşıyan Yanina, Novorossiysk yakınlarındaki uluslararası sularda insansız bir deniz aracı tarafından vuruldu. Gemideki 17 mürettebatın tamamı kurtarılmış olsa da, bu olayın ardından Karadeniz sevkiyatları için yeni yük rezervasyonları geçici olarak askıya alınmıştı.
 
-### Sektörel toparlanma ve genel durum
+### Sektörel Toparlanma ve Genel Durum
 
 Baltık limanları, 2022 yılında küresel nakliye şirketlerinin bölgedeki hizmetlerini azaltmasıyla önemli bir yük trafiği kaybı yaşamıştı. Terminal işletmecisi Global Ports, o dönemde Kaliningrad dahil olmak üzere Baltık terminallerindeki konteyner elleçlemesinde yıllık bazda yüzde 57 düşüş bildirmişti. Ancak 2026 yılı, bu düşüşün ardından bir toparlanma süreci olarak öne çıkıyor.
 

@@ -1,5 +1,5 @@
 ---
-title: "Shein, FTC ile 100 milyon dolarlık uzlaşmaya vardı"
+title: "Shein, FTC ile 100 Milyon Dolarlık Uzlaşmaya Vardı"
 description: "Shein, teslimat süreleri, ürün yorumları ve pamuk menşei konusundaki iddialar nedeniyle ABD Federal Ticaret Komisyonu (FTC) ile 100 milyon dolarlık uzlaşma sağladı. FTC, bu fonun müşterilerin mağduriyetini gidermek için kullanılacağını açıkladı."
 date: 2026-11-25T04:54:23.000Z
 category: "ekonomi"

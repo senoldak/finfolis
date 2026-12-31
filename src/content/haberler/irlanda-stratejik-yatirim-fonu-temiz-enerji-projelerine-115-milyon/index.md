@@ -1,5 +1,5 @@
 ---
-title: "İrlanda Stratejik Yatırım Fonu temiz enerji projelerine 115 milyon avro ayırdı"
+title: "İrlanda Stratejik Yatırım Fonu Temiz Enerji Projelerine 115 Milyon Avro Ayırdı"
 description: "İrlanda Stratejik Yatırım Fonu, ülke genelindeki temiz enerji geçiş projelerini desteklemek amacıyla toplam 115 milyon avroluk kaynak taahhüdünde bulundu. Bu yatırımlar, kurumun 2029 yılına kadar iklim odaklı taahhütlerini 2 milyar avroya çıkarma hedefinin bir parçasını oluşturuyor."
 date: 2026-12-15T14:15:33.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "35 milyon avro"
   - etiket: "2029 hedefi"
     deger: "2 milyar avro"
-tablo: {"baslik":"Yatırım taahhütlerinin dağılımı","sutunlar":["Yatırım Türü","Tutar (milyon avro)"],"satirlar":[["Ana Yatırım","80"],["Azınlık Yatırımı","35"]]}
+tablo: {"baslik":"Yatırım Taahhütlerinin Dağılımı","sutunlar":["Yatırım Türü","Tutar (milyon avro)"],"satirlar":[["Ana Yatırım","80"],["Azınlık Yatırımı","35"]]}
 why_matters: "Bu yatırım, İrlanda'nın enerji geçiş sürecini hızlandırmak ve özel sermayeyi temiz enerji altyapısına yönlendirerek enerji güvenliğini desteklemek açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "Avrupa · İrlanda Stratejik Yatırım Fonu temiz enerji projelerine 115 milyon avro ayırdı"

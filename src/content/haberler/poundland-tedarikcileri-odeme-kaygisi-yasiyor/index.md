@@ -1,5 +1,5 @@
 ---
-title: "Poundland tedarikçileri ödeme kaygısı yaşıyor"
+title: "Poundland Tedarikçileri Ödeme Kaygısı Yaşıyor"
 description: "Poundland'in kayyum atama niyetini bildirmesi, tedarikçilerin alacaklarını tahsil edememe endişesini artırdı. Şirketin sahibi olan yatırım firması, süreci yönetme biçimi nedeniyle eleştiriliyor."
 date: 2026-11-05T07:30:42.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "30 milyon sterlin"
   - etiket: "Etkilenen tedarik zinciri istihdamı"
     deger: "30.000"
-tablo: {"baslik":"Poundland operasyonel büyüklüğü","sutunlar":["Kategori","Değer"],"satirlar":[["Mağaza sayısı","600"],["Doğrudan çalışan","12.000"],["Tedarik zinciri istihdamı","30.000"],["Hissedar kredisi","30 milyon sterlin"]]}
+tablo: {"baslik":"Poundland Operasyonel Büyüklüğü","sutunlar":["Kategori","Değer"],"satirlar":[["Mağaza sayısı","600"],["Doğrudan çalışan","12.000"],["Tedarik zinciri istihdamı","30.000"],["Hissedar kredisi","30 milyon sterlin"]]}
 why_matters: "Poundland'in olası iflası, perakende zincirinin yanı sıra tedarik zincirindeki binlerce işi ve yüksek caddelerdeki ticari faaliyetleri tehdit ediyor."
 key_points:
   - "Poundland 29 Ekim 2026'da kayyum atama niyetini bildirdi."

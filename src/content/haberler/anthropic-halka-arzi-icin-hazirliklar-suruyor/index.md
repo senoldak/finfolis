@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arzı için hazırlıklar sürüyor"
+title: "Anthropic Halka Arzı İçin Hazırlıklar Sürüyor"
 description: "Yapay zeka şirketi Anthropic, kısa süre içinde 1,5 trilyon dolar değerlemeyle halka açılmaya hazırlanıyor. Halka arzın hisselerin yüzde 20'sinin bireysel yatırımcılara ayrılacağı belirtiliyor."
 date: 2026-10-30T17:25:34.000Z
 category: "piyasalar"

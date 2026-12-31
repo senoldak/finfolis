@@ -1,5 +1,5 @@
 ---
-title: "Rivian yeni sürüş teknolojilerini ve yapay zekâ entegrasyonunu tanıttı"
+title: "Rivian Yeni Sürüş Teknolojilerini ve Yapay Zekâ Entegrasyonunu Tanıttı"
 description: "Elektrikli araç üreticisi Rivian, araçlarına Anthropic'in Claude yapay zekâsını entegre edeceğini ve yeni eller serbest sürüş teknolojilerini kullanıma sunacağını duyurdu. Şirket, 9 Aralık 2026'da Kaliforniya'da gerçekleştirdiği etkinlikte, 2028 yılında Uber ile hayata geçirmeyi planladığı sürücüsüz araç tasarımını da paylaştı."
 date: 2026-12-09T22:35:23.000Z
 category: "piyasalar"

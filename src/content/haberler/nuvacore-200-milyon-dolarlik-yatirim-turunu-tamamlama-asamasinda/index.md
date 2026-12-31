@@ -1,5 +1,5 @@
 ---
-title: "Nuvacore 200 milyon dolarlık yatırım turunu tamamlama aşamasında"
+title: "Nuvacore 200 Milyon Dolarlık Yatırım Turunu Tamamlama Aşamasında"
 description: "Apple'dan ayrılan mühendislerin kurduğu çip girişimi Nuvacore, 2,2 milyar dolar değerlemeyle 200 milyon dolardan fazla fon topluyor. Şirket henüz tek bir ürün sevkiyatı yapmadı."
 date: 2026-11-30T13:11:31.000Z
 category: "borsa"

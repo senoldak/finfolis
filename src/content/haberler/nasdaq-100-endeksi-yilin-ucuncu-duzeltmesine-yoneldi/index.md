@@ -1,5 +1,5 @@
 ---
-title: "Nasdaq 100 endeksi yılın üçüncü düzeltmesine yöneldi"
+title: "Nasdaq 100 Endeksi Yılın Üçüncü Düzeltmesine Yöneldi"
 description: "Yatırımcıların hayal kırıklığı yaratan bilançoların ardından büyük teknoloji hisselerini elden çıkarması, Nasdaq 100 Endeksi'ni yılın üçüncü teknik düzeltmesine taşıdı. Endeks Cuma günü yüzde 4,5 düştü."
 date: 2026-10-30T19:21:06.000Z
 category: "piyasalar"

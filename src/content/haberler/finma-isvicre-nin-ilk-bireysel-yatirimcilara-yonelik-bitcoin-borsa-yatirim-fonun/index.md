@@ -1,5 +1,5 @@
 ---
-title: "Finma, İsviçre'nin ilk bireysel yatırımcılara yönelik bitcoin borsa yatırım fonunu onayladı"
+title: "Finma, İsviçre'nin İlk Bireysel Yatırımcılara Yönelik Bitcoin Borsa Yatırım Fonunu Onayladı"
 description: "İsviçre Finansal Piyasa Denetleme Kurumu, ülkede ilk kez doğrudan bitcoin yatırımı yapan ve bireysel yatırımcılara açık bir borsa yatırım fonuna onay verdi. Açıklamada, kripto para yatırımlarına yönelik artan ilginin etkili olduğu belirtildi."
 date: 2026-10-20T13:04:28.000Z
 category: "kripto"

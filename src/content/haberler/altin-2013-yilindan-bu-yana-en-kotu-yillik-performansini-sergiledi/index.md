@@ -1,5 +1,5 @@
 ---
-title: "Altın 2013 yılından bu yana en kötü yıllık performansını sergiledi"
+title: "Altın 2013 Yılından Bu Yana En Kötü Yıllık Performansını Sergiledi"
 description: "Güvenli liman olarak görülen altın, 1 Ocak tarihinden bu yana yaklaşık yüzde 17 değer kaybetti. Değerli metal, 2025 yılındaki yüzde 64'lük artışın ardından son dört yılın ilk yıllık düşüşünü yaşadı."
 date: 2026-12-22T12:00:04.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "675 ton"
   - etiket: "Bitcoin yıllık düşüş"
     deger: "yüzde 46,5"
-tablo: {"baslik":"2026 yılı varlık performansları","sutunlar":["Varlık","Değişim"],"satirlar":[["Altın","yüzde 17 düşüş"],["Bitcoin","yüzde 46,5 düşüş"]]}
+tablo: {"baslik":"2026 Yılı Varlık Performansları","sutunlar":["Varlık","Değişim"],"satirlar":[["Altın","yüzde 17 düşüş"],["Bitcoin","yüzde 46,5 düşüş"]]}
 why_matters: "Altın, enflasyon ve jeopolitik risklere karşı bir koruma aracı olarak görülse de, 2026 yılında faiz oranlarındaki artış ve güçlü dolar nedeniyle yatırımcı beklentilerini karşılayamadı."
 cover: kapak.png
 coverAlt: "Avrupa · Altın 2013 yılından bu yana en kötü yıllık performansını sergiledi"

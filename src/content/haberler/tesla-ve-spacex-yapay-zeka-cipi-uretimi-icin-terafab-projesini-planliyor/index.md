@@ -1,5 +1,5 @@
 ---
-title: "Tesla ve SpaceX yapay zekâ çipi üretimi için Terafab projesini planlıyor"
+title: "Tesla ve SpaceX Yapay Zekâ Çipi Üretimi İçin Terafab Projesini Planlıyor"
 description: "Tesla ve SpaceX, Teksas'ta kurulması planlanan Terafab adlı yarı iletken üretim tesisi için iş birliği yapıyor. Projenin toplam maliyetinin 119 milyar dolara ulaşabileceği öngörülüyor."
 date: 2026-12-03T21:02:28.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027'nin Mayıs veya Haziran ayı"
   olay: "Çip testlerinin başlaması hedefleniyor"
-tablo: {"baslik":"Terafab projesi maliyet tahminleri","sutunlar":["Aşama","Maliyet (Milyar Dolar)"],"satirlar":[["Başlangıç aşamaları","55"],["Tam geliştirme","119"]]}
+tablo: {"baslik":"Terafab Projesi Maliyet Tahminleri","sutunlar":["Aşama","Maliyet (Milyar Dolar)"],"satirlar":[["Başlangıç aşamaları","55"],["Tam geliştirme","119"]]}
 why_matters: "Şirketlerin kendi çiplerini üretme girişimi, küresel çip tedarik zincirindeki darboğazları aşma ve dikey entegrasyon sağlama çabası açısından önem taşıyor."
 key_points:
   - "Projenin toplam maliyetinin 119 milyar dolara ulaşabileceği öngörülüyor."

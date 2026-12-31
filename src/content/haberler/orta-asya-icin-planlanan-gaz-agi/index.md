@@ -1,5 +1,5 @@
 ---
-title: "Orta Asya için planlanan gaz ağı"
+title: "Orta Asya İçin Planlanan Gaz Ağı"
 description: "Beş Orta Asya ülkesini birbirine bağlayacak 5 milyar dolarlık boru hattı ağı projesi tartışılıyor. Yeni sistem kış aylarındaki talebi karşılamayı ve arz güvenliğini amaçlıyor."
 date: 2026-10-19T05:00:51.000Z
 category: "ekonomi"

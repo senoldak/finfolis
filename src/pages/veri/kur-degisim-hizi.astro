@@ -46,7 +46,7 @@ const yuzde = (n: number | null | undefined) => (n == null ? '—' : yuzdeYaz(n)
 const kur = (n: number) => sayiYaz(n, 4);
 const sonTufe = tufeSatirlari.at(-1);
 
-const baslik = 'Kur değişim hızı';
+const baslik = 'Kur Değişim Hızı';
 const description = son
   ? `${gunYaz(son.tarih)} haftasında doların son 4 haftalık değişimi yıllığa çevrildiğinde ${yuzde(hiz.usd.h4.get(son.tarih))}, son 13 haftalık değişimi ${yuzde(hiz.usd.h13.get(son.tarih))}. TCMB kurundan finfolis hesaplaması, yıllık enflasyonla karşılaştırmalı.`
   : 'Dolar ve euro kurunun 4 ve 13 haftalık değişiminin yıllıklandırılmış hızı: TCMB kurundan finfolis hesaplaması.';
@@ -63,7 +63,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`Kur değişim hızı: ${son ? gunYaz(son.tarih) : 'TCMB kuru'}`} description={description} noindex={!son}>
+<Base title={`Kur Değişim Hızı: ${son ? gunYaz(son.tarih) : 'TCMB kuru'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -104,7 +104,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Kurun yıllıklandırılmış değişim hızı"
+            baslik="Kurun Yıllıklandırılmış Değişim Hızı"
             ipucu="Her haftanın satış kuru 4 ve 13 hafta önceki kurla karşılaştırılıp yıllığa çevrildi · Dolar ya da euro seçin"
             kaynak="Kaynak: TCMB gösterge niteliğindeki döviz satış kurları (EVDS); enflasyon TÜİK. Hesaplama: finfolis."
             siklik="hafta"
@@ -120,7 +120,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 hafta</h2>
+              <h2 class="bolum-baslik">Son 12 Hafta</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -151,7 +151,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar nasıl hesaplanıyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Nasıl Hesaplanıyor?</h2>
               <p>
                 Her haftanın kuru, 4 hafta önceki kurla karşılaştırılır ve aradaki değişim, aynı hız bir yıl sürseydi ne
                 olacağını gösterecek biçimde yıllığa çevrilir: 4 haftalık değişim yılda 13 kez bileşik olarak uygulanır. 13

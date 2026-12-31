@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatlarındaki düşüş kredi kuruluşlarını zorluyor"
+title: "Altın Fiyatlarındaki Düşüş Kredi Kuruluşlarını Zorluyor"
 description: "Altın fiyatlarındaki dalgalanma Eylül çeyreğinde altın kredisi veren finans kuruluşlarını baskı altına aldı. Uzmanlar sektörde yavaşlama beklendiğini belirtiyor."
 date: 2026-12-21T01:00:56.000Z
 category: "piyasalar"

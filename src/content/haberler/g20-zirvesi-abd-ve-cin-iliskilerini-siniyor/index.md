@@ -1,5 +1,5 @@
 ---
-title: "G20 zirvesi ABD ve Çin ilişkilerini sınıyor"
+title: "G20 Zirvesi ABD ve Çin İlişkilerini Sınıyor"
 description: "Miami'de düzenlenen G20 liderler zirvesinde ABD Başkanı Donald Trump ve Çin Devlet Başkanı Xi Jinping bir araya geldi. İki ülke arasında 10 Ocak 2027 tarihine kadar uzatılan ticaret ateşkesinin süresi dolmak üzere."
 date: 2026-12-15T05:34:32.000Z
 category: "piyasalar"

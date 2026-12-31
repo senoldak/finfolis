@@ -1,5 +1,5 @@
 ---
-title: "CoreWeave hisse ve tahvillerinde yapay zeka endişeleriyle sert düşüş görüldü"
+title: "CoreWeave Hisse ve Tahvillerinde Yapay Zeka Endişeleriyle Sert Düşüş Görüldü"
 description: "Zarar eden ve borçlanan bulut bilişim şirketi CoreWeave, piyasalardaki yapay zeka balonu endişelerinin hedefi oldu. Şirketin hisseleri bu hafta yüzde 15'ten fazla geriledi."
 date: 2026-10-16T17:50:41.000Z
 category: "ekonomi"

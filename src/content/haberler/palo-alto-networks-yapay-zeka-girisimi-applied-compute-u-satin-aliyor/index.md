@@ -1,5 +1,5 @@
 ---
-title: "Palo Alto Networks, yapay zekâ girişimi Applied Compute'u satın alıyor"
+title: "Palo Alto Networks, Yapay Zekâ Girişimi Applied Compute'u Satın Alıyor"
 description: "Siber güvenlik şirketi Palo Alto Networks, yapay zekâ girişimi Applied Compute'u 4,5 milyar dolar değerindeki hisse senedi anlaşmasıyla bünyesine katacağını duyurdu. Anlaşmanın 2027 mali yılının üçüncü çeyreğinde tamamlanması bekleniyor."
 date: 2026-11-18T21:20:42.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027 mali yılının üçüncü çeyreği"
   olay: "Satın alma işleminin tamamlanması bekleniyor."
-tablo: {"baslik":"Applied Compute değerleme gelişimi","sutunlar":["Dönem","Değerleme"],"satirlar":[["2 Kasım 2026","3,25 milyar dolar"],["18 Kasım 2026","4,5 milyar dolar"]]}
+tablo: {"baslik":"Applied Compute Değerleme Gelişimi","sutunlar":["Dönem","Değerleme"],"satirlar":[["2 Kasım 2026","3,25 milyar dolar"],["18 Kasım 2026","4,5 milyar dolar"]]}
 why_matters: "Palo Alto Networks'ün bu hamlesi, siber güvenlik şirketlerinin yapay zekâ altyapılarına yönelik yatırımlarının bir parçası olarak öne çıkıyor."
 key_points:
   - "Palo Alto Networks, Applied Compute'u 4,5 milyar dolara satın alıyor."

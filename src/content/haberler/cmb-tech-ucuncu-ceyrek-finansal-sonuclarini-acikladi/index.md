@@ -1,5 +1,5 @@
 ---
-title: "CMB.TECH üçüncü çeyrek finansal sonuçlarını açıkladı"
+title: "CMB.TECH Üçüncü Çeyrek Finansal Sonuçlarını Açıkladı"
 description: "Şirket, 30 Eylül 2026 tarihinde sona eren üçüncü çeyrekte 373,9 milyon dolar net kâr elde ettiğini duyurdu. Dönem içinde dünyanın ilk amonyakla çalışan kuru yük gemisi Mineral Europa filoya katıldı."
 date: 2026-11-24T22:00:49.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "22 Aralık 2026"
   olay: "Norveç'teki VPS sisteminde kayıtlı pay sahiplerine kâr payı dağıtımı yapılması bekleniyor."
-tablo: {"baslik":"Gemi satışlarından elde edilen kazançlar","sutunlar":["Dönem","Gemi Tipi","Kazanç (Milyon USD)"],"satirlar":[["3. Çeyrek 2026","Suezmax","100,2"],["4. Çeyrek 2026","VLCC","74,3"],["4. Çeyrek 2026","Suezmax","59,6"],["4. Çeyrek 2026","Suezmax","56,9"]]}
+tablo: {"baslik":"Gemi Satışlarından Elde Edilen Kazançlar","sutunlar":["Dönem","Gemi Tipi","Kazanç (Milyon USD)"],"satirlar":[["3. Çeyrek 2026","Suezmax","100,2"],["4. Çeyrek 2026","VLCC","74,3"],["4. Çeyrek 2026","Suezmax","59,6"],["4. Çeyrek 2026","Suezmax","56,9"]]}
 why_matters: "Şirketin finansal sonuçları ve amonyakla çalışan gemi yatırımları, denizcilik sektöründe karbonsuzlaşma teknolojilerinin ticari ölçekte uygulanabilirliği açısından önem taşıyor."
 key_points:
   - "Net kâr: 373,9 milyon dolar"

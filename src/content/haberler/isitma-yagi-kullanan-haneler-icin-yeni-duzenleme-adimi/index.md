@@ -1,5 +1,5 @@
 ---
-title: "Isıtma yağı kullanan haneler için yeni düzenleme adımı"
+title: "Isıtma Yağı Kullanan Haneler İçin Yeni Düzenleme Adımı"
 description: "Hükümet, artan faturalarla karşı karşıya kalan ısıtma yağı müşterileri için sektörde daha sıkı denetimler yapılacağını açıkladı. Yaklaşık 1,5 milyon hane bu yakıta bağımlı durumda bulunuyor."
 date: 2026-10-12T23:02:24.000Z
 category: "ekonomi"

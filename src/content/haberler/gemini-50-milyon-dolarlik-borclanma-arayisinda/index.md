@@ -1,5 +1,5 @@
 ---
-title: "Gemini 50 milyon dolarlık borçlanma arayışında"
+title: "Gemini 50 Milyon Dolarlık Borçlanma Arayışında"
 description: "Kripto para borsası Gemini, piyasadaki durgunluk ortamında faiz getirili borçlanma yoluyla 50 milyon dolara kadar kaynak sağlamayı hedefliyor. Şirket, kredi geri ödemelerinde aksama olması durumunda Bitcoin satabileceğini duyurdu."
 date: 2026-12-16T18:54:11.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1.000 dolar"
   - etiket: "Hisse fiyatı"
     deger: "1,02 dolar"
-grafik: {"baslik":"Piyasa değeri ve borçlanma hedefi","simge":"banka","birimEtiket":"Milyon Dolar","birim":10,"satirlar":[{"etiket":"Piyasa Değeri","metin":"134,3","deger":134.3},{"etiket":"Borçlanma Hedefi","metin":"50","deger":50}]}
+grafik: {"baslik":"Piyasa Değeri ve Borçlanma Hedefi","simge":"banka","birimEtiket":"Milyon Dolar","birim":10,"satirlar":[{"etiket":"Piyasa Değeri","metin":"134,3","deger":134.3},{"etiket":"Borçlanma Hedefi","metin":"50","deger":50}]}
 why_matters: "Gemini'nin borçlanma süreci ve olası varlık satışları, piyasadaki likidite baskılarını ve şirket hisselerindeki düşüşü yansıtması açısından önem taşıyor."
 key_points:
   - "Gemini, faiz getirili borçlanma yoluyla 50 milyon dolara kadar kaynak sağlamayı hedefliyor."

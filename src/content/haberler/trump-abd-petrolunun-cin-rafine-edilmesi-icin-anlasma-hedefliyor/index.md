@@ -1,5 +1,5 @@
 ---
-title: "Trump, ABD petrolünün Çin'de rafine edilmesi için anlaşma hedefliyor"
+title: "Trump, ABD Petrolünün Çin'de Rafine Edilmesi İçin Anlaşma Hedefliyor"
 description: "ABD Başkanı Donald Trump, Çin Devlet Başkanı Şi Cinping ile ABD petrolünün Çin rafinerilerinde işlenmesini öngören bir anlaşma yapmayı amaçladığını açıkladı."
 date: 2026-12-16T11:00:43.000Z
 category: "piyasalar"

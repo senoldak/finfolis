@@ -1,5 +1,5 @@
 ---
-title: "Asml siparişleri yapay zeka harcama endişelerini hafifletti"
+title: "Asml Siparişleri Yapay Zeka Harcama Endişelerini Hafifletti"
 description: "Asml müşterilerinin 2029 ve 2030 yılları için çip üretim araçları siparişi vermeye başlaması, yapay zeka yatırımlarının hız kestiğine yönelik endişeleri azalttı. Şirket, üçüncü çeyrekte 4,96 milyar euro net kâr açıkladı."
 date: 2026-10-14T05:07:11.000Z
 category: "ekonomi"

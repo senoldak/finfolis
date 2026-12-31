@@ -1,5 +1,5 @@
 ---
-title: "Amazon Blue Origin ile 120 uydu fırlatma anlaşması yaptı"
+title: "Amazon Blue Origin ile 120 Uydu Fırlatma Anlaşması Yaptı"
 description: "Jeff Bezos'un kurduğu şirketle yapılan yeni anlaşma, roket kapasitesi krizinin yaşandığı bir dönemde imzalandı. Fırlatmaların 2029 yılında başlaması planlanıyor."
 date: 2026-12-03T20:55:47.000Z
 category: "piyasalar"

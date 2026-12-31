@@ -1,5 +1,5 @@
 ---
-title: "Six Flags hisselerinde düşüş"
+title: "Six Flags Hisselerinde Düşüş"
 description: "Six Flags hisseleri, Georgia'daki eğlence parkında yaşanan ölümcül hız treni olayının ardından mesai sonrası işlemlerde yüzde 10'dan fazla değer kaybetti. Yerel polise dayandırılan raporlara göre olayda bir kişi hayatını kaybetti."
 date: 2026-10-13T02:29:14.000Z
 category: "piyasalar"

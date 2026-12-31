@@ -1,5 +1,5 @@
 ---
-title: "VinFast üçüncü çeyrekte 1 milyar doların üzerinde zarar açıkladı"
+title: "VinFast Üçüncü Çeyrekte 1 Milyar Doların Üzerinde Zarar Açıkladı"
 description: "Vietnam merkezli elektrikli araç üreticisi, artan satışlara rağmen son üç çeyrektir 1 milyar doların üzerinde net zarar bildirdi. Şirket, Temmuz ve Eylül arasındaki döneme ait finansal sonuçlarını duyurdu."
 date: 2026-12-02T16:08:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "82.580"
   - etiket: "COMPAS İşlemi"
     deger: "370 milyon dolar"
-grafik: {"baslik":"VinFast üçüncü çeyrek göstergeleri","simge":"sepet","birimEtiket":"yüzde","birim":10,"satirlar":[{"etiket":"Araç Satış Artışı","metin":"80","deger":80},{"etiket":"Teslimat Artışı","metin":"116","deger":116},{"etiket":"Uluslararası Teslimat Payı","metin":"25","deger":25}]}
+grafik: {"baslik":"VinFast Üçüncü Çeyrek Göstergeleri","simge":"sepet","birimEtiket":"yüzde","birim":10,"satirlar":[{"etiket":"Araç Satış Artışı","metin":"80","deger":80},{"etiket":"Teslimat Artışı","metin":"116","deger":116},{"etiket":"Uluslararası Teslimat Payı","metin":"25","deger":25}]}
 why_matters: "Elektrikli araç pazarındaki rekabetin ve büyüme hamlelerinin maliyet boyutunu göstermesi açısından önemli bir gelişmedir."
 key_points:
   - "VinFast üçüncü çeyrekte yaklaşık 1,07 milyar dolar net zarar açıkladı."

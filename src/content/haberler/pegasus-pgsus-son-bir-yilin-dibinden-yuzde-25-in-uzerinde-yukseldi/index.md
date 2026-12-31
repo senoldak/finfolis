@@ -1,5 +1,5 @@
 ---
-title: "Pegasus (PGSUS) son bir yılın dibinden yüzde 25'in üzerinde yükseldi"
+title: "Pegasus (PGSUS) Son Bir Yılın Dibinden Yüzde 25'in Üzerinde Yükseldi"
 description: "Pegasus (PGSUS), son 12 ayın en düşük kapanışı olan 115,00 TL seviyesinin yüzde 27,4 üzerinde; son kapanış 146,50 TL."
 date: 2026-11-08T21:00:00.000Z
 category: "borsa"

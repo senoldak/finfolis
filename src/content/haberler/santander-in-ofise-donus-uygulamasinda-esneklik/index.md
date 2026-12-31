@@ -1,5 +1,5 @@
 ---
-title: "Santander'in ofise dönüş uygulamasında esneklik"
+title: "Santander'in Ofise Dönüş Uygulamasında Esneklik"
 description: "Santander'in merkez ofis çalışanları için uyguladığı aylık 12 günlük ofise dönüş zorunluluğunun, izin ve tatil dönemlerinde esnetilebildiği belirtildi. Bu uygulama, çalışanların belirli aylarda ofise daha az gelmesine olanak tanıyor."
 date: 2026-11-17T16:49:28.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Nisan 2027"
   olay: "TSB çalışanları için ofise dönüş politikasının yürürlüğe girmesi bekleniyor."
-grafik: {"baslik":"En çok karşılaşılan beklenmedik harcamalar","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Araç tamiri","metin":"43","deger":43},{"etiket":"Ev eşyası arızası","metin":"43","deger":43},{"etiket":"Kombi bozulması","metin":"34","deger":34}]}
+grafik: {"baslik":"En Çok Karşılaşılan Beklenmedik Harcamalar","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Araç tamiri","metin":"43","deger":43},{"etiket":"Ev eşyası arızası","metin":"43","deger":43},{"etiket":"Kombi bozulması","metin":"34","deger":34}]}
 why_matters: "Bankaların ofise dönüş politikalarındaki esneklik, çalışanların izin ve tatil dönemlerini kapsayacak şekilde düzenlenerek operasyonel süreçleri etkileyebiliyor."
 key_points:
   - "Santander Bank merkez ofis çalışanları için ayda ortalama 12 gün ofise dönüş şartı bulunuyor."

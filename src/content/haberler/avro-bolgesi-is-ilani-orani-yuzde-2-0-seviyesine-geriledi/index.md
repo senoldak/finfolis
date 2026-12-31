@@ -1,5 +1,5 @@
 ---
-title: "Avro Bölgesi'nde iş ilanı oranı yüzde 2,0 seviyesine geriledi"
+title: "Avro Bölgesi'nde İş İlanı Oranı Yüzde 2,0 Seviyesine Geriledi"
 description: "Avrupa Birliği istatistik ofisi Eurostat verilerine göre, 2026 yılının üçüncü çeyreğinde Avro Bölgesi'nde iş ilanı oranı yüzde 2,0 olarak kaydedildi. Bu oran, hem bir önceki çeyreğe hem de geçen yılın aynı dönemine göre düşüş gösterdi."
 date: 2026-12-16T18:00:37.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 4,0"
   - etiket: "Romanya (Q3 2026)"
     deger: "yüzde 0,5"
-tablo: {"baslik":"Ülkelere göre iş ilanı oranları (2026 3. çeyrek)","sutunlar":["Ülke","Oran"],"satirlar":[["Hollanda","yüzde 4,0"],["Malta","yüzde 3,5"],["Avusturya","yüzde 2,8"],["Polonya","yüzde 0,8"],["Bulgaristan","yüzde 0,7"],["Romanya","yüzde 0,5"]]}
+tablo: {"baslik":"Ülkelere Göre İş İlanı Oranları (2026 3. Çeyrek)","sutunlar":["Ülke","Oran"],"satirlar":[["Hollanda","yüzde 4,0"],["Malta","yüzde 3,5"],["Avusturya","yüzde 2,8"],["Polonya","yüzde 0,8"],["Bulgaristan","yüzde 0,7"],["Romanya","yüzde 0,5"]]}
 why_matters: "İş ilanı oranı, şirketlerin yeni personel alımına yönelik iştahını ve iş gücü piyasasındaki genel ekonomik canlılığı yansıtan önemli bir göstergedir."
 key_points:
   - "Avro Bölgesi'nde iş ilanı oranı 2026'nın üçüncü çeyreğinde yüzde 2,0 oldu"

@@ -1,5 +1,5 @@
 ---
-title: "Rockstar Games çalışanları sendikalaşma oylamasına gidiyor"
+title: "Rockstar Games Çalışanları Sendikalaşma Oylamasına Gidiyor"
 description: "Grand Theft Auto VI, piyasaya çıktığı ilk gün tahmini 2,36 milyar dolarlık satışa ulaştı. Şirketin 1.600 çalışanı ise sendika kurma talebiyle oylama sürecine başladı."
 date: 2026-11-20T19:02:20.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "26 Kasım 2026"
   olay: "Rockstar çalışanlarının sendika oylamasının sona ermesi"
-grafik: {"baslik":"İlk gün satış gelirleri","simge":"lira","birimEtiket":"milyar dolar","birim":0.2,"satirlar":[{"etiket":"GTA V (2013)","metin":"0,8","deger":0.8},{"etiket":"GTA VI (2026)","metin":"2,36","deger":2.36}]}
+grafik: {"baslik":"İlk Gün Satış Gelirleri","simge":"lira","birimEtiket":"milyar dolar","birim":0.2,"satirlar":[{"etiket":"GTA V (2013)","metin":"0,8","deger":0.8},{"etiket":"GTA VI (2026)","metin":"2,36","deger":2.36}]}
 why_matters: "Oyun sektöründeki büyük lansmanların yanı sıra, çalışanların sendikalaşma çabası sektördeki iş güvencesi ve çalışma koşullarının tartışılması açısından önem taşıyor."
 key_points:
   - "GTA VI ilk gün tahmini 2,36 milyar dolar gelir elde etti."

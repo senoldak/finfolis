@@ -1,5 +1,5 @@
 ---
-title: "Çin'de bakır arzında daralma ve fiyat baskısı sürüyor"
+title: "Çin'de Bakır Arzında Daralma ve Fiyat Baskısı Sürüyor"
 description: "Dünyanın en büyük bakır tüketicisi olan Çin'de fiziksel metale erişim zorlaşırken, spot piyasadaki primler hızla yükseliyor. Üretim kısıtlamaları nedeniyle piyasada hemen teslim edilebilir bakır miktarı azalıyor."
 date: 2026-11-05T23:34:23.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "210"
   - etiket: "Bakır fiyatı (dolar/ton)"
     deger: "14.067"
-grafik: {"baslik":"Baz metallerde günlük değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Nikel","metin":"2,6","deger":2.6},{"etiket":"Alüminyum","metin":"1,9","deger":1.9},{"etiket":"Bakır","metin":"0,4","deger":0.4}]}
+grafik: {"baslik":"Baz Metallerde Günlük Değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Nikel","metin":"2,6","deger":2.6},{"etiket":"Alüminyum","metin":"1,9","deger":1.9},{"etiket":"Bakır","metin":"0,4","deger":0.4}]}
 why_matters: "Çin'in bakır piyasasındaki arz sıkışıklığı, küresel sanayi üretimi ve metal fiyatları üzerinde doğrudan etkili olan önemli bir göstergedir."
 key_points:
   - "Şanghay'da spot bakır primi ton başına 2.100 yuana yükseldi"

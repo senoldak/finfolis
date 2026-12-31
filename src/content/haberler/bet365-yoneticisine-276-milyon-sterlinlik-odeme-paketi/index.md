@@ -1,5 +1,5 @@
 ---
-title: "Bet365 yöneticisine 276 milyon sterlinlik ödeme paketi"
+title: "Bet365 Yöneticisine 276 Milyon Sterlinlik Ödeme Paketi"
 description: "Bet365 kurucusu Denise Coates, Mart 2026'da sona eren mali yılda 276 milyon sterlin tutarında maaş ve temettü geliri elde etti. Bu ödemeyle birlikte Coates'in kariyeri boyunca elde ettiği toplam kazanç 3 milyar sterlini aştı."
 date: 2026-12-31T08:11:04.000Z
 category: "ekonomi"

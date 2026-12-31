@@ -1,5 +1,5 @@
 ---
-title: "Tayland borsası 2026 yılını yüzde 18,1 artışla kapattı"
+title: "Tayland Borsası 2026 Yılını Yüzde 18,1 Artışla Kapattı"
 description: "Tayland Borsası Endeksi (SET), 2022 yılından bu yana ilk kez yıllık bazda yükseliş kaydetti. Endeks, 2026 yılını Asya'daki en iyi performans gösteren dördüncü borsa olarak tamamladı."
 date: 2026-12-30T10:40:00.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "56,2 milyon baht"
   - etiket: "SET kapanış puanı"
     deger: "1.487,13"
-grafik: {"baslik":"Asya borsaları 2026 performans sıralaması","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Tayvan","metin":"30,8","deger":30.8},{"etiket":"Güney Kore","metin":"21,9","deger":21.9},{"etiket":"Japonya","metin":"19,1","deger":19.1},{"etiket":"Tayland","metin":"18,1","deger":18.1},{"etiket":"Singapur","metin":"5,2","deger":5.2}]}
+grafik: {"baslik":"Asya Borsaları 2026 Performans Sıralaması","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Tayvan","metin":"30,8","deger":30.8},{"etiket":"Güney Kore","metin":"21,9","deger":21.9},{"etiket":"Japonya","metin":"19,1","deger":19.1},{"etiket":"Tayland","metin":"18,1","deger":18.1},{"etiket":"Singapur","metin":"5,2","deger":5.2}]}
 why_matters: "Borsanın 2022'den bu yana ilk kez yıllık artış göstermesi ve piyasa değerindeki yüzde 41'lik büyüme, Tayland sermaye piyasalarındaki genel eğilimi ve yatırımcı ilgisindeki değişimi yansıtıyor."
 key_points:
   - "SET Endeksi 2026'da yüzde 18,1 yükseldi"

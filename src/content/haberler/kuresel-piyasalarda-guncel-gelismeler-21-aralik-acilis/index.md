@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda güncel gelişmeler · 21 Aralık, açılış"
+title: "Küresel Piyasalarda Güncel Gelişmeler · 21 Aralık, Açılış"
 description: "Çin ve Güney Kore piyasaları destekleme adımları atarken, Türkiye'de tüketici güveni aralık ayında geriledi. Alphabet ise Avrupa Birliği'ndeki vergi ödemelerine ilişkin verileri açıkladı."
 date: 2026-12-21T08:39:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "21 Aralık 2026"
   olay: "Türkiye'de tüketici güven endeksi verileri açıklandı."
-tablo: {"baslik":"Alphabet 2025 vergi ve kâr verileri","sutunlar":["Bölge","Kâr (milyar $)","Vergi (milyon $)"],"satirlar":[["İrlanda","6,2","1.100"],["AB (İrlanda hariç)","1,2","362"]]}
+tablo: {"baslik":"Alphabet 2025 Vergi ve Kâr Verileri","sutunlar":["Bölge","Kâr (milyar $)","Vergi (milyon $)"],"satirlar":[["İrlanda","6,2","1.100"],["AB (İrlanda hariç)","1,2","362"]]}
 why_matters: "Şirketlerin vergi bildirimleri ve tüketici güvenindeki değişimler, ekonomik faaliyetlerin ve piyasa düzenlemelerinin izlenmesi açısından önem taşıyor."
 key_points:
   - "Türkiye'de tüketici güven endeksi aralık ayında yüzde 1,4 azalarak 85,6 oldu."

@@ -1,5 +1,5 @@
 ---
-title: "Japonya'dan ABD'deki çip fabrikalarına yatırım"
+title: "Japonya'dan ABD'deki Çip Fabrikalarına Yatırım"
 description: "Japonya, GlobalFoundries tarafından işletilecek iki ABD çip fabrikasına 21 milyar dolara kadar yatırım yapacak. Bu hamle, iki ülkenin çip üretimini artırma adımları arasında yer alıyor."
 date: 2026-10-14T12:30:43.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Nvidia üst yöneticisi Jensen Huang casusluk iddiaları nedeniyle ifade verdi"
+title: "Nvidia Üst Yöneticisi Jensen Huang Casusluk İddiaları Nedeniyle İfade Verdi"
 description: "Nvidia üst yöneticisi Jensen Huang, casusluk iddiaları ve yasa dışı çip sevkiyatı şüphesiyle ABD Senatosu'nda ifade verdi. Şirketin piyasa değeri son bir ayda yaklaşık yüzde 25 geriledi."
 date: 2026-12-12T12:00:35.000Z
 category: "ekonomi"

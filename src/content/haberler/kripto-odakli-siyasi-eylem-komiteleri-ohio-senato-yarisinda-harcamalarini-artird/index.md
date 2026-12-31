@@ -1,5 +1,5 @@
 ---
-title: "Kripto odaklı siyasi eylem komiteleri ohio senato yarışında harcamalarını artırdı"
+title: "Kripto Odaklı Siyasi Eylem Komiteleri Ohio Senato Yarışında Harcamalarını Artırdı"
 description: "Kripto para sektörüne bağlı siyasi eylem komiteleri, Sherrod Brown'ın Senato'ya dönmesine karşı yürütülen kampanyalar için 52 milyon dolardan fazla harcama yaptı. Eylül ayında planlanan 30 milyon dolarlık bütçe önemli ölçüde artırıldı."
 date: 2026-10-16T17:30:09.000Z
 category: "kripto"

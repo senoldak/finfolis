@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalar ve Kripto gelişmeleri · 25 Aralık, kapanış"
+title: "Küresel Piyasalar ve Kripto Gelişmeleri · 25 Aralık, Kapanış"
 description: "ABD ve Çin'in ticaret ateşkesini uzatması gelişen piyasalardaki riskli varlıklara talebi artırırken, OPEC Hindistan'ın petrol talebinde büyüme öngördü. Kripto sektöründe ise Launchnodes güvenlik ihlalinin ardından Ethereum doğrulayıcılarından ayrılmaya başladı."
 date: 2026-12-26T05:18:50.000Z
 category: "piyasalar"

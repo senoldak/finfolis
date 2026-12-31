@@ -1,5 +1,5 @@
 ---
-title: "AT&T veri sızıntısı davalarını uzlaşmayla kapattı"
+title: "AT&T Veri Sızıntısı Davalarını Uzlaşmayla Kapattı"
 description: "Telekomünikasyon şirketi, 43 eyalet başsavcısıyla yapılan anlaşma kapsamında 59 milyon dolar ödemeyi kabul etti. Uzlaşma 17 Aralık 2026 tarihinde duyuruldu."
 date: 2026-12-18T00:00:00.000Z
 category: "ekonomi"

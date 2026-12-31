@@ -1,5 +1,5 @@
 ---
-title: "Nvidia, geçici CEO Colette Kress'e 20 milyon dolarlık hisse senedi verdi"
+title: "Nvidia, Geçici CEO Colette Kress'e 20 Milyon Dolarlık Hisse Senedi Verdi"
 description: "Nvidia finans direktörü Colette Kress, 11 gün süren geçici CEO'luk görevi için 20 milyon dolarlık hisse senedi ödülü aldı. Şirket ayrıca üç üst düzey yöneticisine daha 15'er milyon dolarlık bağlılık ödülü verdi."
 date: 2026-12-10T22:27:06.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1,8 milyon dolar"
   - etiket: "Kress'in saatlik kazancı"
     deger: "76.705 dolar"
-tablo: {"baslik":"Üst düzey yöneticilere verilen bağlılık ödülleri","sutunlar":["Yönetici","Ödül Tutarı"],"satirlar":[["Colette Kress","15 milyon dolar"],["Nicholas Parker","15 milyon dolar"],["Debora Shoquist","15 milyon dolar"],["Timothy Teter","15 milyon dolar"]]}
+tablo: {"baslik":"Üst Düzey Yöneticilere Verilen Bağlılık Ödülleri","sutunlar":["Yönetici","Ödül Tutarı"],"satirlar":[["Colette Kress","15 milyon dolar"],["Nicholas Parker","15 milyon dolar"],["Debora Shoquist","15 milyon dolar"],["Timothy Teter","15 milyon dolar"]]}
 why_matters: "Nvidia'nın üst düzey yöneticilerine sağladığı bu yüksek tutarlı ödemeler, şirketin kurumsal yönetim süreçleri ve CEO değişikliği sonrası kadrosunu koruma stratejisi açısından önem taşıyor."
 cover: kapak.png
 coverAlt: "ABD · Nvidia, geçici CEO Colette Kress'e 20 milyon dolarlık hisse senedi verdi"

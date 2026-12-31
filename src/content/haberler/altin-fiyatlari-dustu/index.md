@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları düştü"
+title: "Altın Fiyatları Düştü"
 description: "Altın fiyatları, ocak ayındaki rekor seviyesinden gerileyerek 3.700 doların altına indi. Yükselen tahvil faizleri ve güçlenen dolar, altının cazibesini azaltan etkenler arasında yer aldı."
 date: 2026-11-19T16:29:52.000Z
 category: "piyasalar"

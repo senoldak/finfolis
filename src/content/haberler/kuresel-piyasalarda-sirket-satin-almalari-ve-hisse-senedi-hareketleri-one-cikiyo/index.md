@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda şirket satın almaları ve hisse senedi hareketleri öne çıkıyor · 30 Kasım, açılış"
+title: "Küresel Piyasalarda Şirket Satın Almaları ve Hisse Senedi Hareketleri Öne Çıkıyor · 30 Kasım, Açılış"
 description: "Piyasalarda şirket birleşmeleri ve hisse senetlerindeki hareketler takip ediliyor. Dünya genelinde farklı sektörlerden şirketlerin hamleleri yakından izleniyor."
 date: 2026-11-30T09:17:13.000Z
 category: "piyasalar"

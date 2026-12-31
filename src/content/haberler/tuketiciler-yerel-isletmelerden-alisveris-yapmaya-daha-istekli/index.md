@@ -1,5 +1,5 @@
 ---
-title: "Tüketiciler yerel işletmelerden alışveriş yapmaya daha istekli"
+title: "Tüketiciler Yerel İşletmelerden Alışveriş Yapmaya Daha İstekli"
 description: "İngiltere'de yapılan bir araştırma, tüketicilerin yüzde 55'inin yerel işletmeleri desteklemek için daha fazla ödeme yapmaya hazır olduğunu gösteriyor. Bu eğilim, 5 Aralık 2026'da kutlanacak Küçük İşletmeler Cumartesi öncesinde açıklandı."
 date: 2026-12-02T12:41:41.000Z
 category: "ekonomi"
@@ -20,7 +20,7 @@ sirada:
   tarih: "5 Aralık 2026"
   olay: "Küçük İşletmeler Cumartesi kutlanacak"
 tablo: {"baslik":"Beklentiler ve Gerçekler","sutunlar":["Durum","Oran"],"satirlar":[["İşletme sahiplerinin beklentisi","yüzde 43"],["Tüketicilerin ödeme isteği","yüzde 55"]]}
-grafik: {"baslik":"Yerel işletmelerden alışveriş eğilimi","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Daha fazla ödeme yapmaya hazır olanlar","metin":"55","deger":55},{"etiket":"Noel'de yerel işletmeyi tercih edenler","metin":"56","deger":56},{"etiket":"East Midlands bölgesinde daha fazla ödeyenler","metin":"60","deger":60}]}
+grafik: {"baslik":"Yerel İşletmelerden Alışveriş Eğilimi","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Daha fazla ödeme yapmaya hazır olanlar","metin":"55","deger":55},{"etiket":"Noel'de yerel işletmeyi tercih edenler","metin":"56","deger":56},{"etiket":"East Midlands bölgesinde daha fazla ödeyenler","metin":"60","deger":60}]}
 why_matters: "Yerel işletmelere yönelik tüketici desteği, toplulukların ekonomik canlılığını koruması ve yerel ticaretin sürdürülebilirliği açısından önem taşıyor."
 key_points:
   - "Tüketicilerin yüzde 55'i yerel işletmelerden alışveriş yapmak için daha fazla ödeme yapmaya hazır."

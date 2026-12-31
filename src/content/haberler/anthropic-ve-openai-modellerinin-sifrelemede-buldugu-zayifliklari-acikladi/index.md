@@ -1,5 +1,5 @@
 ---
-title: "Anthropic ve OpenAI, modellerinin şifrelemede bulduğu zayıflıkları açıkladı"
+title: "Anthropic ve OpenAI, Modellerinin Şifrelemede Bulduğu Zayıflıkları Açıkladı"
 description: "İki yapay zekâ şirketi, yayımlanmamış modellerini test ederken interneti koruyan bazı şifreleme yöntemlerinde zayıflık bulduklarını duyurdu. Şirketler kendi sistemlerini 2027'nin ilk yarısında kuantum sonrası şifrelemeye geçirecek."
 date: 2026-12-05T18:28:36.000Z
 category: "ekonomi"
@@ -27,11 +27,11 @@ Anthropic ve OpenAI, 5 Aralık'ta yayımladıkları ortak açıklamada araştır
 
 Şirketler bulguların kamu için acil bir tehdit oluşturmadığını ve ABD Ulusal Standartlar ve Teknoloji Enstitüsü'nün (NIST) kuantum sonrası şifreleme standartlarını etkilemediğini belirtti. Kuantum sonrası şifreleme, bugünkü yöntemlerin yerini alması için geliştirilen yeni nesil şifreleme standartlarını anlatıyor. Açıklamada bu standartların farklı matematik ilkelerine dayandığı ve aynı zayıflıkları taşımadığı vurgulandı.
 
-## ABD hükümetine bildirildi
+## ABD Hükümetine Bildirildi
 
 Anthropic ve OpenAI zayıflıkları hemen ABD hükümetine bildirdiklerini, neyin ne zaman açıklanacağı konusunda hükümetle yakın istişare içinde olduklarını aktardı. ABD hükümeti keşiflere 2 Aralık'taki duyurusunda değinmişti. İki şirket, hükümetin kuantum sonrası şifrelemeye geçişi hızlandırma çağrısını güçlü biçimde desteklediklerini açıkladı. Açıklamada bu alanda çalışan laboratuvarların yalnız ABD'de olmadığı hatırlatıldı ve ABD Ulusal Güvenlik Ajansı'nın (NSA) belirlediği adımların izlenmesi önerildi.
 
-## Geçiş 2027'nin ilk yarısına çekildi
+## Geçiş 2027'nin İlk Yarısına Çekildi
 
 Şirketler kendi sistemlerinin yeni standartlara geçişini birkaç yıl sonrasından 2027'nin ilk yarısına çektiklerini, kritik sistemlerde geçişin daha erken tamamlanacağını duyurdu. Bulgulara erişim kısıtlandı, en yetenekli modellerin çevresindeki güvenlik de sıkılaştırıldı. Şirketler kullandıkları yöntemleri ve keşiflerin tam zaman çizelgesini yayımlamayacak. Ticari ve kurum içi modellerin yaygın şifreleme yöntemlerine yönelik yeni saldırıların geliştirilmesine yardım etmemesi için güvenlik önlemleri de artırılıyor.
 

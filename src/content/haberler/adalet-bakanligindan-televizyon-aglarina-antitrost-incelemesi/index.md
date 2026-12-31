@@ -1,5 +1,5 @@
 ---
-title: "Adalet Bakanlığından televizyon ağlarına antitröst incelemesi"
+title: "Adalet Bakanlığından Televizyon Ağlarına Antitröst İncelemesi"
 description: "Adalet Bakanlığı, televizyon ağlarının Başkan Donald Trump'ın ortak yayınını askıya almasının antitröst yasalarını ihlal edip etmediğini inceliyor. Soruşturma, Beyaz Saray ile basın erişimi konusundaki anlaşmazlığın tırmanmasıyla başladı."
 date: 2026-10-11T20:18:38.000Z
 category: "piyasalar"

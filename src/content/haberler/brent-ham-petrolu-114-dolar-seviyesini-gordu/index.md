@@ -1,5 +1,5 @@
 ---
-title: "Brent ham petrolü 114 dolar seviyesini gördü"
+title: "Brent Ham Petrolü 114 Dolar Seviyesini Gördü"
 description: "Orta Doğu'daki çatışmalar ve Suudi Arabistan altyapısına yönelik saldırı tehditleriyle ham petrol fiyatları yükseldi. Brent ham petrolünün varil fiyatı 114,00 dolara çıktı."
 date: 2026-10-23T05:33:50.000Z
 category: "piyasalar"

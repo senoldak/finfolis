@@ -1,5 +1,5 @@
 ---
-title: "Birleşik Krallık işsizlik oranı eylül ayında yüzde 4,6 oldu"
+title: "Birleşik Krallık İşsizlik Oranı Eylül Ayında Yüzde 4,6 Oldu"
 description: "Birleşik Krallık'ta işsizlik oranı eylül ayında beklentilerin altında kalarak yüzde 4,6 seviyesine geriledi. İstihdam verileri ise beklentilerin üzerinde bir artış gösterdi."
 date: 2026-11-17T07:00:33.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "%3,5"
   - etiket: "Ekim ayı bordro değişimi"
     deger: "-34 bin"
-tablo: {"baslik":"Eylül ayı iş gücü verileri karşılaştırması","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["İşsizlik oranı","%4,6","%4,7"],["İstihdam değişimi","156 bin","136 bin"],["Haftalık kazanç (ikramiye hariç)","%3,5","%3,6"]]}
+tablo: {"baslik":"Eylül Ayı İş Gücü Verileri Karşılaştırması","sutunlar":["Gösterge","Gerçekleşen","Beklenti"],"satirlar":[["İşsizlik oranı","%4,6","%4,7"],["İstihdam değişimi","156 bin","136 bin"],["Haftalık kazanç (ikramiye hariç)","%3,5","%3,6"]]}
 why_matters: "İş gücü piyasasındaki bu veriler, İngiltere Merkez Bankası'nın enflasyonla mücadele kapsamında atacağı faiz adımlarının zamanlaması ve büyüklüğü açısından kritik bir gösterge niteliği taşıyor."
 cover: kapak.png
 coverAlt: "İşsizlik oranı %4,6"

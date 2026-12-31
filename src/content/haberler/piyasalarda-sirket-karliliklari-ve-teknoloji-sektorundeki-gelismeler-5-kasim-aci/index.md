@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda şirket kârlılıkları ve teknoloji sektöründeki gelişmeler · 5 Kasım, açılış"
+title: "Piyasalarda Şirket Kârlılıkları ve Teknoloji Sektöründeki Gelişmeler · 5 Kasım, Açılış"
 description: "PhysicsWallah ikinci çeyrek kârını ikiye katlarken, Binance saldırısı sonrası kaldıraçlı piyasalarda yüksek tasfiye yaşandı. Oracle ise Tencent ile olan çip kiralama anlaşmasını sonlandırdı."
 date: 2026-11-05T05:17:09.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "2,1 milyar avro"
   - etiket: "Binance saldırısı"
     deger: "6,3 milyar dolar"
-tablo: {"baslik":"PhysicsWallah finansal performans","sutunlar":["Kalem","2025 (milyon rupi)","2026 (milyon rupi)"],"satirlar":[["Net Kâr","700","1.436,3"],["Toplam Gelir","10.512,4","12.422,6"]]}
+tablo: {"baslik":"PhysicsWallah Finansal Performans","sutunlar":["Kalem","2025 (milyon rupi)","2026 (milyon rupi)"],"satirlar":[["Net Kâr","700","1.436,3"],["Toplam Gelir","10.512,4","12.422,6"]]}
 why_matters: "Şirketlerin kârlılık verileri ve teknoloji sektöründeki regülasyon kaynaklı anlaşma iptalleri, piyasalardaki yatırımcı eğilimlerini ve risk algısını doğrudan etkiliyor."
 key_points:
   - "PhysicsWallah net kârı 1,4363 milyar rupiye yükseldi."

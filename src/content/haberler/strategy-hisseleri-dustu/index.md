@@ -1,5 +1,5 @@
 ---
-title: "Strategy hisseleri düştü"
+title: "Strategy Hisseleri Düştü"
 description: "Strategy şirketinin STRC hisseleri, milyarlarca dolarlık geri alımlara rağmen 95 dolar seviyesine geriledi. Yıllık getiri ise yüzde 12,5 seviyesine çıktı."
 date: 2026-11-18T22:30:35.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Geçici işe alımlarda son bir yıldan uzun süredir görülen en hızlı düşüş kaydedildi"
+title: "Geçici İşe Alımlarda Son Bir Yıldan Uzun Süredir Görülen En Hızlı Düşüş Kaydedildi"
 description: "İşe Alım ve İstihdam Konfederasyonu (REC) ve KPMG raporuna göre, geçici işe alımlar Kasım ayında hızla geriledi. İş arayan sayısındaki artış ve açık pozisyonların azalması ücret artışlarını etkiliyor."
 date: 2026-12-07T10:59:47.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "yüzde 15"
   - etiket: "İki yıllık toplam artış"
     deger: "104.000"
-tablo: {"baslik":"Sıfır saatlik sözleşme istatistikleri","sutunlar":["Kategori","Değer"],"satirlar":[["Toplam çalışan","1,25 milyon"],["Ek saat arayanlar","360.000"],["Son bir yıllık artış","48.000"],["Son iki yıllık artış","104.000"]]}
+tablo: {"baslik":"Sıfır Saatlik Sözleşme İstatistikleri","sutunlar":["Kategori","Değer"],"satirlar":[["Toplam çalışan","1,25 milyon"],["Ek saat arayanlar","360.000"],["Son bir yıllık artış","48.000"],["Son iki yıllık artış","104.000"]]}
 why_matters: "Geçici işe alımlardaki düşüş ve sıfır saatlik sözleşmelerdeki artış, iş gücü piyasasındaki eğilimleri ve çalışanların çalışma saatleri konusundaki durumunu yansıtıyor."
 key_points:
   - "Geçici işe alımlar Eylül 2025'ten bu yana en hızlı düşüşünü yaşadı."

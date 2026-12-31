@@ -1,5 +1,5 @@
 ---
-title: "Hint tahvilleri borçlanma endişeleriyle dengelendi"
+title: "Hint Tahvilleri Borçlanma Endişeleriyle Dengelendi"
 description: "Hükümetin ek harcama talebi sonrasında toparlanan Hint devlet tahvillerinde yatırımcılar yeni borçlanma ihtimaline karşı temkinli duruşunu koruyor."
 date: 2026-12-22T06:35:06.000Z
 category: "piyasalar"

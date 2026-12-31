@@ -1,5 +1,5 @@
 ---
-title: "Home Depot yönetici değişikliklerini duyurdu ve beklentileri aştı"
+title: "Home Depot Yönetici Değişikliklerini Duyurdu ve Beklentileri Aştı"
 description: "Home Depot, finans direktörü Richard McPhail'in yeni üst yönetici olacağını duyururken üçüncü çeyrekte beklentileri aşan finansal sonuçlar açıkladı."
 date: 2026-11-17T11:33:44.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3,71 milyar dolar"
   - etiket: "Satış Artışı"
     deger: "yüzde 2,2"
-tablo: {"baslik":"Home depot üçüncü çeyrek finansal sonuçları","sutunlar":["Gösterge","Açıklanan","Beklenti"],"satirlar":[["Hisse başı kazanç","3,86 dolar","3,84 dolar"],["Gelir","43,4 milyar dolar","42,80 milyar dolar"]]}
+tablo: {"baslik":"Home Depot Üçüncü Çeyrek Finansal Sonuçları","sutunlar":["Gösterge","Açıklanan","Beklenti"],"satirlar":[["Hisse başı kazanç","3,86 dolar","3,84 dolar"],["Gelir","43,4 milyar dolar","42,80 milyar dolar"]]}
 why_matters: "Home Depot'daki üst yönetim değişiklikleri ve açıklanan finansal sonuçlar, şirketin zorlu piyasa koşullarına rağmen performansını ve yeni stratejik yönelimlerini göstermesi açısından takip ediliyor."
 key_points:
   - "Richard McPhail yeni üst yönetici oldu"

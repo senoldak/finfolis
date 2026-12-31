@@ -1,5 +1,5 @@
 ---
-title: "ABD'de fuel oil arzı aralık ayında geriledi"
+title: "ABD'de Fuel Oil Arzı Aralık Ayında Geriledi"
 description: "Enerji Bilgi İdaresi (EIA) verilerine göre, ABD'de günlük ortalama fuel oil arzı aralık ayında kasım ayına göre yüzde 35 azaldı. Günlük arz aralık ayında 227.000 varil seviyesine indi."
 date: 2026-12-17T18:00:47.000Z
 category: "piyasalar"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "EIA verilerinin yayımlanması"
-tablo: {"baslik":"Kasım ve aralık ayı karşılaştırması","sutunlar":["Öğe","Kasım","Aralık"],"satirlar":[["Üretim","325.000","330.000"],["Arz","351.000","227.000"],["İthalat","102.000","115.000"],["İhracat","179.000","180.000"]]}
-grafik: {"baslik":"Aralık ayı fuel oil verileri","simge":"sepet","birimEtiket":"varil","birim":20000,"satirlar":[{"etiket":"Üretim","metin":"330.000","deger":330000},{"etiket":"İthalat","metin":"115.000","deger":115000},{"etiket":"İhracat","metin":"180.000","deger":180000},{"etiket":"Arz","metin":"227.000","deger":227000}]}
+tablo: {"baslik":"Kasım ve Aralık Ayı Karşılaştırması","sutunlar":["Öğe","Kasım","Aralık"],"satirlar":[["Üretim","325.000","330.000"],["Arz","351.000","227.000"],["İthalat","102.000","115.000"],["İhracat","179.000","180.000"]]}
+grafik: {"baslik":"Aralık Ayı Fuel Oil Verileri","simge":"sepet","birimEtiket":"varil","birim":20000,"satirlar":[{"etiket":"Üretim","metin":"330.000","deger":330000},{"etiket":"İthalat","metin":"115.000","deger":115000},{"etiket":"İhracat","metin":"180.000","deger":180000},{"etiket":"Arz","metin":"227.000","deger":227000}]}
 why_matters: "Fuel oil, gemi yakıtı ve rafineri süreçlerinde kullanıldığı için arzındaki değişimler enerji piyasası verilerini etkilemektedir."
 key_points:
   - "Günlük ortalama fuel oil arzı kasım ayına göre yüzde 35 daha düşük gerçekleşti."

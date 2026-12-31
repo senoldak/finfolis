@@ -1,5 +1,5 @@
 ---
-title: "Yeni Zelanda işsizlik oranı on bir yılın en yüksek seviyesine çıktı"
+title: "Yeni Zelanda İşsizlik Oranı On Bir Yılın En Yüksek Seviyesine Çıktı"
 description: "Yeni Zelanda'da işsizlik oranı üçüncü çeyrekte yüzde 5,7'ye yükseldi. Bu oran beklentilerin üzerinde gerçekleşti."
 date: 2026-11-04T01:11:18.000Z
 category: "ekonomi"

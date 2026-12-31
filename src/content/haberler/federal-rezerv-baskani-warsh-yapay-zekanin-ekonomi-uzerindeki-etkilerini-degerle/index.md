@@ -1,5 +1,5 @@
 ---
-title: "Federal Rezerv Başkanı Warsh yapay zekânın ekonomi üzerindeki etkilerini değerlendirdi"
+title: "Federal Rezerv Başkanı Warsh Yapay Zekânın Ekonomi Üzerindeki Etkilerini Değerlendirdi"
 description: "Federal Rezerv Başkanı Kevin Warsh, yapay zekânın ekonomi üzerinde önemli etkileri olacağını ancak sürecin hem büyüme hem de işsizlik gibi riskler barındırdığını belirtti. Warsh, teknolojinin ekonomi ve para politikaları üzerindeki yansımalarını incelemek üzere bir çalışma grubu oluşturdu."
 date: 2026-11-17T00:42:33.000Z
 category: "ekonomi"

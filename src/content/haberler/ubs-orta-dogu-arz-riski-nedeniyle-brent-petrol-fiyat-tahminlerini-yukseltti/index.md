@@ -1,5 +1,5 @@
 ---
-title: "UBS, Orta Doğu arz riski nedeniyle Brent petrol fiyat tahminlerini yükseltti"
+title: "UBS, Orta Doğu Arz Riski Nedeniyle Brent Petrol Fiyat Tahminlerini Yükseltti"
 description: "UBS, Orta Doğu'daki arz riskleri ve artan navlun maliyetleri nedeniyle yıl sonu Brent petrol tahminini varil başına 110 dolara çıkardı. Banka, gelecek döneme ilişkin tahminlerinde de yukarı yönlü revizyonlar yaptı."
 date: 2026-11-02T11:00:27.000Z
 category: "piyasalar"

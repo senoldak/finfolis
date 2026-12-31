@@ -1,5 +1,5 @@
 ---
-title: "Galaxy Research: Tether'in rezerv tamponu düşüş yaşadı ancak Bitcoin satışı bulunmuyor"
+title: "Galaxy Research: Tether'in Rezerv Tamponu Düşüş Yaşadı Ancak Bitcoin Satışı Bulunmuyor"
 description: "Galaxy Research analisti Alex Thorn, son piyasa düşüşünde Tether'in Bitcoin sattığına dair hiçbir kanıt bulamadı. Fiyatlardaki gerileme, şirketin fazladan rezervlerini 2 milyar ila 3 milyar dolara düşürdü."
 date: 2026-12-06T04:23:37.000Z
 category: "kripto"

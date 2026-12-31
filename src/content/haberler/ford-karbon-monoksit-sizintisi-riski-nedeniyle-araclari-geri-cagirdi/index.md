@@ -1,5 +1,5 @@
 ---
-title: "Ford karbon monoksit sızıntısı riski nedeniyle araçları geri çağırdı"
+title: "Ford Karbon Monoksit Sızıntısı Riski Nedeniyle Araçları Geri Çağırdı"
 description: "Otomotiv üreticisi, potansiyel karbon monoksit sızıntısı riski taşıyan 704.152 aracı geri çağırdı. Kararın bu yıl yaşanan iki ölüm vakasıyla bağlantılı olabileceği belirtildi."
 date: 2026-12-02T21:35:09.000Z
 category: "ekonomi"

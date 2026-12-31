@@ -1,5 +1,5 @@
 ---
-title: "Amerikan Hazine tahvili getirileri enflasyon verisi öncesi geriledi"
+title: "Amerikan Hazine Tahvili Getirileri Enflasyon Verisi Öncesi Geriledi"
 description: "Yatırımcıların kritik enflasyon raporunu beklediği piyasada Amerikan Hazine tahvili getirileri hafifçe düştü. Gösterge niteliğindeki 10 yıllık tahvilin getirisi 2 baz puan gerileyerek yüzde 5,195 oldu."
 date: 2026-10-14T07:21:38.000Z
 category: "piyasalar"

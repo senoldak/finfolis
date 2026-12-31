@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatı quantum endişelerinin ardından yükseldi"
+title: "Bitcoin Fiyatı Quantum Endişelerinin Ardından Yükseldi"
 description: "Kripto para birimi, güvenlik adımlarının ardından hafta sonundaki dip seviyeden toparlandı. Fiyat 7 Aralık tarihinde yüzde 3 artarak yaklaşık 47.700 dolara çıktı."
 date: 2026-12-07T17:55:30.000Z
 category: "ekonomi"

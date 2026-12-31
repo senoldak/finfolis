@@ -1,5 +1,5 @@
 ---
-title: "Bitget Wallet yasal düzenleme beklentilerini açıkladı"
+title: "Bitget Wallet Yasal Düzenleme Beklentilerini Açıkladı"
 description: "Demokratların Kongre'deki üstünlüğünün kripto piyasa yapısı yasasını geciktirebileceği ancak işlemler üzerindeki doğrudan etkinin sınırlı kalacağı öngörülüyor. Sektöre yönelik parlamenter denetimlerin artması bekleniyor."
 date: 2026-11-05T17:09:20.000Z
 category: "kripto"

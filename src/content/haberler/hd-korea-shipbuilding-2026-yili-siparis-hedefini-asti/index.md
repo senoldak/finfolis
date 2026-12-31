@@ -1,5 +1,5 @@
 ---
-title: "HD Korea Shipbuilding 2026 yılı sipariş hedefini aştı"
+title: "HD Korea Shipbuilding 2026 Yılı Sipariş Hedefini Aştı"
 description: "Şirket bu yıl toplam 24,2 milyar dolar değerinde 209 gemi siparişi aldı. Bu rakam, yıllık hedefin yüzde 103,8'ine denk geliyor."
 date: 2026-12-27T22:00:40.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 103,8"
   - etiket: "Sipariş defteri"
     deger: "75,387 milyar dolar"
-grafik: {"baslik":"2026 yılı sipariş dağılımı (adet)","simge":"sepet","birimEtiket":"adet","birim":5,"satirlar":[{"etiket":"Gaz taşıyıcıları","metin":"92","deger":92},{"etiket":"Petrokimya taşıyıcıları","metin":"60","deger":60},{"etiket":"Konteyner gemileri","metin":"38","deger":38},{"etiket":"LNG taşıyıcıları","metin":"22","deger":22},{"etiket":"Ham petrol tankerleri","metin":"13","deger":13}]}
+grafik: {"baslik":"2026 Yılı Sipariş Dağılımı (Adet)","simge":"sepet","birimEtiket":"adet","birim":5,"satirlar":[{"etiket":"Gaz taşıyıcıları","metin":"92","deger":92},{"etiket":"Petrokimya taşıyıcıları","metin":"60","deger":60},{"etiket":"Konteyner gemileri","metin":"38","deger":38},{"etiket":"LNG taşıyıcıları","metin":"22","deger":22},{"etiket":"Ham petrol tankerleri","metin":"13","deger":13}]}
 why_matters: "Şirketin sipariş hedefini aşması ve yüksek katma değerli gaz taşıyıcılarına odaklanması, küresel gemi inşa pazarındaki teknolojik eğilimleri ve şirketin pazar payındaki genişlemeyi göstermesi açısından önem taşıyor."
 key_points:
   - "Şirket, 23,31 milyar dolarlık yıllık hedefini aşarak 24,2 milyar dolarlık sipariş aldı."

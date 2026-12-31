@@ -1,5 +1,5 @@
 ---
-title: "CRH kazanç artışı bekliyor"
+title: "CRH Kazanç Artışı Bekliyor"
 description: "CRH, Arcosa satın alımının planlanandan erken tamamlanmasıyla kazanç artışı bekliyor. Şirket, 8,5 milyar dolarlık bu işlemin ardından kazanç tahminlerinin güncelleneceğini açıkladı."
 date: 2026-10-23T14:48:58.000Z
 category: "ekonomi"

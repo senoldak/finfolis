@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji hisselerindeki satış baskısı hafifliyor"
+title: "Teknoloji Hisselerindeki Satış Baskısı Hafifliyor"
 description: "Asya piyasalarındaki destek adımlarının ardından teknoloji hisselerinde görülen satış dalgası yavaşlamaya başladı. Nasdaq 100 vadeli işlemleri yüzde 3 yükseliş gösterdi."
 date: 2026-11-23T07:16:14.000Z
 category: "ekonomi"

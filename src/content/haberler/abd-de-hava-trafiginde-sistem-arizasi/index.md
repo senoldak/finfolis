@@ -1,5 +1,5 @@
 ---
-title: "ABD'de hava trafiğinde sistem arızası"
+title: "ABD'de Hava Trafiğinde Sistem Arızası"
 description: "ABD Federal Havacılık İdaresi (FAA), ülke genelinde hava trafiğini durduran bir sistem arızası yaşandığını duyurdu. 13 Kasım 2026 Cuma günü gerçekleşen kesinti, binlerce uçuşta aksamaya neden oldu."
 date: 2026-11-14T03:34:36.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "50"
   - etiket: "Geçen yıl onaylanan bütçe (milyar dolar)"
     deger: "12,5"
-tablo: {"baslik":"Uçuş aksaklıkları verileri","sutunlar":["Durum","Sayı"],"satirlar":[["Geciken uçuş","10.543"],["İptal edilen uçuş","3.580"]]}
+tablo: {"baslik":"Uçuş Aksaklıkları Verileri","sutunlar":["Durum","Sayı"],"satirlar":[["Geciken uçuş","10.543"],["İptal edilen uçuş","3.580"]]}
 why_matters: "Hava ulaşımındaki bu geniş çaplı duraklama, modern havacılık altyapısının teknolojik güncellemeler karşısındaki hassasiyetini ve sistemin yenilenmesi için gereken finansal ihtiyacı gündeme getirdi."
 key_points:
   - "13 Kasım 2026'da ABD'de uçuşlar 4 saatten uzun süre durduruldu."

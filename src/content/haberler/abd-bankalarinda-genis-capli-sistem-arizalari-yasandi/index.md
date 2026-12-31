@@ -1,5 +1,5 @@
 ---
-title: "ABD bankalarında geniş çaplı sistem arızaları yaşandı"
+title: "ABD Bankalarında Geniş Çaplı Sistem Arızaları Yaşandı"
 description: "ABD'de birçok büyük bankada sistem arızaları meydana geldi. Bankalar, sorunun siber saldırıdan değil, kurum içi teknik bir aksaklıktan kaynaklandığını belirtti."
 date: 2026-11-16T20:47:28.000Z
 category: "ekonomi"
@@ -10,7 +10,7 @@ kaynakIzi: "v1.AKORV51KzT00/8BS.qNozEqhJsxHJwt14XDoWJi8nuxD1iR6cUAlHJyepBjWrZYa+
 rakamlar:
   - etiket: "Microsoft kesinti süresi"
     deger: "24 saat"
-tablo: {"baslik":"Son günlerde yaşanan teknik aksaklıklar","sutunlar":["Hizmet Alanı","Gün"],"satirlar":[["Microsoft Outlook","Perşembe"],["Hava Trafik Sistemleri","Cuma"],["Bankacılık Sistemleri","Pazartesi"]]}
+tablo: {"baslik":"Son Günlerde Yaşanan Teknik Aksaklıklar","sutunlar":["Hizmet Alanı","Gün"],"satirlar":[["Microsoft Outlook","Perşembe"],["Hava Trafik Sistemleri","Cuma"],["Bankacılık Sistemleri","Pazartesi"]]}
 why_matters: "Bankacılık, hava yolu ve teknoloji altyapılarındaki birbirini takip eden bu teknik aksaklıklar, dijital sistemlerin işleyişindeki hassasiyeti ve büyük ölçekli kurumların teknik altyapı bağımlılığını gözler önüne seriyor."
 key_points:
   - "16 Kasım 2026'da birçok büyük ABD bankasında sistem arızası yaşandı."

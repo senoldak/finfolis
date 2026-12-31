@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği güvenilir yapay zeka gündemini öne çıkarıyor"
+title: "Avrupa Birliği Güvenilir Yapay Zeka Gündemini Öne Çıkarıyor"
 description: "Dublin'de düzenlenen uluslararası yapay zeka zirvesinde Avrupa Birliği liderleri güvenilir ve bağımsız yapay zekayı destekledi. Küresel yapay zeka bilişim kapasitesinin yüzde 75'i Amerika Birleşik Devletleri'nde bulunurken, Avrupa Birliği'nin payı yüzde 5 seviyesinde kaldı."
 date: 2026-10-16T09:07:00.000Z
 category: "ekonomi"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "yüzde 75"
   - etiket: "AB Bilişim Kapasitesi"
     deger: "yüzde 5"
-grafik: {"baslik":"Yapay zeka bilişim kapasitesi dağılımı","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Amerika Birleşik Devletleri","metin":"75","deger":75},{"etiket":"Avrupa Birliği","metin":"5","deger":5}]}
+grafik: {"baslik":"Yapay Zeka Bilişim Kapasitesi Dağılımı","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Amerika Birleşik Devletleri","metin":"75","deger":75},{"etiket":"Avrupa Birliği","metin":"5","deger":5}]}
 cover: kapak.png
 coverAlt: "ABD Bilişim Kapasitesi %75"
 coverSitede: false

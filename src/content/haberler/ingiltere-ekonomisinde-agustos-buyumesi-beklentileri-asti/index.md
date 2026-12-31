@@ -1,5 +1,5 @@
 ---
-title: "İngiltere ekonomisinde ağustos büyümesi beklentileri aştı"
+title: "İngiltere Ekonomisinde Ağustos Büyümesi Beklentileri Aştı"
 description: "İngiltere ekonomisi ağustos ayında büyüyerek beklentilerin üzerine çıktı. Gelişmenin ardından kasım ayında faiz artırımı ihtimali yüksek görüldü."
 date: 2026-10-15T06:29:39.000Z
 category: "ekonomi"

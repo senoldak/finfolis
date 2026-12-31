@@ -1,5 +1,5 @@
 ---
-title: "Türkiye ve Birleşik Krallık genişletilmiş ticaret anlaşmasını hedefliyor"
+title: "Türkiye ve Birleşik Krallık Genişletilmiş Ticaret Anlaşmasını Hedefliyor"
 description: "Türkiye ve Birleşik Krallık, mevcut serbest ticaret anlaşmasını kapsayacak şekilde genişletmek için görüşmelere ocak ayı sonunda yeniden başlıyor. Taraflar, yeni anlaşmayı 2027 yılı sonuna kadar tamamlamayı hedefliyor."
 date: 2026-12-30T05:57:29.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "6,8 milyar dolar"
   - etiket: "İthalat artışı"
     deger: "yüzde 2,5"
-tablo: {"baslik":"2026 yılı ilk 11 ay dış ticaret verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["İhracat","14,8 milyar dolar"],["İthalat","6,8 milyar dolar"],["İthalat artış oranı","yüzde 2,5"]]}
+tablo: {"baslik":"2026 Yılı İlk 11 Ay Dış Ticaret Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["İhracat","14,8 milyar dolar"],["İthalat","6,8 milyar dolar"],["İthalat artış oranı","yüzde 2,5"]]}
 why_matters: "Genişletilmiş ticaret anlaşması, Türkiye'nin Birleşik Krallık ile olan ticari ilişkilerini mal ticaretinin ötesine taşıyarak hizmet ve yazılım gibi sektörleri kapsama potansiyeli taşıyor."
 key_points:
   - "Türkiye ve Birleşik Krallık, 2027 yılı sonuna kadar genişletilmiş ticaret anlaşmasını tamamlamayı hedefliyor."

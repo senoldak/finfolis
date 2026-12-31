@@ -1,5 +1,5 @@
 ---
-title: "Altın mart ayından bu yana en kötü haftasına hazırlanıyor"
+title: "Altın Mart Ayından Bu Yana En Kötü Haftasına Hazırlanıyor"
 description: "Güçlenen ABD doları ve faiz artışı beklentileriyle altın fiyatları geriledi. Bu düşüşle birlikte altın, mart ayından bu yana en sert haftalık kaybını yaşamaya hazırlanıyor."
 date: 2026-11-20T01:45:04.000Z
 category: "piyasalar"

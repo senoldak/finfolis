@@ -1,5 +1,5 @@
 ---
-title: "Piyasalarda gelişmeler ve küresel enerji piyasaları · 15 Aralık, kapanış"
+title: "Piyasalarda Gelişmeler ve Küresel Enerji Piyasaları · 15 Aralık, Kapanış"
 description: "Küresel piyasalar enerji akışları, merkez bankası politikaları ve şirket açıklamalarıyla hareketli bir gün geçirdi. Sektör genelinde maliyet yapıları ve arz endişeleri öne çıktı."
 date: 2026-12-16T03:11:30.000Z
 category: "piyasalar"

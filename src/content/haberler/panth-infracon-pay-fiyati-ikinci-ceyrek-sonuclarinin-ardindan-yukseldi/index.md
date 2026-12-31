@@ -1,5 +1,5 @@
 ---
-title: "Panth Infracon pay fiyatı ikinci çeyrek sonuçlarının ardından yükseldi"
+title: "Panth Infracon Pay Fiyatı İkinci Çeyrek Sonuçlarının Ardından Yükseldi"
 description: "Panth Infracon hisseleri, 30 Eylül 2026 ile sona eren ikinci çeyrek sonuçlarının açıklanmasının ardından yüzde 10'dan fazla değer kazandı. Şirketin faaliyet gelirleri yıllık bazda yüzde 34,79 oranında geriledi."
 date: 2026-10-29T08:02:41.000Z
 category: "piyasalar"

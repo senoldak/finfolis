@@ -1,5 +1,5 @@
 ---
-title: "Asya ve Wall Street piyasalarında teknoloji hisseleri geriledi"
+title: "Asya ve Wall Street Piyasalarında Teknoloji Hisseleri Geriledi"
 description: "Asya hisse senedi piyasaları geçen haftaki satış dalgasının ardından toparlanmakta zorlanırken, teknoloji firmaları yeniden baskı altında kaldı. Nvidia hisseleri yüzde 14 değer kaybetti."
 date: 2026-11-23T05:20:14.000Z
 category: "ekonomi"

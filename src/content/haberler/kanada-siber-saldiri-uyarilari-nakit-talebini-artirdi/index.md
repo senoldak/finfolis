@@ -1,5 +1,5 @@
 ---
-title: "Kanada'da siber saldırı uyarıları nakit talebini artırdı"
+title: "Kanada'da Siber Saldırı Uyarıları Nakit Talebini Artırdı"
 description: "Ottawa yönetimi vatandaşlara siber saldırı ihtimaline karşı az miktarda nakit bulundurma çağrısı yaptı. Bu gelişmenin ardından banka şubeleri ve para çekme makinelerinde nakit talebi yükseldi."
 date: 2026-12-24T19:16:27.000Z
 category: "ekonomi"

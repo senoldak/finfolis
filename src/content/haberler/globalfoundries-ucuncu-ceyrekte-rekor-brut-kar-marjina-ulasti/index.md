@@ -1,5 +1,5 @@
 ---
-title: "GlobalFoundries üçüncü çeyrekte rekor brüt kâr marjına ulaştı"
+title: "GlobalFoundries Üçüncü Çeyrekte Rekor Brüt Kâr Marjına Ulaştı"
 description: "Şirket, üçüncü çeyrekte yüzde 31,4 oranında UFRS dışı brüt kâr marjı açıkladı. Bu artışta yapay zekâ veri merkezlerindeki optik ağ bileşenlerine olan talep etkili oldu."
 date: 2026-11-14T02:19:57.000Z
 category: "borsa"

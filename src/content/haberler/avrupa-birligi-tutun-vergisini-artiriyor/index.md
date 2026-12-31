@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği tütün vergisini artırıyor"
+title: "Avrupa Birliği Tütün Vergisini Artırıyor"
 description: "Yeni kurallar çerçevesinde 1.000 sigara başına asgari vergi oranı 2032 yılından itibaren 200 euro olarak belirlendi. Düzenleme, elektronik sigara sıvıları ve nikotin poşetlerini de vergi rejimine dâhil ediyor."
 date: 2026-12-11T13:42:44.000Z
 category: "ekonomi"

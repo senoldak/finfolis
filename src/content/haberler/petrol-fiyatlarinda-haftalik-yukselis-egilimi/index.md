@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatlarında haftalık yükseliş eğilimi"
+title: "Petrol Fiyatlarında Haftalık Yükseliş Eğilimi"
 description: "Hürmüz Boğazı'ndaki gemilere yönelik saldırıların artmasıyla petrol fiyatları haftalık bazda yüzde 5'in üzerinde değer kazandı. Brent petrolün varil fiyatı 89,08 dolar seviyesinde seyrediyor."
 date: 2026-12-18T08:30:55.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Cupid, türev piyasasına girişiyle 1,4 milyar dolar değer kaybetti"
+title: "Cupid, Türev Piyasasına Girişiyle 1,4 Milyar Dolar Değer Kaybetti"
 description: "Hindistan merkezli prezervatif üreticisi Cupid, türev piyasasında işlem görmeye başladığı gün piyasa değerinde düşüş yaşadı. Şirket hisseleri, türev piyasasına giriş yaptığı 30 Aralık 2026'da yüzde 26'ya kadar geriledi."
 date: 2026-12-30T08:43:16.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "RoDTEP ve RoSCTL ihracat teşviklerinin sona ermesi bekleniyor."
-tablo: {"baslik":"Şirket değerleme çarpanları karşılaştırması","sutunlar":["Şirket","Kazanç Çarpanı"],"satirlar":[["Cupid","347"],["Reckitt Benckiser","11,4"]]}
+tablo: {"baslik":"Şirket Değerleme Çarpanları Karşılaştırması","sutunlar":["Şirket","Kazanç Çarpanı"],"satirlar":[["Cupid","347"],["Reckitt Benckiser","11,4"]]}
 why_matters: "Türev piyasasına giriş, yatırımcılara hisse senedi üzerinde düşüş yönlü pozisyon alma imkânı tanıdı."
 key_points:
   - "Şirket hisseleri türev piyasasına giriş yaptığı gün yüzde 26 değer kaybetti."

@@ -1,5 +1,5 @@
 ---
-title: "Federal Reserve başkanı Warsh'ın faiz kararı planı tahvil piyasasında dalgalanma endişesi yaratıyor"
+title: "Federal Reserve Başkanı Warsh'ın Faiz Kararı Planı Tahvil Piyasasında Dalgalanma Endişesi Yaratıyor"
 description: "Federal Reserve Başkanı Kevin Warsh'ın yılda yapılan faiz kararı sayısını azaltma planı, otuz iki trilyon dolarlık tahvil piyasasında dalgalanma riskine işaret ediyor. Yatırımcılar, bu değişikliğin piyasalarda daha büyük hareketlere yol açabileceği konusunda endişe taşıyor."
 date: 2026-10-29T19:51:59.000Z
 category: "piyasalar"

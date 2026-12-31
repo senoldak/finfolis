@@ -1,5 +1,5 @@
 ---
-title: "MP Materials hisseleri yüzde 13 değer kazandı"
+title: "MP Materials Hisseleri Yüzde 13 Değer Kazandı"
 description: "Nadir toprak elementi üreticisi MP Materials'ın hisseleri 40,60 dolara yükselirken, şirketin son bir aydaki toplam getirisi yaklaşık yüzde 20'ye ulaştı."
 date: 2026-12-23T05:12:28.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2035"
   olay: "Pentagon destekli taban fiyat garantisi anlaşmasının sona ermesi."
-tablo: {"baslik":"MP Materials üçüncü çeyrek performans verileri","sutunlar":["Gösterge","Değişim Oranı","Miktar/Değer"],"satirlar":[["NdPr Üretimi","yüzde 41","1.018 metrik ton"],["Satış Hacmi","yüzde 94","Belirtilmedi"],["Toplam Gelir","yüzde 176","147,7 milyon dolar"]]}
+tablo: {"baslik":"MP Materials Üçüncü Çeyrek Performans Verileri","sutunlar":["Gösterge","Değişim Oranı","Miktar/Değer"],"satirlar":[["NdPr Üretimi","yüzde 41","1.018 metrik ton"],["Satış Hacmi","yüzde 94","Belirtilmedi"],["Toplam Gelir","yüzde 176","147,7 milyon dolar"]]}
 why_matters: "Çin'in olası ihracat kısıtlamalarına karşı Batı Yarımküre'deki tek aktif nadir toprak madeninin stratejik önemi ve ABD hükümetinin sağladığı fiyat koruması, şirketi kritik bir alternatif tedarikçi haline getiriyor."
 key_points:
   - "Hisseler beş günde yüzde 21'den fazla değer kazandı."

@@ -1,5 +1,5 @@
 ---
-title: "Commonwealth Bank üst yöneticisi hükümetin vergi değişikliklerini savundu"
+title: "Commonwealth Bank Üst Yöneticisi Hükümetin Vergi Değişikliklerini Savundu"
 description: "Commonwealth Bank Üst Yöneticisi Matt Comyn, hükümetin negatif getiri ve sermaye kazancı vergisi düzenlemelerini desteklediğini açıkladı. Comyn, konut piyasasındaki düşüşün ise uzun vadede daha sürdürülebilir bir temel oluşturduğunu belirtti."
 date: 2026-12-03T19:59:51.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "8 Aralık 2026"
   olay: "Avustralya Merkez Bankası'nın (RBA) nakit faiz oranını sabit tutup tutmayacağına veya artırıp artırmayacağına karar vermesi"
-grafik: {"baslik":"Konut fiyatlarında değişim","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Son 10 yıllık artış","metin":"50","deger":50},{"etiket":"Nisan'dan bu yana düşüş","metin":"8,5","deger":8.5},{"etiket":"Beklenen toplam düşüş","metin":"15","deger":15}]}
+grafik: {"baslik":"Konut Fiyatlarında Değişim","simge":"sepet","birimEtiket":"yüzde","birim":2.5,"satirlar":[{"etiket":"Son 10 yıllık artış","metin":"50","deger":50},{"etiket":"Nisan'dan bu yana düşüş","metin":"8,5","deger":8.5},{"etiket":"Beklenen toplam düşüş","metin":"15","deger":15}]}
 why_matters: "Hükümetin vergi politikaları ve konut piyasasındaki fiyat hareketleri, hem yatırımcılar hem de hane halkı ekonomisi üzerinde doğrudan etkiye sahip olması nedeniyle yakından izleniyor."
 key_points:
   - "Konut fiyatları Nisan ayındaki zirveden bu yana yüzde 8,5 geriledi."

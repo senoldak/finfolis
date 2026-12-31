@@ -1,5 +1,5 @@
 ---
-title: "OECD küresel asgari kurumlar vergisi reformu kamu gelirini artıracak"
+title: "OECD Küresel Asgari Kurumlar Vergisi Reformu Kamu Gelirini Artıracak"
 description: "Maliye Bakanlığı tahminlerine göre uluslararası kurumlar vergisi reformu kapsamındaki ek ödemeler 2027 yılında 5 milyar euroya ulaşacak. Yıl sonunda ise bu rakamın yıllık bazda yaklaşık 3 milyar euro seviyesinde seyretmesi bekleniyor."
 date: 2026-12-02T15:44:55.000Z
 category: "ekonomi"

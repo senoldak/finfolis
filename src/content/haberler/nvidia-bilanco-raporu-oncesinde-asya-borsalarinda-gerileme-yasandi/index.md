@@ -1,5 +1,5 @@
 ---
-title: "Nvidia bilanço raporu öncesinde Asya borsalarında gerileme yaşandı"
+title: "Nvidia Bilanço Raporu Öncesinde Asya Borsalarında Gerileme Yaşandı"
 description: "Asya borsaları Nvidia şirketine ilişkin endişeler ve yaklaşan merkez bankası faiz kararları nedeniyle geriledi. Şirketin iç kontrollerdeki zayıflıklar gerekçesiyle ertelediği mali raporunu sunması için 9 Aralık'a kadar süresi bulunuyor."
 date: 2026-12-07T09:10:48.000Z
 category: "ekonomi"

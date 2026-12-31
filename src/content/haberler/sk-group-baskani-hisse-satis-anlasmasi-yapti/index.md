@@ -1,5 +1,5 @@
 ---
-title: "Sk Group başkanı hisse satış anlaşması yaptı"
+title: "Sk Group Başkanı Hisse Satış Anlaşması Yaptı"
 description: "Sk Group Yönetim Kurulu Başkanı Chey Tae-won, holding şirketindeki hisselerinin bir kısmını 406 milyon dolara satmayı kabul etti. Bu satış, boşanma tazminatını ödemek amacıyla gerçekleştiriliyor."
 date: 2026-10-14T01:53:23.000Z
 category: "ekonomi"

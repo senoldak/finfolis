@@ -1,5 +1,5 @@
 ---
-title: "Hindistan hisse senetleri ve Reliance Industries hisselerindeki yükseliş piyasayı yukarı taşıdı"
+title: "Hindistan Hisse Senetleri ve Reliance Industries Hisselerindeki Yükseliş Piyasayı Yukarı Taşıdı"
 description: "Reliance Industries hisselerindeki yüzde 11,6'lık artış ve Sermaye Piyasası Kurulunun vergi muafiyeti önerisi Dalal Street'te gösterge endekslerini yükseltti. Sensex yüzde 1,66 artışla 75.692,78 puandan, Nifty 50 ise yüzde 1,68 yükselişle 23.440,80 puandan kapandı."
 date: 2026-11-02T12:18:35.000Z
 category: "piyasalar"

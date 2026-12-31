@@ -1,5 +1,5 @@
 ---
-title: "Kripto şirketleri güvenlik ihlallerini duyurmakta gecikiyor"
+title: "Kripto Şirketleri Güvenlik İhlallerini Duyurmakta Gecikiyor"
 description: "Kripto para sektöründe 2026 yılında yaşanan güvenlik ihlallerinde şirketlerin resmi açıklama yapması ortalama dört saat 41 dakika sürüyor. Sektördeki toplam kayıplar ise bir önceki yıla göre yaklaşık yüzde 150 artışla 9,62 milyar dolara ulaştı."
 date: 2026-12-17T20:20:57.000Z
 category: "kripto"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3,86 milyar dolar"
   - etiket: "Güvenlik olayı sayısı"
     deger: "850"
-tablo: {"baslik":"Yıllara göre kripto güvenlik kayıpları","sutunlar":["Yıl","Toplam Kayıp (Milyar Dolar)"],"satirlar":[["2025","3,86"],["2026","9,62"]]}
+tablo: {"baslik":"Yıllara Göre Kripto Güvenlik Kayıpları","sutunlar":["Yıl","Toplam Kayıp (Milyar Dolar)"],"satirlar":[["2025","3,86"],["2026","9,62"]]}
 why_matters: "Kripto varlık piyasasında güvenlik ihlallerinin hızla duyurulması, yatırımcıların varlıklarını koruması ve risk yönetimi yapabilmesi açısından kritik önem taşıyor."
 cover: kapak.png
 coverAlt: "Küresel · Kripto şirketleri güvenlik ihlallerini duyurmakta gecikiyor"

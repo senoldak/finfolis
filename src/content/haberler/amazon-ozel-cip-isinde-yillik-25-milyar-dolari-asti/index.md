@@ -1,5 +1,5 @@
 ---
-title: "Amazon özel çip işinde yıllık 25 milyar doları aştı"
+title: "Amazon Özel Çip İşinde Yıllık 25 Milyar Doları Aştı"
 description: "Amazon'un özel çip işi yıllık 25 milyar doların üzerinde gelire ulaştı. Şirketin çip birimi yıldan yıla üç haneli oranlarda büyüyor."
 date: 2026-12-15T09:07:07.000Z
 category: "borsa"

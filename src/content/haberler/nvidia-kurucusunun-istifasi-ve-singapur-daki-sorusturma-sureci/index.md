@@ -1,5 +1,5 @@
 ---
-title: "Nvidia kurucusunun istifası ve Singapur'daki soruşturma süreci"
+title: "Nvidia Kurucusunun İstifası ve Singapur'daki Soruşturma Süreci"
 description: "Nvidia kurucusu Jensen Huang, bir ilişki itirafının ardından görevinden ayrıldı. Bu gelişme, Singapur'un küresel çip ticaretindeki rolüne ve ABD'nin ihracat kısıtlamalarıyla ilgili devam eden soruşturmalara dikkatleri çekti."
 date: 2026-11-13T23:00:31.000Z
 category: "ekonomi"

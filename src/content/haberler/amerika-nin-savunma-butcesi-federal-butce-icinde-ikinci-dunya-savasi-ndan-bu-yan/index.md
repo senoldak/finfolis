@@ -1,5 +1,5 @@
 ---
-title: "Amerika'nın savunma bütçesi federal bütçe içinde İkinci Dünya Savaşı'ndan bu yana en düşük seviyesine geriliyor"
+title: "Amerika'nın Savunma Bütçesi Federal Bütçe İçinde İkinci Dünya Savaşı'ndan Bu Yana En Düşük Seviyesine Geriliyor"
 description: "Amerika'nın savunma bütçesi, artan borç faizleri ve zorunlu harcamalar nedeniyle federal bütçe içinde İkinci Dünya Savaşı'ndan bu yana en düşük payına geriliyor. Brookings Enstitüsü'nün raporuna göre savunma harcamaları 1962 yılından bu yana federal bütçenin yüzde 49'undan yüzde 13'üne düştü."
 date: 2026-11-25T12:25:48.000Z
 category: "ekonomi"

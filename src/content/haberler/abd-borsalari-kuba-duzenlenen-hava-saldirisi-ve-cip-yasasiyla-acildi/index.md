@@ -1,5 +1,5 @@
 ---
-title: "ABD borsaları Küba'ya düzenlenen hava saldırısı ve çip yasasıyla açıldı"
+title: "ABD Borsaları Küba'ya Düzenlenen Hava Saldırısı ve Çip Yasasıyla Açıldı"
 description: "ABD piyasaları, Küba'ya yönelik askeri operasyonun ardından haftaya hareketli bir başlangıç yaptı. 28 Aralık 2026 tarihli işlemlerde yatırımcıların odağında çip yasası ve merkez bankası politikaları yer alıyor."
 date: 2026-12-28T14:33:30.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Yılbaşı tatili nedeniyle piyasaların kapalı olması"
-grafik: {"baslik":"Hafta sonu gişe hasılatları","simge":"sepet","birimEtiket":"milyon dolar","birim":10,"satirlar":[{"etiket":"Avengers: Doomsday","metin":"118","deger":118},{"etiket":"Jumanji: Open World","metin":"56","deger":56},{"etiket":"Dune: Part Three","metin":"39,3","deger":39.3}]}
+grafik: {"baslik":"Hafta Sonu Gişe Hasılatları","simge":"sepet","birimEtiket":"milyon dolar","birim":10,"satirlar":[{"etiket":"Avengers: Doomsday","metin":"118","deger":118},{"etiket":"Jumanji: Open World","metin":"56","deger":56},{"etiket":"Dune: Part Three","metin":"39,3","deger":39.3}]}
 why_matters: "Piyasalardaki bu gelişmeler, jeopolitik olaylar, çip sektörü düzenlemeleri ve merkez bankası politikalarının piyasa seyri üzerindeki durumunu gösteriyor."
 key_points:
   - "10 yıllık Hazine tahvili getirisi yüzde 5 seviyesinin üzerinde seyrediyor"

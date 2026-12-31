@@ -37,7 +37,7 @@ const gruplar2 = [
 const noktalar2 = satirlar.map((s) => [ayAnahtari(s), s.yillik]);
 const tablo = satirlar.slice(-12).reverse();
 
-const baslik = 'Sanayi üretimi';
+const baslik = 'Sanayi Üretimi';
 const description = son
   ? `${ayAdi(son)} itibarıyla sanayi üretimi bir önceki aya göre ${yd(son.aylik)}, bir yıl öncesine göre ${yd(son.yillik)} değişti; endeks ${endeksYaz(son.endeks)} (2021=100). TÜİK verisi.`
   : 'Sanayi üretim endeksi: aylık ve yıllık değişim, TÜİK verisi.';
@@ -114,7 +114,7 @@ const otoNoktalari = oto.map((s) => [
 ]);
 ---
 
-<Base title={`Sanayi üretimi: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
+<Base title={`Sanayi Üretimi: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -148,7 +148,7 @@ const otoNoktalari = oto.map((s) => [
           </p>
 
           <ZamanGrafik
-            baslik="Sanayi üretim endeksi"
+            baslik="Sanayi Üretim Endeksi"
             ipucu="2021 ortalaması = 100, mevsim ve takvim etkisinden arındırılmış, aylık"
             kaynak="Kaynak: TÜİK, sanayi üretim endeksi (TCMB EVDS)."
             siklik="ay"
@@ -161,7 +161,7 @@ const otoNoktalari = oto.map((s) => [
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 ay</h2>
+              <h2 class="bolum-baslik">Son 12 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -188,7 +188,7 @@ const otoNoktalari = oto.map((s) => [
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Sanayi üretim endeksi, madencilik, imalat ile elektrik ve gaz sektörlerinin üretim hacmini tek bir sayıda
                 toplar. Endeks 2021 ortalamasına göre hesaplanır; 100’ün üstü, üretimin 2021 ortalamasından yüksek olduğunu
@@ -204,7 +204,7 @@ const otoNoktalari = oto.map((s) => [
           </div>
 
           <ZamanGrafik
-            baslik="Yıllık değişim"
+            baslik="Yıllık Değişim"
             ipucu="Yüzde, bir yıl öncesinin aynı ayına göre, takvim etkisinden arındırılmış · Sıfırın altı, üretimin bir yıl öncesinden düşük olduğunu gösterir"
             kaynak="Kaynak: TÜİK, sanayi üretim endeksi (TCMB EVDS)."
             siklik="ay"
@@ -216,7 +216,7 @@ const otoNoktalari = oto.map((s) => [
           />
           {otomotiv && sonOto && (
             <section class="bolum" id="otomotiv">
-              <h2 class="bolum-baslik">Otomotiv üretimi</h2>
+              <h2 class="bolum-baslik">Otomotiv Üretimi</h2>
               <dl class="veri-rakamlar">
                 <div>
                   <dt>Motorlu taşıt, {ayAdi(sonOto)}</dt>
@@ -237,7 +237,7 @@ const otoNoktalari = oto.map((s) => [
                 )}
               </dl>
               <ZamanGrafik
-                baslik="Aylık motorlu taşıt üretimi"
+                baslik="Aylık Motorlu Taşıt Üretimi"
                 ipucu="Bin adet · Toplam traktör hariç yedi türün sayfada alınan toplamıdır · Grup düğmesiyle araç türlerine geçilir"
                 kaynak="Kaynak: Otomotiv Sanayii Derneği (TCMB EVDS); toplamlar sayfada hesaplanır."
                 siklik="ay"

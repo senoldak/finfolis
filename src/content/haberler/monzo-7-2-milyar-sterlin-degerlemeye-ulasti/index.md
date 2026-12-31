@@ -1,5 +1,5 @@
 ---
-title: "Monzo 7,2 milyar sterlin değerlemeye ulaştı"
+title: "Monzo 7,2 Milyar Sterlin Değerlemeye Ulaştı"
 description: "Dijital bankacılık kuruluşu Monzo, yeni yatırım turuyla değerlemesini 7,2 milyar sterline çıkardı. Bu rakam, şirketin Ekim 2024'teki değerlemesine göre yüzde 60 artışa işaret ediyor."
 date: 2026-12-14T17:20:53.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Gelecek yılın başları"
   olay: "Yeni yatırım ve hisse alım işlemlerinin tamamlanması bekleniyor."
-grafik: {"baslik":"Monzo değerlemesindeki değişim","simge":"banka","birimEtiket":"milyar sterlin","birim":0.5,"satirlar":[{"etiket":"Ekim 2024","metin":"4,5","deger":4.5},{"etiket":"Aralık 2026","metin":"7,2","deger":7.2}]}
+grafik: {"baslik":"Monzo Değerlemesindeki Değişim","simge":"banka","birimEtiket":"milyar sterlin","birim":0.5,"satirlar":[{"etiket":"Ekim 2024","metin":"4,5","deger":4.5},{"etiket":"Aralık 2026","metin":"7,2","deger":7.2}]}
 why_matters: "Monzo'nun değerlemesindeki bu artış, dijital bankacılık sektöründe Avrupa pazarına yönelik büyüme eğilimini ve yatırımcı ilgisini gösteriyor."
 key_points:
   - "Monzo'nun değerlemesi 7,2 milyar sterline yükseldi."

@@ -1,5 +1,5 @@
 ---
-title: "Wall Street seçimler sonrasında tarifeler ve İran gelişmelerine hazırlanıyor"
+title: "Wall Street Seçimler Sonrasında Tarifeler ve İran Gelişmelerine Hazırlanıyor"
 description: "Analistler ara seçimlerin ardından tarifelerde artış ve Orta Doğu'daki gelişmelerin piyasaların gündeminde kalmasını bekliyor. ABD'nin ulusal borcu ise 40 trilyon dolar seviyesinde bulunuyor."
 date: 2026-11-03T14:24:57.000Z
 category: "piyasalar"

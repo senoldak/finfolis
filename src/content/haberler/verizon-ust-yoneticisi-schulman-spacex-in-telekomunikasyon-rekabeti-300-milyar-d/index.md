@@ -1,5 +1,5 @@
 ---
-title: "Verizon üst yöneticisi Schulman: SpaceX'in telekomünikasyon rekabeti 300 milyar dolara mal olabilir"
+title: "Verizon Üst Yöneticisi Schulman: SpaceX'in Telekomünikasyon Rekabeti 300 Milyar Dolara Mal Olabilir"
 description: "Verizon Üst Yöneticisi Dan Schulman, Elon Musk'ın telekomünikasyon sektörüne girişini ciddiye aldıklarını ancak panik yapmadıklarını belirtti. Schulman, bu girişimin SpaceX'e yaklaşık 300 milyar dolara mal olabileceğini ifade etti."
 date: 2026-11-19T17:46:02.000Z
 category: "ekonomi"

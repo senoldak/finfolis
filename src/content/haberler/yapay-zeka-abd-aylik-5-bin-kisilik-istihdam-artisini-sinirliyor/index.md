@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ ABD'de aylık 5 bin kişilik istihdam artışını sınırlıyor"
+title: "Yapay Zekâ ABD'de Aylık 5 Bin Kişilik İstihdam Artışını Sınırlıyor"
 description: "Goldman Sachs tarafından yayımlanan nota göre, yapay zekâ teknolojileri ABD'deki bordrolu istihdam artışını aylık yaklaşık 5 bin kişi azaltıyor. Kurum, bu etkinin işsizlik oranı üzerinde henüz belirgin bir değişim yaratmadığını belirtiyor."
 date: 2026-12-16T08:00:00.000Z
 category: "ekonomi"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "16.000"
   - etiket: "İdari işlerde benimseme"
     deger: "yüzde 25"
-tablo: {"baslik":"Sektörlerde istihdam değişimi","sutunlar":["Sektör Türü","İstihdam Değişimi (yüzde)"],"satirlar":[["İkame edilebilir","-2"],["Geliştirilebilir","5"]]}
+tablo: {"baslik":"Sektörlerde İstihdam Değişimi","sutunlar":["Sektör Türü","İstihdam Değişimi (yüzde)"],"satirlar":[["İkame edilebilir","-2"],["Geliştirilebilir","5"]]}
 why_matters: "Yapay zekânın iş gücü piyasasına etkisi, işten çıkarmalardan ziyade işe alımların yavaşlaması üzerinden şekilleniyor."
 key_points:
   - "Yapay zekâ ABD'de aylık 5.000 kişilik istihdam artışını azaltıyor."

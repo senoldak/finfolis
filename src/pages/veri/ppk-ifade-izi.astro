@@ -69,7 +69,7 @@ const son = kararlar.at(-1);
 const onceki = kararlar.at(-2);
 const ozetMetni = (i: any) => `${ayYil(i.ilk)} → ${ayYil(i.son)} · ${i.sayi} karar · ${i.simdi ? 'son kararda var' : 'son kararda yok'}`;
 
-const baslik = 'PPK ifade izi';
+const baslik = 'PPK İfade İzi';
 const description = hazir
   ? `TCMB Para Politikası Kurulu karar metinlerinde bir ifadenin hangi toplantıda ilk göründüğü, hangisinde kaybolduğu ve kaç kararda kaldığı. ${gunYaz(kararlar[0].tarih)} – ${gunYaz(son.tarih)} arası ${N} karar. Kendi ifadenizi arayabilirsiniz.`
   : 'TCMB Para Politikası Kurulu karar metinlerinde ifadelerin izi.';
@@ -102,7 +102,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`${baslik}: karar metinlerinde ifadeler ne zaman girdi, ne zaman çıktı`} description={description} noindex={!hazir}>
+<Base title={`${baslik}: Karar Metinlerinde İfadeler Ne Zaman Girdi, Ne Zaman Çıktı`} description={description} noindex={!hazir}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa ifz-sayfa">
     <Breadcrumb yol={yol} />
@@ -118,7 +118,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Son kararda giren ve çıkan ifadeler</h2>
+            <h2 class="bolum-baslik">Son Kararda Giren ve Çıkan İfadeler</h2>
             <p class="veri-notu ifz-aciklama">
               {gunYaz(son.tarih)} tarihli karar metni, {gunYaz(onceki.tarih)} tarihli metinle ifade düzeyinde karşılaştırıldı. Soldaki liste yeni metinde olup öncekinde bulunmayan,
               sağdaki liste öncekinde olup yeni metinde bulunmayan ifadelerdir. Faiz oranları ve sayılar bu listeye girmez.
@@ -161,7 +161,7 @@ const jsonLd = sayfaSemasi({
           </section>
 
           <section class="bolum">
-            <h2 class="bolum-baslik">İfadelerin izi</h2>
+            <h2 class="bolum-baslik">İfadelerin İzi</h2>
             <p class="veri-notu ifz-aciklama">
               Her satır bir ifade, her sütun bir karar (soldan sağa eskiden yeniye). Dolu kare, ifadenin o kararın metninde geçtiğini gösterir.
               Bir kareye gelince ya da dokununca kararın tarihi ve ifadenin geçtiği cümle altta görünür. Sütun başlığındaki tarih, kararın metnine götürür.
@@ -233,7 +233,7 @@ const jsonLd = sayfaSemasi({
           </section>
 
           <section class="bolum prose veri-aciklama">
-            <h2 class="bolum-baslik">Bu sayfa nasıl hazırlanıyor</h2>
+            <h2 class="bolum-baslik">Bu Sayfa Nasıl Hazırlanıyor</h2>
             <p>
               Karar metinleri TCMB’nin <a href="https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Basin" rel="noopener">basın duyuruları</a> sayfasından alınır;
               başlığı “Faiz Oranlarına İlişkin Basın Duyurusu” olan duyuruların metni kullanılır. Toplantı özetleri bu sayfada yoktur.

@@ -1,5 +1,5 @@
 ---
-title: "Japonya'da yükselen tahvil faizleri yatırım ürünlerine ilgiyi artırıyor"
+title: "Japonya'da Yükselen Tahvil Faizleri Yatırım Ürünlerine İlgiyi Artırıyor"
 description: "Japon finans kuruluşları, artan tahvil faizleriyle birlikte bireysel yatırımcılar için yeni yen cinsinden ürünler sunmaya başladı. Hanehalkı mevduatlarının önemli bir kısmı bu arayışa yöneliyor."
 date: 2026-12-17T02:32:04.000Z
 category: "ekonomi"

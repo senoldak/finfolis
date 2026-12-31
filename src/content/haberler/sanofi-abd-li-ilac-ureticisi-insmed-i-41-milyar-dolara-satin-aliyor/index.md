@@ -1,5 +1,5 @@
 ---
-title: "Sanofi ABD'li ilaç üreticisi Insmed'i 41 milyar dolara satın alıyor"
+title: "Sanofi ABD'li İlaç Üreticisi Insmed'i 41 Milyar Dolara Satın Alıyor"
 description: "Fransız ilaç şirketi Sanofi, ABD merkezli Insmed'i 41 milyar dolar karşılığında satın almak üzere anlaşmaya vardığını duyurdu. Bu işlem, Sanofi Üst Yöneticisi Belen Garijo döneminde gerçekleştirilen en büyük satın alma hamlesi oldu."
 date: 2026-11-24T08:03:26.000Z
 category: "ekonomi"

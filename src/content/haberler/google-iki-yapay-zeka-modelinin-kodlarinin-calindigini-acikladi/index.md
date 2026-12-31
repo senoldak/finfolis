@@ -1,5 +1,5 @@
 ---
-title: "Google, iki yapay zekâ modelinin kodlarının çalındığını açıkladı"
+title: "Google, İki Yapay Zekâ Modelinin Kodlarının Çalındığını Açıkladı"
 description: "Şirket, Gemini 4 Hydrogen ve Gemini 4 Carbon modellerine ait yazılım kodlarının bir siber saldırı sonucu ele geçirildiğini duyurdu. Olayın 24 ve 25 Aralık 2026 tarihlerinde gerçekleştiği belirtildi."
 date: 2026-12-29T20:47:01.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Nvidia üst yöneticisine iş başvurusunda bulunan Alice Huang'ın Çin ajanı olduğu iddia ediliyor"
+title: "Nvidia Üst Yöneticisine İş Başvurusunda Bulunan Alice Huang'ın Çin Ajanı Olduğu İddia Ediliyor"
 description: "Nvidia'nın eski üst yöneticisi Jensen Huang hakkında Kongre'de yürütülen soruşturmalar devam ediyor. Şirket, yapay zekâ çiplerinin Çin'e sızdırıldığı iddiasıyla karşı karşıya."
 date: 2026-12-03T10:18:30.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Trump yönetiminin güneş enerjisi programı kararına Cumhuriyetçilerden itiraz"
+title: "Trump Yönetiminin Güneş Enerjisi Programı Kararına Cumhuriyetçilerden İtiraz"
 description: "Federal mahkemelerin iptal kararını haksız bulduğu 7 milyar dolarlık Solar for All programı için Cumhuriyetçi milletvekilleri yönetime çağrıda bulundu. İtiraz sürecinden vazgeçilerek fonların serbest bırakılması isteniyor."
 date: 2026-12-05T16:00:00.000Z
 category: "piyasalar"

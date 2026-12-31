@@ -1,5 +1,5 @@
 ---
-title: "Yatırımcıların yapay zeka yatırımlarından getiri talebi teknoloji şirketlerinin seyrini değiştirdi"
+title: "Yatırımcıların Yapay Zeka Yatırımlarından Getiri Talebi Teknoloji Şirketlerinin Seyrini Değiştirdi"
 description: "Yatırımcıların mali disiplin ve nakit akışı talebiyle Microsoft ve Oracle hisseleri yükselirken Alphabet hisseleri düştü. Oracle çarşamba günkü seansı yüzde 11'e yakın artışla kapattı."
 date: 2026-10-29T09:59:21.000Z
 category: "piyasalar"

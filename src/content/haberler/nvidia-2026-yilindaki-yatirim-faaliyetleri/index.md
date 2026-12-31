@@ -1,5 +1,5 @@
 ---
-title: "Nvidia'nın 2026 yılındaki yatırım faaliyetleri"
+title: "Nvidia'nın 2026 Yılındaki Yatırım Faaliyetleri"
 description: "Çip üreticisi Nvidia, 2026 yılında yapay zekâ altyapı projelerine en az 70 milyar dolar tutarında yatırım yaptı. Şirketin yılın ilk dokuz ayındaki hisse senedi alımları, bir önceki yılın aynı dönemine göre belirgin bir artış kaydetti."
 date: 2026-12-23T06:00:01.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Analistlerin değerlendirmesine göre Nvidia'nın yatırım hızında yavaşlama yaşanabilir."
-tablo: {"baslik":"Nvidia'nın yatırım faaliyetleri karşılaştırması","sutunlar":["Gösterge","2025","2026"],"satirlar":[["Finansman turu sayısı","97","148"],["9 aylık hisse alımı (milyar dolar)","5","58,1"]]}
+tablo: {"baslik":"Nvidia'nın Yatırım Faaliyetleri Karşılaştırması","sutunlar":["Gösterge","2025","2026"],"satirlar":[["Finansman turu sayısı","97","148"],["9 aylık hisse alımı (milyar dolar)","5","58,1"]]}
 why_matters: "Nvidia'nın çip tedarikçisi olmanın ötesinde bir finansman kaynağına dönüşmesi, yapay zekâ sektöründeki şirketlerin teknolojik tercihlerini ve sektörün genel büyüme hızını etkileyebiliyor."
 key_points:
   - "Nvidia 2026 yılında yapay zekâ projelerine en az 70 milyar dolar yatırım yaptı."

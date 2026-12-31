@@ -1,5 +1,5 @@
 ---
-title: "Pegasus (PGSUS) son 3 yılın en düşük seviyesinde"
+title: "Pegasus (PGSUS) Son 3 Yılın En Düşük Seviyesinde"
 description: "Pegasus (PGSUS), 23 Ekim 2026 kapanışında 124,70 TL ile son 3 yılın en düşük seviyesinde."
 date: 2026-10-22T21:00:00.000Z
 category: "borsa"

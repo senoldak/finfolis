@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları on dört ayın en düşük seviyesine geriledi"
+title: "Altın Fiyatları On Dört Ayın En Düşük Seviyesine Geriledi"
 description: "Altın fiyatları, ocak ayındaki rekor seviyesinden bu yana değerinin üçte birini kaybederek perşembe sabahı ons başına 3.730 dolara geriledi. Yatırımcılar kıymetli madenin güvenli liman statüsünü sorguluyor."
 date: 2026-11-19T10:52:22.000Z
 category: "piyasalar"

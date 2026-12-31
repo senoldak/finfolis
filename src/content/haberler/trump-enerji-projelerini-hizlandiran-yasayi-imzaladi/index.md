@@ -1,5 +1,5 @@
 ---
-title: "Trump enerji projelerini hızlandıran yasayı imzaladı"
+title: "Trump Enerji Projelerini Hızlandıran Yasayı İmzaladı"
 description: "ABD Başkanı Donald Trump, enerji ve altyapı projelerindeki onay süreçlerini hızlandırmayı hedefleyen Bipartisan American Affordability and Jobs Act adlı yasayı 3 Aralık 2026 tarihinde imzaladı. Düzenleme, çevresel inceleme süreçlerinde değişiklik yaparak projelerin önündeki hukuki engelleri kısıtlıyor."
 date: 2026-12-04T08:58:29.000Z
 category: "ekonomi"
@@ -24,11 +24,11 @@ coverSitede: false
 
 ABD Başkanı Donald Trump, enerji ve altyapı projelerinin onay süreçlerini hızlandırmayı amaçlayan "Bipartisan American Affordability and Jobs Act" adlı yasayı 3 Aralık 2026 tarihinde imzaladı. Bu düzenleme, enerji santralleri, boru hatları ve madenler gibi altyapı projelerinin hayata geçirilme süreçlerinde değişiklikler öngörüyor. Yasa, çevresel inceleme süreçlerini yeniden düzenleyerek projelerin önündeki bürokratik ve hukuki engelleri azaltmayı hedefliyor.
 
-### Hukuki süreçler ve iletim hatları
+### Hukuki Süreçler ve İletim Hatları
 Yasanın getirdiği değişikliklerden biri, projelere yönelik hukuki itiraz süreçlerine ilişkin. Düzenleme, projelere karşı açılabilecek davalar için tanınan süreyi kısaltıyor, kimlerin bu projelere itiraz edebileceğine dair sınırlandırmalar getiriyor ve mahkemelerin inşaatları durdurma yetkisini kısıtlıyor. Ayrıca yasa, eyaletler arası elektrik iletim hatları üzerindeki federal yetkiyi genişletiyor. Bu adım, yeni elektrik hatlarının inşasını hızlandırmayı amaçlıyor.
 
-### Veri merkezleri ve maliyetler
+### Veri Merkezleri ve Maliyetler
 Yeni yasa, veri merkezi geliştiren şirketlere yönelik özel bir hüküm de içeriyor. Buna göre, veri merkezi geliştiricileri, tesislerine enerji sağlamak için gerekli olan elektrik üretimi ve iletim maliyetlerini kendileri karşılamak zorunda kalacak. Bu hükmün temel amacı, söz konusu maliyetlerin hane halkına ve diğer tüketicilere yansıtılmasının önüne geçilmesi olarak açıklandı.
 
-### Rüzgâr enerjisi ve eleştiriler
+### Rüzgâr Enerjisi ve Eleştiriler
 Yasa, Trump'ın geçmişte karşı çıktığı rüzgâr enerjisi projeleri için de bazı avantajlar sağlayabiliyor. Yasanın yazarlarından Demokrat Senatör Sheldon Whitehouse, izin süreçlerindeki gecikmelere karşı getirilen korumaların, Savunma Bakanlığı'ndan onay bekleyen yaklaşık 200 rüzgâr enerjisi projesini kapsadığını ifade etti. Whitehouse, yasadaki yaptırım önlemlerinin, yönetimin projeleri geciktirmeye devam etmesi durumunda idare üzerinde mali baskı oluşturacağını belirtti. Öte yandan, düzenlemeye yönelik eleştiriler de mevcut. Bazı Demokrat eleştirmenler, yeni yasanın çevresel koruma önlemlerini zayıflattığını savunuyor.

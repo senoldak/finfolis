@@ -1,5 +1,5 @@
 ---
-title: "Hindistan rupisi ABD istihdam verileri ve merkez bankası kararıyla destek buluyor"
+title: "Hindistan Rupisi ABD İstihdam Verileri ve Merkez Bankası Kararıyla Destek Buluyor"
 description: "Hindistan rupisinin, ABD'de açıklanan zayıf istihdam verileri ve Hindistan Merkez Bankası'nın faiz artışıyla haftaya destekle başlaması bekleniyor. Para biriminin dolar karşısında 92,90 ile 92,94 aralığında açılması öngörülüyor."
 date: 2026-12-07T03:42:22.000Z
 category: "piyasalar"

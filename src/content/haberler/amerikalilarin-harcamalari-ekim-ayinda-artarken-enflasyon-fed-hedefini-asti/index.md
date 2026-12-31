@@ -1,5 +1,5 @@
 ---
-title: "Amerikalıların harcamaları ekim ayında artarken enflasyon Fed hedefini aştı"
+title: "Amerikalıların Harcamaları Ekim Ayında Artarken Enflasyon Fed Hedefini Aştı"
 description: "Amerikalılar ekim ayında haziran ayına kıyasla yüzde 2,1 daha fazla harcama yaparken, paralarının karşılığında yüzde 1'den az mal ve hizmet alabildi. Ulusal tasarruf oranı ise yüzde 4,1 seviyesine yükseldi."
 date: 2026-11-28T12:40:09.000Z
 category: "borsa"

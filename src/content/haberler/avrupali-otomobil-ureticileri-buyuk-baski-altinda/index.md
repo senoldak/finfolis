@@ -1,5 +1,5 @@
 ---
-title: "Avrupalı otomobil üreticileri büyük baskı altında"
+title: "Avrupalı Otomobil Üreticileri Büyük Baskı Altında"
 description: "Volkswagen Grubu Üst Yöneticisi Oliver Blume, Avrupa'daki seri üretim otomobil üreticilerinin Çin rekabeti ve değişen pazar koşulları nedeniyle büyük baskı altında olduğunu söyledi. Blume, yerel üretimi desteklemek için daha esnek düzenlemeler ve teşvikler çağrısında bulundu."
 date: 2026-10-13T10:00:33.000Z
 category: "ekonomi"

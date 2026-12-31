@@ -1,5 +1,5 @@
 ---
-title: "John Healey bütçe sorularıyla karşı karşıya"
+title: "John Healey Bütçe Sorularıyla Karşı Karşıya"
 description: "İngiltere'de bütçe öncesi belirsizlikler sürerken Maliye Bakanı John Healey ekonomi, istihdam ve kamu maliyesinde önemli testlerle karşılaşıyor. Genç işsizliği 11 yılın ardından ilk kez yüzde 16 sınırını aştı."
 date: 2026-10-26T04:00:00.000Z
 category: "piyasalar"

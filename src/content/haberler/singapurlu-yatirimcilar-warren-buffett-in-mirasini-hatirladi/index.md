@@ -1,5 +1,5 @@
 ---
-title: "Singapurlu yatırımcılar Warren Buffett'ın mirasını hatırladı"
+title: "Singapurlu Yatırımcılar Warren Buffett'ın Mirasını Hatırladı"
 description: "Singapurlu yatırımcılar ve finans profesyonelleri, Aralık 2026'da vefat eden Warren Buffett'ın hayatlarını ve kariyerlerini nasıl şekillendirdiğini anlattı. Yatırım devi, 96 yaşında hayatını kaybetti."
 date: 2026-12-02T10:10:00.000Z
 category: "ekonomi"

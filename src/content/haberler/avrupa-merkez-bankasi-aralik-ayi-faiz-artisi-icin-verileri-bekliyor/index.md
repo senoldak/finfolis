@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Merkez Bankası aralık ayı faiz artışı için verileri bekliyor"
+title: "Avrupa Merkez Bankası Aralık Ayı Faiz Artışı İçin Verileri Bekliyor"
 description: "Avrupa Merkez Bankası Başkanı Christine Lagarde, aralık ayında faiz artışına gerek olup olmayacağını gelecek verilerin belirleyeceğini söyledi. Ekim ayında faizler sabit tutulurken, Euro Bölgesi enflasyonu yüzde 4 seviyesine yükseldi."
 date: 2026-11-06T13:45:54.000Z
 category: "ekonomi"

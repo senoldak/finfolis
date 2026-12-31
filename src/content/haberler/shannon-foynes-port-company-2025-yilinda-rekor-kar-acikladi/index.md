@@ -1,5 +1,5 @@
 ---
-title: "Shannon Foynes Port Company 2025 yılında rekor kâr açıkladı"
+title: "Shannon Foynes Port Company 2025 Yılında Rekor Kâr Açıkladı"
 description: "Shannon Foynes Port Company, 2025 yılında ciro ve kârında rekor seviyelere ulaştığını duyurdu. Şirketin cirosu yüzde 12 artarak 17,63 milyon euro oldu."
 date: 2026-10-19T08:33:09.000Z
 category: "ekonomi"

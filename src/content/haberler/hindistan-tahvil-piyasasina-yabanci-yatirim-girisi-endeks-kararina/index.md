@@ -1,5 +1,5 @@
 ---
-title: "Hindistan tahvil piyasasına yabancı yatırım girişi endeks kararına bağlı"
+title: "Hindistan Tahvil Piyasasına Yabancı Yatırım Girişi Endeks Kararına Bağlı"
 description: "Hindistan tahvil piyasasına yönelik yabancı portföy yatırımları son iki yılda yıllık yaklaşık 6,5 milyar dolar seviyesinde gerçekleşti. Uzmanlar, sermaye girişlerinin artmasının, tahvillerin ilgili küresel endekse dahil edilmesine bağlı olduğunu belirtiyor."
 date: 2026-12-21T16:49:01.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "22 Aralık 2026"
   olay: "Kakule müzayedeleri yeniden başlayacak."
-tablo: {"baslik":"Tahvil getirileri karşılaştırması","sutunlar":["Gösterge","Getiri Oranı"],"satirlar":[["ABD 10 Yıllık","yüzde 5"],["Hindistan 10 Yıllık","yüzde 7,27"]]}
+tablo: {"baslik":"Tahvil Getirileri Karşılaştırması","sutunlar":["Gösterge","Getiri Oranı"],"satirlar":[["ABD 10 Yıllık","yüzde 5"],["Hindistan 10 Yıllık","yüzde 7,27"]]}
 why_matters: "Hindistan'ın küresel tahvil endeksine dahil edilmesi, pasif fonların ülkeye girişini sağlayarak yatırımcı tabanını genişletebilir."
 key_points:
   - "Hindistan tahvil piyasasına yabancı girişi son iki yılda yıllık yaklaşık 6,5 milyar dolar oldu."

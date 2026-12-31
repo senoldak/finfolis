@@ -1,5 +1,5 @@
 ---
-title: "Trump: Amerika Birleşik Devletleri, Çin ve Rusya nükleer silahları azaltmak için benzersiz bir konuma sahip"
+title: "Trump: Amerika Birleşik Devletleri, Çin ve Rusya Nükleer Silahları Azaltmak İçin Benzersiz Bir Konuma Sahip"
 description: "Amerika Birleşik Devletleri, Çin ve Rusya liderleri Shenzhen'deki tarihi üçlü toplantıda bir araya geldi. Başkan Donald Trump, bu üç ülkenin dünyanın nükleer silah stokunu azaltmak için eşsiz bir konumda olduğunu belirtti."
 date: 2026-11-19T09:34:17.000Z
 category: "piyasalar"

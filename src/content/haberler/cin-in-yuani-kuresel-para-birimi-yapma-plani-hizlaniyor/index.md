@@ -1,5 +1,5 @@
 ---
-title: "Çin'in yuanı küresel para birimi yapma planı hızlanıyor"
+title: "Çin'in Yuanı Küresel Para Birimi Yapma Planı Hızlanıyor"
 description: "Çin, yuanın küresel kullanımını ticaret yerleşiminin ötesine taşıyarak geniş bir finansal ekosistem kurma çabalarını hızlandırıyor. 2025 yılında sınır ötesi yuan ödemelerinin yıllık işlem hacmi 180,2 trilyon yuana ulaştı."
 date: 2026-10-16T00:20:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "İran'ın barış görüşmelerine açık sinyal vermesiyle petrol fiyatları düştü"
+title: "İran'ın Barış Görüşmelerine Açık Sinyal Vermesiyle Petrol Fiyatları Düştü"
 description: "İran ve Katar arasındaki görüşmelerin ardından petrol fiyatları pazartesi günü yüzde 7'den fazla geriledi. Brent petrolün varil fiyatı 104,96 dolara indi."
 date: 2026-11-02T16:00:00.000Z
 category: "ekonomi"

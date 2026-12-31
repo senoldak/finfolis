@@ -1,5 +1,5 @@
 ---
-title: "Ntt Data, Anthropic'in Japonya'daki ilk veri merkezi için görüşmelerde son aşamada"
+title: "Ntt Data, Anthropic'in Japonya'daki İlk Veri Merkezi İçin Görüşmelerde Son Aşamada"
 description: "Ntt Data Group, ABD'li yapay zeka şirketi Anthropic için Japonya'da kurulacak ilk veri merkezi projesinde son aşama görüşmelerini sürdürüyor. İnşaat maliyetlerinin 1 trilyon yene ulaşabileceği belirtiliyor."
 date: 2026-10-13T02:51:06.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Piyasa bülteni · 16 Kasım 2026, açılış"
+title: "Piyasa Bülteni · 16 Kasım 2026, Açılış"
 description: "Önceki bültenden bu yana öne çıkan gelişmeler, bölge bölge."
 date: 2026-11-16T07:40:59.572Z
 category: "piyasalar"

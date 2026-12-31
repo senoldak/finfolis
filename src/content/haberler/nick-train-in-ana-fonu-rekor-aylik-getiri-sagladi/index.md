@@ -1,5 +1,5 @@
 ---
-title: "Nick Train'in ana fonu rekor aylık getiri sağladı"
+title: "Nick Train'in Ana Fonu Rekor Aylık Getiri Sağladı"
 description: "Nick Train tarafından yönetilen Lindsell Train UK Equity fonu, Ekim ayında yüzde 10,8 getiri ile tarihinin en iyi aylık performansını kaydetti. Bu sonuç, fonun yazılım şirketlerine yönelik yatırımlarının değer kazanmasıyla geldi."
 date: 2026-11-03T04:00:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "808 milyon sterlin"
   - etiket: "Nisan ayına kadar yaşanan kayıp"
     deger: "yüzde 14,4"
-tablo: {"baslik":"Fonların performans ve büyüklük verileri","sutunlar":["Fon Adı","Büyüklük (Sterlin)","Dönem Getirisi/Kaybı"],"satirlar":[["Lindsell Train UK Equity","1 milyar","Yüzde 10,8 (Ekim)"],["Finsbury Growth and Income","808 milyon","Yüzde 14,4 (Nisan'a kadar 6 ay)"]]}
+tablo: {"baslik":"Fonların Performans ve Büyüklük Verileri","sutunlar":["Fon Adı","Büyüklük (Sterlin)","Dönem Getirisi/Kaybı"],"satirlar":[["Lindsell Train UK Equity","1 milyar","Yüzde 10,8 (Ekim)"],["Finsbury Growth and Income","808 milyon","Yüzde 14,4 (Nisan'a kadar 6 ay)"]]}
 why_matters: "Yazılım sektörüne yönelik yatırımcı algısının değişimi, fonun uzun süredir devam eden düşük performans döneminden çıkıp çıkmadığına dair bir gösterge olarak takip ediliyor."
 key_points:
   - "Lindsell Train UK Equity fonu Ekim ayında yüzde 10,8 getiri sağladı."

@@ -1,5 +1,5 @@
 ---
-title: "Kongre Bütçe Ofisi 2027 yılı için enflasyon beklentisini yükseltti"
+title: "Kongre Bütçe Ofisi 2027 Yılı İçin Enflasyon Beklentisini Yükseltti"
 description: "Kongre Bütçe Ofisi'nin yayımladığı rapora göre ekonomi 2027 yılında yüzde 2,2 büyüyecek. Enflasyonun ise Fed'in tercih ettiği gösterge olan PCE fiyat endeksinde yüzde 2,4 olması öngörülüyor."
 date: 2026-12-18T21:07:06.000Z
 category: "ekonomi"

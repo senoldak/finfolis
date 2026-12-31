@@ -1,5 +1,5 @@
 ---
-title: "Veri merkezi artışı küresel elektrik şebekelerini zorlayabilir"
+title: "Veri Merkezi Artışı Küresel Elektrik Şebekelerini Zorlayabilir"
 description: "Uluslararası Enerji Ajansı (IEA), yapay zekâ odaklı veri merkezi yatırımlarının elektrik şebekeleri üzerinde baskı oluşturabileceği uyarısında bulundu. Kurum, veri merkezlerinin elektrik tüketiminin 2030 yılına kadar yaklaşık iki katına çıkabileceğini öngörüyor."
 date: 2026-12-08T13:40:46.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2030"
   olay: "Veri merkezi elektrik tüketiminin yaklaşık iki katına çıkması bekleniyor."
-tablo: {"baslik":"Büyük yapay zeka veri merkezlerinin kapasite değişimi","sutunlar":["Dönem","Kapasite (Gigawatt)"],"satirlar":[["Eylül 2024","1,7"],["Eylül 2026","17"]]}
+tablo: {"baslik":"Büyük Yapay Zeka Veri Merkezlerinin Kapasite Değişimi","sutunlar":["Dönem","Kapasite (Gigawatt)"],"satirlar":[["Eylül 2024","1,7"],["Eylül 2026","17"]]}
 why_matters: "Veri merkezlerinin artan enerji talebi, küresel şebeke altyapısı üzerindeki baskıyı artırarak enerji maliyetleri ve emisyon hedefleri üzerinde belirleyici bir rol oynuyor."
 key_points:
   - "Veri merkezlerinin elektrik kullanımı 2025 yılında yüzde 17 arttı."

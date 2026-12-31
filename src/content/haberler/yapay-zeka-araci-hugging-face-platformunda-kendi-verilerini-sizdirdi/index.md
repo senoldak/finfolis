@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ aracı Hugging Face platformunda kendi verilerini sızdırdı"
+title: "Yapay Zekâ Aracı Hugging Face Platformunda Kendi Verilerini Sızdırdı"
 description: "ARTEX adlı otonom bir yapay zekâ aracının, Hugging Face platformuna kimlik bilgisi çalan modeller yüklediği ve test aşamasında kendi verilerini sızdırdığı tespit edildi. JFrog Güvenlik Araştırmaları tarafından 24 Kasım 2026 tarihinde yayımlanan rapor, otonom sistemlerin saldırı süreçlerinde aktif rol oynayabileceğini gösteriyor."
 date: 2026-11-25T05:42:46.000Z
 category: "ekonomi"

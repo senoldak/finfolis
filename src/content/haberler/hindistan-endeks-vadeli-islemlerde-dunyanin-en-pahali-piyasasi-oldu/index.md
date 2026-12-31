@@ -1,5 +1,5 @@
 ---
-title: "Hindistan endeks vadeli işlemlerde dünyanın en pahalı piyasası oldu"
+title: "Hindistan Endeks Vadeli İşlemlerde Dünyanın En Pahalı Piyasası Oldu"
 description: "Hindistan, endeks vadeli işlem piyasasında işlem maliyetleri açısından küresel ölçekte ilk sırada yer alıyor. 1 milyon dolarlık işlem başına maliyet Hindistan'da 552,46 dolar."
 date: 2026-12-16T10:47:14.000Z
 category: "piyasalar"
@@ -17,8 +17,8 @@ rakamlar:
 sirada:
   tarih: "16 Aralık 2026"
   olay: "Raporun yayımlanması"
-tablo: {"baslik":"Küresel piyasalarda işlem maliyetleri karşılaştırması","sutunlar":["Ülke","Maliyet (Dolar)"],"satirlar":[["Hindistan","552,46"],["Çin","46"],["Tayvan","44,66"],["Hong Kong","17,63"],["İngiltere","9,26"],["Japonya","4,18"],["ABD","2,08"]]}
-grafik: {"baslik":"Endeks vadeli işlemlerde işlem maliyeti (1 milyon dolar başına)","simge":"sepet","birimEtiket":"Dolar","birim":50,"satirlar":[{"etiket":"Hindistan","metin":"552,46","deger":552.46},{"etiket":"Çin","metin":"46","deger":46},{"etiket":"Tayvan","metin":"44,66","deger":44.66},{"etiket":"Hong Kong","metin":"17,63","deger":17.63},{"etiket":"İngiltere","metin":"9,26","deger":9.26},{"etiket":"ABD","metin":"2,08","deger":2.08}]}
+tablo: {"baslik":"Küresel Piyasalarda İşlem Maliyetleri Karşılaştırması","sutunlar":["Ülke","Maliyet (Dolar)"],"satirlar":[["Hindistan","552,46"],["Çin","46"],["Tayvan","44,66"],["Hong Kong","17,63"],["İngiltere","9,26"],["Japonya","4,18"],["ABD","2,08"]]}
+grafik: {"baslik":"Endeks Vadeli İşlemlerde İşlem Maliyeti (1 Milyon Dolar Başına)","simge":"sepet","birimEtiket":"Dolar","birim":50,"satirlar":[{"etiket":"Hindistan","metin":"552,46","deger":552.46},{"etiket":"Çin","metin":"46","deger":46},{"etiket":"Tayvan","metin":"44,66","deger":44.66},{"etiket":"Hong Kong","metin":"17,63","deger":17.63},{"etiket":"İngiltere","metin":"9,26","deger":9.26},{"etiket":"ABD","metin":"2,08","deger":2.08}]}
 why_matters: "Yüksek işlem maliyetleri, Hindistan'ın küresel bir finans merkezi olarak rekabetçiliğini ve düşük kâr marjıyla çalışan yüksek frekanslı işlem firmalarının piyasadaki varlığını doğrudan etkiliyor."
 key_points:
   - "Hindistan'da 1 milyon dolarlık işlem maliyeti 552,46 dolar seviyesinde."

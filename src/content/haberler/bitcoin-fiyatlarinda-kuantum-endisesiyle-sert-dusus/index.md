@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatlarında kuantum endişesiyle sert düşüş"
+title: "Bitcoin Fiyatlarında Kuantum Endişesiyle Sert Düşüş"
 description: "ABD istihbarat yetkilileri ve teknoloji devlerinin kuantum bilgisayarların oluşturabileceği olası tehdide karşı uyarıda bulunmasının ardından Bitcoin fiyatları geriledi. Bu düşüşle birlikte Wall Street fonlarında yaklaşık 35 milyar dolarlık gerçekleşmemiş zarar oluştu."
 date: 2026-12-05T12:52:53.000Z
 category: "piyasalar"

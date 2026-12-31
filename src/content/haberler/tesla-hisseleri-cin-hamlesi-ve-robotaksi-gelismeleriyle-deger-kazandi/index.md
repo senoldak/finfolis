@@ -1,5 +1,5 @@
 ---
-title: "Tesla hisseleri Çin hamlesi ve Robotaksi gelişmeleriyle değer kazandı"
+title: "Tesla Hisseleri Çin Hamlesi ve Robotaksi Gelişmeleriyle Değer Kazandı"
 description: "Tesla hisseleri yüzde 6 artış kaydetti. Şirket geçen haftaki düşüşün ardından toparlandı."
 date: 2026-12-14T18:26:22.000Z
 category: "piyasalar"

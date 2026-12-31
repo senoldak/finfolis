@@ -1,5 +1,5 @@
 ---
-title: "Sermaye piyasası hisselerinde artış"
+title: "Sermaye Piyasası Hisselerinde Artış"
 description: "Sermaye piyasası hisseleri, vergi indirimi beklentileri ve yabancı yatırımcı alımlarının etkisiyle yüzde 8 oranına kadar yükseldi. Nifty Sermaye Piyasaları endeksi yüzde 3'ten fazla artış kaydetti."
 date: 2026-11-03T07:18:59.000Z
 category: "piyasalar"

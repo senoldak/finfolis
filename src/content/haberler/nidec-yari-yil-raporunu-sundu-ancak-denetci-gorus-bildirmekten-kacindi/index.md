@@ -1,5 +1,5 @@
 ---
-title: "Nidec yarı yıl raporunu sundu ancak denetçi görüş bildirmekten kaçındı"
+title: "Nidec Yarı Yıl Raporunu Sundu Ancak Denetçi Görüş Bildirmekten Kaçındı"
 description: "Japon elektrik motoru üreticisi Nidec, 16 Aralık 2026 tarihinde yarı yıl faaliyet raporunu borsaya sundu. Şirketin denetçisi PwC Japan, hesaplara ilişkin görüş bildirmekten kaçındı."
 date: 2026-12-16T08:00:35.000Z
 category: "ekonomi"
@@ -27,11 +27,11 @@ coverSitede: false
 
 Japon elektrik motoru üreticisi Nidec, yarı yıl faaliyet raporunu 16 Aralık 2026'da düzenleyici kurumlara sundu. Şirket, bu adımı atarak borsa kotundan çıkarılma riski taşıyan önemli bir teslim tarihini yerine getirmiş oldu. Ancak raporu inceleyen denetim şirketi PwC Japan, hesaplar hakkında görüş bildirmeyi reddetti. PwC Japan'ın görüş bildirmemesi, şirketin finansal tablolarının güvenilirliği konusundaki belirsizliği devam ettirdi.
 
-### Denetim sürecindeki belirsizlikler
+### Denetim Sürecindeki Belirsizlikler
 
 PwC Japan, denetim görüşünün verilmemesinin gerekçelerini açıkladı. Denetçi, uygunsuz muhasebe işlemlerine karışan yönetici ve çalışanların finansal raporlama süreçlerindeki sorumluluğunun devam edebileceğini belirtti. PwC Japan, bu durumun hesapların doğruluğunu teyit etmeyi zorlaştırdığını belirtti. Denetim şirketi, hesapların tespit edilemeyen yanlış beyanlar içerip içermediğini belirlemek veya olası etkilerini değerlendirmek için yeterli kanıt elde edemediğini ifade etti. PwC Japan'ın benzer bir tutumu, Mart 2025 ve Mart 2026 mali yılları için hazırlanan hesaplarda da görüldü; denetçi o dönemlerde de yeterli kanıt bulunamadığı gerekçesiyle görüş bildirmemişti.
 
-### Borsa izleme süreci
+### Borsa İzleme Süreci
 
 Tokyo Borsası, grup şirketleri bünyesinde yaşanan uygunsuz muhasebe uygulamalarına yönelik endişeler nedeniyle Ekim 2025'te Nidec'i özel izleme listesine almıştı. Borsa yönetimi, şirkete iç kontrollerini iyileştirmesi ve gerekli düzenlemeleri yapması için bir yıl süre tanımıştı. Nidec, bu süreç kapsamında iç kontrollerine ilişkin bir raporu Ekim 2026 sonunda borsaya sundu. Borsa yönetimi şu anda bu raporu inceleme aşamasında bulunuyor. Yapılacak inceleme sonucunda şirketin borsa kotunda kalıp kalmayacağına, izleme statüsünün kaldırılıp kaldırılmayacağına veya sürenin uzatılmasına karar verilecek.
 

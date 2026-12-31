@@ -1,5 +1,5 @@
 ---
-title: "Stellantis CEO'sünden Avrupa'da üretim için teşvik çağrısı"
+title: "Stellantis CEO'sünden Avrupa'da Üretim İçin Teşvik Çağrısı"
 description: "Stellantis Üst Yöneticisi Antonio Filosa, Avrupa'da araç üreten üreticilerin ödüllendirilmesini istedi. Bu açıklama, Çinli rakiplerin Avrupa otomobil pazarındaki payını hızla artırdığı bir dönemde geldi."
 date: 2026-10-12T08:30:37.000Z
 category: "piyasalar"

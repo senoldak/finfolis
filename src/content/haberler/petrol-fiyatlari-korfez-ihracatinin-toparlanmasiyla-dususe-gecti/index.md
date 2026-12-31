@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Körfez ihracatının toparlanmasıyla düşüşe geçti"
+title: "Petrol Fiyatları Körfez İhracatının Toparlanmasıyla Düşüşe Geçti"
 description: "Körfez bölgesinden yapılan petrol sevkiyatlarının artması, arz endişelerini hafifleterek fiyatları aşağı çekti. Ocak vadeli Batı Teksas türü ham petrolün varil fiyatı haftalık bazda yüzde 2,48 düşüşle 81,02 dolara geriledi."
 date: 2026-12-11T12:30:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "424,6 milyon varil"
   - etiket: "Çin İthalat Artışı"
     deger: "Yüzde 24"
-tablo: {"baslik":"Körfez bölgesi petrol ihracatı","sutunlar":["Dönem","Günlük İhracat (Milyon Varil)"],"satirlar":[["Kasım","20,4"],["Aralık (İlk Hafta)","25,2"]]}
+tablo: {"baslik":"Körfez Bölgesi Petrol İhracatı","sutunlar":["Dönem","Günlük İhracat (Milyon Varil)"],"satirlar":[["Kasım","20,4"],["Aralık (İlk Hafta)","25,2"]]}
 why_matters: "Petrol arzındaki toparlanma ve stok artışları, jeopolitik risklerin fiyatlar üzerindeki yukarı yönlü baskısını hafifleterek piyasa dengelerini değiştiriyor."
 key_points:
   - "Ocak vadeli Batı Teksas türü ham petrolün varil fiyatı 81,02 dolara geriledi."
@@ -27,13 +27,13 @@ coverAlt: "Küresel · Petrol fiyatları Körfez ihracatının toparlanmasıyla 
 coverSitede: false
 ---
 
-### Körfez ihracatında toparlanma
+### Körfez İhracatında Toparlanma
 
 Petrol piyasalarında, Körfez bölgesinden yapılan ihracatın toparlanmasıyla birlikte arz endişeleri azalıyor. Tankerlere ve enerji tesislerine yönelik saldırılar devam etse de, sevkiyatların sürmesi piyasalardaki baskıyı hafifletiyor. 11 Aralık 2026 itibarıyla ocak vadeli Batı Teksas türü ham petrolün varil fiyatı, haftalık bazda 2,06 dolar düşüşle 81,02 dolara indi. Piyasalarda arzın yeterli olabileceği algısı güçleniyor.
 
 Goldman Sachs verilerine göre, Basra Körfezi'nden yapılan petrol ihracatı kasım ayında günlük ortalama 20,4 milyon varil seviyesindeydi; bu rakam 2025 yılı günlük ortalamasının yüzde 88'ine denk geliyor. Aralık ayının ilk haftasında ise ihracatın günlük 25,2 milyon varile yükseldiği kaydedildi. Bu veriler, Hürmüz Boğazı çevresindeki güvenlik risklerine rağmen nakliye şirketlerinin petrolü piyasaya ulaştırmanın yollarını bulduğunu gösteriyor. Banka, Brent petrolün fiyatında hafif negatif bir risk primi olduğunu değerlendirirken, küresel stokların düşük seviyede kalması nedeniyle ani ve büyük bir düşüş beklenmemesi gerektiğini belirtti.
 
-### Stoklar ve talep dinamikleri
+### Stoklar ve Talep Dinamikleri
 
 Arz tarafındaki bu gelişmelere ek olarak, ABD Enerji Bilgi İdaresi verileri stoklarda artışa işaret ediyor. Ülkedeki ticari ham petrol stokları, 4 Aralık ile biten haftada 2,4 milyon varil artışla 424,6 milyon varile ulaştı. Piyasa analistleri 1,3 milyon varillik artış bekliyordu. Benzin stoklarındaki 4,4 milyon varillik artış da beklentileri aştı. Diğer taraftan, dünyanın en büyük petrol ithalatçısı olan Çin'in kasım ayı ham petrol ithalatı, ekim ayına göre yüzde 24 artarak günlük 12,24 milyon varile yükseldi. Bu veri, şubat ayından bu yana görülen en yüksek günlük ithalat oranı oldu.
 

@@ -1,5 +1,5 @@
 ---
-title: "Küresel ekonomi, kalkınma projeleri ve konut piyasası · 26 Aralık, açılış"
+title: "Küresel Ekonomi, Kalkınma Projeleri ve Konut Piyasası · 26 Aralık, Açılış"
 description: "Dünya ekonomisi yapay zekâ yatırımlarıyla yılı atlatırken, Türkiye Irak ile demiryolu projesine hazırlanıyor ve milenyum kuşağı konut piyasasında öne geçiyor."
 date: 2026-12-26T08:00:16.000Z
 category: "ekonomi"

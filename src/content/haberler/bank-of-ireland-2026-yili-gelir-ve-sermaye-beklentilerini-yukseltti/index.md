@@ -1,5 +1,5 @@
 ---
-title: "Bank of Ireland 2026 yılı gelir ve sermaye beklentilerini yükseltti"
+title: "Bank of Ireland 2026 Yılı Gelir ve Sermaye Beklentilerini Yükseltti"
 description: "Bank of Ireland, kredi, mevduat ve varlık yönetimindeki büyümenin ardından 2026 yılına yönelik finansal hedeflerini yukarı yönlü revize etti. Banka, net faiz gelirinin 3,5 milyar avronun üzerine çıkmasını bekliyor."
 date: 2026-10-28T07:50:51.000Z
 category: "ekonomi"

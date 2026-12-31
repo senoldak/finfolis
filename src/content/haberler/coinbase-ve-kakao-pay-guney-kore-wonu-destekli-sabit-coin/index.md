@@ -1,5 +1,5 @@
 ---
-title: "Coinbase ve Kakao Pay Güney Kore wonu destekli sabit coin için ortaklık kurdu"
+title: "Coinbase ve Kakao Pay Güney Kore Wonu Destekli Sabit Coin İçin Ortaklık Kurdu"
 description: "Amerika merkezli kripto para borsası Coinbase, Güney Koreli finansal teknoloji şirketi Kakao Pay ile küresel pazarlar için won destekli bir sabit coin geliştirmeyi amaçlıyor."
 date: 2026-12-21T12:14:52.000Z
 category: "kripto"

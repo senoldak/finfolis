@@ -1,5 +1,5 @@
 ---
-title: "Kering hisseleri on yılın en düşük seviyesine geriledi"
+title: "Kering Hisseleri On Yılın En Düşük Seviyesine Geriledi"
 description: "Fransız lüks grubu Kering'in hisseleri bu sabah 149,16 euroya indi. Gucci markasının sahibi şirket, zayıf talep ve yeniden yapılanma süreciyle karşı karşıya."
 date: 2026-12-23T10:50:24.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Gucci'nin dönüşüm sürecinin gerçekleşmesi bekleniyor"
-tablo: {"baslik":"Kering finansal verileri","sutunlar":["Kalem","Değer"],"satirlar":[["Hisse fiyatı","149,16 euro"],["Değer kaybı","yüzde 30"],["Valentino değer düşüklüğü","1,2 milyar euro"]]}
+tablo: {"baslik":"Kering Finansal Verileri","sutunlar":["Kalem","Değer"],"satirlar":[["Hisse fiyatı","149,16 euro"],["Değer kaybı","yüzde 30"],["Valentino değer düşüklüğü","1,2 milyar euro"]]}
 why_matters: "Lüks sektöründeki zayıf talep ve büyük markaların dönüşüm süreçlerinin, şirketlerin finansal tabloları ve yatırımcı güveni üzerindeki etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Hisseler 149,16 euro seviyesine geriledi"

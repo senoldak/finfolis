@@ -1,5 +1,5 @@
 ---
-title: "Nscale veri merkezi inşaatını geçici olarak durdurdu"
+title: "Nscale Veri Merkezi İnşaatını Geçici Olarak Durdurdu"
 description: "Nvidia destekli bulut şirketi, West Virginia'daki projesinde finansman sürecini tamamlarken inşaatı askıya aldı. Gelişme, yapay zekâ bağlantılı hisselerde düşüşe yol açtı."
 date: 2026-12-12T10:00:00.000Z
 category: "ekonomi"

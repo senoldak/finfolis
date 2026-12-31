@@ -1,5 +1,5 @@
 ---
-title: "Nvidia grafik işlemcisi kiralama fiyatları aralık ayında geriledi"
+title: "Nvidia Grafik İşlemcisi Kiralama Fiyatları Aralık Ayında Geriledi"
 description: "Aracı kurum Jefferies'in analizine göre, yapay zekâ altyapı maliyetleri ve kiralama fiyatlarında düşüş görüldü. Blackwell çiplerinin fiyatlarının 2027 yılında gerileyebileceği öngörülüyor."
 date: 2026-12-21T14:40:08.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Bilişim kapasitesinin artmasıyla kiralama fiyatları üzerinde ek baskı bekleniyor."
-grafik: {"baslik":"Aralık ayı GPU kiralama Fiyat değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Ortalama (5 Model)","metin":"7,4","deger":7.4},{"etiket":"B200","metin":"9","deger":9},{"etiket":"H200","metin":"7","deger":7},{"etiket":"H100","metin":"7","deger":7},{"etiket":"A100","metin":"7","deger":7},{"etiket":"B300","metin":"6","deger":6}]}
+grafik: {"baslik":"Aralık Ayı GPU Kiralama Fiyat Değişimleri","simge":"sepet","birimEtiket":"yüzde","birim":0.5,"satirlar":[{"etiket":"Ortalama (5 Model)","metin":"7,4","deger":7.4},{"etiket":"B200","metin":"9","deger":9},{"etiket":"H200","metin":"7","deger":7},{"etiket":"H100","metin":"7","deger":7},{"etiket":"A100","metin":"7","deger":7},{"etiket":"B300","metin":"6","deger":6}]}
 why_matters: "Yapay zekâ altyapısı için kritik olan GPU kiralama fiyatlarındaki düşüş, veri merkezi işletmecilerinin yatırım geri dönüş sürelerini doğrudan etkileyerek sektördeki karlılık dengelerini değiştiriyor."
 key_points:
   - "GPU kiralama fiyatları aralık ayında yüzde 7,4 düştü."
@@ -31,11 +31,11 @@ coverAlt: "Nvidia hissesi son altı ay günlük kapanış grafiği: altı ayda �
 
 Yapay zekâ bilişim altyapısına yönelik kiralama fiyatlarında son aylardaki artışların ardından düşüş süreci başladı. Aracı kurum Jefferies'in analizine göre, takip edilen beş farklı grafik işlemcisi (GPU) modelinin ortalama spot kiralama fiyatları, aralık ayında yüzde 7,4 azaldı. Bu veri, şubat ayından bu yana piyasada görülen ilk aylık düşüşü temsil ediyor. Fiyat düzeltmesi, Nvidia'nın en yeni Blackwell mimarisine sahip çiplerinden daha eski nesillere kadar geniş bir yelpazeyi kapsadı.
 
-### Fiyatlardaki düşüşün etkileri
+### Fiyatlardaki Düşüşün Etkileri
 
 Jefferies analisti Blayne Curtis liderliğinde hazırlanan rapora göre, Blackwell mimarili B300 ve B200 modellerinin kiralama fiyatları sırasıyla yüzde 6 ve yüzde 9 geriledi. Hopper mimarili H200 ve H100 modelleri ile Ampere mimarili A100 modeli ise yüzde 7'şer düştü. Kurum, bu düzeltmelere rağmen Blackwell GPU'larını kiralamanın ekonomik açıdan hâlâ cazip olduğunu ve yatırımın geri dönüş süresinin yaklaşık 12 ay seviyesinde kaldığını belirtiyor.
 
-### 2027 beklentileri ve yatırım geri dönüşü
+### 2027 Beklentileri ve Yatırım Geri Dönüşü
 
 Analiz, 2027 takvim yılında yapay zekâ bilişim kapasitesinin artmasıyla birlikte rekabetin yoğunlaşabileceğini ve kiralama ücretleri üzerinde ek baskı oluşabileceğini öngörüyor. Jefferies'in projeksiyonlarına göre, B300 modelinin kiralama fiyatları yüzde 48, B200 modelinin fiyatları ise yüzde 40 düşebilir. Kurum, bu senaryoda dahi operatörlerin toplam yatırımlarını 24 ay içinde geri kazanabileceğini hesaplıyor.
 

@@ -1,5 +1,5 @@
 ---
-title: "London Underground sürücüleri 24 saatlik grev başlattı"
+title: "London Underground Sürücüleri 24 Saatlik Grev Başlattı"
 description: "Rail, Maritime and Transport sendikası üyeleri, dört günlük çalışma haftası anlaşmazlığı nedeniyle 26 Kasım 2026 Perşembe günü 24 saatlik grev başlattı. Transport for London, yolculara seyahatlerinden önce seferleri kontrol etmeleri çağrısında bulundu."
 date: 2026-11-26T17:09:11.000Z
 category: "ekonomi"

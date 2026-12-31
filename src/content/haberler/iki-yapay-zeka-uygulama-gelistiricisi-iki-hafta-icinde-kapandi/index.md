@@ -1,5 +1,5 @@
 ---
-title: "İki yapay zekâ uygulama geliştiricisi iki hafta içinde kapandı"
+title: "İki Yapay Zekâ Uygulama Geliştiricisi İki Hafta İçinde Kapandı"
 description: "Yapay zekâ modellerini üreten laboratuvarların kendi kodlama araçlarını doğrudan satmaya başlamasıyla sektörde kapanmalar yaşanıyor. Anything ve Rocket isimli iki girişim kısa süre içinde faaliyetlerini sonlandırdı."
 date: 2026-12-12T12:59:00.000Z
 category: "ekonomi"

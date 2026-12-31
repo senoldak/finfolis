@@ -102,7 +102,7 @@ const turTablo = son
 const payYaz = (parca: number, butun: number | null) => (butun && butun > 0 ? yuzdeYaz((parca / butun) * 100) : '–');
 const binM2 = (n: number) => sayiYaz(n / 1000, 0);
 
-const baslik = 'İnşaat izinleri';
+const baslik = 'İnşaat İzinleri';
 const description =
   son && ruhsatDaire12 != null && iskanDaire12 != null
     ? `${donem} döneminde ${sayiYaz(ruhsatDaire12, 0)} daire için yapı ruhsatı, ${sayiYaz(iskanDaire12, 0)} daire için iskân verildi. Yüzölçümü ve bina türleri. TÜİK verisi.`
@@ -147,7 +147,7 @@ const jsonLd = sayfaSemasi({
 });
 ---
 
-<Base title={`İnşaat izinleri: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
+<Base title={`İnşaat İzinleri: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -181,7 +181,7 @@ const jsonLd = sayfaSemasi({
           </p>
 
           <ZamanGrafik
-            baslik="Son 12 ayın toplamı"
+            baslik="Son 12 Ayın Toplamı"
             ipucu="Her nokta o aya kadarki 12 ayın toplamıdır · Daire sayısı adet, yüzölçümü milyon m² · Grup düğmesiyle seriler arasında geçilir"
             kaynak="Kaynak: TÜİK, yapı izin istatistikleri (TCMB EVDS); 12 aylık toplamlar sayfada alınır."
             siklik="ay"
@@ -195,7 +195,7 @@ const jsonLd = sayfaSemasi({
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 ay</h2>
+              <h2 class="bolum-baslik">Son 12 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -227,7 +227,7 @@ const jsonLd = sayfaSemasi({
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Yapı ruhsatı, belediyelerin ve yetkili idarelerin bir yapının inşasına başlamadan önce verdiği izindir; yapılması
                 planlanan inşaatı gösterir. Yapı kullanma izin belgesi (iskân) ise inşaatı biten yapının kullanılabilir olduğunu
@@ -241,7 +241,7 @@ const jsonLd = sayfaSemasi({
           </div>
 
           <ZamanGrafik
-            baslik="Aylık daire sayısı"
+            baslik="Aylık Daire Sayısı"
             ipucu="Adet, o ay verilen belgeler · Aylık rakamlar oynaktır, aralık ayları genellikle yüksektir"
             kaynak="Kaynak: TÜİK, yapı izin istatistikleri (TCMB EVDS)."
             siklik="ay"
@@ -253,7 +253,7 @@ const jsonLd = sayfaSemasi({
           />
 
           <section class="bolum">
-            <h2 class="bolum-baslik">Bina türlerine göre yüzölçümü, {donem}</h2>
+            <h2 class="bolum-baslik">Bina Türlerine Göre Yüzölçümü, {donem}</h2>
             <div class="tablo-sarma">
               <table class="cizelge veri-tablo">
                 <thead>

@@ -1,5 +1,5 @@
 ---
-title: "HD Hyundai ve Kiewit Amerika Birleşik Devletleri'nde tersane inşa etmek için güçlerini birleştiriyor"
+title: "HD Hyundai ve Kiewit Amerika Birleşik Devletleri'nde Tersane İnşa Etmek İçin Güçlerini Birleştiriyor"
 description: "HD Hyundai ve Kiewit, Amerika Birleşik Devletleri'nde gelişmiş bir tersane inşa etmek amacıyla ortaklık kurdu. Yeni tesisin 2029 yılında faaliyete geçmesi planlanıyor."
 date: 2026-10-26T11:00:47.000Z
 category: "piyasalar"

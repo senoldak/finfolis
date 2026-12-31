@@ -1,5 +1,5 @@
 ---
-title: "Hint tahvilleri nisan ayından bu yana en büyük yükselişini kaydetti"
+title: "Hint Tahvilleri Nisan Ayından Bu Yana En Büyük Yükselişini Kaydetti"
 description: "Amerika Birleşik Devletleri ara seçimlerinin ardından petrol fiyatlarının gerilemesiyle Hint devlet tahvilleri nisan ayından bu yana en hızlı yükselişini yaşadı. Gösterge tahvil faizinde ve swap oranlarında düşüş kaydedildi."
 date: 2026-11-04T15:15:23.000Z
 category: "piyasalar"

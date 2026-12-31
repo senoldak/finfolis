@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatında sert düşüş"
+title: "Bitcoin Fiyatında Sert Düşüş"
 description: "Kaldıraçlı işlemlerin tasfiye edilmesiyle birlikte kripto para piyasalarında düşüş yaşandı. Bitcoin 15 Kasım 2026 tarihinde en düşük 62.112 Amerikan dolarını gördü."
 date: 2026-11-15T01:31:00.000Z
 category: "ekonomi"

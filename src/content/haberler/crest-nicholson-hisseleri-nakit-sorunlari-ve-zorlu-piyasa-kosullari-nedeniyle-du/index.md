@@ -1,5 +1,5 @@
 ---
-title: "Crest Nicholson hisseleri nakit sorunları ve zorlu piyasa koşulları nedeniyle düştü"
+title: "Crest Nicholson Hisseleri Nakit Sorunları ve Zorlu Piyasa Koşulları Nedeniyle Düştü"
 description: "Crest Nicholson, zorlu piyasa koşullarının gelecek yıla kadar süreceğini ve daha büyük bir zarar beklediğini açıkladı. Şirketin hisseleri yüzde 25'ten fazla değer kaybetti."
 date: 2026-11-23T08:34:56.000Z
 category: "piyasalar"

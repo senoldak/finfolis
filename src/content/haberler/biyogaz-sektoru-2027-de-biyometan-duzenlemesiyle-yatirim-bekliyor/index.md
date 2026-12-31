@@ -1,5 +1,5 @@
 ---
-title: "Biyogaz sektörü 2027'de biyometan düzenlemesiyle yatırım bekliyor"
+title: "Biyogaz Sektörü 2027'de Biyometan Düzenlemesiyle Yatırım Bekliyor"
 description: "Türkiye'de biyometanın doğal gaz şebekesine entegrasyonuna olanak tanıyacak yeni düzenlemelerin 2027'nin ilk aylarında yürürlüğe girmesi planlanıyor. Sektör temsilcileri, bu adımın tesis kapasitelerini ve yeni yatırımları artırabileceğini öngörüyor."
 date: 2026-12-31T06:56:52.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3,8 milyon MWh"
   - etiket: "Üretim payı"
     deger: "Yüzde 2,3"
-tablo: {"baslik":"2026 yılı tesis türleri","sutunlar":["Tesis Türü","Adet"],"satirlar":[["Biyogaz","101"],["Çöp Gazı","97"]]}
+tablo: {"baslik":"2026 Yılı Tesis Türleri","sutunlar":["Tesis Türü","Adet"],"satirlar":[["Biyogaz","101"],["Çöp Gazı","97"]]}
 why_matters: "Biyometan düzenlemesi, atık gazların doğal gaz şebekesine dahil edilmesini sağlayarak tesislerin ekonomik verimliliğini artırmayı ve sektöre yeni yatırım çekmeyi hedefliyor."
 key_points:
   - "Türkiye'de 278 biyokütle santrali bulunuyor"

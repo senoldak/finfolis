@@ -1,5 +1,5 @@
 ---
-title: "Amerikan yönetimi tarafından çıkarılan muafiyet Hindistan ve Çin'in Rus petrolü ticaretindeki belirsizliği azalttı"
+title: "Amerikan Yönetimi Tarafından Çıkarılan Muafiyet Hindistan ve Çin'in Rus Petrolü Ticaretindeki Belirsizliği Azalttı"
 description: "Amerika Birleşik Devletleri'nin Rus petrolüne yönelik getirdiği muafiyet, Hindistan ve Çinli rafinerilerin alımlarına devam etmesini sağladı. Karar, sevkiyat akışını kökten değiştirmese de piyasadaki belirsizliği azalttı."
 date: 2026-10-23T21:00:45.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Avrupa tahvil piyasalarında yapay zeka kaynaklı borçlanma baskısı"
+title: "Avrupa Tahvil Piyasalarında Yapay Zeka Kaynaklı Borçlanma Baskısı"
 description: "Amerika Birleşik Devletleri merkezli teknoloji şirketlerinin yapay zeka yatırımlarını finanse etmek için Avrupa piyasalarına yönelmesi, tahvil arzını artırarak borçlanma maliyetlerini yükseltebilir. Fidelity International verilerine göre piyasada 40 milyar ila 60 milyar euro arasında yeni ihraç bekleniyor."
 date: 2026-11-03T05:03:07.000Z
 category: "ekonomi"

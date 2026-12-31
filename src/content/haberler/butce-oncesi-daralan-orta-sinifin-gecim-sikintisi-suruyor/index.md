@@ -1,5 +1,5 @@
 ---
-title: "Bütçe öncesi daralan orta sınıfın geçim sıkıntısı sürüyor"
+title: "Bütçe Öncesi Daralan Orta Sınıfın Geçim Sıkıntısı Sürüyor"
 description: "Maliye Bakanı John Healey'nin ilk bütçesini hazırladığı dönemde, artan yaşam maliyetleriyle mücadele eden orta sınıf geçim sıkıntısı yaşıyor. Ağustos ayında yetişkinlerin yüzde 55'i yaşam maliyetinin arttığını belirtti."
 date: 2026-10-25T06:21:23.000Z
 category: "ekonomi"

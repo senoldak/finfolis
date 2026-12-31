@@ -1,5 +1,5 @@
 ---
-title: "British American Tobacco kâr büyümesi hedefinde alt sınırda kalmasını bekliyor"
+title: "British American Tobacco Kâr Büyümesi Hedefinde Alt Sınırda Kalmasını Bekliyor"
 description: "Şirket, cari mali yılda yüzde 4 ile yüzde 6 arasında kâr büyümesi öngörüyor. Londra'daki hisseler yüzde 4'e varan oranlarda geriledi."
 date: 2026-12-09T02:37:09.000Z
 category: "piyasalar"

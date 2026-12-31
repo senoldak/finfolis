@@ -1,5 +1,5 @@
 ---
-title: "JBM Auto hisseleri Delhi'nin elektrikli otobüs planıyla yüzde 19 değer kazandı"
+title: "JBM Auto Hisseleri Delhi'nin Elektrikli Otobüs Planıyla Yüzde 19 Değer Kazandı"
 description: "Delhi hükümetinin önümüzdeki iki yıl içinde 6.130 elektrikli otobüsü filosuna dahil etme kararı, üretici şirketlerin hisselerinde hareketliliğe yol açtı. Şirket hisseleri 23 Aralık 2026 tarihinde gün içinde 489 rupiye kadar yükseldi."
 date: 2026-12-23T06:50:05.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "20.000 otobüs"
   - etiket: "Beş yıllık getiri"
     deger: "yüzde 122"
-grafik: {"baslik":"Delhi elektrikli otobüs filosu eklemeleri","simge":"banka","birimEtiket":"adet","birim":100,"satirlar":[{"etiket":"2025 yılı","metin":"1.383","deger":1383},{"etiket":"2026 yılı","metin":"1.803","deger":1803}]}
+grafik: {"baslik":"Delhi Elektrikli Otobüs Filosu Eklemeleri","simge":"banka","birimEtiket":"adet","birim":100,"satirlar":[{"etiket":"2025 yılı","metin":"1.383","deger":1383},{"etiket":"2026 yılı","metin":"1.803","deger":1803}]}
 why_matters: "Kamu taşımacılığında elektrikli araçlara geçiş, hem şehir içi ulaşım altyapısını dönüştürüyor hem de üretici şirketler için yeni talep alanları yaratıyor."
 key_points:
   - "JBM Auto hisseleri 23 Aralık 2026'da yüzde 19 yükseldi"

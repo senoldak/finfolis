@@ -1,5 +1,5 @@
 ---
-title: "Kripto piyasasında uzun pozisyon tasfiyeleri 117 milyon doları buldu"
+title: "Kripto Piyasasında Uzun Pozisyon Tasfiyeleri 117 Milyon Doları Buldu"
 description: "Kripto para piyasasında 24 saatlik sürede yaklaşık 117 milyon dolar değerinde uzun pozisyon tasfiye edildi. Tasfiyelerin büyük bölümü Binance borsasında gerçekleşti."
 date: 2026-10-26T04:28:47.000Z
 category: "kripto"

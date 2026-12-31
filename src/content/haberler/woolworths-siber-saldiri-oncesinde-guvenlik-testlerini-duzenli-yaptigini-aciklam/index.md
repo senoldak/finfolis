@@ -1,5 +1,5 @@
 ---
-title: "Woolworths, siber saldırı öncesinde güvenlik testlerini düzenli yaptığını açıklamıştı"
+title: "Woolworths, Siber Saldırı Öncesinde Güvenlik Testlerini Düzenli Yaptığını Açıklamıştı"
 description: "Süpermarket devi, 14 milyon kişisel verinin açığa çıktığı saldırıdan aylar önce yatırımcılarına siber savunmalarını düzenli test ettiğini bildirmişti. Şirket, saldırı sonrası dijital sistemlerini kapatarak manuel işlemlere geçti."
 date: 2026-12-09T23:55:52.000Z
 category: "ekonomi"

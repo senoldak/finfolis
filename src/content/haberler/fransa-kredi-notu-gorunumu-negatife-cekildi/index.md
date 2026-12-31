@@ -1,5 +1,5 @@
 ---
-title: "Fransa kredi notu görünümü negatife çekildi"
+title: "Fransa Kredi Notu Görünümü Negatife Çekildi"
 description: "Kredi derecelendirme kuruluşu Fitch, Fransa'nın kredi notu görünümünü negatife indirdi. Karar, ülkenin kamu maliyesindeki bozulma ve bütçe disiplini konusundaki endişelerle alındı."
 date: 2026-10-31T01:21:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "şubat sonu 2027"
   olay: "Fitch'in Fransa ile ilgili bir sonraki planlı incelemesinin sonuçlanması bekleniyor."
-tablo: {"baslik":"Fransa ve Almanya tahvil faiz farkı gelişimi","sutunlar":["Dönem","Fark (Baz Puan)"],"satirlar":[["Eylül başı","85"],["Ekim ayı zirvesi","178"],["30 Ekim","165"]]}
+tablo: {"baslik":"Fransa ve Almanya Tahvil Faiz Farkı Gelişimi","sutunlar":["Dönem","Fark (Baz Puan)"],"satirlar":[["Eylül başı","85"],["Ekim ayı zirvesi","178"],["30 Ekim","165"]]}
 why_matters: "Fransa'nın kamu maliyesindeki bozulma ve artan borçlanma maliyetleri, ülkenin tahvil piyasasında endişeleri artırarak euro bölgesindeki borç kaygılarının odağı haline gelmesine yol açıyor."
 key_points:
   - "Fitch, Fransa'nın kredi notunu A+ tutarken görünümü negatife indirdi."

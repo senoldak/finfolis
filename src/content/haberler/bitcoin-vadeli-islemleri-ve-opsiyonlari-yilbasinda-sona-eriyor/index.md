@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin vadeli işlemleri ve opsiyonları yılbaşında sona eriyor"
+title: "Bitcoin Vadeli İşlemleri ve Opsiyonları Yılbaşında Sona Eriyor"
 description: "Aralık vadeli Bitcoin sözleşmeleri 23 Aralık 2026 tarihindeki ABD enflasyon verisinin ardından Noel arifesinde ve Noel gününde kapanıyor. İki vade sonu arasında 16 saatlik bir süre bulunuyor."
 date: 2026-12-19T18:30:43.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji hisseleri yükselirken Nifty endeksi artış kaydetti"
+title: "Teknoloji Hisseleri Yükselirken Nifty Endeksi Artış Kaydetti"
 description: "Bilgi teknolojisi hisseleri yüzde 3,66 artışla piyasaya öncülük ederken Nifty 50 endeksi 25.884,50 seviyesinden kapandı. Dolar karşısında rupi 92,44 seviyesine geriledi."
 date: 2026-11-26T14:52:23.000Z
 category: "piyasalar"

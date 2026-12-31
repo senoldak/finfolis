@@ -1,5 +1,5 @@
 ---
-title: "NetApp üst yöneticisi veri merkezlerinde NAND talebinin arzı aştığını söyledi"
+title: "NetApp Üst Yöneticisi Veri Merkezlerinde NAND Talebinin Arzı Aştığını Söyledi"
 description: "NetApp, 2 Aralık 2026 tarihinde açıkladığı bilanço toplantısında 2,3 milyar dolar gelir elde ettiğini açıkladı."
 date: 2026-12-08T11:27:32.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "ABD 10 yıllık tahvil faizi yaklaşık bir ayın zirvesinde"
+title: "ABD 10 Yıllık Tahvil Faizi Yaklaşık Bir Ayın Zirvesinde"
 description: "ABD 10 yıllık tahvil faizleri, yatırımcıların faiz ve bütçe açığı görünümünü değerlendirdiği 29 Aralık 2026 tarihinde yüzde 5,07 seviyesine yükseldi. Bu oran, 4 Aralık'tan bu yana görülen en yüksek seviye."
 date: 2026-12-29T18:33:37.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "30 Aralık 2026"
   olay: "Fed politika toplantı tutanaklarının açıklanması"
-tablo: {"baslik":"ABD tahvil faiz oranları","sutunlar":["Tahvil Türü","Faiz Oranı"],"satirlar":[["10 Yıllık","yüzde 5,07"],["7 Yıllık","yüzde 4,974"],["2 Yıllık","yüzde 4,87"]]}
+tablo: {"baslik":"ABD Tahvil Faiz Oranları","sutunlar":["Tahvil Türü","Faiz Oranı"],"satirlar":[["10 Yıllık","yüzde 5,07"],["7 Yıllık","yüzde 4,974"],["2 Yıllık","yüzde 4,87"]]}
 why_matters: "ABD tahvil faizleri, borçlanma maliyetlerini ve piyasa beklentilerini yansıtan önemli göstergelerden biridir."
 key_points:
   - "10 yıllık tahvil faizi 29 Aralık 2026'da yüzde 5,07'ye yükseldi."

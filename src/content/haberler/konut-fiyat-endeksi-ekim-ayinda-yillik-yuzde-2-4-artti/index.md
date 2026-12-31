@@ -1,5 +1,5 @@
 ---
-title: "Konut fiyat endeksi ekim ayında yıllık yüzde 2,4 arttı"
+title: "Konut Fiyat Endeksi Ekim Ayında Yıllık Yüzde 2,4 Arttı"
 description: "S&P Cotality Case-Shiller Konut Fiyat Endeksi verilerine göre yıllık artış oranı bir önceki aya göre yavaşlama gösterdi. Ekim 2026 döneminde ulusal konut fiyatları yıllık yüzde 1,9 yükseldi."
 date: 2026-12-29T14:27:30.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.tZpWo5LXhKJxxaHf.IUdghgyfaGvqnitI8KzO2fDUq8sxSfZi2Z0J8xWcizslvokVeYSGc5e1rketwOKwSSzfzt+aaV53J6YNwIuzMzbsJ4g8VkTxcrwVGuks9u5REjlV1tE500zRgjsL9xolE/v2bAqdWEkai0M1kNwUdAocRdF4/Jeoll6CXudvuLaKI71IPMzczQz0YEqt5IJG8FR8l4xcNArAdSI+dw=="
-tablo: {"baslik":"Bölgesel Konut fiyatları yıllık değişimleri","sutunlar":["Bölge","Yıllık Değişim (yüzde)"],"satirlar":[["Chicago","+6,5"],["New York","+5,3"],["Miami","+4,7"],["San Francisco","+4,2"],["Seattle","-2,8"]]}
+tablo: {"baslik":"Bölgesel Konut Fiyatları Yıllık Değişimleri","sutunlar":["Bölge","Yıllık Değişim (yüzde)"],"satirlar":[["Chicago","+6,5"],["New York","+5,3"],["Miami","+4,7"],["San Francisco","+4,2"],["Seattle","-2,8"]]}
 why_matters: "Konut fiyatlarındaki yavaşlama ve yüksek ipotek faizleri gayrimenkul piyasasındaki ivme kaybını gösterirken, hanehalkı serveti ve konut yatırımları üzerinde baskı yaratıyor."
 cover: kapak.png
 coverAlt: "Küresel · Konut fiyat endeksi ekim ayında yıllık yüzde 2,4 arttı"

@@ -1,5 +1,5 @@
 ---
-title: "Dört şirket hissesi 24 Aralık 2026 tarihinde borsada işlem görmeye başladı"
+title: "Dört Şirket Hissesi 24 Aralık 2026 Tarihinde Borsada İşlem Görmeye Başladı"
 description: "Carlsberg India, Ujin Pharma, Hotel Polo Towers ve APPL Containers hisseleri halka arz süreçlerinin ardından piyasaya giriş yaptı. Carlsberg India en yüksek getiriyi sağlarken, Hotel Polo Towers hisseleri halka arz fiyatının altında işlem gördü."
 date: 2026-12-24T06:42:52.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "24 Aralık 2026"
   olay: "Dört şirketin borsada işlem görmeye başlaması"
-tablo: {"baslik":"Halka arz sonrası hisse performansı","sutunlar":["Şirket","Halka Arz Fiyatı (Rupi)","Açılış Fiyatı (Rupi)"],"satirlar":[["Carlsberg India","425","509"],["Ujin Pharma","153","166"],["APPL Containers","819","865"],["Hotel Polo Towers","268","240"]]}
+tablo: {"baslik":"Halka Arz Sonrası Hisse Performansı","sutunlar":["Şirket","Halka Arz Fiyatı (Rupi)","Açılış Fiyatı (Rupi)"],"satirlar":[["Carlsberg India","425","509"],["Ujin Pharma","153","166"],["APPL Containers","819","865"],["Hotel Polo Towers","268","240"]]}
 why_matters: "Halka arz edilen şirketlerin ilk işlem günündeki performansları, yatırımcıların şirketlere olan talebini ve piyasadaki genel fiyatlama eğilimlerini yansıtmaktadır."
 key_points:
   - "Carlsberg India hisseleri 509 rupi ile halka arz fiyatının yüzde 19,76 üzerinde açıldı."

@@ -1,5 +1,5 @@
 ---
-title: "İngiltere perakende satışları beklentileri geride bıraktı"
+title: "İngiltere Perakende Satışları Beklentileri Geride Bıraktı"
 description: "İngiltere'de perakende satış verileri, gıda dışı ürünlere olan talebin artmasıyla beklentilerin üzerinde gerçekleşti. 18 Aralık 2026 tarihli piyasa gündeminde öne çıkan diğer veriler ise Kanada perakende satışları ve tüketici güven endeksi oldu."
 date: 2026-12-18T07:32:32.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "55,7"
   - etiket: "Kanada çekirdek perakende satış beklentisi"
     deger: "yüzde -0,9"
-tablo: {"baslik":"Kanada perakende satış beklentileri","sutunlar":["Gösterge","Beklenti","Önceki"],"satirlar":[["Perakende Satışlar","yüzde -1,5","yüzde 0,8"],["Çekirdek Perakende Satışlar","yüzde -0,9","yüzde 1,0"]]}
+tablo: {"baslik":"Kanada Perakende Satış Beklentileri","sutunlar":["Gösterge","Beklenti","Önceki"],"satirlar":[["Perakende Satışlar","yüzde -1,5","yüzde 0,8"],["Çekirdek Perakende Satışlar","yüzde -0,9","yüzde 1,0"]]}
 why_matters: "Açıklanan veriler, merkez bankalarının para politikası kararları ve tüketici harcama eğilimleri hakkında piyasalara ipucu sağlaması nedeniyle önem taşıyor."
 cover: kapak.png
 coverAlt: "İngiltere gıda dışı satış artışı %1,1"

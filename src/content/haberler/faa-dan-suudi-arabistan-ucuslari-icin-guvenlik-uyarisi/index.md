@@ -1,5 +1,5 @@
 ---
-title: "FAA'dan Suudi Arabistan uçuşları için güvenlik uyarısı"
+title: "FAA'dan Suudi Arabistan Uçuşları İçin Güvenlik Uyarısı"
 description: "Federal Havacılık İdaresi, Riyad'daki havalimanına düzenlenen saldırıların ardından Amerikan havayolu şirketlerini Suudi Arabistan uçuşlarında tedbirli olmaları konusunda uyardı. Cumartesi günkü saldırıda en az 12 kişi hayatını kaybetti, 300'den fazla kişi yaralandı."
 date: 2026-10-12T12:31:05.000Z
 category: "piyasalar"

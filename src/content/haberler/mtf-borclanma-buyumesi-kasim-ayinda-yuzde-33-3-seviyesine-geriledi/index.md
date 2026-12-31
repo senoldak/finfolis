@@ -1,5 +1,5 @@
 ---
-title: "MTF borçlanma büyümesi kasım ayında yüzde 33,3 seviyesine geriledi"
+title: "MTF Borçlanma Büyümesi Kasım Ayında Yüzde 33,3 Seviyesine Geriledi"
 description: "Sektör genelindeki marj ticaret tesisi (MTF) büyümesi kasım ayında son 13 ayın en düşük seviyesine indi. Ortalama bakiye 154 bin rupi seviyesinde yatay seyretti."
 date: 2026-12-30T12:31:46.000Z
 category: "piyasalar"

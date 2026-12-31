@@ -1,5 +1,5 @@
 ---
-title: "Ford Almanya'da araç üretimini sonlandırıyor"
+title: "Ford Almanya'da Araç Üretimini Sonlandırıyor"
 description: "Amerikalı otomotiv üreticisi Ford, Almanya'daki Cologne Niehl fabrikasında araç üretimini Haziran 2028'de durduracak. Bu kapanış süreci şirkete en fazla 2,2 milyar dolar maliyet yükleyecek."
 date: 2026-12-01T13:11:51.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Dolar, merkez bankası kararları öncesinde değer kazandı"
+title: "Dolar, Merkez Bankası Kararları Öncesinde Değer Kazandı"
 description: "ABD doları, yatırımcıların merkez bankalarının faiz kararlarına odaklandığı haftada 21 ayın zirvesine yakın seyrediyor. Dolar endeksi 14 Aralık'ta yüzde 0,389 artışla 105,9 seviyesine ulaştı."
 date: 2026-12-14T16:26:19.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "15 Aralık 2026"
   olay: "Merkez bankalarının faiz kararları bekleniyor."
-tablo: {"baslik":"Para birimlerinin dolar karşısındaki günlük değişimi","sutunlar":["Para Birimi","Değişim (yüzde)"],"satirlar":[["Euro","-0,35"],["Sterlin","-0,62"],["Japon Yeni","-0,27"]]}
+tablo: {"baslik":"Para Birimlerinin Dolar Karşısındaki Günlük Değişimi","sutunlar":["Para Birimi","Değişim (yüzde)"],"satirlar":[["Euro","-0,35"],["Sterlin","-0,62"],["Japon Yeni","-0,27"]]}
 why_matters: "Küresel piyasalarda merkez bankalarının faiz kararları, doların diğer para birimleri karşısındaki değerini ve yatırımcıların risk iştahını doğrudan etkilediği için önem taşıyor."
 key_points:
   - "Dolar, 2026 yılı genelinde yüzde 7'den fazla değer kazandı."

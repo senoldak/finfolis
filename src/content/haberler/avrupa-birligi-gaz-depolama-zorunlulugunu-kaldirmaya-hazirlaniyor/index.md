@@ -1,5 +1,5 @@
 ---
-title: "Avrupa Birliği gaz depolama zorunluluğunu kaldırmaya hazırlanıyor"
+title: "Avrupa Birliği Gaz Depolama Zorunluluğunu Kaldırmaya Hazırlanıyor"
 description: "Avrupa Komisyonu, üye ülkelerin her yıl gaz depolarını yüzde 90 doldurmasını zorunlu kılan kuralın 31 Aralık 2027 tarihinde sona ermesini önerdi. Tasarı, 10 Aralık 2026'da üye ülkelerin enerji bakanları tarafından ele alınacak."
 date: 2026-12-02T17:30:00.000Z
 category: "piyasalar"

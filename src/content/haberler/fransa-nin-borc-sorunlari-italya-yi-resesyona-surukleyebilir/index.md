@@ -1,5 +1,5 @@
 ---
-title: "Fransa'nın borç sorunları İtalya'yı resesyona sürükleyebilir"
+title: "Fransa'nın Borç Sorunları İtalya'yı Resesyona Sürükleyebilir"
 description: "Yükselen borçlanma maliyetleri ve siyasi belirsizlik Fransa'nın maliyesini baskı altına alırken, Oxford Economics'e göre ağır bir tahvil piyasası şoku Fransa ve İtalya'yı 2027 yılında resesyona itebilir."
 date: 2026-10-19T14:19:18.000Z
 category: "ekonomi"

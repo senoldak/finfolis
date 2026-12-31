@@ -1,5 +1,5 @@
 ---
-title: "Piyasalar ve yapay zekâ sektöründe güncel gelişmeler · 19 Aralık, açılış"
+title: "Piyasalar ve Yapay Zekâ Sektöründe Güncel Gelişmeler · 19 Aralık, Açılış"
 description: "Yapay zekâ ve enerji sektörlerindeki yeni yatırımlar ile küresel piyasalardaki son hareketler dikkat çekiyor. Şirketler ve düzenleyiciler arasında stratejik adımlar atılıyor."
 date: 2026-12-19T01:13:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Hint hisse senetleri dört haftalık kazanç serisini sonlandırdı"
+title: "Hint Hisse Senetleri Dört Haftalık Kazanç Serisini Sonlandırdı"
 description: "Hint hisse senetleri, bankacılık hisselerindeki zayıflık ve ihtiyatlı yaklaşım nedeniyle dört haftalık kazanım serisini sonlandırdı. BSE Sensex endeksi 83.339,26 puana geriledi."
 date: 2026-11-29T10:04:15.000Z
 category: "piyasalar"

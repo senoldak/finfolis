@@ -1,5 +1,5 @@
 ---
-title: "Nasdaq ve Cboe tokenize edilmiş menkul kıymetler için adımlar atıyor"
+title: "Nasdaq ve Cboe Tokenize Edilmiş Menkul Kıymetler İçin Adımlar Atıyor"
 description: "Nasdaq, tokenize hisse senetleri için yeni bir platform kuracağını duyurdu. Cboe ise listelediği varlıkları blokzincir altyapısına taşımak için çalışmalar yürütüyor."
 date: 2026-12-10T20:59:16.000Z
 category: "piyasalar"

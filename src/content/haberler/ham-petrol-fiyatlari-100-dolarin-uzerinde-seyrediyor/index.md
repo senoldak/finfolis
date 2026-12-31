@@ -1,5 +1,5 @@
 ---
-title: "Ham petrol fiyatları 100 doların üzerinde seyrediyor"
+title: "Ham Petrol Fiyatları 100 Doların Üzerinde Seyrediyor"
 description: "Küresel gösterge Brent ham petrolü beş ayın en yüksek seviyesine ulaştı. ABD ham petrol vadeli işlemleri ise 100 doların üzerinde işlem görüyor."
 date: 2026-10-23T09:02:44.000Z
 category: "piyasalar"

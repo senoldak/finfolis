@@ -1,5 +1,5 @@
 ---
-title: "Belçikalı ve Hollandalı bankalar siber saldırı riskine karşı hizmet kısıtlıyor"
+title: "Belçikalı ve Hollandalı Bankalar Siber Saldırı Riskine Karşı Hizmet Kısıtlıyor"
 description: "Belçika ve Hollanda merkezli bazı bankalar, yapay zekâ destekli siber saldırı endişeleri nedeniyle çevrim içi hizmetlerini geçici olarak durdurdu. 30 Aralık 2026'da süren kısıtlamalar, güvenlik önlemlerini artırıyor."
 date: 2026-12-30T09:33:00.000Z
 category: "ekonomi"
@@ -23,15 +23,15 @@ coverAlt: "Asya · Belçikalı ve Hollandalı bankalar siber saldırı riskine k
 coverSitede: false
 ---
 
-### Güvenlik önlemleri sürüyor
+### Güvenlik Önlemleri Sürüyor
 
 Belçikalı banka Degroof Petercam ve Hollandalı kredi kuruluşu NIBC, yapay zekâ destekli saldırılara karşı savunmalarını güçlendirmek amacıyla çevrim içi hizmetlerine erişimi 30 Aralık 2026'da, yani ikinci gününde de kapalı tuttu. Degroof Petercam, internet sitesi üzerinden yaptığı açıklamada, dünya genelinde artan siber tehditler karşısında bilgi teknolojileri ekiplerine kapsamlı güvenlik kontrollerini gerçekleştirmeleri için zaman tanımak istediklerini belirtti. Banka, bu kararın önleyici bir tedbir olduğunu vurguladı.
 
-### Yapay zekâ tehdidi
+### Yapay Zekâ Tehdidi
 
 Yapay zekâ araçlarının, bilgisayar korsanlarının yazılım açıklarını bulmasını ve bunlardan yararlanmasını daha kolay ve hızlı hale getirmesi, bankacılık sektöründe siber saldırı riskini artırıyor. Bu durum, kurumların dijital platformlarında güvenlik önlemlerini ön plana çıkarmasına neden oluyor. Benzer şekilde, Hollandalı bankalar Ayvens ve BNG de platformlarına erişimi 29 Aralık 2026'da askıya almıştı.
 
-### Bankalarda güncel durum
+### Bankalarda Güncel Durum
 
 Bankaların çevrim içi hizmetlerindeki kısıtlamalar farklı şekillerde devam ediyor. NIBC, 30 Aralık 2026'da yaptığı açıklamada, bakım çalışmaları nedeniyle müşterilerin tasarruf hesaplarına tekrar giriş yapamadığını duyurdu. Banka, 29 Aralık 2026'da çevrim içi erişimi kısa süreliğine yeniden açmıştı. Ayvens ise 29 Aralık 2026 akşamı internet sitesi üzerinden erişimi sağladığını ancak mobil uygulama üzerinde çalışmaların sürdüğünü bildirdi. Belediye, okul ve hastane gibi kamu kurumlarına hizmet veren BNG ise sorunların 30 Aralık 2026'da da devam etmesini beklediğini daha önce açıklamıştı.
 

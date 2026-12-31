@@ -1,5 +1,5 @@
 ---
-title: "Micron hisseleri zirvesinden yüzde 40'ın üzerinde değer kaybetti"
+title: "Micron Hisseleri Zirvesinden Yüzde 40'ın Üzerinde Değer Kaybetti"
 description: "Micron Technology hisseleri, yapay zekâ yatırımlarının yavaşlayabileceğine dair endişelerle zirve noktasından yüzde 40'ın üzerinde geriledi. Şirket, 25 Haziran 2026'da gördüğü 1.213,56 dolarlık zirve seviyesinden 690 ile 720 dolar bandına indi."
 date: 2026-11-19T11:08:52.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "19 Kasım 2026"
   olay: "Micron Technology'nin piyasa değerindeki düşüş ve yapay zekâ harcamalarına ilişkin endişelerin analizi yayımlandı."
-tablo: {"baslik":"Micron 2026 mali yılı finansal göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Yıllık gelir","133,19 milyar dolar"],["Son çeyrek geliri","54,23 milyar dolar"],["Hisse başı düzeltilmiş kazanç","33,42 dolar"]]}
+tablo: {"baslik":"Micron 2026 Mali Yılı Finansal Göstergeleri","sutunlar":["Gösterge","Değer"],"satirlar":[["Yıllık gelir","133,19 milyar dolar"],["Son çeyrek geliri","54,23 milyar dolar"],["Hisse başı düzeltilmiş kazanç","33,42 dolar"]]}
 why_matters: "Yapay zekâ altyapısına yönelik sermaye harcamalarındaki olası yavaşlama, bu alanda uzmanlaşmış donanım üreticilerinin finansal performansını doğrudan etkileyebiliyor."
 key_points:
   - "Micron hisseleri 25 Haziran 2026'daki zirvesinden yüzde 40'ın üzerinde değer kaybetti."

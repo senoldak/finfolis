@@ -1,5 +1,5 @@
 ---
-title: "Amerika Birleşik Devletleri ve Avrupa Birliği arasında Airbus kredisi nedeniyle ticaret ateşkesi tehlikede"
+title: "Amerika Birleşik Devletleri ve Avrupa Birliği Arasında Airbus Kredisi Nedeniyle Ticaret Ateşkesi Tehlikede"
 description: "Amerika Birleşik Devletleri ve Avrupa Birliği, Airbus'a verilen 3,4 milyar dolarlık rekor kredi nedeniyle ticaret ateşkesini bozma riskiyle karşı karşıya. Bu durum, on yılı aşkın süredir devam eden havacılık anlaşmazlığını yeniden alevlendirebilir."
 date: 2026-10-29T22:24:23.000Z
 category: "ekonomi"

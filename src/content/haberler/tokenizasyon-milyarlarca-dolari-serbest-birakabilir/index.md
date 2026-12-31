@@ -1,5 +1,5 @@
 ---
-title: "Tokenizasyon milyarlarca doları serbest bırakabilir"
+title: "Tokenizasyon Milyarlarca Doları Serbest Bırakabilir"
 description: "Nasdaq CEO'suna göre varlıkların tokenleştirilmesi, küresel finans sisteminde milyarlarca doları serbest bırakabilir. Bu dönüşüm, kesintisiz işlem yapılmasına olanak tanıyabilir."
 date: 2026-10-09T06:30:01.000Z
 category: "piyasalar"

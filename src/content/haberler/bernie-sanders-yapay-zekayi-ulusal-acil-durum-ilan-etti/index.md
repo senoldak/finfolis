@@ -1,5 +1,5 @@
 ---
-title: "Bernie Sanders yapay zekâyı ulusal acil durum ilan etti"
+title: "Bernie Sanders Yapay Zekâyı Ulusal Acil Durum İlan Etti"
 description: "Bağımsız Senatör Bernie Sanders, yapay zekâyı ulusal acil durum ilan etti ancak bu yetkiye sahip değil. Bu hamle, Demokratların gelecek yılki planlarının bir önizlemesi niteliğinde."
 date: 2026-12-02T21:12:13.000Z
 category: "ekonomi"

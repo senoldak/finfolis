@@ -1,5 +1,5 @@
 ---
-title: "Wall Street 2027 yılında halka arz piyasasında sınırlı hareketlilik bekliyor"
+title: "Wall Street 2027 Yılında Halka Arz Piyasasında Sınırlı Hareketlilik Bekliyor"
 description: "Wall Street uzmanları, 2027 yılında halka arz piyasasında işlem hacminin bir miktar artacağını ancak büyük bir sıçrama beklenmediğini belirtiyor. Piyasa temsilcileri, yeni dönem için temkinli beklentiler taşıyor."
 date: 2026-12-08T10:19:21.000Z
 category: "ekonomi"

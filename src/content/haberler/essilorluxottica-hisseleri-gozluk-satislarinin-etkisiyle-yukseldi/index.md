@@ -1,5 +1,5 @@
 ---
-title: "EssilorLuxottica hisseleri gözlük satışlarının etkisiyle yükseldi"
+title: "EssilorLuxottica Hisseleri Gözlük Satışlarının Etkisiyle Yükseldi"
 description: "EssilorLuxottica hisseleri, üçüncü çeyrek gelir beklentilerinin aşılmasıyla birlikte yüzde 14'ten fazla değer kazandı. Şirketin üçüncü çeyrek geliri 7,49 milyar euro olarak açıklandı."
 date: 2026-10-21T12:00:24.000Z
 category: "ekonomi"

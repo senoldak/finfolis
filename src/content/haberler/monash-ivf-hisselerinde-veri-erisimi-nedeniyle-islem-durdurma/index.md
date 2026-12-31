@@ -1,5 +1,5 @@
 ---
-title: "Monash IVF hisselerinde veri erişimi nedeniyle işlem durdurma"
+title: "Monash IVF Hisselerinde Veri Erişimi Nedeniyle İşlem Durdurma"
 description: "Avustralya merkezli üreme sağlığı şirketi Monash IVF, sistemlerinde tespit edilen yetkisiz veri erişimi gerekçesiyle borsadaki işlemlerini askıya aldı. Şirket, olayın kapsamına dair henüz detaylı bir açıklama yapmadı."
 date: 2026-12-03T02:25:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "7 Aralık 2026"
   olay: "Normal hisse işlemlerinin yeniden başlaması veya yeni bir açıklama yapılması"
-tablo: {"baslik":"Monash IVF temel verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Pazar payı","yüzde 19"],["Klinik sayısı","23"],["2025/26 tedavi sayısı","20.010"]]}
+tablo: {"baslik":"Monash IVF Temel Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Pazar payı","yüzde 19"],["Klinik sayısı","23"],["2025/26 tedavi sayısı","20.010"]]}
 why_matters: "Veri erişimi olayı, şirketin operasyonel süreçlerine yönelik belirsizlikleri artırarak yatırımcıların dikkatini çekiyor."
 key_points:
   - "Şirket, 3 Aralık 2026 tarihinde önemli olarak tanımladığı bir yetkisiz veri erişimi tespit etti."

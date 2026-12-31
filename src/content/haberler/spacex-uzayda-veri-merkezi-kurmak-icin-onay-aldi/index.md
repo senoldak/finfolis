@@ -1,5 +1,5 @@
 ---
-title: "SpaceX uzayda veri merkezi kurmak için onay aldı"
+title: "SpaceX Uzayda Veri Merkezi Kurmak İçin Onay Aldı"
 description: "Federal İletişim Kurulu, SpaceX'in uzaya 1 milyon uydu yerleştirme talebine onay verdi. Bu gelişmeyle uzayda yörünge veri merkezleri kurulacak."
 date: 2026-11-25T21:05:17.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Arjantin 51 milyar dolarlık sıvılaştırılmış doğal gaz projesini başlattı"
+title: "Arjantin 51 Milyar Dolarlık Sıvılaştırılmış Doğal Gaz Projesini Başlattı"
 description: "Arjantin'in Vaca Muerta sahasından çıkarılacak gazı dünya pazarlarına taşıyacak dev proje, 2030 yılında ilk ihracatını gerçekleştirmeyi hedefliyor. Yatırımın yıllık 10 milyar dolar gelir sağlaması öngörülüyor."
 date: 2026-12-28T20:00:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "20.000 kişi"
   - etiket: "Başlangıç Kapasitesi"
     deger: "12 milyon ton"
-tablo: {"baslik":"Argentina LNG projesi temel verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Toplam Yatırım","51 milyar dolar"],["Yıllık Gelir Hedefi","10 milyar dolar"],["İnşaat İstihdamı","20.000 kişi"],["Başlangıç Kapasitesi","12 milyon ton"]]}
+tablo: {"baslik":"Argentina LNG Projesi Temel Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Toplam Yatırım","51 milyar dolar"],["Yıllık Gelir Hedefi","10 milyar dolar"],["İnşaat İstihdamı","20.000 kişi"],["Başlangıç Kapasitesi","12 milyon ton"]]}
 why_matters: "Küresel enerji piyasalarında tedarik çeşitliliği arayışının arttığı bir dönemde, Arjantin'in bu dev yatırımı yeni bir ihracat merkezi oluşturma potansiyeli taşıyor."
 cover: kapak.png
 coverAlt: "Küresel · Arjantin 51 milyar dolarlık sıvılaştırılmış doğal gaz projesini başlattı"

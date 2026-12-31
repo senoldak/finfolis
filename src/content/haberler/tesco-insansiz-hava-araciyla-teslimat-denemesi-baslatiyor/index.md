@@ -1,5 +1,5 @@
 ---
-title: "Tesco, insansız hava aracıyla teslimat denemesi başlatıyor"
+title: "Tesco, İnsansız Hava Aracıyla Teslimat Denemesi Başlatıyor"
 description: "İngiltere'nin en büyük gıda perakendecisi Tesco, market alışverişlerini insansız hava araçlarıyla müşterilerin evlerine ulaştırmak için bir deneme süreci başlatıyor. 16 Aralık 2026 tarihinde duyurulan plan, kuzeybatı İngiltere'deki Chorley mağazasında uygulanacak."
 date: 2026-12-16T09:27:30.000Z
 category: "ekonomi"

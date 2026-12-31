@@ -1,5 +1,5 @@
 ---
-title: "Elektrik toptan satış fiyatları düşerken hanehalkı faturaları artıyor"
+title: "Elektrik Toptan Satış Fiyatları Düşerken Hanehalkı Faturaları Artıyor"
 description: "New York'ta toptan elektrik fiyatlarının bu kış yüzde 38 gerilemesi beklenirken, hanehalkı faturalarının yüzde 7,2 artacağı öngörülüyor. Enerji Bilgi İdaresi verileri, toptan maliyetlerdeki düşüşün perakende fiyatlara yansımadığını gösteriyor."
 date: 2026-12-11T16:30:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "11,7 milyar dolar"
   - etiket: "2027 Konut Elektrik Fiyatı"
     deger: "18,7 sent"
-tablo: {"baslik":"Yıllara göre konut elektrik fiyatları (sent/kWh)","sutunlar":["Yıl","Fiyat"],"satirlar":[["2025","17,2"],["2026","18,2"],["2027","18,7"]]}
+tablo: {"baslik":"Yıllara Göre Konut Elektrik Fiyatları (Sent/kWh)","sutunlar":["Yıl","Fiyat"],"satirlar":[["2025","17,2"],["2026","18,2"],["2027","18,7"]]}
 why_matters: "Toptan enerji maliyetlerindeki düşüşün, altyapı ve teslimat maliyetleri nedeniyle tüketicinin faturasına yansımadığını ve konut elektrik fiyatlarının enflasyonun üzerinde artmaya devam ettiğini göstermesi açısından önemlidir."
 key_points:
   - "New York'ta toptan elektrik fiyatları bu kış yüzde 38 düşecek."

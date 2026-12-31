@@ -1,5 +1,5 @@
 ---
-title: "Arm ikinci çeyrek gelir beklentilerini yapay zeka ve veri merkezi talebiyle aştı"
+title: "Arm İkinci Çeyrek Gelir Beklentilerini Yapay Zeka ve Veri Merkezi Talebiyle Aştı"
 description: "Arm Holdings, ikinci çeyrekte Wall Street beklentilerini aşan gelir açıkladı. Şirketin geliri 1,44 milyar dolara ulaştı."
 date: 2026-11-04T21:07:21.000Z
 category: "ekonomi"

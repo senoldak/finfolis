@@ -1,5 +1,5 @@
 ---
-title: "Kenya ticari petrol üretimine başladı"
+title: "Kenya Ticari Petrol Üretimine Başladı"
 description: "Ülkede petrolün bulunmasından yaklaşık 15 yıl sonra ticari üretim 4 Aralık 2026'da başlatıldı. Projenin günde 20.000 varil hedefe ulaşması amaçlanıyor."
 date: 2026-12-04T11:00:27.000Z
 category: "piyasalar"

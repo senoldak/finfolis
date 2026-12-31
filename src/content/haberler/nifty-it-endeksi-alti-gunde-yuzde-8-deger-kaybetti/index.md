@@ -1,5 +1,5 @@
 ---
-title: "Nifty IT endeksi altı günde yüzde 8 değer kaybetti"
+title: "Nifty IT Endeksi Altı Günde Yüzde 8 Değer Kaybetti"
 description: "Hindistan bilgi teknolojileri sektörü hisseleri, Jefferies'in not indirimi ve çeşitli baskılarla altı seanstır geriliyor."
 date: 2026-12-17T04:12:01.000Z
 category: "piyasalar"

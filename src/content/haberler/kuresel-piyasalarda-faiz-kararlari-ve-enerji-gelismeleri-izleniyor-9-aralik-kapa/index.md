@@ -1,5 +1,5 @@
 ---
-title: "Küresel piyasalarda faiz kararları ve enerji gelişmeleri izleniyor · 9 Aralık, kapanış"
+title: "Küresel Piyasalarda Faiz Kararları ve Enerji Gelişmeleri İzleniyor · 9 Aralık, Kapanış"
 description: "Amerika Birleşik Devletleri Merkez Bankasının faiz adımları ve küresel piyasalardaki gelişmeler yatırımcıların odağında yer alıyor. Çin'in en büyük petrol rafinerisi Sinopec, ülkenin petrol talebinde rekor bir düşüş görüldüğünü bildirdi."
 date: 2026-12-10T04:29:40.000Z
 category: "ekonomi"

@@ -11,7 +11,7 @@ dizi:
   sira: 4
   toplam: 5
 uretim: yazi-isleri
-title: "Azalan mesleğe en yakın işlerin bir kısmında da azalma bekleniyor"
+title: "Azalan Mesleğe En Yakın İşlerin Bir Kısmında da Azalma Bekleniyor"
 description: "Dünya Ekonomik Forumu'na göre azalan bir mesleğe en çok benzeyen işlerin %44'ünde de 2032'ye kadar azalma bekleniyor; büyüyen mesleklerin en yakınındaki işlerde bu pay %11."
 category: "ekonomi"
 why_matters: "Mesleği azalan bir çalışanın deneyimi en çok benzer mesleklerde işe yarıyor. O mesleklerin bir bölümünde de azalma bekleniyor; büyüyen işlerin payı, benzerliği biraz daha az olan mesleklerde daha yüksek."
@@ -27,7 +27,7 @@ Bir kasiyer ya da idari asistan iş değiştirdiğinde deneyiminin en çok işe 
 
 Yine de yol kapalı değil. Azalan mesleklerin en yakınındaki işlerin yarıdan fazlasında büyüme bekleniyor ve benzerlik biraz azaldığında bu pay yükseliyor. Geçiş yollarının ne kadar açık olduğu, bu yüzden iki ölçüye birden bağlı: hedef mesleğin ne kadar yakın olduğu ve o mesleğin kendisinin ne kadar büyüyeceği. Rapor bunlara gerçekleşmiş işe alımlardan bir gözlem ekliyor: Yedi ekonomide başka sektörden gelenlerin işe alımlardaki payı 2022'ye göre düştü.
 
-## Azalan mesleklerin en yakınında azalma payı, büyüyen mesleklerdekinin dört katı
+## Azalan Mesleklerin En Yakınında Azalma Payı, Büyüyen Mesleklerdekinin Dört Katı
 
 WEF, meslekler arasındaki yakınlığı O*NET veri tabanının benzerlik sıralamasıyla ölçüyor: Bir mesleğe en çok benzeyen ilk 5 meslek çok yakın, 10'uncu sıraya kadar gelenler yakın, daha geridekiler uzak sayılıyor. Uzak gruptakiler de ilişkili meslekler, yalnız benzerlikleri daha zayıf.
 
@@ -40,7 +40,7 @@ Fark, büyümenin hızında da görülüyor. Rapor, büyümesi beklenen hedefler
 
 Ortalamalar da aynı yöne işaret ediyor. Azalan bir mesleğin ilişkili mesleklerinde beklenen net büyüme ortalama %4, büyüyen bir mesleğinkilerde %12. Ortalamanın azalan mesleklerde de artıda kalması, çevredeki işlerin toplu hâlde küçülmediğini gösteriyor; büyüme yalnız daha zayıf.
 
-## Benzerlik biraz azalınca büyüyen işlerin payı yükseliyor
+## Benzerlik Biraz Azalınca Büyüyen İşlerin Payı Yükseliyor
 
 Azalan mesleklerde büyüyen işlerin payı en yakın halkada değil, bir sonrakinde en yüksek. Çok yakın işlerin %56'sında büyüme beklenirken yakın işlerde bu pay %71'e çıkıyor. Pay, uzak işlerde %70 ile neredeyse aynı yerde kalıyor. Bu üç oranı, raporun medyanın altında ve üstünde büyüyen hedefler için verdiği payları toplayarak hesapladık.
 
@@ -60,7 +60,7 @@ Azalması beklenen hedeflerde de aynı ayrım sürüyor. Azalan mesleklerin yak�
 
 Uzaklaşmanın bir bedeli olup olmadığını bu paylar göstermiyor. Rapordaki dağılım yalnız hedef mesleklerin büyüme beklentisini gösteriyor; benzerlik azaldıkça eldeki deneyimin ne kadarının yeni işte karşılık bulacağı ayrı bir konu.
 
-## Kasiyerin en yakınındaki meslek de aynı listede
+## Kasiyerin En Yakınındaki Meslek de Aynı Listede
 
 Rapora göre anketteki azalan mesleklerin 13'ünde, veri kümesindeki en yakın ilişkili mesleğin de azalması bekleniyor. Kasiyerler için bu meslek banka gişe görevliliği, idari asistanlar için yönetici asistanlığı; dört meslek de 2032'ye kadar en hızlı azalması beklenen 15 meslek arasında yer alıyor.
 
@@ -70,7 +70,7 @@ Web geliştiriciler ile yazılım test uzmanlarının çevresi ise farklı: Bu i
 
 Rapora göre azalan mesleklerden büyüyen mesleklere giden yolların çoğu, çalışanı kendi meslek ailesinin dışına çıkarıyor. Dolayısıyla büyüyen bir hedef bulunduğunda bile geçiş, çoğu zaman aynı alanda unvan değiştirmekten daha geniş bir değişiklik demek.
 
-## Seçeneği en az olan mesleklerde beklenen azalma daha büyük
+## Seçeneği En Az Olan Mesleklerde Beklenen Azalma Daha Büyük
 
 WEF, azalan meslekleri önlerindeki yollara göre üçe ayırıyor. Çevresinde en çok iki büyüyen meslek bulunanların yolu sınırlı, en az bir hedefi hem yakın hem hızlı büyüyen mesleklerin yolu ise açık sayılıyor. Arada, en az üç büyüyen hedefi olan ama bunların hiçbiri iki koşulu birden karşılamayan meslekler var.
 
@@ -80,7 +80,7 @@ Yolu sınırlı mesleklerde 2032'ye kadar beklenen azalma ortalama %18, öteki i
 
 İki olgunun bir arada görülmesi, birinin ötekine yol açtığını göstermiyor; rapor da iki ortalamayı yan yana veriyor, aralarında neden-sonuç ilişkisi kurmuyor.
 
-## Başka sektöre başvuruların payı değişmedi, işe alımların payı geriledi
+## Başka Sektöre Başvuruların Payı Değişmedi, İşe Alımların Payı Geriledi
 
 Buraya kadarki rakamlar beklentileri yansıtıyor; rapor, gerçekleşmiş geçişlere ilişkin bir gösterge de veriyor. LinkedIn verisiyle Brezilya, Kanada, Fransa, Hindistan, Hollanda, Birleşik Krallık ve ABD'de sektör değiştirenler izleniyor; bu ölçü meslek değil sektör değişimini sayıyor.
 
@@ -102,7 +102,7 @@ Perakende ve toptan ticareti de içeren tüketim malları grubu, %28 ile en aç�
 
 Yedi ekonomiden biri olan ABD'nin işgücü piyasasını [açık iş pozisyonları](/haber/jolts-acik-is-pozisyonlari-issiz-sayisi-ekim-2026/) ve [tarım dışı istihdam raporu](/haber/abd-tarim-disi-istihdam-issizlik-orani-kimleri-saymiyor/) yazılarında ayrıca ele aldık.
 
-## Yakın meslek, güvenceli bir durak sayılmıyor
+## Yakın Meslek, Güvenceli Bir Durak Sayılmıyor
 
 Yakınlık ölçüsünün sınırını WEF kendisi çiziyor: Rapora göre yakın bir meslek, çalışanın varacağı garantili bir yer değil; deneyim ve becerilerinin karşılık bulma olasılığının yüksek olduğu bir meslek. Kaç kişinin bu yolları gerçekten kullanacağını yukarıdaki paylar söylemiyor.
 
@@ -112,7 +112,7 @@ Rapordaki iki veri farklı şeyleri ölçüyor: Meslek yolları 2032'ye uzanan b
 
 Birlikte bakıldığında bu dönem için temkinli bir cevap çıkıyor: Azalan mesleklerden büyüyen işlere giden yollar var, ama büyüyen işlerin payı en benzer mesleklerde en düşük. Bu bölümdeki rakamlar Türkiye'yi ayrıca göstermiyor; Türkiye'deki işverenlerin beklentisinin küresel ortalamadan nerede ayrıştığı sorusu ise dizinin son bölümüne kalıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Raporun 69. sayfasından 73. sayfasına kadar olan bölümü okuduk. Yakınlık tanımı ve ortalama büyüme 69. sayfadan, azalan mesleklere ilişkin örnekler 70. sayfadan, uzaklığa göre dağılım ile geçiş yolu tanımları 71. sayfadan alındı. Yol türlerine göre beklenen azalma 72. sayfada, meslek örneklerinin kalanı ve LinkedIn verisi 73. sayfada.
 

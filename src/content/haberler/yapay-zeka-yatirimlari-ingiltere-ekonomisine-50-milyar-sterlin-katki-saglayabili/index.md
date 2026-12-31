@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ yatırımları İngiltere ekonomisine 50 milyar sterlin katkı sağlayabilir"
+title: "Yapay Zekâ Yatırımları İngiltere Ekonomisine 50 Milyar Sterlin Katkı Sağlayabilir"
 description: "EY tarafından hazırlanan ekonomik görünüm raporuna göre, yapay zekâ teknolojilerine yönelik artan yatırımlar 2030 yılına kadar İngiltere ekonomisini 50 milyar sterlin büyütebilir. Ülke ekonomisinin 2026 yılı büyüme tahmini ise yüzde 1,6 seviyesine yükseltildi."
 date: 2026-12-02T00:01:00.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "17 Aralık 2026"
   olay: "İngiltere Merkez Bankası faiz kararı"
-tablo: {"baslik":"Yıllara göre büyüme tahminleri","sutunlar":["Yıl","Büyüme Tahmini (Yüzde)"],"satirlar":[["2026","1,6"],["2027","1,2"],["2028","1,4"]]}
-grafik: {"baslik":"Yıllara göre büyüme tahminleri","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"2026","metin":"1,6","deger":1.6},{"etiket":"2027","metin":"1,2","deger":1.2},{"etiket":"2028","metin":"1,4","deger":1.4}]}
+tablo: {"baslik":"Yıllara Göre Büyüme Tahminleri","sutunlar":["Yıl","Büyüme Tahmini (Yüzde)"],"satirlar":[["2026","1,6"],["2027","1,2"],["2028","1,4"]]}
+grafik: {"baslik":"Yıllara Göre Büyüme Tahminleri","simge":"sepet","birimEtiket":"yüzde","birim":0.1,"satirlar":[{"etiket":"2026","metin":"1,6","deger":1.6},{"etiket":"2027","metin":"1,2","deger":1.2},{"etiket":"2028","metin":"1,4","deger":1.4}]}
 why_matters: "Yapay zekâ yatırımlarının İngiltere ekonomisinin büyüme hızını iki katına çıkarma potansiyeli, teknoloji odaklı yatırımların uzun vadeli ekonomik performans üzerindeki etkisini göstermesi açısından önem taşıyor."
 key_points:
   - "Yapay zekâ yatırımları 2030'a kadar ekonomiye 50 milyar sterlin katkı sağlayabilir."

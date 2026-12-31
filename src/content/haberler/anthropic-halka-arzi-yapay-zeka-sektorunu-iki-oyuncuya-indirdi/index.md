@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arzı yapay zekâ sektörünü iki oyuncuya indirdi"
+title: "Anthropic Halka Arzı Yapay Zekâ Sektörünü İki Oyuncuya İndirdi"
 description: "Anthropic, toplam 107 milyar dolar taze sermaye toplayarak halka arz gerçekleştirdi. Bu gelişmeyle birlikte yapay zekâ piyasasında rekabet şekil değiştirdi."
 date: 2026-12-04T12:00:00.000Z
 category: "ekonomi"

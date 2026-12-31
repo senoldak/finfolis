@@ -1,5 +1,5 @@
 ---
-title: "İklim zirvesi anlaşmazlık nedeniyle sona erdi"
+title: "İklim Zirvesi Anlaşmazlık Nedeniyle Sona Erdi"
 description: "Türkiye ve Avustralya'nın ortaklaşa düzenlediği COP31 iklim zirvesi, fosil yakıtlar konusunda uzlaşma sağlanamaması üzerine sona erdi. Birleşmiş Milletler Genel Sekreteri António Guterres'in derin hayal kırıklığı duyduğu belirtildi."
 date: 2026-11-23T11:00:51.000Z
 category: "piyasalar"

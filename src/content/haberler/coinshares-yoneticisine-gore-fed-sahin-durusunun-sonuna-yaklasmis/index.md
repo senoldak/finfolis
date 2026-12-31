@@ -1,5 +1,5 @@
 ---
-title: "CoinShares yöneticisine göre Fed şahin duruşunun sonuna yaklaşmış olabilir"
+title: "CoinShares Yöneticisine Göre Fed Şahin Duruşunun Sonuna Yaklaşmış Olabilir"
 description: "ABD bankaları ve kredi piyasalarındaki baskı artarken, merkez bankası faiz oranını 9 Aralık 2026 tarihinde yüzde 4 ile yüzde 4,25 aralığına yükseltti."
 date: 2026-12-15T01:14:04.000Z
 category: "kripto"

@@ -1,5 +1,5 @@
 ---
-title: "Endonezya JCI son 6 yılın en düşük seviyesinde"
+title: "Endonezya JCI Son 6 Yılın En Düşük Seviyesinde"
 description: "Endonezya JCI, 3 Kasım 2026 kapanışında 4.904,29 puan ile son 6 yılın en düşük seviyesinde."
 date: 2026-11-02T21:00:00.000Z
 category: "borsa"

@@ -1,5 +1,5 @@
 ---
-title: "Tayland'da enflasyon enerji fiyatlarıyla 45 ayın zirvesinde"
+title: "Tayland'da Enflasyon Enerji Fiyatlarıyla 45 Ayın Zirvesinde"
 description: "Tayland'da tüketici fiyat endeksi, enerji maliyetlerindeki artışın etkisiyle ekim ayında yıllık bazda yüzde 3,9 yükseldi. Bu oran, Ocak 2023'ten bu yana kaydedilen en yüksek seviye oldu."
 date: 2026-11-06T18:00:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Liverpool hisselerinin satışı için onay verildi"
+title: "Liverpool Hisselerinin Satışı İçin Onay Verildi"
 description: "Jeff Bezos'un da aralarında bulunduğu konsorsiyum, Premier Lig kulübünün yaklaşık yüzde 40 hissesini almak için onay aldı. Bu yatırım, Liverpool kulübünün değerlemesini 6 milyar doların üzerine taşıdı."
 date: 2026-12-07T13:04:42.000Z
 category: "piyasalar"

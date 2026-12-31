@@ -1,5 +1,5 @@
 ---
-title: "Poundland için kurtarma görüşmeleri yürütülüyor"
+title: "Poundland İçin Kurtarma Görüşmeleri Yürütülüyor"
 description: "Perakende zinciri Poundland, bir kurtarma anlaşması sağlamak amacıyla potansiyel alıcılarla görüşüyor. Şirket, Birleşik Krallık ve İrlanda'da yaklaşık 600 mağaza ve 12.000 çalışana sahip."
 date: 2026-10-13T15:44:45.000Z
 category: "ekonomi"

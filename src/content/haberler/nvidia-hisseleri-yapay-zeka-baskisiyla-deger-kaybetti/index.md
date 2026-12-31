@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hisseleri yapay zekâ baskısıyla değer kaybetti"
+title: "Nvidia Hisseleri Yapay Zekâ Baskısıyla Değer Kaybetti"
 description: "Yapay zekâ çip üreticilerinin hisseleri 30 Aralık 2026 tarihinde baskı altında kalmaya devam ederken Nasdaq geriledi. Nvidia hisseleri 30 Aralık 2026 tarihinde yüzde 2,46 düştü."
 date: 2026-12-31T03:24:33.000Z
 category: "piyasalar"

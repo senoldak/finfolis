@@ -1,5 +1,5 @@
 ---
-title: "Yapay zeka yatırımları şirket bilançolarında karşılık bulmaya başladı"
+title: "Yapay Zeka Yatırımları Şirket Bilançolarında Karşılık Bulmaya Başladı"
 description: "Şirketler yapay zeka yatırımlarından elde ettikleri finansal kazançları açıklamaya başladı. Stanford HAI raporuna göre kurumsal yapay zeka yatırımları 2025 yılında 581,7 milyar dolara ulaştı."
 date: 2026-11-01T06:00:01.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Nvidia, Amazon'a yapay zekâ çipleri için bir yıla kadar ödeme süresi tanıdı"
+title: "Nvidia, Amazon'a Yapay Zekâ Çipleri İçin Bir Yıla Kadar Ödeme Süresi Tanıdı"
 description: "Şirket, Amazon ile yaptığı anlaşma kapsamında gelişmiş grafik işlemcileri için 364 güne varan vade sağladı. Meta'ya ise aynı çipler için 90 günlük ödeme süresi tanındığı belirtildi."
 date: 2026-12-15T06:55:00.000Z
 category: "ekonomi"
@@ -19,8 +19,8 @@ rakamlar:
 sirada:
   tarih: "2027"
   olay: "Büyük teknoloji şirketlerinin toplam sermaye harcamalarının serbest nakit akışını aşması bekleniyor."
-tablo: {"baslik":"Teknoloji devlerine tanınan ödeme süreleri","sutunlar":["Şirket","Ödeme Süresi"],"satirlar":[["Amazon","364 gün"],["Meta","90 gün"]]}
-grafik: {"baslik":"Alacak tahsil süresi (gün)","simge":"banka","birimEtiket":"gün","birim":5,"satirlar":[{"etiket":"Ocak sonu","metin":"51","deger":51},{"etiket":"Ekim sonu","metin":"64","deger":64}]}
+tablo: {"baslik":"Teknoloji Devlerine Tanınan Ödeme Süreleri","sutunlar":["Şirket","Ödeme Süresi"],"satirlar":[["Amazon","364 gün"],["Meta","90 gün"]]}
+grafik: {"baslik":"Alacak Tahsil Süresi (Gün)","simge":"banka","birimEtiket":"gün","birim":5,"satirlar":[{"etiket":"Ocak sonu","metin":"51","deger":51},{"etiket":"Ekim sonu","metin":"64","deger":64}]}
 why_matters: "Büyük teknoloji şirketlerinin yapay zekâ yatırımları için yaptıkları harcamaların finansmanı ve bu sürecin nakit akışları üzerindeki etkisi, yatırımcılar tarafından yakından izleniyor."
 key_points:
   - "Nvidia, Amazon'a çip ödemeleri için 364 gün vade tanıdı."

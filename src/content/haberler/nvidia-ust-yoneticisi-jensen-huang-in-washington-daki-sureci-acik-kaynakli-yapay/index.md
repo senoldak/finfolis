@@ -1,5 +1,5 @@
 ---
-title: "Nvidia üst yöneticisi Jensen Huang'ın Washington'daki süreci Açık kaynaklı yapay zekâ geliştiricilerini endişelendiriyor"
+title: "Nvidia Üst Yöneticisi Jensen Huang'ın Washington'daki Süreci Açık Kaynaklı Yapay Zekâ Geliştiricilerini Endişelendiriyor"
 description: "Nvidia Üst Yöneticisi Jensen Huang'ın Washington'da katıldığı oturumlarda yaşadığı süreç, açık kaynaklı yapay zekâ topluluğunda geleceğe dair soru işaretleri yarattı. Geliştiriciler, Huang'ın bu alandaki çalışmalarının etkilenmesinden endişe ediyor."
 date: 2026-12-05T12:00:01.000Z
 category: "piyasalar"

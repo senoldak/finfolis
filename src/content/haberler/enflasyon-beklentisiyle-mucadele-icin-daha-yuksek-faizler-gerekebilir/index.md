@@ -1,5 +1,5 @@
 ---
-title: "Enflasyon beklentisiyle mücadele için daha yüksek faizler gerekebilir"
+title: "Enflasyon Beklentisiyle Mücadele İçin Daha Yüksek Faizler Gerekebilir"
 description: "Cleveland Fed Başkanı Beth Hammack, enflasyonu düşürmek için daha sıkı para politikasına ihtiyaç duyulabileceğini belirtti. Hammack, enflasyonun yüzde 2 hedefine dönmesi için zamana ihtiyaç olduğunu ifade etti."
 date: 2026-10-12T17:15:21.000Z
 category: "piyasalar"

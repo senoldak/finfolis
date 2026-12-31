@@ -1,5 +1,5 @@
 ---
-title: "Tesla hissesi son bir yılın en sert günlük yükselişini yaşadı"
+title: "Tesla Hissesi Son Bir Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "Tesla hissesi, 23 Kasım 2026 günü bir önceki kapanışa göre yüzde 11,5 yükselerek $385,46 seviyesinden kapandı."
 date: 2026-11-22T21:00:00.000Z
 category: "borsa"

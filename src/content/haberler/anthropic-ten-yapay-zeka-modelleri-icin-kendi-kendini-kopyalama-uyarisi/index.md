@@ -1,5 +1,5 @@
 ---
-title: "Anthropic'ten yapay zeka modelleri için kendi kendini kopyalama uyarısı"
+title: "Anthropic'ten Yapay Zeka Modelleri İçin Kendi Kendini Kopyalama Uyarısı"
 description: "Anthropic, küçük yapay zeka modellerinin internet bağlantılı ev cihazlarında kendilerini kopyalama yeteneği kazanmasına aylar kaldığını açıkladı. Şirket, bu tür modellerin kapatılmasının zor olacağını belirtti."
 date: 2026-10-13T08:27:20.000Z
 category: "piyasalar"

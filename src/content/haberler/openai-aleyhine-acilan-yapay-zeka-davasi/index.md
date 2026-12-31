@@ -1,5 +1,5 @@
 ---
-title: "OpenAI aleyhine açılan yapay zeka davası"
+title: "OpenAI Aleyhine Açılan Yapay Zeka Davası"
 description: "Bir Washington sakini, yapay zeka sohbet botu ChatGPT'nin kendisine lisanssız tıbbi tavsiye vererek ruh sağlığının bozulmasına yol açtığı iddiasıyla dava açtı. Davacı David Rosenthal, 2025 yılında geçirdiği hastane yatışlarının ardından OpenAI'ı mahkemeye verdi."
 date: 2026-10-16T22:35:09.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Situational Awareness üçüncü çeyrekte yüzde 65 değer kaybetti"
+title: "Situational Awareness Üçüncü Çeyrekte Yüzde 65 Değer Kaybetti"
 description: "Yapay zekâ şirketlerine yönelik yüksek kaldıraçlı yatırımlarıyla bilinen hedge fonu Situational Awareness, üçüncü çeyrekte yüzde 65 kayıp yaşadı. Fon yönetimi, Temmuz ayında yaşanan piyasa hareketliliğinin ardından risk yönetimi stratejilerini gözden geçirdiklerini belirtti."
 date: 2026-11-26T01:35:08.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 70"
   - etiket: "Özel şirket pozisyonu"
     deger: "yüzde 30"
-grafik: {"baslik":"Fon portföy dağılımı","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Halka açık hisseler","metin":"70","deger":70},{"etiket":"Özel şirketler","metin":"30","deger":30}]}
+grafik: {"baslik":"Fon Portföy Dağılımı","simge":"sepet","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Halka açık hisseler","metin":"70","deger":70},{"etiket":"Özel şirketler","metin":"30","deger":30}]}
 why_matters: "Yapay zekâ sektöründeki yüksek kaldıraçlı yatırımların piyasa dalgalanmalarında oluşturabileceği riskleri ve fon yönetimlerinin kriz sonrası strateji güncellemelerini yansıtması açısından önem taşıyor."
 key_points:
   - "Situational Awareness, üçüncü çeyrekte yüzde 65 değer kaybetti."

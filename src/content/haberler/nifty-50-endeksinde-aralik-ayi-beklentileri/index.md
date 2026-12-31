@@ -1,5 +1,5 @@
 ---
-title: "Nifty 50 endeksinde aralık ayı beklentileri"
+title: "Nifty 50 Endeksinde Aralık Ayı Beklentileri"
 description: "Kasım ayındaki yükselişin ardından Nifty 50 endeksi, haftayı düşüşle kapattı. Yatırımcılar, aralık ayı için merkez bankası kararları ve küresel piyasa verilerini izliyor."
 date: 2026-11-29T08:21:40.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "4 Aralık 2026"
   olay: "Hindistan Merkez Bankası (RBI) para politikası kararı açıklanacak."
-tablo: {"baslik":"Haftalık yatırımcı işlemleri","sutunlar":["Yatırımcı Grubu","Alım Miktarı (Crore)"],"satirlar":[["Yabancı Kurumsal (FII)","17.630"],["Yerli Kurumsal (DII)","6.333"]]}
+tablo: {"baslik":"Haftalık Yatırımcı İşlemleri","sutunlar":["Yatırımcı Grubu","Alım Miktarı (Crore)"],"satirlar":[["Yabancı Kurumsal (FII)","17.630"],["Yerli Kurumsal (DII)","6.333"]]}
 why_matters: "Nifty 50, Hindistan piyasasının genel eğilimini yansıtan bir gösterge olduğu için, bu seviyelerdeki hareketler yatırımcıların risk iştahı ve ekonomik beklentileri hakkında fikir veriyor."
 key_points:
   - "Nifty 50 endeksi 27 Kasım'da 25.607,20 seviyesinden kapandı."

@@ -1,5 +1,5 @@
 ---
-title: "Fransa'daki protestolar ve borç piyasası baskısı"
+title: "Fransa'daki Protestolar ve Borç Piyasası Baskısı"
 description: "Fransa'da devam eden protestolar ve siyasi gerilimler ülkenin finansal piyasalarını etkilerken, Cumhurbaşkanı Emmanuel Macron dış liderlerin açıklamalarını eleştirdi. Fransa'nın 10 yıllık devlet tahvili getirisinin artışıyla borçlanma maliyeti yükseldi."
 date: 2026-10-22T12:52:48.000Z
 category: "piyasalar"

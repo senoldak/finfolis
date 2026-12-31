@@ -1,5 +1,5 @@
 ---
-title: "ABD tahvil faizleri üretici enflasyonu verisi öncesinde yatay seyrediyor"
+title: "ABD Tahvil Faizleri Üretici Enflasyonu Verisi Öncesinde Yatay Seyrediyor"
 description: "ABD 10 yıllık tahvil faizi yüzde 4,8631 seviyesinde dengelenirken, piyasalar Kasım ayı üretici fiyat endeksi verisini bekliyor. 2026 yılının son tam işlem haftasında yatırımcılar ekonomik görünümü anlamlandırmaya çalışıyor."
 date: 2026-12-15T07:26:04.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "16 Aralık 2026"
   olay: "Kasım ayı perakende satış raporu ve 11 Aralık ile biten haftaya ait mortgage faiz verileri açıklanacak."
-tablo: {"baslik":"ABD tahvil faizleri","sutunlar":["Vade","Faiz Oranı"],"satirlar":[["2 Yıllık","yüzde 4,7253"],["10 Yıllık","yüzde 4,8631"],["30 Yıllık","yüzde 5,2487"]]}
+tablo: {"baslik":"ABD Tahvil Faizleri","sutunlar":["Vade","Faiz Oranı"],"satirlar":[["2 Yıllık","yüzde 4,7253"],["10 Yıllık","yüzde 4,8631"],["30 Yıllık","yüzde 5,2487"]]}
 why_matters: "Tahvil faizleri, hem borçlanma maliyetlerini belirlemesi hem de Fed'in faiz politikalarına dair piyasa beklentilerini yansıtması nedeniyle ekonomik görünümün izlenmesinde kritik bir göstergedir."
 key_points:
   - "10 yıllık tahvil faizi yüzde 4,8631 seviyesinde sabit kaldı."

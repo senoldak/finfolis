@@ -1,5 +1,5 @@
 ---
-title: "Hindistan'ın Batı Asya'dan petrol ithalatı eylül ayında savaş öncesi seviyelere döndü"
+title: "Hindistan'ın Batı Asya'dan Petrol İthalatı Eylül Ayında Savaş Öncesi Seviyelere Döndü"
 description: "Hindistan'ın eylül ayında Batı Asya'dan ham petrol ithalatı savaş öncesi seviyelere dönerken, Rus petrolü alımları azaldı. Ülkenin toplam ithalatı eylül ayında aylık bazda yüzde 20 artarak günde yaklaşık 5,33 milyon varile ulaştı."
 date: 2026-10-22T06:32:40.000Z
 category: "piyasalar"

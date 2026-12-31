@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı yapay zekâ çip hisseleri toparlandı"
+title: "Amerikalı Yapay Zekâ Çip Hisseleri Toparlandı"
 description: "Yapay zekâ çip üreticilerinin hisseleri salı günkü düşüşün ardından yükselişe geçerken piyasalarda yıl sonu rallisi beklentileri güçlendi. Üçüncü çeyrekte ABD ekonomisi yıllık yüzde 4,3 büyüme kaydetti."
 date: 2026-12-24T02:20:32.000Z
 category: "piyasalar"

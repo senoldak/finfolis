@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin borsa yatırım fonlarında yılbaşından bu yana 7 milyar dolar çıkış oldu"
+title: "Bitcoin Borsa Yatırım Fonlarında Yılbaşından Bu Yana 7 Milyar Dolar Çıkış Oldu"
 description: "Kripto para piyasasındaki sert düşüş, yatırımcıların borsa yatırım fonlarından (ETF) çıkış yapmasına neden oldu. 10 Aralık 2026 itibarıyla fonlardan yılbaşından bu yana yaklaşık 7 milyar dolar çekildi."
 date: 2026-12-10T14:47:26.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "Şubat 2027"
   olay: "Kurumsal yatırımcıların portföy değişimlerini gösteren 13F bildirimlerinin açıklanması."
-tablo: {"baslik":"Kripto para fonlarında sermaye akışı","sutunlar":["Fon Türü","Yılbaşından bu yana akış"],"satirlar":[["Bitcoin ETF","-7 milyar dolar"],["Ethereum ETF","-1,7 milyar dolar"],["Altcoin ETF","+100-200 milyon dolar"]]}
+tablo: {"baslik":"Kripto Para Fonlarında Sermaye Akışı","sutunlar":["Fon Türü","Yılbaşından bu yana akış"],"satirlar":[["Bitcoin ETF","-7 milyar dolar"],["Ethereum ETF","-1,7 milyar dolar"],["Altcoin ETF","+100-200 milyon dolar"]]}
 why_matters: "Bitcoin ETF'lerindeki hareketlilik, kurumsal yatırımcıların piyasa duyarlılığını ve kripto varlıkların geleneksel finans sistemindeki yerini anlamak açısından kritik bir gösterge sunuyor."
 key_points:
   - "Yılbaşından bu yana kripto ETF'lerinden yaklaşık 7 milyar dolar çıkış gerçekleşti."

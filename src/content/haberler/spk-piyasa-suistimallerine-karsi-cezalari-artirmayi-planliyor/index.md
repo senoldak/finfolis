@@ -1,5 +1,5 @@
 ---
-title: "SPK piyasa suistimallerine karşı cezaları artırmayı planlıyor"
+title: "SPK Piyasa Suistimallerine Karşı Cezaları Artırmayı Planlıyor"
 description: "Sermaye Piyasası Kurulu (SPK), piyasa suistimallerini önlemek amacıyla daha ağır yaptırımlar ve yapay zekâ destekli denetim sistemleri üzerinde çalışıyor. 7 Aralık 2026 tarihinde duyurulan planlar, yatırımcıların korunması ve piyasa ihtiyaçları doğrultusunda şekillendiriliyor."
 date: 2026-12-07T08:24:13.000Z
 category: "ekonomi"
@@ -7,7 +7,7 @@ tur: "haber"
 uretim: "bot"
 kaynaklar: []
 kaynakIzi: "v1.EuLkAxzrsppqIHzc.0pI0YvGkZA0ZLnK2ghvpVm6Bd6IBTTLk5GpMawWCHFGdIcpGirvJf1j64ASa+hC2MvF05rR4Lcu45PPIkaqe9oXIDSAQpEmfmkaTHG5DGzlOsDx3vgNHDV3XXAISW0rniYB8Kp2N9kM05qO5E7BeXjH7i5o9OBNzP0dR5YCLl3RYtgTUb/ZIBCF8Y23Q7FmyP602vA=="
-tablo: {"baslik":"Bazı düzenlemelerde yapılan değişiklikler","sutunlar":["Düzenleme","Eski Sınır","Yeni Sınır"],"satirlar":[["Pay sahipliği bildirim sınırı","Yüzde 5","Yüzde 3"],["Nitelikli yatırımcı varlık sınırı","10 milyon TL","50 milyon TL"]]}
+tablo: {"baslik":"Bazı Düzenlemelerde Yapılan Değişiklikler","sutunlar":["Düzenleme","Eski Sınır","Yeni Sınır"],"satirlar":[["Pay sahipliği bildirim sınırı","Yüzde 5","Yüzde 3"],["Nitelikli yatırımcı varlık sınırı","10 milyon TL","50 milyon TL"]]}
 why_matters: "Sermaye piyasalarındaki bu düzenlemeler, yatırımcıların korunması, piyasa şeffaflığının artırılması ve uluslararası standartlara uyum sağlanması açısından önem taşıyor. Kurul, bu adımları piyasa ihtiyaçları ve uluslararası endeks sağlayıcılarının değerlendirmeleri doğrultusunda attığını belirtiyor."
 cover: kapak.png
 coverAlt: "Küresel · SPK piyasa suistimallerine karşı cezaları artırmayı planlıyor"

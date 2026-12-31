@@ -1,5 +1,5 @@
 ---
-title: "Asya odaklı bankalar üçüncü çeyrek finansal sonuçları öncesinde tahvil piyasası riskleriyle karşı karşıya"
+title: "Asya Odaklı Bankalar Üçüncü Çeyrek Finansal Sonuçları Öncesinde Tahvil Piyasası Riskleriyle Karşı Karşıya"
 description: "Asya odaklı bankalar, yükselen tahvil getirileri, enflasyon ve döviz kuru dalgalanmalarının kârlılık ve sermaye güçleri üzerinde oluşturduğu baskıyla üçüncü çeyrek sonuçlarına hazırlanıyor. Küresel tahvil piyasasındaki satış dalgası ve artan faizler, bölgedeki finans kuruluşlarının varlık değerlerini ve bilanço dengelerini zorluyor."
 date: 2026-10-26T10:48:58.000Z
 category: "piyasalar"

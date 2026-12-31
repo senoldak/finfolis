@@ -1,5 +1,5 @@
 ---
-title: "Avrupa enerji piyasalarında fiyatlar hava durumu nedeniyle yükseldi"
+title: "Avrupa Enerji Piyasalarında Fiyatlar Hava Durumu Nedeniyle Yükseldi"
 description: "Fransa'da güneş enerjisi üretiminin tahminlerin 11 gigavat altında kalması ve Almanya'daki rüzgâr kesintileri, elektrik fiyatlarında sert artışlara yol açtı."
 date: 2026-12-13T08:46:04.000Z
 category: "piyasalar"

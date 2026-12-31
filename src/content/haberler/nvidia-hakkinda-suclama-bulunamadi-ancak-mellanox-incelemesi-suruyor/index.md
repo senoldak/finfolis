@@ -1,5 +1,5 @@
 ---
-title: "Nvidia hakkında suçlama bulunamadı ancak Mellanox incelemesi sürüyor"
+title: "Nvidia Hakkında Suçlama Bulunamadı Ancak Mellanox İncelemesi Sürüyor"
 description: "ABD Başsavcısı Todd Blanche, Nvidia'nın herhangi bir suç işlemediğine dair kanıt bulunmadığını açıkladı. Şirketin 2020 yılında tamamladığı Mellanox satın almasıyla ilgili kongre incelemeleri ise devam ediyor."
 date: 2026-12-08T13:16:35.000Z
 category: "borsa"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "13,3 milyar dolar"
   - etiket: "Açıklama tarihi"
     deger: "6 Aralık 2026"
-grafik: {"baslik":"Nvidia ile ilişkili işlem ve satın alma tutarları","simge":"lira","birimEtiket":"milyar dolar","birim":1,"satirlar":[{"etiket":"Mellanox satın alımı","metin":"7","deger":7},{"etiket":"Megaspeed işlemleri","metin":"13,3","deger":13.3}]}
+grafik: {"baslik":"Nvidia ile İlişkili İşlem ve Satın Alma Tutarları","simge":"lira","birimEtiket":"milyar dolar","birim":1,"satirlar":[{"etiket":"Mellanox satın alımı","metin":"7","deger":7},{"etiket":"Megaspeed işlemleri","metin":"13,3","deger":13.3}]}
 why_matters: "Nvidia'nın yapay zekâ altyapısındaki rolü ve ihracat kısıtlamalarıyla ilgili yasal süreçler, teknoloji sektöründeki düzenlemelerin takibi açısından önem taşıyor."
 key_points:
   - "Başsavcı Blanche, Nvidia'nın suç işlemediğini belirtti."

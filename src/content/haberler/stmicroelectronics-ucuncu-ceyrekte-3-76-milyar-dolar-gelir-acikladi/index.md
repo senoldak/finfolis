@@ -1,5 +1,5 @@
 ---
-title: "Stmicroelectronics üçüncü çeyrekte 3,76 milyar dolar gelir açıkladı"
+title: "Stmicroelectronics Üçüncü Çeyrekte 3,76 Milyar Dolar Gelir Açıkladı"
 description: "Avrupalı çip üreticisi yapay zeka ve uydu talebiyle üçüncü çeyrekte 3,76 milyar dolar net gelir elde etti. Şirket bu sonuçla yıl sonu beklentisini yukarı yönlü revize etti."
 date: 2026-10-30T03:07:28.000Z
 category: "borsa"

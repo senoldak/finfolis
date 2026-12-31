@@ -1,5 +1,5 @@
 ---
-title: "Endonezya 200 milyar dolarlık nadir toprak elementi keşfi açıkladı"
+title: "Endonezya 200 Milyar Dolarlık Nadir Toprak Elementi Keşfi Açıkladı"
 description: "Endonezya Devlet Başkanı Prabowo Subianto, ülkede 200 milyar dolar değerinde yeni nadir toprak elementi yatakları bulunduğunu duyurdu. 3 Aralık 2026 tarihinde yapılan açıklamada, keşfin detaylarına ilişkin bilgi verilmedi."
 date: 2026-12-03T16:09:49.000Z
 category: "piyasalar"
@@ -12,7 +12,7 @@ rakamlar:
     deger: "200 milyar dolar"
   - etiket: "ABD 2025 ithalatı"
     deger: "165 milyon dolar"
-tablo: {"baslik":"Nadir toprak elementleri verileri","sutunlar":["Kategori","Değer"],"satirlar":[["Endonezya Keşif İddiası","200 milyar dolar"],["ABD 2025 İthalatı","165 milyon dolar"]]}
+tablo: {"baslik":"Nadir Toprak Elementleri Verileri","sutunlar":["Kategori","Değer"],"satirlar":[["Endonezya Keşif İddiası","200 milyar dolar"],["ABD 2025 İthalatı","165 milyon dolar"]]}
 why_matters: "Nadir toprak elementleri, elektrikli araçlardan savunma teknolojilerine kadar birçok kritik sektör için vazgeçilmezdir; bu nedenle yeni yatakların keşfi, küresel tedarik zincirindeki bağımlılık dengelerini etkileyebilir."
 key_points:
   - "Endonezya, 200 milyar dolar değerinde yeni nadir toprak elementi yatakları keşfettiğini duyurdu."

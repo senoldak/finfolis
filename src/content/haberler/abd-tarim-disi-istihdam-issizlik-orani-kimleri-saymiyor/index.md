@@ -6,7 +6,7 @@ cover: ./cover.png
 coverAlt: "ABD tarım dışı istihdam raporu: işsizlik oranı kimleri saymıyor"
 coverSitede: false
 uretim: yazi-isleri
-title: "ABD tarım dışı istihdam raporu: işsizlik oranı kimleri saymıyor"
+title: "ABD Tarım Dışı İstihdam Raporu: İşsizlik Oranı Kimleri Saymıyor"
 description: "Kasım 2026'da ABD'de manşet işsizlik oranı %4,0 iken ekonomik nedenle yarı zamanlı çalışanları ve işgücüne marjinal bağlı olanları da sayan en geniş ölçü %7,5'ti. Aynı raporda tarım dışı istihdamın Eylül ve Ekim 2026 rakamları toplam 78.000 kişi aşağı düzeltildi."
 category: ekonomi
 why_matters: "ABD istihdam raporunda öne çıkan işsizlik oranı, tam zamanlı iş isteyip yarı zamanlı çalışanları ve işgücü dışında kalıp iş isteyenleri işsiz saymaz. Aynı rapordaki en geniş ölçü, ekonomik nedenlerle yarı zamanlı çalışanları ve iş isteyen, işe başlayabilecek durumda olan, son on iki ayda bir ara iş aramış ama son dört haftada aramamış kişileri de sayar."
@@ -19,13 +19,13 @@ key_points:
 
 ABD'de açıklanan işsizlik oranı, iş isteyip aramayı bırakanları ve tam zamanlı iş isteyip yarı zamanlı çalışmak zorunda kalanları kapsamıyor. ABD Çalışma İstatistikleri Bürosu (BLS), Kasım 2026 işsizlik oranını %4,0 olarak açıkladı. Bu oranın dayandığı tanım, işi olmayan, işe başlayabilecek durumda olan ve son dört haftada iş arayan kişiyi işsiz sayar. Raporun ek tablosundaki en geniş ölçü dışarıda kalan bu iki grubu da ekler; bu ölçü Kasım 2026'da %7,5'ti ve iki oran arasındaki makas 3,5 puandı.
 
-## Manşet oran son dört haftada iş arayanları sayar
+## Manşet Oran Son Dört Haftada İş Arayanları Sayar
 
 BLS'nin teknik notuna göre bir kişi üç koşulun hepsini taşıyorsa işsiz sayılır: anketin referans haftasında hiç işi yoktur, o sırada işe başlayabilecek durumdadır ve o haftayla biten dört haftalık dönemde iş bulmak için somut bir çaba göstermiştir. İşsizlik oranı da bu tanıma uyan işsizlerin işgücüne oranıdır. Teknik not, verinin işsizlik sigortasından yararlanma hakkına ya da ödeneği almaya hiçbir biçimde bağlı olmadığını ayrıca belirtir; ödenek almayan biri de koşulları taşıyorsa işsiz sayılır.
 
 Bu tanımla Kasım 2026'da ABD'de 6,9 milyon işsiz vardı. Bir yıl önce 7,8 milyon olan işsiz sayısı, bir yılda 0,9 milyon kişi azaldı; bu sayının açık iş pozisyonlarıyla karşılaştırması [bu veriyi anlatan yazıda](/haber/jolts-acik-is-pozisyonlari-issiz-sayisi-ekim-2026/) yer alıyor. İşsizlerin %28,0'ı, yani 1,9 milyon kişi, yirmi yedi hafta ya da daha uzun süredir iş arıyordu. Aynı ayda işgücüne katılım oranı %61,8, istihdamın nüfusa oranı %59,3 ölçüldü.
 
-## Altı ölçü %1,8 ile %7,5 arasında değişiyor
+## Altı Ölçü %1,8 ile %7,5 Arasında Değişiyor
 
 Raporun eklerinde işgücünün eksik kullanımı altı ayrı ölçüyle verilir. Manşet oran bu sıranın üçüncüsüdür: ondan önceki ikisi daha dar, sonraki üçü daha geniştir. Tablodaki tanımlara göre ölçüler şöyle ayrılıyor:
 
@@ -42,7 +42,7 @@ Raporun eklerinde işgücünün eksik kullanımı altı ayrı ölçüyle verilir
 
 İlk iki ölçü manşet orandan dardır: biri yalnız uzun süreli işsizliği, öteki yalnız işini kaybedenleri sayar ve Kasım 2026'da ikisi de %1,8'de. Manşet orandan sonraki her ölçü ise bir öncekinin dışında kalan bir grubu ekler.
 
-## En geniş ölçüye giden üç basamağın en büyüğü yarı zamanlı çalışanlar
+## En Geniş Ölçüye Giden Üç Basamağın En Büyüğü Yarı Zamanlı Çalışanlar
 
 Tablo notundaki tanımlarla manşet orandan en geniş ölçüye üç basamakta varılır. İlk basamakta iş bulma umudunu yitirdiği için aramayı bırakanlar eklenir. BLS'ye göre bu kişiler işgücüne marjinal bağlı grubun bir alt kümesidir, yani şu anda iş aramamalarını iş piyasasıyla ilgili bir nedene bağlayanlardır. Kasım 2026'da sayıları 328.000'di; bu basamak oranı %4,0'dan %4,2'ye, yani 0,2 puan yükseltiyor.
 
@@ -57,7 +57,7 @@ Basamaklardaki puanlar oran farkıdır; kişi sayısıyla aynı şey değil. Tan
 
 Manşet oranın dışında kalan bir grup daha var: Kasım 2026'da işgücünde olmayan ama iş isteyen 5,5 milyon kişi. Raporun anlatımıyla bu kişiler, ankete kadar geçen dört haftada aktif olarak iş aramadıkları ya da işe başlayabilecek durumda olmadıkları için işsiz sayılmadılar. İçlerinden yalnız marjinal bağlı tanımına uyanlar geniş ölçülere girer; geri kalanı en geniş ölçünün de dışında kalır.
 
-## Makas Kasım 2025'te 4,2 puandı, Kasım 2026'da 3,5 puan
+## Makas Kasım 2025'te 4,2 Puandı, Kasım 2026'da 3,5 Puan
 
 Bir yılda iki ölçü de geriledi. Manşet oran Kasım 2025'teki %4,5'ten 0,5 puan düşerek %4,0'a, en geniş ölçü %8,7'den 1,2 puan düşerek %7,5'e indi; böylece aradaki makas Kasım 2025'te 4,2 puan, Kasım 2026'da 3,5 puan ölçüldü. Kaynak bu değişimin nedenini açıklamıyor.
 
@@ -68,7 +68,7 @@ FRED veri tabanındaki aylık serilerin kasım ayları daha uzun bir dönemi gö
 
 Seride kasım ayları dışından iki örnek de yer alıyor. Nisan 2020'de manşet oran %14,8'e, en geniş ölçü %22,9'a çıkmıştı ve aradaki fark 8,1 puandı; Ocak 1994'te ise oranlar %6,6 ve %11,7, makas 5,1 puandı. Mevsimsellikten arındırılmamış rakamlarda tablo biraz farklı: Kasım 2026'da manşet oran %3,8, en geniş ölçü %7,2 ve aradaki fark 3,4 puan.
 
-## Tarım dışı istihdamda eylül ve ekim rakamları 78.000 kişi aşağı düzeltildi
+## Tarım Dışı İstihdamda Eylül ve Ekim Rakamları 78.000 Kişi Aşağı Düzeltildi
 
 Raporun öteki manşet rakamı tarım dışı istihdamdır. BLS'ye göre hane anketi işsizlik dâhil işgücü durumunu ölçer, tarım dışı istihdam ise işyeri anketinden gelir. Kurum, Kasım 2026'daki tarım dışı istihdamı bir önceki aya göre büyük ölçüde değişmemiş olarak niteledi; önceki on iki ayda aylık ortalama artış 67.000 kişiydi.
 
@@ -79,7 +79,7 @@ Aynı raporda önceki iki ayın rakamları da değişti. Eylül 2026'daki artı�
 
 Kurumun açıklamasına göre aylık düzeltmeler, son tahminlerin yayımlanmasından sonra işletmelerden ve kamu kurumlarından gelen ek bildirimlerden ve mevsimsel etkenlerin yeniden hesaplanmasından kaynaklanır. Bu yüzden bir ayın ilk açıklanan istihdam rakamı sonraki raporlarda değişebilir.
 
-## Bu ne demek?
+## Bu Ne Demek?
 
 ABD'nin işsizlik oranı, işi olmayan ve son dört haftada iş arayan kişileri sayar. İş isteyip aramayı bırakanlar, bir süredir aramayanlar ve tam zamanlı iş isteyip yarı zamanlı çalışanlar bu oranda görünmez. En geniş ölçü, yarı zamanlı çalışmak zorunda kalanları ve aramayanlardan marjinal bağlı tanımına uyanları ekleyerek emeğin eksik kullanımını daha geniş bir çerçeveden gösterir; bu ölçüye en büyük katkı yarı zamanlı çalışanlardan gelir.
 

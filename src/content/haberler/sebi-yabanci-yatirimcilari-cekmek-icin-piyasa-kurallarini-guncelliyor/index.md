@@ -1,5 +1,5 @@
 ---
-title: "Sebi yabancı yatırımcıları çekmek için piyasa kurallarını güncelliyor"
+title: "Sebi Yabancı Yatırımcıları Çekmek İçin Piyasa Kurallarını Güncelliyor"
 description: "Hindistan piyasaları, yabancı yatırımcıların ilgisini artırmak amacıyla yeni düzenlemelere gidiyor. Ocak 2025 ile Ekim 2026 arasında 50 milyar dolarlık satış yapan yabancı yatırımcılar, son 45 günde 20 milyar dolarlık net alım gerçekleştirdi."
 date: 2026-12-16T11:55:35.000Z
 category: "piyasalar"

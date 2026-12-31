@@ -11,7 +11,7 @@ dizi:
   sira: 1
   toplam: 6
 uretim: yazi-isleri
-title: "Hanehalkı borcu GSYH'ye göre düşük, teminatsız kredi ağırlıkta"
+title: "Hanehalkı Borcu GSYH'ye Göre Düşük, Teminatsız Kredi Ağırlıkta"
 description: "TCMB'nin Kasım 2026 Finansal İstikrar Raporu'na göre hanehalkının finansal borcu Eylül 2026'da GSYH'nin %10,1'i kadardı ve bu borcun büyük bölümü kredi kartı ile ihtiyaç kredisinden oluşuyordu."
 category: "ekonomi"
 why_matters: "Borcun düzeyi kadar bileşimi de hanehalkının nasıl borçlandığını anlatıyor. Rapora göre ev ve araç alımına bağlı teminatlı borç küçük kalırken kredi kartı ve ihtiyaç kredisi toplamın büyük kısmını tutuyor."
@@ -25,7 +25,7 @@ Türkiye'de hanehalkının finansal borcu iki gruba ayrılınca birbirinden çok
 
 Rapor bu düzeyi hanehalkı için düşük bir borçluluk sayıyor. Hesapladığımız paylar ise GSYH'nin %10,1'i kadar olan bu borcun ağırlıkla ev ya da araç gibi bir varlığa bağlanmamış kredilerden oluştuğunu gösteriyor. Bu borç büyük ölçüde kart harcamasından ve ihtiyaç kredisinden geliyor; konut ve taşıt gibi bir varlığın alımına bağlı borç bu iki kalemin yanında küçük bir dilim olarak kalıyor.
 
-## Borç bir yılda GSYH'ye göre az yükseldi
+## Borç Bir Yılda GSYH'ye Göre Az Yükseldi
 
 Raporun hanehalkı finansal yükümlülükleri tablosu, Eylül 2025 ile Eylül 2026'yı yan yana koyuyor. Toplam yükümlülüklerin GSYH'ye oranı Eylül 2025'te %9,6'ydı ve Eylül 2026'da %10,1'e çıktı; hesapladığımız fark 0,5 puan.
 
@@ -43,7 +43,7 @@ TCMB bu genel tabloyu iki grup üzerinden okuyor ve grupları şöyle tanımlıy
 ![Şelale grafik: Hanehalkı borcunun büyük bölümü teminatsız kredilerden geliyor: Gruplar: Teminatlı: %1,7, Teminatsız: %8,4; Toplam: Toplam: %10,1.](./graf-2.svg)
 *Teminatlı ve teminatsız borcun GSYH'ye oranı, yüzde. Kaynak: TCMB.*
 
-## Kredi kartları borcun en büyük kalemi
+## Kredi Kartları Borcun En Büyük Kalemi
 
 Borcun neden ağırlıkla teminatsız göründüğü, kalemlere inilince netleşiyor. Eylül 2026'da bireysel kredi kartları toplam yükümlülüklerin %47'sini oluşturuyordu; kredili mevduat hesabı (KMH) dahil ihtiyaç kredisi ise %35,5'lik payla ikinci sıradaydı.
 
@@ -65,7 +65,7 @@ Rapor, teminatsız kredilerin borç içindeki payındaki artış eğiliminin dur
 ![Halter grafik: Kart payı geriledi, KMH ve TFŞ payları yükseldi: Eyl 2025: Kredi kartı: %47,7, KMH: %12,7, TFŞ: %1,5; Eyl 2026: Kredi kartı: %47,0, KMH: %13,2, TFŞ: %4,0.](./graf-4.svg)
 *Toplam hanehalkı borcu içindeki pay, yüzde. Kaynak: TCMB.*
 
-## Konut kredisi küçük bir dilimde kaldı
+## Konut Kredisi Küçük Bir Dilimde Kaldı
 
 Teminatlı tarafta tablo daha sade. Bankaların ve finansman şirketlerinin verdiği konut kredileri Eylül 2026'da toplam borcun %10,6'sını, taşıt kredileri %0,7'sini oluşturuyordu; taşıt kredisi, tablonun elimizdeki satırları arasında payı en küçük olan kalem.
 
@@ -76,7 +76,7 @@ Rakamlarda iki gözlem yan yana duruyor: teminatlı borç GSYH'ye göre düşük
 ![Ağaç harita: Kredi kartı ve ihtiyaç kredisi borcun büyük bölümünü tutuyor: Pay: Kredi kartı: %47,0, KMH hariç ihtiyaç: %22,3, KMH: %13,2, Konut kredisi: %10,6, Taşıt kredisi: %0,7, TFŞ: %4,0, VYŞ alacakları: %2,2.](./graf-5.svg)
 *Hanehalkı finansal yükümlülükleri içindeki pay, yüzde. Kaynak: TCMB.*
 
-## Tasarruf finansman şirketlerinin payı bir yılda arttı
+## Tasarruf Finansman Şirketlerinin Payı Bir Yılda Arttı
 
 Tabloda küçük ama hızla büyüyen bir kalem var: tasarruf finansman şirketlerine (TFŞ) olan hanehalkı borcu Eylül 2025–Eylül 2026 döneminde nominal olarak %292,1 arttı.
 
@@ -84,7 +84,7 @@ TFŞ'lerin toplam borç içindeki payı Eylül 2025'teki %1,5'ten Eylül 2026'da
 
 Varlık yönetim şirketlerinin (VYŞ) hanehalkından alacakları da tabloda ayrı bir satır olarak duruyor ve Eylül 2026'da toplam borcun %2,2'sini oluşturuyordu.
 
-## Neden teminatlı borç geride kaldı
+## Neden Teminatlı Borç Geride Kaldı
 
 TCMB'nin bu tabloya ilişkin iki açıklaması var. İlki hanehalkının toplam borçluluğunun düşüklüğüyle ilgili. TCMB'ye göre “Hanehalkının düşük borçluluğunda, sıkı finansal koşullar nedeniyle teminatlı kredilerdeki (konut ve taşıt) yavaşlama etkili olmuştur.” Böylece teminatlı kredilerin GSYH'ye oranının düşük kalması, raporda sıkı finansal koşullara bağlanıyor.
 
@@ -92,7 +92,7 @@ TCMB'nin bu tabloya ilişkin iki açıklaması var. İlki hanehalkının toplam 
 
 İki açıklama birbirini tamamlıyor: TCMB'ye göre bankaların verdiği teminatlı krediler yavaşlarken konut ve taşıt finansmanı arayan bireylerin bir kısmı TFŞ'lere yöneldi. Sıkı finansal koşullar derken hangi göstergelerin kastedildiğini incelediğimiz sayfalar ayrıca açmıyor; politika faizinin enflasyonla farkı ise [ayrı bir yazının](/haber/politika-faizi-ile-enflasyon-farki-eylul-2026/) konusu.
 
-## Tablonun göstermedikleri
+## Tablonun Göstermedikleri
 
 Rakamların sınırı birkaç yerde belirgin. Birincisi zaman: kalemlerin çoğu için elimizde yalnız iki gözlem var, Eylül 2025 ve Eylül 2026. Bir yıllık değişim bir eğilim kurmaya yetmiyor; payların daha uzun bir dönemde nasıl seyrettiğini bu kanıtla söyleyemiyoruz.
 
@@ -108,7 +108,7 @@ Son olarak borcun yükü: tablo borcun büyüklüğünü ve bileşimini veriyor,
 
 Dizinin sonraki bölümü, kart ve KMH'nin borçtaki bu yerini iki kalemin limitleri üzerinden ele alıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Kasım 2026 tarihli TCMB Finansal İstikrar Raporu'nun basılı sekizinci ve dokuzuncu sayfalarını okuduk. İlk sayfada hanehalkı gelişmeleri bölümünün metni ve grup tanımı, ikincisinde hanehalkı finansal yükümlülükleri tablosu ve teminatsız kredilerin payına ilişkin paragraf yer alıyor. Tablodan Eylül 2025 ve Eylül 2026 sütunlarındaki pay ve GSYH oranlarını, yıllık nominal büyüme sütunundan da toplam ve TFŞ satırlarını aldık.
 

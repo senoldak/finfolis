@@ -1,5 +1,5 @@
 ---
-title: "Rusya'nın sıvılaştırılmış doğal gaz ihracatı 2026 yılında yüzde 12,5 arttı"
+title: "Rusya'nın Sıvılaştırılmış Doğal Gaz İhracatı 2026 Yılında Yüzde 12,5 Arttı"
 description: "Avrupa Birliği'nin ithalat yasağı öncesinde Rusya'nın toplam sıvılaştırılmış doğal gaz (LNG) sevkiyatı 34,1 milyon tona ulaştı. Avrupa, yıl genelinde Rusya'nın toplam ihracatının yüzde 41'ini satın alarak alıcı olmaya devam etti."
 date: 2026-12-30T16:06:20.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Avrupa Birliği'nin Rus LNG ithalat yasağının yürürlüğe girmesi"
-tablo: {"baslik":"2026 yılında Avrupa'nın Rus LNG ithalatı (milyon ton)","sutunlar":["Ülke","Miktar"],"satirlar":[["Fransa","5,6"],["İspanya","3,5"],["Belçika","3,3"],["Hollanda","1,3"],["Portekiz","0,3"]]}
+tablo: {"baslik":"2026 Yılında Avrupa'nın Rus LNG İthalatı (Milyon Ton)","sutunlar":["Ülke","Miktar"],"satirlar":[["Fransa","5,6"],["İspanya","3,5"],["Belçika","3,3"],["Hollanda","1,3"],["Portekiz","0,3"]]}
 why_matters: "Avrupa Birliği'nin Rusya'dan LNG ithalatını yasaklaması, küresel enerji ticaretinde arz kaynaklarının yeniden şekillenmesine ve Rusya'nın ihracat rotalarını Asya'ya kaydırma çabalarına yol açıyor."
 cover: kapak.png
 coverAlt: "Küresel · Rusya'nın sıvılaştırılmış doğal gaz ihracatı 2026 yılında yüzde 12,5 arttı"

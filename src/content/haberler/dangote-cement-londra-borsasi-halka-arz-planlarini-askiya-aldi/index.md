@@ -1,5 +1,5 @@
 ---
-title: "Dangote Cement Londra borsası halka arz planlarını askıya aldı"
+title: "Dangote Cement Londra Borsası Halka Arz Planlarını Askıya Aldı"
 description: "Afrika'nın en büyük çimento üreticisi Dangote Cement, küresel piyasalardaki son düşüşleri gerekçe göstererek Londra borsasındaki halka arz planlarını durdurdu. Şirket, bu kararın operasyonel planlarını etkilemeyeceğini belirtti."
 date: 2026-11-10T16:37:59.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "10 Kasım 2026"
   olay: "Şirket, rafineri iş koluna yönelik 4,1 milyar dolarlık yatırımcı teklifini açıkladı."
-tablo: {"baslik":"Londra borsasındaki halka arz verileri","sutunlar":["Şirket","Halka arz geliri"],"satirlar":[["Airtel Money","350 milyon sterlin"]]}
+tablo: {"baslik":"Londra Borsasındaki Halka Arz Verileri","sutunlar":["Şirket","Halka arz geliri"],"satirlar":[["Airtel Money","350 milyon sterlin"]]}
 why_matters: "Londra Borsası'nın yeni halka arzları çekmekte zorlandığı bir dönemde, bu büyüklükteki bir halka arzın iptali piyasa dinamikleri açısından dikkat çekici bir gelişme olarak değerlendiriliyor."
 key_points:
   - "Dangote Cement, 19 milyar dolarlık (14,2 milyar sterlin) Londra halka arz planını askıya aldı."

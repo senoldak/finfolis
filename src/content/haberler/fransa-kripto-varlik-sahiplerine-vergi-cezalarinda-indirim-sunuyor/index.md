@@ -1,5 +1,5 @@
 ---
-title: "Fransa, kripto varlık sahiplerine vergi cezalarında indirim sunuyor"
+title: "Fransa, Kripto Varlık Sahiplerine Vergi Cezalarında İndirim Sunuyor"
 description: "Fransa, beyan edilmemiş kripto varlıklar için 1 Ocak 2027 tarihinde başlayacak bir yıllık gönüllü bildirim programı başlatıyor. Program, geçmiş vergi borçlarını ödeyen yatırımcılara ceza ve faiz indirimi imkânı tanıyor."
 date: 2026-12-23T17:00:31.000Z
 category: "kripto"

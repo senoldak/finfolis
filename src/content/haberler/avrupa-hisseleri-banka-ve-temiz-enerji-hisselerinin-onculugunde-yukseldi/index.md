@@ -1,5 +1,5 @@
 ---
-title: "Avrupa hisseleri banka ve temiz enerji hisselerinin öncülüğünde yükseldi"
+title: "Avrupa Hisseleri Banka ve Temiz Enerji Hisselerinin Öncülüğünde Yükseldi"
 description: "Avrupa hisse senetleri, Demokratların ABD Kongresinin her iki kanadını kazanmasının ardından yükseliş kaydetti. Pan-Avrupa STOXX 600 endeksi yüzde 0,5 oranında artış gösterdi."
 date: 2026-11-04T10:47:07.000Z
 category: "piyasalar"

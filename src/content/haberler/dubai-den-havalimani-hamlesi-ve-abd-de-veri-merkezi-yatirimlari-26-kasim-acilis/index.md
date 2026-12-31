@@ -1,5 +1,5 @@
 ---
-title: "Dubai'den havalimanı hamlesi ve ABD'de veri merkezi yatırımları · 26 Kasım, açılış"
+title: "Dubai'den Havalimanı Hamlesi ve ABD'de Veri Merkezi Yatırımları · 26 Kasım, Açılış"
 description: "Dubai, dünyanın en büyük havalimanı projesi için 15,38 milyar dolarlık yeni sözleşme imzalarken, ABD'de yapay zekâ tesislerinin enerji ihtiyacı doğal gaz santrali projelerini hızlandırıyor."
 date: 2026-11-26T07:38:59.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "Teksas veri merkezi moratoryumu için tahmin piyasalarının hedef tarihi."
-tablo: {"baslik":"Al Maktoum Havalimanı kapasite hedefleri","sutunlar":["Aşama","Yıl","Yolcu Kapasitesi"],"satirlar":[["İlk Aşama","2032","150 milyon"],["Tamamlandığında","Belirtilmedi","260 milyon"]]}
+tablo: {"baslik":"Al Maktoum Havalimanı Kapasite Hedefleri","sutunlar":["Aşama","Yıl","Yolcu Kapasitesi"],"satirlar":[["İlk Aşama","2032","150 milyon"],["Tamamlandığında","Belirtilmedi","260 milyon"]]}
 why_matters: "Büyük ölçekli altyapı yatırımları ve teknoloji odaklı enerji talebi, küresel ekonomideki büyüme alanlarını ve bölgesel istihdam piyasalarını şekillendirmektedir."
 key_points:
   - "Poundland'in yönetime devriyle 11.000 kişi iş kaybı riskiyle karşılaştı."

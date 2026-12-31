@@ -1,5 +1,5 @@
 ---
-title: "Wall Street piyasalarında seçim hareketliliği yaşandı"
+title: "Wall Street Piyasalarında Seçim Hareketliliği Yaşandı"
 description: "Seçim sonuçlarının ardından Wall Street borsalarında hareketli bir hafta geride kaldı. Dow Jones geçen haftayı yüzde 1 düşüşle tamamladı."
 date: 2026-11-07T16:31:00.000Z
 category: "piyasalar"

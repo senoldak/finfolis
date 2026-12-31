@@ -1,5 +1,5 @@
 ---
-title: "ABD'de yaşanan ağ kesintileri kamuoyunda endişe yaratıyor"
+title: "ABD'de Yaşanan Ağ Kesintileri Kamuoyunda Endişe Yaratıyor"
 description: "ABD genelinde art arda yaşanan teknolojik aksaklıklar, hükümet yetkilileri ve vatandaşlar arasında tedirginliğe yol açtı. Yönetim, kesintilerin siber saldırı kaynaklı olmadığını belirtse de halk acil durum hazırlıklarına yöneldi."
 date: 2026-11-21T18:50:35.000Z
 category: "ekonomi"

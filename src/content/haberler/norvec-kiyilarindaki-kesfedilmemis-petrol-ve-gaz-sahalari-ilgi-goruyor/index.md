@@ -1,5 +1,5 @@
 ---
-title: "Norveç kıyılarındaki keşfedilmemiş petrol ve gaz sahaları ilgi görüyor"
+title: "Norveç Kıyılarındaki Keşfedilmemiş Petrol ve Gaz Sahaları İlgi Görüyor"
 description: "Norveç Denizi'ndeki kalın volkanik kayaların altında önemli petrol ve gaz rezervleri olabileceği belirtiliyor. Yeni sismik ve elektromanyetik teknolojiler, bu keşfedilmemiş bölgeye olan ilgiyi yeniden canlandırıyor."
 date: 2026-10-16T19:00:00.000Z
 category: "piyasalar"

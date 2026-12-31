@@ -1,5 +1,5 @@
 ---
-title: "Fransa'da bütçe tartışmaları başlıyor"
+title: "Fransa'da Bütçe Tartışmaları Başlıyor"
 description: "Fransa Ulusal Meclisi 2027 bütçesinin gelir tarafını görüşmeye başlıyor. Ülke, 2025 yılında yüzde 5,1 bütçe açığı kaydetti."
 date: 2026-10-13T08:39:30.000Z
 category: "ekonomi"

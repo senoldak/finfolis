@@ -11,7 +11,7 @@ dizi:
   sira: 5
   toplam: 6
 uretim: yazi-isleri
-title: "BIS anketinde haneler stablecoin'i mevduattan riskli görüyor"
+title: "BIS Anketinde Haneler Stablecoin'i Mevduattan Riskli Görüyor"
 description: "BIS'in Aralık 2026 raporundaki ankete göre haneler stablecoin'i banka mevduatından riskli, öteki dijital varlıklardan az riskli buluyor. Mevduatla aradaki fark gelişmiş ekonomilerde daha geniş."
 category: kripto
 why_matters: "Stablecoin değerini sabit tutmayı amaçlıyor, ankete katılanların yarıdan fazlası ise değer kaybını olası görüyor. Yanıtlar, hanelerin bu varlığı mevduata mı yoksa öteki dijital varlıklara mı yakın gördüğünü ve devletten ne beklediğini gösteriyor."
@@ -27,7 +27,7 @@ Yükselen ekonomilerde de mevduat daha az riskli bulunuyor, fakat aradaki mesafe
 
 Anket, bu varlıkların gerçekte ne kadar riskli olduğunu ölçmüyor; 31 ekonomide hanelerin onları nasıl gördüğünü soruyor. Türkiye de bu ekonomiler arasında, ancak yayımlanan grafik verisi ülkeleri adıyla göstermiyor.
 
-## Risk algısında stablecoin tahville hisse senedinin arasında
+## Risk Algısında Stablecoin Tahville Hisse Senedinin Arasında
 
 Ankette aynı ölçekle puanlanan altı varlık türü arasında, gelişmiş ekonomilerde en düşük puanı banka mevduatı alıyor; stablecoin dışındaki dijital varlıklar ise 3,92 puanla listenin en üstünde yer alıyor. Stablecoin'in yeri üst sıralara yakın: hisse senediyle arasındaki fark yalnız 0,10 puan.
 
@@ -38,7 +38,7 @@ Gelişmiş ekonomilerdeki haneler, risk bakımından stablecoin'i banka mevduat�
 
 Öteki dijital varlıklar stablecoin'den 0,45 puan daha riskli bulunuyor, yani haneler iki türü birbirinden ayırıyor. Aynı ayrım yükselen ekonomilerde de var ve orada 0,57 puanla biraz daha geniş.
 
-## Yükselen ekonomilerde mevduatla fark daralıyor
+## Yükselen Ekonomilerde Mevduatla Fark Daralıyor
 
 Stablecoin'in ortalama risk notu yükselen ekonomilerde 3,08 puana iniyor. Sıralamadaki yeri aynı, devlet tahvilinin üstünde ve hisse senedinin altında; değişen, komşularına uzaklığı.
 
@@ -51,7 +51,7 @@ Hisse senedi tarafında tablo tersine dönüyor. Gelişmiş ekonomilerde neredey
 
 Değer kaybı sorusunun yanıtları da aynı yöne işaret ediyor. Stablecoin'in bağlı olduğu para birimine karşı değer yitirebileceğini gelişmiş ekonomilerde katılımcıların %60,9'u, yükselen ekonomilerde %50,6'sı söylüyor. Değer kaybını olası görenlerin payı gelişmiş ekonomilerde 10,3 puan daha yüksek, bu da risk puanlarındaki sıralamayla örtüşüyor. Anket verisi bu farkın nedenini göstermiyor.
 
-## Tanıyanların payı ülkeden ülkeye çok değişiyor
+## Tanıyanların Payı Ülkeden Ülkeye Çok Değişiyor
 
 Ülke gruplarının ortalaması, grup içindeki ayrışmayı gizliyor. Rapora göre gelişmiş ekonomilerde stablecoin'in ne olduğunu doğru bilenlerin payı yaklaşık %25 ile %70 arasında dağılıyor; yükselen ekonomilerin çoğunda pay %50 ya da üzerinde.
 
@@ -66,7 +66,7 @@ Yükselen ekonomilerde de iki payın en yüksek değerleri aynı ülkeden gelmiy
 
 Portföy payı, katılımcıların birikimlerinin ne kadarını stablecoin'de tuttuklarına dair kendi beyanı; ülke değerlerinin ortancası gelişmiş ekonomilerde %4,6, yükselen ekonomilerde %6,2. Yazarlar bu düzeylerin temkinle okunmasını istiyor: katılımcılar yanıtlarını beşin katlarına yuvarlama eğiliminde olduğundan küçük bir varlık %5 ya da %10 diye bildirilebiliyor. Makaleye göre sonuçlar, payların mutlak düzeyinden çok ülkeler arasındaki farklar için bilgi veriyor.
 
-## Yazarlara göre yükselen ekonomilerdeki ilgi dolar talebini yansıtabilir
+## Yazarlara Göre Yükselen Ekonomilerdeki İlgi Dolar Talebini Yansıtabilir
 
 Makalenin yazarlarına göre stablecoin'in yükselen ekonomilerde daha çok bilinip kullanılması, dolar cinsinden varlıklara yönelik talebi yansıtabilir. Onlara göre bu talep, kuru oynak ya da kurumları daha zayıf olan ekonomilerde ortaya çıkabilir. Açıklama bir olasılık olarak sunuluyor ve tek tek ülkeler için sınanmış bir sonuç gibi okunamaz.
 
@@ -81,7 +81,7 @@ Gruplar arasındaki en geniş fark da döviz yatırımında: 3,7 puan. Daha ucuz
 
 Vergi idaresinden para saklamak seçeneği ise gelişmiş ekonomilerde daha sık işaretleniyor; pay orada %9,3, yükselen ekonomilerde %7,0. Bunlar da katılımcıların başkaları hakkındaki kanısı, ölçülmüş bir davranış sayılmaz. Yüzdeler verilen yanıtların içindeki payı gösterdiği için, seçeneği işaretleyen kişilerin oranı gibi de okunamaz.
 
-## Haneler yasaktan çok düzenleme istiyor
+## Haneler Yasaktan Çok Düzenleme İstiyor
 
 Riskli bulmak, yasak istemek anlamına gelmiyor. Devletin stablecoin'i yasaklaması gerektiğini söyleyenlerin payı gelişmiş ekonomilerde %6,9, yükselen ekonomilerde %3,8. Düzenleme isteyenler ise iki grupta da yarıyı geçiyor. Teşvik edilmesini isteyenler bile yasak isteyenlerden kalabalık: gelişmiş ekonomilerde pay %21,1.
 
@@ -92,7 +92,7 @@ Düzenleme isteyenlerin payı yükselen ekonomilerde %58,4 ve gelişmiş ekonomi
 
 Üç seçenek yanıtların tamamını kapsamıyor ve rapor kalan bölümü açıklamıyor; kalanların kararsız olduğunu söylemek için elimizde bilgi yok.
 
-## Türkiye ankette var, ülke değeri açıklanmıyor
+## Türkiye Ankette Var, Ülke Değeri Açıklanmıyor
 
 Türkiye, yükselen ekonomiler grubunda yer alıyor, ancak grafik verisinde ülkeler adsız sıralandığı için Türkiye'deki hanelerin risk puanı ya da portföy payı bu kaynaktan çıkarılamıyor. Yükselen ekonomilerin ortalamasını Türkiye'nin sonucu gibi okumak da doğru olmaz.
 
@@ -106,7 +106,7 @@ Katılımcılara önce stablecoin'i bilip bilmedikleri soruldu, ardından herkes
 
 Sonuçlar tek bir dönemin beyanına dayanıyor, bu nedenle algının zamanla nasıl değiştiğini göstermiyor. Beyan ile gerçekleşen arasındaki ayrım, [enflasyon beklentisi anketlerinde](/haber/piyasa-katilimcilari-anketi-enflasyon-beklentisi/) de karşımıza çıkıyor. Dizinin son bölümü hanelerden merkez bankalarına geçiyor ve piyasayı yatıştırmak için yapılan tahvil alımlarının ne kadar sürdüğünü ele alıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 BIS'in Aralık 2026 tarihli üç aylık değerlendirmesindeki hanehalkı makalesini (s. 19, s. 26, s. 27, s. 28 ve s. 30) ve aynı anketin örneklemini veren kutuyu (s. 17), stablecoin'e ayrılan iki grafiğin yayımlanan veri dosyasıyla birlikte okuduk. Makaledeki görüşler yazarlarına ait, BIS'in görüşünü yansıtmayabilir.
 

@@ -1,5 +1,5 @@
 ---
-title: "Piyasalardan yapay zekaya küresel gelişmeler · 19 Ekim, açılış"
+title: "Piyasalardan Yapay Zekaya Küresel Gelişmeler · 19 Ekim, Açılış"
 description: "Çin borsalarındaki düşüşler ve devlet fonlarının adımları piyasaların odağında yer alıyor. Yapay zeka teknolojileri ve yeni idari atamalar da gündemi şekillendiriyor."
 date: 2026-10-19T07:00:00.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "10 Ekim 2026"
   olay: "Süper Zekâ Gücü'nün faaliyetleri ve rapor süreçleri devam ediyor."
-grafik: {"baslik":"Hisse senedi hareketleri","simge":"banka","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"CSI 300 Endeksi Düşüşü","metin":"3,4","deger":3.4},{"etiket":"Zirveden Uzaklık","metin":"17","deger":17}]}
+grafik: {"baslik":"Hisse Senedi Hareketleri","simge":"banka","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"CSI 300 Endeksi Düşüşü","metin":"3,4","deger":3.4},{"etiket":"Zirveden Uzaklık","metin":"17","deger":17}]}
 why_matters: "Küresel piyasalardaki hareketlilik, çip talebi endişeleri ve yapay zeka alanındaki yeni idari yapılanmalar ekonomik dengeleri etkiliyor."
 key_points:
   - "Çin'in CSI 300 Endeksi beş seanslık dönemde yüzde 3,4 geriledi."

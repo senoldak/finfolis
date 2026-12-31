@@ -1,5 +1,5 @@
 ---
-title: "Elon Musk Tesla ile SpaceX'in birleşmesinin iyi bir fikir olduğunu söyledi"
+title: "Elon Musk Tesla ile SpaceX'in Birleşmesinin İyi Bir Fikir Olduğunu Söyledi"
 description: "Elon Musk, SpaceX ve Tesla'nın birleşmesini iyi bir fikir olarak değerlendirdiğini belirtti. SpaceX üçüncü çeyrekte 4,4 milyar dolar net kâr açıkladı."
 date: 2026-10-21T01:54:16.000Z
 category: "piyasalar"

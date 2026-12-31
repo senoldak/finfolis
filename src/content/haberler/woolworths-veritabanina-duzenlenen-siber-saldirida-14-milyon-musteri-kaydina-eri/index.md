@@ -1,5 +1,5 @@
 ---
-title: "Woolworths veritabanına düzenlenen siber saldırıda 14 milyon müşteri kaydına erişildi"
+title: "Woolworths Veritabanına Düzenlenen Siber Saldırıda 14 Milyon Müşteri Kaydına Erişildi"
 description: "Süpermarket devi Woolworths, milyonlarca müşterinin dolandırıcılıklara karşı dikkatli olması konusunda uyardı. Siber saldırının, ülkenin en büyük veri ihlalleri arasında yer alabileceği belirtiliyor."
 date: 2026-12-04T23:23:10.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "5 Aralık 2026"
   olay: "Woolworths müşteri bilgilerinin ele geçirildiğini doğruladı"
-tablo: {"baslik":"Geçmiş veri ihlalleri","sutunlar":["Kurum","Etkilenen Kişi Sayısı"],"satirlar":[["Latitude","14,1 milyon"],["MediSecure","12,9 milyon"],["Medibank","9,7 milyon"],["Optus","9,5 milyon"]]}
+tablo: {"baslik":"Geçmiş Veri İhlalleri","sutunlar":["Kurum","Etkilenen Kişi Sayısı"],"satirlar":[["Latitude","14,1 milyon"],["MediSecure","12,9 milyon"],["Medibank","9,7 milyon"],["Optus","9,5 milyon"]]}
 why_matters: "Milyonlarca müşterinin kişisel verilerinin ele geçirilmesi, dolandırıcılık ve oltalama saldırısı riskini artırırken perakende sektöründe veri güvenliği tartışmalarını yeniden gündeme getiriyor."
 key_points:
   - "14 milyon müşteri kaydına siber saldırıyla erişildi"

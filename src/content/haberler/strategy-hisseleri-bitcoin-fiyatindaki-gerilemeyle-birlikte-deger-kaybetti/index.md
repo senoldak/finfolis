@@ -1,5 +1,5 @@
 ---
-title: "Strategy hisseleri bitcoin fiyatındaki gerilemeyle birlikte değer kaybetti"
+title: "Strategy Hisseleri Bitcoin Fiyatındaki Gerilemeyle Birlikte Değer Kaybetti"
 description: "Strategy hisseleri, bitcoin fiyatının 62.000 doların altına düşmesi ve ABD borsalarındaki genel satış dalgasıyla birlikte üst üste altıncı günde de geriledi. Perşembe günü hisseler yüzde 4,6 değer kaybederek 86,13 dolardan kapandı."
 date: 2026-11-19T21:53:36.000Z
 category: "kripto"

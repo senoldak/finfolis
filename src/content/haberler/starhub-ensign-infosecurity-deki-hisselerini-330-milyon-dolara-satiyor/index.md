@@ -1,5 +1,5 @@
 ---
-title: "StarHub, Ensign InfoSecurity'deki hisselerini 330 milyon dolara satıyor"
+title: "StarHub, Ensign InfoSecurity'deki Hisselerini 330 Milyon Dolara Satıyor"
 description: "StarHub, siber güvenlik şirketi Ensign InfoSecurity'de kalan yüzde 38,92'lik hissesini 330 milyon dolar nakit karşılığında Temasek'in bir iştirakine satma kararı aldı. Şirket, bu işlemle sekiz yıllık yatırım sürecini sonlandırıyor."
 date: 2026-12-04T03:00:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Anthropic halka arz sonrası piyasa dalgalanmasından etkilendi"
+title: "Anthropic Halka Arz Sonrası Piyasa Dalgalanmasından Etkilendi"
 description: "Yapay zekâ girişimi Anthropic, başarılı bir halka arz sürecinin ardından ilk işlem gününde yüzde 9 değer kaybetti. Piyasa uzmanları, yatırımcıların yapay zekâ şirketlerinin değerlemelerini ve iş modellerini anlamasının zaman alacağını belirtiyor."
 date: 2026-11-21T09:17:53.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "1 Ocak 2027"
   olay: "OpenAI şirketinin halka arz için hazır olabileceği öngörülen yılın başlangıcı"
-tablo: {"baslik":"Piyasa hareketleri karşılaştırması","sutunlar":["Varlık","Dönem","Değişim Oranı"],"satirlar":[["Anthropic (ANT)","20 Kasım 2026","yüzde -9"],["Nvidia","20 Kasım 2026","yüzde -14"],["VanEck Semiconductor ETF","Haftalık","yüzde -15"]]}
+tablo: {"baslik":"Piyasa Hareketleri Karşılaştırması","sutunlar":["Varlık","Dönem","Değişim Oranı"],"satirlar":[["Anthropic (ANT)","20 Kasım 2026","yüzde -9"],["Nvidia","20 Kasım 2026","yüzde -14"],["VanEck Semiconductor ETF","Haftalık","yüzde -15"]]}
 why_matters: "Anthropic'in halka arz sonrası performansı, yatırımcıların yüksek değerlemeli yapay zekâ şirketlerine karşı temkinli yaklaşımını ve piyasadaki fiyat keşfi sürecinin zorluğunu gösteriyor."
 key_points:
   - "Anthropic hisseleri ilk işlem gününde yüzde 9 değer kaybetti."

@@ -1,5 +1,5 @@
 ---
-title: "ABD bütçe açığı kasım ayında arttı"
+title: "ABD Bütçe Açığı Kasım Ayında Arttı"
 description: "ABD Hazine Bakanlığı verilerine göre, bütçe açığı kasım ayında 182,6 milyar dolar oldu. Mali yılın ilk iki ayındaki toplam açık, geçen yılın aynı dönemine göre yüzde 28 artışla 586,6 milyar dolara ulaştı."
 date: 2026-12-10T19:00:10.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 28"
   - etiket: "Kasım ayı net faiz"
     deger: "107 milyar dolar"
-tablo: {"baslik":"Faiz ödemeleri (milyar dolar)","sutunlar":["Kalem","Tutar"],"satirlar":[["Kasım ayı net faiz","107"],["2027 mali yılı net faiz","210"],["Brüt faiz ödemeleri","245,2"]]}
+tablo: {"baslik":"Faiz Ödemeleri (Milyar Dolar)","sutunlar":["Kalem","Tutar"],"satirlar":[["Kasım ayı net faiz","107"],["2027 mali yılı net faiz","210"],["Brüt faiz ödemeleri","245,2"]]}
 why_matters: "Artan bütçe açığı ve yükselen faiz ödemeleri, ABD'nin kamu maliyesi üzerindeki borçlanma yükünün seyrini yansıtıyor."
 key_points:
   - "Mali yılın ilk iki ayında toplam bütçe açığı 586,6 milyar dolar oldu."

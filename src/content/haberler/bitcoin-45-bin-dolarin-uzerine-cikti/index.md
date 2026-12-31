@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 45 bin doların üzerine çıktı"
+title: "Bitcoin 45 Bin Doların Üzerine Çıktı"
 description: "Teknoloji hisselerindeki yükselişi takip eden Bitcoin, son 24 saatte yüzde 2,1 değer kazandı. Kripto Korku ve Açgözlülük Endeksi ise 17 Aralık 2026 tarihinde 8 seviyesinde kaldı."
 date: 2026-12-17T08:17:35.000Z
 category: "kripto"

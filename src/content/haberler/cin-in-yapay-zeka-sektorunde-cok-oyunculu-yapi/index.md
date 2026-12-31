@@ -1,5 +1,5 @@
 ---
-title: "Çin'in yapay zekâ sektöründe çok oyunculu yapı"
+title: "Çin'in Yapay Zekâ Sektöründe Çok Oyunculu Yapı"
 description: "Amerika Birleşik Devletleri'nde yapay zekâ geliştirme çalışmaları az sayıda şirket etrafında yoğunlaşırken, Çin'de çok daha fazla şirket rekabetçi modeller üretiyor. Bu farklılaşma, yapay zekâ teknolojisinin ekonomik geleceğine dair yeni tartışmaları beraberinde getiriyor."
 date: 2026-11-28T22:00:00.000Z
 category: "ekonomi"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "2 Aralık 2026"
   olay: "Mehran Gul, Makao'da Brainstorm Tech International etkinliğinde konuşma yapacak"
-tablo: {"baslik":"Bazı Çinli şirketlerin yapay zeka modelleri","sutunlar":["Şirket","Model","Durum"],"satirlar":[["Meituan","LongCat 2.0","Haziran 2026'da ilk 3'e girdi"],["Xiaomi","MiMo","12 ayda yaklaşık beşte bir paya ulaştı"]]}
+tablo: {"baslik":"Bazı Çinli Şirketlerin Yapay Zeka Modelleri","sutunlar":["Şirket","Model","Durum"],"satirlar":[["Meituan","LongCat 2.0","Haziran 2026'da ilk 3'e girdi"],["Xiaomi","MiMo","12 ayda yaklaşık beşte bir paya ulaştı"]]}
 why_matters: "Çin'in yapay zekâ alanındaki çok oyunculu yapısı, teknolojinin sadece birkaç büyük şirket tarafından kontrol edildiği mevcut ekonomik modelleri ve yapay zekânın nadir bir kaynak olduğu varsayımını değiştirebilir."
 key_points:
   - "ABD'de yapay zekâ geliştirme yeteneği az sayıda şirkette yoğunlaşırken, Çin'de çok daha fazla şirket rekabetçi modeller üretiyor."

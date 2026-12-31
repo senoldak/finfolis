@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "Hane borcunun GSYH'ye oranında Türkiye alt sıralarda"
 coverSitede: false
 uretim: yazi-isleri
-title: "Hane borcunun GSYH'ye oranında Türkiye alt sıralarda"
+title: "Hane Borcunun GSYH'ye Oranında Türkiye Alt Sıralarda"
 description: "IMF'nin Küresel Borç Veritabanında 2024 yılı için Türkiye'de hane borcu GSYH'nin %9,64'ü; 2013'te %19,45 olan oran o tarihten bu yana yarıya indi, TCMB finansal hesaplarına göre 2025 yılında %9,86."
 category: ekonomi
 why_matters: "Hanelerin borcu, kredi kullanan herkesin bütçesini ilgilendiren bir konu; borcun ekonominin büyüklüğüne göre nerede durduğu ve başka ülkelerle karşılaştırması, hanelerin çok borçlu olup olmadığı sorusunun verideki karşılığını gösteriyor."
@@ -25,7 +25,7 @@ Seçtiğimiz ölçüye göre tablo açık: Türkiye'de hanelerin toplam borcu, e
 ![Çubuk grafik: Türkiye’de hane borcunun ekonomiye oranı seçilmiş ekonomilerin çoğunun altında: Oran: İsviçre: %125,43, Avustralya: %112,15, Kanada: %100,07, Güney Kore: %90,14, Birleşik Krallık: %76,18, ABD: %69,35, Japonya: %65,07, Çin: %61,40, Fransa: %60,51, Almanya: %49,93, Şili: %44,81, Hindistan: %40,77, Brezilya: %36,35, Güney Afrika: %33,72, Kolombiya: %25,71, Polonya: %22,89, Macaristan: %17,00, Meksika: %16,71, Endonezya: %16,16, Arjantin: %4,69, Türkiye: %9,64.](./graf-1.svg)
 *Hane borcu (kredi ve borç senetleri), GSYH’ye oran, yüzde; IMF verisinin son yılı. Kaynak: IMF (Global Debt Database).*
 
-## Soru ve ölçü
+## Soru ve Ölçü
 
 Hane borcu dendiğinde burada bireylerin ve ailelerin finansal kuruluşlara olan kredi borcu kastediliyor: konut kredisi, taşıt kredisi, ihtiyaç kredisi, kredi kartı borcu gibi kalemlerin toplamı. Uluslararası Para Fonu'nun (IMF) veritabanı ülkelerin kendi istatistiklerinden bu toplamı derliyor ve GSYH'ye bölüyor.
 
@@ -35,7 +35,7 @@ Veritabanı her ülke için aynı kaynağı kullanmıyor; ülkelerin merkez bank
 
 Seçilmiş ekonomilerin tablosu soruya başka bir açıdan da bakıyor. 2024 yılında oran ABD'de %69,35, Japonya'da %65,07, Çin'de %61,4, Almanya'da %49,93. Gelişmekte olan ekonomilerde de Türkiye'nin üstünde değerler var: Brezilya %36,35, Güney Afrika %33,72, Polonya %22,89, Meksika %16,71, Endonezya %16,16. Seçtiğimiz ekonomiler arasında Türkiye'nin altında yalnız %4,69 ile Arjantin kalıyor.
 
-## Zirveye tırmanan ilk yıllar
+## Zirveye Tırmanan İlk Yıllar
 
 Veritabanındaki Türkiye serisi 2010 yılında %15,96 ile başlıyor. Oran sonraki üç yılda her yıl yükseldi: 2011 yılında %17,01, 2012 yılında %18,05, 2013 yılında %19,45. Bu, serinin en yüksek değeri.
 
@@ -46,13 +46,13 @@ Veritabanındaki Türkiye serisi 2010 yılında %15,96 ile başlıyor. Oran sonr
 
 Dönemi okurken bir noktayı akılda tutmak gerekiyor. Oranın düşmesi, borcun azaldığı anlamına gelmiyor. Payda olan GSYH cari fiyatlarla ölçülüyor ve fiyatlar yükseldikçe nominal GSYH de büyüyor. Borç, nominal GSYH'den yavaş artarsa oran düşer.
 
-## Pandemi yılındaki sıçrama
+## Pandemi Yılındaki Sıçrama
 
 2020 yılında oran bir yılda %14,6'dan %17,41'e çıktı. Seri içinde tek yıllık en büyük yükseliş bu. Aynı yıl TCMB'nin finansal hesaplarına göre hane kredilerinin GSYH'ye oranı da %17,05'e yükseldi.
 
 Bir yıl sonra oran yeniden indi: IMF verisinde 2021 yılında %14,43, finansal hesaplarda %14,05. 2020'deki yükseliş, pandemi döneminde hem kredi tarafında hem GSYH tarafında yaşanan değişimlerle aynı yıla denk geliyor. Bu yazı o yılın kredi gelişmelerinin nedenlerini incelemiyor; yalnız iki serinin o yıl birlikte yükselip ertesi yıl birlikte indiğini kaydediyor.
 
-## Paydanın öne geçtiği yıl
+## Paydanın Öne Geçtiği Yıl
 
 2022 yılı, oranın en hızlı indiği yıl. IMF verisinde oran %14,43'ten %10,79'a geriledi. Finansal hesaplarda %14,05'ten %10,53'e indi.
 
@@ -65,7 +65,7 @@ Daha uzun bir dönemde de aynı tablo görülüyor. 2013–2025 yıllarında han
 
 TL tutarlarla oran arasındaki farkı burada görmek mümkün. Hanelerin kredi borcunun TL tutarı 2013–2025 yıllarında on yedi katından fazlasına çıktı. Aynı dönemde nominal GSYH ise %3.352,5 büyüdü. Oran, bu iki büyümeyi aynı terazide tartıyor ve sonuç, borcun ekonomiye göre küçüldüğü yönünde.
 
-## Son iki yılın verisi
+## Son İki Yılın Verisi
 
 IMF verisi 2024 yılında bitiyor. Sonrası için TCMB'nin finansal hesaplarına ve Türkiye İstatistik Kurumu'nun (TÜİK) GSYH verisine bakmak mümkün. Hesapladığımız oran 2023 yılında %10,54, 2024 yılında %9,33, 2025 yılında %9,86. 2026'nın ikinci çeyreğinde, son dört çeyreğin GSYH'sine göre %10,04.
 
@@ -79,7 +79,7 @@ Aynı finansal hesaplar borcun yapısı hakkında da bilgi veriyor. 2026'nın ik
 ![Pay grafiği: Hane kredilerinin çoğu kısa vadeli: Vade: Kısa vadeli: %70,5, Uzun vadeli: %29,5.](./graf-5.svg)
 *Hane kredilerinin vadeye göre dağılımı, yüzde; son çeyrek. Kaynak: TCMB.*
 
-## Dünyada başka yollar
+## Dünyada Başka Yollar
 
 Türkiye'de oran düşerken başka ülkelerde farklı yollar izlendi. 2013–2024 yıllarında oran Çin'de 28,64 puan, Güney Kore'de 15,23 puan, Brezilya'da 10,65 puan, Şili'de 7,53 puan yükseldi.
 
@@ -94,7 +94,7 @@ Karşılaştırma soruya bir kez daha cevap arıyor. Hane borcunun ekonomiye ora
 
 Düşük oranlı grupta Türkiye yalnız da değil. Seçtiğimiz ekonomiler arasında Meksika %16,71, Endonezya %16,16 ve Arjantin %4,69 ile listenin alt ucunu Türkiye'yle paylaşıyor. Bu ekonomilerin ortak yanı, hane kredisinin ekonominin büyüklüğüne göre sınırlı kalması. Borcun türlere ve vadelere göre dağılımını ülke ülke karşılaştırmadık; bu yüzden düşük oranın arkasındaki yapının ülkeden ülkeye aynı olup olmadığını bu tablodan söyleyemiyoruz. Türkiye için elimizdeki tek ayrıntı, uzun vadeli kredilerin toplam içindeki %29,5'lik payı.
 
-## Oranın göstermedikleri
+## Oranın Göstermedikleri
 
 Hanelerin borç yükünün hafif olduğunu söylemek için bu oran yetmiyor. Oran yalnız bir şeyi ölçüyor: toplam borcun toplam üretime göre büyüklüğünü. Bir hanenin borç yükünü belirleyen başka unsurlar var ve bunlar bu sayıda görünmüyor.
 
@@ -110,7 +110,7 @@ Beşincisi kaynak farkı. IMF'nin derlediği oran ile TCMB finansal hesaplarınd
 
 Bu sınırlarla birlikte söylenebilecek olan şu: hanelerin toplam borcu ekonominin büyüklüğüne göre uluslararası ölçüde küçük ve 2013 yılına göre küçüldü. Borcu olan hanelerin yükü ise bu oranla ölçülemiyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Ülkeler arası karşılaştırmayı IMF'nin Küresel Borç Veritabanındaki hane borcu göstergesiyle (HH_LS, kredi ve borç senetleri, GSYH'ye oran) yaptık; 2024 yılı verisi olan bütün ekonomileri büyükten küçüğe dizip Türkiye'nin sırasını saydık. 2025 yılı ve 2026 yılı için TCMB finansal hesaplarında hanehalkı sektörünün kredi yükümlülüğünü (konsolide olmayan, stok, dönem sonu) TÜİK'in cari fiyatlarla GSYH'sinin son dört çeyrek toplamına böldük; aynı hesabı karşılaştırma için önceki yıllarda da yaptık. Kredi ve GSYH artışlarını yıllık yüzde değişim olarak, vade yapısını kısa ve uzun vadeli kredilerin toplam krediye oranı olarak hesapladık. Varlık ve yükümlülük karşılaştırması aynı tablonun toplam satırlarından geliyor.
 

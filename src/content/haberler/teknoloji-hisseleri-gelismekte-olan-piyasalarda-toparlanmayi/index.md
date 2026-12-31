@@ -1,5 +1,5 @@
 ---
-title: "Teknoloji hisseleri gelişmekte olan piyasalarda toparlanmayı destekledi"
+title: "Teknoloji Hisseleri Gelişmekte Olan Piyasalarda Toparlanmayı Destekledi"
 description: "Gelişmekte olan piyasa hisseleri, çip ihracatı kısıtlamaları ve ABD'nin Küba'ya yönelik askeri harekatına ilişkin endişelerin azalmasıyla yükseldi. MSCI gelişmekte olan piyasalar hisse senedi endeksi yüzde 1,1 değer kazandı."
 date: 2026-12-29T21:56:02.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 1,9"
   - etiket: "Şili Pesosu"
     deger: "yüzde 0,8"
-tablo: {"baslik":"Gelişmekte olan piyasalarda günlük değişim","sutunlar":["Endeks/Para Birimi","Değişim (yüzde)"],"satirlar":[["Tayvan Taiex","2,4"],["Güney Kore Kospi","1,9"],["MSCI Endeksi","1,1"],["Şili Pesosu","-0,8"]]}
-grafik: {"baslik":"Bazı endekslerde günlük değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Tayvan Taiex","metin":"2,4","deger":2.4},{"etiket":"Güney Kore Kospi","metin":"1,9","deger":1.9},{"etiket":"MSCI Gelişmekte Olan Piyasalar","metin":"1,1","deger":1.1}]}
+tablo: {"baslik":"Gelişmekte Olan Piyasalarda Günlük Değişim","sutunlar":["Endeks/Para Birimi","Değişim (yüzde)"],"satirlar":[["Tayvan Taiex","2,4"],["Güney Kore Kospi","1,9"],["MSCI Endeksi","1,1"],["Şili Pesosu","-0,8"]]}
+grafik: {"baslik":"Bazı Endekslerde Günlük Değişim","simge":"sepet","birimEtiket":"yüzde","birim":0.2,"satirlar":[{"etiket":"Tayvan Taiex","metin":"2,4","deger":2.4},{"etiket":"Güney Kore Kospi","metin":"1,9","deger":1.9},{"etiket":"MSCI Gelişmekte Olan Piyasalar","metin":"1,1","deger":1.1}]}
 why_matters: "Jeopolitik gelişmeler ve ticaret kısıtlamaları, gelişmekte olan piyasalardaki yatırımcı duyarlılığını ve tahvil getirilerini etkileyerek küresel finansal koşulları şekillendiriyor."
 key_points:
   - "MSCI gelişmekte olan piyasalar endeksi yüzde 1,1 yükseldi."

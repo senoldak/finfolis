@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Orta Doğu'daki saldırıların ardından yüzde 3 yükseldi"
+title: "Petrol Fiyatları Orta Doğu'daki Saldırıların Ardından Yüzde 3 Yükseldi"
 description: "Orta Doğu'da enerji tesislerine ve tankerlere yönelik saldırıların artmasıyla petrol fiyatlarında yükseliş kaydedildi. Brent petrolün varil fiyatı 22 Aralık 2026 itibarıyla 93,22 dolara ulaştı."
 date: 2026-12-22T07:33:24.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "22 Aralık 2026"
   olay: "Suudi Arabistan ve İran kaynaklı saldırı haberlerinin piyasa üzerindeki etkileri takip edilecek."
-tablo: {"baslik":"Petrol göstergelerindeki günlük değişim","sutunlar":["Gösterge","Fiyat (Dolar)","Artış (Yüzde)"],"satirlar":[["Brent Petrol","93,22","2,9"],["WTI Petrol","84,27","3,2"]]}
+tablo: {"baslik":"Petrol Göstergelerindeki Günlük Değişim","sutunlar":["Gösterge","Fiyat (Dolar)","Artış (Yüzde)"],"satirlar":[["Brent Petrol","93,22","2,9"],["WTI Petrol","84,27","3,2"]]}
 why_matters: "Orta Doğu'daki enerji tesislerine ve tankerlere yönelik saldırılar, küresel petrol arzı üzerindeki riskleri artırarak fiyatların kısa sürede önemli oranda yükselmesine neden olmaktadır."
 key_points:
   - "Brent petrolün varil fiyatı yüzde 2,9 artışla 93,22 dolara yükseldi."

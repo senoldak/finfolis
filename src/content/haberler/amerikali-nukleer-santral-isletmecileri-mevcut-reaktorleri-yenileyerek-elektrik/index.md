@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı nükleer santral işletmecileri mevcut reaktörleri yenileyerek elektrik kapasitesini artırıyor"
+title: "Amerikalı Nükleer Santral İşletmecileri Mevcut Reaktörleri Yenileyerek Elektrik Kapasitesini Artırıyor"
 description: "Amerika Birleşik Devletleri'ndeki nükleer santral işletmecileri, mevcut reaktörlerin güç seviyelerini artırarak elektrik kapasitesini yükseltmeye hazırlanıyor. Yapılan yatırımlar ve planlanan projeler, yapay zekâ veri merkezlerinin artan elektrik talebini karşılamayı amaçlıyor."
 date: 2026-10-18T19:00:00.000Z
 category: "piyasalar"

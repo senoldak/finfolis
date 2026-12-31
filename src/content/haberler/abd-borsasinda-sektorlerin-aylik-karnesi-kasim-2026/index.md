@@ -1,5 +1,5 @@
 ---
-title: "ABD borsasında sektörlerin aylık karnesi · Kasım 2026"
+title: "ABD Borsasında Sektörlerin Aylık Karnesi · Kasım 2026"
 description: "Kasım'da S&P 500'ün 11 kalemden 6 tanesi yükseldi; en çok İletişim hizmetleri (+%9,4) kazandırdı, en çok Enerji (−%11,1) kaybettirdi."
 date: 2026-11-30T21:41:14.660Z
 category: "borsa"

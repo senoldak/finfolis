@@ -1,5 +1,5 @@
 ---
-title: "ABD doğal gazı son 8 ayın en sert günlük yükselişini yaşadı"
+title: "ABD Doğal Gazı Son 8 Ayın En Sert Günlük Yükselişini Yaşadı"
 description: "ABD doğal gazı, 23 Ekim 2026 günü bir önceki kapanışa göre yüzde 9,1 yükselerek $3,050 seviyesinden kapandı."
 date: 2026-10-22T21:00:00.000Z
 category: "piyasalar"

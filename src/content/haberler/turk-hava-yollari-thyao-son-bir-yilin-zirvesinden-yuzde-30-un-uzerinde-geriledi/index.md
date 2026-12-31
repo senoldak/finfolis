@@ -1,5 +1,5 @@
 ---
-title: "Türk Hava Yolları (THYAO) son bir yılın zirvesinden yüzde 30'un üzerinde geriledi"
+title: "Türk Hava Yolları (THYAO) Son Bir Yılın Zirvesinden Yüzde 30'un Üzerinde Geriledi"
 description: "Türk Hava Yolları (THYAO), son 12 ayın en yüksek kapanışı olan 348,25 TL seviyesinin yüzde 30,5 altında; son kapanış 242,20 TL."
 date: 2026-10-29T21:00:00.000Z
 category: "borsa"

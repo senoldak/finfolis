@@ -1,5 +1,5 @@
 ---
-title: "Gelişen ekonomilerin küresel üretimde gelişmiş ülkeleri geçeceği bildirildi"
+title: "Gelişen Ekonomilerin Küresel Üretimde Gelişmiş Ülkeleri Geçeceği Bildirildi"
 description: "Gelişen ekonomilerin payının 2034 yılında yüzde 53'e çıkacağı ve gelişmiş ekonomileri geçeceği öngörüldü. Bu değişimin Asya'ya doğru bir ağırlık kaymasına yol açacağı belirtildi."
 date: 2026-11-29T15:05:00.000Z
 category: "ekonomi"

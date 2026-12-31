@@ -1,5 +1,5 @@
 ---
-title: "Çin Amerikalı otomobil üreticilerini çağırdı"
+title: "Çin Amerikalı Otomobil Üreticilerini Çağırdı"
 description: "General Motors üst yöneticisinin Çin menşeli araç yasağına destek vermesinin ardından Pekin yönetimi şirketi ve diğer ABD'li üreticileri toplantıya çağırdı. Çin Ticaret Bakanlığı, 12 Aralık 2026 tarihinde tasarıya karşı olduğunu açıkladı."
 date: 2026-12-14T14:28:10.000Z
 category: "ekonomi"

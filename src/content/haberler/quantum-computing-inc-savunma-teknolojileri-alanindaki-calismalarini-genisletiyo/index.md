@@ -1,5 +1,5 @@
 ---
-title: "Quantum Computing Inc., savunma teknolojileri alanındaki çalışmalarını genişletiyor"
+title: "Quantum Computing Inc., Savunma Teknolojileri Alanındaki Çalışmalarını Genişletiyor"
 description: "Nasdaq'ta işlem gören şirket, ABD savunma teknolojileri programına destek vermek üzere yeni bir anlaşma imzaladı. Bu anlaşma, federal hükümetin kuantum teknolojilerine yönelik harcamalarının arttığı dönemde gerçekleşti."
 date: 2026-12-07T13:35:58.000Z
 category: "borsa"

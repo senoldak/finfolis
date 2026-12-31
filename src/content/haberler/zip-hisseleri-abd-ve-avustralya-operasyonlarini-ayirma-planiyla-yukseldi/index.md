@@ -1,5 +1,5 @@
 ---
-title: "Zip hisseleri ABD ve Avustralya operasyonlarını ayırma planıyla yükseldi"
+title: "Zip Hisseleri ABD ve Avustralya Operasyonlarını Ayırma Planıyla Yükseldi"
 description: "Finans teknolojisi şirketi Zip Co, operasyonlarını ABD ve Avustralya olarak ikiye bölme ve ABD birimini Nasdaq'ta listeleme kararı aldı. Bu gelişmeyle şirketin hisseleri yüzde 8'den fazla değer kazandı."
 date: 2026-12-01T22:21:09.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları Orta Doğu saldırılarıyla yükseldi"
+title: "Petrol Fiyatları Orta Doğu Saldırılarıyla Yükseldi"
 description: "Orta Doğu'da enerji altyapısına yönelik saldırıların ardından petrol fiyatları yükselişe geçti. Brent ham petrol vadeli işlemleri yüzde 1,1 artışla varil başına 97,66 dolar oldu."
 date: 2026-11-27T11:00:29.000Z
 category: "piyasalar"

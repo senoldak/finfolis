@@ -1,5 +1,5 @@
 ---
-title: "Hindistan hisse senetleri yükseliş trendinde değerleme sınavından geçiyor"
+title: "Hindistan Hisse Senetleri Yükseliş Trendinde Değerleme Sınavından Geçiyor"
 description: "Tahvil getirilerinin yükselmesi hisse senetlerinin cazibesini azaltırken Hindistan piyasası değerleme zorluklarıyla karşılaşıyor. Nifty 50 endeksinin tahvil faizleriyle arasındaki fark yaklaşık 1,95 yüzde puanına ulaştı."
 date: 2026-11-20T02:47:28.000Z
 category: "piyasalar"

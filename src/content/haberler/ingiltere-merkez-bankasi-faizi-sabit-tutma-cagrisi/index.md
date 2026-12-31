@@ -1,5 +1,5 @@
 ---
-title: "İngiltere Merkez Bankası'na faizi sabit tutma çağrısı"
+title: "İngiltere Merkez Bankası'na Faizi Sabit Tutma Çağrısı"
 description: "Ekonomistlerden oluşan bir kurul, İngiltere Merkez Bankası'nın 17 Aralık'ta faiz oranlarını yüzde 4'te sabit tutmasını önerdi. Bu görüş, piyasalardaki 25 baz puanlık artış beklentisiyle ters düşüyor."
 date: 2026-12-16T10:54:02.000Z
 category: "piyasalar"

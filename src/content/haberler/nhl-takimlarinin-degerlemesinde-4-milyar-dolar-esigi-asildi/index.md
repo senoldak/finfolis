@@ -1,5 +1,5 @@
 ---
-title: "NHL takımlarının değerlemesinde 4 milyar dolar eşiği aşıldı"
+title: "NHL Takımlarının Değerlemesinde 4 Milyar Dolar Eşiği Aşıldı"
 description: "Profesyonel buz hokeyi ligi NHL'de, en değerli takımların piyasa değerleri ilk kez 4 milyar dolar seviyesini geçti. Ligdeki takımların ortalama değeri ise geçen yıla göre yüzde 23 artışla 2,71 milyar dolara ulaştı."
 date: 2026-11-13T11:07:04.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2026-27 sezonu"
   olay: "Yeni Kanada ulusal medya hakları anlaşmasının yürürlüğe girmesi"
-grafik: {"baslik":"En değerli NHL takımları","simge":"lira","birimEtiket":"milyar dolar","birim":0.5,"satirlar":[{"etiket":"Toronto Maple Leafs","metin":"5,4","deger":5.4},{"etiket":"New York Rangers","metin":"4,7","deger":4.7},{"etiket":"Montreal Canadiens","metin":"4,1","deger":4.1}]}
+grafik: {"baslik":"En Değerli NHL Takımları","simge":"lira","birimEtiket":"milyar dolar","birim":0.5,"satirlar":[{"etiket":"Toronto Maple Leafs","metin":"5,4","deger":5.4},{"etiket":"New York Rangers","metin":"4,7","deger":4.7},{"etiket":"Montreal Canadiens","metin":"4,1","deger":4.1}]}
 why_matters: "NHL takımlarının değerlemesi, spor endüstrisindeki medya içerik değerlerinin yüksekliği ve sınırlı takım arzı nedeniyle yatırımcı ilgisini yansıtmaktadır."
 key_points:
   - "Bazı NHL takımlarının piyasa değeri ilk kez 4 milyar dolar seviyesini aştı."

@@ -1,5 +1,5 @@
 ---
-title: "Tesla ve SpaceX birleşme ihtimalini değerlendirmek için komiteler kurdu"
+title: "Tesla ve SpaceX Birleşme İhtimalini Değerlendirmek İçin Komiteler Kurdu"
 description: "Tesla ve SpaceX, olası bir birleşme sürecini incelemek amacıyla bağımsız yönetim kurulu üyelerinden oluşan özel komiteler kurdu. Elon Musk, her iki şirketin de yönetiminde bulunduğu için bu görüşmelerin dışında tutuldu."
 date: 2026-11-22T10:05:54.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1,5 trilyon dolar"
   - etiket: "Birleşik yapı tahmini"
     deger: "3,5 trilyon dolar"
-tablo: {"baslik":"Şirketlerin tahmini değerlemeleri","sutunlar":["Şirket","Tahmini Değer"],"satirlar":[["SpaceX","2 trilyon dolar"],["Tesla","1,5 trilyon dolar"],["Toplam","3,5 trilyon dolar"]]}
+tablo: {"baslik":"Şirketlerin Tahmini Değerlemeleri","sutunlar":["Şirket","Tahmini Değer"],"satirlar":[["SpaceX","2 trilyon dolar"],["Tesla","1,5 trilyon dolar"],["Toplam","3,5 trilyon dolar"]]}
 why_matters: "Bu süreç, şirketlerin yapay zekâ ve robotik alanındaki ortaklıklarının yanı sıra, yönetişim kuralları ve hissedar hakları açısından önem taşıyor."
 key_points:
   - "Tesla ve SpaceX, birleşme ihtimalini değerlendirmek için bağımsız komiteler kurdu."

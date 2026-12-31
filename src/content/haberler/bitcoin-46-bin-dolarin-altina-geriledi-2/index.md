@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin 46 bin doların altına geriledi"
+title: "Bitcoin 46 Bin Doların Altına Geriledi"
 description: "ABD'de spot Bitcoin borsa yatırım fonlarından (ETF) geçen hafta yaklaşık 902 milyon dolarlık net çıkış yaşandı. Bu gelişmenin ardından Bitcoin fiyatı 46 bin dolar seviyesinin altına indi."
 date: 2026-12-21T10:08:20.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "25 Aralık 2026"
   olay: "Bitcoin opsiyon vadesi dolacak"
-tablo: {"baslik":"Spot ETF fonlarında haftalık net akışlar","sutunlar":["Varlık","Net Akış (Milyon Dolar)"],"satirlar":[["Bitcoin","902"],["Ether","47,8"]]}
+tablo: {"baslik":"Spot ETF Fonlarında Haftalık Net Akışlar","sutunlar":["Varlık","Net Akış (Milyon Dolar)"],"satirlar":[["Bitcoin","902"],["Ether","47,8"]]}
 why_matters: "Küresel para politikalarına ve ABD faiz oranlarının geleceğine yönelik belirsizlikler, yeni yıla girerken yatırımcı hissiyatını etkilemeye devam ediyor."
 key_points:
   - "Bitcoin fiyatı 45.936 dolara geriledi"

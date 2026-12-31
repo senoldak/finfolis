@@ -1,5 +1,5 @@
 ---
-title: "New York Fed Başkanı Williams gelecek yıl daha fazla sıkılaşma öngörüyor"
+title: "New York Fed Başkanı Williams Gelecek Yıl Daha Fazla Sıkılaşma Öngörüyor"
 description: "New York Fed Başkanı John Williams, enflasyonun yüzde 2 hedefine 2029 yılında ulaşacağını ifade etti. Williams, gelecek yıl para politikasında bir miktar daha sıkılaşmanın uygun olacağını belirtti."
 date: 2026-12-15T20:58:32.000Z
 category: "kripto"
@@ -35,7 +35,7 @@ New York Fed Başkanı John Williams, 15 Aralık 2026'da New York'ta düzenlenen
 
 Williams, kişisel tüketim harcamaları fiyat endeksiyle ölçülen enflasyonun yüzde 3,75 seviyesine ulaştığını kaydetti. Enflasyondaki bu yükselişi; ticaret politikalarından kaynaklanan arz şokları, Orta Doğu'daki çatışmalar ve yapay zekâ teknolojilerinin geliştirilmesine bağlı artan talep ile sınırlı arz gibi faktörlere bağladı. Özellikle yapay zekâ alanındaki hareketliliğin yarattığı fiyat baskılarının enflasyonu körükleyen kalıcı bir unsur haline geldiğini ifade etti. Öte yandan, ücret artışlarının yüzde 2 enflasyon hedefiyle uyumlu seyretmesi ve enflasyon beklentilerinin dengeli kalması, Williams'ın dikkat çektiği olumlu işaretler arasında yer aldı.
 
-### Gelecek dönem beklentileri
+### Gelecek Dönem Beklentileri
 
 Williams'ın paylaştığı tahminlere göre, enflasyonun 2027 yılında yüzde 2,5, 2028 yılında ise yüzde 2,25 seviyesine gerilemesi bekleniyor. Ekonomik büyümenin gelecek yıl yüzde 2,5 gerçekleşeceğini öngören Williams, hâlihazırda yüzde 4 seviyesinde bulunan işsizlik oranının ise önümüzdeki iki yıl içinde yüzde 3,75'e düşeceğini tahmin ediyor. Yüksek faiz oranlarının, talebi arzı aşmayacak şekilde sınırlayarak ve yeni gümrük vergileri gibi arz şoklarının etkilerini engelleyerek enflasyonla mücadeleye katkı sağlayacağı belirtildi.
 

@@ -1,5 +1,5 @@
 ---
-title: "Gelişmekte olan ülkelerin döviz borçları yerel para birimlerindeki değer kaybıyla gündemde"
+title: "Gelişmekte Olan Ülkelerin Döviz Borçları Yerel Para Birimlerindeki Değer Kaybıyla Gündemde"
 description: "Eylül ayından bu yana ABD doları karşısında değer kaybeden gelişmekte olan ülke para birimleri, bu ülkelerin döviz cinsinden kamu borç yükünü yeniden öne çıkarıyor. Gelişmekte olan piyasalarda döviz cinsinden borcun toplam kamu borcuna oranı ortalama yüzde 44."
 date: 2026-11-30T12:03:12.000Z
 category: "piyasalar"
@@ -16,8 +16,8 @@ rakamlar:
     deger: "yüzde 60"
   - etiket: "Moğolistan döviz borcu payı"
     deger: "yüzde 90"
-tablo: {"baslik":"Döviz borcu oranı karşılaştırması","sutunlar":["Bölge/Ülke","Döviz Borcu Oranı (yüzde)"],"satirlar":[["Sahra Altı Afrika","61"],["Gelişmekte Olan Piyasalar Ortalaması","44"]]}
-grafik: {"baslik":"Bölgelere göre kamu borcunda döviz payı","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Sahra Altı Afrika","metin":"61","deger":61},{"etiket":"Gelişmekte Olan Ülkeler Ortalaması","metin":"44","deger":44}]}
+tablo: {"baslik":"Döviz Borcu Oranı Karşılaştırması","sutunlar":["Bölge/Ülke","Döviz Borcu Oranı (yüzde)"],"satirlar":[["Sahra Altı Afrika","61"],["Gelişmekte Olan Piyasalar Ortalaması","44"]]}
+grafik: {"baslik":"Bölgelere Göre Kamu Borcunda Döviz Payı","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Sahra Altı Afrika","metin":"61","deger":61},{"etiket":"Gelişmekte Olan Ülkeler Ortalaması","metin":"44","deger":44}]}
 why_matters: "Yerel para birimlerindeki değer kaybı, döviz cinsinden borcu olan ülkelerin borç yükünü artırarak mali dengelerini etkileyebiliyor."
 key_points:
   - "Gelişmekte olan ülkelerin kamu borçlarındaki döviz payı ortalama yüzde 44 seviyesinde."

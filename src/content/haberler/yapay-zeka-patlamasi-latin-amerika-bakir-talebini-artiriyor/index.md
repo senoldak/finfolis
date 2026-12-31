@@ -1,5 +1,5 @@
 ---
-title: "Yapay zekâ patlaması Latin Amerika'da bakır talebini artırıyor"
+title: "Yapay Zekâ Patlaması Latin Amerika'da Bakır Talebini Artırıyor"
 description: "Uluslararası Enerji Ajansı'na göre küresel bakır arzı 2035 yılına kadar projeksiyonların yüzde 25 gerisinde kalabilir."
 date: 2026-12-19T22:00:00.000Z
 category: "piyasalar"

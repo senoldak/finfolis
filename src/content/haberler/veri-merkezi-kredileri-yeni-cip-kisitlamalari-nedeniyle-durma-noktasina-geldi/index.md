@@ -1,5 +1,5 @@
 ---
-title: "Veri merkezi kredileri yeni çip kısıtlamaları nedeniyle durma noktasına geldi"
+title: "Veri Merkezi Kredileri Yeni Çip Kısıtlamaları Nedeniyle Durma Noktasına Geldi"
 description: "Yeni ABD çip kısıtlamaları, ByteDance, Alibaba ve Tencent bağlantılı milyarlarca dolarlık veri merkezi kredilerinin askıya alınmasına yol açtı. Kredi piyasasındaki yavaşlamaya rağmen projelerin tamamen durdurulması beklenmiyor."
 date: 2026-11-26T01:45:00.000Z
 category: "ekonomi"

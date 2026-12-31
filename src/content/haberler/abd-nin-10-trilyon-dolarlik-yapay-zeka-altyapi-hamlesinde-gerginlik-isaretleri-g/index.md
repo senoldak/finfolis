@@ -1,5 +1,5 @@
 ---
-title: "ABD'nin 10 trilyon dolarlık yapay zeka altyapı hamlesinde gerginlik işaretleri görülüyor"
+title: "ABD'nin 10 Trilyon Dolarlık Yapay Zeka Altyapı Hamlesinde Gerginlik İşaretleri Görülüyor"
 description: "Columbia Business School araştırmasına göre 2032'ye kadar 10,3 trilyon dolara ulaşması beklenen yapay zeka yatırımları; enerji, iş gücü ve inşaat kısıtlamalarıyla karşılaşıyor."
 date: 2026-10-18T04:32:33.000Z
 category: "piyasalar"

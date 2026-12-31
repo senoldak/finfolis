@@ -1,5 +1,5 @@
 ---
-title: "Çin'in dış ticaret fazlası yapay zeka etkisiyle 1 trilyon doları aştı"
+title: "Çin'in Dış Ticaret Fazlası Yapay Zeka Etkisiyle 1 Trilyon Doları Aştı"
 description: "Çin'in dış ticaret fazlası, yapay zeka yatırımları ve artan ihracatın desteğiyle ilk 10 ayda 1,04 trilyon dolara ulaştı. Veriler, zayıf iç talep ve gayrimenkul krizinin gölgesinde ülkenin dış talebe olan bağımlılığını artırdığını gösteriyor."
 date: 2026-11-10T04:29:31.000Z
 category: "ekonomi"

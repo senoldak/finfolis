@@ -1,5 +1,5 @@
 ---
-title: "Falkland Adaları petrol arama çalışmaları İngiltere ile Arjantin arasında gerilimi yeniden tırmandırdı"
+title: "Falkland Adaları Petrol Arama Çalışmaları İngiltere ile Arjantin Arasında Gerilimi Yeniden Tırmandırdı"
 description: "İsrail ve İngiltere ortaklığıyla Falkland Adaları açıklarında başlatılması planlanan petrol arama çalışmaları, Arjantin ile İngiltere arasında yeni bir hukuki sürece ve egemenlik tartışmasına yol açtı. Navitas Petroleum, Sea Lion projesi kapsamında mart ayında sondaja başlamayı ve 2028 yılı ortasında ilk petrolü çıkarmayı hedefliyor."
 date: 2026-11-29T20:00:00.000Z
 category: "piyasalar"

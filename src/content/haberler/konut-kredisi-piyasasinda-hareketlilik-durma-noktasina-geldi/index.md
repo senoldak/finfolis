@@ -1,5 +1,5 @@
 ---
-title: "Konut kredisi piyasasında hareketlilik durma noktasına geldi"
+title: "Konut Kredisi Piyasasında Hareketlilik Durma Noktasına Geldi"
 description: "Mortgage Bankalar Birliği verilerine göre, konut kredisi başvurularındaki toplam hacim bir önceki haftaya kıyasla yüzde 0,9 geriledi. 16 Aralık 2026 tarihinde açıklanan veriler, piyasanın donma eğiliminde olduğunu gösteriyor."
 date: 2026-12-16T12:00:01.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 1"
   - etiket: "Satın alma başvurusu düşüşü"
     deger: "yüzde 0,2"
-grafik: {"baslik":"Konut kredisi başvuru değişimleri (yıllık)","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Yeniden finansman","metin":"56","deger":56},{"etiket":"Konut satın alma","metin":"16","deger":16}]}
+grafik: {"baslik":"Konut Kredisi Başvuru Değişimleri (Yıllık)","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Yeniden finansman","metin":"56","deger":56},{"etiket":"Konut satın alma","metin":"16","deger":16}]}
 why_matters: "Konut kredisi başvurularındaki durgunluk, hem ev sahiplerinin finansal tercihlerini hem de potansiyel alıcıların piyasaya giriş iştahını yansıtması bakımından emlak piyasasının genel sağlığı hakkında önemli bir gösterge kabul ediliyor."
 key_points:
   - "30 yıl vadeli konut kredisi faiz oranı yüzde 7,35'ten yüzde 7,32'ye geriledi."
@@ -27,13 +27,13 @@ coverAlt: "30 yıllık kredi faizi %7,32"
 coverSitede: false
 ---
 
-### Piyasa beklentileri ve faiz oranları
+### Piyasa Beklentileri ve Faiz Oranları
 
 Mortgage Bankalar Birliği (MBA) tarafından 16 Aralık 2026 tarihinde paylaşılan verilere göre, konut kredisi piyasasında hem mevcut ev sahiplerinin hem de ev almayı planlayanların talebi düşük seyretmeye devam ediyor. 30 yıl vadeli, sabit faizli konut kredilerinde ortalama sözleşme faiz oranı, bir önceki hafta yüzde 7,35 seviyesindeyken yüzde 7,32'ye geriledi. Aynı dönemde, yüzde 20 peşinatlı krediler için origination ücreti dahil puanlar 0,82'den 0,80'e düştü. Toplam kredi başvuru hacmi ise bir önceki haftaya göre yüzde 0,9 düştü.
 
 Mortgage Bankalar Birliği Başkan Yardımcısı ve Başekonomist Vekili Joel Kan, piyasadaki durumu değerlendirirken faiz oranlarındaki düşüşe rağmen genel başvuruların azalmasının, hem satın alma hem de yeniden finansman piyasalarının kısmen donmuş durumda olduğuna işaret ettiğini söyledi. Kan, yatırımcıların mevcut sıkı para politikası döngüsünün enflasyonu düşürmeye yardımcı olacağı beklentisiyle Hazine tahvil getirilerinin gerilediğini ifade etti.
 
-### Yeniden finansman ve satın alma eğilimleri
+### Yeniden Finansman ve Satın Alma Eğilimleri
 
 Ev kredisi yeniden finansman başvuruları haftalık bazda yüzde 1 azaldı ve geçen yılın aynı haftasına göre yüzde 56 daha düşük gerçekleşti. Faiz oranlarının bir yıl öncesine göre yaklaşık bir tam puan daha yüksek seyretmesi, ev sahiplerinin yeniden finansman yapma isteğini sınırlayan temel faktör olarak öne çıkıyor.
 

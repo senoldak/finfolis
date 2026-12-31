@@ -1,5 +1,5 @@
 ---
-title: "Federal asgari ücretin 25 dolara çıkarılması planlanıyor"
+title: "Federal Asgari Ücretin 25 Dolara Çıkarılması Planlanıyor"
 description: "Federal asgari ücret 17 yıldır saatlik 7,25 dolar seviyesinde kalırken, bazı Demokrat milletvekilleri bu rakamı 25 dolara yükseltmek istiyor."
 date: 2026-12-18T16:13:34.000Z
 category: "ekonomi"

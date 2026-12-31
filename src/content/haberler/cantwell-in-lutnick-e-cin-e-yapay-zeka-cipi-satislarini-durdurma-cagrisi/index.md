@@ -1,5 +1,5 @@
 ---
-title: "Cantwell'in lutnick'e çin'e yapay zekâ çipi satışlarını durdurma çağrısı"
+title: "Cantwell'in Lutnick'e Çin'e Yapay Zekâ Çipi Satışlarını Durdurma Çağrısı"
 description: "Senato ticaret komitesinin kıdemli üyesi Maria Cantwell, Ticaret Bakanı Howard Lutnick'e mektup göndererek yapay zekâ çiplerinin Çin'e akışını durdurmasını istedi. Mektupta ayrıca Cantor Fitzgerald'ın adaylık döneminde 1,2 milyar dolar değerinde Nvidia hissesi tuttuğu belirtildi."
 date: 2026-11-16T10:00:01.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Targa ve Kinetik arasında doğal gaz anlaşması yapıldı"
+title: "Targa ve Kinetik Arasında Doğal Gaz Anlaşması Yapıldı"
 description: "Targa Resources, Kinetik Holdings'i yaklaşık 13,3 milyar dolar değerindeki bir anlaşmayla satın almak üzere anlaştı. Anlaşma 30 Kasım 2026 tarihinde duyuruldu."
 date: 2026-12-01T06:44:54.000Z
 category: "ekonomi"

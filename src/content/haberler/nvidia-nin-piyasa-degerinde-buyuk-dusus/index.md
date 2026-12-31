@@ -1,5 +1,5 @@
 ---
-title: "Nvidia'nın piyasa değerinde büyük düşüş"
+title: "Nvidia'nın Piyasa Değerinde Büyük Düşüş"
 description: "Nvidia CEO'su Jensen Huang'ın, Çin istihbaratıyla bağlantılı olduğundan şüphelenilen bir kişiyle ilişkisinin ortaya çıkması piyasalarda yankı uyandırdı. Şirketin piyasa değeri iki günde 450 milyar dolar azaldı."
 date: 2026-11-11T19:12:52.000Z
 category: "piyasalar"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "11 Kasım 2026"
   olay: "Nvidia'nın başlattığı bağımsız soruşturma ve FBI incelemeleri devam ediyor."
-tablo: {"baslik":"Nvidia'ya yönelik veriler","sutunlar":["Gösterge","Değer"],"satirlar":[["İki günlük piyasa değeri kaybı","450 milyar dolar"],["Megaspeed'in 3 yıllık alımı","4,8 milyar dolar"],["13 Mayıs'tan bu yana hisse kaybı","yüzde 25"]]}
+tablo: {"baslik":"Nvidia'ya Yönelik Veriler","sutunlar":["Gösterge","Değer"],"satirlar":[["İki günlük piyasa değeri kaybı","450 milyar dolar"],["Megaspeed'in 3 yıllık alımı","4,8 milyar dolar"],["13 Mayıs'tan bu yana hisse kaybı","yüzde 25"]]}
 why_matters: "Teknoloji devinin Çin ile olan ticari ilişkileri ve olası güvenlik açıkları, hem küresel tedarik zinciri hem de yatırımcı güveni açısından kritik bir öneme sahip."
 key_points:
   - "Piyasa değeri iki günde 450 milyar dolar azaldı"

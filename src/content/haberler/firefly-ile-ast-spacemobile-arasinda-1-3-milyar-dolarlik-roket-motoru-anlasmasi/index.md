@@ -1,5 +1,5 @@
 ---
-title: "Firefly ile AST SpaceMobile arasında 1,3 milyar dolarlık roket motoru anlaşması"
+title: "Firefly ile AST SpaceMobile Arasında 1,3 Milyar Dolarlık Roket Motoru Anlaşması"
 description: "Firefly Aerospace, uydu iletişim firması AST SpaceMobile'ın geliştirdiği yeni Blacklift roketi için motor tedarik edecek. 1,3 milyar dolar değerindeki anlaşma, Cuma günü duyuruldu."
 date: 2026-11-06T15:18:10.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Altın fiyatları ABD enflasyon verisi öncesinde yükseldi"
+title: "Altın Fiyatları ABD Enflasyon Verisi Öncesinde Yükseldi"
 description: "Asya piyasalarındaki işlemlerde ons altın yüzde 0,6 değer kazanarak 3.677,09 dolara çıktı. Yatırımcılar, Fed'in faiz kararı için veri sağlayacak olan ABD kişisel tüketim harcamaları verisini bekliyor."
 date: 2026-12-21T02:01:00.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "43,33 $"
   - etiket: "Ocak Faiz Artış Olasılığı"
     deger: "yüzde 84"
-tablo: {"baslik":"Değerli metallerde günlük değişim","sutunlar":["Metal","Fiyat (Ons/Dolar)","Günlük Artış"],"satirlar":[["Altın (Spot)","3.677,09","yüzde 0,6"],["Gümüş","43,33","yüzde 1,0"],["Platin","1.343,92","yüzde 1,4"],["Palladyum","941,15","yüzde 1,9"]]}
+tablo: {"baslik":"Değerli Metallerde Günlük Değişim","sutunlar":["Metal","Fiyat (Ons/Dolar)","Günlük Artış"],"satirlar":[["Altın (Spot)","3.677,09","yüzde 0,6"],["Gümüş","43,33","yüzde 1,0"],["Platin","1.343,92","yüzde 1,4"],["Palladyum","941,15","yüzde 1,9"]]}
 why_matters: "ABD enflasyon verileri, Fed'in faiz artırım hızını belirleyeceği için altın fiyatlarının kısa vadeli yönü üzerinde doğrudan etkili oluyor."
 key_points:
   - "Spot altın ons başına 3.677,09 dolara yükseldi"

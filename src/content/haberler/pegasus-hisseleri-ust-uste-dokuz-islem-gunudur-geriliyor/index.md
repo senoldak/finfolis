@@ -1,5 +1,5 @@
 ---
-title: "Pegasus hisseleri üst üste dokuz işlem günüdür geriliyor"
+title: "Pegasus Hisseleri Üst Üste Dokuz İşlem Günüdür Geriliyor"
 description: "Pegasus hisseleri 16 Ekim 2026 tarihinde 127,70 TL seviyesinden kapanarak üst üste dokuz işlem günüdür değer kaybediyor. Bu süreçte toplam değişim yüzde -10,6 olarak gerçekleşti."
 date: 2026-10-15T21:00:00.000Z
 category: "borsa"

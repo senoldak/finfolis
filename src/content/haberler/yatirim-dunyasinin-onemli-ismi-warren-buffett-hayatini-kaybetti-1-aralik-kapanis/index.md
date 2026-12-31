@@ -1,5 +1,5 @@
 ---
-title: "Yatırım dünyasının önemli ismi Warren Buffett hayatını kaybetti · 1 Aralık, kapanış"
+title: "Yatırım Dünyasının Önemli İsmi Warren Buffett Hayatını Kaybetti · 1 Aralık, Kapanış"
 description: "Yatırım dünyasının saygın isimlerinden Warren Buffett 96 yaşında vefat etti. Öte yandan, Nvidia çiplerinin ihracat kısıtlamalarına rağmen Çin'e ulaştığına dair bulgular gündeme geldi."
 date: 2026-12-02T03:15:16.000Z
 category: "piyasalar"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Aralık 2026"
   olay: "Nvidia CEO'su Jensen Huang'ın yapay zeka çip ihracatı konusundaki kongre görüşmesi."
-grafik: {"baslik":"Nvidia sunucularının Çin'deki dağılımı","simge":"sepet","birimEtiket":"adet","birim":20,"satirlar":[{"etiket":"Toplam Sunucu","metin":"400","deger":400},{"etiket":"Blackwell İşlemcili","metin":"28","deger":28}]}
+grafik: {"baslik":"Nvidia Sunucularının Çin'deki Dağılımı","simge":"sepet","birimEtiket":"adet","birim":20,"satirlar":[{"etiket":"Toplam Sunucu","metin":"400","deger":400},{"etiket":"Blackwell İşlemcili","metin":"28","deger":28}]}
 why_matters: "Warren Buffett'ın vefatı yatırım dünyasında bir dönemi kapatırken, Nvidia'ya yönelik ihracat kısıtlamaları ve piyasa hareketleri teknoloji sektöründeki düzenleyici süreçlerin önemini vurguluyor."
 key_points:
   - "Warren Buffett 96 yaşında hayatını kaybetti."

@@ -5,7 +5,7 @@ cover: ./cover.png
 coverAlt: "TÜFE sepetinde her 100 liranın 24,44 lirası gıdaya ayrılıyor"
 coverSitede: false
 uretim: yazi-isleri
-title: "TÜFE sepetinde her 100 liranın 24,44 lirası gıdaya gidiyor"
+title: "TÜFE Sepetinde Her 100 Liranın 24,44 Lirası Gıdaya Gidiyor"
 description: "TÜFE ağırlıklarını 100 liralık bir harcama gibi okuyup Aralık 2025 sepetini Eylül 2026 fiyatlarıyla yeniden hesapladık; 2006'dan bu yana sepetin içinde hangi kalemlerin büyüyüp hangilerinin küçüldüğünü izledik."
 category: ekonomi
 why_matters: "Enflasyon verisi, ülke genelindeki ortalama bir harcama sepetinin fiyatını ölçüyor. Sepetin ağırlıklarını bilmek, kendi bütçenizin bu ortalamayla ne kadar örtüştüğünü görmenize yardımcı olur."
@@ -27,7 +27,7 @@ TÜFE, ülke genelindeki toplam tüketim harcamasının dağılımına göre ağ
 ![Pay grafiği: 2026 yılı sepetinde dört grup harcamanın yarısından fazlasını tutuyor: Ağırlık: Gıda: %24,44, Ulaştırma: %16,62, Konut: %11,40, Lokanta: %11,13, Diğer: %36,38.](./graf-1.svg)
 *TÜFE ana grup ağırlıkları, 2026 yılı, yüzde. Kaynak: TÜİK.*
 
-## 2026'nın yüz lirası
+## 2026'nın Yüz Lirası
 
 TÜİK 2026'dan itibaren TÜFE'yi on üç ana harcama grubuyla yayımlıyor. Ağırlıklarına göre sıraladığımızda ilk dört grup sepetin yarısından fazlasını tutuyor: gıda ve alkolsüz içecekler 24,44 lira, ulaştırma 16,62 lira, konut (kira, su, elektrik, gaz ve diğer yakıtlar) 11,40 lira, lokantalar ve konaklama hizmetleri 11,13 lira. Bu dört grubun dışında kalan dokuz grup birlikte 36,38 lira ediyor.
 
@@ -35,7 +35,7 @@ Dokuz grubun içinde ağırlığı en yüksek olanlar mobilya ve ev ekipmanı (7
 
 Sağlık ve eğitim hizmetleri birlikte 4,81 lira tutuyor; bu, tek başına giyim ve ayakkabı grubunun 7,90 liralık ağırlığından az. Bu iki grubun sepetteki yeri, fiyat değişimlerinin genel endekse etkisinin de görece küçük kalacağı anlamına geliyor; aşağıdaki hesap bunu gösteriyor.
 
-## Sepet dokuz ayda ne kadar pahalandı
+## Sepet Dokuz Ayda Ne Kadar Pahalandı
 
 TÜİK'in yöntem belgesine göre bir yılın ağırlık yapısı bir önceki yılın aralık ayında oluşturuluyor ve yıl içinde değişmiyor. Belgenin ifadesiyle ağırlık yapısı “2026 yılı boyunca sabit tutulmaktadır.” Bu, bir hesabı mümkün kılıyor: Aralık 2025 fiyatlarıyla 100 lira tutan sepeti, her grubun kendi fiyat endeksiyle Eylül 2026'ya taşıyabiliriz.
 
@@ -46,7 +46,7 @@ Artışın gruplara dağılımı şöyle. En büyük pay 5,44 lira ile ulaştır
 ![Şelale grafik: Aralık 2025’in sepetindeki artışın en büyük parçası ulaştırma ve gıdadan geldi: Gruplar: Ulaştırma: 5,44, Gıda: 5,34, Konut: 3,68, Lokanta ve konaklama: 2,76, Mobilya ve ev ekipmanı: 1,51, Diğer sekiz grup: 5,58; Toplam: Toplam artış: 24,31.](./graf-2.svg)
 *Aralık 2025 fiyatlarıyla yüz lira tutan sepetin Eylül 2026’ya kadarki artışı, TL. Kaynak: TÜİK.*
 
-## Ağırlık büyük, artış küçük olabilir
+## Ağırlık Büyük, Artış Küçük Olabilir
 
 Bir grubun enflasyona katkısı, yalnızca sepetteki ağırlığına değil, fiyatının ne kadar arttığına da bağlı.
 
@@ -56,7 +56,7 @@ Giyim ise tersini gösteriyor. 7,90 liralık ağırlığıyla sepetin önemli bi
 
 Yani en büyük grubun sepeti en çok pahalandıracağı beklentisi her zaman tutmuyor. Sepette küçük yer tutan ama fiyatı hızlı artan bir grup, büyük ama yavaş artan bir grubun katkısına yaklaşabiliyor.
 
-## Uzun iz: 2006–2025
+## Uzun İz: 2006–2025
 
 Geçmişe dönüp baktığımızda, TÜİK'in eski sınıflamasındaki on iki grubun ağırlıklarını ulaşabildiğimiz en eski aralık bülteni olan Aralık 2006 bülteninden ve Aralık 2025 bülteninden aldık. İki yıl da aynı sınıflamayla ölçüldüğü için doğrudan karşılaştırılabiliyor.
 
@@ -69,7 +69,7 @@ Değişimlerin nedenini ağırlık tablosu tek başına söylemiyor. Bir grubun 
 ![Eğim grafiği: Eski sınıflamada ulaştırmanın payı büyüdü, gıdanınki küçüldü: 2006 yılında: Gıda: 27,68, Konut: 16,29, Ulaştırma: 10,48, Lokanta ve oteller: 6,74, Giyim: 8,28, Alkol ve tütün: 5,62, Haberleşme: 4,55, Sağlık: 2,54; 2025 yılında: Gıda: 24,97, Konut: 15,22, Ulaştırma: 15,34, Lokanta ve oteller: 8,32, Giyim: 7,16, Alkol ve tütün: 3,52, Haberleşme: 3,62, Sağlık: 4,09.](./graf-3.svg)
 *TÜFE ana grup ağırlığı, yüzde. Kaynak: TÜİK.*
 
-## Son on yıl, yeni sınıflamayla
+## Son On Yıl, Yeni Sınıflamayla
 
 2026'da sınıflama değişti. TÜİK'in ağırlık tablosundaki nota göre “geriye dönük tüm hesaplamalar (ağırlıklar da dahil olmak üzere)” yeni sınıflamaya göre yeniden yapıldı. Bu sayede 2016 yılını ve 2026 yılını aynı gruplarla karşılaştırmak mümkün.
 
@@ -82,7 +82,7 @@ Lokanta ve konaklamanın ağırlığı bu on yılda düz bir çizgi izlemedi. 20
 ![Sütun grafik: Lokanta ve konaklamanın ağırlığı en çok 2026 yılında arttı: Lokanta ve konaklama: 2016 yılında 7,47, 2017 yılında 8,05, 2018 yılında 7,27, 2019 yılında 7,86, 2020 yılında 8,67, 2021 yılında 5,91, 2022 yılında 7,11, 2023 yılında 7,82, 2024 yılında 8,17, 2025 yılında 8,32, 2026 yılında 11,13.](./graf-4.svg)
 *Yeni sınıflamada ağırlık, yüzde. Kaynak: TÜİK.*
 
-## Temsilî sepeti okumak
+## Temsilî Sepeti Okumak
 
 Temsilî sepet ifadesini doğru okumak gerekiyor: bu sepet ülke genelindeki toplam tüketim harcamasının dağılımıdır, tek bir hanenin harcama listesi değildir.
 
@@ -94,7 +94,7 @@ Aynı mantık ulaştırma için de geçerli. Ulaştırmanın 16,62 liralık pay�
 
 Üçüncü nokta, sepetin yıl içinde sabit olmasından geliyor. Ağırlıklar 2026 yılı boyunca değişmiyor; haneler pahalanan bir kalemden daha az alsa bile endeks aynı miktarları fiyatlamayı sürdürüyor. Bizim 124,31 liralık hesabımız da aynı varsayıma dayanıyor: Aralık 2025'in sepeti, Eylül 2026'da aynen satın alınsaydı ne tutardı?
 
-## Sepeti ölçerken karşılaşılan sınırlar
+## Sepeti Ölçerken Karşılaşılan Sınırlar
 
 Birincisi sınıflama. Eski on iki gruplu sınıflama ile yeni on üç gruplu sınıflama birebir örtüşmüyor; örneğin eski haberleşme grubu ile yeni bilgi ve iletişim grubu aynı kapsamda değil. Bu yüzden 2006–2025 karşılaştırmasını eski sınıflamayla, 2016–2026 karşılaştırmasını yeni sınıflamayla ayrı yaptık ve ikisini birbirine bağlamadık.
 
@@ -104,7 +104,7 @@ Birincisi sınıflama. Eski on iki gruplu sınıflama ile yeni on üç gruplu s�
 
 Dördüncüsü liraya çevirme. Ağırlıklar TÜİK'in tablolarında para birimiyle değil, toplamı yüze eşit yüzde paylar olarak yayımlanıyor. Onları yüz liralık bir sepetin liraları gibi okumak bizim anlatım tercihimiz; rakamların kendisi değişmiyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 2016 yılı, 2025 yılı ve 2026 yılı ana grup ağırlıklarını ve 2025 yılı temelli TÜFE endekslerini Türkiye Cumhuriyet Merkez Bankası (TCMB) Elektronik Veri Dağıtım Sistemi'nden (EVDS) çektik. Eski sınıflamadaki 2006 yılı ve 2025 yılı ağırlıklarını TÜİK'in Aralık 2006 ve Aralık 2025 haber bültenlerinin tablolarından aldık. Ağırlıkları, toplamı yüz olduğu için 100 liralık harcamanın lira karşılığı olarak okuduk. Sepeti fiyatlamak için her grubun 2026 yılı ağırlığını, o grubun Eylül 2026 endeksinin Aralık 2025 endeksine oranıyla çarptık; artış bu tutar ile ağırlık arasındaki farktır. Bu yöntem, TÜİK'in yöntem belgesinde anlatılan aralık ayına güncellenmiş ve yıl boyunca sabit ağırlık yapısına dayanıyor.
 

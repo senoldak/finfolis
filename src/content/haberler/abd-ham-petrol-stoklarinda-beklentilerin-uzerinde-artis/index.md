@@ -1,5 +1,5 @@
 ---
-title: "ABD ham petrol stoklarında beklentilerin üzerinde artış"
+title: "ABD Ham Petrol Stoklarında Beklentilerin Üzerinde Artış"
 description: "ABD Enerji Bilgi İdaresi, ticari ham petrol stoklarının 3 Aralık 2026 itibarıyla 3,288 milyon varil arttığını bildirdi. Bu rakam, piyasanın 1 milyon varillik artış beklentisini yaklaşık üç kat aşarak arz fazlası sinyali verdi."
 date: 2026-12-03T11:00:29.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "1,000 milyon varil"
   - etiket: "Önceki hafta artışı"
     deger: "1,109 milyon varil"
-tablo: {"baslik":"ABD ham petrol stok değişim karşılaştırması","sutunlar":["Dönem/Beklenti","Stok Değişimi (Milyon Varil)"],"satirlar":[["Güncel Veri (3 Aralık 2026)","3,288"],["Piyasa Beklentisi","1,000"],["Önceki Hafta","1,109"]]}
+tablo: {"baslik":"ABD Ham Petrol Stok Değişim Karşılaştırması","sutunlar":["Dönem/Beklenti","Stok Değişimi (Milyon Varil)"],"satirlar":[["Güncel Veri (3 Aralık 2026)","3,288"],["Piyasa Beklentisi","1,000"],["Önceki Hafta","1,109"]]}
 why_matters: "Ham petrol stoklarındaki beklenmedik artış, arzın talepten fazla olduğunu göstererek petrol fiyatlarında düşüşe ve enerji maliyetlerinde değişime yol açabilir."
 cover: kapak.png
 coverAlt: "Küresel · ABD ham petrol stoklarında beklentilerin üzerinde artış"

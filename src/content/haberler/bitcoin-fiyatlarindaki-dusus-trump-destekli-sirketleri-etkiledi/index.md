@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin fiyatlarındaki düşüş Trump destekli şirketleri etkiledi"
+title: "Bitcoin Fiyatlarındaki Düşüş Trump Destekli Şirketleri Etkiledi"
 description: "Bitcoin fiyatlarında yaşanan gerileme, Trump ailesinin desteklediği iki şirketin finansal planlarını ve hisse değerlerini etkiledi. Yatırımcılar yaklaşık 2,9 milyar dolar kayıp yaşarken, şirketler operasyonel değişikliklere gitme kararı aldı."
 date: 2026-12-17T11:08:29.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Aralık 2026"
   olay: "American Bitcoin şirketinin madencilik filosunun yüzde 70'inin çevrim dışı kalması"
-tablo: {"baslik":"Şirketlerin yılbaşından bu yana değer kaybı","sutunlar":["Şirket","Değer Kaybı"],"satirlar":[["American Bitcoin","yüzde 83"],["Trump Media","yüzde 77"]]}
+tablo: {"baslik":"Şirketlerin Yılbaşından Bu Yana Değer Kaybı","sutunlar":["Şirket","Değer Kaybı"],"satirlar":[["American Bitcoin","yüzde 83"],["Trump Media","yüzde 77"]]}
 why_matters: "Kripto piyasasındaki düşüş, siyasi figürlerin desteklediği şirketlerin finansal yapılarını etkileyerek, sektördeki düzenlemeler ve çıkar çatışması tartışmalarını gündeme getiriyor."
 key_points:
   - "Yatırımcılar yaklaşık 2,9 milyar dolar zarar etti."

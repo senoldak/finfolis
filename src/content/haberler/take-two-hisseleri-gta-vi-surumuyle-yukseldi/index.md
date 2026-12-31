@@ -1,5 +1,5 @@
 ---
-title: "Take-Two hisseleri GTA VI sürümüyle yükseldi"
+title: "Take-Two Hisseleri GTA VI Sürümüyle Yükseldi"
 description: "Grand Theft Auto VI oyununun dünya çapında piyasaya çıkışının ardından Take-Two Interactive hisseleri 18 Kasım 2026'da yüzde 8'den fazla değer kazandı. Oyun, oyuncular ve eleştirmenlerden olumlu tepkiler alırken Metacritic üzerinde 99 puan elde etti."
 date: 2026-11-18T14:32:00.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Alman MTU Aero Engines Melrose Industries için teklif hazırlığında"
+title: "Alman MTU Aero Engines Melrose Industries İçin Teklif Hazırlığında"
 description: "Alman imalat devi, Amerikan şirketleriyle birlikte Melrose Industries'e talip oldu. Şirketin değeri 8,6 milyar sterlin."
 date: 2026-12-18T18:05:49.000Z
 category: "piyasalar"

@@ -1,5 +1,5 @@
 ---
-title: "Apple, iç güncelleme nedeniyle yaşanan kesintilerin ardından servisleri eski haline getirmek için çalışıyor"
+title: "Apple, İç Güncelleme Nedeniyle Yaşanan Kesintilerin Ardından Servisleri Eski Haline Getirmek İçin Çalışıyor"
 description: "Apple, iç yazılım güncellemesi nedeniyle iCloud ve Apple Pay gibi müşteri servislerini etkileyen bir kesinti yaşadığını ve sistemleri eski haline getirmek için çalıştığını açıkladı. Şirket, sorunun bir siber saldırı kaynaklı olmadığını belirtti."
 date: 2026-11-17T22:59:00.000Z
 category: "ekonomi"
@@ -15,7 +15,7 @@ rakamlar:
 sirada:
   tarih: "17 Kasım 2026"
   olay: "Apple servislerinde yaşanan kesintiler ve ardından yapılan açıklamalar"
-grafik: {"baslik":"Downdetector kullanıcı bildirimleri","simge":"banka","birimEtiket":"bildirim","birim":200,"satirlar":[{"etiket":"Apple Pay","metin":"2.300","deger":2300},{"etiket":"iCloud","metin":"1.800","deger":1800}]}
+grafik: {"baslik":"Downdetector Kullanıcı Bildirimleri","simge":"banka","birimEtiket":"bildirim","birim":200,"satirlar":[{"etiket":"Apple Pay","metin":"2.300","deger":2300},{"etiket":"iCloud","metin":"1.800","deger":1800}]}
 why_matters: "Apple servislerinde yaşanan aksaklıklar kullanıcıların müşteri hizmetlerine erişimini geçici olarak etkiledi."
 key_points:
   - "Apple Pay ile ilgili yaklaşık 2.300 kullanıcı bildirimi kaydedildi."

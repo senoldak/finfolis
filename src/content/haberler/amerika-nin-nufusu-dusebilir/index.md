@@ -1,5 +1,5 @@
 ---
-title: "Amerika'nın nüfusu düşebilir"
+title: "Amerika'nın Nüfusu Düşebilir"
 description: "Brookings Enstitüsü'nün hazırladığı rapora göre Amerika'nın nüfusu 2026 yılında gerileyebilir. Bu durum gerçekleşirse ülkede 1918 yılından bu yana ilk kez nüfus azalması yaşanacak."
 date: 2026-12-02T19:59:47.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Wonder halka arz için gizli başvuruda bulundu"
+title: "Wonder Halka Arz İçin Gizli Başvuruda Bulundu"
 description: "Gıda girişimi Wonder, halka arz sürecini başlatmak üzere gizli bir başvuruda bulunduğunu açıkladı. Şirket, 2018 yılında girişimci Marc Lore tarafından kurulmuştu."
 date: 2026-11-05T16:27:10.000Z
 category: "piyasalar"

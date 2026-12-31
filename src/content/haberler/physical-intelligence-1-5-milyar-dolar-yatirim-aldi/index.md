@@ -1,5 +1,5 @@
 ---
-title: "Physical Intelligence 1,5 milyar dolar yatırım aldı"
+title: "Physical Intelligence 1,5 Milyar Dolar Yatırım Aldı"
 description: "Robotik girişimi Physical Intelligence, 20,6 milyar dolar değerleme üzerinden 1,5 milyar doların üzerinde yeni yatırım topladı. Şirket, robotların karmaşık görevleri yerine getirmesini sağlayan Pi 1 adlı yeni yapay zekâ modelini tanıttı."
 date: 2026-12-16T19:55:49.000Z
 category: "ekonomi"
@@ -17,7 +17,7 @@ rakamlar:
 sirada:
   tarih: "16 Aralık 2026"
   olay: "Şirket yeni yatırım turunu ve Pi 1 modelini duyurdu."
-grafik: {"baslik":"İnsan müdahalesi olmadan çalışma süresi","simge":"banka","birimEtiket":"dakika","birim":0.5,"satirlar":[{"etiket":"Önceki model","metin":"0,65","deger":0.65},{"etiket":"Pi 1 modeli","metin":"7","deger":7}]}
+grafik: {"baslik":"İnsan Müdahalesi Olmadan Çalışma Süresi","simge":"banka","birimEtiket":"dakika","birim":0.5,"satirlar":[{"etiket":"Önceki model","metin":"0,65","deger":0.65},{"etiket":"Pi 1 modeli","metin":"7","deger":7}]}
 why_matters: "Şirketin geliştirdiği yeni model, robotların insan müdahalesi olmadan daha uzun süreli ve karmaşık görevleri yerine getirebilmesine olanak tanıyor."
 key_points:
   - "Şirket 1,5 milyar dolar yeni yatırım aldı."

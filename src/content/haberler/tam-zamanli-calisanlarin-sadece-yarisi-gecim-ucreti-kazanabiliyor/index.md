@@ -1,5 +1,5 @@
 ---
-title: "Tam zamanlı çalışanların sadece yarısı geçim ücreti kazanabiliyor"
+title: "Tam Zamanlı Çalışanların Sadece Yarısı Geçim Ücreti Kazanabiliyor"
 description: "Araştırmaya göre ABD'de tam zamanlı çalışanların geçim ücreti kazanma oranı 2021 yılından bu yana beş puan düştü. 2025 yılında çalışanların yüzde 50,7'si temel ihtiyaçlarını karşılayabildi."
 date: 2026-12-09T15:46:26.000Z
 category: "ekonomi"

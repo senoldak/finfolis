@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin ETF'lerine yılın sondan bir önceki gününde 53 milyon dolar girdi"
+title: "Bitcoin ETF'lerine Yılın Sondan Bir Önceki Gününde 53 Milyon Dolar Girdi"
 description: "ABD spot Bitcoin borsa yatırım fonları (ETF), 30 Aralık 2026'da 53 milyon dolarlık net giriş kaydetti. Yatırımcılar 2026 yılı genelinde ise fonlardan toplam 7,34 milyar dolar çekti."
 date: 2026-12-31T08:38:29.000Z
 category: "kripto"
@@ -10,7 +10,7 @@ kaynakIzi: "v1.PtGBmEF3bdP1L/vP.4MIC+qlB6TcKkuljTD317OrBj2gtLLCjDg9kQuDC8DyW1l3w
 rakamlar:
   - etiket: "ABD 10 yıllık tahvil getirisi"
     deger: "yüzde 5,06"
-tablo: {"baslik":"30 Aralık 2026 tarihli ETF akışları","sutunlar":["Fon Adı","Net Akış (Milyon $)"],"satirlar":[["Fidelity (FBTC)","56,7"],["Grayscale (BTC)","3,0"],["Morgan Stanley (MSBT)","2,2"],["BlackRock (IBIT)","-8,7"]]}
+tablo: {"baslik":"30 Aralık 2026 Tarihli ETF Akışları","sutunlar":["Fon Adı","Net Akış (Milyon $)"],"satirlar":[["Fidelity (FBTC)","56,7"],["Grayscale (BTC)","3,0"],["Morgan Stanley (MSBT)","2,2"],["BlackRock (IBIT)","-8,7"]]}
 why_matters: "Bitcoin ETF'leri, 2024'teki lansmanlarından bu yana ilk kez yılı net para çıkışıyla kapatmaya hazırlanırken, yüksek tahvil getirileri riskli varlıklara olan iştahı baskılamaya devam ediyor."
 key_points:
   - "Spot Bitcoin ETF'lerine Çarşamba günü 53 milyon dolar net giriş oldu."

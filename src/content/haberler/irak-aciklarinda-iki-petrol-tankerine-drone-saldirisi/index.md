@@ -1,5 +1,5 @@
 ---
-title: "Irak açıklarında iki petrol tankerine drone saldırısı"
+title: "Irak Açıklarında İki Petrol Tankerine Drone Saldırısı"
 description: "Körfez bölgesinde artan saldırılar kapsamında, 20 Aralık'ta Irak açıklarında iki tanker hasar aldı. Olay, bölgedeki güvenlik risklerinin petrol sevkiyatı üzerindeki etkisini yeniden gündeme getirdi."
 date: 2026-12-21T07:30:00.000Z
 category: "piyasalar"
@@ -13,7 +13,7 @@ rakamlar:
 sirada:
   tarih: "21 Aralık 2026"
   olay: "Saldırıların ardından piyasa ve güvenlik değerlendirmelerinin güncellenmesi"
-tablo: {"baslik":"Bazı petrol referans fiyatları","sutunlar":["Petrol Türü","Fiyat (Dolar)"],"satirlar":[["OPEC Sepeti","80,05"],["Hint Sepeti","89,24"],["Murban Ham Petrol","85,37"]]}
+tablo: {"baslik":"Bazı Petrol Referans Fiyatları","sutunlar":["Petrol Türü","Fiyat (Dolar)"],"satirlar":[["OPEC Sepeti","80,05"],["Hint Sepeti","89,24"],["Murban Ham Petrol","85,37"]]}
 why_matters: "Irak'ın petrol ihracatında Hürmüz Boğazı'na olan yüksek bağımlılığı, bölgedeki güvenlik risklerinin ülkenin üretim hedefleri ve sevkiyatı üzerindeki etkisini artırıyor."
 key_points:
   - "Irak açıklarında iki tanker drone saldırısıyla hasar gördü."

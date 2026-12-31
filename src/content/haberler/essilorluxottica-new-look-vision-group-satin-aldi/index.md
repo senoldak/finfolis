@@ -1,5 +1,5 @@
 ---
-title: "EssilorLuxottica, New Look Vision Group'u satın aldı"
+title: "EssilorLuxottica, New Look Vision Group'u Satın Aldı"
 description: "İtalyan-Fransız gözlük devi Kuzey Amerikalı perakendeciyi bünyesine katıyor. New Look Vision Group, 2025 yılında 380 milyon euro konsolide gelir bildirdi."
 date: 2026-12-24T07:27:33.000Z
 category: "ekonomi"

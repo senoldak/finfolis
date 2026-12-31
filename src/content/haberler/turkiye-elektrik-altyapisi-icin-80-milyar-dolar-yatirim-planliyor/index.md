@@ -1,5 +1,5 @@
 ---
-title: "Türkiye elektrik altyapısı için 80 milyar dolar yatırım planlıyor"
+title: "Türkiye Elektrik Altyapısı İçin 80 Milyar Dolar Yatırım Planlıyor"
 description: "Türkiye, enerji iletim ve dağıtım altyapısını güçlendirmek amacıyla 2035 yılına kadar yaklaşık 80 milyar dolar yatırım yapmayı planlıyor. Bu plan, Enerji ve Tabii Kaynaklar Bakan Yardımcısı Nevzat Şatıroğlu tarafından açıklandı."
 date: 2026-10-20T09:52:26.000Z
 category: "ekonomi"

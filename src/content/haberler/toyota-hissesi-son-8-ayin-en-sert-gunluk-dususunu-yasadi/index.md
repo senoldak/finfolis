@@ -1,5 +1,5 @@
 ---
-title: "Toyota hissesi son 8 ayın en sert günlük düşüşünü yaşadı"
+title: "Toyota Hissesi Son 8 Ayın En Sert Günlük Düşüşünü Yaşadı"
 description: "Toyota hissesi, 6 Kasım 2026 günü bir önceki kapanışa göre yüzde 5,5 gerileyerek 3.338 yen seviyesinden kapandı."
 date: 2026-11-05T21:00:00.000Z
 category: "borsa"

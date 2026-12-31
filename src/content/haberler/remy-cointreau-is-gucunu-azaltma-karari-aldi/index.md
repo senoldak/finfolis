@@ -1,5 +1,5 @@
 ---
-title: "Remy Cointreau iş gücünü azaltma kararı aldı"
+title: "Remy Cointreau İş Gücünü Azaltma Kararı Aldı"
 description: "Fransız içecek grubu Remy Cointreau, kârındaki düşüşün ardından dünya genelindeki çalışan sayısını yüzde 15 azaltmayı planlıyor. Şirket, bu adımla operasyonel verimliliği artırmayı ve borç yükünü hafifletmeyi hedefliyor."
 date: 2026-11-25T20:41:20.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "31 Mart 2027"
   olay: "Mali yıl sonu finansal sonuçları"
-grafik: {"baslik":"Mali dönem satış verileri","simge":"sepet","birimEtiket":"milyon avro","birim":50,"satirlar":[{"etiket":"Toplam satış","metin":"511","deger":511},{"etiket":"Konyak satışları","metin":"115","deger":115}]}
+grafik: {"baslik":"Mali Dönem Satış Verileri","simge":"sepet","birimEtiket":"milyon avro","birim":50,"satirlar":[{"etiket":"Toplam satış","metin":"511","deger":511},{"etiket":"Konyak satışları","metin":"115","deger":115}]}
 why_matters: "Küresel ticaret gerilimlerinin ve gümrük vergilerinin, uluslararası faaliyet gösteren şirketlerin kârlılık ve istihdam stratejileri üzerindeki etkisini göstermesi bakımından önem taşıyor."
 key_points:
   - "Çalışan sayısında yüzde 15 azalma planlanıyor"

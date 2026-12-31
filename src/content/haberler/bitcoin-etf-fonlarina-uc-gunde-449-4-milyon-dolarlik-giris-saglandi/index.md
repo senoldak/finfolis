@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin ETF fonlarına üç günde 449,4 milyon dolarlık giriş sağlandı"
+title: "Bitcoin ETF Fonlarına Üç Günde 449,4 Milyon Dolarlık Giriş Sağlandı"
 description: "ABD merkezli spot Bitcoin borsa yatırım fonları, üç işlem gününde toplam 449,4 milyon dolarlık net giriş kaydetti. Fonlar yıl genelinde ise yaklaşık 7,4 milyar dolarlık net çıkışla karşı karşıya."
 date: 2026-12-29T08:29:09.000Z
 category: "kripto"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "2026 yılının sonu"
   olay: "Yılın kalan üç işlem gününün tamamlanması"
-tablo: {"baslik":"Bitcoin ETF fonlarında 2026 yılı verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Üç günlük net giriş","449,4 milyon dolar"],["Yıllık net çıkış","7,4 milyar dolar"],["Aralık işlem hacmi","60,4 milyar dolar"],["Toplam net varlık","56,1 milyar dolar"]]}
+tablo: {"baslik":"Bitcoin ETF Fonlarında 2026 Yılı Verileri","sutunlar":["Gösterge","Değer"],"satirlar":[["Üç günlük net giriş","449,4 milyon dolar"],["Yıllık net çıkış","7,4 milyar dolar"],["Aralık işlem hacmi","60,4 milyar dolar"],["Toplam net varlık","56,1 milyar dolar"]]}
 why_matters: "Bitcoin ETF'lerindeki giriş-çıkış hareketleri, kurumsal yatırımcıların kripto varlıklara olan ilgisini ve piyasa duyarlılığını yansıtan önemli bir gösterge olarak takip ediliyor."
 key_points:
   - "Spot Bitcoin ETF'leri üç günde 449,4 milyon dolar net giriş sağladı."
@@ -30,15 +30,15 @@ coverAlt: "Küresel · Bitcoin ETF fonlarına üç günde 449,4 milyon dolarlık
 coverSitede: false
 ---
 
-### Toparlanma süreci devam ediyor
+### Toparlanma Süreci Devam Ediyor
 
 ABD merkezli spot Bitcoin borsa yatırım fonları (ETF), üst üste üç işlem gününde toplam 449,4 milyon dolarlık net giriş kaydetti. SoSoValue verilerine göre, 28 Aralık'ta gerçekleşen 147,9 milyon dolarlık giriş, Noel arifesinde görülen 281,7 milyon dolarlık girişin ardından geldi. Bu hareketlilik, fonların yıl sonuna doğru yaşadığı toparlanma sürecini destekledi.
 
-### Yıl genelinde net çıkış eğilimi
+### Yıl Genelinde Net Çıkış Eğilimi
 
 Fonlar, 2026 yılı genelinde 7,4 milyar dolarlık net çıkış kaydetti. Yılın bitimine üç işlem günü kala, fonlar 2024 yılının Ocak ayında piyasaya sürülmelerinden bu yana ilk kez yıllık bazda net bir açık vermeye hazırlanıyor. Diğer yandan, Aralık ayındaki toplam işlem hacmi 60,4 milyar dolara ulaşarak Mart ayından bu yana görülen en yüksek aylık seviyeye yükseldi. Aralık ayında fonlardan 1,55 milyar dolarlık net çıkış gerçekleşirken, Kasım ayında 6,2 milyar dolarlık rekor bir çıkış yaşanmıştı. Dördüncü çeyrekte yatırımcıların fonlardan çektiği miktar yaklaşık 8,3 milyar doları buldu. Toplam net varlıklar ise Ocak ayı sonundaki 107 milyar dolar seviyesinden yaklaşık yüzde 48 düşüşle 56,1 milyar dolara geriledi.
 
-### Yatırımcı tabanında direnç vurgusu
+### Yatırımcı Tabanında Direnç Vurgusu
 
 CoinShares araştırma başkanı James Butterfill, yaşanan geri çekilmelerin, spot Bitcoin ETF'lerinin ilk iki yılda çektiği 56,6 milyar dolarlık toplam girişin sadece yüzde 13'üne denk geldiğini belirtti. Butterfill, Bitcoin fiyatlarındaki düşüş göz önüne alındığında, yatırımcı tabanının gösterdiği direncin, yaşanan çıkışların kendisinden daha dikkat çekici olduğunu ifade etti.
 

@@ -1,5 +1,5 @@
 ---
-title: "SpaceX bireysel yatırımcılara rekor halka arzda daha büyük pay ayırdı"
+title: "SpaceX Bireysel Yatırımcılara Rekor Halka Arzda Daha Büyük Pay Ayırdı"
 description: "Uzay şirketi SpaceX, 75 milyar dolarlık halka arzının yüzde 20 ile 25 kadarını bireysel yatırımcılara ayırdı. Şirket hisseleri 11 Haziran 2026 tarihinde Nasdaq borsasında işlem görmeye başladı."
 date: 2026-11-29T15:34:51.000Z
 category: "borsa"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "12 Haziran 2026"
   olay: "SPCX kodlu hisselerin borsada işlem görmeye başlaması"
-grafik: {"baslik":"Spacex halka arz payı","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Bireysel yatırımcı payı","metin":"25","deger":25},{"etiket":"Genel piyasa normu","metin":"10","deger":10}]}
+grafik: {"baslik":"Spacex Halka Arz Payı","simge":"sepet","birimEtiket":"yüzde","birim":2,"satirlar":[{"etiket":"Bireysel yatırımcı payı","metin":"25","deger":25},{"etiket":"Genel piyasa normu","metin":"10","deger":10}]}
 why_matters: "SpaceX, rekor büyüklükteki halka arzında hisselerin beşte biri ila çeyreğini bireysel yatırımcılara ayırarak geleneksel Wall Street uygulamasının dışına çıktı."
 key_points:
   - "SpaceX 75 milyar dolar toplayarak tarihin en büyük halka arzını gerçekleştirdi."

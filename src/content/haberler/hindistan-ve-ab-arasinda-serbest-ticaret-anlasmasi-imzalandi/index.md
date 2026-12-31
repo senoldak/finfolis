@@ -1,5 +1,5 @@
 ---
-title: "Hindistan ve AB arasında serbest ticaret anlaşması imzalandı"
+title: "Hindistan ve AB Arasında Serbest Ticaret Anlaşması İmzalandı"
 description: "Hindistan ve Avrupa Birliği, 17 Aralık 2026 tarihinde serbest ticaret anlaşmasını resmen imzaladı. Mücevher ve değerli taş ihracatının, anlaşmayla birlikte üç yıl içinde 5 milyar dolara ulaşması hedefleniyor."
 date: 2026-12-17T04:02:21.000Z
 category: "piyasalar"
@@ -14,7 +14,7 @@ rakamlar:
     deger: "2,7 milyar dolar"
   - etiket: "Gümrük vergisi"
     deger: "yüzde 2-4"
-tablo: {"baslik":"Mücevher İhracatı beklentisi","sutunlar":["Dönem","İhracat Değeri"],"satirlar":[["Mevcut","2,7 milyar dolar"],["3 Yıl Sonra","5 milyar dolar"]]}
+tablo: {"baslik":"Mücevher İhracatı Beklentisi","sutunlar":["Dönem","İhracat Değeri"],"satirlar":[["Mevcut","2,7 milyar dolar"],["3 Yıl Sonra","5 milyar dolar"]]}
 why_matters: "Anlaşma, Hindistan'ın mücevher sektöründeki küresel rekabet gücünü artırmayı ve 2040 yılına kadar 100 milyar dolarlık ihracat hedefine ulaşmayı amaçlıyor."
 cover: kapak.png
 coverAlt: "Asya · Hindistan ve AB Arasında Serbest Ticaret Anlaşması İmzalandı"

@@ -54,7 +54,7 @@ const gruplar2 = [
 ];
 const tablo = satirlar.slice(-12).reverse();
 
-const baslik = 'Bütçe dengesi';
+const baslik = 'Bütçe Dengesi';
 const description =
   son && sonK.denge != null
     ? `Genel bütçe dengesi ${ayAdi(son)} ayında ${mt(son.denge, true)}; son 12 aylık birikimli denge ${mt(sonK.denge, true)}, faiz harcamaları ${mt(sonK.faiz!)}. Hazine ve Maliye Bakanlığı verisi.`
@@ -156,7 +156,7 @@ const trilyonBa = (n: number | null) => (n == null ? '–' : sayiYaz(n / 1e9, 2)
 const ydBa = (n: number | null) => (n == null ? '–' : `${n > 0 ? '+' : ''}${yuzdeYaz(n)}`);
 ---
 
-<Base title={`Genel bütçe dengesi: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son || sonK.denge == null}>
+<Base title={`Genel Bütçe Dengesi: ${son ? ayAdi(son) : 'aylık veri'}`} description={description} noindex={!son || sonK.denge == null}>
   <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
   <div class="container veri-sayfa">
     <Breadcrumb yol={yol} />
@@ -195,7 +195,7 @@ const ydBa = (n: number | null) => (n == null ? '–' : `${n > 0 ? '+' : ''}${yu
           </p>
 
           <ZamanGrafik
-            baslik="12 aylık birikimli bütçe dengesi"
+            baslik="12 Aylık Birikimli Bütçe Dengesi"
             ipucu="Milyar TL, her ay için önceki 12 ayın toplamı · Sıfırın altı bütçe açığıdır · Tutarlar enflasyondan arındırılmamıştır"
             kaynak="Kaynak: Hazine ve Maliye Bakanlığı, genel bütçe (TCMB EVDS). 12 aylık toplam: finfolis hesaplaması."
             siklik="ay"
@@ -208,7 +208,7 @@ const ydBa = (n: number | null) => (n == null ? '–' : `${n > 0 ? '+' : ''}${yu
 
           <div class="veri-izgara">
             <section class="bolum">
-              <h2 class="bolum-baslik">Son 12 ay</h2>
+              <h2 class="bolum-baslik">Son 12 Ay</h2>
               <div class="tablo-sarma">
                 <table class="cizelge veri-tablo">
                   <thead>
@@ -237,7 +237,7 @@ const ydBa = (n: number | null) => (n == null ? '–' : `${n > 0 ? '+' : ''}${yu
             </section>
 
             <section class="bolum prose veri-aciklama">
-              <h2 class="bolum-baslik">Bu rakamlar ne anlama geliyor?</h2>
+              <h2 class="bolum-baslik">Bu Rakamlar Ne Anlama Geliyor?</h2>
               <p>
                 Bütçe dengesi, genel bütçe gelirlerinden harcamalarının çıkarılmasıyla bulunur. Sıfırın altı bütçe açığı,
                 üstü bütçe fazlasıdır. Faiz dışı denge ise faiz harcamaları ayrıldıktan sonraki dengedir; yani borç
@@ -256,7 +256,7 @@ const ydBa = (n: number | null) => (n == null ? '–' : `${n > 0 ? '+' : ''}${yu
           </div>
 
           <ZamanGrafik
-            baslik="12 aylık faiz harcamaları"
+            baslik="12 Aylık Faiz Harcamaları"
             ipucu="Milyar TL, her ay için önceki 12 ayın toplamı · Tutarlar enflasyondan arındırılmamıştır"
             kaynak="Kaynak: Hazine ve Maliye Bakanlığı, genel bütçe (TCMB EVDS). 12 aylık toplam: finfolis hesaplaması."
             siklik="ay"
@@ -268,7 +268,7 @@ const ydBa = (n: number | null) => (n == null ? '–' : `${n > 0 ? '+' : ''}${yu
           />
           {butceAyrinti && ba.length > 24 && vergi12 && gider12 && (
             <section class="bolum" id="ayrinti">
-              <h2 class="bolum-baslik">Vergiler ve giderler, son 12 ay ({ayAdi(ba[sonBaI - 11])} – {ayAdi(ba[sonBaI])})</h2>
+              <h2 class="bolum-baslik">Vergiler ve Giderler, Son 12 Ay ({ayAdi(ba[sonBaI - 11])} – {ayAdi(ba[sonBaI])})</h2>
               <p class="veri-notu">
                 Merkezi yönetim bütçesi: vergi gelirleri {trilyonBa(vergi12)} trilyon TL, bütçe giderleri {trilyonBa(gider12)} trilyon
                 TL. Bu bölümdeki rakamlar merkezi yönetim bütçesindendir; yukarıdaki genel bütçe rakamlarından kapsamı biraz
@@ -321,7 +321,7 @@ const ydBa = (n: number | null) => (n == null ? '–' : `${n > 0 ? '+' : ''}${yu
                 </div>
               </div>
               <ZamanGrafik
-                baslik="Vergi ve gider kalemlerinin payı"
+                baslik="Vergi ve Gider Kalemlerinin Payı"
                 ipucu="Yüzde, 12 aylık toplamların vergi gelirleri ya da bütçe giderleri içindeki payı · Grup düğmesiyle geçilir · Sayfada hesaplanır"
                 kaynak="Kaynak: Hazine ve Maliye Bakanlığı (TCMB EVDS); paylar sayfada hesaplanır."
                 siklik="ay"

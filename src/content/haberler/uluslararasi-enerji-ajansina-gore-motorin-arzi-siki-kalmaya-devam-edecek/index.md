@@ -1,5 +1,5 @@
 ---
-title: "Uluslararası Enerji Ajansına göre motorin arzı sıkı kalmaya devam edecek"
+title: "Uluslararası Enerji Ajansına Göre Motorin Arzı Sıkı Kalmaya Devam Edecek"
 description: "Uluslararası Enerji Ajansı, Körfez'deki arz kesintileri nedeniyle motorin piyasasındaki sıkılığın 2027 yılına kadar süreceğini açıkladı. Bu açıklama 14 Ekim 2026 tarihinde yayımlandı."
 date: 2026-10-14T10:14:46.000Z
 category: "ekonomi"

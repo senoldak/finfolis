@@ -1,5 +1,5 @@
 ---
-title: "Adnoc Drilling 1,2 milyar dolarlık ilk Drill-to-Operate sözleşmesini imzaladı"
+title: "Adnoc Drilling 1,2 Milyar Dolarlık İlk Drill-To-Operate Sözleşmesini İmzaladı"
 description: "Adnoc Drilling, Abu Dabi'deki beş petrol ve doğal gaz sahasını kapsayan dört yıllık anlaşma için Adnoc Onshore ile el sıkıştı. Şirket, bu stratejiyle kuyuların sondajdan üretime kadar olan tüm süreçlerini tek elden yönetecek."
 date: 2026-12-23T13:23:22.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "4 Ocak 2027"
   olay: "Sözleşme kapsamındaki çalışmaların başlaması"
-tablo: {"baslik":"Saha bazlı sözleşme dağılımı","sutunlar":["Saha Grubu","Tutar (milyon dolar)"],"satirlar":[["Asab ve Sahil","578"],["Shah, Qusahwira ve Mender","644"]]}
+tablo: {"baslik":"Saha Bazlı Sözleşme Dağılımı","sutunlar":["Saha Grubu","Tutar (milyon dolar)"],"satirlar":[["Asab ve Sahil","578"],["Shah, Qusahwira ve Mender","644"]]}
 why_matters: "Bu strateji, enerji üretim süreçlerinde verimliliği artırarak kuyu yönetimini tek bir merkezde topluyor ve şirketin operasyonel kapasitesini genişletiyor."
 cover: kapak.png
 coverAlt: "Küresel · Adnoc Drilling 1,2 milyar dolarlık ilk Drill-to-Operate sözleşmesini imzaladı"

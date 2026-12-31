@@ -1,5 +1,5 @@
 ---
-title: "Wall Street endeksleri Küba'ya düzenlenen saldırı sonrası değer kaybetti"
+title: "Wall Street Endeksleri Küba'ya Düzenlenen Saldırı Sonrası Değer Kaybetti"
 description: "ABD'nin Küba'daki askeri tesislere yönelik saldırı kararı sonrası piyasalarda satış ağırlıklı bir seyir izlendi. S&P 500 endeksi yüzde 0,5 geriledi."
 date: 2026-12-28T14:45:40.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "3.607 dolar"
   - etiket: "Bitcoin"
     deger: "48.531 dolar"
-tablo: {"baslik":"Bazı hisse senetlerindeki günlük değişimler","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["Carnival","-3,0"],["Royal Caribbean","-3,4"],["Norwegian Cruise Line","-5,3"],["Nvidia","-2,3"],["Advanced Micro Devices","-2,4"]]}
+tablo: {"baslik":"Bazı Hisse Senetlerindeki Günlük Değişimler","sutunlar":["Şirket","Değişim (yüzde)"],"satirlar":[["Carnival","-3,0"],["Royal Caribbean","-3,4"],["Norwegian Cruise Line","-5,3"],["Nvidia","-2,3"],["Advanced Micro Devices","-2,4"]]}
 why_matters: "Jeopolitik gelişmeler ve çip ihracatı kontrollerine ilişkin kararlar, yatırımcıların güvenli limanlara yönelmesine ve küresel piyasalarda hareketliliğe neden oluyor."
 key_points:
   - "S&P 500 endeksi yüzde 0,5 değer kaybetti."

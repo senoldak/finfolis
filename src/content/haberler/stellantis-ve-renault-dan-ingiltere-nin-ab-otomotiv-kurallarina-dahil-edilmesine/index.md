@@ -1,5 +1,5 @@
 ---
-title: "Stellantis ve Renault'dan İngiltere'nin AB otomotiv kurallarına dahil edilmesine destek"
+title: "Stellantis ve Renault'dan İngiltere'nin AB Otomotiv Kurallarına Dahil Edilmesine Destek"
 description: "Stellantis ve Renault yöneticileri, İngiltere'nin AB'nin otomotiv sanayisini korumaya yönelik yeni kurallarına dahil edilmesini destekledi. Ancak yöneticiler, İngiliz hükümetinin Çin'den gelen araç ithalatını sınırlamasını istedi."
 date: 2026-10-12T17:22:05.000Z
 category: "ekonomi"

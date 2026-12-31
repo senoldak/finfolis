@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de gıda enflasyonu yeniden yükseldi"
+title: "İngiltere'de Gıda Enflasyonu Yeniden Yükseldi"
 description: "İngiltere'de süpermarket fiyatları geçen yılın aynı dönemine göre yüzde 2,5 arttı. Tüketiciler artan maliyetler nedeniyle özel tekliflere yöneldi."
 date: 2026-10-13T10:37:00.000Z
 category: "ekonomi"

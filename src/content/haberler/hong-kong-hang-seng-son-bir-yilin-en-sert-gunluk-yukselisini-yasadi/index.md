@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Hang Seng son bir yılın en sert günlük yükselişini yaşadı"
+title: "Hong Kong Hang Seng Son Bir Yılın En Sert Günlük Yükselişini Yaşadı"
 description: "Hong Kong Hang Seng, 5 Kasım 2026 günü bir önceki kapanışa göre yüzde 3,7 yükselerek 24.796,98 puan seviyesinden kapandı."
 date: 2026-11-04T21:00:00.000Z
 category: "borsa"

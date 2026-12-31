@@ -1,5 +1,5 @@
 ---
-title: "Türkiye, COP31 zirvesinde 4 kalkınma bankasıyla 5,1 milyar dolarlık anlaşma imzaladı"
+title: "Türkiye, COP31 Zirvesinde 4 Kalkınma Bankasıyla 5,1 Milyar Dolarlık Anlaşma İmzaladı"
 description: "Türkiye, Antalya'da düzenlenen COP31 iklim zirvesinde dört çok taraflı kalkınma bankasıyla toplam 5,1 milyar dolar değerinde 10 anlaşmaya imza attı. Finansman, yeşil ve dijital dönüşüm ile istihdamı destekleyen projelerde kullanılacak."
 date: 2026-11-12T08:31:32.000Z
 category: "ekonomi"

@@ -1,5 +1,5 @@
 ---
-title: "Japonya'da faizlerin 2027'ye kadar yüzde 2'ye çıkması bekleniyor"
+title: "Japonya'da Faizlerin 2027'ye Kadar Yüzde 2'ye Çıkması Bekleniyor"
 description: "Eski BOJ üyesi Makoto Sakurai, enflasyonun hedefi aşması nedeniyle bankanın politika faizini Temmuz 2027'ye kadar yüzde 2'ye yükseltebileceğini öngördü."
 date: 2026-12-21T08:32:00.000Z
 category: "ekonomi"
@@ -19,7 +19,7 @@ rakamlar:
 sirada:
   tarih: "1 Temmuz 2027"
   olay: "Makoto Sakurai'nin öngörüsüne göre faiz artırımlarının tamamlanması beklenen yaklaşık tarih"
-tablo: {"baslik":"Japonya Merkez Bankası faiz ve enflasyon göstergeleri","sutunlar":["Gösterge","Mevcut Durum","Beklenti / Hedef"],"satirlar":[["Politika Faizi","yüzde 1,5","yüzde 2"],["Çekirdek Enflasyon","yüzde 2,6","yüzde 2"],["Manşet Enflasyon","yüzde 2,6","yüzde 3"]]}
+tablo: {"baslik":"Japonya Merkez Bankası Faiz ve Enflasyon Göstergeleri","sutunlar":["Gösterge","Mevcut Durum","Beklenti / Hedef"],"satirlar":[["Politika Faizi","yüzde 1,5","yüzde 2"],["Çekirdek Enflasyon","yüzde 2,6","yüzde 2"],["Manşet Enflasyon","yüzde 2,6","yüzde 3"]]}
 why_matters: "Japonya'nın uzun süreli düşük faiz politikasından uzaklaşarak faizleri yüzde 2 seviyesine çekme ihtimali, ülkenin enflasyonla mücadelesinde yeni bir aşamayı temsil ediyor."
 key_points:
   - "BOJ politika faizi 18 Aralık 2026'da yüzde 1,5'e çıkarıldı"

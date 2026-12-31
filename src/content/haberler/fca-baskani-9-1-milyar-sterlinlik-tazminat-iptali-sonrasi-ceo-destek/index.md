@@ -1,5 +1,5 @@
 ---
-title: "FCA başkanı, 9,1 milyar sterlinlik tazminat iptali sonrası CEO'ya destek verdi"
+title: "FCA Başkanı, 9,1 Milyar Sterlinlik Tazminat İptali Sonrası CEO'ya Destek Verdi"
 description: "İngiltere'nin finansal denetim kurumu FCA, araç kredisi skandalı nedeniyle planlanan tazminat programını veri hataları gerekçesiyle durdurdu. Kurum başkanı Ashley Alder, istifa baskısı altındaki üst yönetici Nikhil Rathi'ye güven duyduklarını açıkladı."
 date: 2026-12-16T18:34:15.000Z
 category: "ekonomi"

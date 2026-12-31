@@ -1,5 +1,5 @@
 ---
-title: "Advanced Energy Industries gelirini yüzde 50 artırdı"
+title: "Advanced Energy Industries Gelirini Yüzde 50 Artırdı"
 description: "Advanced Energy Industries, çip ve veri merkezi talebinin etkisiyle üçüncü çeyrek gelirini 696,4 milyon dolara yükseltti. Şirket, 2026 yılının tamamına yönelik büyüme beklentisini de yukarı yönlü güncelledi."
 date: 2026-11-29T09:27:24.000Z
 category: "borsa"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "1,425 milyar dolar"
   - etiket: "Brüt kar marjı"
     deger: "yüzde 42,1"
-grafik: {"baslik":"Segment bazlı gelir artışı (milyon dolar)","simge":"banka","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"Yarı iletken ekipmanları","metin":"322,2","deger":322.2},{"etiket":"Veri merkezi bilişim","metin":"256,2","deger":256.2}]}
+grafik: {"baslik":"Segment Bazlı Gelir Artışı (Milyon Dolar)","simge":"banka","birimEtiket":"milyon dolar","birim":20,"satirlar":[{"etiket":"Yarı iletken ekipmanları","metin":"322,2","deger":322.2},{"etiket":"Veri merkezi bilişim","metin":"256,2","deger":256.2}]}
 why_matters: "Şirketin sonuçları, yapay zekâ ve çip üretimi alanındaki donanım talebinin somut bir göstergesi olarak değerlendiriliyor."
 key_points:
   - "Üçüncü çeyrek geliri yıllık yüzde 50 artışla 696,4 milyon dolara ulaştı."

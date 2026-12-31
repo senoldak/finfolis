@@ -1,5 +1,5 @@
 ---
-title: "Petrol fiyatları İran savaşı ve ara seçimlerin ardından düştü"
+title: "Petrol Fiyatları İran Savaşı ve Ara Seçimlerin Ardından Düştü"
 description: "Brent petrol varil başına 94,66 dolara gerilerken, Beyaz Saray ara seçimlerdeki oy kaybını İran savaşına bağladı. Enerji Bakanlığı akaryakıt piyasalarındaki baskıyı hafifletmek amacıyla rezervden 300.000 varil petrol ödünç vereceğini açıkladı."
 date: 2026-11-04T18:30:00.000Z
 category: "piyasalar"

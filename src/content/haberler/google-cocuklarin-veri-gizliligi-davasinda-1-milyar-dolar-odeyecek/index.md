@@ -1,5 +1,5 @@
 ---
-title: "Google çocukların veri gizliliği davasında 1 milyar dolar ödeyecek"
+title: "Google Çocukların Veri Gizliliği Davasında 1 Milyar Dolar Ödeyecek"
 description: "ABD Federal Ticaret Komisyonu ile anlaşmaya varan Google, okullara ve ebeveynlere arama motorundaki yapay zekâ özelliklerini kapatma olanağı tanıyacak."
 date: 2026-12-16T18:32:56.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "170 milyon dolar"
   - etiket: "Gençlerin AI endişesi"
     deger: "yüzde 64"
-tablo: {"baslik":"Çocukların gizliliği kapsamındaki önemli uzlaşmalar","sutunlar":["Şirket","Ceza Tutarı","Tarih"],"satirlar":[["Google","1 milyar dolar","16 Aralık 2026"],["TikTok","400 milyon dolar","Ağustos 2026"],["Google (YouTube)","170 milyon dolar","Geçmiş dönem"]]}
+tablo: {"baslik":"Çocukların Gizliliği Kapsamındaki Önemli Uzlaşmalar","sutunlar":["Şirket","Ceza Tutarı","Tarih"],"satirlar":[["Google","1 milyar dolar","16 Aralık 2026"],["TikTok","400 milyon dolar","Ağustos 2026"],["Google (YouTube)","170 milyon dolar","Geçmiş dönem"]]}
 why_matters: "Bu uzlaşma, teknoloji devlerinin çocuk verilerini işleme ve yapay zekâ araçlarını okullara sunma biçiminde yasal bir dönüm noktası teşkil ediyor."
 cover: kapak.png
 coverAlt: "ABD · Google çocukların veri gizliliği davasında 1 milyar dolar ödeyecek"

@@ -1,5 +1,5 @@
 ---
-title: "İngiltere'de enflasyon son bir yılın en hızlı seviyesine yükseldi"
+title: "İngiltere'de Enflasyon Son Bir Yılın En Hızlı Seviyesine Yükseldi"
 description: "İngiltere'de ekim ayına kadar olan bir yıllık süreçte enflasyon yüzde 3,6 olarak kaydedildi. Artan enerji faturaları ve gıda fiyatlarındaki gelişmeler hanehalkı bütçelerini yakından ilgilendiriyor."
 date: 2026-11-18T19:37:27.000Z
 category: "ekonomi"

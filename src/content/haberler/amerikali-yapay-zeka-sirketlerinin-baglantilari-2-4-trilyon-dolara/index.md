@@ -1,5 +1,5 @@
 ---
-title: "Amerikalı yapay zekâ şirketlerinin bağlantıları 2,4 trilyon dolara ulaştı"
+title: "Amerikalı Yapay Zekâ Şirketlerinin Bağlantıları 2,4 Trilyon Dolara Ulaştı"
 description: "OECD verilerine göre, büyük ABD yapay zekâ firmaları arasındaki finansal ve ticari bağlantılar 2026 yılı üçüncü çeyreğinde 2,4 trilyon dolara yükseldi. Bu döngüsel finansman yapısının riskleri ve piyasalara etkileri ekonomi çevrelerinde ele alınıyor."
 date: 2026-12-15T09:30:00.000Z
 category: "ekonomi"

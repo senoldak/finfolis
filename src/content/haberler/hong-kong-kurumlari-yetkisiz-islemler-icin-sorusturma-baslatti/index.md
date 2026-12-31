@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong kurumları yetkisiz işlemler için soruşturma başlattı"
+title: "Hong Kong Kurumları Yetkisiz İşlemler İçin Soruşturma Başlattı"
 description: "On üç aracı kurum, 17 Aralık 2026 tarihinde toplam 35,8 milyon Hong Kong doları tutarında hisse senedi satışı yaptı."
 date: 2026-12-22T05:27:00.000Z
 category: "ekonomi"

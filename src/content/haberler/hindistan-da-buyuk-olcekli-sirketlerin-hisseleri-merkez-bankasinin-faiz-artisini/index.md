@@ -1,5 +1,5 @@
 ---
-title: "Hindistan'da büyük ölçekli şirketlerin hisseleri merkez bankasının faiz artışının ardından yükselişte"
+title: "Hindistan'da Büyük Ölçekli Şirketlerin Hisseleri Merkez Bankasının Faiz Artışının Ardından Yükselişte"
 description: "NSE Nifty 50 Endeksi bu çeyrekte yüzde 15 ralli yaptı. Merkez bankasının attığı adım yatırımcıları daha dayanıklı şirketlere yönlendiriyor."
 date: 2026-12-08T01:51:55.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "50 baz puan"
   - etiket: "Yabancı yatırımları"
     deger: "15 milyar dolar"
-grafik: {"baslik":"Endeks getirileri karşılaştırması","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Nifty 50","metin":"15","deger":15},{"etiket":"Nifty 500","metin":"10","deger":10}]}
+grafik: {"baslik":"Endeks Getirileri Karşılaştırması","simge":"sepet","birimEtiket":"yüzde","birim":1,"satirlar":[{"etiket":"Nifty 50","metin":"15","deger":15},{"etiket":"Nifty 500","metin":"10","deger":10}]}
 why_matters: "Merkez bankasının faiz artışı, borçlanma maliyetleriyle başa çıkabilen finansal açıdan dayanıklı ve büyük ölçekli şirketlere olan yönelimi hızlandırıyor."
 key_points:
   - "NSE Nifty 50 Endeksi bu çeyrekte yüzde 15 oranında ralli yaptı"

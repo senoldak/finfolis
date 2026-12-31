@@ -1,5 +1,5 @@
 ---
-title: "Yılbaşı filmleri uzun süreli sakatlık sigortasındaki açığı gösteriyor"
+title: "Yılbaşı Filmleri Uzun Süreli Sakatlık Sigortasındaki Açığı Gösteriyor"
 description: "Popüler yılbaşı filmlerindeki kazalar, çalışanların gelir kaybına karşı yeterli uzun süreli sigortaya sahip olmadığını ortaya koyuyor. Sosyal Güvenlik İdaresi verilerine göre 2025 yılında 20 yaşına girenlerin emeklilik yaşına kadar en az bir yıl sakat kalma olasılığı yüzde 24 seviyesinde."
 date: 2026-12-24T13:15:01.000Z
 category: "piyasalar"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "yüzde 63"
   - etiket: "Aylık azami fayda"
     deger: "10.000 dolar"
-grafik: {"baslik":"İşverenlerde uzun süreli sigorta katılım oranı","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Küçük işverenler","metin":"21","deger":21},{"etiket":"Büyük işverenler","metin":"63","deger":63}]}
+grafik: {"baslik":"İşverenlerde Uzun Süreli Sigorta Katılım Oranı","simge":"banka","birimEtiket":"yüzde","birim":5,"satirlar":[{"etiket":"Küçük işverenler","metin":"21","deger":21},{"etiket":"Büyük işverenler","metin":"63","deger":63}]}
 why_matters: "Yılbaşı filmlerindeki kazalar üzerinden ele alınan uzun süreli sakatlık sigortası, bireylerin gelir güvencesindeki potansiyel riskleri ve poliçe detaylarındaki ince noktaları anlamaları açısından önem taşıyor."
 key_points:
   - "2025 yılında 20 yaşına girenlerin yüzde 24 ihtimalle emeklilik yaşına kadar en az bir yıl sakat kalabileceği belirtiliyor."

@@ -1,5 +1,5 @@
 ---
-title: "Yüksek Mahkeme Apple Optis patent kararını bozdu"
+title: "Yüksek Mahkeme Apple Optis Patent Kararını Bozdu"
 description: "İngiltere Yüksek Mahkemesi, Apple'ın patent sahibi Optis şirketine ödemesine hükmedilen 374 milyon sterlinlik tutarı iptal etti. 2 Aralık 2026'da alınan karar sonrasında dosya High Court'a geri gönderildi."
 date: 2026-12-02T15:34:05.000Z
 category: "piyasalar"

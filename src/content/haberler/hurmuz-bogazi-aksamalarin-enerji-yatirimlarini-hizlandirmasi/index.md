@@ -1,5 +1,5 @@
 ---
-title: "Hürmüz Boğazı'ndaki aksamaların enerji yatırımlarını hızlandırması bekleniyor"
+title: "Hürmüz Boğazı'ndaki Aksamaların Enerji Yatırımlarını Hızlandırması Bekleniyor"
 description: "Goldman Sachs, Hürmüz Boğazı'ndaki nakliye aksamalarının ülkeleri tedarik çeşitliliğine ve altyapı yatırımlarına yönlendireceğini öngörüyor. Kurum, bu durumun küresel enerji yatırımlarını hızlandıracağını belirtiyor."
 date: 2026-12-16T05:13:05.000Z
 category: "ekonomi"
@@ -16,7 +16,7 @@ rakamlar:
     deger: "18 Euro"
   - etiket: "2029 ABD Henry Hub fiyat tahmini"
     deger: "4,50 Dolar"
-tablo: {"baslik":"Enerji piyasası tahminleri","sutunlar":["Gösterge","Tahmin/Hedef"],"satirlar":[["LNG ihracat arzı (2031)","yüzde 60 artış"],["Avrupa TTF fiyatı (2029)","18 Euro"],["ABD Henry Hub fiyatı (2029)","4,50 Dolar"],["Körfez petrol ihracat hacmi (2028)","yüzde 80"]]}
+tablo: {"baslik":"Enerji Piyasası Tahminleri","sutunlar":["Gösterge","Tahmin/Hedef"],"satirlar":[["LNG ihracat arzı (2031)","yüzde 60 artış"],["Avrupa TTF fiyatı (2029)","18 Euro"],["ABD Henry Hub fiyatı (2029)","4,50 Dolar"],["Körfez petrol ihracat hacmi (2028)","yüzde 80"]]}
 why_matters: "Hürmüz Boğazı'ndaki lojistik riskler, ülkelerin enerji güvenliği stratejilerini ve altyapı yatırımlarını etkileyerek enerji piyasalarındaki arz-talep dengesini şekillendiriyor."
 key_points:
   - "LNG ihracat arzının 2031 yılına kadar yüzde 60 artması öngörülüyor"

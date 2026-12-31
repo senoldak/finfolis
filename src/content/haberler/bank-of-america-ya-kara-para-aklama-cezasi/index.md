@@ -1,5 +1,5 @@
 ---
-title: "Bank of America'ya kara para aklama cezası"
+title: "Bank of America'ya Kara Para Aklama Cezası"
 description: "ABD Hazine Bakanlığı, Bank of America'ya kara para aklama faaliyetlerini tespit edemediği gerekçesiyle 1,2 milyar dolar ceza kesti. Banka, üç aylık sonuçlarında bu cezanın yer alacağını açıkladı."
 date: 2026-10-14T02:05:32.000Z
 category: "ekonomi"

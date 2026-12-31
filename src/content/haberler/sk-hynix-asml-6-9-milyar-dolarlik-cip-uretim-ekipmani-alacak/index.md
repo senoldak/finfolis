@@ -1,5 +1,5 @@
 ---
-title: "SK Hynix ASML'den 6,9 milyar dolarlık çip üretim ekipmanı alacak"
+title: "SK Hynix ASML'den 6,9 Milyar Dolarlık Çip Üretim Ekipmanı Alacak"
 description: "Güney Koreli çip üreticisi SK Hynix, yapay zekâ kaynaklı talebi karşılamak amacıyla ASML'den 6,53 milyar avro değerinde DUV litografi ekipmanı satın alacağını duyurdu."
 date: 2026-12-30T08:11:16.000Z
 category: "ekonomi"
