@@ -1,0 +1,46 @@
+{
+ "tittel": "Raporun karşılaştırma sütunu güncel seriden ayrılıyor",
+ "under": "Reel sektörün brüt dış borçtaki payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "BBVA Research, TCMB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "BBVA raporu",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 32
+    },
+    {
+     "x": "3. ç. 2026",
+     "y": 36.1
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "TCMB hesabı",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 35.6
+    },
+    {
+     "x": "3. ç. 2026",
+     "y": 36.1
+    }
+   ],
+   "utenTegn": true,
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2025"
+  ]
+ }
+}

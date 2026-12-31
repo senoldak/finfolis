@@ -1,0 +1,53 @@
+{
+ "tittel": "Reel sektörün dış borçtaki payı düz bir yol izlemedi",
+ "under": "Finansal olmayan özel sektörün brüt dış borçtaki payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Reel sektör",
+   "punkter": [
+    {
+     "x": "2018",
+     "y": 33.6
+    },
+    {
+     "x": "2019",
+     "y": 34.5
+    },
+    {
+     "x": "2020",
+     "y": 31.8
+    },
+    {
+     "x": "2021",
+     "y": 35.3
+    },
+    {
+     "x": "2022",
+     "y": 37.8
+    },
+    {
+     "x": "2023",
+     "y": 35.1
+    },
+    {
+     "x": "2024",
+     "y": 34
+    },
+    {
+     "x": "2025",
+     "y": 35.6
+    },
+    {
+     "x": "3. ç. 2026",
+     "y": 36.1
+    }
+   ]
+  }
+ ]
+}

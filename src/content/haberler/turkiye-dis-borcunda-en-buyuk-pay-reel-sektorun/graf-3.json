@@ -1,0 +1,38 @@
+{
+ "tittel": "Payı en çok değişen grup özel bankalar",
+ "under": "Dört borçlu grubunda 2018'in sonundan bu yana pay değişimi, puan",
+ "enhet": "Dört borçlu grubunda 2018'in sonundan bu yana pay değişimi, puan",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Pay değişimi",
+   "punkter": [
+    {
+     "x": "Reel sektör",
+     "y": 2.5
+    },
+    {
+     "x": "Özel bankalar",
+     "y": -8.3
+    },
+    {
+     "x": "Kamu bankaları",
+     "y": 3.5
+    },
+    {
+     "x": "TCMB",
+     "y": 2.8
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Özel bankalar"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "tittel": "Ödeme takviminde bankalar ile kamu zıt konumda",
+ "under": "Kalan vadeye göre dış borçtaki paylar, Eylül 2026, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Reel sektör",
+   "punkter": [
+    {
+     "x": "Kısa vade",
+     "y": 33.9
+    },
+    {
+     "x": "Uzun vade",
+     "y": 37.7
+    }
+   ]
+  },
+  {
+   "navn": "Özel bankalar",
+   "punkter": [
+    {
+     "x": "Kısa vade",
+     "y": 27.2
+    },
+    {
+     "x": "Uzun vade",
+     "y": 14
+    }
+   ]
+  },
+  {
+   "navn": "Kamu bankaları",
+   "punkter": [
+    {
+     "x": "Kısa vade",
+     "y": 19.3
+    },
+    {
+     "x": "Uzun vade",
+     "y": 11.1
+    }
+   ]
+  },
+  {
+   "navn": "Bankalar hariç kamu",
+   "punkter": [
+    {
+     "x": "Kısa vade",
+     "y": 6.3
+    },
+    {
+     "x": "Uzun vade",
+     "y": 34.9
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "tittel": "Dış borçta en büyük alan reel sektörün",
+ "under": "Borçlulara göre brüt dış borç, 3. ç. 2026, milyar dolar",
+ "enhet": "milyar dolar",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "tre",
+ "serier": [
+  {
+   "navn": "Brüt dış borç",
+   "punkter": [
+    {
+     "x": "Reel sektör",
+     "y": 198.03
+    },
+    {
+     "x": "Bankalar hariç kamu",
+     "y": 123.06
+    },
+    {
+     "x": "Özel bankalar",
+     "y": 108.682
+    },
+    {
+     "x": "Kamu bankaları",
+     "y": 80.726
+    },
+    {
+     "x": "TCMB",
+     "y": 23.213
+    },
+    {
+     "x": "Banka dışı finans",
+     "y": 15.514
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Reel sektör"
+  ]
+ }
+}
