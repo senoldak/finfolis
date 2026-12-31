@@ -1,0 +1,66 @@
+{
+ "tittel": "Lisanslı üretimde en büyük alan hidroliğin",
+ "under": "Kaynakların lisanslı elektrik üretimindeki payı, yüzde, Ekim 2026",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "Enerji Piyasası Düzenleme Kurumu (EPDK)"
+ },
+ "form": "tre",
+ "serier": [
+  {
+   "navn": "Pay",
+   "punkter": [
+    {
+     "x": "Hidrolik",
+     "y": 28.49
+    },
+    {
+     "x": "İthal kömür",
+     "y": 20.68
+    },
+    {
+     "x": "Linyit",
+     "y": 14.03
+    },
+    {
+     "x": "Doğal gaz",
+     "y": 13.71
+    },
+    {
+     "x": "Rüzgâr",
+     "y": 11.78
+    },
+    {
+     "x": "Jeotermal",
+     "y": 3.7
+    },
+    {
+     "x": "Biyokütle",
+     "y": 3.19
+    },
+    {
+     "x": "Güneş",
+     "y": 2.62
+    },
+    {
+     "x": "Taş kömürü",
+     "y": 0.99
+    },
+    {
+     "x": "Asfaltit",
+     "y": 0.59
+    },
+    {
+     "x": "Fuel oil",
+     "y": 0.22
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Hidrolik"
+  ]
+ }
+}

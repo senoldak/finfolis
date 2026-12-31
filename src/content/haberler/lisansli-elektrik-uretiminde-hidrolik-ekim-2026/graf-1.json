@@ -1,0 +1,82 @@
+{
+ "tittel": "Hidrolik dördüncü sıradan birinciliğe yükseldi",
+ "under": "Lisanslı elektrik üretimindeki paya göre ilk beş kaynağın sırası, ekim ayları",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "Enerji Piyasası Düzenleme Kurumu (EPDK)"
+ },
+ "form": "plassering",
+ "serier": [
+  {
+   "navn": "Hidrolik",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 11.08
+    },
+    {
+     "x": "2026",
+     "y": 28.49
+    }
+   ]
+  },
+  {
+   "navn": "İthal kömür",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 27.51
+    },
+    {
+     "x": "2026",
+     "y": 20.68
+    }
+   ]
+  },
+  {
+   "navn": "Doğal gaz",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 25.11
+    },
+    {
+     "x": "2026",
+     "y": 13.71
+    }
+   ]
+  },
+  {
+   "navn": "Linyit",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 13.94
+    },
+    {
+     "x": "2026",
+     "y": 14.03
+    }
+   ]
+  },
+  {
+   "navn": "Rüzgâr",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 10.26
+    },
+    {
+     "x": "2026",
+     "y": 11.78
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Hidrolik"
+  ]
+ }
+}

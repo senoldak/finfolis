@@ -1,0 +1,42 @@
+{
+ "tittel": "Hidrolikteki artış, doğal gaz ve ithal kömürdeki azalışın toplamını aştı",
+ "under": "Lisanslı üretimde yıllık fark, ekim ayları, MWh",
+ "enhet": "Lisanslı üretimde yıllık fark, ekim ayları, MWh",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "Enerji Piyasası Düzenleme Kurumu (EPDK)"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Üretim farkı",
+   "punkter": [
+    {
+     "x": "Hidrolik",
+     "y": 4771197.51
+    },
+    {
+     "x": "Rüzgâr",
+     "y": 527528.53
+    },
+    {
+     "x": "Linyit",
+     "y": 191802.58
+    },
+    {
+     "x": "İthal kömür",
+     "y": -1489976.91
+    },
+    {
+     "x": "Doğal gaz",
+     "y": -2735848.48
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Hidrolik"
+  ]
+ }
+}

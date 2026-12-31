@@ -1,0 +1,62 @@
+{
+ "tittel": "Hidrolik üretim serideki en yüksek ekim düzeyine çıktı",
+ "under": "Hidrolikten lisanslı üretim, ekim ayları ve önceki ekimlerin ortalaması, MWh",
+ "enhet": "Hidrolikten lisanslı üretim, ekim ayları ve önceki ekimlerin ortalaması, MWh",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "Enerji Piyasası Düzenleme Kurumu (EPDK)"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Hidrolik üretim",
+   "punkter": [
+    {
+     "x": "2019",
+     "y": 5119359.42
+    },
+    {
+     "x": "2020",
+     "y": 4462568.42
+    },
+    {
+     "x": "2021",
+     "y": 3285885.71
+    },
+    {
+     "x": "2022",
+     "y": 3294018.04
+    },
+    {
+     "x": "2023",
+     "y": 3869914.6
+    },
+    {
+     "x": "2024",
+     "y": 4191487.07
+    },
+    {
+     "x": "2025",
+     "y": 2817620.35
+    },
+    {
+     "x": "2026",
+     "y": 7588817.86
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "2026"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 3862979.09,
+   "tekst": "Ortalama: 3.862.979,09"
+  }
+ ]
+}
