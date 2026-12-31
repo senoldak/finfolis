@@ -1,5 +1,5 @@
 {
-  "alinma": "2026-12-31T07:51:29.074Z",
+  "alinma": "2026-12-31T09:57:47.635Z",
   "kaynaklar": [
     {
       "ad": "TÜİK ulusal veri yayımlama takvimi (Resmi İstatistik Portalı)",
@@ -1155,6 +1155,177 @@
       "haftalik": true
     },
     {
+      "tarih": "2027-01-04",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tüketici Fiyat Endeksi (TÜFE)",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tüketici-Fiyat-Endeksi-Aralık-2026-58292&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-04",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Yurt İçi Üretici Fiyat Endeksi",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yurt-İçi-Üretici-Fiyat-Endeksi-Aralık-2026-58037&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-08",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Finansal Yatırım Araçlarının Reel Getiri Oranları",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Finansal-Yatırım-Araçlarının-Reel-Getiri-Oranları-Aralık-2026-58227&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-08",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Sanayi Üretim Endeksi",
+      "donem": "Kasım 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Sanayi-Üretim-Endeksi-Kasım-2026-58193&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-11",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ciro Endeksleri",
+      "donem": "Kasım 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ciro-Endeksleri-Kasım-2026-62091&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-11",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İnşaat Maliyet Endeksi",
+      "donem": "Kasım 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İnşaat-Maliyet-Endeksi-Kasım-2026-58208&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-11",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ticaret Satış Hacim Endeksi",
+      "donem": "Kasım 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ticaret-Satış-Hacim-Endeksi-Kasım-2026-62128&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-13",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Dış Ticaret Endeksleri",
+      "donem": "Kasım 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Dış-Ticaret-Endeksleri-Kasım-2026-58254&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-13",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Konut ve İş Yeri Satış İstatistikleri",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Konut-ve-İş-Yeri-Satış-İstatistikleri-Aralık-2026-62245&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-14",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Kümes Hayvancılığı Üretimi",
+      "donem": "Kasım 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Kümes-Hayvancılığı-Üretimi-Kasım-2026-58062&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-14",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Motorlu Kara Taşıtları",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Motorlu-Kara-Taşıtları-Aralık-2026-58048&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-14",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Süt ve Süt Ürünleri Üretimi",
+      "donem": "Kasım 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Süt-ve-Süt-Ürünleri-Üretimi-Kasım-2026-58075&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-15",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Hizmet Üretim Endeksi",
+      "donem": "Kasım 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet-Üretim-Endeksi-Kasım-2026-66348&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-15",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İnşaat Üretim Endeksi",
+      "donem": "Kasım 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İnşaat-Üretim-Endeksi-Kasım-2026-58324&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-15",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tarım Ürünleri Üretici Fiyat Endeksi",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tarım-Ürünleri-Üretici-Fiyat-Endeksi-Aralık-2026-57978&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-15",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ücretli Çalışan İstatistikleri",
+      "donem": "Kasım 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ücretli-Çalışan-İstatistikleri-Kasım-2026-57958&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-20",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tarımsal Girdi Fiyat Endeksi",
+      "donem": "Kasım 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tarımsal-Girdi-Fiyat-Endeksi-Kasım-2026-58088&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-20",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Yurt Dışı Üretici Fiyat Endeksi",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yurt-Dışı-Üretici-Fiyat-Endeksi-Aralık-2026-58113&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-21",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tüketici Güven Endeksi",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tüketici-Güven-Endeksi-Ocak-2027-62175&dil=1",
+      "kaynak": "tuik"
+    },
+    {
       "tarih": "2027-01-21",
       "saat": null,
       "kurum": "TCMB",
@@ -1162,6 +1333,42 @@
       "donem": null,
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim",
       "kaynak": "tcmb-takvim"
+    },
+    {
+      "tarih": "2027-01-22",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Hanehalkı Yurt İçi Turizm",
+      "donem": "III. Çeyrek: Temmuz-Eylül 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hanehalkı-Yurt-İçi-Turizm-III.-Çeyrek:-Temmuz-Eylül-2026-58023&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-25",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Hizmet, Perakende Ticaret ve İnşaat Güven Endeksleri",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet,-Perakende-Ticaret-ve-İnşaat-Güven-Endeksleri-Ocak-2027-62268&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-28",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ekonomik Güven Endeksi",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ekonomik-Güven-Endeksi-Ocak-2027-62286&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-28",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İşgücü İstatistikleri",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İşgücü-İstatistikleri-Aralık-2026-57991&dil=1",
+      "kaynak": "tuik"
     },
     {
       "tarih": "2027-01-28",
@@ -1173,6 +1380,114 @@
       "kaynak": "tcmb-takvim"
     },
     {
+      "tarih": "2027-01-29",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Dış Ticaret İstatistikleri",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Dış-Ticaret-İstatistikleri-Aralık-2026-58242&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-29",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Hizmet Üretici Fiyat Endeksi",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet-Üretici-Fiyat-Endeksi-Aralık-2026-58100&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-01-29",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Turizm İstatistikleri",
+      "donem": "IV. Çeyrek: Ekim-Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Turizm-İstatistikleri-IV.-Çeyrek:-Ekim-Aralık-2026-58145&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-03",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tüketici Fiyat Endeksi (TÜFE)",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tüketici-Fiyat-Endeksi-Ocak-2027-62398&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-03",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Yurt İçi Üretici Fiyat Endeksi",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yurt-İçi-Üretici-Fiyat-Endeksi-Ocak-2027-62260&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-08",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Finansal Yatırım Araçlarının Reel Getiri Oranları",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Finansal-Yatırım-Araçlarının-Reel-Getiri-Oranları-Ocak-2027-62421&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-09",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Adrese Dayalı Nüfus Kayıt Sistemi Sonuçları",
+      "donem": "2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Adrese-Dayalı-Nüfus-Kayıt-Sistemi-Sonuçları-2026-58138&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-09",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İnşaat Maliyet Endeksi",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İnşaat-Maliyet-Endeksi-Aralık-2026-58209&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-10",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Hayvansal Üretim İstatistikleri",
+      "donem": "2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hayvansal-Üretim-İstatistikleri-2026-58016&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-10",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Sanayi Üretim Endeksi",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Sanayi-Üretim-Endeksi-Aralık-2026-58191&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-11",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ciro Endeksleri",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ciro-Endeksleri-Aralık-2026-62090&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-11",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ticaret Satış Hacim Endeksi",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ticaret-Satış-Hacim-Endeksi-Aralık-2026-62127&dil=1",
+      "kaynak": "tuik"
+    },
+    {
       "tarih": "2027-02-11",
       "saat": null,
       "kurum": "TCMB",
@@ -1180,6 +1495,375 @@
       "donem": null,
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim",
       "kaynak": "tcmb-takvim"
+    },
+    {
+      "tarih": "2027-02-12",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Dış Ticaret Endeksleri",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Dış-Ticaret-Endeksleri-Aralık-2026-58255&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-12",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Konut ve İş Yeri Satış İstatistikleri",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Konut-ve-İş-Yeri-Satış-İstatistikleri-Ocak-2027-62242&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-15",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Hizmet Üretim Endeksi",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet-Üretim-Endeksi-Aralık-2026-66341&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-15",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İnşaat Üretim Endeksi",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İnşaat-Üretim-Endeksi-Aralık-2026-58319&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-15",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ücretli Çalışan İstatistikleri",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ücretli-Çalışan-İstatistikleri-Aralık-2026-57959&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-16",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tarım Ürünleri Üretici Fiyat Endeksi",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tarım-Ürünleri-Üretici-Fiyat-Endeksi-Ocak-2027-62080&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-16",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Yaşam Memnuniyeti Araştırması",
+      "donem": "2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yaşam-Memnuniyeti-Araştırması-2026-62442&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-17",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Kümes Hayvancılığı Üretimi",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Kümes-Hayvancılığı-Üretimi-Aralık-2026-62151&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-17",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Motorlu Kara Taşıtları",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Motorlu-Kara-Taşıtları-Ocak-2027-62132&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-17",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Süt ve Süt Ürünleri Üretimi",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Süt-ve-Süt-Ürünleri-Üretimi-Aralık-2026-62187&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-18",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Dönemsel İşgücü İstatistikleri",
+      "donem": "IV. Çeyrek: Ekim-Aralık, 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Dönemsel-İşgücü-İstatistikleri-IV.-Çeyrek:-Ekim-Aralık,-2026-57995&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-19",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tarımsal Girdi Fiyat Endeksi",
+      "donem": "Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tarımsal-Girdi-Fiyat-Endeksi-Aralık-2026-58089&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-19",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tüketici Güven Endeksi",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tüketici-Güven-Endeksi-Şubat-2027-62176&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-19",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Yurt Dışında Kontrol Edilen Girişim İstatistikleri",
+      "donem": "2025",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yurt-Dışında-Kontrol-Edilen-Girişim-İstatistikleri-2025-62438&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-22",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Hizmet, Perakende Ticaret ve İnşaat Güven Endeksleri",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet,-Perakende-Ticaret-ve-İnşaat-Güven-Endeksleri-Şubat-2027-62269&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-22",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İşgücü Girdi Endeksleri",
+      "donem": "4.Çeyrek 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İşgücü-Girdi-Endeksleri-4.Çeyrek-2026-57964&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-22",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Yurt Dışı Üretici Fiyat Endeksi",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yurt-Dışı-Üretici-Fiyat-Endeksi-Ocak-2027-62340&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-24",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Evlenme ve Boşanma İstatistikleri",
+      "donem": "2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Evlenme-ve-Boşanma-İstatistikleri-2026-62435&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-24",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Yapı İzin İstatistikleri",
+      "donem": "IV. Çeyrek: Ekim-Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yapı-İzin-İstatistikleri-IV.-Çeyrek:-Ekim-Aralık-2026-62385&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-25",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ekonomik Güven Endeksi",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ekonomik-Güven-Endeksi-Şubat-2027-62287&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-25",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İşgücü İstatistikleri",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İşgücü-İstatistikleri-Ocak-2027-62114&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-26",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Dış Ticaret İstatistikleri",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Dış-Ticaret-İstatistikleri-Ocak-2027-62160&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-02-26",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Hizmet Üretici Fiyat Endeksi",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet-Üretici-Fiyat-Endeksi-Ocak-2027-62222&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-01",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Dönemsel Gayrisafi Yurt İçi Hasıla",
+      "donem": "IV. Çeyrek: Ekim-Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Dönemsel-Gayrisafi-Yurt-İçi-Hasıla-IV.-Çeyrek:-Ekim-Aralık-2026-58212&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-02",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Yabancı Kontrollü Girişim İstatistikleri",
+      "donem": "2025",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yabancı-Kontrollü-Girişim-İstatistikleri-2025-62246&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-03",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tüketici Fiyat Endeksi (TÜFE)",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tüketici-Fiyat-Endeksi-Şubat-2027-62399&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-03",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Yurt İçi Üretici Fiyat Endeksi",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yurt-İçi-Üretici-Fiyat-Endeksi-Şubat-2027-62251&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-04",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İstatistiklerle Kadın",
+      "donem": "2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İstatistiklerle-Kadın-2026-62434&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-08",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Finansal Yatırım Araçlarının Reel Getiri Oranları",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Finansal-Yatırım-Araçlarının-Reel-Getiri-Oranları-Şubat-2027-62422&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-16",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ciro Endeksleri",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ciro-Endeksleri-Ocak-2027-62092&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-16",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İnşaat Maliyet Endeksi",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İnşaat-Maliyet-Endeksi-Ocak-2027-62209&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-16",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Sanayi Üretim Endeksi",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Sanayi-Üretim-Endeksi-Ocak-2027-62369&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-16",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ticaret Satış Hacim Endeksi",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ticaret-Satış-Hacim-Endeksi-Ocak-2027-62119&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-17",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Hizmet Üretim Endeksi",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet-Üretim-Endeksi-Ocak-2027-66337&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-17",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İnşaat Üretim Endeksi",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İnşaat-Üretim-Endeksi-Ocak-2027-66350&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-17",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Motorlu Kara Taşıtları",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Motorlu-Kara-Taşıtları-Şubat-2027-62131&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-17",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tarım Ürünleri Üretici Fiyat Endeksi",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tarım-Ürünleri-Üretici-Fiyat-Endeksi-Şubat-2027-62081&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-18",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İstatistiklerle Yaşlılar",
+      "donem": "2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İstatistiklerle-Yaşlılar-2026-62387&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-18",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Kümes Hayvancılığı Üretimi",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Kümes-Hayvancılığı-Üretimi-Ocak-2027-62146&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-18",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Süt ve Süt Ürünleri Üretimi",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Süt-ve-Süt-Ürünleri-Üretimi-Ocak-2027-62193&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-18",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ücretli Çalışan İstatistikleri",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ücretli-Çalışan-İstatistikleri-Ocak-2027-62355&dil=1",
+      "kaynak": "tuik"
     },
     {
       "tarih": "2027-03-18",
@@ -1191,6 +1875,87 @@
       "kaynak": "tcmb-takvim"
     },
     {
+      "tarih": "2027-03-19",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Konut ve İş Yeri Satış İstatistikleri",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Konut-ve-İş-Yeri-Satış-İstatistikleri-Şubat-2027-62243&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-19",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tarımsal Girdi Fiyat Endeksi",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tarımsal-Girdi-Fiyat-Endeksi-Ocak-2027-62197&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-19",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tüketici Güven Endeksi",
+      "donem": "Mart 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tüketici-Güven-Endeksi-Mart-2027-62177&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-22",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Hizmet, Perakende Ticaret ve İnşaat Güven Endeksleri",
+      "donem": "Mart 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet,-Perakende-Ticaret-ve-İnşaat-Güven-Endeksleri-Mart-2027-62270&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-22",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Yurt Dışı Üretici Fiyat Endeksi",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yurt-Dışı-Üretici-Fiyat-Endeksi-Şubat-2027-62341&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-23",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tarımsal İşletme İşgücü Ücret Yapısı",
+      "donem": "2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tarımsal-İşletme-İşgücü-Ücret-Yapısı-2026-58163&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-24",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Dış Ticaret Endeksleri",
+      "donem": "Ocak 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Dış-Ticaret-Endeksleri-Ocak-2027-62315&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-24",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Yıllık ve Bölgesel İşgücü İstatistikleri",
+      "donem": "2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yıllık-ve-Bölgesel-İşgücü-İstatistikleri\r\n-2026-62113&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-25",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ekonomik Güven Endeksi",
+      "donem": "Mart 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ekonomik-Güven-Endeksi-Mart-2027-62280&dil=1",
+      "kaynak": "tuik"
+    },
+    {
       "tarih": "2027-03-25",
       "saat": null,
       "kurum": "TCMB",
@@ -1198,6 +1963,267 @@
       "donem": null,
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim",
       "kaynak": "tcmb-takvim"
+    },
+    {
+      "tarih": "2027-03-26",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Bitkisel Ürün Denge Tabloları",
+      "donem": "2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Bitkisel-Ürün-Denge-Tabloları-2026-62300&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-26",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Sera Gazı Emisyon İstatistikleri",
+      "donem": "1990-2025",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Sera-Gazı-Emisyon-İstatistikleri-1990-2025-62263&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-30",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Girişimlerde Mesleki Eğitim Araştırması",
+      "donem": "2025",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Girişimlerde-Mesleki-Eğitim-Araştırması-2025-66333&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-30",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ulaştırma Sektörü Nihai Enerji Tüketim İstatistikleri",
+      "donem": "2025",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ulaştırma-Sektörü-Nihai-Enerji-Tüketim-İstatistikleri-2025-62196&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-31",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Dış Ticaret İstatistikleri",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Dış-Ticaret-İstatistikleri-Şubat-2027-62161&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-31",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Hizmet Üretici Fiyat Endeksi",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet-Üretici-Fiyat-Endeksi-Şubat-2027-62223&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-03-31",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İşgücü İstatistikleri",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İşgücü-İstatistikleri-Şubat-2027-62105&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-05",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tüketici Fiyat Endeksi (TÜFE)",
+      "donem": "Mart 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tüketici-Fiyat-Endeksi-Mart-2027-62400&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-05",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Yurt İçi Üretici Fiyat Endeksi",
+      "donem": "Mart 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yurt-İçi-Üretici-Fiyat-Endeksi-Mart-2027-62261&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-08",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Finansal Yatırım Araçlarının Reel Getiri Oranları",
+      "donem": "Mart 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Finansal-Yatırım-Araçlarının-Reel-Getiri-Oranları-Mart-2027-62423&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-09",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İnşaat Maliyet Endeksi",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İnşaat-Maliyet-Endeksi-Şubat-2027-62210&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-09",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Sanayi Üretim Endeksi",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Sanayi-Üretim-Endeksi-Şubat-2027-62370&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-12",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ciro Endeksleri",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ciro-Endeksleri-Şubat-2027-62084&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-12",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ticaret Satış Hacim Endeksi",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ticaret-Satış-Hacim-Endeksi-Şubat-2027-62122&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-13",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Kümes Hayvancılığı Üretimi",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Kümes-Hayvancılığı-Üretimi-Şubat-2027-62156&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-13",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Süt ve Süt Ürünleri Üretimi",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Süt-ve-Süt-Ürünleri-Üretimi-Şubat-2027-62188&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-14",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Dış Ticaret Endeksleri",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Dış-Ticaret-Endeksleri-Şubat-2027-62316&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-14",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Konut ve İş Yeri Satış İstatistikleri",
+      "donem": "Mart 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Konut-ve-İş-Yeri-Satış-İstatistikleri-Mart-2027-62234&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-15",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Hizmet Üretim Endeksi",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet-Üretim-Endeksi-Şubat-2027-66344&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-15",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İnşaat Üretim Endeksi",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İnşaat-Üretim-Endeksi-Şubat-2027-66351&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-15",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ücretli Çalışan İstatistikleri",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ücretli-Çalışan-İstatistikleri-Şubat-2027-62344&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-16",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Motorlu Kara Taşıtları",
+      "donem": "Mart 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Motorlu-Kara-Taşıtları-Mart-2027-62133&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-16",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tarım Ürünleri Üretici Fiyat Endeksi",
+      "donem": "Mart 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tarım-Ürünleri-Üretici-Fiyat-Endeksi-Mart-2027-62072&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-19",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Girişim Özelliklerine Göre Uluslararası Hizmet Ticareti İstatistikleri",
+      "donem": "2025",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Girişim-Özelliklerine-Göre-Uluslararası-Hizmet-Ticareti-İstatistikleri-2025-62248&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-20",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tarımsal Girdi Fiyat Endeksi",
+      "donem": "Şubat 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tarımsal-Girdi-Fiyat-Endeksi-Şubat-2027-62198&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-20",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Yurt Dışı Üretici Fiyat Endeksi",
+      "donem": "Mart 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Yurt-Dışı-Üretici-Fiyat-Endeksi-Mart-2027-62332&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-21",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İstatistiklerle Çocuk",
+      "donem": "2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İstatistiklerle-Çocuk-2026-62389&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-22",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Hanehalkı Yurt İçi Turizm",
+      "donem": "IV. Çeyrek: Ekim-Aralık 2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hanehalkı-Yurt-İçi-Turizm-IV.-Çeyrek:-Ekim-Aralık-2026-58024&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-22",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Tüketici Güven Endeksi",
+      "donem": "Nisan 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Tüketici-Güven-Endeksi-Nisan-2027-62178&dil=1",
+      "kaynak": "tuik"
     },
     {
       "tarih": "2027-04-22",
@@ -1209,6 +2235,42 @@
       "kaynak": "tcmb-takvim"
     },
     {
+      "tarih": "2027-04-26",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Hizmet, Perakende Ticaret ve İnşaat Güven Endeksleri",
+      "donem": "Nisan 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet,-Perakende-Ticaret-ve-İnşaat-Güven-Endeksleri-Nisan-2027-62271&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-28",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Aktif Yaşlanma Endeksi",
+      "donem": "2026",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Aktif-Yaşlanma-Endeksi-2026-66336&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-29",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Ekonomik Güven Endeksi",
+      "donem": "Nisan 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Ekonomik-Güven-Endeksi-Nisan-2027-62281&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-29",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "İşgücü İstatistikleri",
+      "donem": "Mart 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=İşgücü-İstatistikleri-Mart-2027-62106&dil=1",
+      "kaynak": "tuik"
+    },
+    {
       "tarih": "2027-04-29",
       "saat": null,
       "kurum": "TCMB",
@@ -1216,6 +2278,33 @@
       "donem": null,
       "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim",
       "kaynak": "tcmb-takvim"
+    },
+    {
+      "tarih": "2027-04-30",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Dış Ticaret İstatistikleri",
+      "donem": "Mart 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Dış-Ticaret-İstatistikleri-Mart-2027-62167&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-30",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Hizmet Üretici Fiyat Endeksi",
+      "donem": "Mart 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Hizmet-Üretici-Fiyat-Endeksi-Mart-2027-62224&dil=1",
+      "kaynak": "tuik"
+    },
+    {
+      "tarih": "2027-04-30",
+      "saat": "10:00",
+      "kurum": "TÜİK",
+      "baslik": "Turizm İstatistikleri",
+      "donem": "I. Çeyrek: Ocak-Mart 2027",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Turizm-İstatistikleri-I.-Çeyrek:-Ocak-Mart-2027-62419&dil=1",
+      "kaynak": "tuik"
     }
   ]
 }
