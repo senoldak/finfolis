@@ -3,6 +3,19 @@
     {
       "bolum": "disTicaret",
       "alan": "ihracat",
+      "donem": "2026-10",
+      "eski": 25873616.838,
+      "yeni": 25845495.68,
+      "fark": -28121.158,
+      "tespit": "2026-12-31T13:50:11.462Z",
+      "kaynak": {
+        "ad": "TÜİK verisi, genel ticaret sistemine göre dış ticaret, BEC sınıflaması (TCMB EVDS)",
+        "url": "https://evds3.tcmb.gov.tr/"
+      }
+    },
+    {
+      "bolum": "disTicaret",
+      "alan": "ihracat",
       "donem": "2017-07",
       "eski": 13179496.04,
       "yeni": 460468.163,

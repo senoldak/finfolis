@@ -1,5 +1,5 @@
 {
-  "alinma": "2026-12-30T14:01:48.151Z",
+  "alinma": "2026-12-31T13:51:37.187Z",
   "kaynaklar": [
     {
       "ad": "Federal Reserve, FOMC Ekonomik Projeksiyonlar Özeti",
@@ -7201,7 +7201,7 @@
   ],
   "gerceklesen": {
     "sonGozlem": {
-      "tarih": "2026-12-30",
+      "tarih": "2026-12-31",
       "ust": 4.25,
       "alt": 4,
       "orta": 4.125
@@ -7236,11 +7236,11 @@
         "tamam": true
       },
       "2026": {
-        "tarih": "2026-12-30",
+        "tarih": "2026-12-31",
         "ust": 4.25,
         "alt": 4,
         "orta": 4.125,
-        "tamam": false
+        "tamam": true
       }
     },
     "ceyrekSonu": [
@@ -7339,6 +7339,12 @@
         "ceyrek": 3,
         "tarih": "2026-09-30",
         "orta": 3.875
+      },
+      {
+        "yil": 2026,
+        "ceyrek": 4,
+        "tarih": "2026-12-31",
+        "orta": 4.125
       }
     ]
   }
