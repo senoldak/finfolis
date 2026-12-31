@@ -450,7 +450,7 @@ test('kendi kapağı olmayan kısa habere varsayılan kapak: rakam varsa rakam k
   assert.equal(r1.kapakAlt, 'Geciken aile oranı %20');
   const r2 = varsayilanKapak({ baslik: 'Yandex veri merkezi kapatıldı', rakamlar: [] }, { ...o, bolge: 'avrupa' });
   assert.equal(typeof r2.kapak, 'function');
-  assert.equal(r2.kapakAlt, 'Avrupa · Yandex veri merkezi kapatıldı');
+  assert.equal(r2.kapakAlt, 'Avrupa · Yandex Veri Merkezi Kapatıldı');
   const r3 = varsayilanKapak({ baslik: 'Tahvil getirisi', rakamlar: [{ etiket: 'Getiri', deger: 'yüzde 8,1' }] }, o);
   assert.equal(r3.kapakAlt, 'Getiri %8,1');
   const r4 = varsayilanKapak({ baslik: 'Dev satın alma', rakamlar: [{ etiket: 'Tutar', deger: '1,2 milyar dolar' }] }, o);

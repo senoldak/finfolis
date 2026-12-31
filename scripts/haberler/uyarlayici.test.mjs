@@ -431,7 +431,7 @@ test('isle: yükten kurulan (başka süreçten gelen) taze aday da yazılır; ka
   const s = await k.u.isle([{ kimlik: motorKimlik('y1'), yuk, baslik: 'Yükten gelen haber' }]);
   assert.equal(sonucu(s, 'y1').durum, 'yazildi');
   const md = await readFile(path.join(k.rot, 'src/content/haberler', sonucu(s, 'y1').slug, 'index.md'), 'utf8');
-  assert.match(md, /Yükten gelen haber/);
+  assert.match(md, /Yükten Gelen Haber/);
 });
 
 test('isle: yapılandırma hatası bu ana kadarki sonuçlarla fırlatılır, deneme sayılmaz', async () => {

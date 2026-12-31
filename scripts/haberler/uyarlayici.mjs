@@ -29,6 +29,7 @@ import { havuzAc, havuzaHazirla, havuzAyir, derlemeDenendi, dilimAnahtari } from
 import { yaziYaz } from './lib.mjs';
 import { icerikTuru } from './icerik-turu.mjs';
 import { haberKapagi } from '../kapak/kapak.mjs';
+import { baslikHarfleri } from './baslik-harf.mjs';
 import { haberGrafigi } from './grafik-kapak.mjs';
 import { kelimeSay } from '../../src/lib/uzunluk.mjs';
 import { adresiSil, kaynakIzi, gizliMedyaAdlari } from './gizli.mjs';
@@ -89,7 +90,7 @@ export function varsayilanKapak(yazi, o) {
       spot: yazi.spot,
       kaynak,
     }),
-    kapakAlt: `${bolge} · ${yazi.baslik}`,
+    kapakAlt: `${bolge} · ${baslikHarfleri(yazi.baslik)}`,
     kapakSitede: false,
   };
 }

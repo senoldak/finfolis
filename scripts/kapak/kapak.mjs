@@ -11,6 +11,7 @@ import { create } from 'fontkitten';
 import { CATEGORIES } from '../../src/lib/kategoriler.js';
 import { KIMLIK, abakusSvg } from '../../src/lib/kimlik.js';
 import { listeSigdir } from '../haberler/gunun-ozeti.mjs';
+import { baslikHarfleri } from '../haberler/baslik-harf.mjs';
 
 const B = 1200;
 const H = 675;
@@ -231,7 +232,7 @@ async function baslikKapagi(kat, baslik, { ornek, alt } = {}) {
 
 // Haber kartı: kategori ve başlık. Spot, bölge, rakam ve kaynak görsele yazılmaz.
 export function haberKapagi({ kategori: slug, baslik, ornek }) {
-  return async () => baslikKapagi(kategori(slug), baslik, { ornek });
+  return async () => baslikKapagi(kategori(slug), baslikHarfleri(baslik), { ornek });
 }
 
 // Kategori / kurum / dosya kartı: konu başlık, varsa alt metin tek satırlık açıklama olarak altında.
