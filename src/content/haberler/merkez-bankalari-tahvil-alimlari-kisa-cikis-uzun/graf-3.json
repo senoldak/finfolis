@@ -1,0 +1,24 @@
+{
+ "tittel": "Fed'in şirket tahvili imkânlarında kapasitenin çok küçük bölümü kullanıldı",
+ "under": "Eldeki varlıkların en yüksek tutarının toplam kapasiteye oranı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Federal Reserve"
+ },
+ "form": "maler",
+ "serier": [
+  {
+   "navn": "Kullanılan pay",
+   "punkter": [
+    {
+     "x": "Kullanılan pay",
+     "y": 1.9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "maks": 100
+ }
+}

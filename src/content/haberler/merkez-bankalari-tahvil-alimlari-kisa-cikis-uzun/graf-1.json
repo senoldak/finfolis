@@ -1,0 +1,73 @@
+{
+ "tittel": "SMP portföyü kapanıştan sonra yıldan yıla eridi",
+ "under": "ECB Menkul Kıymet Piyasaları Programı, yıl sonu nominal tutar, euro, milyar avro",
+ "enhet": "milyar avro",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "ECB"
+ },
+ "form": "flate",
+ "serier": [
+  {
+   "navn": "SMP portföyü",
+   "punkter": [
+    {
+     "x": "2012",
+     "y": 218
+    },
+    {
+     "x": "2013",
+     "y": 185.7
+    },
+    {
+     "x": "2014",
+     "y": 149.4
+    },
+    {
+     "x": "2015",
+     "y": 126.7
+    },
+    {
+     "x": "2016",
+     "y": 105
+    },
+    {
+     "x": "2017",
+     "y": 91
+    },
+    {
+     "x": "2018",
+     "y": 74.3
+    },
+    {
+     "x": "2019",
+     "y": 48.5
+    },
+    {
+     "x": "2020",
+     "y": 29
+    },
+    {
+     "x": "2021",
+     "y": 6.7
+    },
+    {
+     "x": "2022",
+     "y": 3
+    },
+    {
+     "x": "2023",
+     "y": 2.5
+    },
+    {
+     "x": "2024",
+     "y": 1.4
+    },
+    {
+     "x": "2025",
+     "y": 0.7
+    }
+   ]
+  }
+ ]
+}

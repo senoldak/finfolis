@@ -1,0 +1,30 @@
+{
+ "tittel": "TCMB'nin açık piyasa işlemleri portföyü pandemi yılında büyüdü",
+ "under": "Yıl sonu portföy, nominal, Türk lirası, milyar TL",
+ "enhet": "milyar TL",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "APİ portföyü",
+   "punkter": [
+    {
+     "x": "2019",
+     "y": 19.37
+    },
+    {
+     "x": "2020",
+     "y": 79.94
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2020"
+  ]
+ }
+}
