@@ -454,7 +454,7 @@ test('kendi kapağı olmayan kısa habere varsayılan kapak: rakam varsa rakam k
   const r3 = varsayilanKapak({ baslik: 'Tahvil getirisi', rakamlar: [{ etiket: 'Getiri', deger: 'yüzde 8,1' }] }, o);
   assert.equal(r3.kapakAlt, 'Getiri %8,1');
   const r4 = varsayilanKapak({ baslik: 'Dev satın alma', rakamlar: [{ etiket: 'Tutar', deger: '1,2 milyar dolar' }] }, o);
-  assert.equal(r4.kapakAlt, 'ABD · Dev satın alma');
+  assert.equal(r4.kapakAlt, 'ABD · Dev Satın Alma');
 });
 
 test('karneler Gemini olmadan yazılır, sayılır; karne hatası çalıştırmayı durdurmaz', async () => {
