@@ -1,0 +1,58 @@
+{
+ "tittel": "Borç servisi oranı yeniden yükseldi ama eski yüksek düzeyinin altında",
+ "under": "Haneler ve finans dışı şirketler birlikte, seçilmiş çeyrekler, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB EVDS"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Borç servisi oranı",
+   "punkter": [
+    {
+     "x": "Ç1 2023",
+     "y": 12.1
+    },
+    {
+     "x": "Ç4 2023",
+     "y": 29.8
+    },
+    {
+     "x": "Ç2 2024",
+     "y": 34
+    },
+    {
+     "x": "Ç4 2024",
+     "y": 28.7
+    },
+    {
+     "x": "Ç2 2025",
+     "y": 31.4
+    },
+    {
+     "x": "Ç3 2025",
+     "y": 28.7
+    },
+    {
+     "x": "Ç4 2025",
+     "y": 26.9
+    },
+    {
+     "x": "Ç1 2026",
+     "y": 25.7
+    },
+    {
+     "x": "Ç2 2026",
+     "y": 27.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Ç2 2026"
+  ]
+ }
+}

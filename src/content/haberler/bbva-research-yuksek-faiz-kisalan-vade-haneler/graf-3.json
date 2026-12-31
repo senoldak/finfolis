@@ -1,0 +1,43 @@
+{
+ "tittel": "Takip oranı ihtiyaç kredisinde de kartta da yükseldi",
+ "under": "Takipteki alacakların toplam bakiyedeki payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB EVDS"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "İhtiyaç kredisi",
+   "punkter": [
+    {
+     "x": "Aralık 2025",
+     "y": 4.94
+    },
+    {
+     "x": "Aralık 2026",
+     "y": 6.89
+    }
+   ]
+  },
+  {
+   "navn": "Bireysel kredi kartı",
+   "punkter": [
+    {
+     "x": "Aralık 2025",
+     "y": 4.34
+    },
+    {
+     "x": "Aralık 2026",
+     "y": 6.14
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "İhtiyaç kredisi"
+  ]
+ }
+}

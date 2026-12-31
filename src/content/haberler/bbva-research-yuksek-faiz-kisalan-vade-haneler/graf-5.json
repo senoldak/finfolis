@@ -1,0 +1,51 @@
+{
+ "tittel": "Karar orta ve üst tutar dilimlerinde azami vadeyi uzattı",
+ "under": "İhtiyaç kredisinde tutar dilimine (TL) göre karar öncesi ve sonrası azami vade, ay",
+ "enhet": "İhtiyaç kredisinde tutar dilimine (TL) göre karar öncesi ve sonrası azami vade, ay",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "TCMB, BDDK"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Önce",
+   "punkter": [
+    {
+     "x": "≤125 bin",
+     "y": 36
+    },
+    {
+     "x": "125–250 bin",
+     "y": 24
+    },
+    {
+     "x": ">250 bin",
+     "y": 12
+    }
+   ]
+  },
+  {
+   "navn": "Sonra",
+   "punkter": [
+    {
+     "x": "≤125 bin",
+     "y": 36
+    },
+    {
+     "x": "125–250 bin",
+     "y": 36
+    },
+    {
+     "x": ">250 bin",
+     "y": 24
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "125–250 bin"
+  ]
+ }
+}

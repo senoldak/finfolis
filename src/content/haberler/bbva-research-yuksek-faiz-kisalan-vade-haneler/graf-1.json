@@ -1,0 +1,94 @@
+{
+ "tittel": "İhtiyaç kredisi faizi haftaların çoğunda bir yıl öncesinin altında kaldı",
+ "under": "Yeni TL ihtiyaç kredisi faizi, KMH hariç, haftalık, yüzde",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "TCMB EVDS"
+ },
+ "form": "baand",
+ "serier": [
+  {
+   "navn": "2025 – 2026",
+   "punkter": [
+    {
+     "x": "30 Eki",
+     "y": 61.52,
+     "y2": 58.68
+    },
+    {
+     "x": "6 Kas",
+     "y": 62.66,
+     "y2": 59.2
+    },
+    {
+     "x": "13 Kas",
+     "y": 61.03,
+     "y2": 60.01
+    },
+    {
+     "x": "20 Kas",
+     "y": 62.92,
+     "y2": 59.26
+    },
+    {
+     "x": "27 Kas",
+     "y": 62.63,
+     "y2": 59.42
+    },
+    {
+     "x": "4 Ara",
+     "y": 64.57,
+     "y2": 60.6
+    },
+    {
+     "x": "11 Ara",
+     "y": 57.89,
+     "y2": 61.04
+    },
+    {
+     "x": "18 Ara",
+     "y": 56.83,
+     "y2": 60.06
+    }
+   ]
+  },
+  {
+   "navn": "2026",
+   "punkter": [
+    {
+     "x": "30 Eki",
+     "y": 58.68
+    },
+    {
+     "x": "6 Kas",
+     "y": 59.2
+    },
+    {
+     "x": "13 Kas",
+     "y": 60.01
+    },
+    {
+     "x": "20 Kas",
+     "y": 59.26
+    },
+    {
+     "x": "27 Kas",
+     "y": 59.42
+    },
+    {
+     "x": "4 Ara",
+     "y": 60.6
+    },
+    {
+     "x": "11 Ara",
+     "y": 61.04
+    },
+    {
+     "x": "18 Ara",
+     "y": 60.06
+    }
+   ]
+  }
+ ]
+}

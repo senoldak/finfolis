@@ -1,0 +1,78 @@
+{
+ "tittel": "Kısa vadeli kredinin payı KMH hariç tutulunca da yeniden yükseldi",
+ "under": "Bir yıla kadar vadelilerin ihtiyaç kredisi içindeki payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "TCMB EVDS"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "KMH dâhil",
+   "punkter": [
+    {
+     "x": "Haz 2024",
+     "y": 64.5
+    },
+    {
+     "x": "Ara 2024",
+     "y": 75
+    },
+    {
+     "x": "Mar 2025",
+     "y": 73.1
+    },
+    {
+     "x": "Eyl 2025",
+     "y": 66.4
+    },
+    {
+     "x": "Ara 2025",
+     "y": 66.6
+    },
+    {
+     "x": "Haz 2026",
+     "y": 69.3
+    },
+    {
+     "x": "Ara 2026",
+     "y": 71.5
+    }
+   ]
+  },
+  {
+   "navn": "KMH hariç",
+   "punkter": [
+    {
+     "x": "Haz 2024",
+     "y": 53.1
+    },
+    {
+     "x": "Ara 2024",
+     "y": 63.7
+    },
+    {
+     "x": "Mar 2025",
+     "y": 60
+    },
+    {
+     "x": "Eyl 2025",
+     "y": 48.5
+    },
+    {
+     "x": "Ara 2025",
+     "y": 49.1
+    },
+    {
+     "x": "Haz 2026",
+     "y": 51.8
+    },
+    {
+     "x": "Ara 2026",
+     "y": 54.8
+    }
+   ]
+  }
+ ]
+}
