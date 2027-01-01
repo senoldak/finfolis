@@ -1,0 +1,43 @@
+{
+  "ceyrek": "2026-c4",
+  "bas": "2026-10-01",
+  "son": "2026-12-31",
+  "defterBaslangici": "2026-10-26",
+  "yazildi": 37462,
+  "elendi": 10611,
+  "kirmizi": 420,
+  "sari": 2401,
+  "kurallar": {
+    "kirmizi": {
+      "teror": 4,
+      "suc": 71,
+      "yatirim-tavsiyesi": 108,
+      "ozel-haber": 52,
+      "kaynak-benzerligi": 19,
+      "kurum-degerlendirme": 2,
+      "turkiye-devlet": 3,
+      "savas-dili": 2,
+      "kapi-medya-adi": 161,
+      "intihar": 2,
+      "cocuk": 3,
+      "grup-genelleme": 4
+    },
+    "sari": {
+      "savas-konu": 862,
+      "secim": 466,
+      "turkiye-resmi": 1099,
+      "olum-kaza": 90,
+      "suc-genel": 67,
+      "grup-konu": 26,
+      "kapi-kisi-suc": 223,
+      "kapi-medya-adi": 68,
+      "kapi-iftira": 200
+    }
+  },
+  "geminiCagri": 53085,
+  "kuralDegisiklikleri": [
+    "2026-10-22",
+    "2026-11-02"
+  ],
+  "uretim": "2027-01-01T03:47:46.639Z"
+}
