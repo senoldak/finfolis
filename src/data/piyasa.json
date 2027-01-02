@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01T05:41:06.499Z",
+  "guncelleme": "2027-01-02T03:41:04.146Z",
   "gostergeler": [
     {
       "id": "dolar",
@@ -7,7 +7,7 @@
       "deger": 51.838,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 42.965,
+      "onceki": 43.028,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -277,7 +277,7 @@
       "renk": "blue",
       "simgeDegeri": 2,
       "simgeEtiket": "2 TL",
-      "anlam": "Doların fiyatı bir yılda yüzde 21 arttı."
+      "anlam": "Doların fiyatı bir yılda yüzde 20 arttı."
     },
     {
       "id": "euro",
@@ -285,7 +285,7 @@
       "deger": 54.8701,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 50.4838,
+      "onceki": 50.4332,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",
@@ -563,7 +563,7 @@
       "deger": 31.881,
       "ondalik": 2,
       "simge": "lira",
-      "onceki": 27.424,
+      "onceki": 27.418,
       "oncekiEtiket": "Bir yıl önce",
       "kaynak": {
         "ad": "Avrupa Merkez Bankası referans kuru",

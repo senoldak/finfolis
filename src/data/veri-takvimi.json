@@ -1,5 +1,5 @@
 {
-  "alinma": "2027-01-01T19:42:50.270Z",
+  "alinma": "2027-01-02T03:46:13.185Z",
   "kaynaklar": [
     {
       "ad": "TÜİK ulusal veri yayımlama takvimi (Resmi İstatistik Portalı)",
@@ -15,69 +15,6 @@
     }
   ],
   "olaylar": [
-    {
-      "tarih": "2026-12-02",
-      "saat": "14:30",
-      "kurum": "TCMB",
-      "baslik": "Bankalarca İşletme Kredilerine Fiilen Uygulanan Azami Faiz Oranları (Aylık)",
-      "donem": "Ekim 2026",
-      "url": "https://evds3.tcmb.gov.tr/tumSeriler/450503/bie_kt210aisl",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-12-02",
-      "saat": "14:30",
-      "kurum": "TCMB",
-      "baslik": "Bankalarca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları (Stok Veri %) (Aylık)",
-      "donem": "Ekim 2026",
-      "url": "https://evds3.tcmb.gov.tr/tumSeriler/450503/bie_mt210as",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-12-02",
-      "saat": "14:30",
-      "kurum": "TCMB",
-      "baslik": "Finansman Şirketleri Kredi Faiz Oranları (Aylık Stok, Ağırlıklı Ortalama)",
-      "donem": "Ekim 2026",
-      "url": "https://evds3.tcmb.gov.tr/tumSeriler/450502/bie_fs101a",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-12-02",
-      "saat": "14:30",
-      "kurum": "TCMB",
-      "baslik": "Kamu Bankalarınca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları (Stok Veri %) (Aylık)",
-      "donem": "Ekim 2026",
-      "url": "https://evds3.tcmb.gov.tr/tumSeriler/450503/bie_mt210ak",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-12-02",
-      "saat": "14:30",
-      "kurum": "TCMB",
-      "baslik": "Kredi Faiz Oranları (Aylık Stok, Ağırlıklı Ortalama)",
-      "donem": "Ekim 2026",
-      "url": "https://evds3.tcmb.gov.tr/tumSeriler/450502/bie_kt210a",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-12-02",
-      "saat": "14:30",
-      "kurum": "TCMB",
-      "baslik": "Kredi Kâr Oranları (Aylık Stok, Ağırlıklı Ortalama)",
-      "donem": "Ekim 2026",
-      "url": "https://evds3.tcmb.gov.tr/tumSeriler/450502/bie_kt210aks",
-      "kaynak": "tcmb-api"
-    },
-    {
-      "tarih": "2026-12-02",
-      "saat": "14:30",
-      "kurum": "TCMB",
-      "baslik": "Mevduat Faiz Oranları (Aylık Stok, Ağırlıklı Ortalama)",
-      "donem": "Ekim 2026",
-      "url": "https://evds3.tcmb.gov.tr/tumSeriler/450502/bie_mt210ags",
-      "kaynak": "tcmb-api"
-    },
     {
       "tarih": "2026-12-03",
       "saat": "10:00",
